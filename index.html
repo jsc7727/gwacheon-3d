@@ -4,19 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>과천지식정보타운 3D 지도 · 거리의 사계절</title>
+  <title>과천지식정보타운 3D 지도 · 거리의 사계절 4K</title>
   <style>
     html,body{margin:0;background:#081523;color:#fff;min-height:100%;font:16px system-ui,sans-serif}
     body{display:grid;place-items:center;min-height:100dvh}
-    main{width:min(100%,1440px)}
-    video{width:100%;display:block;max-height:85dvh}
-    a{color:#a6f4da}p{margin:1rem;text-align:center}
+    main{width:min(100%,3840px)}
+    video{width:100%;display:block;aspect-ratio:16/9;max-height:calc(100dvh - 5rem);background:#000}
+    a{color:#a6f4da;text-underline-offset:4px}
+    nav{display:flex;justify-content:center;gap:1.3rem;align-items:center;flex-wrap:wrap;padding:1.2rem .5rem;font-size:clamp(13px,3.3vw,16px)}
   </style>
 </head>
 <body>
   <main>
-    <video muted playsinline controls loop preload="metadata" width="1440" aria-label="전체 지도에서 보도로 내려와 봄, 여름비, 가을 노을, 겨울 눈과 밤을 보여주는 과천 3D 지도 영상" src="./gwacheon-four-seasons.mp4"></video>
-    <p><a href="https://gwacheon-3d.gabialeo523.chatgpt.site/">과천지식정보타운 3D 지도 열기</a></p>
+    <video muted playsinline controls loop autoplay preload="metadata" width="3840" aria-label="과천지식정보타운 전경에서 거리로 내려와 봄, 여름비, 가을 노을, 겨울 눈과 밤을 보여주는 3D 지도 영상">
+      <source src="./gwacheon-seasons-4k.mp4" type='video/mp4; codecs="avc1.640033"'>
+      <source src="./gwacheon-seasons-1080p.mp4" type="video/mp4">
+    </video>
+    <nav aria-label="지도와 영상">
+      <a href="https://gwacheon-3d.gabialeo523.chatgpt.site/">3D 지도 열기</a>
+      <a href="./gwacheon-seasons-4k.mp4" download>4K 저장</a>
+      <a href="./gwacheon-seasons-1080p.mp4" download>Full HD 저장</a>
+    </nav>
   </main>
 </body>
 </html>
