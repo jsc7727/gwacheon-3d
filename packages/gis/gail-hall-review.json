@@ -1,0 +1,26 @@
+{
+  "B_494": {
+    "scope": "visible",
+    "view": "북측 1층 입구·2층 발코니와 동측 일부, 팔작지붕",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "sign": "율곡어린이집",
+    "url": "https://map.kakao.com/?panoid=1211805544&pan=211&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://info.childcare.go.kr/info/pnis/search/preview/SummaryInfoSlPu.jsp?STCODE_POP=41290000035&flag=YJ",
+    "note": "새주소 지도에는 갈현2통마을회관으로, 건축물대장 110811189에는 가일마을회관으로 등록돼 있다. 가일로 7의 가일경로당과 율곡어린이집 주소를 확인했다. 북쪽에서 보이는 율곡어린이집 입구의 색 글자와 작은 맞배 차양, 반원 아치문과 팔각창, 녹색 계단, 2층 발코니와 세 칸 창을 반영했다. 동쪽은 줄무늬 차양과 아치창, 밝은 울타리를 표현했다. 남북으로 뻗은 용마루와 들린 팔작 처마에는 기와 골과 흰 서까래를 배치했다.",
+    "limits": "건축물대장의 지상 2층과 높이 13.9m, 지도 외곽선을 유지했다. 지하 1층은 표시하지 않는다. 가일경로당이나 마을회관의 별도 현판은 판독하지 못했다. 동쪽 일부와 후면·서쪽의 가려진 창, 기와 수·경사·처마 곡률, 기둥·차양·놀이마당의 치수와 울타리 범위는 추정이다. 북측 계단 아래 두 단과 동쪽 마당 옹벽은 모델의 삼각망 지표에 맞춘 추정 접지부다. 북동측 아치문 곁의 밝은 펜스 길이도 추정이다. 별도 건축설계도는 확인하지 못했다. 건축면적과 지도상 지붕 투영면적 수치는 다르다.",
+    "otherViews": [
+      ["북측과 동측 일부 로드뷰", "2026-06", "https://map.kakao.com/?panoid=1211805544&pan=211&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["북측 거리뷰", "2026-04", "https://map.naver.com/p?c=19.00,0,0,1,adh&p=KVMRtkuKct0qo-DPBqzKWg,-167,14,80,Float"],
+      ["건물명·가일경로당 주소", "2026-12 열람", "https://www.gccity.go.kr/dept/contents.do?mId=0706000000"],
+      ["율곡어린이집 주소", "2026-12 열람", "https://info.childcare.go.kr/info/pnis/search/preview/SummaryInfoSlPu.jsp?STCODE_POP=41290000035&flag=YJ"]
+    ],
+    "sources": [
+      {"title":"과천시 새주소 지도·연속지적도 및 국토교통부 표제부","use":"가일로 7, 갈현동 산22-9에 해당하는 새주소 외곽선과 대장 고유번호 110811189를 비교했다. 대장상 주용도는 제1종근린생활시설이며 철근콘크리트구조와 한식기와잇기가 확인된다.","pnu":"4129010300200220009","url":"https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do"},
+      {"title":"과천시 시설명과 주소","url":"https://www.gccity.go.kr/dept/contents.do?mId=0706000000","use":"가일경로당 주소가 가일로 7 갈현2통마을회관으로 표기된다."},
+      {"title":"어린이집정보공개포털 율곡어린이집","url":"https://info.childcare.go.kr/info/pnis/search/preview/SummaryInfoSlPu.jsp?STCODE_POP=41290000035&flag=YJ","use":"가일로 7과 북측 간판 문구를 교차 확인했다."},
+      {"title":"과천시육아종합지원센터","url":"https://www.educaregc.or.kr/community/job_view.asp?sn=590","use":"율곡어린이집 소재지 확인."},
+      {"title":"거리 영상과 항공 자료","naver":"https://map.naver.com/p?c=14135753.281,4497246.508,18,0,0,1,dh","kakao":"https://map.kakao.com/?urlX=496378&urlY=1087944&map_type=TYPE_SKYVIEW&map_level=2","use":"북·동측 창의 형태와 층별 재질, 간판, 용마루 방향, 지붕 윤곽과 동쪽 마당을 비교했다."}
+    ],
+    "estimatesM":{"balconyFloor":4.34,"eaveCenter":8.46,"gableBase":10.61,"mainRidgeLength":18.31}
+  }
+}

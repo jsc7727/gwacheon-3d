@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-17",
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "batch": "20261216-foothills",
+  "base": "r1",
+  "sources": [
+    "gail_blue_details",
+    "gail-blue",
+    [
+      "B_458",
+      "B_456"
+    ]
+  ],
+  "newGlyphs": [],
+  "keep": [],
+  "sourceSHA256": {
+    "apps/blender/review-queue/20261216-foothills/r1/queue.json": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/gail_blue.py": "3c2ae752cdc09770c652aa918b4a76eb155d9c2a7e107fc43ee80c3287c316dd",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/gail-blue-review.json": "84e5f7fb145a15cb166ef0e5d6b41de751513440f94ef1869139c0db274a5157",
+    "apps/blender/review-queue/20261216-foothills/field/blue/gail-blue-review.json": "e81ac1d7372b34d146888a6a69c1ae1cc4040f40a54217dc8315c7dda5ce08db",
+    "apps/blender/review-queue/20261216-foothills/field/blue/sightlines.json": "5f2537cb1621e33537f770c19641f7d6acd5b9d6c82cb7eb1965028a965d94e8",
+    "apps/blender/gail_blue.py": "3c2ae752cdc09770c652aa918b4a76eb155d9c2a7e107fc43ee80c3287c316dd",
+    "apps/blender/neighbourhood_shops.py": "61464d4c248971622a72a7274cfc0a3f85de12d68741afff2932aa43baf1c162",
+    "apps/blender/xiella.py": "37fee057cf4b414c4033097e6e0369b616b1a44c819415a85554d7508bcdce16",
+    "apps/blender/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/assets/Gwacheon.glb": "d7d320caedbdc67b3cf5d4c70a05928c0c6560de36a5705c43dea77f180f499a"
+  },
+  "candidateSHA256": {
+    "gail_blue_details.py": "324119777514e313d40010a726b97fd57accceb3d232bd63e5dbee6f441284af",
+    "gail-blue-review.json": "8e652de58f46bb238e424f2852d004ad5841e8615a02943494ece3249795afac"
+  },
+  "scope": "지도 외곽·대장·기단·지붕과 부속 설비, Gien·24 글자 호출과 배치 유지. 새 입면은 승인 전이다. 실물 사진은 배포하지 않는다.",
+  "comparison": "같은 GIS 벽과 표고, 기존 보행 삼각형, 공용 재질명과 텍스트 호출로 수치 재생했다. 글자는 외접 사각형이다. Blender 메시나 완성 GLB의 측정값이 아니다. 기존 GLB를 삼각형 단위로 분류했으므로 원본 다각형과 제거 수가 다를 수 있다.",
+  "units": "EPSG:5186 원점 (198450,534750), 바닥 표고 기준 55m. 부품은 기단 기준 m.",
+  "stripSamples": {
+    "B_458": [
+      {
+        "edge": [
+          15,
+          12
+        ],
+        "layer": "Facade_PearlWhite",
+        "xStart": 0,
+        "xEnd": 9.243780016854588,
+        "depth": 0.009,
+        "top": 9.838,
+        "samples": 558,
+        "minM": -0.012536,
+        "maxM": -0.01189
+      },
+      {
+        "edge": [
+          5,
+          7
+        ],
+        "layer": "Facade_Smoked",
+        "xStart": 0.334,
+        "xEnd": 2.183,
+        "depth": 0.131,
+        "top": 2.437,
+        "samples": 117,
+        "minM": -0.012,
+        "maxM": -0.012
+      }
+    ],
+    "B_456": [
+      {
+        "edge": [
+          7,
+          5
+        ],
+        "layer": "Facade_Brick",
+        "xStart": 0,
+        "xEnd": 12.842520975260271,
+        "depth": 0.044,
+        "top": 0.169,
+        "samples": 774,
+        "minM": -0.01256,
+        "maxM": -0.011856
+      },
+      {
+        "edge": [
+          7,
+          5
+        ],
+        "layer": "Facade_Concrete",
+        "xStart": 0,
+        "xEnd": 12.842520975260271,
+        "depth": 0.031,
+        "top": 7.83,
+        "samples": 774,
+        "minM": -0.012549,
+        "maxM": -0.011979
+      },
+      {
+        "edge": [
+          3,
+          7
+        ],
+        "layer": "Trim_Brick",
+        "xStart": 4.806,
+        "xEnd": 10.640974861355522,
+        "depth": 0.172,
+        "top": 7.018,
+        "samples": 351,
+        "minM": -0.012393,
+        "maxM": -0.012
+      }
+    ]
+  },
+  "generated": {
+    "B_458": {
+      "gail_blue": {
+        "vertices": 4262,
+        "faces": 2387,
+        "triangles": 4768,
+        "groups": {
+          "Facade": {
+            "Concrete": 221,
+            "Zinc": 84,
+            "Steel": 8,
+            "Obsidian": 70,
+            "Pane0": 48,
+            "Smoked": 13
+          },
+          "Trim": {
+            "Zinc": 36,
+            "Graphite": 384,
+            "Obsidian": 12
+          },
+          "Detail": {
+            "Graphite": 444,
+            "Blue": 72,
+            "Navy": 36,
+            "Alu": 156,
+            "Steel": 162,
+            "Obsidian": 492,
+            "Stone": 72,
+            "Zinc": 54
+          },
+          "Glazing": {
+            "Smoked": 10,
+            "Pane0": 11
+          },
+          "Sign": {
+            "Frame": 2
+          }
+        },
+        "textCalls": [
+          [
+            "Gien",
+            "Frame",
+            1.2525,
+            2.4,
+            0.633,
+            0.842,
+            0.159,
+            [
+              -16.725371818100243,
+              515.2618039636028,
+              2.4
+            ]
+          ],
+          [
+            "24",
+            "Frame",
+            0.145,
+            1.468,
+            0.173,
+            0.157,
+            0.102,
+            [
+              -16.765404560598462,
+              516.4603671156846,
+              1.468
+            ]
+          ]
+        ],
+        "baseM": 5.065031870000002,
+        "contactSamples": 5148,
+        "minClearanceRoadM": 0.011208,
+        "minClearanceOtherM": 6.131561,
+        "minTriangleM2": 0.00033,
+        "geometryRangeM": [
+          -0.36497633275918995,
+          9.841
+        ],
+        "gapM": [
+          -0.089003,
+          -0.011523
+        ],
+        "groundCalls": 563,
+        "gradeMaxGapM": -0.012,
+        "legacyTriangles": {
+          "Facade_Alu": [
+            18,
+            0
+          ],
+          "Facade_Concrete": [
+            30,
+            24
+          ],
+          "Facade_Pane0": [
+            8,
+            8
+          ],
+          "Facade_Pane1": [
+            28,
+            28
+          ],
+          "Facade_Pane2": [
+            12,
+            12
+          ],
+          "Facade_Pane3": [
+            42,
+            6
+          ],
+          "Facade_Shade": [
+            18,
+            0
+          ],
+          "Facade_Steel": [
+            18,
+            0
+          ],
+          "Foundation_Stone": [
+            20,
+            20
+          ],
+          "Glazing_Blind": [
+            16,
+            16
+          ],
+          "Glazing_Smoked": [
+            2,
+            2
+          ],
+          "Glazing_Steel": [
+            18,
+            18
+          ],
+          "Roof_Roof2": [
+            7,
+            7
+          ],
+          "Trim_Alu": [
+            216,
+            216
+          ],
+          "Trim_Frame": [
+            36,
+            36
+          ],
+          "Trim_Steel": [
+            324,
+            324
+          ]
+        },
+        "profile": "gail_blue_canopy",
+        "streetWalls": 6
+      },
+      "gail_blue_details": {
+        "vertices": 7746,
+        "faces": 4871,
+        "triangles": 9736,
+        "groups": {
+          "Facade": {
+            "Concrete": 792,
+            "Zinc": 110,
+            "PearlWhite": 1224,
+            "Obsidian": 69,
+            "Pane0": 46,
+            "Steel": 40,
+            "Smoked": 13,
+            "Graphite": 80
+          },
+          "Trim": {
+            "Concrete": 208,
+            "Zinc": 168,
+            "PearlWhite": 358,
+            "Graphite": 216,
+            "Shade": 12,
+            "Obsidian": 24
+          },
+          "Detail": {
+            "Zinc": 246,
+            "Alu": 264,
+            "Blue": 72,
+            "Navy": 36,
+            "Steel": 102,
+            "Obsidian": 516,
+            "Graphite": 252
+          },
+          "Glazing": {
+            "Smoked": 8,
+            "Pane3": 6,
+            "Pane0": 7
+          },
+          "Sign": {
+            "Frame": 2
+          }
+        },
+        "textCalls": [
+          [
+            "Gien",
+            "Frame",
+            1.2525,
+            2.4,
+            0.633,
+            0.842,
+            0.159,
+            [
+              -16.725371818100243,
+              515.2618039636028,
+              2.4
+            ]
+          ],
+          [
+            "24",
+            "Frame",
+            0.145,
+            1.468,
+            0.173,
+            0.157,
+            0.102,
+            [
+              -16.765404560598462,
+              516.4603671156846,
+              1.468
+            ]
+          ]
+        ],
+        "baseM": 5.065031870000002,
+        "contactSamples": 8613,
+        "minClearanceRoadM": 0.011208,
+        "minClearanceOtherM": 6.131561,
+        "minTriangleM2": 0.00033,
+        "geometryRangeM": [
+          -0.364940805025014,
+          9.841
+        ],
+        "gapM": [
+          -0.089003,
+          -0.011411
+        ],
+        "groundCalls": 837,
+        "gradeMaxGapM": -0.012,
+        "legacyTriangles": {
+          "Facade_Alu": [
+            18,
+            0
+          ],
+          "Facade_Concrete": [
+            30,
+            24
+          ],
+          "Facade_Pane0": [
+            8,
+            8
+          ],
+          "Facade_Pane1": [
+            28,
+            28
+          ],
+          "Facade_Pane2": [
+            12,
+            12
+          ],
+          "Facade_Pane3": [
+            42,
+            6
+          ],
+          "Facade_Shade": [
+            18,
+            0
+          ],
+          "Facade_Steel": [
+            18,
+            0
+          ],
+          "Foundation_Stone": [
+            20,
+            20
+          ],
+          "Glazing_Blind": [
+            16,
+            16
+          ],
+          "Glazing_Smoked": [
+            2,
+            2
+          ],
+          "Glazing_Steel": [
+            18,
+            18
+          ],
+          "Roof_Roof2": [
+            7,
+            7
+          ],
+          "Trim_Alu": [
+            216,
+            216
+          ],
+          "Trim_Frame": [
+            36,
+            36
+          ],
+          "Trim_Steel": [
+            324,
+            324
+          ]
+        },
+        "profile": "gail_blue_canopy",
+        "streetWalls": 6
+      }
+    },
+    "B_456": {
+      "gail_blue": {
+        "vertices": 25856,
+        "faces": 9519,
+        "triangles": 17502,
+        "groups": {
+          "Facade": {
+            "Concrete": 86,
+            "Brick": 3605,
+            "Clay": 700,
+            "Obsidian": 2
+          },
+          "Trim": {
+            "DarkBrick": 74,
+            "Frame": 122,
+            "Brick": 44,
+            "Shade": 24,
+            "Obsidian": 2,
+            "Navy": 2
+          },
+          "Glazing": {
+            "Smoked": 3,
+            "Pane3": 32,
+            "Pane0": 3
+          },
+          "Detail": {
+            "Frame": 30,
+            "Blue": 3102,
+            "Navy": 1574,
+            "Steel": 24,
+            "Alu": 90
+          }
+        },
+        "textCalls": [],
+        "baseM": 5.109868293,
+        "contactSamples": 2043,
+        "minClearanceRoadM": 0.986039,
+        "minClearanceOtherM": 2.01059,
+        "minTriangleM2": 0.00033,
+        "geometryRangeM": [
+          -0.4460531932274274,
+          7.843999999999999
+        ],
+        "gapM": [
+          -0.01256,
+          -0.011856
+        ],
+        "groundCalls": 212,
+        "gradeMaxGapM": -0.012,
+        "legacyTriangles": {
+          "Equipment_Concrete": [
+            40,
+            40
+          ],
+          "Equipment_Frame": [
+            40,
+            40
+          ],
+          "Equipment_Shade": [
+            28,
+            28
+          ],
+          "Equipment_Steel": [
+            24,
+            24
+          ],
+          "Facade_Alu": [
+            12,
+            0
+          ],
+          "Facade_Brick": [
+            2,
+            0
+          ],
+          "Facade_Concrete": [
+            102,
+            6
+          ],
+          "Facade_Pane0": [
+            26,
+            2
+          ],
+          "Facade_Pane1": [
+            18,
+            18
+          ],
+          "Facade_Pane2": [
+            12,
+            12
+          ],
+          "Facade_Pane3": [
+            8,
+            8
+          ],
+          "Facade_Shade": [
+            12,
+            0
+          ],
+          "Facade_Steel": [
+            12,
+            0
+          ],
+          "Foundation_Stone": [
+            8,
+            8
+          ],
+          "Glazing_Blind": [
+            10,
+            10
+          ],
+          "Glazing_Smoked": [
+            12,
+            4
+          ],
+          "Glazing_Steel": [
+            22,
+            14
+          ],
+          "Roof_Roof2": [
+            2,
+            2
+          ],
+          "Trim_Alu": [
+            232,
+            160
+          ],
+          "Trim_Frame": [
+            36,
+            36
+          ],
+          "Trim_Steel": [
+            240,
+            240
+          ]
+        },
+        "profile": "gail_blue_eaves",
+        "streetWalls": 1
+      },
+      "gail_blue_details": {
+        "vertices": 29058,
+        "faces": 11505,
+        "triangles": 20994,
+        "groups": {
+          "Facade": {
+            "Concrete": 86,
+            "Brick": 3654,
+            "Clay": 700,
+            "Obsidian": 6
+          },
+          "Trim": {
+            "Brick": 240,
+            "Graphite": 146,
+            "DarkBrick": 62,
+            "Shade": 30,
+            "Obsidian": 2,
+            "Navy": 2,
+            "Frame": 114,
+            "Blue": 6
+          },
+          "Glazing": {
+            "Pane1": 1,
+            "Pane3": 32,
+            "Smoked": 7,
+            "Pane0": 8,
+            "Pane2": 1
+          },
+          "Detail": {
+            "Graphite": 30,
+            "Zinc": 30,
+            "Blue": 4078,
+            "Navy": 2070,
+            "Frame": 29,
+            "Alu": 117,
+            "Steel": 30,
+            "PearlWhite": 24
+          }
+        },
+        "textCalls": [],
+        "baseM": 5.109868293,
+        "contactSamples": 3582,
+        "minClearanceRoadM": 0.937285,
+        "minClearanceOtherM": 1.910072,
+        "minTriangleM2": 8.8e-05,
+        "geometryRangeM": [
+          -0.4501668367859293,
+          7.851
+        ],
+        "gapM": [
+          -0.01256,
+          -0.011641
+        ],
+        "groundCalls": 344,
+        "gradeMaxGapM": -0.012,
+        "legacyTriangles": {
+          "Equipment_Concrete": [
+            40,
+            40
+          ],
+          "Equipment_Frame": [
+            40,
+            40
+          ],
+          "Equipment_Shade": [
+            28,
+            28
+          ],
+          "Equipment_Steel": [
+            24,
+            24
+          ],
+          "Facade_Alu": [
+            12,
+            0
+          ],
+          "Facade_Brick": [
+            2,
+            0
+          ],
+          "Facade_Concrete": [
+            102,
+            6
+          ],
+          "Facade_Pane0": [
+            26,
+            0
+          ],
+          "Facade_Pane1": [
+            18,
+            14
+          ],
+          "Facade_Pane2": [
+            12,
+            10
+          ],
+          "Facade_Pane3": [
+            8,
+            2
+          ],
+          "Facade_Shade": [
+            12,
+            0
+          ],
+          "Facade_Steel": [
+            12,
+            0
+          ],
+          "Foundation_Stone": [
+            8,
+            8
+          ],
+          "Glazing_Blind": [
+            10,
+            8
+          ],
+          "Glazing_Smoked": [
+            12,
+            2
+          ],
+          "Glazing_Steel": [
+            22,
+            10
+          ],
+          "Roof_Roof2": [
+            2,
+            2
+          ],
+          "Trim_Alu": [
+            232,
+            104
+          ],
+          "Trim_Frame": [
+            36,
+            36
+          ],
+          "Trim_Steel": [
+            240,
+            156
+          ]
+        },
+        "profile": "gail_blue_eaves",
+        "streetWalls": 3
+      }
+    }
+  }
+}

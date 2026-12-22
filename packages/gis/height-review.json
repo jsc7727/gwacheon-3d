@@ -1,0 +1,255 @@
+{
+  "status": "v5 이후 GIS 높이 연계 3건 반영",
+  "applied": true,
+  "reviewedOn": "2026-12-15",
+  "scope": "기존 높이 미확인 69개 도형 중 표제부와 일대일 대응하는 3건을 GIS 생성 단계에 연결한다. 나머지 66개 도형은 보류한다. 외관과 지반고는 이 기록의 검증 범위에 포함되지 않는다.",
+  "crs": "EPSG:5186",
+  "units": {
+    "centroid": "m (east, north)",
+    "height": "m",
+    "area": "m²",
+    "overlap": "%"
+  },
+  "method": [
+    "과천시 주소건물과 지적도, 건축물대장 표제부의 도로명코드·건물번호·법정동·일반 및 산 구분·번지·동명·층수를 대조했다. 도형별 누락 필드는 각 근거에 명시했다.",
+    "표제부에는 좌표가 없다. 원지번의 연속지적도 필지 안에 도형 중심점이 드는지 확인하고, 도형 면적 중 해당 필지에 속하는 비율을 구했다. 도형 면적과 법정 건축면적은 구별한다.",
+    "건축HUB 표제부 ZIP의 해시가 기존 버전과 일치한다. 과천시 4,359건 가운데 기존 발췌 1,526건의 14개 열과 구조·용도·지붕의 4개 열을 대조해 모두 일치했다. 관리번호는 문자열로 보존한다.",
+    "대장 높이는 원문 43번째 열에 기재된 값이다. 추정 지반고, 층수, 외관 관측 결과와 구분한다. 새주소의 층수 0은 미상으로 처리한다."
+  ],
+  "sources": {
+    "buildings": {
+      "title": "경기도 과천시 새주소건물",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do",
+      "layer": "TL_SPBD_BULD",
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "rows": 5029
+    },
+    "roads": {
+      "title": "경기도 과천시 새주소도로구간",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "layer": "TL_SPRD_MANAGE",
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+    },
+    "parcels": {
+      "title": "경기도 과천시 연속지적도",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do",
+      "layer": "LP_PA_BBND",
+      "date": "2026-07-27",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "rows": 17731
+    },
+    "register": {
+      "title": "국토교통부 건축HUB 건축물대장 표제부",
+      "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+      "month": "2026-10",
+      "published": "2026-11",
+      "service": "0303",
+      "fileKey": "OPN202611201221086790",
+      "file": "mart_djy_03.txt",
+      "zipBytes": 651441341,
+      "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+      "gwacheonTitles": 4359,
+      "cityCode": "41290",
+      "columnOrdinals": {
+        "PK": 1,
+        "대지위치": 6,
+        "도로명대지위치": 7,
+        "대지구분코드": 11,
+        "동명": 23,
+        "대지면적(㎡)": 26,
+        "건축면적(㎡)": 27,
+        "높이(m)": 43,
+        "지상층수": 44,
+        "지하층수": 45
+      },
+      "v5": {
+        "existingExtractSha256": "7993924a0c48c7694b8bb377427c175bd8342a8a00ad98f57e32aeea6ecee57e",
+        "existingExtractCount": 1526,
+        "existingExtractDongCodes": [
+          "10200",
+          "10300"
+        ],
+        "existingStructureSha256": "9510d123f8dc48a409c8e3430b4c6d5613ba1613c65f4b59eb25d59911546ea2"
+      },
+      "extractCount": 1527,
+      "extractDongCodes": [
+        "10200",
+        "10300"
+      ],
+      "additionalTitle": {
+        "dong": "10800",
+        "id": "11081100173224"
+      },
+      "extractSha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "structureSha256": "923573dc9792a36cb113a707c8fb50075e0be4b77823f7e2b33ee696022a3640"
+    }
+  },
+  "candidates": {
+    "B_1952": {
+      "gis": {
+        "address": "별양로 12",
+        "name": "래미안 슈르",
+        "unit": "310동",
+        "roadCode": "412903195020",
+        "main": 12,
+        "sub": 0,
+        "sourcePnu": "4129010800100040000",
+        "aboveGroundRaw": 23,
+        "undergroundRaw": 0,
+        "centroid": [
+          199215.878,
+          535472.789
+        ],
+        "footprintAreaM2": 606.202
+      },
+      "parcel": {
+        "pnu": "4129010800100040000",
+        "lot": "4대",
+        "areaM2": 176007.143,
+        "centroidInside": true,
+        "footprintOverlapPct": 100.0
+      },
+      "counts": {
+        "roadTitles": 54,
+        "parcelTitles": 58,
+        "roadAndUnitTitles": 1,
+        "roadShapes": 45,
+        "parcelShapes": 49
+      },
+      "register": {
+        "id": "11081100173224",
+        "heightM": 66.73,
+        "floors": 23,
+        "undergroundFloors": 0,
+        "lotAddress": "경기도 과천시 원문동 4번지",
+        "roadAddress": "경기도 과천시 별양로 12 (원문동)",
+        "title": "래미안 슈르",
+        "unit": "310동",
+        "mainOrAnnex": "주건축물",
+        "lotAreaM2": null,
+        "buildingAreaM2": 528.95,
+        "usageDetail": "아파트",
+        "structure": "철근콘크리트구조",
+        "use": "공동주택",
+        "roof": "(철근)콘크리트",
+        "roofDetail": "(철근)콘크리트"
+      },
+      "evidence": [
+        "과천시 원문동 코드 10800은 기존 갈현·문원동 발췌에 포함되지 않았다. 원문동 4번지와 별양로 12가 같으며 주소지의 54건 중 310동은 1건뿐이다. 지상 23층과 지하 0층, 단지명도 모두 일치한다.",
+        "주소와 지번을 함께 만족하는 310동 도형과 대장은 각각 하나다. 기존 발췌 대상인 문원동과 원문동은 서로 다른 법정동이다.",
+        "표제부 대지면적 원문 0은 미확인 값이다."
+      ]
+    },
+    "B_494": {
+      "gis": {
+        "address": "가일로 7",
+        "name": "갈현2통마을회관",
+        "unit": "",
+        "roadCode": "412903195002",
+        "main": 7,
+        "sub": 0,
+        "sourcePnu": "4129010300200220009",
+        "aboveGroundRaw": 0,
+        "undergroundRaw": 0,
+        "centroid": [
+          198551.054,
+          535177.419
+        ],
+        "footprintAreaM2": 435.33
+      },
+      "parcel": {
+        "pnu": "4129010300200220009",
+        "lot": "산22-9임",
+        "areaM2": 672.312,
+        "centroidInside": true,
+        "footprintOverlapPct": 99.998
+      },
+      "counts": {
+        "roadTitles": 1,
+        "parcelTitles": 1,
+        "roadAndUnitTitles": null,
+        "roadShapes": 1,
+        "parcelShapes": 1
+      },
+      "register": {
+        "id": "110811189",
+        "heightM": 13.9,
+        "floors": 2,
+        "undergroundFloors": 1,
+        "lotAddress": "경기도 과천시 갈현동 산22-9번지",
+        "roadAddress": "경기도 과천시 가일로 7 (갈현동)",
+        "title": "가일마을회관",
+        "unit": "",
+        "mainOrAnnex": "주건축물",
+        "lotAreaM2": 662.0,
+        "buildingAreaM2": 353.4,
+        "usageDetail": "마을공동회관",
+        "structure": "철근콘크리트구조",
+        "use": "제1종근린생활시설",
+        "roof": "기와",
+        "roofDetail": "한식기와잇기"
+      },
+      "evidence": [
+        "갈현동 산22-9와 가일로 7에 건물 도형과 대장 각 1건. 산번지까지 일치한다. 새주소의 갈현2통마을회관과 대장의 가일마을회관은 이름 표기가 다르며 대장의 기타용도는 마을공동회관이다. 새주소 지상·지하 0·0은 층수 미상이라 대장의 지상 2층·지하 1층을 구분하여 사용한다.",
+        "새주소 지번 필드의 산 구분과 번·지는 산22-9다. 건물관리번호 앞자리는 산22-1로 보이나 해당 필지와 표제부가 없으므로 식별자에서 지번을 추출하지 않았다.",
+        "마을회관의 대장상 용도와 기와 표기는 외관 실측이나 현재 사용 현황을 입증하지 않는다."
+      ]
+    },
+    "B_13831": {
+      "gis": {
+        "address": "과천대로7마길 25",
+        "name": "",
+        "unit": "",
+        "roadCode": "412904860656",
+        "main": 25,
+        "sub": 0,
+        "sourcePnu": "4129010300108090005",
+        "aboveGroundRaw": 4,
+        "undergroundRaw": 0,
+        "centroid": [
+          198348.673,
+          535180.529
+        ],
+        "footprintAreaM2": 159.622
+      },
+      "parcel": {
+        "pnu": "4129010300108090005",
+        "lot": "809-5 대",
+        "areaM2": 263.766,
+        "centroidInside": true,
+        "footprintOverlapPct": 100.0
+      },
+      "counts": {
+        "roadTitles": 0,
+        "parcelTitles": 1,
+        "roadAndUnitTitles": null,
+        "roadShapes": 1,
+        "parcelShapes": 1
+      },
+      "register": {
+        "id": "1000000000000007350388",
+        "heightM": 16.029,
+        "floors": 4,
+        "undergroundFloors": 0,
+        "lotAddress": "경기도 과천시 갈현동 809-5번지",
+        "roadAddress": "",
+        "title": "",
+        "unit": "주건축물제1동",
+        "mainOrAnnex": "주건축물",
+        "lotAreaM2": 263.8,
+        "buildingAreaM2": 148.41,
+        "usageDetail": "다가구주택,제1종근린생활시설(소매점)",
+        "structure": "철근콘크리트구조",
+        "use": "단독주택",
+        "roof": "(철근)콘크리트",
+        "roofDetail": "(철근)콘크리트"
+      },
+      "evidence": [
+        "대장 도로명 주소가 비어 있어 도로코드로는 연결되지 않는다. 과천시 갈현동 809-5 일반번지의 유일한 주건축물이고 필지 안의 유일한 GIS 도형이다. 지상 4층·지하 0층이 일치한다. 도형 전체가 같은 지적 필지에 들어가며 지적도 면적 263.766㎡와 대지면적 263.8㎡도 부합한다.",
+        "대장의 동명은 주건축물제1동이다. 새주소의 상세 동명은 공란이며 필지 안에 다른 도형이나 대장 후보가 없다."
+      ]
+    }
+  }
+}

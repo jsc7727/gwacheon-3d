@@ -1,0 +1,1470 @@
+{
+  "asOf": "2026-12-21",
+  "scope": "갈현고가교 양쪽 기존 접속부 각 25m 바깥의 관찰 선형과 구조 비교. 공개 지도용 웹 연장 검토 참고 자료이며 원본 도시·교대·사면·차로·보행망을 변경하지 않는다.",
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "verifiedElevation": false,
+  "verifiedRoadEdges": false,
+  "notNavigable": true,
+  "inputSHA256": {
+    "packages/gis/galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+    "packages/gis/galhyeon-field-review.json": "b9617b8bb490cea4478116dc061e9cf8bfb3909082c95127d42115384a3473d6",
+    "packages/gis/galhyeon-approach-review.json": "dbba94b26aa46cf8b4a9bc290c334c9b9479d9861cdcca281b25d6960e414e77",
+    "packages/gis/galhyeon-grade-review.json": "ef23f27f79b5e9768b637d65116e03aea94e4f5661ed6e5caafb2cbd670457d9",
+    "packages/gis/galhyeon-viewpoints.json": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "packages/gis/source/15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+    "packages/gis/source/galhyeon-grade/public.zip": "7d7b1b39f36d4d6e979e5a5a9267d0643c5314a15cf8344fa601be42e87f75dd",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/metadata.json": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/geometry.json": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/city/context.json": "63479ca320e150993e0b59bd9cbbc01722bcda60ae175dac19a9467492a96c1b"
+  },
+  "planReference": {
+    "file": "packages/gis/galhyeon-extensions.json",
+    "snapshotSHA256": "8bed598f8052c379b24488a5043af00c11c4f0b71ea4da6d1760bae3d6c8e323",
+    "purpose": "거리와 표고 비교 당시 수치 사본이다. 도로명 노선상의 투영 거리와 도시 모형의 중심 곡선 길이는 다르다."
+  },
+  "publicEvidence": [
+    {
+      "title": "갈현고가교 방음터널 설치공사 통신분야 설계도면",
+      "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=13&fileType=&prcmBsneSeCd=07",
+      "sha256": "ea79779c985bb3af02da61f7d29d96e02700ff9b6b118a6a56397d6cfe0a9f8d",
+      "date": "2024-04",
+      "bytes": 5705940,
+      "inspectedPages": [
+        5,
+        32,
+        33
+      ],
+      "scope": "SYS-001과 EC-001·002 평면에서 안양 쪽 영업소, 성남 쪽 분리·연결로와 터널 측점 6+940~7+785를 재확인했다. 도면의 측점 차이는 845m다. 도면에는 현행 방향별 입구 좌표, 각 교대의 정확한 측점과 도로 종단고가 없다."
+    },
+    {
+      "title": "갈현고가교 복구공사 입찰공고문",
+      "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240441453&bidPbancOrd=000&fileSeq=11&fileType=&prcmBsneSeCd=07",
+      "sha256": "1159899a04f10628bf4fa7724ec52a70703dbaa03c1105f16ade16108130b68a",
+      "scope": "기존 대조의 교량부 복구 531m, 토공부 소재 교체 314m는 공사 범위다. 두 방향의 구조물 총 길이나 한쪽 입구를 산출하는 용도가 아니다."
+    },
+    {
+      "date": "2025-05-30",
+      "title": "과천시 갈현고가교 방음터널 복구 현장 방문",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1179&mId=0301140000",
+      "pageSnapshotSha256": "302bf8390eca30e4efeb56d152c3fd403706a4c828078ca1ef0542833250ac0b",
+      "scope": "과천시가 2025년 5월 29일 현장 방문과 방음터널 재시공 완료를 보도했다. 준공도·변경설계 물량표가 없어 설계의 각 치수가 그대로 시공됐는지는 확인할 수 없다. 복구 후 기준인 2025년 말 조서에서도 교량의 주요 제원은 이전 세 판과 일치한다."
+    },
+    {
+      "title": "다스코 자동배연창의 갈현고가교 소개 사진",
+      "url": "https://dasco.kr/AutomaticSmokeVentWindow",
+      "sha256": "18bb1d0df10c6ec1cd8ba25740d763cf2e51488c1a78d75877b6bb4ded5574b5",
+      "photoURL": "https://dasco.kr/main/images/contents/AutomaticSmokeVentWindow_1.png",
+      "photoSha256": "fa49cd9aab4f869e18dc5582e67cf3848da578e00fae2c4485b5d73b315e80a0",
+      "scope": "제조사 설명과 지붕의 밝은 격자 및 상부의 횡방향 돌출 구조를 대조했다. 촬영시점·교대별 위치와 주변 도로 일치는 확인되지 않아 형상 위치나 높이 근거에서 제외했다."
+    },
+    {
+      "title": "다스코, 화재때 연기배출 … 터널상부 개폐형방음판",
+      "date": "2026-12-09",
+      "url": "https://www.mk.co.kr/news/special-edition/12230003",
+      "scope": "보도상 길이 845m와 상하행 각각 3차로를 확인했다. 분기·합류·요금소까지 3차로 고정 폭을 적용하지 않는다."
+    }
+  ],
+  "method": [
+    "좌우는 성남 쪽을 보는 기준이다. A1 북서 측은 왼쪽 안양행, 오른쪽 성남행이 분리되어 있다. A2 남동 측은 좌측 안양행과 우측 성남행이다. 화면 방향과 진행 방향은 다를 수 있다.",
+    "원점은 동쪽 198450m, 북쪽 534750m다. 카카오 공식 링크의 반환 urlX, urlY를 2.5로 나눈 EPSG:5181 좌표에서 EPSG:5186으로 환산하고 보관 촬영점과 0.01mm 이내로 일치하는지 확인했다. 이는 산술 대조이며 촬영 위치의 실측 정확도가 아니다.",
+    "2026년 8월 6일 과천시 새주소도로구간 TL_SPRD_MANAGE의 1591번 선형에 각 촬영점을 투영한다. roadStationM은 북서쪽 시점부터의 누계 평면거리다. outwardRoadOffsetM은 같은 노선에서 교대 중심의 투영 위치와의 거리 차이이며 기존 25m를 포함한다. 노선 끝을 벗어난 투영점은 끝점에서 멈춘다. RW_SN 581은 포함 여부만 대조하고 실제 차선 또는 노면 경계로 쓰지 않았다.",
+    "촬영월과 방향은 카카오 로드뷰 화면에서 확인했다. 화면 해시를 남기고 사진과 지도는 배포하지 않는다. 2024년 3월은 복구 완료 전이다. 2026년 6월의 2개 하부 터널 화면은 고속도로와 다른 높이·방향의 도로이므로 제외했다.",
+    "마지막 지붕 안쪽과 첫 열린 하늘 사이에 입구가 있을 수 있다. 지붕이 확인된 구간까지만 비교한다. modelSectionM은 지도용 수치 사본의 별도 중심선 거리다. 절단면은 실제 터널 입구로 인증하지 않는다."
+  ],
+  "limits": [
+    {
+      "end": "A1",
+      "side": "left",
+      "direction": "안양",
+      "previousLastInsideId": "1180281167",
+      "previousLastInsideRoadOffsetM": 139.088117556,
+      "lastInsideId": "1180281167",
+      "lastInsideRoadOffsetM": 139.088117556,
+      "firstOpenId": "1180281181",
+      "firstOpenRoadOffsetM": 159.378831525,
+      "modelSectionM": 139.072083146,
+      "modelRoadOffsetM": 139.088117556,
+      "lastInsideURL": "https://map.kakao.com/?panoid=1180281167&pan=312&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "firstOpenURL": "https://map.kakao.com/?panoid=1180281181&pan=315&tilt=5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "actualPortalConfirmed": false
+    },
+    {
+      "end": "A1",
+      "side": "right",
+      "direction": "성남",
+      "previousLastInsideId": "1178003341",
+      "previousLastInsideRoadOffsetM": 332.047943105,
+      "lastInsideId": "1178003335",
+      "lastInsideRoadOffsetM": 451.644389093,
+      "firstOpenId": null,
+      "firstOpenRoadOffsetM": null,
+      "modelSectionM": 451.810763991,
+      "modelRoadOffsetM": 451.64439,
+      "lastInsideURL": "https://map.kakao.com/?panoid=1178003335&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "firstOpenURL": null,
+      "actualPortalConfirmed": false
+    },
+    {
+      "end": "A2",
+      "side": "left",
+      "direction": "안양",
+      "previousLastInsideId": "1180280623",
+      "previousLastInsideRoadOffsetM": 121.201068722,
+      "lastInsideId": "1180280623",
+      "lastInsideRoadOffsetM": 121.201068722,
+      "firstOpenId": "1180280610",
+      "firstOpenRoadOffsetM": 141.173036346,
+      "modelSectionM": 121.206102733,
+      "modelRoadOffsetM": 121.201068722,
+      "lastInsideURL": "https://map.kakao.com/?panoid=1180280623&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "firstOpenURL": "https://map.kakao.com/?panoid=1180280610&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "actualPortalConfirmed": false
+    },
+    {
+      "end": "A2",
+      "side": "right",
+      "direction": "성남",
+      "previousLastInsideId": "1180282306",
+      "previousLastInsideRoadOffsetM": 128.578723803,
+      "lastInsideId": "1180282306",
+      "lastInsideRoadOffsetM": 128.578723803,
+      "firstOpenId": "1180282321",
+      "firstOpenRoadOffsetM": 148.213975859,
+      "modelSectionM": 128.583832122,
+      "modelRoadOffsetM": 128.578723803,
+      "lastInsideURL": "https://map.kakao.com/?panoid=1180282306&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "firstOpenURL": "https://map.kakao.com/?panoid=1180282321&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "actualPortalConfirmed": false
+    }
+  ],
+  "structuralObservations": {
+    "A1Left": "안양 방향 지붕 밖에는 넓어진 밝은 포장, 오른쪽 가드레일·수림과 별도 낮은 도로가 보인다. 340~400m 구간 차단재는 당시 상태다. 약 440~457m에서 요금소 차로로 구분된다. 영업소 차로 수와 현행 운영은 보류한다.",
+    "A1Right": "성남 방향 아치는 교대에서 332.047943105m 이후에도 계속된다. 451.644389094m까지 외측 분절 투광판과 중앙 방호벽 위 트인 기둥이 확인된다. 화면 너머로 지붕이 더 이어진다. 반대편 요금소 덮개와 구별한다.",
+    "A2Left": "열린 구간의 외측은 연청색 투광부와 청백색 하부판이다. 301.296m에서 321.482m 부근까지 벽 끝과 램프가 드러난다. 361m 이후 풀 사면·가드레일과 나무가 보인다.",
+    "A2Right": "분홍 유도선과 분기부의 흰 사선·유도봉은 차선이 아니다. 외측 투광판은 램프 바깥에 있다. 268.994m와 288.414m 사이에 본선의 굽은 상부와 청백색 흡음판이 시작된다. 중앙 측은 수직에 가깝고 373.411m에 의왕시 표지가 보인다.",
+    "held": "A2 우측 사면, 실제 교대별 옹벽과 개방부의 접지, 요금소 세부 형상, 방음판 높이 및 외곽의 실제 지반, 하부 통과 높이는 확인되지 않았다. 기존 J100 사면과 J105 아치 도로의 연결 여부는 평면 교차만으로 결정하지 않는다."
+  },
+  "count": {
+    "screenChecks": 40,
+    "roadObservations": 38,
+    "underpassRejected": 2
+  },
+  "views": [
+    {
+      "id": "1180281195",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197908.8,
+        534802.0
+      ],
+      "roadStationM": 278.102298847,
+      "outwardRoadOffsetM": 178.727453038,
+      "inside581": true,
+      "cityGridM": 53.598,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41258027,126.97637821",
+      "redirect": "https://map.kakao.com/?panoid=1180281195&pan=317.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494772.0&urlY=1087005.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281195&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "1428d8ff1c57a8b25d2d90e81fa3ce49beb0f7751f74d86eb7cda4a9c3ba818d",
+      "use": "openCarriageway",
+      "note": "요금소 쪽으로 넓어진 안양행 차도와 열린 하늘. 왼쪽으로 성남행 단독 터널 측면이 보인다."
+    },
+    {
+      "id": "1180281246",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197857.2,
+        534863.2
+      ],
+      "roadStationM": 196.824832644,
+      "outwardRoadOffsetM": 260.004919241,
+      "inside581": false,
+      "cityGridM": 61.144,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41313157,126.97579517",
+      "redirect": "https://map.kakao.com/?panoid=1180281246&pan=321.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494643.0&urlY=1087158.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281246&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "8df071fdbb780fe601ab802db68cf11f5fc3fdc20fc67422a9d5c5c6dae2de29",
+      "use": "openCarriageway",
+      "note": "열린 안양행. 반대쪽 단독 아치, 우측 가드레일·가로수·높은 폴과 붉은 유도선."
+    },
+    {
+      "id": "1180281260",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197844.4,
+        534878.8
+      ],
+      "roadStationM": 176.805759948,
+      "outwardRoadOffsetM": 280.023991937,
+      "inside581": false,
+      "cityGridM": 63.614,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41327210,126.97565054",
+      "redirect": "https://map.kakao.com/?panoid=1180281260&pan=321.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494611.0&urlY=1087197.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281260&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "cf770d90d3b480babd6c6ac01180140ea75d9fabb29c18d49be89e9675baaed9",
+      "use": "openCarriageway",
+      "note": "안양행 개방 구간. 바깥쪽 가드레일과 수목, 반대쪽 성남행 단독 아치."
+    },
+    {
+      "id": "1180281274",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197831.6,
+        534894.4
+      ],
+      "roadStationM": 156.786687253,
+      "outwardRoadOffsetM": 300.043064632,
+      "inside581": false,
+      "cityGridM": 66.111,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41341263,126.97550590",
+      "redirect": "https://map.kakao.com/?panoid=1180281274&pan=320.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494579.0&urlY=1087236.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281274&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "bf065dd355be1581a1c418822dbba66467248113d8123b7f4b7bd45c292d46f4",
+      "use": "openCarriageway",
+      "note": "개방 확폭부와 붉은 유도선, 우측 울타리와 낙엽수. 왼쪽으로 성남행 방음터널이 이어진다."
+    },
+    {
+      "id": "1180281288",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197818.8,
+        534909.6
+      ],
+      "roadStationM": 137.042489832,
+      "outwardRoadOffsetM": 319.787262053,
+      "inside581": false,
+      "cityGridM": 68.198,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41354955,126.97536127",
+      "redirect": "https://map.kakao.com/?panoid=1180281288&pan=320.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494547.0&urlY=1087274.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281288&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "b7e4f3fc47514c576414f9b3e0f5e65adeae6bbb72d56f5dce89da50bfcaa09c",
+      "use": "openCarriageway",
+      "note": "요금소 앞 확폭부. 우측 가드레일, 가로수와 붉은 유도선, 반대편 아치."
+    },
+    {
+      "id": "1180281301",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197805.6,
+        534925.2
+      ],
+      "roadStationM": 116.732825353,
+      "outwardRoadOffsetM": 340.096926532,
+      "inside581": false,
+      "cityGridM": 69.786,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41369008,126.97521212",
+      "redirect": "https://map.kakao.com/?panoid=1180281301&pan=320.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494514.0&urlY=1087313.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281301&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "8aec3a865ef8395c27172498ab706bd1657d3935bcea97c69ce6a1b7c4fc4cdd",
+      "use": "openCarriageway",
+      "note": "가드레일·나무·가로등과 우측 붉은 유도선. 전방 차로를 가로막은 임시 시설이 보인다."
+    },
+    {
+      "id": "1180281313",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197792.8,
+        534940.0
+      ],
+      "roadStationM": 97.263503203,
+      "outwardRoadOffsetM": 359.566248682,
+      "inside581": false,
+      "cityGridM": 71.189,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41382340,126.97506748",
+      "redirect": "https://map.kakao.com/?panoid=1180281313&pan=317.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494482.0&urlY=1087350.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281313&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "2929e71af90310bd9b76169499b3461968f5ddab8a1bed8e12d828e058fda786",
+      "use": "openCarriageway",
+      "note": "요금소 전방에 콘과 임시 차단재. 바깥쪽은 나무와 나란한 낮은 도로. 현재 차단 여부는 모른다."
+    },
+    {
+      "id": "1180281327",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197778.8,
+        534954.4
+      ],
+      "roadStationM": 77.197280975,
+      "outwardRoadOffsetM": 379.63247091,
+      "inside581": false,
+      "cityGridM": 73.726,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41395312,126.97490930",
+      "redirect": "https://map.kakao.com/?panoid=1180281327&pan=315.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494447.0&urlY=1087386.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281327&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "3cb43afdbc992e9cd12334be8a8e5f0679de2c1a04888417bdebc074602c0dc9",
+      "use": "openCarriageway",
+      "note": "점점 좁아지는 별도 통행로와 차단재, 주황색 유도봉. 당시 속도 노면 표기는 현재 제한값이 아니다."
+    },
+    {
+      "id": "1180281341",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197764.4,
+        534968.0
+      ],
+      "roadStationM": 57.390217508,
+      "outwardRoadOffsetM": 399.439534377,
+      "inside581": false,
+      "cityGridM": 77.115,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41407562,126.97474659",
+      "redirect": "https://map.kakao.com/?panoid=1180281341&pan=312.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494411.0&urlY=1087420.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281341&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "8bb2623d3ff05e2ea17fb91278b27bf8b462f18dda30060b166f3109b7782c0b",
+      "use": "openCarriageway",
+      "note": "진입 차로 양옆에 가드레일. 우측 마른 풀 사면과 별도 좁은 길, 반대편 단독 지붕."
+    },
+    {
+      "id": "1180281353",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197749.2,
+        534981.6
+      ],
+      "roadStationM": 37.001970474,
+      "outwardRoadOffsetM": 419.827781411,
+      "inside581": false,
+      "cityGridM": 80.606,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41419812,126.97457485",
+      "redirect": "https://map.kakao.com/?panoid=1180281353&pan=311.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494373.0&urlY=1087454.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281353&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "48ea197f53ae5239d55ab6b95a481417d040435be4b1decbc8d618fdb04cada1",
+      "use": "openCarriageway",
+      "note": "분리된 차로, 좌측 다수 요금소 입구, 우측 마른 풀과 수목. 열린 하늘."
+    },
+    {
+      "id": "1180281366",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197734.0,
+        534994.4
+      ],
+      "roadStationM": 17.163473985,
+      "outwardRoadOffsetM": 439.6662779,
+      "inside581": false,
+      "cityGridM": 82.918,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41431342,126.97440311",
+      "redirect": "https://map.kakao.com/?panoid=1180281366&pan=311.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494335.0&urlY=1087486.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281366&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "d44d0205332c60b4daa2b4c66e8e8dbf703a9a641d276b71edc851dc19afd094",
+      "use": "openCarriageway",
+      "note": "요금소 차로 유도시설, 우측 낮은 비탈 위 수목과 전주. 차로별 운용은 판단 보류."
+    },
+    {
+      "id": "1180281380",
+      "end": "A1",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197718.8,
+        535007.6
+      ],
+      "roadStationM": 0.0,
+      "outwardRoadOffsetM": 456.829751885,
+      "inside581": false,
+      "cityGridM": 83.812,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41443231,126.97423137",
+      "redirect": "https://map.kakao.com/?panoid=1180281380&pan=310.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494297.0&urlY=1087519.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281380&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "28f6bbfb1c6f7bf50ea82f3c539076984fb7e7a75a44f2265d436681cf8f2af3",
+      "use": "openCarriageway",
+      "note": "요금소 옆 주행 중. 우측 상록수, 왼쪽 요금소의 흰 덮개와 반대편 터널을 구분했다."
+    },
+    {
+      "id": "1180281756",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197886.0,
+        534771.6
+      ],
+      "roadStationM": 279.032245045,
+      "outwardRoadOffsetM": 177.79750684,
+      "inside581": true,
+      "cityGridM": 56.3,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41230630,126.97612075",
+      "redirect": "https://map.kakao.com/?panoid=1180281756&pan=127.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494715.0&urlY=1086929.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180281756&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "b10120c4c42843494baa5bad05cee5391dea9690dd52980ff4da06ff7530e8ae",
+      "use": "insideSingleArch",
+      "note": "세 차로 단독 아치 아래. 외측 투명판과 중앙 개방 기둥."
+    },
+    {
+      "id": "1178003345",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197824.4,
+        534821.2
+      ],
+      "roadStationM": 201.858210001,
+      "outwardRoadOffsetM": 254.971541884,
+      "inside581": true,
+      "cityGridM": 67.752,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41275307,126.97542479",
+      "redirect": "https://map.kakao.com/?panoid=1178003345&pan=130.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494561.0&urlY=1087053.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003345&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "81a6b4eed5d9df51bdc39e905ed2954ec3c49894cd48bbe2ffb8055e77e3a2cb",
+      "use": "insideSingleArch",
+      "note": "단독 아치 내부. 외측 투광판과 중앙 쪽 콘크리트 방호벽 위 개방 기둥."
+    },
+    {
+      "id": "1178003342",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197780.8,
+        534858.0
+      ],
+      "roadStationM": 144.895180542,
+      "outwardRoadOffsetM": 311.934571343,
+      "inside581": false,
+      "cityGridM": 79.611,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41308454,126.97493218",
+      "redirect": "https://map.kakao.com/?panoid=1178003342&pan=131.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494452.0&urlY=1087145.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003342&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "95d6d22bffa4515b47891c075e2d62e7a6fd18212377fd15266b4334936ed59e",
+      "use": "insideSingleArch",
+      "note": "단독 아치 내부, 외측 반투명 방음판과 중앙 쪽 개방 기둥."
+    },
+    {
+      "id": "1178003341",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197765.6,
+        534871.2
+      ],
+      "roadStationM": 124.78180878,
+      "outwardRoadOffsetM": 332.047943105,
+      "inside581": false,
+      "cityGridM": 81.809,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41320344,126.97476044",
+      "redirect": "https://map.kakao.com/?panoid=1178003341&pan=131.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494414.0&urlY=1087178.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003341&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "798b4058949cf787357fa726700d2b82c88a544ea22c8766621277cbf7d9ed07",
+      "use": "insideSingleArch",
+      "note": "당초 마지막 판독점. 세 차로 단독 아치가 요금소 쪽으로 더 이어진다."
+    },
+    {
+      "id": "1178003340",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197750.8,
+        534884.4
+      ],
+      "roadStationM": 104.959028803,
+      "outwardRoadOffsetM": 351.870723082,
+      "inside581": false,
+      "cityGridM": 82.063,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41332233,126.97459322",
+      "redirect": "https://map.kakao.com/?panoid=1178003340&pan=131.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494377.0&urlY=1087211.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003340&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "3aec6d38b8398425312b5643568d195a5032d979bb99b2ad8fb5fce17544b17b",
+      "use": "insideSingleArch",
+      "note": "도로 상부 표지 뒷면과 조명, 바깥쪽 투광판과 아치. 반대편은 요금소로 넓어진다."
+    },
+    {
+      "id": "1178003339",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197735.6,
+        534897.2
+      ],
+      "roadStationM": 85.120532315,
+      "outwardRoadOffsetM": 371.70921957,
+      "inside581": false,
+      "cityGridM": 80.801,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41343763,126.97442148",
+      "redirect": "https://map.kakao.com/?panoid=1178003339&pan=130.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494339.0&urlY=1087243.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003339&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "a72124cbe98200c31102105a10fc5a054f315ee5149905f2ae6ea91bc1fbe85b",
+      "use": "insideSingleArch",
+      "note": "아치형 지붕과 바깥쪽 회청색 투광판이 계속된다. 중앙에 개방 기둥이 보인다."
+    },
+    {
+      "id": "1178003338",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197720.0,
+        534910.4
+      ],
+      "roadStationM": 64.71656877,
+      "outwardRoadOffsetM": 392.113183115,
+      "inside581": false,
+      "cityGridM": 79.625,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41355652,126.97424523",
+      "redirect": "https://map.kakao.com/?panoid=1178003338&pan=130.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494300.0&urlY=1087276.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003338&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "f1cedc326de20e0134ef184f0bca5c7763c4101b536dc0cbcf790e559cf5b1d9",
+      "use": "insideSingleArch",
+      "note": "중앙 쪽 콘크리트 방호벽 위가 개방돼 반대편 요금소가 보인다. 아치에는 삼각 보강과 종방향 띠가 있다."
+    },
+    {
+      "id": "1178003337",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197704.8,
+        534923.2
+      ],
+      "roadStationM": 44.87807228,
+      "outwardRoadOffsetM": 411.951679605,
+      "inside581": false,
+      "cityGridM": 79.203,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41367182,126.97407349",
+      "redirect": "https://map.kakao.com/?panoid=1178003337&pan=130.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494262.0&urlY=1087308.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003337&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "74e5b1c2317c29922a47d588ce7435883d25da80199d78292a42c9fc6c77eedc",
+      "use": "insideSingleArch",
+      "note": "지붕 아래 세 차로와 상부 조명선. 바깥쪽 분절판 아래 소화기 표지가 보인다."
+    },
+    {
+      "id": "1178003336",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197689.2,
+        534936.0
+      ],
+      "roadStationM": 24.748984007,
+      "outwardRoadOffsetM": 432.080767878,
+      "inside581": false,
+      "cityGridM": 79.548,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41378711,126.97389723",
+      "redirect": "https://map.kakao.com/?panoid=1178003336&pan=129.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494223.0&urlY=1087340.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003336&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "d475392ac0c526242c06ad8d07c506a3eeecc0f7c8abbca202ba00a5014b9c01",
+      "use": "insideSingleArch",
+      "note": "도로 바깥쪽 분절 투광판, 중앙 쪽 트인 기둥. 반대편 요금소가 보인다."
+    },
+    {
+      "id": "1178003335",
+      "end": "A1",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 311,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        197674.0,
+        534948.4
+      ],
+      "roadStationM": 5.185362792,
+      "outwardRoadOffsetM": 451.644389093,
+      "inside581": false,
+      "cityGridM": 79.857,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.41389880,126.97372549",
+      "redirect": "https://map.kakao.com/?panoid=1178003335&pan=128.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494185.0&urlY=1087371.0",
+      "viewURL": "https://map.kakao.com/?panoid=1178003335&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "80ad5c2c65df92e78e9e8ff03977f1f5552016568add563670e167a05edd02c4",
+      "use": "insideSingleArch",
+      "note": "요금소 옆 단독 아치 지붕 안. 북서 방향으로 골조와 지붕이 계속되며 실제 입구는 화면 밖이다."
+    },
+    {
+      "id": "1180280583",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198643.2,
+        534298.0
+      ],
+      "roadStationM": 1170.936249516,
+      "outwardRoadOffsetM": 181.332894327,
+      "inside581": true,
+      "cityGridM": 63.792,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40804049,126.98467477",
+      "redirect": "https://map.kakao.com/?panoid=1180280583&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496608.0&urlY=1085745.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280583&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "1515a5466ef44ad9f2b8cf84ac3729eb0fe42bef7b8f7ef26bea591f244c2f86",
+      "use": "openCarriageway",
+      "note": "하부 흰색·청색 띠와 상부 연청색 투광부. 중앙 콘크리트 분리대 위가 열려 있다."
+    },
+    {
+      "id": "1180280556",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198676.8,
+        534276.0
+      ],
+      "roadStationM": 1211.13461869,
+      "outwardRoadOffsetM": 221.531263501,
+      "inside581": true,
+      "cityGridM": 71.636,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40784232,126.98505433",
+      "redirect": "https://map.kakao.com/?panoid=1180280556&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496692.0&urlY=1085690.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280556&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "c2a753babdff35f343b427ee1d8a0072068239032252115383d5c71d4efadecb",
+      "use": "openCarriageway",
+      "note": "좌측 상부 투광판, 청백색 하부 판과 흰 이중선. 중앙 분리대 위로 반대편이 보인다."
+    },
+    {
+      "id": "1180280527",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198710.0,
+        534254.4
+      ],
+      "roadStationM": 1250.74075036,
+      "outwardRoadOffsetM": 261.137395171,
+      "inside581": true,
+      "cityGridM": 73.161,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40764774,126.98542936",
+      "redirect": "https://map.kakao.com/?panoid=1180280527&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496775.0&urlY=1085636.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280527&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "f479822f297cb2f304f43d00ae150f9e8145a153726604ee2ae4bd8814e5e2e0",
+      "use": "openCarriageway",
+      "note": "외측 하부 청백색 판과 상부 투명판, 2중 흰선, 전방 중앙 쪽 흡음판 시작. 열린 하늘."
+    },
+    {
+      "id": "1180280500",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198743.6,
+        534232.4
+      ],
+      "roadStationM": 1290.899115304,
+      "outwardRoadOffsetM": 301.295760115,
+      "inside581": true,
+      "cityGridM": 69.913,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40744956,126.98580892",
+      "redirect": "https://map.kakao.com/?panoid=1180280500&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496859.0&urlY=1085581.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280500&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "4d88dfbff9c3b85006891e6a641b07fc21e0a0fdb114ff477db04ea5e898b005",
+      "use": "openCarriageway",
+      "note": "외측 투광판과 왼쪽 분리 램프·주황 유도봉. 중앙 쪽 수직 청백색 방음벽."
+    },
+    {
+      "id": "1180280485",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198760.4,
+        534221.2
+      ],
+      "roadStationM": 1311.085698299,
+      "outwardRoadOffsetM": 321.48234311,
+      "inside581": true,
+      "cityGridM": 69.049,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40734867,126.98599869",
+      "redirect": "https://map.kakao.com/?panoid=1180280485&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496901.0&urlY=1085553.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280485&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "77b630a8b0d8949627da05c855a43bf4109ce3b38bcea615022b67643def7fb2",
+      "use": "openCarriageway",
+      "note": "외측 투광판 끝에서 램프와 주황 유도봉, 전신주·초지가 보인다. 중앙 수직 방음벽은 계속된다."
+    },
+    {
+      "id": "1180280471",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198777.2,
+        534210.4
+      ],
+      "roadStationM": 1331.05748025,
+      "outwardRoadOffsetM": 341.454125061,
+      "inside581": true,
+      "cityGridM": 69.456,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40725138,126.98618847",
+      "redirect": "https://map.kakao.com/?panoid=1180280471&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496943.0&urlY=1085526.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280471&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "40e3a40844aa885c3e662626670bccb8cfd51a07983c5f058864f9dbc6675334",
+      "use": "openCarriageway",
+      "note": "본선과 램프 사이 흰 사선과 주황 유도봉이 끝나며 가드레일이 시작된다."
+    },
+    {
+      "id": "1180280458",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198794.0,
+        534199.6
+      ],
+      "roadStationM": 1351.014598824,
+      "outwardRoadOffsetM": 361.411243635,
+      "inside581": true,
+      "cityGridM": 70.443,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40715410,126.98637824",
+      "redirect": "https://map.kakao.com/?panoid=1180280458&pan=303.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496985.0&urlY=1085499.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180280458&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "c613d0800b213aadc2e14858315723df20bc7c224691595b4187526f5dcbc592",
+      "use": "openCarriageway",
+      "note": "좌측 가드레일 바깥 낮은 사면과 나무, 아래로 갈라지는 램프. 중앙 방음벽은 계속된다."
+    },
+    {
+      "id": "1180270111",
+      "end": "A2",
+      "sideCandidate": "left",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198812.4,
+        534187.6
+      ],
+      "roadStationM": 1367.90638977,
+      "outwardRoadOffsetM": 378.303034581,
+      "inside581": true,
+      "cityGridM": 71.544,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40704600,126.98658609",
+      "redirect": "https://map.kakao.com/?panoid=1180270111&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497031.0&urlY=1085469.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180270111&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "e624161c3cbbab574f1d4a43714808535eb00164117463c5ddedfd843efa27d7",
+      "use": "openCarriageway",
+      "note": "좌측 가드레일과 소나무 군락, 전주와 가로등. 중앙 수직 청백색 방음벽이 이어진다."
+    },
+    {
+      "id": "1180282332",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198620.8,
+        534286.8
+      ],
+      "roadStationM": 1158.126014241,
+      "outwardRoadOffsetM": 168.522659052,
+      "inside581": true,
+      "cityGridM": 61.061,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40793954,126.98442178",
+      "redirect": "https://map.kakao.com/?panoid=1180282332&pan=123.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496552.0&urlY=1085717.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282332&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "85c684bdbfe8655786353d683043a8638f7de90d10d0d1ce2ee00836d1f68357",
+      "use": "openCarriageway",
+      "note": "바깥쪽 하부 청백색 흡음판과 상부 투명판. 중앙 청색 띠와 분홍 유도선."
+    },
+    {
+      "id": "1180282344",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198637.2,
+        534275.6
+      ],
+      "roadStationM": 1177.977189031,
+      "outwardRoadOffsetM": 188.373833842,
+      "inside581": true,
+      "cityGridM": 64.14,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40783865,126.98460705",
+      "redirect": "https://map.kakao.com/?panoid=1180282344&pan=123.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496593.0&urlY=1085689.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282344&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "1e30f023ad0b1b475259ca6622b5e3aea3061e0373196987fa9aeb2ca6b4fc52",
+      "use": "openCarriageway",
+      "note": "외측 분절 투광판, 분홍색 유도선과 분기부 흰색 사선 시작."
+    },
+    {
+      "id": "1180282372",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198670.8,
+        534253.6
+      ],
+      "roadStationM": 1218.101993665,
+      "outwardRoadOffsetM": 228.498638476,
+      "inside581": true,
+      "cityGridM": 70.108,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40764048,126.98498660",
+      "redirect": "https://map.kakao.com/?panoid=1180282372&pan=123.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496677.0&urlY=1085634.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282372&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "e0cdc632805912b3decf79610fd17220dd3de8249d135d98dc87dfcb67ce624a",
+      "use": "openCarriageway",
+      "note": "본선과 램프 사이에 사선과 주황색 유도봉. 외측 투광벽은 램프 건너편이다."
+    },
+    {
+      "id": "1180282395",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198704.8,
+        534231.6
+      ],
+      "roadStationM": 1258.597790843,
+      "outwardRoadOffsetM": 268.994435654,
+      "inside581": true,
+      "cityGridM": 68.195,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40744230,126.98537067",
+      "redirect": "https://map.kakao.com/?panoid=1180282395&pan=123.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496762.0&urlY=1085579.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282395&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "5393e5e44924a0953beb3f41ee5aefe7efaed440140b950f2165d1efb1c6ee13",
+      "use": "openCarriageway",
+      "note": "흰색 사선과 주황색 분리 시설, 분기점 너머 좌우 방음벽이 시작된다. 바깥 램프는 별개다."
+    },
+    {
+      "id": "1180282407",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198721.2,
+        534221.2
+      ],
+      "roadStationM": 1278.017339519,
+      "outwardRoadOffsetM": 288.41398433,
+      "inside581": true,
+      "cityGridM": 66.875,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40734862,126.98555593",
+      "redirect": "https://map.kakao.com/?panoid=1180282407&pan=123.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496803.0&urlY=1085553.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282407&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "d699c3d602892c37b27de204076bdcfd3842284668f70c5b28e7c4846cfae9de",
+      "use": "openCarriageway",
+      "note": "성남행 세 차로 바깥쪽은 상부가 차도 쪽으로 굽은 회백색 흡음판과 파란 가로띠. 중앙 쪽은 수직판."
+    },
+    {
+      "id": "1180282420",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198738.0,
+        534210.0
+      ],
+      "roadStationM": 1298.203922512,
+      "outwardRoadOffsetM": 308.600567323,
+      "inside581": true,
+      "cityGridM": 66.434,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40724773,126.98574570",
+      "redirect": "https://map.kakao.com/?panoid=1180282420&pan=123.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496845.0&urlY=1085525.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282420&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "ffb3bdadde248c3ec77b1c40344055d86476387e96e3f0105c5e89dbe625e0b5",
+      "use": "openCarriageway",
+      "note": "굽은 흡음판과 중앙 청백색 수직 방음벽 사이에 세 차로와 좁은 갓길이 보인다."
+    },
+    {
+      "id": "1180282435",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198752.8,
+        534200.4
+      ],
+      "roadStationM": 1315.844140169,
+      "outwardRoadOffsetM": 326.24078498,
+      "inside581": true,
+      "cityGridM": 67.127,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40716125,126.98591288",
+      "redirect": "https://map.kakao.com/?panoid=1180282435&pan=123.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496882.0&urlY=1085501.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180282435&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "136f31c5419e2f43141d7cc2c22f0c355348f342b18f1990ce3650b3ee4f8e7c",
+      "use": "openCarriageway",
+      "note": "열린 하늘, 본선 오른쪽 내향 굽은 방음벽, 왼쪽 중앙 방음벽과 가로등."
+    },
+    {
+      "id": "1211732230",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2026-06",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198759.6,
+        534197.6
+      ],
+      "roadStationM": 1323.084095429,
+      "outwardRoadOffsetM": 333.48074024,
+      "inside581": true,
+      "cityGridM": 67.695,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40713603,126.98598970",
+      "redirect": "https://map.kakao.com/?panoid=1211732230&pan=233.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496899.0&urlY=1085494.0",
+      "viewURL": "https://map.kakao.com/?panoid=1211732230&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "e5b3e7de5d2f65dc0ef007e6ee2f9f6070457dc00596bbb7d961fec1eeac481e",
+      "use": "excludedUnderpass",
+      "note": "수평 청색 선과 적백 임시 격벽이 이어진 콘크리트 아치 내부. 직교 하부도로이므로 본선에서 배제."
+    },
+    {
+      "id": "1211732786",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2026-06",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198781.2,
+        534186.8
+      ],
+      "roadStationM": 1347.116254753,
+      "outwardRoadOffsetM": 357.512899564,
+      "inside581": true,
+      "cityGridM": 69.53,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40703875,126.98623369",
+      "redirect": "https://map.kakao.com/?panoid=1211732786&pan=53.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496953.0&urlY=1085467.0",
+      "viewURL": "https://map.kakao.com/?panoid=1211732786&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "b6ea349249d9df38415bae25b248c5711e4a8df4eec034abe37ddb1a89338840",
+      "use": "excludedUnderpass",
+      "note": "콘크리트 아치 아래의 벽과 배관. 직교 하부도로이므로 본선에서 배제."
+    },
+    {
+      "id": "1180270124",
+      "end": "A2",
+      "sideCandidate": "right",
+      "screenChecked": true,
+      "month": "2024-03",
+      "pan": 123,
+      "tilt": 6,
+      "zoom": 0,
+      "viewport": [
+        1280,
+        720
+      ],
+      "positionEN": [
+        198792.4,
+        534174.8
+      ],
+      "roadStationM": 1363.014381535,
+      "outwardRoadOffsetM": 373.411026346,
+      "inside581": true,
+      "cityGridM": 70.604,
+      "cameraURL": "https://map.kakao.com/link/roadview/37.40693064,126.98636021",
+      "redirect": "https://map.kakao.com/?panoid=1180270124&pan=123.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496981.0&urlY=1085437.0",
+      "viewURL": "https://map.kakao.com/?panoid=1180270124&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenshotSha256": "fbc979e8286e94b4a657181a6ad78aef4aa7c6080f78249b136d5fd96c37e33f",
+      "use": "openCarriageway",
+      "note": "우측 굽은 방음벽과 의왕시 표지. 방음터널 형태로 덮이지 않는다."
+    }
+  ],
+  "elevation": {
+    "status": "수치모형과 반사점의 비교용. 실측 또는 설계 높이, 주행 안전·통행 가능 판정에 사용하지 않는다.",
+    "originalGrade": {
+      "name": "crown_z(end, distance_m)",
+      "unit": "m relative to 55 m",
+      "validDistanceM": [
+        0,
+        200.0
+      ],
+      "outside": null,
+      "provisionalGrade": 0.009581187884875383,
+      "note": "A1은 바깥으로 갈수록 감소하고 A2는 증가한다. 5m 간격 선형 검토 자료의 길이가 200m여서 그 너머에는 값을 주지 않는다. 폭이 보류된 구간의 높이도 시나리오 비교에만 사용한다."
+    },
+    "anchors": {
+      "A1": {
+        "closestFittedMarkId": 20150102,
+        "distanceM": 228.11719,
+        "crownZ": 7.416242842,
+        "crownAbsM": 62.416242842,
+        "localZAt200M": 5.500005265024924,
+        "slopePct": -0.9581187884875383
+      },
+      "A2": {
+        "closestFittedMarkId": 20150102,
+        "distanceM": 386.56716,
+        "crownZ": 12.520783539,
+        "crownAbsM": 67.520783539,
+        "localZAt200M": 14.437021115975076,
+        "slopePct": 0.9581187884875383
+      }
+    },
+    "groundCrossings": [
+      {
+        "junction": "J100",
+        "end": "A1",
+        "xy5186": [
+          197941.257,
+          534751.978
+        ],
+        "otherRoad": "삼현로",
+        "outwardM": 122.234565872,
+        "toModelAxisM": 1.373397318,
+        "modelCrownM": 61.24509,
+        "gridM": 51.97857,
+        "underlyingLayersM": {
+          "Ground": 51.8286
+        },
+        "crownAboveGridM": 9.26652,
+        "crownAboveLayersM": 9.41649,
+        "limit": "평면 교차점에서의 하부 지형과 가장 가까운 상부 중심축의 고도 차이다. 노면과 구조 하단의 실측 여유가 아니다."
+      },
+      {
+        "junction": "J105",
+        "end": "A2",
+        "xy5186": [
+          198616.916,
+          534300.602
+        ],
+        "otherRoad": "과천대로2길",
+        "outwardM": 157.810988323,
+        "toModelAxisM": 1.26980955,
+        "modelCrownM": 69.0328,
+        "gridM": 60.37114,
+        "underlyingLayersM": {
+          "Ground": 60.2211,
+          "Roads": 60.3411
+        },
+        "crownAboveGridM": 8.66166,
+        "crownAboveLayersM": 8.6917,
+        "limit": "평면 교차점에서의 하부 지형과 가장 가까운 상부 중심축의 고도 차이다. 노면과 구조 하단의 실측 여유가 아니다."
+      }
+    ],
+    "scope": "기존 교대 접선 추정식의 적용 범위는 200m까지다. 25m 밖의 신규 지도 모형은 별도 추정 종단이며 기존 함수의 선형 외삽이 아니다. cityGridM은 공개 지형 10m 격자에서 원 삼각형을 따라 보간한 값이다. 수관·지붕이 포함될 수 있어 노면 높이와 구분한다.",
+    "photons": {
+      "doi": "https://doi.org/10.5067/ATLAS/ATL03.007",
+      "archive": "source/galhyeon-grade/manifest.json",
+      "queries": [
+        {
+          "date": "2020-09-17",
+          "source": "ATL03_20200917211918_12910802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-09-17&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4ce093477888412eef9f4c5b97e42b9bf390b105e0169e5d10a34e46d819936c",
+          "file": "L20200917-1291.json",
+          "beams": 2,
+          "size": 135616,
+          "granuleStartUtc": "2020-09-17T21:19:17.931",
+          "granuleEndUtc": "2020-09-17T21:27:48.517",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-09-17",
+          "source": "ATL03_20200917211918_12910802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-09-17&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "8811a5ad60737ac32f3f1efb6c0afe6146f77a355d79dcfe9917952e5626c816",
+          "file": "C20200917-1291.json",
+          "beams": 2,
+          "size": 88517,
+          "granuleStartUtc": "2020-09-17T21:19:17.931",
+          "granuleEndUtc": "2020-09-17T21:27:48.517",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        }
+      ],
+      "processing": [
+        "기존 ATL03 v007 공간 조회 53건의 SHA-256을 다시 확인하고 기존 결측 점검 대상 밖의 High 신호만 골랐다. 같은 일자·궤도·빔·좌표·높이의 중복은 제거했다.",
+        "각 교대 바깥 방향 165m 이후의 촬영점에서 하부 터널을 제외하고, 방향별로 순서대로 연결했다. 첫 촬영점부터 선상 거리 35m 초과이고 촬영점 궤적에서 6m 이내인 신호를 검토했다. 차로 폭과의 직접 일치 검사는 아니다.",
+        "PROJ EGM2008 격자로 WGS84 타원체고에서 지오이드고를 빼 근사했다. 높이와 측점 배열은 10·50·90백분위, xy는 EPSG:5186 평균 좌표이며 distanceM은 촬영점 궤적과의 거리 중앙값이다. modelCrownM은 대응 도로명 측점에서 별도 모형 중심 높이다.",
+        "A1 좌측의 개방 구역 근처 반사점과 우측의 두 높이 반사군을 기록했다. 2020년 9월 관측과 2024년 3월 촬영 사이의 변화, 실제 반사체와 국내 수직 기준 차이는 판별하지 못했다. 이 신호를 노면이나 지붕으로 분류하여 종단고를 설정하지 않는다. A2 추가 고신뢰 표본은 없었다."
+      ],
+      "comparison": [
+        {
+          "date": "2020-09-17",
+          "track": 1291,
+          "beam": "gt1l",
+          "end": "A1",
+          "side": "left",
+          "count": 43,
+          "xy": [
+            197842.32,
+            534881.21
+          ],
+          "ellipsoidM": [
+            89.51,
+            89.75,
+            90.12
+          ],
+          "distanceM": 2.28,
+          "outwardFromAbutmentM": [
+            277.3465,
+            283.1635,
+            288.8718
+          ],
+          "egm2008M": [
+            66.309,
+            66.5532,
+            66.9163
+          ],
+          "geoidM": [
+            23.199,
+            23.199,
+            23.1991
+          ],
+          "modelCrownM": 70.9696,
+          "differenceMedianMinusModelCrownM": -4.4164
+        },
+        {
+          "date": "2020-09-17",
+          "track": 1291,
+          "beam": "gt1l",
+          "end": "A1",
+          "side": "right",
+          "count": 25,
+          "xy": [
+            197850.56,
+            534797.95
+          ],
+          "ellipsoidM": [
+            88.8,
+            96.04,
+            96.75
+          ],
+          "distanceM": 3.22,
+          "outwardFromAbutmentM": [
+            214.8778,
+            219.1474,
+            226.9862
+          ],
+          "egm2008M": [
+            65.5991,
+            72.8439,
+            73.5547
+          ],
+          "geoidM": [
+            23.1998,
+            23.1999,
+            23.2
+          ],
+          "modelCrownM": 68.1169,
+          "differenceMedianMinusModelCrownM": 4.727
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3074 @@
+{
+  "reviewedOn": "2026-12-16",
+  "scope": "J104에서 갈현고가교 북서쪽 P1~P5 및 남동쪽 P8~P12 구간을 추가 대조하기 위한 카카오 지도 촬영 후보. 측량 좌표와 교각 위치를 제시하지 않는다.",
+  "applied": false,
+  "crs": "EPSG:5186",
+  "axis": [
+    "easting_m",
+    "northing_m"
+  ],
+  "origin": [
+    198450,
+    534750
+  ],
+  "geographicCRS": "EPSG:4326",
+  "geographicAxis": [
+    "longitude",
+    "latitude"
+  ],
+  "sources": {
+    "roadNames": {
+      "title": "경기도 과천시 새주소도로구간",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_MANAGE",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "zipSha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+    },
+    "roadAreas": {
+      "title": "경기도 과천시 새주소실폭도로",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_RW",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do",
+      "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+    },
+    "galhyeon-viewpoints.json": {
+      "sha256": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25"
+    },
+    "street-review.json": {
+      "sha256": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450"
+    },
+    "generated/meshes.json": {
+      "sha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+    },
+    "generated/street.json": {
+      "sha256": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0"
+    }
+  },
+  "reference": {
+    "roadId": 1591,
+    "roadName": "제2경인고속도로",
+    "junction": "J104",
+    "junctionXY": [
+      198238.727,
+      534546.68
+    ],
+    "fromNWm": 696.197,
+    "sides": {
+      "NW": "J104보다 북서쪽, P1~P5 조사 방향",
+      "SE": "J104보다 남동쪽, P8~P12 조사 방향"
+    }
+  },
+  "method": {
+    "query": "새주소 지상도로 선형과 해당 도로 안쪽의 좌우 촬영 후보를 고른 뒤 카카오 공식 /link/roadview 주소에 위도,경도 순으로 질의했다. galhyeon-viewpoints.json에 이미 있는 모든 panoId를 제외했다.",
+    "roundTrip": "Location의 urlX, urlY를 2.5로 나누고 EPSG:5181에서 5186으로 변환했다. 반환 좌표에서 4326으로 재투영한 뒤 공식 링크를 다시 질의해 두 응답의 panoid와 urlX/Y가 모두 같은 위치만 채택했다. 각 응답 링크 문자열의 SHA-256을 저장했다.",
+    "precision": "반환 좌표 간격은 축별 약 0.4m다. 왕복 일치는 동일 서비스의 재현성을 뜻하며 위치 정확도·촬영월·시설물의 높이 또는 상하부 도로 구별을 검증하지 않는다.",
+    "selection": "지도 도로명구간 1591과 반환점의 수직거리 30~60m 후보로 제한했다. 581 실폭도로 상부나 Highway_Cover 위에 있는 점, 좌표 재현 실패 및 기존 관측 목록은 제외한다. 근접 도로와 요청 도로가 다르면 도로명을 확정하지 않고 나란히 기록한다.",
+    "station": "fromNWm은 현재 추출된 도로선 북서단부터 수선의 발까지 잰 지도상 선 길이다. fromJ104M은 J104와의 선 길이 차이며 설계 측점이 아니다. signedLateralM은 성남 쪽을 향할 때 우측을 양으로 둔다.",
+    "directions": "normalTargetXY는 도로구간에 내린 수선의 발이다. 도북을 0°로 시계 방향 방위각을 구하고 앞뒤 35m 지점을 향한 구도도 추가했다. 틸트는 제안값이다. 건물과의 2차원 교차는 높이가 적용된 건물의 원도형만 사용했다. 수목·차량·방음벽·공사 가림은 별도 확인한다.",
+    "pair": "같은 쪽 두 촬영점의 수선 발 사이에 있는 도로구간 중간점을 두 방향에서 보도록 계산했다. 목표점은 교각이 아니다. 표찰·교각 머리 등 같은 부위를 실제로 식별한 후에만 두 시선을 비교할 수 있다.",
+    "date": "공식 링크의 리다이렉트에는 촬영월이 없다. 다른 화면에서 같은 panoId의 판독 이력이 있을 때만 촬영월을 기록하고 인접 ID에서 추정하지 않는다. 2026년 영상인지와 교각 가시성은 실화면에서 추가 확인한다.",
+    "coordinateReferences": [
+      "https://apis.map.kakao.com/web/guide/",
+      "https://devtalk.kakao.com/t/drawing-library/139708",
+      "https://epsg.io/5181",
+      "https://epsg.io/5186"
+    ]
+  },
+  "limits": [
+    "가장 북서쪽 삼현로 두 점은 새주소 실폭도로 안에 들지 않아 도로축 근접 후보로만 분류했다.",
+    "중앙부 갱신 영상과 교량 위 영상의 촬영 시점이 다를 수 있다. 다른 도로에서 반환된 상부 본선으로 보이는 위치는 배제했다.",
+    "중앙 교각을 제외한 교각 위치·경간 길이를 일정 간격으로 생성하지 않았다."
+  ],
+  "counts": {
+    "candidates": 26,
+    "panoAndXYRepeated": 26,
+    "side": {
+      "NW": 10,
+      "SE": 16
+    },
+    "onGroundRoadPolygon": 24,
+    "sameIdDateKnown": 1,
+    "directions": 78,
+    "pairedBaselines": 14
+  },
+  "priority": [
+    "1211803841",
+    "1208328184",
+    "1211803810",
+    "1211803982",
+    "1211803798",
+    "1211803785",
+    "1211808434",
+    "1211808427",
+    "1211808419",
+    "1211808188",
+    "1211808411",
+    "1211808407",
+    "1211808401"
+  ],
+  "baselines": [
+    {
+      "side": "NW",
+      "fromJ104M": -152.204,
+      "aimXY": [
+        198111.641,
+        534630.438
+      ],
+      "baselineM": 77.68,
+      "acuteAngleDeg": 81.36,
+      "views": [
+        {
+          "panoId": "1211803841",
+          "pan": 166.33,
+          "tilt": -5,
+          "distanceM": 52.65,
+          "url": "https://map.kakao.com/?panoid=1211803841&pan=166.33&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211803810",
+          "pan": 264.97,
+          "tilt": -5,
+          "distanceM": 49.75,
+          "url": "https://map.kakao.com/?panoid=1211803810&pan=264.97&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "NW",
+      "fromJ104M": -89.072,
+      "aimXY": [
+        198164.355,
+        534595.696
+      ],
+      "baselineM": 49.11,
+      "acuteAngleDeg": 69.28,
+      "views": [
+        {
+          "panoId": "1211803810",
+          "pan": 175.39,
+          "tilt": -5,
+          "distanceM": 39.23,
+          "url": "https://map.kakao.com/?panoid=1211803810&pan=175.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211803790",
+          "pan": 244.67,
+          "tilt": -5,
+          "distanceM": 46.52,
+          "url": "https://map.kakao.com/?panoid=1211803790&pan=244.67&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "NW",
+      "fromJ104M": -80.904,
+      "aimXY": [
+        198171.175,
+        534591.201
+      ],
+      "baselineM": 55.47,
+      "acuteAngleDeg": 58.42,
+      "views": [
+        {
+          "panoId": "1211803982",
+          "pan": 188.46,
+          "tilt": -5,
+          "distanceM": 62.68,
+          "url": "https://map.kakao.com/?panoid=1211803982&pan=188.46&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211803785",
+          "pan": 246.88,
+          "tilt": -5,
+          "distanceM": 47.87,
+          "url": "https://map.kakao.com/?panoid=1211803785&pan=246.88&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "NW",
+      "fromJ104M": -59.806,
+      "aimXY": [
+        198188.791,
+        534579.591
+      ],
+      "baselineM": 49.23,
+      "acuteAngleDeg": 61.33,
+      "views": [
+        {
+          "panoId": "1211803798",
+          "pan": 181.49,
+          "tilt": -5,
+          "distanceM": 46.42,
+          "url": "https://map.kakao.com/?panoid=1211803798&pan=181.49&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211803778",
+          "pan": 242.82,
+          "tilt": -5,
+          "distanceM": 49.92,
+          "url": "https://map.kakao.com/?panoid=1211803778&pan=242.82&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 46.525,
+      "aimXY": [
+        198277.574,
+        534521.077
+      ],
+      "baselineM": 39.61,
+      "acuteAngleDeg": 52.24,
+      "views": [
+        {
+          "panoId": "1211808442",
+          "pan": 187.2,
+          "tilt": -5,
+          "distanceM": 44.88,
+          "url": "https://map.kakao.com/?panoid=1211808442&pan=187.2&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808434",
+          "pan": 239.44,
+          "tilt": -5,
+          "distanceM": 45.09,
+          "url": "https://map.kakao.com/?panoid=1211808434&pan=239.44&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 66.329,
+      "aimXY": [
+        198294.11,
+        534510.179
+      ],
+      "baselineM": 40.38,
+      "acuteAngleDeg": 52.99,
+      "views": [
+        {
+          "panoId": "1211808438",
+          "pan": 186.95,
+          "tilt": -5,
+          "distanceM": 45.35,
+          "url": "https://map.kakao.com/?panoid=1211808438&pan=186.95&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808430",
+          "pan": 239.94,
+          "tilt": -5,
+          "distanceM": 45.16,
+          "url": "https://map.kakao.com/?panoid=1211808430&pan=239.94&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 86.349,
+      "aimXY": [
+        198310.826,
+        534499.162
+      ],
+      "baselineM": 40.08,
+      "acuteAngleDeg": 53.69,
+      "views": [
+        {
+          "panoId": "1211808434",
+          "pan": 187.09,
+          "tilt": -5,
+          "distanceM": 45.18,
+          "url": "https://map.kakao.com/?panoid=1211808434&pan=187.09&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808427",
+          "pan": 240.78,
+          "tilt": -5,
+          "distanceM": 43.51,
+          "url": "https://map.kakao.com/?panoid=1211808427&pan=240.78&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 106.426,
+      "aimXY": [
+        198327.589,
+        534488.114
+      ],
+      "baselineM": 39.92,
+      "acuteAngleDeg": 54.24,
+      "views": [
+        {
+          "panoId": "1211808430",
+          "pan": 187.16,
+          "tilt": -5,
+          "distanceM": 45.04,
+          "url": "https://map.kakao.com/?panoid=1211808430&pan=187.16&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808423",
+          "pan": 241.4,
+          "tilt": -5,
+          "distanceM": 42.38,
+          "url": "https://map.kakao.com/?panoid=1211808423&pan=241.4&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 126.279,
+      "aimXY": [
+        198344.166,
+        534477.189
+      ],
+      "baselineM": 39.85,
+      "acuteAngleDeg": 55.5,
+      "views": [
+        {
+          "panoId": "1211808427",
+          "pan": 186.12,
+          "tilt": -5,
+          "distanceM": 43.46,
+          "url": "https://map.kakao.com/?panoid=1211808427&pan=186.12&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808419",
+          "pan": 241.62,
+          "tilt": -5,
+          "distanceM": 42.09,
+          "url": "https://map.kakao.com/?panoid=1211808419&pan=241.62&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 134.572,
+      "aimXY": [
+        198351.09,
+        534472.625
+      ],
+      "baselineM": 38.72,
+      "acuteAngleDeg": 39.7,
+      "views": [
+        {
+          "panoId": "1211808194",
+          "pan": 193.52,
+          "tilt": -5,
+          "distanceM": 56.95,
+          "url": "https://map.kakao.com/?panoid=1211808194&pan=193.52&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808188",
+          "pan": 233.22,
+          "tilt": -5,
+          "distanceM": 57.07,
+          "url": "https://map.kakao.com/?panoid=1211808188&pan=233.22&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 146.356,
+      "aimXY": [
+        198360.929,
+        534466.14
+      ],
+      "baselineM": 40.05,
+      "acuteAngleDeg": 56.59,
+      "views": [
+        {
+          "panoId": "1211808423",
+          "pan": 185.23,
+          "tilt": -5,
+          "distanceM": 42.44,
+          "url": "https://map.kakao.com/?panoid=1211808423&pan=185.23&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808415",
+          "pan": 241.82,
+          "tilt": -5,
+          "distanceM": 42.06,
+          "url": "https://map.kakao.com/?panoid=1211808415&pan=241.82&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 166.103,
+      "aimXY": [
+        198377.418,
+        534455.273
+      ],
+      "baselineM": 39.83,
+      "acuteAngleDeg": 56.52,
+      "views": [
+        {
+          "panoId": "1211808419",
+          "pan": 185.16,
+          "tilt": -5,
+          "distanceM": 42.1,
+          "url": "https://map.kakao.com/?panoid=1211808419&pan=185.16&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808411",
+          "pan": 241.68,
+          "tilt": -5,
+          "distanceM": 42.01,
+          "url": "https://map.kakao.com/?panoid=1211808411&pan=241.68&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 186.183,
+      "aimXY": [
+        198394.184,
+        534444.223
+      ],
+      "baselineM": 39.61,
+      "acuteAngleDeg": 56.19,
+      "views": [
+        {
+          "panoId": "1211808415",
+          "pan": 185.22,
+          "tilt": -5,
+          "distanceM": 41.95,
+          "url": "https://map.kakao.com/?panoid=1211808415&pan=185.22&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808407",
+          "pan": 241.41,
+          "tilt": -5,
+          "distanceM": 42.16,
+          "url": "https://map.kakao.com/?panoid=1211808407&pan=241.41&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "side": "SE",
+      "fromJ104M": 205.969,
+      "aimXY": [
+        198410.704,
+        534433.336
+      ],
+      "baselineM": 42.4,
+      "acuteAngleDeg": 49.59,
+      "views": [
+        {
+          "panoId": "1211808411",
+          "pan": 185.05,
+          "tilt": -5,
+          "distanceM": 42.03,
+          "url": "https://map.kakao.com/?panoid=1211808411&pan=185.05&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211808401",
+          "pan": 234.64,
+          "tilt": -5,
+          "distanceM": 55.05,
+          "url": "https://map.kakao.com/?panoid=1211808401&pan=234.64&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "panoId": "1208328184",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "삼현로",
+      "queryRoadId": 361,
+      "queryXY": [
+        198057.393,
+        534624.556
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41098178,126.97805715",
+      "queryShiftM": 6.46,
+      "locationURL": "https://map.kakao.com/?panoid=1208328184&pan=33.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495128.0&urlY=1086566.0",
+      "locationSHA256": "b1339331f905aa8fe5546e10e87ef1bb7769c47ff881f7901c64d99b8fa39fa3",
+      "rawXY": [
+        495128.0,
+        1086566.0
+      ],
+      "redirectXY": [
+        198051.2,
+        534626.4
+      ],
+      "redirectLonLat": [
+        126.9779872,
+        37.41099839
+      ],
+      "defaultPan": 33.2,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41099839,126.97798720",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1208328184&pan=33.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495128.0&urlY=1086566.0",
+      "repeatLocationSHA256": "b1339331f905aa8fe5546e10e87ef1bb7769c47ff881f7901c64d99b8fa39fa3",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 361,
+      "nearestRoad": "삼현로",
+      "nearestRoadDistanceM": 6.343,
+      "streetPolygons": [],
+      "modelLayers": [],
+      "fromJ104M": -199.999,
+      "fromNWm": 496.199,
+      "offsetM": 36.987,
+      "signedLateralM": 36.987,
+      "normalTargetXY": [
+        198071.93,
+        534657.032
+      ],
+      "normalPan": 34.09,
+      "axisPan": 124.09,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 34.09,
+          "tilt": -5,
+          "distanceM": 36.99,
+          "targetXY": [
+            198071.93,
+            534657.032
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1208328184&pan=34.09&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 350.67,
+          "tilt": -5,
+          "distanceM": 50.92,
+          "targetXY": [
+            198042.944,
+            534676.648
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1208328184&pan=350.67&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 77.45,
+          "tilt": -5,
+          "distanceM": 50.98,
+          "targetXY": [
+            198100.958,
+            534637.479
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1208328184&pan=77.45&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "near-axis-only",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1208328184&pan=34.09&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803841",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "삼현로",
+      "queryRoadId": 361,
+      "queryXY": [
+        198097.058,
+        534679.001
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41147243,126.97850505",
+      "queryShiftM": 3.37,
+      "locationURL": "https://map.kakao.com/?panoid=1211803841&pan=4.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495248.0&urlY=1086704.0",
+      "locationSHA256": "8ad5c5d976881b93fdffcdcb046889b41e4a2096dd7806302e3ce1ed46a2aa5a",
+      "rawXY": [
+        495248.0,
+        1086704.0
+      ],
+      "redirectXY": [
+        198099.2,
+        534681.6
+      ],
+      "redirectLonLat": [
+        126.97852924,
+        37.41149585
+      ],
+      "defaultPan": 4.2,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41149585,126.97852924",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803841&pan=4.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495248.0&urlY=1086704.0",
+      "repeatLocationSHA256": "8ad5c5d976881b93fdffcdcb046889b41e4a2096dd7806302e3ce1ed46a2aa5a",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 361,
+      "nearestRoad": "삼현로",
+      "nearestRoadDistanceM": 5.313,
+      "streetPolygons": [],
+      "modelLayers": [],
+      "fromJ104M": -191.184,
+      "fromNWm": 505.014,
+      "offsetM": 35.631,
+      "signedLateralM": -35.631,
+      "normalTargetXY": [
+        198079.23,
+        534652.091
+      ],
+      "normalPan": 214.09,
+      "axisPan": 124.09,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 214.09,
+          "tilt": -5,
+          "distanceM": 35.63,
+          "targetXY": [
+            198079.23,
+            534652.091
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803841&pan=214.09&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 258.58,
+          "tilt": -5,
+          "distanceM": 49.95,
+          "targetXY": [
+            198050.244,
+            534671.707
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803841&pan=258.58&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 169.45,
+          "tilt": -5,
+          "distanceM": 49.81,
+          "targetXY": [
+            198108.319,
+            534632.628
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803841&pan=169.45&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "near-axis-only",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803841&pan=214.09&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803810",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "삼현로",
+      "queryRoadId": 343,
+      "queryXY": [
+        198165.609,
+        534641.786
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41113725,126.97927947",
+      "queryShiftM": 8.26,
+      "locationURL": "https://map.kakao.com/?panoid=1211803810&pan=296.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495403.0&urlY=1086587.0",
+      "locationSHA256": "bdaebaac634752fc675e0e754833656050daa5c5c4a98ffb7f10a2b421e6c63a",
+      "rawXY": [
+        495403.0,
+        1086587.0
+      ],
+      "redirectXY": [
+        198161.2,
+        534634.8
+      ],
+      "redirectLonLat": [
+        126.97922969,
+        37.4110743
+      ],
+      "defaultPan": 296.0,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41107430,126.97922969",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803810&pan=296.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495403.0&urlY=1086587.0",
+      "repeatLocationSHA256": "bdaebaac634752fc675e0e754833656050daa5c5c4a98ffb7f10a2b421e6c63a",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 343,
+      "nearestRoad": "삼현로",
+      "nearestRoadDistanceM": 3.113,
+      "streetPolygons": [
+        563,
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -113.225,
+      "fromNWm": 582.973,
+      "offsetM": 30.914,
+      "signedLateralM": -30.914,
+      "normalTargetXY": [
+        198144.188,
+        534608.988
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 30.91,
+          "targetXY": [
+            198144.188,
+            534608.988
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803810&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 261.93,
+          "tilt": -5,
+          "distanceM": 46.7,
+          "targetXY": [
+            198114.964,
+            534628.248
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803810&pan=261.93&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 164.84,
+          "tilt": -5,
+          "distanceM": 46.7,
+          "targetXY": [
+            198173.412,
+            534589.727
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803810&pan=164.84&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803810&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803982",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "삼현로",
+      "queryRoadId": 343,
+      "queryXY": [
+        198167.83,
+        534657.602
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41127976,126.97930451",
+      "queryShiftM": 13.32,
+      "locationURL": "https://map.kakao.com/?panoid=1211803982&pan=13.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495451.0&urlY=1086633.0",
+      "locationSHA256": "21206bc586021b097a534bd6b51c939b0bb25ea4b7e94a3b216bc396d1c1f37e",
+      "rawXY": [
+        495451.0,
+        1086633.0
+      ],
+      "redirectXY": [
+        198180.4,
+        534653.2
+      ],
+      "redirectLonLat": [
+        126.97944652,
+        37.41124012
+      ],
+      "defaultPan": 13.4,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41124012,126.97944652",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803982&pan=13.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495451.0&urlY=1086633.0",
+      "repeatLocationSHA256": "21206bc586021b097a534bd6b51c939b0bb25ea4b7e94a3b216bc396d1c1f37e",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 2.84,
+      "streetPolygons": [
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -107.319,
+      "fromNWm": 588.878,
+      "offsetM": 56.843,
+      "signedLateralM": -56.843,
+      "normalTargetXY": [
+        198149.119,
+        534605.738
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 56.84,
+          "targetXY": [
+            198149.119,
+            534605.738
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803982&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 245.01,
+          "tilt": -5,
+          "distanceM": 66.75,
+          "targetXY": [
+            198119.895,
+            534624.998
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803982&pan=245.01&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 181.77,
+          "tilt": -5,
+          "distanceM": 66.75,
+          "targetXY": [
+            198178.343,
+            534586.477
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803982&pan=181.77&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803982&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803806",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로5길",
+      "queryRoadId": 1635,
+      "queryXY": [
+        198171.695,
+        534636.446
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41108914,126.97934823",
+      "queryShiftM": 4.93,
+      "locationURL": "https://map.kakao.com/?panoid=1211803806&pan=278.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495427.0&urlY=1086579.0",
+      "locationSHA256": "df450277a14d53add3f0ecbcd2f58429db3e41f47f98a6d1eae31136c94bb04e",
+      "rawXY": [
+        495427.0,
+        1086579.0
+      ],
+      "redirectXY": [
+        198170.8,
+        534631.6
+      ],
+      "redirectLonLat": [
+        126.97933813,
+        37.41104548
+      ],
+      "defaultPan": 278.9,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41104548,126.97933813",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803806&pan=278.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495427.0&urlY=1086579.0",
+      "repeatLocationSHA256": "df450277a14d53add3f0ecbcd2f58429db3e41f47f98a6d1eae31136c94bb04e",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 4.556,
+      "streetPolygons": [
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -103.448,
+      "fromNWm": 592.749,
+      "offsetM": 33.525,
+      "signedLateralM": -33.525,
+      "normalTargetXY": [
+        198152.351,
+        534603.608
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 33.53,
+          "targetXY": [
+            198152.351,
+            534603.608
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803806&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 259.62,
+          "tilt": -5,
+          "distanceM": 48.47,
+          "targetXY": [
+            198123.127,
+            534622.868
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803806&pan=259.62&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 167.15,
+          "tilt": -5,
+          "distanceM": 48.47,
+          "targetXY": [
+            198181.575,
+            534584.347
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803806&pan=167.15&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803806&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803802",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로5길",
+      "queryRoadId": 1635,
+      "queryXY": [
+        198176.544,
+        534627.364
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41100732,126.97940303",
+      "queryShiftM": 5.01,
+      "locationURL": "https://map.kakao.com/?panoid=1211803802&pan=282.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495452.0&urlY=1086575.0",
+      "locationSHA256": "17972fa1a8525b9f522db9b64ed0a378fd42cc01b0d541a0068fedb96c9116cb",
+      "rawXY": [
+        495452.0,
+        1086575.0
+      ],
+      "redirectXY": [
+        198180.8,
+        534630.0
+      ],
+      "redirectLonLat": [
+        126.97945109,
+        37.41103109
+      ],
+      "defaultPan": 282.1,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41103109,126.97945109",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803802&pan=282.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495452.0&urlY=1086575.0",
+      "repeatLocationSHA256": "17972fa1a8525b9f522db9b64ed0a378fd42cc01b0d541a0068fedb96c9116cb",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 0.477,
+      "streetPolygons": [
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -94.218,
+      "fromNWm": 601.979,
+      "offsetM": 37.692,
+      "signedLateralM": -37.692,
+      "normalTargetXY": [
+        198160.058,
+        534598.528
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 37.69,
+          "targetXY": [
+            198160.058,
+            534598.528
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803802&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.27,
+          "tilt": -5,
+          "distanceM": 51.44,
+          "targetXY": [
+            198130.834,
+            534617.789
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803802&pan=256.27&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 170.51,
+          "tilt": -5,
+          "distanceM": 51.44,
+          "targetXY": [
+            198189.282,
+            534579.268
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803802&pan=170.51&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803802&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803798",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로5길",
+      "queryRoadId": 1635,
+      "queryXY": [
+        198191.018,
+        534623.972
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41097679,126.97956653",
+      "queryShiftM": 2.27,
+      "locationURL": "https://map.kakao.com/?panoid=1211803798&pan=302.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495475.0&urlY=1086565.0",
+      "locationSHA256": "e99819ea91bea580df941ad7c9af811aa7936ac19038eba50b0dfee3bd758927",
+      "rawXY": [
+        495475.0,
+        1086565.0
+      ],
+      "redirectXY": [
+        198190.0,
+        534626.0
+      ],
+      "redirectLonLat": [
+        126.97955502,
+        37.41099506
+      ],
+      "defaultPan": 302.1,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41099506,126.97955502",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803798&pan=302.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495475.0&urlY=1086565.0",
+      "repeatLocationSHA256": "e99819ea91bea580df941ad7c9af811aa7936ac19038eba50b0dfee3bd758927",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 1.152,
+      "streetPolygons": [
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -84.335,
+      "fromNWm": 611.862,
+      "offsetM": 39.415,
+      "signedLateralM": -39.415,
+      "normalTargetXY": [
+        198168.31,
+        534593.09
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 39.42,
+          "targetXY": [
+            198168.31,
+            534593.09
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803798&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.99,
+          "tilt": -5,
+          "distanceM": 52.71,
+          "targetXY": [
+            198139.086,
+            534612.35
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803798&pan=254.99&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 171.78,
+          "tilt": -5,
+          "distanceM": 52.71,
+          "targetXY": [
+            198197.534,
+            534573.829
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803798&pan=171.78&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803798&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803790",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로5길",
+      "queryRoadId": 1635,
+      "queryXY": [
+        198199.526,
+        534611.338
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41086297,126.97966266",
+      "queryShiftM": 8.09,
+      "locationURL": "https://map.kakao.com/?panoid=1211803790&pan=301.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495516.0&urlY=1086539.0",
+      "locationSHA256": "6e1f36cff301f223168d98de2524361bdf8648b91276516b9cd738702045479c",
+      "rawXY": [
+        495516.0,
+        1086539.0
+      ],
+      "redirectXY": [
+        198206.4,
+        534615.6
+      ],
+      "redirectLonLat": [
+        126.97974029,
+        37.41090139
+      ],
+      "defaultPan": 301.9,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41090139,126.97974029",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803790&pan=301.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495516.0&urlY=1086539.0",
+      "repeatLocationSHA256": "6e1f36cff301f223168d98de2524361bdf8648b91276516b9cd738702045479c",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 1.309,
+      "streetPolygons": [
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -64.919,
+      "fromNWm": 631.279,
+      "offsetM": 39.756,
+      "signedLateralM": -39.756,
+      "normalTargetXY": [
+        198184.522,
+        534582.405
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 39.76,
+          "targetXY": [
+            198184.522,
+            534582.405
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803790&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.75,
+          "tilt": -5,
+          "distanceM": 52.97,
+          "targetXY": [
+            198155.298,
+            534601.665
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803790&pan=254.75&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 172.03,
+          "tilt": -5,
+          "distanceM": 52.97,
+          "targetXY": [
+            198213.746,
+            534563.144
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803790&pan=172.03&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803790&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803785",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로5길",
+      "queryRoadId": 1635,
+      "queryXY": [
+        198212.022,
+        534610.413
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41085466,126.97980381",
+      "queryShiftM": 3.2,
+      "locationURL": "https://map.kakao.com/?panoid=1211803785&pan=301.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495538.0&urlY=1086525.0",
+      "locationSHA256": "561d20b0e29ea86c0bc55ae470d7e68e55617d1dcad3489f08f75dcb2c041753",
+      "rawXY": [
+        495538.0,
+        1086525.0
+      ],
+      "redirectXY": [
+        198215.2,
+        534610.0
+      ],
+      "redirectLonLat": [
+        126.97983971,
+        37.41085095
+      ],
+      "defaultPan": 301.6,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41085095,126.97983971",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803785&pan=301.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495538.0&urlY=1086525.0",
+      "repeatLocationSHA256": "561d20b0e29ea86c0bc55ae470d7e68e55617d1dcad3489f08f75dcb2c041753",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 1.377,
+      "streetPolygons": [
+        659
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -54.489,
+      "fromNWm": 641.708,
+      "offsetM": 39.923,
+      "signedLateralM": -39.923,
+      "normalTargetXY": [
+        198193.23,
+        534576.665
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 39.92,
+          "targetXY": [
+            198193.23,
+            534576.665
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803785&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.63,
+          "tilt": -5,
+          "distanceM": 53.09,
+          "targetXY": [
+            198164.006,
+            534595.926
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803785&pan=254.63&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 172.15,
+          "tilt": -5,
+          "distanceM": 53.09,
+          "targetXY": [
+            198222.454,
+            534557.405
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803785&pan=172.15&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803785&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211803778",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로5길",
+      "queryRoadId": 1635,
+      "queryXY": [
+        198233.026,
+        534596.854
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41073253,126.98004109",
+      "queryShiftM": 5.55,
+      "locationURL": "https://map.kakao.com/?panoid=1211803778&pan=265.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495583.0&urlY=1086506.0",
+      "locationSHA256": "80a1289789933226c48b00455f8409190628ac53c19572845bfe08b058df9815",
+      "rawXY": [
+        495583.0,
+        1086506.0
+      ],
+      "redirectXY": [
+        198233.2,
+        534602.4
+      ],
+      "redirectLonLat": [
+        126.98004305,
+        37.41078251
+      ],
+      "defaultPan": 265.4,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41078251,126.98004305",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211803778&pan=265.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495583.0&urlY=1086506.0",
+      "repeatLocationSHA256": "80a1289789933226c48b00455f8409190628ac53c19572845bfe08b058df9815",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1635,
+      "nearestRoad": "과천대로5길",
+      "nearestRoadDistanceM": 4.754,
+      "streetPolygons": [
+        659,
+        681
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": -35.278,
+      "fromNWm": 660.92,
+      "offsetM": 43.483,
+      "signedLateralM": -43.483,
+      "normalTargetXY": [
+        198209.271,
+        534566.093
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "NW",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 43.48,
+          "targetXY": [
+            198209.271,
+            534566.093
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803778&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 252.22,
+          "tilt": -5,
+          "distanceM": 55.82,
+          "targetXY": [
+            198180.048,
+            534585.354
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803778&pan=252.22&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 174.56,
+          "tilt": -5,
+          "distanceM": 55.82,
+          "targetXY": [
+            198238.495,
+            534546.833
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211803778&pan=174.56&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211803778&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808442",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198286.036,
+        534566.388
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41045813,126.98063994",
+      "queryShiftM": 2.94,
+      "locationURL": "https://map.kakao.com/?panoid=1211808442&pan=303.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495708.0&urlY=1086414.0",
+      "locationSHA256": "91ea39dfd120b7be1d51951b7bcc1c88c998868e5c9e81a9fd14abdb21e4dfb6",
+      "rawXY": [
+        495708.0,
+        1086414.0
+      ],
+      "redirectXY": [
+        198283.2,
+        534565.6
+      ],
+      "redirectLonLat": [
+        126.98060791,
+        37.41045102
+      ],
+      "defaultPan": 303.0,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41045102,126.98060791",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808442&pan=303.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495708.0&urlY=1086414.0",
+      "repeatLocationSHA256": "91ea39dfd120b7be1d51951b7bcc1c88c998868e5c9e81a9fd14abdb21e4dfb6",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 3.768,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 26.722,
+      "fromNWm": 722.919,
+      "offsetM": 40.271,
+      "signedLateralM": -40.271,
+      "normalTargetXY": [
+        198261.039,
+        534531.975
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 40.27,
+          "targetXY": [
+            198261.039,
+            534531.975
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808442&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.38,
+          "tilt": -5,
+          "distanceM": 53.36,
+          "targetXY": [
+            198231.815,
+            534551.235
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808442&pan=254.38&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 172.39,
+          "tilt": -5,
+          "distanceM": 53.36,
+          "targetXY": [
+            198290.263,
+            534512.714
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808442&pan=172.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808442&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808438",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198302.656,
+        534555.264
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41035793,126.98082770",
+      "queryShiftM": 3.06,
+      "locationURL": "https://map.kakao.com/?panoid=1211808438&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495749.0&urlY=1086388.0",
+      "locationSHA256": "5dcb6cec5cbcac780a6771f8d47ae492b40e7fead4ade4bc84b7ffd945f4c914",
+      "rawXY": [
+        495749.0,
+        1086388.0
+      ],
+      "redirectXY": [
+        198299.6,
+        534555.2
+      ],
+      "redirectLonLat": [
+        126.98079318,
+        37.41035735
+      ],
+      "defaultPan": 303.4,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41035735,126.98079318",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808438&pan=303.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495749.0&urlY=1086388.0",
+      "repeatLocationSHA256": "5dcb6cec5cbcac780a6771f8d47ae492b40e7fead4ade4bc84b7ffd945f4c914",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 4.247,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 46.138,
+      "fromNWm": 742.336,
+      "offsetM": 40.612,
+      "signedLateralM": -40.612,
+      "normalTargetXY": [
+        198277.251,
+        534521.29
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 40.61,
+          "targetXY": [
+            198277.251,
+            534521.29
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808438&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.14,
+          "tilt": -5,
+          "distanceM": 53.61,
+          "targetXY": [
+            198248.027,
+            534540.551
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808438&pan=254.14&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 172.63,
+          "tilt": -5,
+          "distanceM": 53.61,
+          "targetXY": [
+            198306.475,
+            534502.03
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808438&pan=172.63&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808438&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808434",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198319.277,
+        534544.139
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41025772,126.98101546",
+      "queryShiftM": 2.88,
+      "locationURL": "https://map.kakao.com/?panoid=1211808434&pan=304.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495791.0&urlY=1086360.0",
+      "locationSHA256": "5266f3b185518b1a30882f985249e6079106b358714ea6f2192247b62af49dcc",
+      "rawXY": [
+        495791.0,
+        1086360.0
+      ],
+      "redirectXY": [
+        198316.4,
+        534544.0
+      ],
+      "redirectLonLat": [
+        126.98098297,
+        37.41025646
+      ],
+      "defaultPan": 304.2,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41025646,126.98098297",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808434&pan=304.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495791.0&urlY=1086360.0",
+      "repeatLocationSHA256": "5266f3b185518b1a30882f985249e6079106b358714ea6f2192247b62af49dcc",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 4.284,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 66.329,
+      "fromNWm": 762.527,
+      "offsetM": 40.506,
+      "signedLateralM": -40.506,
+      "normalTargetXY": [
+        198294.11,
+        534510.179
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 40.51,
+          "targetXY": [
+            198294.11,
+            534510.179
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808434&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.22,
+          "tilt": -5,
+          "distanceM": 53.53,
+          "targetXY": [
+            198264.886,
+            534529.44
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808434&pan=254.22&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 172.56,
+          "tilt": -5,
+          "distanceM": 53.53,
+          "targetXY": [
+            198323.334,
+            534490.919
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808434&pan=172.56&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808434&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808430",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198335.897,
+        534533.014
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41015752,126.98120322",
+      "queryShiftM": 2.71,
+      "locationURL": "https://map.kakao.com/?panoid=1211808430&pan=305.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495833.0&urlY=1086332.0",
+      "locationSHA256": "0a75a49c1d3c21f399da87ff6f492379afd0355d2c8bb2040042f68a55623bf0",
+      "rawXY": [
+        495833.0,
+        1086332.0
+      ],
+      "redirectXY": [
+        198333.2,
+        534532.8
+      ],
+      "redirectLonLat": [
+        126.98117276,
+        37.41015558
+      ],
+      "defaultPan": 305.6,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41015558,126.98117276",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808430&pan=305.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495833.0&urlY=1086332.0",
+      "repeatLocationSHA256": "0a75a49c1d3c21f399da87ff6f492379afd0355d2c8bb2040042f68a55623bf0",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 4.322,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 86.52,
+      "fromNWm": 782.717,
+      "offsetM": 40.399,
+      "signedLateralM": -40.399,
+      "normalTargetXY": [
+        198310.968,
+        534499.068
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 40.4,
+          "targetXY": [
+            198310.968,
+            534499.068
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808430&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 254.29,
+          "tilt": -5,
+          "distanceM": 53.45,
+          "targetXY": [
+            198281.744,
+            534518.329
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808430&pan=254.29&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 172.48,
+          "tilt": -5,
+          "distanceM": 53.45,
+          "targetXY": [
+            198340.192,
+            534479.808
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808430&pan=172.48&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808430&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808427",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198350.842,
+        534515.791
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41000236,126.98137207",
+      "queryShiftM": 5.04,
+      "locationURL": "https://map.kakao.com/?panoid=1211808427&pan=308.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495872.0&urlY=1086301.0",
+      "locationSHA256": "1a452c0d4d6862841ea31928ebb9a6cdc86ffb38fc9929ea449b7bd9ec86012c",
+      "rawXY": [
+        495872.0,
+        1086301.0
+      ],
+      "redirectXY": [
+        198348.8,
+        534520.4
+      ],
+      "redirectLonLat": [
+        126.98134899,
+        37.41004388
+      ],
+      "defaultPan": 308.9,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41004388,126.98134899",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808427&pan=308.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495872.0&urlY=1086301.0",
+      "repeatLocationSHA256": "1a452c0d4d6862841ea31928ebb9a6cdc86ffb38fc9929ea449b7bd9ec86012c",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 2.694,
+      "streetPolygons": [
+        653,
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 106.369,
+      "fromNWm": 802.567,
+      "offsetM": 38.63,
+      "signedLateralM": -38.63,
+      "normalTargetXY": [
+        198327.542,
+        534488.145
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 38.63,
+          "targetXY": [
+            198327.542,
+            534488.145
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808427&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 255.56,
+          "tilt": -5,
+          "distanceM": 52.13,
+          "targetXY": [
+            198298.318,
+            534507.405
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808427&pan=255.56&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 171.21,
+          "tilt": -5,
+          "distanceM": 52.13,
+          "targetXY": [
+            198356.766,
+            534468.884
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808427&pan=171.21&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808427&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808194",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6가길",
+      "queryRoadId": 1637,
+      "queryXY": [
+        198359.12,
+        534527.412
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41010708,126.98146555",
+      "queryShiftM": 5.31,
+      "locationURL": "https://map.kakao.com/?panoid=1211808194&pan=29.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495911.0&urlY=1086320.0",
+      "locationSHA256": "8c849437bee11a849c8180e3296ca1d8cc57295c1bd1a6d4ac8d5167e40f2e5c",
+      "rawXY": [
+        495911.0,
+        1086320.0
+      ],
+      "redirectXY": [
+        198364.4,
+        534528.0
+      ],
+      "redirectLonLat": [
+        126.98152519,
+        37.41011239
+      ],
+      "defaultPan": 29.8,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41011239,126.98152519",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808194&pan=29.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495911.0&urlY=1086320.0",
+      "repeatLocationSHA256": "8c849437bee11a849c8180e3296ca1d8cc57295c1bd1a6d4ac8d5167e40f2e5c",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1637,
+      "nearestRoad": "과천대로6가길",
+      "nearestRoadDistanceM": 4.357,
+      "streetPolygons": [
+        653
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 115.212,
+      "fromNWm": 811.41,
+      "offsetM": 53.561,
+      "signedLateralM": -53.561,
+      "normalTargetXY": [
+        198334.926,
+        534483.279
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 53.56,
+          "targetXY": [
+            198334.926,
+            534483.279
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808194&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 246.55,
+          "tilt": -5,
+          "distanceM": 63.98,
+          "targetXY": [
+            198305.702,
+            534502.539
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808194&pan=246.55&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 180.22,
+          "tilt": -5,
+          "distanceM": 63.98,
+          "targetXY": [
+            198364.149,
+            534464.018
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808194&pan=180.22&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808194&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808423",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198366.632,
+        534505.223
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40990716,126.98155045",
+      "queryShiftM": 3.67,
+      "locationURL": "https://map.kakao.com/?panoid=1211808423&pan=305.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495912.0&urlY=1086271.0",
+      "locationSHA256": "880158692655ad3e59307c14f6ce5507a643f8d158223ba185ea3a3b02466eca",
+      "rawXY": [
+        495912.0,
+        1086271.0
+      ],
+      "redirectXY": [
+        198364.8,
+        534508.4
+      ],
+      "redirectLonLat": [
+        126.98152975,
+        37.40993579
+      ],
+      "defaultPan": 305.4,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40993579,126.98152975",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808423&pan=305.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495912.0&urlY=1086271.0",
+      "repeatLocationSHA256": "880158692655ad3e59307c14f6ce5507a643f8d158223ba185ea3a3b02466eca",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 1.621,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 126.332,
+      "fromNWm": 822.53,
+      "offsetM": 37.415,
+      "signedLateralM": -37.415,
+      "normalTargetXY": [
+        198344.21,
+        534477.159
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 37.42,
+          "targetXY": [
+            198344.21,
+            534477.159
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808423&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.48,
+          "tilt": -5,
+          "distanceM": 51.23,
+          "targetXY": [
+            198314.986,
+            534496.42
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808423&pan=256.48&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 170.3,
+          "tilt": -5,
+          "distanceM": 51.23,
+          "targetXY": [
+            198373.434,
+            534457.899
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808423&pan=170.3&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808423&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808419",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198383.253,
+        534494.098
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40980696,126.98173821",
+      "queryShiftM": 3.72,
+      "locationURL": "https://map.kakao.com/?panoid=1211808419&pan=303.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495953.0&urlY=1086243.0",
+      "locationSHA256": "28981aa502c996eb53cfc911f91c5dcc7c711db9d08ba907217449708c360975",
+      "rawXY": [
+        495953.0,
+        1086243.0
+      ],
+      "redirectXY": [
+        198381.2,
+        534497.2
+      ],
+      "redirectLonLat": [
+        126.98171502,
+        37.4098349
+      ],
+      "defaultPan": 303.1,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40983490,126.98171502",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808419&pan=303.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495953.0&urlY=1086243.0",
+      "repeatLocationSHA256": "28981aa502c996eb53cfc911f91c5dcc7c711db9d08ba907217449708c360975",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 1.436,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 146.189,
+      "fromNWm": 842.387,
+      "offsetM": 37.089,
+      "signedLateralM": -37.089,
+      "normalTargetXY": [
+        198360.79,
+        534466.232
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 37.09,
+          "targetXY": [
+            198360.79,
+            534466.232
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808419&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.73,
+          "tilt": -5,
+          "distanceM": 51.0,
+          "targetXY": [
+            198331.566,
+            534485.493
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808419&pan=256.73&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 170.05,
+          "tilt": -5,
+          "distanceM": 51.0,
+          "targetXY": [
+            198390.014,
+            534446.972
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808419&pan=170.05&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808419&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808188",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6나길",
+      "queryRoadId": 1651,
+      "queryXY": [
+        198394.461,
+        534504.56
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40990124,126.98186478",
+      "queryShiftM": 3.24,
+      "locationURL": "https://map.kakao.com/?panoid=1211808188&pan=211.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495992.0&urlY=1086267.0",
+      "locationSHA256": "95e243e5ff4b6b31495e86194c9a81aa0dd101e729ec6cb168ba4045d02ae2bd",
+      "rawXY": [
+        495992.0,
+        1086267.0
+      ],
+      "redirectXY": [
+        198396.8,
+        534506.8
+      ],
+      "redirectLonLat": [
+        126.9818912,
+        37.40992143
+      ],
+      "defaultPan": 211.6,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40992143,126.98189120",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808188&pan=211.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495992.0&urlY=1086267.0",
+      "repeatLocationSHA256": "95e243e5ff4b6b31495e86194c9a81aa0dd101e729ec6cb168ba4045d02ae2bd",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1651,
+      "nearestRoad": "과천대로6나길",
+      "nearestRoadDistanceM": 0.967,
+      "streetPolygons": [
+        363,
+        664
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 153.932,
+      "fromNWm": 850.129,
+      "offsetM": 53.689,
+      "signedLateralM": -53.689,
+      "normalTargetXY": [
+        198367.255,
+        534461.971
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 53.69,
+          "targetXY": [
+            198367.255,
+            534461.971
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808188&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 246.49,
+          "tilt": -5,
+          "distanceM": 64.09,
+          "targetXY": [
+            198338.031,
+            534481.232
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808188&pan=246.49&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 180.29,
+          "tilt": -5,
+          "distanceM": 64.09,
+          "targetXY": [
+            198396.479,
+            534442.711
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808188&pan=180.29&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808188&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808415",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198399.873,
+        534482.973
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40970675,126.98192597",
+      "queryShiftM": 3.56,
+      "locationURL": "https://map.kakao.com/?panoid=1211808415&pan=303.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495995.0&urlY=1086215.0",
+      "locationSHA256": "78c098ec3bdf0ccdec980d6d136e20b97a4b6c018e0f3b9c2baed946402cf725",
+      "rawXY": [
+        495995.0,
+        1086215.0
+      ],
+      "redirectXY": [
+        198398.0,
+        534486.0
+      ],
+      "redirectLonLat": [
+        126.9819048,
+        37.40973402
+      ],
+      "defaultPan": 303.9,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40973402,126.98190480",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808415&pan=303.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495995.0&urlY=1086215.0",
+      "repeatLocationSHA256": "78c098ec3bdf0ccdec980d6d136e20b97a4b6c018e0f3b9c2baed946402cf725",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 1.473,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 166.38,
+      "fromNWm": 862.577,
+      "offsetM": 36.982,
+      "signedLateralM": -36.982,
+      "normalTargetXY": [
+        198377.649,
+        534455.121
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 36.98,
+          "targetXY": [
+            198377.649,
+            534455.121
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808415&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.81,
+          "tilt": -5,
+          "distanceM": 50.92,
+          "targetXY": [
+            198348.425,
+            534474.382
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808415&pan=256.81&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 169.96,
+          "tilt": -5,
+          "distanceM": 50.92,
+          "targetXY": [
+            198406.873,
+            534435.861
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808415&pan=169.96&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808415&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808413",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198409.859,
+        534483.51
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40971160,126.98203876",
+      "queryShiftM": 4.39,
+      "locationURL": "https://map.kakao.com/?panoid=1211808413&pan=303.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496016.0&urlY=1086202.0",
+      "locationSHA256": "18d4526dfbac2856841af16c27100b32e78b7a5a1b8431fc747e1d31793ee23e",
+      "rawXY": [
+        496016.0,
+        1086202.0
+      ],
+      "redirectXY": [
+        198406.4,
+        534480.8
+      ],
+      "redirectLonLat": [
+        126.9819997,
+        37.40968718
+      ],
+      "defaultPan": 303.6,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40968718,126.98199970",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808413&pan=303.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496016.0&urlY=1086202.0",
+      "repeatLocationSHA256": "18d4526dfbac2856841af16c27100b32e78b7a5a1b8431fc747e1d31793ee23e",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 1.824,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 176.255,
+      "fromNWm": 872.453,
+      "offsetM": 37.263,
+      "signedLateralM": -37.263,
+      "normalTargetXY": [
+        198385.894,
+        534449.687
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 37.26,
+          "targetXY": [
+            198385.894,
+            534449.687
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808413&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.59,
+          "tilt": -5,
+          "distanceM": 51.12,
+          "targetXY": [
+            198356.67,
+            534468.947
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808413&pan=256.59&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 170.18,
+          "tilt": -5,
+          "distanceM": 51.12,
+          "targetXY": [
+            198415.118,
+            534430.426
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808413&pan=170.18&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808413&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808411",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198415.663,
+        534472.405
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40961155,126.98210434",
+      "queryShiftM": 3.07,
+      "locationURL": "https://map.kakao.com/?panoid=1211808411&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496036.0&urlY=1086188.0",
+      "locationSHA256": "d89aa8ed8693e6580a967c3563c6b094e610034c6ea590377026c98a8e085703",
+      "rawXY": [
+        496036.0,
+        1086188.0
+      ],
+      "redirectXY": [
+        198414.4,
+        534475.2
+      ],
+      "redirectLonLat": [
+        126.98209007,
+        37.40963674
+      ],
+      "defaultPan": 303.5,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40963674,126.98209007",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808411&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496036.0&urlY=1086188.0",
+      "repeatLocationSHA256": "d89aa8ed8693e6580a967c3563c6b094e610034c6ea590377026c98a8e085703",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 1.621,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 186.017,
+      "fromNWm": 882.214,
+      "offsetM": 36.989,
+      "signedLateralM": -36.989,
+      "normalTargetXY": [
+        198394.045,
+        534444.315
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 36.99,
+          "targetXY": [
+            198394.045,
+            534444.315
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808411&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.8,
+          "tilt": -5,
+          "distanceM": 50.92,
+          "targetXY": [
+            198364.821,
+            534463.576
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808411&pan=256.8&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 169.97,
+          "tilt": -5,
+          "distanceM": 50.92,
+          "targetXY": [
+            198423.269,
+            534425.055
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808411&pan=169.97&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808411&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808407",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198431.452,
+        534461.836
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40951636,126.98228271",
+      "queryShiftM": 2.58,
+      "locationURL": "https://map.kakao.com/?panoid=1211808407&pan=302.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496078.0&urlY=1086161.0",
+      "locationSHA256": "59d42070d14577cd400376507732a585cb53ae1f80d2c8d89ed5527ee90abbcd",
+      "rawXY": [
+        496078.0,
+        1086161.0
+      ],
+      "redirectXY": [
+        198431.2,
+        534464.4
+      ],
+      "redirectLonLat": [
+        126.98227986,
+        37.40953945
+      ],
+      "defaultPan": 302.4,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40953945,126.98227986",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808407&pan=302.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496078.0&urlY=1086161.0",
+      "repeatLocationSHA256": "59d42070d14577cd400376507732a585cb53ae1f80d2c8d89ed5527ee90abbcd",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 1.99,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 205.987,
+      "fromNWm": 902.185,
+      "offsetM": 37.217,
+      "signedLateralM": -37.217,
+      "normalTargetXY": [
+        198410.72,
+        534433.325
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 37.22,
+          "targetXY": [
+            198410.72,
+            534433.325
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808407&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.63,
+          "tilt": -5,
+          "distanceM": 51.09,
+          "targetXY": [
+            198381.496,
+            534452.586
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808407&pan=256.63&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 170.13,
+          "tilt": -5,
+          "distanceM": 51.07,
+          "targetXY": [
+            198439.954,
+            534414.081
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808407&pan=170.13&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808407&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808405",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198438.114,
+        534464.598
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40954125,126.98235795",
+      "queryShiftM": 5.6,
+      "locationURL": "https://map.kakao.com/?panoid=1211808405&pan=297.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496099.0&urlY=1086148.0",
+      "locationSHA256": "25212245a69544f3de009c474b65f46b32ce521235362dea2123f69512e29c06",
+      "rawXY": [
+        496099.0,
+        1086148.0
+      ],
+      "redirectXY": [
+        198439.6,
+        534459.2
+      ],
+      "redirectLonLat": [
+        126.98237475,
+        37.40949262
+      ],
+      "defaultPan": 297.7,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40949262,126.98237475",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808405&pan=297.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496099.0&urlY=1086148.0",
+      "repeatLocationSHA256": "25212245a69544f3de009c474b65f46b32ce521235362dea2123f69512e29c06",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 2.341,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 215.863,
+      "fromNWm": 912.06,
+      "offsetM": 37.498,
+      "signedLateralM": -37.498,
+      "normalTargetXY": [
+        198418.965,
+        534427.891
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 37.5,
+          "targetXY": [
+            198418.965,
+            534427.891
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808405&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 256.41,
+          "tilt": -5,
+          "distanceM": 51.29,
+          "targetXY": [
+            198389.741,
+            534447.151
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808405&pan=256.41&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 170.25,
+          "tilt": -5,
+          "distanceM": 51.19,
+          "targetXY": [
+            198448.267,
+            534408.75
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808405&pan=170.25&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808405&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808403",
+      "date": null,
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198448.073,
+        534450.712
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40941615,126.98247047",
+      "queryShiftM": 6.98,
+      "locationURL": "https://map.kakao.com/?panoid=1211808403&pan=244.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496123.0&urlY=1086144.0",
+      "locationSHA256": "8406724209dcbe3da2fa939003a12a09301b8534e4744c8ad4bd74a359f067f6",
+      "rawXY": [
+        496123.0,
+        1086144.0
+      ],
+      "redirectXY": [
+        198449.2,
+        534457.6
+      ],
+      "redirectLonLat": [
+        126.98248319,
+        37.40947822
+      ],
+      "defaultPan": 244.4,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40947822,126.98248319",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808403&pan=244.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496123.0&urlY=1086144.0",
+      "repeatLocationSHA256": "8406724209dcbe3da2fa939003a12a09301b8534e4744c8ad4bd74a359f067f6",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 2.971,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 224.759,
+      "fromNWm": 920.956,
+      "offsetM": 41.444,
+      "signedLateralM": -41.444,
+      "normalTargetXY": [
+        198426.393,
+        534422.995
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 41.44,
+          "targetXY": [
+            198426.393,
+            534422.995
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808403&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 253.57,
+          "tilt": -5,
+          "distanceM": 54.25,
+          "targetXY": [
+            198397.169,
+            534442.256
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808403&pan=253.57&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 173.03,
+          "tilt": -5,
+          "distanceM": 54.05,
+          "targetXY": [
+            198455.756,
+            534403.948
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808403&pan=173.03&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": false,
+      "normalLink": "https://map.kakao.com/?panoid=1211808403&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    },
+    {
+      "panoId": "1211808401",
+      "date": "2026-06",
+      "screenChecked": false,
+      "fieldVerified": false,
+      "queryRoad": "과천대로6길",
+      "queryRoadId": 1636,
+      "queryXY": [
+        198453.921,
+        534460.217
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40950180,126.98253651",
+      "queryShiftM": 5.26,
+      "locationURL": "https://map.kakao.com/?panoid=1211808401&pan=208.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496139.0&urlY=1086163.0",
+      "locationSHA256": "5a94091128086622a23a17f86127b1212b3e9166526d3e512a62c991ee20781c",
+      "rawXY": [
+        496139.0,
+        1086163.0
+      ],
+      "redirectXY": [
+        198455.6,
+        534465.2
+      ],
+      "redirectLonLat": [
+        126.98255546,
+        37.4095467
+      ],
+      "defaultPan": 208.0,
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40954670,126.98255546",
+      "repeatLocationURL": "https://map.kakao.com/?panoid=1211808401&pan=208.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496139.0&urlY=1086163.0",
+      "repeatLocationSHA256": "5a94091128086622a23a17f86127b1212b3e9166526d3e512a62c991ee20781c",
+      "samePanoAndRawXY": true,
+      "nearestRoadId": 1636,
+      "nearestRoad": "과천대로6길",
+      "nearestRoadDistanceM": 0.822,
+      "streetPolygons": [
+        654
+      ],
+      "modelLayers": [
+        "Roads"
+      ],
+      "fromJ104M": 225.92,
+      "fromNWm": 922.118,
+      "offsetM": 51.312,
+      "signedLateralM": -51.312,
+      "normalTargetXY": [
+        198427.363,
+        534422.356
+      ],
+      "normalPan": 213.39,
+      "axisPan": 123.39,
+      "side": "SE",
+      "dateSource": "street-review.json B_13215 동일 파노라마. 주택 쪽 판독 기록이며 교량 화면은 미확인.",
+      "suggestedViews": [
+        {
+          "deltaM": 0,
+          "pan": 213.39,
+          "tilt": -5,
+          "distanceM": 51.31,
+          "targetXY": [
+            198427.363,
+            534422.356
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808401&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": -35,
+          "pan": 247.69,
+          "tilt": -5,
+          "distanceM": 62.11,
+          "targetXY": [
+            198398.139,
+            534441.617
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808401&pan=247.69&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        },
+        {
+          "deltaM": 35,
+          "pan": 178.95,
+          "tilt": -5,
+          "distanceM": 61.89,
+          "targetXY": [
+            198456.734,
+            534403.321
+          ],
+          "mappedBuildingIds": [],
+          "link": "https://map.kakao.com/?panoid=1211808401&pan=178.95&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "screenChecked": false
+        }
+      ],
+      "status": "candidate",
+      "pierId": null,
+      "groundRoadMatch": "mapped-road-footprint",
+      "yearConfirmed": true,
+      "normalLink": "https://map.kakao.com/?panoid=1211808401&pan=213.39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "roundTripToleranceM": 0.001
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "B_12307": {
+    "url": "https://www.nowarch.com/works/view?cate_id=2&idx=199",
+    "addressSource": "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000",
+    "scope": "visible",
+    "date": "건축사 2024년 준공 자료 · 카카오 2026-06 · 점포 주소 2026-12 대조",
+    "view": "북쪽 본관 저층의 유리·금속 핀·원형 기둥, 서쪽 별관 상가와 안쪽 차로 방향, 유리 연결부",
+    "sign": "RFHIC · GS25 · PARIS BAGUETTE · P · IN",
+    "note": "건축사 공개 사진에서 본관 하부 은빛 기둥과 천장의 얇은 격자, 접힌 사각 창틀, 저층부의 착색 유리와 짙은 멀리언을 대조했다. 북쪽 로드뷰에 보이는 GS25와 PARIS BAGUETTE를 과천대로12길 110의 두 점포 주소와 대조했다. 서쪽 별관의 북면을 반으로 나누어 왼쪽은 기존 GS25 입체 글자를 동쪽으로 옮기고 오른쪽은 제과점 간판을 더했다. 주차 표지는 별관 동측 입면에만 넣었다. GS25는 별관 정면의 4분의 1 폭만큼 동쪽으로 평행이동하고 글자와 흰 뒤판 및 청록 띠를 벽면 바깥으로 0.22m 더 내밀어 기존 금속 처마에 글자 위쪽이 가리지 않도록 했다. RFHIC 상단 글자와 처마는 기존 위치에 둔다.",
+    "limits": "본관 출입문과 지하 진입구의 정확한 위치·경사 및 간판 치수·천장 간격·상가 경계는 추정이다. 항공 자료와 창 개수로 별관 높이를 실측하지 않았다. 출입구와 주차 방향은 외관 표현에만 사용하고 내부 통행은 열지 않았다. 본관 60.95m, 기존 별관 추정 높이 12.4m, 연결부와 걸음 경로, 기단·옥상 여덟 구역은 유지한다. 촬영일 이후 점포 존속 여부는 미확인이다. GS25 위치와 0.22m 돌출 보정은 모형의 간섭을 해소하기 위한 추정값이다. 현장 실측 치수가 아니다.",
+    "rearEvidence": "2026년 6월 남측의 일부만 확인했다. 인접 건물에 가려진 후면의 창 및 출입구는 미확인이다. 영상 앞쪽의 계단은 옆 건물 소속으로 보아 RFHIC에 반영하지 않았다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "북쪽 유리 하단과 본관 은빛 원기둥의 아랫단을 지형 삼각형에 맞춘다.",
+      "limits": "계단·차도 경사와 현관 단차는 미측량이다. 실측 입구나 진입 경로로 해석하지 않는다.",
+      "sampleMaxSpacingM": 0.149,
+      "baseEmbedM": 0.021
+    },
+    "estimatesM": {
+      "westPodium": 12.4,
+      "signMoveENU": [
+        5.12552702,
+        0.2484966
+      ],
+      "signMove": 5.131547,
+      "garageLimits": [
+        9.22,
+        15.962
+      ],
+      "signShiftAlongFront": 5.126829,
+      "signOutset": 0.22
+    },
+    "mappedEdges": {
+      "frame": "EPSG:5186 ENU · origin 198450 534750",
+      "main": [
+        [
+          754.43,
+          326.404
+        ],
+        [
+          700.836,
+          326.296
+        ]
+      ],
+      "shops": [
+        [
+          689.273,
+          325.706
+        ],
+        [
+          668.766,
+          325.592
+        ]
+      ],
+      "garage": [
+        [
+          689.801,
+          301.41
+        ],
+        [
+          689.669,
+          325.326
+        ]
+      ],
+      "bridge": [
+        [
+          700.886,
+          301.433
+        ],
+        [
+          689.801,
+          301.41
+        ]
+      ]
+    },
+    "otherViews": [
+      [
+        "북쪽 본관 저층 및 유리 연결부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805753&pan=182&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서쪽 상가 간판과 주차 입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805753&pan=201&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남쪽 후면 일부 · 가림 및 이웃 건물 계단 구분",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805796&pan=304&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 보건소 · 101호와 102호 지에스25과천알에프사옥점",
+        "2026-12 확인",
+        "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000"
+      ],
+      [
+        "파리바게뜨 · 과천RF사옥점 별관 103호와 104호",
+        "2026-12 확인",
+        "https://www.paris.co.kr/store/%EA%B3%BC%EC%B2%9Crf%EC%82%AC%EC%98%A5/"
+      ],
+      [
+        "기존 옥상 대조 위치",
+        "관찰 기록 유지",
+        "https://map.naver.com/p?c=14136518.055,4497090.548,18,0,0,1,dh"
+      ],
+      [
+        "기존 스카이뷰 위치",
+        "추가 판독 보류",
+        "https://map.kakao.com/?urlX=497898&urlY=1087635&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://www.nowarch.com/uploads/media/d283.jpg",
+        "sha256": "3a7ed7a9603cebfc9cad5a71e3f2552e02db10e34f593e50c6b10f9f57eb42ff",
+        "bytes": 318921
+      },
+      {
+        "url": "https://www.nowarch.com/uploads/media/d283-1.jpg",
+        "sha256": "b1eac05e357f49c9be107c6bdc9592ff084a1cb88c24f2d79cd3d4cc4564743a",
+        "bytes": 383756
+      },
+      {
+        "url": "https://www.nowarch.com/uploads/media/d283-2.jpg",
+        "sha256": "2b90b8c3a153b515cc33c88f8d0d8081308ba836b1cdfd0eb04491ba61e9e67a",
+        "bytes": 241004
+      },
+      {
+        "url": "https://www.nowarch.com/uploads/media/d240601.jpg",
+        "sha256": "4764e0a1cd04dea4b67bb21c3f443bddce0b9fe739f9b74636b3a6626e0994bd",
+        "bytes": 306507
+      },
+      {
+        "url": "https://www.nowarch.com/uploads/media/d283-3.jpg",
+        "sha256": "3718b5e928021811557964b84c7dc375b774a9b889e87d741fa39058db891bef",
+        "bytes": 988693
+      },
+      {
+        "url": "https://www.nowarch.com/uploads/media/d283-4.jpg",
+        "sha256": "18e007eb5f3dd1f93456441dc680c4dc908a8487ea60cbe4e05784c0a9248c67",
+        "bytes": 206198
+      }
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "RFHIC 글자 위치·원래 메시와 GS25 평행이동 대조",
+        "정면 및 도로 양쪽 사선에서 GS25 윗줄과 흰 뒤판·민트 띠, 기존 아연판 처마 가림 확인",
+        "두 점포 띠 접합과 금속기둥 하단의 보도 접지",
+        "주차 문자 방향, 유리 연결부, 기존 보행선과 계단 변경 여부",
+        "남측 후면, 12.4m 추정 단차와 옥상 8구역 보존"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            681,
+            342,
+            7.32
+          ],
+          [
+            679,
+            325.47,
+            8.9
+          ],
+          24,
+          [
+            -0.24,
+            0.92,
+            1.25
+          ]
+        ],
+        [
+          "Ground",
+          [
+            696,
+            330,
+            7.12
+          ],
+          [
+            694,
+            305,
+            9.4
+          ],
+          21,
+          [
+            -0.34,
+            0.91,
+            1.25
+          ]
+        ],
+        [
+          "Ground",
+          [
+            719,
+            349,
+            9.32
+          ],
+          [
+            728,
+            326.32,
+            12.62
+          ],
+          21,
+          [
+            0.405,
+            0.96,
+            1.24
+          ]
+        ]
+      ]
+    }
+  }
+}

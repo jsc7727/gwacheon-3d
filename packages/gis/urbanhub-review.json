@@ -1,0 +1,44 @@
+{
+  "B_12292": {
+    "view": "남측 양 모서리와 상가·동서측 입면·중정과 두 선큰·지하 주차장 일부·옥상",
+    "scope": "visible",
+    "date": "2023 준공 · 2026-04~06 로드뷰",
+    "url": "https://heerim.com/en/project/project_view.php?idx=1022",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108010302",
+    "sign": "과천 URBAN HUB · 법률사무소 청관재 · the JUM · GS25 · P · ENTRANCE A · 자전거보관소",
+    "note": "희림건축의 낮·야간 외관과 중정 수직 사진, 건설스토리북의 내부 입면, 1층·지하 1~2층 분양 평면을 대조했다. 남측 모서리의 연속된 밝은 복합패널, 어두운 수평 통풍 그릴, 푸른 유리창과 중앙 후퇴부, 옥상 산책로를 표현했다. 중정은 1층 보행교 양쪽에 지하 2층까지 열리는 선큰과 원형 식재 3곳, 승강기와 계단을 두었다. 서쪽 주차장 입구와 지하 1층의 외곽 주차열 일부를 반영했다.",
+    "limits": "지도상 외곽과 건축물대장 최고 높이 30.95m를 유지한다. 동측 상가와 보도 사이의 경사는 30m 고도 자료에서 생긴 단차를 보완한 추정치다. 건설기사의 최고 높이 32.2m 및 건축면적 9,971.79㎡은 대장 높이나 지도 도형의 면적으로 대입하지 않았다. 창·그릴 수와 재질, 중정 좌표·계단·조경·지하 높이는 추정이다. 2022년 분양 평면은 현행 준공도와 다를 수 있다. 북측의 모든 점포와 주차면 수, 3개 지하층 전체 및 주차 동선의 통행 가능 여부는 확인하지 않았다. 1층과 지하 마당은 관찰용이다.",
+    "estimatesM": {
+      "firstFloorPaving": 0.18,
+      "firstBasement": -4.12,
+      "secondBasement": -8.4,
+      "openCourtWidth": 24.38,
+      "openCourtLength": 50.71,
+      "bridgeWidth": 3.6,
+      "sunkenWidth": 16.2,
+      "northSunkenLength": 12.4,
+      "southSunkenLength": 21.2
+    },
+    "otherViews": [
+      ["희림건축 준공 사진", "2023 준공", "https://heerim.com/en/project/project_view.php?idx=1022"],
+      ["남서측 외관", "촬영일 미상", "https://heerim.com/data/goodsImages/17495187711.jpg"],
+      ["남동측 외관", "촬영일 미상", "https://heerim.com/data/goodsImages/17495187781.jpg"],
+      ["중정 수직 사진", "촬영일 미상", "https://heerim.com/data/goodsImages/17495187841.jpg"],
+      ["1층·지하 1~2층 분양 평면", "2022-01-15", "https://remnant486.tistory.com/5624"],
+      ["선큰과 보행교의 지상 사진", "2024-03-01", "http://www.annews.co.kr/detail.php?number=4756&thread=06r04"],
+      ["남측 가로 띠", "2026-06", "https://map.kakao.com/?panoid=1211803546&pan=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["서측 그릴", "2026-04", "https://map.kakao.com/?panoid=1208327823&pan=89&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["동측 상가", "2026-06", "https://map.kakao.com/?panoid=1211802653&pan=270&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"]
+    ],
+    "sources": [
+      {"title": "희림종합건축사사무소 Urban Hub", "url": "https://heerim.com/en/project/project_view.php?idx=1022", "published": "2023 준공", "use": "둥글게 돌아가는 알루미늄 복합패널과 수평 그릴, 남측 건물명과 1층 상호, 중정 수직 사진의 1층 다리와 원형 식재 세 곳, 옥상 산책로를 대조했다."},
+      {"title": "데일리 에이앤뉴스 과천 어반허브 건설스토리북 기사", "url": "http://www.annews.co.kr/detail.php?number=4756&thread=06r04", "published": "2024-03-01", "use": "수직 사진에서 가려진 지하층 유리난간과 승강기·계단, 중정의 열린 테라스와 목재 색상, A동 안내판을 확인했다. 시공은 DL이앤씨다."},
+      {"title": "과천 지식정보타운 어반허브 상가 분양 공급 정보", "url": "https://remnant486.tistory.com/5624", "published": "2022-01-15", "use": "층별 평면의 지상 1층과 지하 1·2층에서 상가 번호, 서측 진입로, 지하 주차열, 선큰 배치와 원형 화단 위치를 대조했다."},
+      {"title": "과천시 공공기여시설", "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108010302", "use": "과천대로7나길 60, A동 지하2층 시설을 확인했다."},
+      {"title": "법률사무소 청관재 주소", "url": "https://bizsurfing.com/p/1486653/%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C%EC%B2%AD%EA%B4%80%EC%9E%AC", "use": "건물 1층 주소와 남서측 유리면 상호 철자를 비교했다."},
+      {"title": "카페 더 줌", "url": "https://polle.com/place/3LUPnK/%EC%B9%B4%ED%8E%98%20%EB%8D%94%20%EC%A4%8C", "use": "1층 114호와 남동측 the JUM 영문 표기를 대조했다."},
+      {"title": "GS25 과천어반허브점 위치 대조", "url": "https://db114.kr/place/food/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EC%8B%9D%ED%92%88%EC%9E%90%EB%8F%99%ED%8C%90%EB%A7%A4%EA%B8%B0%EC%97%85?page=2", "use": "동측 로드뷰와 분양 평면의 C동 107·108호 위치를 대조했다. 이웃 상호는 제외했다."},
+      {"title": "네이버·카카오 항공 대조", "naver": "https://map.naver.com/p?c=14134803.949,4497511.159,18,0,0,1,dh", "kakao": "https://map.kakao.com/?urlX=494490&urlY=1088468&map_type=TYPE_SKYVIEW&map_level=2", "use": "등록된 옥상 패널과 설비군 9개 구역이 중정과 겹치지 않도록 확인했다."}
+    ]
+  }
+}

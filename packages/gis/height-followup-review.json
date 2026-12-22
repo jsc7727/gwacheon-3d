@@ -1,0 +1,1872 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "newHeightCandidates": [],
+  "unconfirmedCount": 64,
+  "crs": "EPSG:5186",
+  "src": {
+    "archive": "https://www.data.go.kr/data/15146680/fileData.do",
+    "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "listHash": "207894f82c25260985dd118fa361602851ba7af8b3997c9b46c9acdced5c16e9",
+    "titleSource": {
+      "title": "국토교통부 건축HUB 건축물대장 표제부",
+      "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+      "month": "2026-10",
+      "published": "2026-11",
+      "service": "0303",
+      "fileKey": "OPN202611201221086790",
+      "file": "mart_djy_03.txt",
+      "zipBytes": 651441341,
+      "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+      "gwacheonTitles": 4359,
+      "cityCode": "41290",
+      "columnOrdinals": {
+        "PK": 1,
+        "대지위치": 6,
+        "도로명대지위치": 7,
+        "대지구분코드": 11,
+        "동명": 23,
+        "대지면적(㎡)": 26,
+        "건축면적(㎡)": 27,
+        "높이(m)": 43,
+        "지상층수": 44,
+        "지하층수": 45
+      },
+      "v5": {
+        "existingExtractSha256": "7993924a0c48c7694b8bb377427c175bd8342a8a00ad98f57e32aeea6ecee57e",
+        "existingExtractCount": 1526,
+        "existingExtractDongCodes": [
+          "10200",
+          "10300"
+        ],
+        "existingStructureSha256": "9510d123f8dc48a409c8e3430b4c6d5613ba1613c65f4b59eb25d59911546ea2"
+      },
+      "extractCount": 1527,
+      "extractDongCodes": [
+        "10200",
+        "10300"
+      ],
+      "additionalTitle": {
+        "dong": "10800",
+        "id": "11081100173224"
+      },
+      "extractSha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "structureSha256": "923573dc9792a36cb113a707c8fb50075e0be4b77823f7e2b33ee696022a3640"
+    }
+  },
+  "evidence": [
+    {
+      "file": "contents.do?mId=0602010100.html",
+      "url": "https://www.gccity.go.kr/dept/contents.do?mId=0602010100",
+      "bytes": 346402,
+      "sha256": "9a52420be36fe4ab3d104fb3b3e99a4b67d3023a4eb593846aa54026a4e91e91",
+      "scope": "시가 구리안로 177의 2층 홍보관과 다른 동을 구분하나 동별 고유번호나 배치도는 없다."
+    },
+    {
+      "file": "view.do?mId=0301040000&notAncmtMgtNo=19542.html",
+      "url": "https://www.gccity.go.kr/portal/saeol/gosi/view.do?mId=0301040000&notAncmtMgtNo=19542",
+      "bytes": 253443,
+      "sha256": "0a894a322e0aa655fc2603fc695b39da8028176bea1a6722a43cf6a5a7c56b5f",
+      "scope": "홍보관 1층 위탁 면적 396㎡는 전체 건축면적과 다르다."
+    },
+    {
+      "file": "eiass.html",
+      "url": "https://www.eiass.go.kr/partcptn/result/resultEiassView.do?BIZ_CD=RE20240316",
+      "bytes": 43941,
+      "sha256": "3a9271d9d329885f6100afda97177a3d57e6efcf60410281b84c445c83abb8a4",
+      "scope": "공고 제2024-767호. 항목 결정문 첨부는 열람에 실패하여 본문만 확인했다."
+    },
+    {
+      "file": "4129010300100070003.html",
+      "url": "https://heyzip.kr/building/4129010300100070003",
+      "bytes": 66954,
+      "sha256": "1537e406547f63806e5af8936e7ab5f481baa739e3641330e1acb1f0344912ed",
+      "scope": "찬우물로 12는 재게시 2026년 준공된 3층·지하2층. 기존 도형은 2011년 도형 1층·지하1층이라 연결 불가."
+    },
+    {
+      "file": "4129010300102050001.html",
+      "url": "https://heyzip.kr/building/4129010300102050001",
+      "bytes": 70934,
+      "sha256": "a17d642e56966816eb77fe36c50213ee52c208554141b343b3d2d922a8d7af69",
+      "scope": "자원정화센터 필지의 전체 층수와 개별 동 층수 구분이 필요하다."
+    },
+    {
+      "file": "4129010300104250002.html",
+      "url": "https://heyzip.kr/building/4129010300104250002",
+      "bytes": 65402,
+      "sha256": "1e23b812c143e4da43fb8c9e6eecb205dcac713067669f1ac88998b41b6f92ca",
+      "scope": "스마트케이 B동 원주소 재게시에는 토지 정보만 노출. 동별 표제부 미확인."
+    }
+  ],
+  "priorityCases": {
+    "B_3040": {
+      "original": {
+        "buildingNo": "4129010300102060001001180",
+        "roadCode": "412903195010",
+        "main": 177,
+        "sub": 0,
+        "originalPnu": "4129010300102050001",
+        "address": "구리안로 177",
+        "mapUnit": "",
+        "mapFloors": null,
+        "areaM2": 565.099,
+        "centroid": [
+          199239.637,
+          534288.994
+        ],
+        "notice": "20110729",
+        "updated": "20230728",
+        "buildingName": "과천자원정화센터",
+        "unit": "",
+        "underGroundRaw": 0,
+        "propertyType": "18999",
+        "groupNumber": 284.0
+      },
+      "titleCandidates": [
+        {
+          "id": "11081100181973",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "적치장",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "33808",
+          "buildingAreaM2": "126",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "적치장",
+          "heightRawM": "8",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081982",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "공장동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "33808",
+          "buildingAreaM2": "2155.42",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "쓰레기 처리시설",
+          "heightRawM": "31.8",
+          "floors": 6,
+          "undergroundFloors": 1
+        },
+        {
+          "id": "11081983",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "세차및정비동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "280.19",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "기계실,정비실",
+          "heightRawM": "6.2",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081984",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "재활용품판매홍보관",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "587.55",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "홍보관,전시장",
+          "heightRawM": "8.7",
+          "floors": 2,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081985",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "재활용선별처리동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "3117.24",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "재활용선별처리실",
+          "heightRawM": "10.5",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081986",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "대형폐기물처리동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1263.66",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "폐기물처리실",
+          "heightRawM": "6.8",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081987",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "관리동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "485.69",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "사무실,기계실",
+          "heightRawM": "12.5",
+          "floors": 3,
+          "undergroundFloors": 1
+        },
+        {
+          "id": "11081988",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "경비동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "43.68",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "경비실",
+          "heightRawM": "3",
+          "floors": 1,
+          "undergroundFloors": 0
+        }
+      ],
+      "status": "held",
+      "reason": "multipleUnitsNoIdentifier",
+      "nextCheck": "과천자원정화센터 공인 배치도와 동별 관리번호 대조"
+    },
+    "B_3044": {
+      "original": {
+        "buildingNo": "4129010300102080000001178",
+        "roadCode": "412903195010",
+        "main": 177,
+        "sub": 0,
+        "originalPnu": "4129010300102050001",
+        "address": "구리안로 177",
+        "mapUnit": "",
+        "mapFloors": null,
+        "areaM2": 64.068,
+        "centroid": [
+          199268.442,
+          534337.322
+        ],
+        "notice": "20110729",
+        "updated": "20230728",
+        "buildingName": "과천자원정화센터",
+        "unit": "",
+        "underGroundRaw": 0,
+        "propertyType": "18999",
+        "groupNumber": 284.0
+      },
+      "titleCandidates": [
+        {
+          "id": "11081100181973",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "적치장",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "33808",
+          "buildingAreaM2": "126",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "적치장",
+          "heightRawM": "8",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081982",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "공장동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "33808",
+          "buildingAreaM2": "2155.42",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "쓰레기 처리시설",
+          "heightRawM": "31.8",
+          "floors": 6,
+          "undergroundFloors": 1
+        },
+        {
+          "id": "11081983",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "세차및정비동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "280.19",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "기계실,정비실",
+          "heightRawM": "6.2",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081984",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "재활용품판매홍보관",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "587.55",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "홍보관,전시장",
+          "heightRawM": "8.7",
+          "floors": 2,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081985",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "재활용선별처리동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "3117.24",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "재활용선별처리실",
+          "heightRawM": "10.5",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081986",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "대형폐기물처리동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1263.66",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "폐기물처리실",
+          "heightRawM": "6.8",
+          "floors": 1,
+          "undergroundFloors": 0
+        },
+        {
+          "id": "11081987",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "관리동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "485.69",
+          "usage": "분뇨.쓰레기처리시설",
+          "usageDetail": "사무실,기계실",
+          "heightRawM": "12.5",
+          "floors": 3,
+          "undergroundFloors": 1
+        },
+        {
+          "id": "11081988",
+          "landAddress": "경기도 과천시 갈현동 205-1번지",
+          "roadAddress": "경기도 과천시 구리안로 177 (갈현동)",
+          "name": "과천시 자원정화센터",
+          "lotCategory": "0",
+          "pnu": "4129010300102050001",
+          "block": "",
+          "roadCode": "412903195010",
+          "main": "177",
+          "sub": "",
+          "unit": "경비동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "43.68",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "경비실",
+          "heightRawM": "3",
+          "floors": 1,
+          "undergroundFloors": 0
+        }
+      ],
+      "status": "held",
+      "reason": "multipleUnitsNoIdentifier",
+      "nextCheck": "과천자원정화센터 공인 배치도와 동별 관리번호 대조"
+    },
+    "B_3054": {
+      "original": {
+        "buildingNo": "4129010300100070003002633",
+        "roadCode": "412903195047",
+        "main": 12,
+        "sub": 0,
+        "originalPnu": "4129010300100070003",
+        "address": "찬우물로 12",
+        "mapUnit": "",
+        "mapFloors": 1,
+        "areaM2": 138.451,
+        "centroid": [
+          198726.652,
+          535375.292
+        ],
+        "notice": "20110729",
+        "updated": "20110729",
+        "buildingName": "찬우물로 12",
+        "unit": "",
+        "underGroundRaw": 1,
+        "propertyType": "01001",
+        "groupNumber": 0.0
+      },
+      "titleCandidates": [
+        {
+          "id": "1000000000000007385672",
+          "landAddress": "경기도 과천시 갈현동 7-3번지",
+          "roadAddress": "경기도 과천시 찬우물로 12 (갈현동)",
+          "name": "",
+          "lotCategory": "0",
+          "pnu": "4129010300100070003",
+          "block": "",
+          "roadCode": "412903195047",
+          "main": "12",
+          "sub": "0",
+          "unit": "주건축물제1동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "584",
+          "buildingAreaM2": "271.02",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "휴게음식점,사무소",
+          "heightRawM": "10.5",
+          "floors": 3,
+          "undergroundFloors": 2
+        }
+      ],
+      "status": "held",
+      "reason": "conflictingFloors",
+      "nextCheck": "2026-05-27 사용승인 신축 건물의 최신 외곽선과 이전 도형의 변동 이력 확인"
+    },
+    "B_11273": {
+      "original": {
+        "buildingNo": "4129010300104250002000001",
+        "roadCode": "412903353558",
+        "main": 26,
+        "sub": 0,
+        "originalPnu": "4129010300104250002",
+        "address": "과천대로7길 26",
+        "mapUnit": "",
+        "mapFloors": 6,
+        "areaM2": 5084.739,
+        "centroid": [
+          198176.364,
+          535046.242
+        ],
+        "notice": "20220603",
+        "updated": "20221201",
+        "buildingName": "과천 스마트케이 업무시설",
+        "unit": "",
+        "underGroundRaw": 0,
+        "propertyType": "10299",
+        "groupNumber": 0.0
+      },
+      "titleCandidates": [],
+      "status": "held",
+      "reason": "smartKNoSeparateTitle",
+      "nextCheck": "스마트케이 26번지 B동 6층의 독립 표제부 또는 준공도면 최고높이 확보"
+    },
+    "B_12402": {
+      "original": {
+        "buildingNo": "4129010200108730000000012",
+        "roadCode": "412903353552",
+        "main": 117,
+        "sub": 0,
+        "originalPnu": null,
+        "address": "과천대로12길 117",
+        "mapUnit": "",
+        "mapFloors": 5,
+        "areaM2": 589.159,
+        "centroid": [
+          199161.203,
+          535248.839
+        ],
+        "notice": "20231226",
+        "updated": "20250226",
+        "buildingName": "과천 펜타원",
+        "unit": "",
+        "underGroundRaw": 2,
+        "propertyType": "04402",
+        "groupNumber": 3163.0
+      },
+      "titleCandidates": [
+        {
+          "id": "1000000000000003186527",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "G동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1773.3155",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186551",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 101동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "598.8386",
+          "usage": "공동주택",
+          "usageDetail": "일반기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186662",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 104동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "599.7583",
+          "usage": "공동주택",
+          "usageDetail": "임대형기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186760",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 102동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "599.7583",
+          "usage": "공동주택",
+          "usageDetail": "임대형기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186867",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "A동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "916.2092",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186882",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "B동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1338.9725",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186897",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "C동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "759.5407",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186913",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "D동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1129.0185",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186932",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 103동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "598.8386",
+          "usage": "공동주택",
+          "usageDetail": "일반기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187041",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "E동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1120.5937",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187058",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "근린생활시설-1",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "7302.8697",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "근린생활시설",
+          "heightRawM": "8.5",
+          "floors": 2,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187160",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "근린생활시설-2",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "근린생활시설",
+          "heightRawM": "7",
+          "floors": 1,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187163",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "컨퍼런스",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "문화및집회시설",
+          "usageDetail": "회의실",
+          "heightRawM": "11.5",
+          "floors": 2,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187169",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "운동시설",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "운동시설",
+          "usageDetail": "골프연습장",
+          "heightRawM": "7.8",
+          "floors": 2,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187171",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "근린생활시설-3",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "제1종근린생활시설",
+          "usageDetail": "제1종근린생활시설(의원)",
+          "heightRawM": "7.8",
+          "floors": 1,
+          "undergroundFloors": 5
+        }
+      ],
+      "status": "held",
+      "reason": "pentaoneNoMatchingFloors",
+      "nextCheck": "펜타원 5층 도형별 준공 도면과 표제부 동명·주소 정정 이력 대조"
+    },
+    "B_12403": {
+      "original": {
+        "buildingNo": "4129010200108730000000013",
+        "roadCode": "412903353552",
+        "main": 117,
+        "sub": 0,
+        "originalPnu": null,
+        "address": "과천대로12길 117",
+        "mapUnit": "",
+        "mapFloors": 5,
+        "areaM2": 253.196,
+        "centroid": [
+          199160.508,
+          535310.284
+        ],
+        "notice": "20231226",
+        "updated": "20250226",
+        "buildingName": "과천 펜타원",
+        "unit": "",
+        "underGroundRaw": 1,
+        "propertyType": "04402",
+        "groupNumber": 3163.0
+      },
+      "titleCandidates": [
+        {
+          "id": "1000000000000003186527",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "G동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1773.3155",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186551",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 101동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "598.8386",
+          "usage": "공동주택",
+          "usageDetail": "일반기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186662",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 104동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "599.7583",
+          "usage": "공동주택",
+          "usageDetail": "임대형기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186760",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 102동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "599.7583",
+          "usage": "공동주택",
+          "usageDetail": "임대형기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186867",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "A동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "916.2092",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186882",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "B동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1338.9725",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186897",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "C동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "759.5407",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186913",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "D동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1129.0185",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003186932",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "SK VIEW 103동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "598.8386",
+          "usage": "공동주택",
+          "usageDetail": "일반기숙사",
+          "heightRawM": "56.6",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187041",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "E동",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "1120.5937",
+          "usage": "공장",
+          "usageDetail": "공장(지식산업센터)",
+          "heightRawM": "79.4",
+          "floors": 15,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187058",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "근린생활시설-1",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "7302.8697",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "근린생활시설",
+          "heightRawM": "8.5",
+          "floors": 2,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187160",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "근린생활시설-2",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "제2종근린생활시설",
+          "usageDetail": "근린생활시설",
+          "heightRawM": "7",
+          "floors": 1,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187163",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "컨퍼런스",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "문화및집회시설",
+          "usageDetail": "회의실",
+          "heightRawM": "11.5",
+          "floors": 2,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187169",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "운동시설",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "운동시설",
+          "usageDetail": "골프연습장",
+          "heightRawM": "7.8",
+          "floors": 2,
+          "undergroundFloors": 5
+        },
+        {
+          "id": "1000000000000003187171",
+          "landAddress": "경기도 과천시 갈현동 블록",
+          "roadAddress": "경기도 과천시 과천대로12길 117 (갈현동)",
+          "name": "과천 펜타원",
+          "lotCategory": "2",
+          "pnu": null,
+          "block": "지식10블록",
+          "roadCode": "412903353552",
+          "main": "117",
+          "sub": "0",
+          "unit": "근린생활시설-3",
+          "mainOrAnnex": "주건축물",
+          "lotAreaM2": "0",
+          "buildingAreaM2": "0",
+          "usage": "제1종근린생활시설",
+          "usageDetail": "제1종근린생활시설(의원)",
+          "heightRawM": "7.8",
+          "floors": 1,
+          "undergroundFloors": 5
+        }
+      ],
+      "status": "held",
+      "reason": "pentaoneNoMatchingFloors",
+      "nextCheck": "펜타원 5층 도형별 준공 도면과 표제부 동명·주소 정정 이력 대조"
+    },
+    "B_9991": {
+      "original": {
+        "buildingNo": "4129010300200310001000001",
+        "roadCode": "412902000004",
+        "main": 121,
+        "sub": 0,
+        "originalPnu": "4129010300200310001",
+        "address": "과천대로 121",
+        "mapUnit": "",
+        "mapFloors": 1,
+        "areaM2": 1327.039,
+        "centroid": [
+          198337.409,
+          534885.716
+        ],
+        "notice": "20200507",
+        "updated": "20200507",
+        "buildingName": "한국토지주택공사 과천의왕사업단",
+        "unit": "",
+        "underGroundRaw": 0,
+        "propertyType": "10204",
+        "groupNumber": 0.0
+      },
+      "titleCandidates": [],
+      "status": "held",
+      "reason": "noDirectTitle",
+      "nextCheck": "LH 접수처 현황·공원 조성 준공경계와 임시건축물 존치 확인"
+    }
+  },
+  "comparison": "구리안로 177 전체 새주소도형 9건 중 선택 범위 안은 3040·3044뿐이다. 3040(565.10㎡) 바로 동쪽의 3041(586.30㎡)이 홍보관 건축면적 587.55㎡에 더 근접하며 양쪽 모두 층수·동명이 없다. 3044(64.07㎡)와 경비동 43.68㎡도 면적부터 다르다. 2026년 8월 지도만으로 두 동 모두 배정할 수 없다. 필지·동별 배치 및 대장 관리번호가 필요하다.",
+  "facilityShapes": [
+    {
+      "id": "B_3044",
+      "unit": "",
+      "buildingNo": "4129010300102080000001178",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 64.0684,
+      "centroid": [
+        199268.442,
+        534337.322
+      ],
+      "bounds": [
+        199263.77447678536,
+        534331.9685427209,
+        199274.03540274428,
+        534341.8919362589
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199274.03540274428,
+              534337.3271674373
+            ],
+            [
+              199269.78872280102,
+              534331.9685427209
+            ],
+            [
+              199267.29911116284,
+              534333.9414868144
+            ],
+            [
+              199266.8263247865,
+              534333.3288841863
+            ],
+            [
+              199264.54711489,
+              534335.0880333901
+            ],
+            [
+              199264.18030770996,
+              534335.7195223958
+            ],
+            [
+              199263.9249987877,
+              534336.4037127587
+            ],
+            [
+              199263.7883883819,
+              534337.121104765
+            ],
+            [
+              199263.77447678536,
+              534337.8511986216
+            ],
+            [
+              199263.88366432814,
+              534338.5732945334
+            ],
+            [
+              199264.11285136666,
+              534339.266692588
+            ],
+            [
+              199264.4553382696,
+              534339.9116928681
+            ],
+            [
+              199264.9015254146,
+              534340.4897953393
+            ],
+            [
+              199265.43861316345,
+              534340.984599943
+            ],
+            [
+              199266.0513018653,
+              534341.3820065496
+            ],
+            [
+              199266.7221918481,
+              534341.6706149754
+            ],
+            [
+              199267.43198339536,
+              534341.8422249687
+            ],
+            [
+              199268.16057674197,
+              534341.8919362589
+            ],
+            [
+              199268.8871720848,
+              534341.818248502
+            ],
+            [
+              199269.59096955226,
+              534341.6234613743
+            ],
+            [
+              199271.87037944657,
+              534339.8645121753
+            ],
+            [
+              199271.47699078073,
+              534339.3549099868
+            ],
+            [
+              199274.03540274428,
+              534337.3271674373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3040",
+      "unit": "",
+      "buildingNo": "4129010300102060001001180",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 565.0992,
+      "centroid": [
+        199239.637,
+        534288.994
+      ],
+      "bounds": [
+        199222.00916319617,
+        534272.2774379603,
+        199257.26574526838,
+        534305.7105762442
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199222.00916319617,
+              534291.0317078863
+            ],
+            [
+              199233.6822340091,
+              534305.7105762442
+            ],
+            [
+              199257.26574526838,
+              534286.9563063222
+            ],
+            [
+              199245.59267445386,
+              534272.2774379603
+            ],
+            [
+              199222.00916319617,
+              534291.0317078863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_12117",
+      "unit": "적치장",
+      "buildingNo": "4129010300106100000001184",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 1,
+      "areaM2": 126.531,
+      "centroid": [
+        199327.54,
+        534341.642
+      ],
+      "bounds": [
+        199319.54820788134,
+        534333.35463869,
+        199335.53159939853,
+        534349.9299426156
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199326.35124610277,
+              534333.35463869
+            ],
+            [
+              199319.54820788134,
+              534339.1462826751
+            ],
+            [
+              199328.72856117814,
+              534349.9299426156
+            ],
+            [
+              199335.53159939853,
+              534344.1382986212
+            ],
+            [
+              199326.35124610277,
+              534333.35463869
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3043",
+      "unit": "",
+      "buildingNo": "4129010300102080000001175",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 286.8364,
+      "centroid": [
+        199305.496,
+        534340.385
+      ],
+      "bounds": [
+        199293.68523529803,
+        534328.3273514328,
+        199317.30696653103,
+        534352.4431430902
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199305.9038910166,
+              534328.3273514328
+            ],
+            [
+              199293.68523529803,
+              534337.923277771
+            ],
+            [
+              199305.08831081673,
+              534352.4431430902
+            ],
+            [
+              199317.30696653103,
+              534342.8474167612
+            ],
+            [
+              199305.9038910166,
+              534328.3273514328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3042",
+      "unit": "",
+      "buildingNo": "4129010300102070000001179",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 1266.452,
+      "centroid": [
+        199368.673,
+        534299.661
+      ],
+      "bounds": [
+        199332.05783775047,
+        534268.4800745894,
+        199405.28845512515,
+        534330.8427059484
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199332.05783775047,
+              534318.5456501158
+            ],
+            [
+              199341.74676269063,
+              534330.8427059484
+            ],
+            [
+              199405.28845512515,
+              534280.7769304437
+            ],
+            [
+              199395.5995301769,
+              534268.4800745894
+            ],
+            [
+              199332.05783775047,
+              534318.5456501158
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3045",
+      "unit": "",
+      "buildingNo": "4129010300106100000001183",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 118.1272,
+      "centroid": [
+        199434.269,
+        534246.806
+      ],
+      "bounds": [
+        199424.71298544164,
+        534238.4018318111,
+        199443.8253488206,
+        534255.2099087515
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199424.71298544164,
+              534250.4506875023
+            ],
+            [
+              199428.43987917565,
+              534255.2099087515
+            ],
+            [
+              199443.8253488206,
+              534243.1608530618
+            ],
+            [
+              199440.09825508634,
+              534238.4018318111
+            ],
+            [
+              199424.71298544164,
+              534250.4506875023
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3039",
+      "unit": "",
+      "buildingNo": "4129010300102050003001182",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 2332.3571,
+      "centroid": [
+        199352.389,
+        534256.858
+      ],
+      "bounds": [
+        199313.84973260312,
+        534222.4453943525,
+        199391.6651450343,
+        534293.3540398645
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199313.84973260312,
+              534271.868735989
+            ],
+            [
+              199331.17164887238,
+              534293.3540398645
+            ],
+            [
+              199391.6651450343,
+              534244.5828049427
+            ],
+            [
+              199374.34302875286,
+              534223.0975010569
+            ],
+            [
+              199372.455819513,
+              534224.6190584664
+            ],
+            [
+              199370.43020959798,
+              534226.2522127588
+            ],
+            [
+              199367.36109530364,
+              534222.4453943525
+            ],
+            [
+              199357.3232461592,
+              534230.538167846
+            ],
+            [
+              199357.8486314854,
+              534231.1897709992
+            ],
+            [
+              199349.09138861173,
+              534238.2501733943
+            ],
+            [
+              199351.6351175771,
+              534241.4053886407
+            ],
+            [
+              199341.4724678252,
+              534249.5987593109
+            ],
+            [
+              199340.04586084056,
+              534250.7489271273
+            ],
+            [
+              199337.14594181784,
+              534247.1521097318
+            ],
+            [
+              199323.80267649944,
+              534257.9098086371
+            ],
+            [
+              199326.70259551576,
+              534261.5066260251
+            ],
+            [
+              199313.84973260312,
+              534271.868735989
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3038",
+      "unit": "",
+      "buildingNo": "4129010300102050001001184",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 6,
+      "areaM2": 2999.8011,
+      "centroid": [
+        199405.589,
+        534202.15
+      ],
+      "bounds": [
+        199363.04812024062,
+        534154.1758607817,
+        199448.1307071188,
+        534250.123882781
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199363.04812024062,
+              534173.1655241109
+            ],
+            [
+              199424.25399436816,
+              534250.123882781
+            ],
+            [
+              199448.1307071188,
+              534231.1340194741
+            ],
+            [
+              199386.92503297163,
+              534154.1758607817
+            ],
+            [
+              199363.04812024062,
+              534173.1655241109
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B_3041",
+      "unit": "",
+      "buildingNo": "4129010300102060001001181",
+      "address": "구리안로 177",
+      "originalPnu": "4129010300102050001",
+      "floorsRaw": 0,
+      "areaM2": 586.2958,
+      "centroid": [
+        199307.518,
+        534288.176
+      ],
+      "bounds": [
+        199290.00582177134,
+        534270.3651876602,
+        199325.04284196746,
+        534307.2816198624
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199314.44059106865,
+              534305.3404744732
+            ],
+            [
+              199325.04284196746,
+              534296.8553132096
+            ],
+            [
+              199303.8426371123,
+              534270.3651876602
+            ],
+            [
+              199301.32802504272,
+              534272.3779310369
+            ],
+            [
+              199299.77326868218,
+              534270.4355218288
+            ],
+            [
+              199291.79043034159,
+              534276.8255420689
+            ],
+            [
+              199290.00582177134,
+              534278.2541018788
+            ],
+            [
+              199299.31516047157,
+              534289.8839570238
+            ],
+            [
+              199298.26235541212,
+              534290.726733311
+            ],
+            [
+              199302.23304396044,
+              534295.6871568351
+            ],
+            [
+              199303.3272492197,
+              534294.8111814735
+            ],
+            [
+              199304.33102103867,
+              534296.0653874235
+            ],
+            [
+              199303.5426172544,
+              534296.6963696647
+            ],
+            [
+              199312.01577942015,
+              534307.2816198624
+            ],
+            [
+              199313.02018424682,
+              534306.4774424784
+            ],
+            [
+              199314.44059106865,
+              534305.3404744732
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

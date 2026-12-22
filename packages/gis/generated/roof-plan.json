@@ -1,0 +1,4043 @@
+{
+  "sites": {
+    "B_13591": {
+      "note": "렉서 지붕의 양측 긴 패널 두 줄과 그 사이의 짧은 면, 남쪽 돌출부가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -11.0,
+          "y": 4.0,
+          "angle": 65,
+          "width": 22.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 10.0,
+          "y": 0.0,
+          "angle": 65,
+          "width": 22.5,
+          "depth": 4.5
+        },
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": 1.0,
+          "angle": -24,
+          "width": 10.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -1.5,
+          "y": -7.0,
+          "angle": -24,
+          "width": 10.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "deck",
+          "x": 0.5,
+          "y": 10.0,
+          "angle": -24,
+          "width": 10.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_3114": {
+      "note": "밝은 지붕 북동 끝의 짙은 사각 단차와 안쪽의 작은 흰 돌출부가 보인다. 안테나 세부 형상은 판독하지 않았다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 8.6,
+          "y": 3.0,
+          "angle": -32,
+          "width": 6.2,
+          "depth": 4.7
+        }
+      ]
+    },
+    "B_8144": {
+      "note": "북서쪽에 길게 놓인 짙은 패널과 가운데 사각 돌출부, 남동쪽의 열린 구역을 구분했다. 도로에서 개별 벽은 식별되지 않았다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -5.2,
+          "y": 7.67,
+          "angle": -40,
+          "width": 14.1,
+          "depth": 4.52
+        },
+        {
+          "kind": "core",
+          "x": 1.9500000000000002,
+          "y": 1.52,
+          "angle": -40,
+          "width": 4.16,
+          "depth": 5.32
+        },
+        {
+          "kind": "deck",
+          "x": 7.6,
+          "y": -7.83,
+          "angle": -40,
+          "width": 9.52,
+          "depth": 5.62
+        }
+      ]
+    },
+    "B_466": {
+      "note": "녹청색 평지붕의 북동쪽 작은 패널 격자와 흰색 남서쪽 직사각 돌출부만 식별했다. 거리에서 보이는 앞 건물의 상호는 제외했다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 2.12,
+          "y": 3.85,
+          "angle": -12,
+          "width": 3.75,
+          "depth": 3.39
+        },
+        {
+          "kind": "core",
+          "x": -1.42,
+          "y": -2.45,
+          "angle": -12,
+          "width": 4.24,
+          "depth": 2.68
+        }
+      ]
+    },
+    "B_11933": {
+      "note": "남서쪽 꺾임부 양쪽에 짧은 패널과 북동 방향의 긴 패널이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -6.0,
+          "y": -4.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": 10.0,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -13.0,
+          "y": -5.5,
+          "angle": -45,
+          "width": 10.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": -3.0,
+          "y": -15.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 8.0,
+          "y": 2.5,
+          "angle": 45,
+          "width": 18.0,
+          "depth": 3.8
+        }
+      ]
+    },
+    "B_11936": {
+      "note": "일자형 남동 가장자리에 긴 패널 띠와 밝은 양 끝단이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -11.5,
+          "y": -6.5,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": 14.5,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 0.5,
+          "y": -3.0,
+          "angle": 45,
+          "width": 31.0,
+          "depth": 4.5
+        }
+      ]
+    },
+    "B_11934": {
+      "note": "남서쪽 꺾임부 양쪽에 짧은 패널과 북동 방향의 긴 패널이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -6.0,
+          "y": -4.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": 10.0,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -13.0,
+          "y": -5.5,
+          "angle": -45,
+          "width": 10.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": -3.0,
+          "y": -15.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 8.0,
+          "y": 2.5,
+          "angle": 45,
+          "width": 18.0,
+          "depth": 3.8
+        }
+      ]
+    },
+    "B_11935": {
+      "note": "긴 대각선 패널은 중간에서 끊기고 남서쪽 날개 끝에 짧은 띠가 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -9.0,
+          "y": -7.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 10.0,
+          "y": 9.0,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -17.0,
+          "y": -12.0,
+          "angle": -45,
+          "width": 10.0,
+          "depth": 3.0
+        },
+        {
+          "kind": "panel",
+          "x": 1.0,
+          "y": -4.0,
+          "angle": 45,
+          "width": 9.0,
+          "depth": 3.5
+        },
+        {
+          "kind": "panel",
+          "x": 13.0,
+          "y": 6.0,
+          "angle": 45,
+          "width": 17.0,
+          "depth": 3.8
+        }
+      ]
+    },
+    "B_12458": {
+      "note": "남쪽의 긴 띠와 서쪽 세로 날개를 따라 나뉜 짧은 패널 열이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -2.0,
+          "y": 0.0,
+          "angle": 90,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 3.0,
+          "y": -8.0,
+          "angle": 0,
+          "width": 18.0,
+          "depth": 5.7
+        },
+        {
+          "kind": "panel",
+          "x": -4.2,
+          "y": 7.0,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 3.4
+        },
+        {
+          "kind": "panel",
+          "x": -4.2,
+          "y": 10.6,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 3.4
+        }
+      ]
+    },
+    "B_12459": {
+      "note": "남측 가로 패널 띠와 북쪽 중앙의 밝은 돌출부가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 4.0,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 5.4
+        },
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 21.6,
+          "depth": 5.4
+        }
+      ]
+    },
+    "B_12462": {
+      "note": "남쪽의 긴 띠와 서쪽 세로 날개를 따라 나뉜 짧은 패널 열이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -2.0,
+          "y": 0.0,
+          "angle": 90,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 3.0,
+          "y": -8.0,
+          "angle": 0,
+          "width": 18.0,
+          "depth": 5.7
+        },
+        {
+          "kind": "panel",
+          "x": -4.2,
+          "y": 7.0,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 3.4
+        },
+        {
+          "kind": "panel",
+          "x": -4.2,
+          "y": 10.6,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 3.4
+        },
+        {
+          "kind": "panel",
+          "x": -4.2,
+          "y": 14.2,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 3.4
+        }
+      ]
+    },
+    "B_12463": {
+      "note": "길게 이은 두 지붕에 각각 직사각 패널 띠와 작은 북측 돌출부가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -16.0,
+          "y": 5.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 14.5,
+          "y": 4.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -14.0,
+          "y": -1.0,
+          "angle": 0,
+          "width": 18.9,
+          "depth": 5.4
+        },
+        {
+          "kind": "panel",
+          "x": 14.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 23.0,
+          "depth": 5.8
+        }
+      ]
+    },
+    "B_12461": {
+      "note": "길게 이은 두 지붕에 각각 직사각 패널 띠와 작은 북측 돌출부가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -15.0,
+          "y": 4.5,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 15.0,
+          "y": 4.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -14.0,
+          "y": -1.0,
+          "angle": 0,
+          "width": 18.9,
+          "depth": 5.4
+        },
+        {
+          "kind": "panel",
+          "x": 14.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 23.0,
+          "depth": 5.8
+        }
+      ]
+    },
+    "B_12457": {
+      "note": "남측 가로 패널 띠와 북쪽 중앙의 밝은 돌출부가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 4.0,
+          "angle": 0,
+          "width": 6.3,
+          "depth": 5.4
+        },
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 21.6,
+          "depth": 5.4
+        }
+      ]
+    },
+    "B_12460": {
+      "note": "길게 이은 두 지붕에 각각 직사각 패널 띠와 작은 북측 돌출부가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -14.0,
+          "y": 4.5,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 12.5,
+          "y": 4.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -14.0,
+          "y": -1.0,
+          "angle": 0,
+          "width": 14.7,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 14.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 20.7,
+          "depth": 5.22
+        }
+      ]
+    },
+    "B_12307": {
+      "note": "RFHIC 동쪽 지붕에 세 가로 띠, 북서 모서리에 쌍팬 두 세트. 서쪽 날개 패널은 남쪽에 치우친다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": 1.0,
+          "y": 18.0,
+          "angle": 0,
+          "width": 13.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": 1.0,
+          "y": 7.0,
+          "angle": 0,
+          "width": 14.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": 22.0,
+          "y": 17.0,
+          "angle": 0,
+          "width": 16.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 22.0,
+          "y": 6.0,
+          "angle": 0,
+          "width": 24.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "panel",
+          "x": 22.0,
+          "y": -6.0,
+          "angle": 0,
+          "width": 24.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "panel",
+          "x": -28.0,
+          "y": -18.0,
+          "angle": 0,
+          "width": 16.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -32.0,
+          "y": -8.0,
+          "angle": 0,
+          "width": 7.0,
+          "depth": 12.0
+        },
+        {
+          "kind": "core",
+          "x": -27.0,
+          "y": 16.0,
+          "angle": 0,
+          "width": 9.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12394": {
+      "note": "C동 북쪽을 넓게 덮는 격자와 남서쪽의 설비가 보인다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": -5.0,
+          "y": -10.0,
+          "angle": 0,
+          "width": 10.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "core",
+          "x": -3.0,
+          "y": 1.0,
+          "angle": 0,
+          "width": 5.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": 8.0,
+          "angle": 0,
+          "width": 23.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "panel",
+          "x": 7.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 8.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": -10.0,
+          "y": -1.0,
+          "angle": 0,
+          "width": 4.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "deck",
+          "x": 7.0,
+          "y": -10.0,
+          "angle": 0,
+          "width": 7.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12393": {
+      "note": "B동 남쪽의 팬 열과 모서리 사각부, 서쪽의 작은 돌출부가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": -4.0,
+          "y": -13.0,
+          "angle": 0,
+          "width": 12.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "deck",
+          "x": 8.0,
+          "y": -13.0,
+          "angle": 0,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": -9.0,
+          "y": 3.0,
+          "angle": 90,
+          "width": 8.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 3.0,
+          "y": 4.0,
+          "angle": 0,
+          "width": 17.0,
+          "depth": 23.0
+        },
+        {
+          "kind": "panel",
+          "x": -8.5,
+          "y": 12.0,
+          "angle": 0,
+          "width": 5.6,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12397": {
+      "note": "G동은 중앙 밝은 ㄴ자 옥탑과 동쪽 두 팬 묶음, 서쪽 격자가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -6.0,
+          "y": 2.0,
+          "angle": 90,
+          "width": 10.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "fans",
+          "x": 13.0,
+          "y": 6.0,
+          "angle": 90,
+          "width": 13.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "fans",
+          "x": 5.0,
+          "y": -10.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -16.0,
+          "y": 0.0,
+          "angle": 0,
+          "width": 9.0,
+          "depth": 27.0
+        },
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": 11.0,
+          "angle": 0,
+          "width": 18.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": -10.0,
+          "angle": 0,
+          "width": 12.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_12392": {
+      "note": "A동은 남동쪽에 길게 모인 팬과 중앙의 작은 돌출부가 보인다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": 8.0,
+          "y": -7.0,
+          "angle": 90,
+          "width": 12.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": -6.0,
+          "y": 0.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": 10.0,
+          "angle": 0,
+          "width": 11.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": -4.0,
+          "y": -10.0,
+          "angle": 0,
+          "width": 13.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": 7.0,
+          "y": 5.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "deck",
+          "x": 7.0,
+          "y": 12.0,
+          "angle": 0,
+          "width": 8.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12401": {
+      "note": "중앙의 긴 옥탑과 남서쪽 패널과 남동 가장자리의 짧은 띠이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 0.0,
+          "angle": -60,
+          "width": 12.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": -3.0,
+          "angle": -60,
+          "width": 10.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 4.0,
+          "y": -10.0,
+          "angle": 30,
+          "width": 10.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12398": {
+      "note": "중앙의 긴 옥탑과 북동·남서에 나뉜 패널이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 0.0,
+          "angle": -60,
+          "width": 12.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": -3.0,
+          "angle": -60,
+          "width": 10.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 6.5,
+          "y": 5.5,
+          "angle": -60,
+          "width": 10.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12396": {
+      "note": "E동 북서쪽 두 설비군, 동쪽 패널 띠와 밝은 남동 덮개.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": -9.0,
+          "y": 10.5,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "fans",
+          "x": 0.0,
+          "y": 10.5,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "core",
+          "x": -4.0,
+          "y": -3.0,
+          "angle": 90,
+          "width": 6.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 10.0,
+          "y": 8.0,
+          "angle": 0,
+          "width": 10.0,
+          "depth": 16.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": -11.0,
+          "angle": 0,
+          "width": 16.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": 10.0,
+          "y": -8.0,
+          "angle": 0,
+          "width": 8.0,
+          "depth": 12.0
+        }
+      ]
+    },
+    "B_12400": {
+      "note": "중앙의 긴 옥탑과 북동·남서에 나뉜 패널이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 0.0,
+          "angle": -60,
+          "width": 12.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": -3.0,
+          "angle": -60,
+          "width": 10.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 6.5,
+          "y": 5.5,
+          "angle": -60,
+          "width": 10.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12395": {
+      "note": "D동 패널은 북쪽과 남쪽으로 나뉜다. 서쪽 팬 두 곳과 동쪽 어두운 구역이 있다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": -13.0,
+          "y": 10.0,
+          "angle": 0,
+          "width": 5.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "fans",
+          "x": -13.0,
+          "y": -10.0,
+          "angle": 0,
+          "width": 5.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -3.0,
+          "y": 3.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 3.0,
+          "y": 11.0,
+          "angle": 0,
+          "width": 23.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": -7.0,
+          "angle": 0,
+          "width": 16.0,
+          "depth": 13.0
+        },
+        {
+          "kind": "deck",
+          "x": 12.0,
+          "y": -2.0,
+          "angle": 0,
+          "width": 6.0,
+          "depth": 12.0
+        }
+      ]
+    },
+    "B_12399": {
+      "note": "중앙의 긴 옥탑과 남서쪽 패널과 남동 가장자리의 짧은 띠이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 0.0,
+          "angle": -60,
+          "width": 12.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": -3.0,
+          "angle": -60,
+          "width": 10.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 4.0,
+          "y": -10.0,
+          "angle": 30,
+          "width": 10.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_11411": {
+      "note": "북서쪽 큰 패널 면, 북동쪽 두 단의 사각 배열과 남쪽 두 줄, 가운데 연결부의 작은 직사각형 설비군을 구분했다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -15.0,
+          "y": 25.5,
+          "angle": -27.4,
+          "width": 18.9,
+          "depth": 21.6
+        },
+        {
+          "kind": "panel",
+          "x": 14.0,
+          "y": 16.0,
+          "angle": -27.4,
+          "width": 17.0,
+          "depth": 3.6
+        },
+        {
+          "kind": "panel",
+          "x": 10.0,
+          "y": 8.0,
+          "angle": -27.4,
+          "width": 17.0,
+          "depth": 6.2
+        },
+        {
+          "kind": "panel",
+          "x": 31.0,
+          "y": 1.2,
+          "angle": -27.4,
+          "width": 12.0,
+          "depth": 5.2
+        },
+        {
+          "kind": "panel",
+          "x": 32.0,
+          "y": -7.3,
+          "angle": -27.4,
+          "width": 21.0,
+          "depth": 7.2
+        },
+        {
+          "kind": "core",
+          "x": 11.0,
+          "y": -3.0,
+          "angle": -27,
+          "width": 7.4,
+          "depth": 4.3
+        },
+        {
+          "kind": "fans",
+          "x": 5.0,
+          "y": -10.0,
+          "angle": -27,
+          "width": 6.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -17.0,
+          "y": -16.0,
+          "angle": -27.4,
+          "width": 27.0,
+          "depth": 4.6
+        },
+        {
+          "kind": "panel",
+          "x": -18.5,
+          "y": -21.0,
+          "angle": -27.4,
+          "width": 31.5,
+          "depth": 5.25
+        },
+        {
+          "kind": "panel",
+          "x": 15.0,
+          "y": -32.0,
+          "angle": -27.4,
+          "width": 24.0,
+          "depth": 8.4
+        }
+      ]
+    },
+    "B_11751": {
+      "note": "흰 지붕 남측에 길이가 다른 세 줄의 패널, 북서쪽 분리된 직사각 배열과 북동쪽 작은 옥탑이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -1.0,
+          "y": 15.0,
+          "angle": -27,
+          "width": 16.2,
+          "depth": 10.8
+        },
+        {
+          "kind": "core",
+          "x": 17.0,
+          "y": 6.0,
+          "angle": -27,
+          "width": 7.2,
+          "depth": 4.4
+        },
+        {
+          "kind": "panel",
+          "x": 3.0,
+          "y": -8.6,
+          "angle": -27,
+          "width": 20.0,
+          "depth": 3.4
+        },
+        {
+          "kind": "panel",
+          "x": -3.6,
+          "y": -11.0,
+          "angle": -27,
+          "width": 29.0,
+          "depth": 3.4
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": -16.0,
+          "angle": -27,
+          "width": 28.0,
+          "depth": 3.4
+        }
+      ]
+    },
+    "B_10820": {
+      "note": "서쪽 날개의 짙은 패널 구역과 꺾임부 안쪽 밝은 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -19.0,
+          "y": 14.0,
+          "angle": -28,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 16.0,
+          "y": -4.0,
+          "angle": 62,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -22.0,
+          "y": 7.0,
+          "angle": -28,
+          "width": 7.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": -2.0,
+          "angle": -28,
+          "width": 22.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_10818": {
+      "note": "밝은 지붕과 안쪽 두 돌출부가 보인다. 뚜렷한 패널은 판독되지 않았다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -9.5,
+          "y": 7.5,
+          "angle": -29,
+          "width": 8.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.5,
+          "y": -0.5,
+          "angle": 63,
+          "width": 6.0,
+          "depth": 4.2
+        }
+      ]
+    },
+    "B_10819": {
+      "note": "동쪽 날개에 나뉜 짙은 패널, 서쪽은 밝은 바닥이다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": 8.0,
+          "angle": -28,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 8.5,
+          "y": -0.5,
+          "angle": 63,
+          "width": 4.2,
+          "depth": 2.94
+        },
+        {
+          "kind": "panel",
+          "x": 14.0,
+          "y": 0.0,
+          "angle": 63,
+          "width": 16.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 17.0,
+          "y": 10.5,
+          "angle": 63,
+          "width": 5.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_10814": {
+      "note": "서쪽 날개 위에 길이가 다른 두 패널 구역, 동단에 밝은 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -9.5,
+          "y": 7.5,
+          "angle": -28,
+          "width": 8.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 12.0,
+          "y": 0.0,
+          "angle": 62,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -17.0,
+          "y": 6.0,
+          "angle": -28,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -3.5,
+          "y": -0.5,
+          "angle": -28,
+          "width": 14.0,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_10817": {
+      "note": "흰색 격자 프레임이 ㄴ자 지붕의 남쪽과 북서쪽 끝에 따로 있다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -2.0,
+          "y": 1.0,
+          "angle": 22,
+          "width": 7.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "lattice",
+          "x": 1.0,
+          "y": -5.5,
+          "angle": 22,
+          "width": 19.2,
+          "depth": 4.0
+        },
+        {
+          "kind": "lattice",
+          "x": -7.0,
+          "y": 9.0,
+          "angle": 22,
+          "width": 12.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_10821": {
+      "note": "흰색 격자 프레임이 ㄴ자 지붕의 남쪽과 북서쪽 끝에 따로 있다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -2.0,
+          "y": 1.0,
+          "angle": 22,
+          "width": 7.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "lattice",
+          "x": 1.0,
+          "y": -5.5,
+          "angle": 22,
+          "width": 19.2,
+          "depth": 4.0
+        },
+        {
+          "kind": "lattice",
+          "x": -7.0,
+          "y": 9.0,
+          "angle": 22,
+          "width": 12.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_10822": {
+      "note": "흰색 격자 프레임이 ㄴ자 지붕의 남쪽과 북서쪽 끝에 따로 있다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -2.0,
+          "y": 1.0,
+          "angle": 22,
+          "width": 7.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "lattice",
+          "x": 1.0,
+          "y": -5.5,
+          "angle": 22,
+          "width": 19.2,
+          "depth": 4.0
+        },
+        {
+          "kind": "lattice",
+          "x": -7.0,
+          "y": 9.0,
+          "angle": 22,
+          "width": 12.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_11696": {
+      "note": "남서쪽 긴 날개에 옥탑 두 곳과 동단의 짧은 날개가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -15.5,
+          "y": 6.5,
+          "angle": -28,
+          "width": 7.2,
+          "depth": 4.0
+        },
+        {
+          "kind": "core",
+          "x": 14.5,
+          "y": -5.5,
+          "angle": -28,
+          "width": 7.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_11691": {
+      "note": "남북으로 긴 밝은 동측 날개와 그 안쪽의 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 10.0,
+          "y": 12.0,
+          "angle": 60,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": -7.0,
+          "y": -9.0,
+          "angle": -30,
+          "width": 6.0,
+          "depth": 4.2
+        }
+      ]
+    },
+    "B_11694": {
+      "note": "서쪽의 긴 패널 띠, 북측 돌출부 두 곳이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -10.0,
+          "y": 7.5,
+          "angle": -28,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": -1.0,
+          "angle": 61,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -8.0,
+          "y": 1.0,
+          "angle": -28,
+          "width": 20.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_11695": {
+      "note": "꺾임부 남동 가장자리에 짧은 패널 구간만 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -10.0,
+          "y": 7.5,
+          "angle": -28,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": -1.0,
+          "angle": 61,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 9.0,
+          "y": -8.5,
+          "angle": -28,
+          "width": 11.0,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_11692": {
+      "note": "동쪽 날개 바깥을 따라 가늘고 긴 패널 띠가 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 3.5,
+          "y": -0.5,
+          "angle": 60,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 9.0,
+          "y": 1.0,
+          "angle": 61,
+          "width": 23.0,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_11693": {
+      "note": "밝은 지붕과 중앙 접합부 돌출 구조가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 3.5,
+          "y": -1.5,
+          "angle": 61,
+          "width": 8.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_11453": {
+      "note": "북서쪽 긴 패널 띠와 남쪽 꺾임부 안쪽 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -6.5,
+          "y": 9.5,
+          "angle": -39,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 10.0,
+          "y": -9.0,
+          "angle": -63,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -8.0,
+          "y": 5.5,
+          "angle": -39,
+          "width": 18.2,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_11455": {
+      "note": "북서와 북동 날개에 각각 밝은 옥탑이 있고 지붕은 대부분 비어 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -12.5,
+          "y": 7.5,
+          "angle": -28,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": 11.0,
+          "y": -5.5,
+          "angle": -39,
+          "width": 4.9,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_11452": {
+      "note": "판상형 지붕의 북동 측에 간격을 둔 두 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -10.0,
+          "y": 13.0,
+          "angle": -39,
+          "width": 8.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": 13.0,
+          "y": -7.5,
+          "angle": -39,
+          "width": 8.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_11456": {
+      "note": "작은 ㄴ자형 지붕의 안쪽에 밝은 돌출부가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 1.0,
+          "y": 1.0,
+          "angle": 53,
+          "width": 6.0,
+          "depth": 4.2
+        }
+      ]
+    },
+    "B_11454": {
+      "note": "동남 가장자리에 두 패널 구역, 북서쪽 밝은 돌출부가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -16.0,
+          "y": 11.5,
+          "angle": -28,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": 13.0,
+          "y": -4.0,
+          "angle": -37,
+          "width": 3.6,
+          "depth": 2.52
+        },
+        {
+          "kind": "panel",
+          "x": 1.0,
+          "y": -4.0,
+          "angle": -39,
+          "width": 14.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 13.0,
+          "y": -14.0,
+          "angle": -39,
+          "width": 9.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_11956": {
+      "note": "짧은 대각선 패널 한 줄과 안쪽 돌출부가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 1.0,
+          "y": 2.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -1.0,
+          "y": -3.5,
+          "angle": -45,
+          "width": 14.0,
+          "depth": 2.6
+        }
+      ]
+    },
+    "B_11955": {
+      "note": "흰 사각 테두리 안에 패널 두 묶음과 북동 방향 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 6.5,
+          "y": 2.5,
+          "angle": 45,
+          "width": 7.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -7.0,
+          "y": 0.0,
+          "angle": -45,
+          "width": 5.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": -2.0,
+          "y": -5.0,
+          "angle": -45,
+          "width": 5.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_11960": {
+      "note": "긴 남서쪽 가장자리에 떨어진 패널 네 묶음이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -12.0,
+          "y": 12.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": -8.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -18.0,
+          "y": 11.0,
+          "angle": -45,
+          "width": 5.7,
+          "depth": 3.7
+        },
+        {
+          "kind": "panel",
+          "x": -11.0,
+          "y": 4.0,
+          "angle": -45,
+          "width": 5.7,
+          "depth": 3.7
+        },
+        {
+          "kind": "panel",
+          "x": -3.5,
+          "y": -2.0,
+          "angle": -45,
+          "width": 5.7,
+          "depth": 3.7
+        },
+        {
+          "kind": "panel",
+          "x": 1.5,
+          "y": -7.5,
+          "angle": -45,
+          "width": 5.13,
+          "depth": 3.33
+        }
+      ]
+    },
+    "B_11954": {
+      "note": "남동측 판상동의 두 돌출부와 짧은 패널 구역이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -9.5,
+          "y": 12.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 11.0,
+          "y": -8.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -4.0,
+          "y": 0.0,
+          "angle": -45,
+          "width": 7.0,
+          "depth": 3.0
+        },
+        {
+          "kind": "panel",
+          "x": 9.0,
+          "y": -13.0,
+          "angle": -45,
+          "width": 7.0,
+          "depth": 3.0
+        }
+      ]
+    },
+    "B_11958": {
+      "note": "흰 사각 테두리 안에 패널 두 묶음과 북동 방향 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 6.5,
+          "y": 2.5,
+          "angle": 45,
+          "width": 7.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -7.0,
+          "y": 0.0,
+          "angle": -45,
+          "width": 5.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": -2.0,
+          "y": -5.0,
+          "angle": -45,
+          "width": 5.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_11957": {
+      "note": "흰 사각 테두리 안에 패널 두 묶음과 북동 방향 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 5.0,
+          "y": 4.0,
+          "angle": 45,
+          "width": 7.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -7.0,
+          "y": 0.0,
+          "angle": -45,
+          "width": 5.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": -2.0,
+          "y": -5.0,
+          "angle": -45,
+          "width": 5.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_11959": {
+      "note": "긴 남서쪽 가장자리에 떨어진 패널 네 묶음이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -12.0,
+          "y": 12.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": -8.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -18.0,
+          "y": 11.0,
+          "angle": -45,
+          "width": 5.7,
+          "depth": 3.7
+        },
+        {
+          "kind": "panel",
+          "x": -11.0,
+          "y": 4.0,
+          "angle": -45,
+          "width": 5.7,
+          "depth": 3.7
+        },
+        {
+          "kind": "panel",
+          "x": -4.0,
+          "y": -3.0,
+          "angle": -45,
+          "width": 5.7,
+          "depth": 3.7
+        },
+        {
+          "kind": "panel",
+          "x": 4.0,
+          "y": -9.0,
+          "angle": -45,
+          "width": 5.13,
+          "depth": 3.33
+        }
+      ]
+    },
+    "B_12811": {
+      "note": "광동과천타워는 북측 패널과 동쪽 팬 열, 남쪽의 밝은 돌출부 두 곳이 보인다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": 9.0,
+          "angle": -17,
+          "width": 17.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "fans",
+          "x": 13.0,
+          "y": 3.0,
+          "angle": 73,
+          "width": 11.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": -9.0,
+          "angle": -17,
+          "width": 4.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -5.0,
+          "y": -9.0,
+          "angle": -17,
+          "width": 5.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "deck",
+          "x": -2.0,
+          "y": 0.0,
+          "angle": -17,
+          "width": 17.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12832": {
+      "note": "금강공업 북쪽 긴 띠와 중앙·남서의 두 패널 면, 남동쪽 사각 구역이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 1.0,
+          "y": 12.0,
+          "angle": -17,
+          "width": 25.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "panel",
+          "x": 5.0,
+          "y": 1.0,
+          "angle": -17,
+          "width": 19.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": -12.0,
+          "y": -7.0,
+          "angle": 73,
+          "width": 15.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "fans",
+          "x": -11.5,
+          "y": 7.5,
+          "angle": 73,
+          "width": 9.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "deck",
+          "x": 6.0,
+          "y": -11.0,
+          "angle": -17,
+          "width": 10.0,
+          "depth": 7.0
+        }
+      ]
+    },
+    "B_12851": {
+      "note": "DX타워 중앙 패널, 북쪽 개방 격자, 남쪽 팬 열과 동쪽 흰색 테두리를 참고했다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": 0.0,
+          "angle": -16,
+          "width": 20.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "lattice",
+          "x": -5.0,
+          "y": 12.0,
+          "angle": -16,
+          "width": 28.8,
+          "depth": 6.3
+        },
+        {
+          "kind": "fans",
+          "x": -1.0,
+          "y": -10.5,
+          "angle": -16,
+          "width": 25.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "lattice",
+          "x": -21.0,
+          "y": 0.5,
+          "angle": 74,
+          "width": 17.5,
+          "depth": 4.9
+        },
+        {
+          "kind": "core",
+          "x": 19.5,
+          "y": -5.0,
+          "angle": 74,
+          "width": 22.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_12151": {
+      "note": "케이사인 동쪽은 구획한 테라스, 서측 중앙에 패널과 양끝 설비가 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -8.0,
+          "y": 12.0,
+          "angle": -17,
+          "width": 6.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": -7.0,
+          "y": 0.0,
+          "angle": 73,
+          "width": 12.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -8.5,
+          "y": -11.0,
+          "angle": -17,
+          "width": 4.2,
+          "depth": 4.2
+        },
+        {
+          "kind": "deck",
+          "x": 5.0,
+          "y": 1.0,
+          "angle": 73,
+          "width": 29.0,
+          "depth": 10.0
+        }
+      ]
+    },
+    "B_13454": {
+      "note": "GF는 남서쪽 쌍팬과 남쪽에 분리된 패널 두 열, 중앙에 밝은 장방형 설비가 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": -14.0,
+          "y": -8.0,
+          "angle": -17,
+          "width": 7.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -3.0,
+          "y": -12.0,
+          "angle": -17,
+          "width": 12.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "panel",
+          "x": 8.0,
+          "y": -14.0,
+          "angle": 73,
+          "width": 10.8,
+          "depth": 5.4
+        },
+        {
+          "kind": "core",
+          "x": -3.0,
+          "y": 2.0,
+          "angle": -17,
+          "width": 23.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "deck",
+          "x": -10.0,
+          "y": 11.5,
+          "angle": 73,
+          "width": 6.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12651": {
+      "note": "디엠은 남쪽 중앙 정사각형에 가까운 패널, 동측 설비 열과 서쪽의 긴 빈 구역.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 0.0,
+          "y": -9.0,
+          "angle": -17,
+          "width": 16.0,
+          "depth": 14.0
+        },
+        {
+          "kind": "deck",
+          "x": -11.0,
+          "y": 4.0,
+          "angle": 73,
+          "width": 24.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "core",
+          "x": 13.0,
+          "y": -1.0,
+          "angle": -17,
+          "width": 5.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "fans",
+          "x": 10.0,
+          "y": -13.0,
+          "angle": 73,
+          "width": 8.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12091": {
+      "note": "서측의 긴 짙은 배열과 북·동쪽 장비열, 꺾인 외곽 정원을 구분했다. 스퀘어가든의 안쪽 벽은 영상상 추정이며 모형 지표면 아래의 지하층은 생략했다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -34.0,
+          "y": -8.5,
+          "angle": 105,
+          "width": 56.0,
+          "depth": 16.6
+        },
+        {
+          "kind": "core",
+          "x": -18.0,
+          "y": 11.0,
+          "angle": 15,
+          "width": 9.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "vent",
+          "x": 1.0,
+          "y": 16.0,
+          "angle": 15,
+          "width": 22.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "core",
+          "x": 24.0,
+          "y": 18.0,
+          "angle": -10,
+          "width": 4.5,
+          "depth": 8.0
+        },
+        {
+          "kind": "vent",
+          "x": 16.0,
+          "y": -14.0,
+          "angle": 80,
+          "width": 24.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "core",
+          "x": 21.0,
+          "y": 5.0,
+          "angle": -10,
+          "width": 7.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "garden",
+          "x": 21.0,
+          "y": -35.0,
+          "angle": -13,
+          "width": 14.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "garden",
+          "x": 32.0,
+          "y": 28.0,
+          "angle": -10,
+          "width": 9.0,
+          "depth": 13.0
+        },
+        {
+          "kind": "garden",
+          "x": -14.0,
+          "y": 26.0,
+          "angle": 15,
+          "width": 24.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12971": {
+      "note": "휴온스는 북서쪽 두 팬 묶음, 동쪽 통로, 서쪽 옥탑과 남쪽에서 중앙을 감싸는 패널이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "fans",
+          "x": -13.0,
+          "y": 10.0,
+          "angle": 15,
+          "width": 17.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": 0.0,
+          "angle": 15,
+          "width": 11.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": -7.0,
+          "y": -10.0,
+          "angle": 15,
+          "width": 29.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": 1.0,
+          "y": 4.0,
+          "angle": 15,
+          "width": 6.3,
+          "depth": 15.4
+        },
+        {
+          "kind": "deck",
+          "x": 13.0,
+          "y": 5.0,
+          "angle": 15,
+          "width": 8.0,
+          "depth": 25.0
+        },
+        {
+          "kind": "core",
+          "x": 22.0,
+          "y": -2.5,
+          "angle": 15,
+          "width": 5.0,
+          "depth": 7.0
+        }
+      ]
+    },
+    "B_12292": {
+      "note": "어반허브는 중앙의 긴 안뜰을 두고 북쪽에 두 줄, 남쪽 양 끝에 두 패널 구역이 있다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -34.0,
+          "y": 39.0,
+          "angle": 15,
+          "width": 49.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": 15.0,
+          "y": 52.0,
+          "angle": 15,
+          "width": 32.2,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": -20.0,
+          "y": -49.0,
+          "angle": 15,
+          "width": 27.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "panel",
+          "x": 24.0,
+          "y": -38.0,
+          "angle": 15,
+          "width": 28.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "core",
+          "x": -33.0,
+          "y": 12.0,
+          "angle": 105,
+          "width": 27.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "core",
+          "x": 21.0,
+          "y": 33.0,
+          "angle": 15,
+          "width": 23.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "deck",
+          "x": -46.0,
+          "y": 6.0,
+          "angle": 105,
+          "width": 35.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "deck",
+          "x": 34.0,
+          "y": 17.0,
+          "angle": 105,
+          "width": 14.4,
+          "depth": 8.0
+        },
+        {
+          "kind": "core",
+          "x": -6.5,
+          "y": -30.5,
+          "angle": 15,
+          "width": 14.4,
+          "depth": 3.6
+        }
+      ]
+    },
+    "B_12251": {
+      "note": "두 옥탑과 각 동의 짙은 패널 두 줄, 남동쪽 ㄱ자 모양의 녹지를 비교했다. 저층 연결부는 비워 두었다. 패널 수와 폭은 근사치다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -21.0,
+          "y": 9.0,
+          "angle": 62.2,
+          "width": 24.0,
+          "depth": 12.0
+        },
+        {
+          "kind": "core",
+          "x": 13.0,
+          "y": -7.0,
+          "angle": 62.2,
+          "width": 24.0,
+          "depth": 12.0
+        },
+        {
+          "kind": "panel",
+          "x": -42.6,
+          "y": 6.1,
+          "angle": -27.8,
+          "width": 17.0,
+          "depth": 5.6
+        },
+        {
+          "kind": "panel",
+          "x": -36.2,
+          "y": 18.2,
+          "angle": -27.8,
+          "width": 17.0,
+          "depth": 5.6
+        },
+        {
+          "kind": "panel",
+          "x": 28.7,
+          "y": -16.6,
+          "angle": -27.8,
+          "width": 17.0,
+          "depth": 5.6
+        },
+        {
+          "kind": "panel",
+          "x": 35.6,
+          "y": -3.4,
+          "angle": -27.8,
+          "width": 17.0,
+          "depth": 5.6
+        },
+        {
+          "kind": "deck",
+          "x": -31.6,
+          "y": 5.6,
+          "angle": 62.2,
+          "width": 12.0,
+          "depth": 2.2
+        },
+        {
+          "kind": "deck",
+          "x": 23.4,
+          "y": -4.9,
+          "angle": 62.2,
+          "width": 19.0,
+          "depth": 2.3
+        },
+        {
+          "kind": "garden",
+          "x": 19.8,
+          "y": -35.6,
+          "angle": -27.8,
+          "width": 22.8,
+          "depth": 6.7
+        },
+        {
+          "kind": "garden",
+          "x": 33.3,
+          "y": -30.7,
+          "angle": 62.2,
+          "width": 13.3,
+          "depth": 4.4
+        }
+      ]
+    },
+    "B_12252": {
+      "note": "완공 후 항공영상에서 두 타워의 긴 밝은 옥탑과 양 끝의 짙은 패널 띠, 북쪽 설비 두 묶음씩을 확인했다. 북서쪽 타워의 넓은 녹지와 남동쪽 타워의 작은 녹지는 각각 두 구역으로 구분했다. 통풍구와 팬의 세부 형태는 추정이다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -22.3,
+          "y": 8.0,
+          "angle": 62.63,
+          "width": 23.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": -31.7,
+          "y": -10.3,
+          "angle": -27.37,
+          "width": 19.0,
+          "depth": 3.6
+        },
+        {
+          "kind": "panel",
+          "x": -12.1,
+          "y": 27.5,
+          "angle": -27.37,
+          "width": 18.7,
+          "depth": 3.6
+        },
+        {
+          "kind": "vent",
+          "x": -18.9,
+          "y": 24.0,
+          "angle": -27.37,
+          "width": 6.8,
+          "depth": 4.5
+        },
+        {
+          "kind": "fans",
+          "x": -11.0,
+          "y": 20.1,
+          "angle": -27.37,
+          "width": 6.6,
+          "depth": 4.2
+        },
+        {
+          "kind": "garden",
+          "x": -28.9,
+          "y": 13.6,
+          "angle": 62.63,
+          "width": 16.8,
+          "depth": 4.6
+        },
+        {
+          "kind": "garden",
+          "x": -13.8,
+          "y": 5.8,
+          "angle": 62.63,
+          "width": 16.8,
+          "depth": 4.6
+        },
+        {
+          "kind": "core",
+          "x": 16.4,
+          "y": -12.1,
+          "angle": 62.63,
+          "width": 23.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": 6.9,
+          "y": -30.3,
+          "angle": -27.37,
+          "width": 19.0,
+          "depth": 3.6
+        },
+        {
+          "kind": "panel",
+          "x": 26.5,
+          "y": 7.5,
+          "angle": -27.37,
+          "width": 18.7,
+          "depth": 3.6
+        },
+        {
+          "kind": "vent",
+          "x": 19.7,
+          "y": 4.0,
+          "angle": -27.37,
+          "width": 6.8,
+          "depth": 4.5
+        },
+        {
+          "kind": "fans",
+          "x": 27.6,
+          "y": 0.1,
+          "angle": -27.37,
+          "width": 6.6,
+          "depth": 4.2
+        },
+        {
+          "kind": "garden",
+          "x": 11.3,
+          "y": -3.6,
+          "angle": 62.63,
+          "width": 10.2,
+          "depth": 3.5
+        },
+        {
+          "kind": "garden",
+          "x": 26.3,
+          "y": -11.3,
+          "angle": 62.63,
+          "width": 10.2,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_11272": {
+      "note": "실제 고층부 폭에 맞춰 가운데 긴 패널열과 북측 별도 배열, 양 끝 옥탑, 동쪽 ㄱ자형 설비군과 남동쪽 원형 표식을 나눴다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -9.783,
+          "y": -0.312,
+          "angle": -31.105,
+          "width": 53.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "panel",
+          "x": 3.215,
+          "y": 6.327,
+          "angle": -31.105,
+          "width": 34.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "core",
+          "x": -37.146,
+          "y": 17.248,
+          "angle": -31.105,
+          "width": 7.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": 17.911,
+          "y": -15.387,
+          "angle": -31.105,
+          "width": 6.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "fans",
+          "x": 23.762,
+          "y": -7.238,
+          "angle": -31.105,
+          "width": 11.0,
+          "depth": 5.1
+        },
+        {
+          "kind": "fans",
+          "x": 29.416,
+          "y": -16.255,
+          "angle": 58.895,
+          "width": 11.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "circle",
+          "x": 18.827,
+          "y": -26.451,
+          "angle": -31.105,
+          "width": 10.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "garden",
+          "x": -33.966,
+          "y": 4.129,
+          "angle": -31.105,
+          "width": 16.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_11552": {
+      "note": "남쪽 타워의 남서 면을 따른 패널열, 서쪽 H 표식과 설비군, 동쪽 코너 배열, 북동편 녹지를 분리했다. 수변 날개 옥상은 2층 높이로 추정했다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -24.0,
+          "y": 17.0,
+          "angle": -38,
+          "width": 17.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "circle",
+          "x": -34.0,
+          "y": 8.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "fans",
+          "x": -41.0,
+          "y": 0.0,
+          "angle": -38,
+          "width": 7.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "fans",
+          "x": -32.0,
+          "y": -9.0,
+          "angle": -38,
+          "width": 15.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -24.0,
+          "y": -1.0,
+          "angle": -38,
+          "width": 12.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "core",
+          "x": -10.0,
+          "y": -8.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": 3.0,
+          "y": -17.0,
+          "angle": -38,
+          "width": 11.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "fans",
+          "x": 16.0,
+          "y": -23.0,
+          "angle": -38,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -4.0,
+          "y": -30.0,
+          "angle": -38,
+          "width": 54.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": 21.0,
+          "y": -34.0,
+          "angle": -38,
+          "width": 9.6,
+          "depth": 5.4
+        },
+        {
+          "kind": "panel",
+          "x": 30.0,
+          "y": -22.0,
+          "angle": 52,
+          "width": 12.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "garden",
+          "x": -1.0,
+          "y": 6.0,
+          "angle": -38,
+          "width": 24.0,
+          "depth": 4.5
+        },
+        {
+          "kind": "garden",
+          "x": 23.0,
+          "y": 34.0,
+          "angle": 83,
+          "width": 40.0,
+          "depth": 11.0
+        }
+      ]
+    },
+    "B_11551": {
+      "note": "북쪽 타워는 녹지 테두리와 중앙 두 패널, 서측 H와 두 줄 팬, 남서쪽 두 긴 배열로 보인다. 동쪽 테라스는 2층 높이로 추정했다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -29.5,
+          "y": -28.0,
+          "angle": -38,
+          "width": 35.1,
+          "depth": 7.2
+        },
+        {
+          "kind": "panel",
+          "x": -23.0,
+          "y": -19.0,
+          "angle": -38,
+          "width": 35.1,
+          "depth": 7.2
+        },
+        {
+          "kind": "panel",
+          "x": -23.0,
+          "y": -3.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 12.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": 20.0,
+          "angle": -38,
+          "width": 10.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "panel",
+          "x": -4.0,
+          "y": -9.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "panel",
+          "x": 2.0,
+          "y": 0.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "core",
+          "x": -12.0,
+          "y": 9.0,
+          "angle": -38,
+          "width": 10.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "circle",
+          "x": -23.0,
+          "y": 17.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "fans",
+          "x": -29.0,
+          "y": 6.0,
+          "angle": -38,
+          "width": 9.0,
+          "depth": 3.6
+        },
+        {
+          "kind": "fans",
+          "x": -34.0,
+          "y": -1.0,
+          "angle": -38,
+          "width": 10.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "garden",
+          "x": -3.0,
+          "y": 35.0,
+          "angle": -38,
+          "width": 21.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "garden",
+          "x": 19.0,
+          "y": 16.0,
+          "angle": 52,
+          "width": 24.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "garden",
+          "x": 45.0,
+          "y": -9.0,
+          "angle": -38,
+          "width": 20.0,
+          "depth": 10.0
+        }
+      ]
+    },
+    "B_11711": {
+      "note": "남서측 패널의 꺾인 끝과 북서측에 나란한 두 팬 열, 동쪽 밝은 작은 설비와 테라스가 보인다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -10.0,
+          "y": 1.0,
+          "angle": -31,
+          "width": 39.2,
+          "depth": 13.0
+        },
+        {
+          "kind": "panel",
+          "x": -13.0,
+          "y": -9.0,
+          "angle": -31,
+          "width": 23.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "fans",
+          "x": -18.0,
+          "y": 20.0,
+          "angle": -31,
+          "width": 9.0,
+          "depth": 6.2
+        },
+        {
+          "kind": "fans",
+          "x": -6.0,
+          "y": 13.0,
+          "angle": -31,
+          "width": 14.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "vent",
+          "x": 10.0,
+          "y": 5.0,
+          "angle": -31,
+          "width": 13.0,
+          "depth": 5.7
+        },
+        {
+          "kind": "deck",
+          "x": 20.0,
+          "y": -9.0,
+          "angle": -31,
+          "width": 9.0,
+          "depth": 15.0
+        },
+        {
+          "kind": "garden",
+          "x": 22.25,
+          "y": -26.91,
+          "angle": -31,
+          "width": 9.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_12551": {
+      "note": "크리에이션타워는 안쪽 녹지와 길게 꺾이는 서쪽 날개의 격자, 남쪽 끝의 두 팬이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -20.0,
+          "y": 15.0,
+          "angle": -64,
+          "width": 18.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "panel",
+          "x": -10.0,
+          "y": -2.0,
+          "angle": -64,
+          "width": 15.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "panel",
+          "x": 1.0,
+          "y": -18.0,
+          "angle": -56,
+          "width": 15.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "fans",
+          "x": 9.0,
+          "y": -28.0,
+          "angle": -57,
+          "width": 7.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "deck",
+          "x": 8.0,
+          "y": 2.0,
+          "angle": -16,
+          "width": 10.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "panel",
+          "x": -3.0,
+          "y": 15.0,
+          "angle": -60,
+          "width": 14.0,
+          "depth": 7.0
+        }
+      ]
+    },
+    "B_11853": {
+      "note": "A동과 B동의 옥탑 및 패널 배열, B동 북동쪽 H 표식, 중간 3층 정원의 유리 채광부를 지붕 평면과 준공 사진에 맞춰 나눴다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 11.297,
+          "y": -49.318,
+          "angle": -16.45,
+          "width": 48.2,
+          "depth": 5.9
+        },
+        {
+          "kind": "panel",
+          "x": 13.421,
+          "y": -42.125,
+          "angle": -16.45,
+          "width": 48.2,
+          "depth": 5.9
+        },
+        {
+          "kind": "panel",
+          "x": -4.849,
+          "y": -28.076,
+          "angle": -16.45,
+          "width": 5.8,
+          "depth": 5.3
+        },
+        {
+          "kind": "core",
+          "x": 2.897,
+          "y": -27.444,
+          "angle": -16.45,
+          "width": 7.0,
+          "depth": 9.8
+        },
+        {
+          "kind": "panel",
+          "x": 33.034,
+          "y": -39.262,
+          "angle": -16.45,
+          "width": 12.6,
+          "depth": 5.3
+        },
+        {
+          "kind": "circle",
+          "x": 36.591,
+          "y": 26.107,
+          "angle": -16.45,
+          "width": 9.8,
+          "depth": 9.8
+        },
+        {
+          "kind": "lattice",
+          "x": 12.958,
+          "y": 33.293,
+          "angle": -16.45,
+          "width": 36.7,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": 3.188,
+          "y": 15.742,
+          "angle": -16.45,
+          "width": 28.0,
+          "depth": 5.55
+        },
+        {
+          "kind": "panel",
+          "x": 3.298,
+          "y": 23.529,
+          "angle": -16.45,
+          "width": 23.7,
+          "depth": 5.6
+        },
+        {
+          "kind": "panel",
+          "x": 32.689,
+          "y": 7.031,
+          "angle": -16.45,
+          "width": 6.6,
+          "depth": 5.6
+        },
+        {
+          "kind": "panel",
+          "x": 34.813,
+          "y": 14.224,
+          "angle": -16.45,
+          "width": 6.6,
+          "depth": 5.6
+        },
+        {
+          "kind": "panel",
+          "x": -52.749,
+          "y": 12.395,
+          "angle": 13.55,
+          "width": 23.6,
+          "depth": 4.65
+        },
+        {
+          "kind": "panel",
+          "x": -56.125,
+          "y": 18.97,
+          "angle": 13.55,
+          "width": 26.0,
+          "depth": 4.65
+        },
+        {
+          "kind": "core",
+          "x": -34.114,
+          "y": 18.654,
+          "angle": 13.55,
+          "width": 6.8,
+          "depth": 11.0
+        },
+        {
+          "kind": "panel",
+          "x": -19.835,
+          "y": 20.402,
+          "angle": 13.55,
+          "width": 11.25,
+          "depth": 4.75
+        },
+        {
+          "kind": "panel",
+          "x": -22.113,
+          "y": 26.809,
+          "angle": 13.55,
+          "width": 11.25,
+          "depth": 4.75
+        },
+        {
+          "kind": "lattice",
+          "x": -46.268,
+          "y": 31.168,
+          "angle": 13.55,
+          "width": 49.0,
+          "depth": 6.5
+        },
+        {
+          "kind": "lattice",
+          "x": 14.354,
+          "y": -7.888,
+          "angle": -16.45,
+          "width": 33.4,
+          "depth": 15.45
+        }
+      ]
+    },
+    "B_12732": {
+      "note": "E타워에 짙은 패널 세 구역과 가운데 두 사각 구조, 남동 설비군이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -6.0,
+          "y": 1.0,
+          "angle": -17,
+          "width": 6.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "core",
+          "x": 4.0,
+          "y": -2.0,
+          "angle": -17,
+          "width": 7.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": -14.0,
+          "y": 3.0,
+          "angle": 73,
+          "width": 19.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": 12.5,
+          "y": -3.0,
+          "angle": 73,
+          "width": 15.0,
+          "depth": 9.0
+        },
+        {
+          "kind": "panel",
+          "x": 0.5,
+          "y": -12.5,
+          "angle": -17,
+          "width": 11.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "fans",
+          "x": 10.0,
+          "y": -15.0,
+          "angle": -17,
+          "width": 7.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12412": {
+      "note": "남쪽 긴 패널과 위쪽 두 짧은 구역, 북동쪽 ㄴ자 팬 배열과 패널 두 묶음, 서측 세로 녹지색 면을 구분했다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -13.0,
+          "y": -46.0,
+          "angle": -17,
+          "width": 72.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -29.0,
+          "y": -34.0,
+          "angle": -17,
+          "width": 17.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 11.0,
+          "y": -46.0,
+          "angle": -17,
+          "width": 18.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -27.0,
+          "y": 33.0,
+          "angle": -17,
+          "width": 12.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": -16.0,
+          "y": 23.0,
+          "angle": -17,
+          "width": 8.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -14.0,
+          "y": 32.0,
+          "angle": -17,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 27.0,
+          "y": 23.0,
+          "angle": 0,
+          "width": 7.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": 37.0,
+          "y": 23.0,
+          "angle": 0,
+          "width": 7.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "fans",
+          "x": 34.0,
+          "y": 13.0,
+          "angle": 0,
+          "width": 15.0,
+          "depth": 5.3
+        },
+        {
+          "kind": "fans",
+          "x": 50.0,
+          "y": 24.0,
+          "angle": -17,
+          "width": 5.6,
+          "depth": 15.0
+        },
+        {
+          "kind": "turf",
+          "x": -21.0,
+          "y": -3.0,
+          "angle": 73,
+          "width": 34.0,
+          "depth": 10.0
+        },
+        {
+          "kind": "deck",
+          "x": 3.0,
+          "y": 24.0,
+          "angle": -15,
+          "width": 14.0,
+          "depth": 8.0
+        }
+      ]
+    },
+    "B_12211": {
+      "note": "어반프라자는 짧은 패널 띠 두 곳과 밝은 옥탑, 남동 모서리 네모난 구역이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 0.5,
+          "y": 6.5,
+          "angle": -27,
+          "width": 11.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 1.0,
+          "y": -3.0,
+          "angle": -27,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": -5.0,
+          "y": 1.0,
+          "angle": -27,
+          "width": 4.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "deck",
+          "x": 2.5,
+          "y": -9.0,
+          "angle": -27,
+          "width": 4.5,
+          "depth": 3.6
+        }
+      ]
+    },
+    "B_13171": {
+      "note": "아이플렉스 동측 세로 패널 묶음과 북서쪽 설비 구역을 참고했다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": 11.0,
+          "y": 6.0,
+          "angle": -20,
+          "width": 8.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": 8.0,
+          "y": -2.0,
+          "angle": -20,
+          "width": 8.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": 5.0,
+          "y": -10.0,
+          "angle": -20,
+          "width": 8.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -6.0,
+          "y": -7.0,
+          "angle": -20,
+          "width": 8.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": 8.0,
+          "angle": -20,
+          "width": 10.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "fans",
+          "x": 1.0,
+          "y": 13.0,
+          "angle": -20,
+          "width": 7.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_11671": {
+      "note": "테라스 원은 서쪽의 긴 패널과 중앙 남쪽 두 밝은 구조, 동쪽 식재 구역이 보인다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -10.0,
+          "y": 2.0,
+          "angle": -11,
+          "width": 16.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "core",
+          "x": -3.0,
+          "y": -5.0,
+          "angle": -11,
+          "width": 8.0,
+          "depth": 3.0
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": -7.0,
+          "angle": -11,
+          "width": 5.0,
+          "depth": 4.0
+        },
+        {
+          "kind": "deck",
+          "x": 11.0,
+          "y": 2.5,
+          "angle": -11,
+          "width": 7.0,
+          "depth": 9.0
+        }
+      ]
+    },
+    "B_12674": {
+      "note": "기울어진 서쪽 날개에 간격을 둔 패널 두 묶음과 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -7.0,
+          "y": 9.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 6.5,
+          "y": -5.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": -7.0,
+          "y": 2.5,
+          "angle": -45,
+          "width": 7.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": 0.5,
+          "y": -6.5,
+          "angle": -45,
+          "width": 7.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12676": {
+      "note": "북동으로 뻗은 긴 지붕에 패널이 한 줄로 놓여 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -15.0,
+          "y": 4.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 12.0,
+          "y": 4.0,
+          "angle": 45,
+          "width": 4.2,
+          "depth": 2.94
+        },
+        {
+          "kind": "panel",
+          "x": 10.0,
+          "y": -3.0,
+          "angle": 45,
+          "width": 18.2,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_12672": {
+      "note": "북동쪽 날개 끝 부분에 짧은 패널이 있고 남서쪽은 비어 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": -1.0,
+          "angle": -45,
+          "width": 3.6,
+          "depth": 2.52
+        },
+        {
+          "kind": "core",
+          "x": 8.0,
+          "y": 3.0,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 14.5,
+          "y": 5.5,
+          "angle": 45,
+          "width": 6.3,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_10873": {
+      "note": "긴 북서쪽 날개 상단과 동쪽 날개에 밝은 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -10.5,
+          "y": 9.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": -6.0,
+          "angle": 45,
+          "width": 4.8,
+          "depth": 3.36
+        }
+      ]
+    },
+    "B_12675": {
+      "note": "북동으로 뻗은 긴 지붕에 패널이 한 줄로 놓여 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -15.0,
+          "y": 4.5,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 12.0,
+          "y": 4.0,
+          "angle": 45,
+          "width": 4.2,
+          "depth": 2.94
+        },
+        {
+          "kind": "panel",
+          "x": 10.0,
+          "y": -3.0,
+          "angle": 45,
+          "width": 18.2,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_12673": {
+      "note": "북동쪽 날개 끝 부분에 짧은 패널이 있고 남서쪽은 비어 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": -1.0,
+          "angle": -45,
+          "width": 3.6,
+          "depth": 2.52
+        },
+        {
+          "kind": "core",
+          "x": 8.0,
+          "y": 3.0,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 14.5,
+          "y": 5.5,
+          "angle": 45,
+          "width": 6.3,
+          "depth": 3.5
+        }
+      ]
+    },
+    "B_11831": {
+      "note": "M타워의 남쪽 식재 구역과 내부를 나누는 밝은 포장, 양측 구조를 참고했다.",
+      "finish": "Roof1",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -16.0,
+          "y": 3.0,
+          "angle": -11,
+          "width": 5.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "deck",
+          "x": -1.0,
+          "y": -1.0,
+          "angle": -11,
+          "width": 23.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "core",
+          "x": 14.0,
+          "y": 1.5,
+          "angle": -11,
+          "width": 5.0,
+          "depth": 6.0
+        }
+      ]
+    },
+    "B_10876": {
+      "note": "짧은 두 날개의 안쪽 꺾임부와 밝은 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 5.0,
+          "y": 0.5,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_10877": {
+      "note": "긴 날개 두 곳에 밝은 코어가 보인다. 어두운 띠의 용도는 미확인이다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -13.0,
+          "y": 5.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "core",
+          "x": 14.5,
+          "y": -1.0,
+          "angle": 45,
+          "width": 7.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_10872": {
+      "note": "긴 날개 두 곳에 밝은 코어가 보인다. 어두운 띠의 용도는 미확인이다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -11.0,
+          "y": 4.5,
+          "angle": -45,
+          "width": 4.2,
+          "depth": 3.5
+        },
+        {
+          "kind": "core",
+          "x": 9.0,
+          "y": 2.0,
+          "angle": 45,
+          "width": 7.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_10875": {
+      "note": "짧은 두 날개의 안쪽 꺾임부와 밝은 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 5.0,
+          "y": 0.5,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_10874": {
+      "note": "짧은 두 날개의 안쪽 꺾임부와 밝은 옥탑이 보인다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 5.0,
+          "y": 0.5,
+          "angle": 45,
+          "width": 6.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_10878": {
+      "note": "긴 북서쪽 날개 상단과 동쪽 날개에 밝은 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -10.5,
+          "y": 9.0,
+          "angle": -45,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "core",
+          "x": 5.0,
+          "y": -6.0,
+          "angle": 45,
+          "width": 4.2,
+          "depth": 2.94
+        }
+      ]
+    },
+    "B_12454": {
+      "note": "서측 두 줄과 동쪽 분절된 짙은 패널, 중앙의 두 큰 배열과 사이의 밝은 설비열, 남측 흰 프레임이 보인다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "panel",
+          "x": -47.0,
+          "y": 20.0,
+          "angle": -12,
+          "width": 20.0,
+          "depth": 6.72
+        },
+        {
+          "kind": "panel",
+          "x": -48.0,
+          "y": -1.1,
+          "angle": -12,
+          "width": 28.0,
+          "depth": 8.2
+        },
+        {
+          "kind": "panel",
+          "x": -14.0,
+          "y": 4.4,
+          "angle": -12,
+          "width": 13.0,
+          "depth": 16.0
+        },
+        {
+          "kind": "fans",
+          "x": -4.0,
+          "y": 2.4,
+          "angle": -12,
+          "width": 3.5,
+          "depth": 16.0
+        },
+        {
+          "kind": "panel",
+          "x": 12.0,
+          "y": -1.0,
+          "angle": -12,
+          "width": 24.0,
+          "depth": 16.0
+        },
+        {
+          "kind": "lattice",
+          "x": 0.5,
+          "y": -11.5,
+          "angle": -12,
+          "width": 47.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "panel",
+          "x": 43.0,
+          "y": -6.5,
+          "angle": -12,
+          "width": 18.0,
+          "depth": 8.2
+        },
+        {
+          "kind": "core",
+          "x": 55.0,
+          "y": -8.0,
+          "angle": -12,
+          "width": 4.3,
+          "depth": 7.7
+        },
+        {
+          "kind": "panel",
+          "x": 62.0,
+          "y": -10.0,
+          "angle": -12,
+          "width": 6.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "panel",
+          "x": 49.0,
+          "y": -20.0,
+          "angle": -12,
+          "width": 29.0,
+          "depth": 8.0
+        }
+      ]
+    },
+    "B_12092": {
+      "note": "기존 추정 패널을 제거했다. 서쪽 긴 밝은 설비열과 중앙의 나뉜 돌출부, 동쪽 외곽의 어두운 녹지색 띠를 구분했다.",
+      "finish": "Roof0",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -16.0,
+          "y": 20.0,
+          "angle": -54,
+          "width": 11.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "vent",
+          "x": -6.0,
+          "y": 8.0,
+          "angle": -54,
+          "width": 9.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "vent",
+          "x": 3.0,
+          "y": -3.0,
+          "angle": -54,
+          "width": 13.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "core",
+          "x": 16.0,
+          "y": -21.0,
+          "angle": -54,
+          "width": 9.0,
+          "depth": 8.0
+        },
+        {
+          "kind": "vent",
+          "x": -7.0,
+          "y": -13.0,
+          "angle": -54,
+          "width": 21.0,
+          "depth": 7.4
+        },
+        {
+          "kind": "garden",
+          "x": 8.0,
+          "y": 11.0,
+          "angle": -54,
+          "width": 24.0,
+          "depth": 7.0
+        },
+        {
+          "kind": "garden",
+          "x": 23.0,
+          "y": -8.0,
+          "angle": -54,
+          "width": 17.0,
+          "depth": 7.0
+        }
+      ]
+    },
+    "B_12363": {
+      "note": "중앙 옥탑의 동남쪽에만 짧은 패널 띠가 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 2.0,
+          "angle": -10,
+          "width": 6.0,
+          "depth": 4.2
+        },
+        {
+          "kind": "panel",
+          "x": 6.0,
+          "y": -6.0,
+          "angle": -10,
+          "width": 13.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12361": {
+      "note": "남측의 긴 패널 띠와 북측 중앙 밝은 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 2.0,
+          "angle": -10,
+          "width": 6.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -0.5,
+          "y": -7.0,
+          "angle": -10,
+          "width": 22.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12362": {
+      "note": "남측의 긴 패널 띠와 북측 중앙 밝은 옥탑이 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": 0.0,
+          "y": 2.0,
+          "angle": -10,
+          "width": 6.0,
+          "depth": 6.0
+        },
+        {
+          "kind": "panel",
+          "x": -0.5,
+          "y": -7.0,
+          "angle": -10,
+          "width": 22.0,
+          "depth": 4.0
+        }
+      ]
+    },
+    "B_12366": {
+      "note": "서쪽에 짙은 패널과 작은 옥탑이 모이고 동쪽은 비어 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -13.0,
+          "y": 1.0,
+          "angle": -10,
+          "width": 4.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": 0.0,
+          "angle": -10,
+          "width": 11.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12365": {
+      "note": "서쪽에 짙은 패널과 작은 옥탑이 모이고 동쪽은 비어 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -13.0,
+          "y": 2.0,
+          "angle": -10,
+          "width": 4.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": 0.0,
+          "angle": -10,
+          "width": 11.0,
+          "depth": 5.0
+        }
+      ]
+    },
+    "B_12364": {
+      "note": "서쪽에 짙은 패널과 작은 옥탑이 모이고 동쪽은 비어 있다.",
+      "finish": "Roof2",
+      "zones": [
+        {
+          "kind": "core",
+          "x": -13.0,
+          "y": 2.0,
+          "angle": -10,
+          "width": 4.0,
+          "depth": 5.0
+        },
+        {
+          "kind": "panel",
+          "x": -5.0,
+          "y": 0.0,
+          "angle": -10,
+          "width": 11.0,
+          "depth": 5.0
+        }
+      ]
+    }
+  },
+  "held": {
+    "B_14011": "촬영 당시 공사 중으로 보이며 완성 지붕을 확인할 수 없다.",
+    "B_14092": "지붕 대신 골조와 공사 장비가 보인다.",
+    "B_14091": "공사 중으로 보이는 지붕이라 확정하지 않았다.",
+    "B_14351": "어두운 방수면과 크레인이 보이지만 준공 후 설비는 불명확하다.",
+    "B_13072": "사진에서 다른 저층 건물과 경계를 확실히 나누기 어렵다."
+  }
+}

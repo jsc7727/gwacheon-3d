@@ -1,0 +1,224 @@
+{
+  "B_13173": {
+    "view": "6라길 3 남남서면과 모따기의 격자 상가·세로 홈과 위층 주거창",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808010&pan=17&tilt=-23&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "",
+    "addressSource": "https://zippoom.com/부동산/경기-과천시-갈현동-840-7/5qfdo6",
+    "note": "밝은 세로 홈 외장과 왼쪽 모서리, 모따기까지 이어지는 검은 프레임의 상가 창과 고창, 검정 처마 밑 네 등과 우측 세로 우편함 두 개를 구분했다. 2~4층 왼쪽의 큰 창에는 작은 환기창을 두고 가장 위는 세 칸으로 나눴다. 오른쪽은 아래쪽이 둥근 밝은 세로 패널과 작은 두 칸 창이다.",
+    "limits": "실측 반경이 없는 둥근 모서리는 지도 선을 따라 얇은 곡면으로 표현했다. 창의 정확한 분할과 깊이, 등·우편함의 치수, 출입문 위치와 난간은 추정이다. 가려진 주차 공간과 상호는 확인하지 못했다.",
+    "rearEvidence": "북동쪽 후면과 동남쪽 측벽의 창호와 낙수관은 추정이다.",
+    "roofPhoto": "정면에서 지붕 윤곽과 장비를 식별하지 못해 기존 수평 지붕과 대장 높이를 유지했다.",
+    "estimatesM": {
+      "firstLevel": 3.81,
+      "cornerTrimRadius": 0.144,
+      "flutePitch": 0.089
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "원래 지도 외곽과 기단을 보존하고 상가 유리와 문턱 하부를 기존 표면에 맞췄다.",
+      "limits": "실측 문턱과 경사는 미확인이다. 길 안내용 출입구를 추가하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "obstacles": [],
+    "otherViews": [
+      [
+        "기존 네이버 거리뷰의 밝은 세로 홈과 모따기",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eKhJXjGBIPEN8KEyWYvIng,28,14,90,0,0,Float"
+      ],
+      [
+        "도로명과 지번·대장 자료 대조",
+        "2026-12-16 확인",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-840-7/5qfdo6"
+      ],
+      [
+        "과천시 연속지적도 갈현동 840-7",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "상층 넓은 창과 하부가 둥근 패널",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808010&pan=17&tilt=-42&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "scope": "입면 제작 사본. 도시 통합과 렌더 대조는 대기 중이다.",
+      "views": [
+        [
+          "lane6r-three-west",
+          "Ground",
+          [
+            -11.247,
+            -167.219,
+            5.9
+          ],
+          [
+            6.76,
+            -157.35,
+            5.24
+          ],
+          19,
+          [
+            -0.84,
+            -0.555,
+            1.29
+          ]
+        ],
+        [
+          "lane6r-three-glass",
+          "Ground",
+          [
+            3.598,
+            -164.499,
+            -1.65
+          ],
+          [
+            5.09,
+            -161.957,
+            -1.251
+          ],
+          16,
+          [
+            -0.433,
+            -0.912,
+            1.28
+          ]
+        ]
+      ],
+      "check": [
+        "1층의 모퉁이·검정 캐노피와 조명 네 개, 우편함 주변 창의 간섭",
+        "세로 줄눈과 두 줄의 상층 창, 둥근 막힘 패널 하부",
+        "지형과 프레임 접점, 원래 지붕 높이와 비대상 외곽 유지"
+      ]
+    }
+  },
+  "B_13851": {
+    "view": "6라길 23 동남측 빈터 쪽에서 본 유리창과 박공형 프레임·아래층 기둥",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211807903&pan=303&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "",
+    "addressSource": "https://zippoom.com/부동산/경기-과천시-갈현동-841-7/al3d6a",
+    "note": "서쪽을 향하는 대체 촬영점에서 큰 박공의 중앙 꼭짓점과 여섯 열 반사창, 오른쪽으로 높아지는 세 열 창과 사이의 짙은 후퇴부를 확인했다. 동남측 벽 9.812m, 안으로 0.383m 들어간 폭 1.007m의 홈, 오른쪽 벽 3.955m에 각각 연결했다. 아래에는 2층의 띠창과 흰 기둥을 표현했다.",
+    "limits": "카메라 정면에서 뒤쪽으로 겹친 박공과 울타리 너머 풀에 가린 1층 개구부의 정확한 경계·기둥 개수는 미확인이다. 상부 윤곽은 정면의 경사 틀과 반사 유리로만 표현했다. 실제 지붕 형상과 어긋날 수 있다. The Fontes는 대장 명칭으로, 상호나 간판으로 모델에 기입하지 않았다.",
+    "rearEvidence": "서쪽 최초 관찰점은 이웃 건물에 가려졌다. 동남쪽 외의 창과 재질은 추정이다.",
+    "roofPhoto": "동남측 거리 사진의 박공선은 외벽 프레임에 반영했다. 용마루 방향과 뒤쪽 높이가 불분명해 수평 지붕 자체는 변경하지 않았다.",
+    "estimatesM": {
+      "secondLevelSill": 3.672,
+      "upperGlazingBase": 6.886,
+      "frameDepth": 0.422,
+      "leftGableRise": 2.691,
+      "rightRise": 1.978
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "지도상 동남측 두 벽과 가운데 홈의 기둥 하부와 마감재만 지형 삼각형 높이에 맞췄다.",
+      "limits": "실측 문턱과 경사는 미확인이다. 길 안내용 출입구를 추가하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "obstacles": [],
+    "otherViews": [
+      [
+        "기존 네이버 거리뷰의 박공형 유리 입면",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=VIO_Z_7sUAKzdeslh83dyw,298,7,90,0,0,Float"
+      ],
+      [
+        "도로명과 지번·대장 자료 대조",
+        "2026-12-16 확인",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-841-7/al3d6a"
+      ],
+      [
+        "과천시 연속지적도 갈현동 841-7",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "이웃 건물과 겹쳐 관찰 보류한 최초 네이버 시점",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=YhpfvCyz_WQudgP66Ox6ww,80,14,90,0,0,Float"
+      ],
+      [
+        "이웃 건물과 겹쳐 관찰 보류한 최초 카카오 시점",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807990&pan=75&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "scope": "입면 제작 사본. 도시 통합과 렌더 대조는 대기 중이다.",
+      "views": [
+        [
+          "lane6r-fontes",
+          "Ground",
+          [
+            138.356,
+            -224.823,
+            3.71
+          ],
+          [
+            114.402,
+            -211.701,
+            4.125
+          ],
+          27,
+          [
+            0.88,
+            -0.475,
+            1.34
+          ]
+        ],
+        [
+          "lane6r-fontes-base",
+          "Ground",
+          [
+            126.036,
+            -218.173,
+            -2.32
+          ],
+          [
+            116.37,
+            -213.135,
+            0.317
+          ],
+          21,
+          [
+            0.832,
+            -0.496,
+            1.31
+          ]
+        ]
+      ],
+      "check": [
+        "왼쪽 6열과 오른쪽 3열 반사유리·후퇴부의 위치",
+        "유리 상단 경사와 밝은 박공 테두리, 가려진 기둥과 지면 연결",
+        "측면에서 기존 수평 지붕과 겹치는 영역. 실제 상부 형상을 확정할 동측·서측 항공자료 추가 대조"
+      ]
+    },
+    "displayName": "The Fontes"
+  }
+}

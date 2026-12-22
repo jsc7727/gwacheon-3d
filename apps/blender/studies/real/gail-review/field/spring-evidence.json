@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-16",
+  "applied": false,
+  "approved": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "official": "https://heyzip.kr/building/4129010300103540003",
+  "otherPublic": [
+    "https://ktourmap.com/spotDetails.jsp?contentId=2848968",
+    "https://jimcongcong.tistory.com/526"
+  ],
+  "limits": "2026년 6월 카카오 로드뷰 추가 3개 구도는 별도 직접 대조 기록이다. 블로그 일자는 게시일이다. 시야의 가린 부분은 미확인이다. 새 창 위치와 규격은 추정이고 기존 건물 외곽·대장 높이·지붕과 미판독 후면은 그대로다. Blender 실물 검수 전이다.",
+  "records": {
+    "B_8805": {
+      "views": [
+        {
+          "provider": "카카오 로드뷰",
+          "month": "2026-06",
+          "panoId": "1211805523",
+          "pan": 153,
+          "tilt": -17,
+          "observed": "북동면의 우측 계단탑 수직 작은 사각창 세 곳과 두 층 중앙 3분할 가로창, 파란 도로명판.",
+          "url": "https://map.kakao.com/?panoid=1211805523&pan=153&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "month": "2026-06",
+          "panoId": "1211805526",
+          "pan": 221,
+          "tilt": -15,
+          "observed": "북동 끝에서 둥글게 꺾인 검정 유리창 2층·3층 각 한 곳, 왼쪽 하단 약 65%의 깊은 음영과 그 오른쪽 주소판.",
+          "url": "https://map.kakao.com/?panoid=1211805526&pan=221&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "photos": [
+        {
+          "paths": [
+            "20-3.jpg"
+          ],
+          "url": "https://blog.naver.com/jjamkim2/224301187951",
+          "posted": "2026. 5. 30.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MzBfMjEg/MDAxNzgwMTQzNjU5MjEw.mo8Rt2aPCPE8K0GZ8_IAuibyxVQ2-Upr-FDTG9CP-ucg.1pqeeeCejx2SQgfrAD_v_9rGmBDsAYwGhvrMRML2QIUg.JPEG/SE-d845d8d3-27eb-11f1-adfd-afa36b229d4f.jpg?type=w800",
+          "ordinal": 4,
+          "bytes": 65105,
+          "sha256": "dd69a894b5be300c6f8cf5734c2fd2fffd84233c95cebc6d42d5a87e1ffeeca7",
+          "observed": "북서측 전면 두 층 가로창, 오른쪽 회색 마름모 무늬와 왼쪽 좁은 창. 북동쪽은 작은 가로창과 최상단 높이차가 보인다."
+        },
+        {
+          "paths": [
+            "02-2.jpg"
+          ],
+          "url": "https://blog.naver.com/hangvocado/224416764218",
+          "posted": "2026. 9. 19.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTVfMTYy/MDAxNzg5NDczNDE2MjA4.A9PTEU4DFdROR9Qhct5ceALmfKxoRjcxRIpRS2faj0Ug.jeJ6GTFczhUbZIYCKGD2bP8KA3I98EmNK2RbP4V06oQg.JPEG/900_20260914_171944.jpg?type=w800",
+          "ordinal": 3,
+          "bytes": 138698,
+          "sha256": "ca8d89e65dee17e557e14a7e8d6f129d4bcf1572969640413c897cccc1c63132",
+          "observed": "입구를 두고 좌측 주황빛과 우측 짙은 색의 벽돌, 창대의 세로쌓기와 가로 3분할창."
+        },
+        {
+          "paths": [
+            "12-1.jpg"
+          ],
+          "url": "https://blog.naver.com/rara017/224486970760",
+          "posted": "2026. 11. 22.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjBfNzYg/MDAxNzk1MTMyNjg1OTUy.Ld2ar1VsFYjTe7JUpbA0OovtSkzfwMFLdtzXKnUzipMg.czjDPp3CIGksAi6BczG3UQDyTT2HSzD1b02ssDcRTmQg.JPEG/IMG%EF%BC%BF3622.jpg?type=w800",
+          "ordinal": 2,
+          "bytes": 112501,
+          "sha256": "796ab772a19580e36056974af4c33df6aa82ddc17e61c441a9b9e1dbf74c21d0",
+          "observed": "검은 철제 후드와 두 목제 문짝, 긴 외부 손잡이, 출입부 고창과 타일."
+        },
+        {
+          "paths": [
+            "21-0.jpg"
+          ],
+          "url": "https://blog.naver.com/bong4246/224516680547",
+          "posted": "2026. 12. 15.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTVfMjQ5/MDAxNzk3MjkzODA4NDM2.6_lxWNqb6dWL2WCUq6as9MaAUVu2RpnMQJzBBnHPIC4g.w2fxwolpSv_eAMrWKdmHUmZeHZnPDpX3DMSNWgmVqhIg.JPEG/KakaoTalk_20261215_091556030.jpg?type=w800",
+          "ordinal": 1,
+          "bytes": 207123,
+          "sha256": "e2801652a5dd16d89f5a0057be8fd63d7fd82f9ab436d7ddb4176484b9a227a5",
+          "observed": "벽 모서리를 감싼 문양과 Gallery Café 봄, SINCE 1998 두 줄."
+        },
+        {
+          "paths": [
+            "20-4.jpg"
+          ],
+          "url": "https://blog.naver.com/jjamkim2/224301187951",
+          "posted": "2026. 5. 30.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MzBfMjg0/MDAxNzgwMTQzNjYwNjQw.HVu9H8b25zdT_S079_Dd5IicR4uc5KdIiKt2XNoAByIg.9d0KrRrJLwFup528Y1nKvDVIFykAqnKhV-6zSSqGRXYg.JPEG/SE-d84822c5-27eb-11f1-adfd-1b8cfb2ec41f.jpg?type=w800",
+          "ordinal": 5,
+          "bytes": 83012,
+          "sha256": "acd9196e1ef86e7255d7d8ce63e9727fda87bf9a5164effc792e503ea686ddb1",
+          "observed": "뒤뜰의 목재 데크와 유리 일부. 사진만으로 개구부 위치를 확정하지 않는다."
+        },
+        {
+          "paths": [
+            "02-0.jpg"
+          ],
+          "url": "https://blog.naver.com/hangvocado/224416764218",
+          "posted": "2026. 9. 19.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTVfOTcg/MDAxNzg5NDczNDE3MTE1.tChHbHYv0ejKloP-WSbbR9SvygjOBlel7xsbtqT6YhAg.FrwtCI9VtMYA9KUqY8Kv4uh8HxqEAedESNlIoPXNh_sg.JPEG/900_20260914_182212.jpg?type=w800",
+          "ordinal": 1,
+          "bytes": 129410,
+          "sha256": "e340411c2e18b81c9ab6b0ee2f16aa452960a01c280b150696945a34050bacc3",
+          "observed": "낮의 코너 간판에 세 갈래 꽃봉오리와 두 잎, 사각 받침이 보인다."
+        },
+        {
+          "paths": [
+            "22-1.jpg"
+          ],
+          "url": "https://blog.naver.com/a_nnie/224298361629",
+          "posted": "2026. 5. 27.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfNCAg/MDAxNzc4Njc2Mjk4NjI2.zM_LSf36HWjKevF1tAiXr6zTHRp83WJ0RwCY5SezMwQg.lMq6I650TwZJEvcuGnlIhgGTb560HzFegM3euOf-INYg.JPEG/SE-35f65436-50c7-4fe5-8f91-4c8ad2c2de17.jpg?type=w400",
+          "ordinal": 2,
+          "bytes": 53715,
+          "sha256": "6c410553d4a4aa1eb5ab23fa0311b2d9b654af94a437560d750b5905b6fee6bc",
+          "observed": "검은 입구 후드 오른쪽 고정 금속 사각 표찰. 이동형 안내판 및 판독 불가 문자는 제외했다."
+        },
+        {
+          "paths": [
+            "01-2.jpg"
+          ],
+          "url": "https://blog.naver.com/bbok-s/224420364737",
+          "posted": "2026. 9. 22.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjcy/MDAxNzkwMDg4NzI4NjQ4.KA5a5XV6uNKDHKO5z7y4KcV4IdECP2DpDPQaNPpIMBsg.9feARrTd6--ETsylpTSdiXFbzcDfQH6aQ64HGUKlIqkg.JPEG/SE-6a3e9f7e-db37-45a7-ba05-3dddb85e0d79.jpg?type=w800",
+          "ordinal": 3,
+          "bytes": 107635,
+          "sha256": "18112fcb1eae6c48089c372493a4998a13c9b2ace869591316731f57bb0dd0ac",
+          "observed": "오른쪽 마름모 장식의 끝에서 길게 이어지는 창이 보인다. 주차 안내판이 일부 가린다."
+        },
+        {
+          "paths": [
+            "24-0.jpg"
+          ],
+          "url": "https://blog.naver.com/emso3192/223786776625",
+          "posted": "2025. 3. 7.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNTAzMDdfMTY2/MDAxNzQxMjc2MTI0ODAz.C8OaXqSOv_yfvVSYeyq6q86hLHM9Qne6KDAhGEB6Hb0g.z3OPO4ml4AMVsht52Pr8a_bidcE7rvNLSrwb2ir874Mg.JPEG/IMG_8180.jpg?type=w800",
+          "ordinal": 1,
+          "bytes": 120643,
+          "sha256": "be3c87d08321cf51afd58e14596e665376c101519156c84a1ee836a057c00505",
+          "observed": "북동쪽 측면 전면부 2개 소창 위로 상부 코어에 1개 소창이 더 보인다. 계단실 높이와 돌출은 추가 확인 전이다."
+        }
+      ],
+      "source": "https://ktourmap.com/spotDetails.jsp?contentId=2848968",
+      "otherViews": [
+        [
+          "기존 네이버 거리뷰",
+          "2026-04",
+          "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uvcQhRsbLmDeXm319He1RQ,142,14,90,0,0,Float"
+        ],
+        [
+          "카카오 정면과 주차 위치",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803729&pan=124&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "새주소건물 도형과 관리번호",
+          "2026-08-06",
+          "https://www.data.go.kr/data/15146680/fileData.do"
+        ],
+        [
+          "연속지적도 354번 일대",
+          "2026-07-27",
+          "https://www.data.go.kr/data/15144894/fileData.do"
+        ],
+        [
+          "북서측 전면 두 층 가로창, 오른쪽 회색 마름모 무늬와 왼쪽 좁은 창. 북동쪽은 작은 가로창과 최상단 높이차가 보인다.",
+          "2026. 5. 30. 게시",
+          "https://blog.naver.com/jjamkim2/224301187951"
+        ],
+        [
+          "입구를 두고 좌측 주황빛과 우측 짙은 색의 벽돌, 창대의 세로쌓기와 가로 3분할창.",
+          "2026. 9. 19. 게시",
+          "https://blog.naver.com/hangvocado/224416764218"
+        ],
+        [
+          "검은 철제 후드와 두 목제 문짝, 긴 외부 손잡이, 출입부 고창과 타일.",
+          "2026. 11. 22. 게시",
+          "https://blog.naver.com/rara017/224486970760"
+        ],
+        [
+          "벽 모서리를 감싼 문양과 Gallery Café 봄, SINCE 1998 두 줄.",
+          "2026. 12. 15. 게시",
+          "https://blog.naver.com/bong4246/224516680547"
+        ],
+        [
+          "뒤뜰의 목재 데크와 유리 일부. 사진만으로 개구부 위치를 확정하지 않는다.",
+          "2026. 5. 30. 게시",
+          "https://blog.naver.com/jjamkim2/224301187951"
+        ],
+        [
+          "낮의 코너 간판에 세 갈래 꽃봉오리와 두 잎, 사각 받침이 보인다.",
+          "2026. 9. 19. 게시",
+          "https://blog.naver.com/hangvocado/224416764218"
+        ],
+        [
+          "검은 입구 후드 오른쪽 고정 금속 사각 표찰. 이동형 안내판 및 판독 불가 문자는 제외했다.",
+          "2026. 5. 27. 게시",
+          "https://blog.naver.com/a_nnie/224298361629"
+        ],
+        [
+          "오른쪽 마름모 장식의 끝에서 길게 이어지는 창이 보인다. 주차 안내판이 일부 가린다.",
+          "2026. 9. 22. 게시",
+          "https://blog.naver.com/bbok-s/224420364737"
+        ],
+        [
+          "북동쪽 측면 전면부 2개 소창 위로 상부 코어에 1개 소창이 더 보인다. 계단실 높이와 돌출은 추가 확인 전이다.",
+          "2025. 3. 7. 게시",
+          "https://blog.naver.com/emso3192/223786776625"
+        ],
+        [
+          "북동면의 우측 계단탑 수직 작은 사각창 세 곳과 두 층 중앙 3분할 가로창, 파란 도로명판.",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805523&pan=153&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "북동 끝에서 둥글게 꺾인 검정 유리창 2층·3층 각 한 곳, 왼쪽 하단 약 65%의 깊은 음영과 그 오른쪽 주소판.",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805526&pan=221&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "roof": "공개 사진에 보이는 중앙의 꺾임과 좌단 사선형 상부는 새주소 도형의 직선 전면·11m 대장 최고점·기존 평지붕 안에서 색과 입면으로만 근사했다. 실제 경사와 뒤쪽 높은 코어의 크기, 문 열림 각·조명·줄눈 간격, 카페 내부와 현재 영업 여부는 미확인이다. 임시 전시물과 화분·이동형 표지는 제외했다. 왼쪽 모서리의 작은 꽃은 단순화했다. 가로창 크기·구획과 표찰 위치 및 꽃 도안은 사진 비례에 따른 추정이다. 계단탑 창 셋의 수직 관계만 반영하고 최고 창도 11m 안에 맞췄다. 실제 코어 최고점·높이차, 원호 반지름과 뒤로 이어진 개구 폭·하층 후퇴 깊이와 안쪽 창틀은 미확인이다. 표찰의 15-3은 주소 대조에만 쓰고 추가 글자는 넣지 않았다.",
+      "rear": "북동 끝 곡면창은 판독된 코너 외장까지만 근사했다. 남동면 나머지와 뒤뜰 데크 경계, 뒷면 유리 위치는 이전 표현을 유지했다."
+    },
+    "B_8804": {
+      "views": [
+        {
+          "provider": "카카오 로드뷰",
+          "month": "2026-06",
+          "panoId": "1211803741",
+          "pan": 97,
+          "tilt": -12,
+          "observed": "램프 위 혼합 적벽돌과 두 층의 3개 창축. 2층 두 번째 좁은 창 밑 실외기 한 대와 왼쪽으로 내려가는 흰 배관, 귀 부분의 흰 가는 수직관. 뒤쪽은 이웃 건물이 가린다.",
+          "url": "https://map.kakao.com/?panoid=1211803741&pan=97&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "photos": [
+        {
+          "paths": [
+            "22-4.jpg"
+          ],
+          "url": "https://blog.naver.com/a_nnie/224298361629",
+          "posted": "2026. 5. 27.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjAw/MDAxNzc4Njc2MzE2NzEw.F_JsRXtIPs1LB6TLEzm2H5eZ0dcFqIoeB-gKpK2aVjsg.UwpxQbf9b-dd9iI9zkJAVzkajn9Cw5Qt658NWTwF920g.JPEG/SE-26224c1d-1f6c-443c-b7a3-3c8081adabff.jpg?type=w400",
+          "ordinal": 5,
+          "bytes": 47726,
+          "sha256": "531a2cf61fb6cfeff731fcd67a5c33a38513ff826ff9e000976ae5513bb1a45a",
+          "observed": "옆집 ITEMSHOP이 보이는 B동 오른쪽 차량 통로, 정사각 발코니와 검은 난간·아래 긴 창."
+        },
+        {
+          "paths": [
+            "11-2.jpg",
+            "23-2.jpg"
+          ],
+          "url": "https://blog.naver.com/irenejjung/224391829623",
+          "posted": "2026. 8. 27.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTBfMTk5/MDAxNzk0MzA0NzMyNTY0.2XlDpwA1087F0ef023twchKagsyCkPLzChM6YG5_77Ug.HL-uE3Wkid2Ut4XYnJDBuGzKu7ignoPQXetBPNnV8i8g.JPEG/KakaoTalk_Photo_2026-11-10-17-49-59_002.jpeg?type=w800",
+          "ordinal": 3,
+          "bytes": 268715,
+          "sha256": "99cfcfe1b397ee01311c5b37c3e7e106f2744eae1f13e2fb496b5d4792ee5838",
+          "observed": "오른쪽 필로티의 콘크리트 천장과 어두운 하향 진입부, 노랑·검정 모서리와 원형 발코니등."
+        },
+        {
+          "paths": [
+            "22-3.jpg"
+          ],
+          "url": "https://blog.naver.com/a_nnie/224298361629",
+          "posted": "2026. 5. 27.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjMx/MDAxNzc4Njc2MzEwNjk5.kHBw58CLRjdmYqaAMjmRZg48xX6lRgZEUshfN4GgIRog.dScQGoL-yLeS8UwKcK43hXvVS29t6Q70_2wGUSNAZMcg.JPEG/SE-e0fc7766-8435-466a-a2f9-998adb89fe65.jpg?type=w400",
+          "ordinal": 4,
+          "bytes": 49001,
+          "sha256": "a32f6a97d96103a4eaca0cc685f3ed4c98bd9c52f506c1b90c1cac0d480274bb",
+          "observed": "회전 모서리와 길게 이어지는 창, 앞쪽 낮은 화단과 주차 유도 표지."
+        },
+        {
+          "paths": [
+            "01-3.jpg"
+          ],
+          "url": "https://blog.naver.com/bbok-s/224420364737",
+          "posted": "2026. 9. 22.",
+          "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjc1/MDAxNzkwMDg4NzMyMDI0.gMCLQqVW0pSAkWWzbTwUQlc5n0Vqdid_EFHarA2flOAg.shXn9QuWZbTJE-0rGN4TYZQrA00ao0gTv2vVTBWJf2Mg.JPEG/SE-d47b01de-d82f-4378-bb4b-7ec021b0386c.jpg?type=w800",
+          "ordinal": 4,
+          "bytes": 163809,
+          "sha256": "a0d15f08a3b1a69594c3bae705a6c7cc7428b847fd272ff9a7fcb635fffc4d34",
+          "observed": "ITEMSHOP 옆 램프 진입부 위 남서측 벽 앞부분에서 하단 긴 창과 상단 좁은 창이 보인다. 뒷부분은 인접동에 가린다."
+        }
+      ],
+      "source": "https://map.kakao.com/?panoid=1211803733&pan=157&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "otherViews": [
+        [
+          "기존 네이버 거리뷰",
+          "2026-04",
+          "https://map.naver.com/p?c=16.00,0,0,0,adh&p=E8uF22njhscmeMQHgmmesQ,147,9,90,0,0,Float"
+        ],
+        [
+          "카카오 정면과 주차 위치",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803733&pan=157&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "새주소건물 도형과 관리번호",
+          "2026-08-06",
+          "https://www.data.go.kr/data/15146680/fileData.do"
+        ],
+        [
+          "연속지적도 354번 일대",
+          "2026-07-27",
+          "https://www.data.go.kr/data/15144894/fileData.do"
+        ],
+        [
+          "옆집 ITEMSHOP이 보이는 B동 오른쪽 차량 통로, 정사각 발코니와 검은 난간·아래 긴 창.",
+          "2026. 5. 27. 게시",
+          "https://blog.naver.com/a_nnie/224298361629"
+        ],
+        [
+          "오른쪽 필로티의 콘크리트 천장과 어두운 하향 진입부, 노랑·검정 모서리와 원형 발코니등.",
+          "2026. 8. 27. 게시",
+          "https://blog.naver.com/irenejjung/224391829623"
+        ],
+        [
+          "회전 모서리와 길게 이어지는 창, 앞쪽 낮은 화단과 주차 유도 표지.",
+          "2026. 5. 27. 게시",
+          "https://blog.naver.com/a_nnie/224298361629"
+        ],
+        [
+          "ITEMSHOP 옆 램프 진입부 위 남서측 벽 앞부분에서 하단 긴 창과 상단 좁은 창이 보인다. 뒷부분은 인접동에 가린다.",
+          "2026. 9. 22. 게시",
+          "https://blog.naver.com/bbok-s/224420364737"
+        ],
+        [
+          "램프 위 혼합 적벽돌과 두 층의 3개 창축. 2층 두 번째 좁은 창 밑 실외기 한 대와 왼쪽으로 내려가는 흰 배관, 귀 부분의 흰 가는 수직관. 뒤쪽은 이웃 건물이 가린다.",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803741&pan=97&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "roof": "새주소 외곽은 유지했다. 보이는 모서리 곡률은 외장만으로 근사했다. 차량 램프와 발코니 깊이는 어두운 면을 이용해 표현했고 지하 내부와 실제 통로를 만들지 않았다. 하향 경사와 주차 설비, 주차장의 운영·소속은 추정하지 않았다. 기존 경사지붕의 용마루와 대장 높이를 유지했다. 화단 경계와 나무·주차표지는 위치가 불명확해 추가하지 않았다. 남서 벽 길이 16.332m 중 9.78m는 기존 추정 창 세 열과 뒤쪽 창 사이를 기준으로 정한 모델링 범위다. 창 위치·상하단, 부분 노출된 쪽창 크기, 관의 굵기와 끝, 실외기 규격·팬·지지대는 사진 비례에 따른 근사다. 필로티 음영은 기단과 외곽을 유지한다.",
+      "rear": "남서쪽 진입부 옆은 2026년 6월 로드뷰와 9월 게시 사진에서 보인 앞쪽만 보완했다. ITEMSHOP에 가린 안쪽 약 6.55m와 남동 후면, 옥상은 원래 추정 표현을 유지했다."
+    }
+  },
+  "candidateSHA256": {
+    "spring_village.py": "1f9c68392e8defe96460a94191581e3985a24144879b9986b23ca939814e5c3a",
+    "spring-village-review.json": "f2adfd7d6b6e961daf2397314a8debc768b7d31a83b3018bd180ad72f45de3c3"
+  }
+}

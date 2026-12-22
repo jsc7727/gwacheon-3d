@@ -1,0 +1,31 @@
+node_modules/
+.turbo/
+dist/
+apps/blender/generated/
+packages/gis/generated/
+*.blend[0-9]*
+__pycache__/
+.venv/
+.DS_Store
+.env*
+apps/unreal/Intermediate/
+apps/unreal/Saved/
+apps/unreal/DerivedDataCache/
+apps/unreal/Binaries/
+apps/web/.wrangler/
+apps/unreal/Content/Walk/
+
+# Independent Sites source repository (contains generated public assets only).
+apps/sites-gwacheon/
+
+# Binary sources restored from the corresponding GitHub Release.
+/apps/blender/Gwacheon-Real.blend
+/packages/assets/Gwacheon.glb
+/packages/assets/Gwacheon-buildings.zip
+/영상/gwacheon-four-seasons-4k-master.mp4
+/apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb
+/apps/blender/review-queue/infrastructure/galhyeon-whole/r1/city/Galhyeon-city.blend
+/apps/blender/review-queue/infrastructure/galhyeon-approach/r1/city/Galhyeon-city.blend
+/apps/blender/review-queue/infrastructure/galhyeon-approach/r1/shaded/Galhyeon-city.blend
+/.release-cache/
+/apps/blender/.Approved-*.blend

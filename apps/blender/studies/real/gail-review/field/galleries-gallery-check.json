@@ -1,0 +1,1839 @@
+{
+  "asOf": "2026-12-16",
+  "approved": false,
+  "applied": false,
+  "method": "카카오 공개 도로뷰 리디렉션에서 촬영점의 urlX, urlY를 2.5로 나누고 EPSG:5181에서 5186으로 변환했다. 시선은 건물 중심 및 2m 이상 외곽선의 중점으로 향한다. 현재 도시 GLB의 수관·기둥 평면 교차는 가림 가능성일 뿐 현장 수목·높이·촬영 시기와 다를 수 있다. 실제 영상 판독과 구분한다.",
+  "inputs": {
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/gail-galleries-review.json": "59f91c408e84eb37b64c2f18427c090e0ec1a345612b5f8bbb115aa8a3cffdb5",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/assets/Gwacheon.glb": "266513a0f410e1be9128fd2dc6459105f4dc26de820d77092e50ef8918a4346b",
+    "apps/blender/gail_galleries.py": "85fef6b8184eef190fbdcb8610fb6e3c368843bfbb70ed84151078b49a63c6c0"
+  },
+  "buildings": {
+    "B_897": {
+      "name": "송와미술관",
+      "address": "가일로 14-20",
+      "titles": [
+        {
+          "roof": "(철근)콘크리트",
+          "roofDetail": "평슬라브",
+          "structure": "철근콘크리트구조",
+          "use": "제2종근린생활시설"
+        }
+      ],
+      "heightM": 14.35,
+      "mapAreaM2": 364.2572,
+      "streetEdge": [
+        [
+          13.536,
+          543.338
+        ],
+        [
+          22.61,
+          525.848
+        ]
+      ],
+      "streetLengthM": 19.703745,
+      "crosswalk": [
+        [
+          "서측 도로 입면",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211802024&pan=70&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "기존 네이버 정면 대조",
+          "2026-04",
+          "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P1_drVT3w8gQCTjclTLl5w,62,14,90,0,0,Float"
+        ],
+        [
+          "주소와 층별 대장 내역 재게시 대조",
+          "2026-12-16 확인",
+          "https://heyzip.kr/building/4129010300103570036"
+        ],
+        [
+          "건물 위치용 네이버 위성지도",
+          "촬영일 미확인",
+          "https://map.naver.com/p?c=14135661.728,4497387.169,18,0,0,1,dh"
+        ],
+        [
+          "건물 위치용 카카오 스카이뷰",
+          "촬영일 미확인",
+          "https://map.kakao.com/?urlX=496196&urlY=1088222&map_type=TYPE_SKYVIEW&map_level=2"
+        ],
+        [
+          "새주소건물과 도로명",
+          "2026-08-06",
+          "https://www.data.go.kr/data/15146680/fileData.do"
+        ],
+        [
+          "연속지적도",
+          "2026-07-27",
+          "https://www.data.go.kr/data/15144894/fileData.do"
+        ]
+      ],
+      "cameras": {
+        "1211802024": {
+          "key": "B_897",
+          "id": "1211802024",
+          "query": "https://map.kakao.com/link/roadview/37.41686118,126.98253569",
+          "redirect": "https://map.kakao.com/?panoid=1211802024&pan=331.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496149.0&urlY=1088205.0",
+          "redirectSHA256": "259e7fb0fe8d39bfd9355fbb7cedbbe6501109cf587af347164bab92872b2850",
+          "xy": [
+            9.6,
+            532.0
+          ],
+          "distance": 19.9,
+          "pan": 70,
+          "tilt": -19,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802024&pan=70&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 73,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211802028": {
+          "key": "B_897",
+          "id": "1211802028",
+          "query": "https://map.kakao.com/link/roadview/37.41701435,126.98255825",
+          "redirect": "https://map.kakao.com/?panoid=1211802028&pan=333.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496138.0&urlY=1088227.0",
+          "redirectSHA256": "639c0dcc37d1ae21a1ed8af4c821a9ded8243ded79d288ab56ffc531cca55a43",
+          "xy": [
+            5.2,
+            540.8
+          ],
+          "distance": 23.2,
+          "pan": 95,
+          "tilt": -17,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802028&pan=95&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 116,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211802020": {
+          "key": "B_897",
+          "id": "1211802020",
+          "query": "https://map.kakao.com/link/roadview/37.41677109,126.98263738",
+          "redirect": "https://map.kakao.com/?panoid=1211802020&pan=323.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496162.0&urlY=1088184.0",
+          "redirectSHA256": "8158ca18218785845a600f603a5d418e27b15ac159993273167cbab9dad9374a",
+          "xy": [
+            14.8,
+            523.6
+          ],
+          "distance": 20.3,
+          "pan": 42,
+          "tilt": -19,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802020&pan=42&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 17,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211802040": {
+          "key": "B_897",
+          "id": "1211802040",
+          "query": "https://map.kakao.com/link/roadview/37.41718556,126.98265988",
+          "redirect": "https://map.kakao.com/?panoid=1211802040&pan=30.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496121.0&urlY=1088296.0",
+          "redirectSHA256": "12d72136de5a0867f0c92bd233d88a36997f5598dd8db96ae9dd59733d2cb9c3",
+          "xy": [
+            -1.6,
+            568.4
+          ],
+          "distance": 42.0,
+          "pan": 135,
+          "tilt": -9,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802040&pan=135&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  13.536,
+                  543.338
+                ],
+                [
+                  29.835,
+                  547.395
+                ]
+              ],
+              "lengthM": 16.796,
+              "bearing": 135,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  29.835,
+                  547.395
+                ],
+                [
+                  47.265,
+                  543.095
+                ]
+              ],
+              "lengthM": 17.953,
+              "bearing": 120,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 150,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1208327687": {
+          "key": "B_897",
+          "id": "1208327687",
+          "query": "https://map.kakao.com/link/roadview/37.41716758,126.98289711",
+          "redirect": "https://map.kakao.com/?panoid=1208327687&pan=115.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496231.0&urlY=1088328.0",
+          "redirectSHA256": "acba9a5b7dee2c432bddc8978d5b48ab3212fd1900e7cbe404ddd81541294cea",
+          "xy": [
+            42.4,
+            581.2
+          ],
+          "distance": 44.7,
+          "pan": 198,
+          "tilt": -9,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1208327687&pan=198&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  13.536,
+                  543.338
+                ],
+                [
+                  29.835,
+                  547.395
+                ]
+              ],
+              "lengthM": 16.796,
+              "bearing": 210,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  29.835,
+                  547.395
+                ],
+                [
+                  47.265,
+                  543.095
+                ]
+              ],
+              "lengthM": 17.953,
+              "bearing": 186,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211802016": {
+          "key": "B_897",
+          "id": "1211802016",
+          "query": "https://map.kakao.com/link/roadview/37.41696938,126.98311178",
+          "redirect": "https://map.kakao.com/?panoid=1211802016&pan=328.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496177.0&urlY=1088163.0",
+          "redirectSHA256": "88d259c41e4d59f6348384cf89af244fdaf6af81c81860a8579f264ef2e4380d",
+          "xy": [
+            20.8,
+            515.2
+          ],
+          "distance": 24.8,
+          "pan": 18,
+          "tilt": -16,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802016&pan=18&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  47.265,
+                  543.095
+                ],
+                [
+                  22.61,
+                  525.848
+                ]
+              ],
+              "lengthM": 30.089,
+              "bearing": 36,
+              "otherBuildings": [],
+              "crown": 1,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 352,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211802012": {
+          "key": "B_897",
+          "id": "1211802012",
+          "query": "https://map.kakao.com/link/roadview/37.41681619,126.98299885",
+          "redirect": "https://map.kakao.com/?panoid=1211802012&pan=323.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496191.0&urlY=1088143.0",
+          "redirectSHA256": "be5474fb73bdb39a3ce4007cece859acb6059e4c64824a2fa2a2596ad1e7f060",
+          "xy": [
+            26.4,
+            507.2
+          ],
+          "distance": 31.7,
+          "pan": 3,
+          "tilt": -12,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802012&pan=3&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  47.265,
+                  543.095
+                ],
+                [
+                  22.61,
+                  525.848
+                ]
+              ],
+              "lengthM": 30.089,
+              "bearing": 17,
+              "otherBuildings": [],
+              "crown": 1,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 343,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 1,
+            "pole": 0
+          }
+        },
+        "1211802007": {
+          "key": "B_897",
+          "id": "1211802007",
+          "query": "https://map.kakao.com/link/roadview/37.41679821,126.98324738",
+          "redirect": "https://map.kakao.com/?panoid=1211802007&pan=323.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496206.0&urlY=1088123.0",
+          "redirectSHA256": "fa839dc86403e53187203c789a0880d8eaa581d427f935ab1bdbf09c46626904",
+          "xy": [
+            32.4,
+            499.2
+          ],
+          "distance": 39.8,
+          "pan": 354,
+          "tilt": -10,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802007&pan=354&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  47.265,
+                  543.095
+                ],
+                [
+                  22.61,
+                  525.848
+                ]
+              ],
+              "lengthM": 30.089,
+              "bearing": 4,
+              "otherBuildings": [],
+              "crown": 3,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 338,
+              "otherBuildings": [],
+              "crown": 1,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 3,
+            "pole": 0
+          }
+        },
+        "1211802003": {
+          "key": "B_897",
+          "id": "1211802003",
+          "query": "https://map.kakao.com/link/roadview/37.41663601,126.98313445",
+          "redirect": "https://map.kakao.com/?panoid=1211802003&pan=325.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496220.0&urlY=1088102.0",
+          "redirectSHA256": "63e630af8cbb79703c27b81bae2ff50dbc3b5e971b4ae5d6e5b6d2669724bc3e",
+          "xy": [
+            38.0,
+            490.8
+          ],
+          "distance": 49.0,
+          "pan": 349,
+          "tilt": -8,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211802003&pan=349&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  47.265,
+                  543.095
+                ],
+                [
+                  22.61,
+                  525.848
+                ]
+              ],
+              "lengthM": 30.089,
+              "bearing": 356,
+              "otherBuildings": [],
+              "crown": 4,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  22.61,
+                  525.848
+                ],
+                [
+                  13.536,
+                  543.338
+                ]
+              ],
+              "lengthM": 19.704,
+              "bearing": 336,
+              "otherBuildings": [],
+              "crown": 1,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 3,
+            "pole": 0
+          }
+        },
+        "1208327685": {
+          "key": "B_897",
+          "id": "1208327685",
+          "query": "https://map.kakao.com/link/roadview/37.41738380,126.98276150",
+          "redirect": "https://map.kakao.com/?panoid=1208327685&pan=99.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496195.0&urlY=1088339.0",
+          "redirectSHA256": "ab37e7fb827d260ed3d4e41ed676f3ad68ac4541a5df2456e3894fd8a2d36c2a",
+          "xy": [
+            28.0,
+            585.6
+          ],
+          "distance": 46.8,
+          "pan": 180,
+          "tilt": -9,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1208327685&pan=180&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  13.536,
+                  543.338
+                ],
+                [
+                  29.835,
+                  547.395
+                ]
+              ],
+              "lengthM": 16.796,
+              "bearing": 189,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  29.835,
+                  547.395
+                ],
+                [
+                  47.265,
+                  543.095
+                ]
+              ],
+              "lengthM": 17.953,
+              "bearing": 165,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1208327686": {
+          "key": "B_897",
+          "id": "1208327686",
+          "query": "https://map.kakao.com/link/roadview/37.41731173,126.98285189",
+          "redirect": "https://map.kakao.com/?panoid=1208327686&pan=107.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496220.0&urlY=1088333.0",
+          "redirectSHA256": "3808b282c069978e9d55c7d5e88bd2ba273c77b5b35d2a1f3ee1775f4240c4c2",
+          "xy": [
+            38.0,
+            583.2
+          ],
+          "distance": 45.4,
+          "pan": 192,
+          "tilt": -9,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1208327686&pan=192&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  13.536,
+                  543.338
+                ],
+                [
+                  29.835,
+                  547.395
+                ]
+              ],
+              "lengthM": 16.796,
+              "bearing": 203,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  29.835,
+                  547.395
+                ],
+                [
+                  47.265,
+                  543.095
+                ]
+              ],
+              "lengthM": 17.953,
+              "bearing": 179,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        }
+      },
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "url": "https://heyzip.kr/building/4129010300103570036",
+          "bytes": 68378,
+          "sha256": "de81062d3dde5e4d2524c86c0b1d048040e674821810c8a17853f8770ec25fab",
+          "evidence": "2009년 준공, 지상 3층·지하 1층, 1층 표구점. 상호는 미판독."
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://www.knowingasset.com/app/land/building/4129010300103570036",
+          "bytes": 67523,
+          "sha256": "ec6dd501f6bdaade9d418b4b4afd56f8e80e88be4a88c06c5f7d5031ab2bbccc",
+          "buildingManagementNo": "4129010300103570036000001",
+          "evidence": "새주소와 시군구용 건물명 대조. 실제 간판·영업·설비를 판독한 자료가 아니다."
+        }
+      ],
+      "otherAngles": [
+        {
+          "pano": 1211802016,
+          "pan": 36,
+          "tilt": -16,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211802016&pan=36&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211802012,
+          "pan": 17,
+          "tilt": -12,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211802012&pan=17&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1208327687,
+          "pan": 210,
+          "tilt": -9,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1208327687&pan=210&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1208327687,
+          "pan": 186,
+          "tilt": -9,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1208327687&pan=186&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1208327685,
+          "pan": 180,
+          "tilt": -19,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1208327685&pan=180&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211802024,
+          "pan": 70,
+          "tilt": -11,
+          "status": "archivedFront",
+          "url": "https://map.kakao.com/?panoid=1211802024&pan=70&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "geometryDecision": "정면 원자료와 대장 표고·층수·외곽선 등 일치. 실제 신규 영상 대조 전에는 측후면·추가 차양·설비·간판을 변경할 근거가 없다.",
+      "roofText": "기존 평슬라브를 유지했다. 어두운 상부 마감은 사진에서 보이는 외벽 경계이며 옥상의 물탱크나 설비 종류를 단정하지 않았다.",
+      "signHeld": true,
+      "matchingAddressShape": {
+        "buildingID": "4129010300103570036000001",
+        "centroid": [
+          198478.2690358,
+          535288.8150556242
+        ],
+        "area": 364.25120470696584
+      }
+    },
+    "B_3051": {
+      "name": "갈현리미술관",
+      "address": "가일로 15-18",
+      "titles": [
+        {
+          "roof": "(철근)콘크리트",
+          "roofDetail": "평스라브",
+          "structure": "철근콘크리트구조",
+          "use": "제2종근린생활시설"
+        }
+      ],
+      "heightM": 7.8,
+      "mapAreaM2": 187.2546,
+      "streetEdge": [
+        [
+          -56.342,
+          417.3
+        ],
+        [
+          -48.882,
+          403.141
+        ]
+      ],
+      "streetLengthM": 16.004027,
+      "crosswalk": [
+        [
+          "대체 촬영점에서 본 서쪽 벽",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803247&pan=56&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "네이버 원위치에서 다른 골목과 수목에 가려 판독 보류",
+          "2026-04",
+          "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Ryr_xMmUHNTTFLY41-8GzQ,333,3,90,0,0,Float"
+        ],
+        [
+          "주소와 층별 대장 내역 재게시 대조",
+          "2026-12-16 확인",
+          "https://heyzip.kr/building/4129010300103550001"
+        ],
+        [
+          "건물 위치용 네이버 위성지도",
+          "촬영일 미확인",
+          "https://map.naver.com/p?c=14135566.034,4497230.136,18,0,0,1,dh"
+        ],
+        [
+          "건물 위치용 카카오 스카이뷰",
+          "촬영일 미확인",
+          "https://map.kakao.com/?urlX=496005&urlY=1087911&map_type=TYPE_SKYVIEW&map_level=2"
+        ],
+        [
+          "새주소건물과 도로명",
+          "2026-08-06",
+          "https://www.data.go.kr/data/15146680/fileData.do"
+        ],
+        [
+          "연속지적도",
+          "2026-07-27",
+          "https://www.data.go.kr/data/15144894/fileData.do"
+        ],
+        [
+          "수목 가림으로 보류한 카카오 원시점",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803753&pan=284&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "cameras": {
+        "1211803247": {
+          "key": "B_3051",
+          "id": "1211803247",
+          "query": "https://map.kakao.com/link/roadview/37.41578885,126.98176779",
+          "redirect": "https://map.kakao.com/?panoid=1211803247&pan=333.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495974.0&urlY=1087890.0",
+          "redirectSHA256": "1db1f07130fc960505d983cb1a793ebe5b0262b69a5dbb6dec990eb288bd3a7d",
+          "xy": [
+            -60.4,
+            406.0
+          ],
+          "distance": 15.1,
+          "pan": 56,
+          "tilt": -9,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803247&pan=56&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 62,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803251": {
+          "key": "B_3051",
+          "id": "1211803251",
+          "query": "https://map.kakao.com/link/roadview/37.41591499,126.98179035",
+          "redirect": "https://map.kakao.com/?panoid=1211803251&pan=306.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495958.0&urlY=1087909.0",
+          "redirectSHA256": "964122daa730bada543bdb03435d60b9c138ced41b1182bd94c35192d9b948b7",
+          "xy": [
+            -66.8,
+            413.6
+          ],
+          "distance": 19.0,
+          "pan": 87,
+          "tilt": -7,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803251&pan=87&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -48.02,
+                  419.935
+                ],
+                [
+                  -50.19,
+                  424.341
+                ]
+              ],
+              "lengthM": 4.911,
+              "bearing": 64,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 103,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -56.342,
+                  417.3
+                ],
+                [
+                  -51.032,
+                  420.369
+                ]
+              ],
+              "lengthM": 6.133,
+              "bearing": 68,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803243": {
+          "key": "B_3051",
+          "id": "1211803243",
+          "query": "https://map.kakao.com/link/roadview/37.41571678,126.98183559",
+          "redirect": "https://map.kakao.com/?panoid=1211803243&pan=332.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495985.0&urlY=1087867.0",
+          "redirectSHA256": "b8fe25605f5d20f2aa6ac22fccf15b8d04e0b442f7320d4b2999560f9c18b9ca",
+          "xy": [
+            -56.0,
+            396.8
+          ],
+          "distance": 19.5,
+          "pan": 25,
+          "tilt": -7,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803243&pan=25&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -43.223,
+                  406.313
+                ],
+                [
+                  -48.882,
+                  403.141
+                ]
+              ],
+              "lengthM": 6.487,
+              "bearing": 51,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 14,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803753": {
+          "key": "B_3051",
+          "id": "1211803753",
+          "query": "https://map.kakao.com/link/roadview/37.41573483,126.98206151",
+          "redirect": "https://map.kakao.com/?panoid=1211803753&pan=241.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496054.0&urlY=1087899.0",
+          "redirectSHA256": "e5e705499b72a8cca350a62053f4842e8015da532e1d012fdec46065a2b93837",
+          "xy": [
+            -28.4,
+            409.6
+          ],
+          "distance": 20.1,
+          "pan": 284,
+          "tilt": -7,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803753&pan=284&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -46.109,
+                  426.229
+                ],
+                [
+                  -42.295,
+                  419.313
+                ]
+              ],
+              "lengthM": 7.898,
+              "bearing": 310,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.639,
+                  418.554
+                ],
+                [
+                  -40.022,
+                  412.018
+                ]
+              ],
+              "lengthM": 7.47,
+              "bearing": 293,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -40.022,
+                  412.018
+                ],
+                [
+                  -42.854,
+                  410.491
+                ]
+              ],
+              "lengthM": 3.217,
+              "bearing": 277,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.112,
+                  410.917
+                ],
+                [
+                  -45.115,
+                  409.825
+                ]
+              ],
+              "lengthM": 2.281,
+              "bearing": 273,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -45.115,
+                  409.825
+                ],
+                [
+                  -43.223,
+                  406.313
+                ]
+              ],
+              "lengthM": 3.989,
+              "bearing": 264,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.223,
+                  406.313
+                ],
+                [
+                  -48.882,
+                  403.141
+                ]
+              ],
+              "lengthM": 6.487,
+              "bearing": 255,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803239": {
+          "key": "B_3051",
+          "id": "1211803239",
+          "query": "https://map.kakao.com/link/roadview/37.41564471,126.98194857",
+          "redirect": "https://map.kakao.com/?panoid=1211803239&pan=6.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495992.0&urlY=1087844.0",
+          "redirectSHA256": "9f303e08093d9c23093a904571ee8e565f2c916ffe3dfc1069ba3674054a736f",
+          "xy": [
+            -53.2,
+            387.6
+          ],
+          "distance": 27.4,
+          "pan": 11,
+          "tilt": -5,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803239&pan=11&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -43.223,
+                  406.313
+                ],
+                [
+                  -48.882,
+                  403.141
+                ]
+              ],
+              "lengthM": 6.487,
+              "bearing": 23,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 1,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803749": {
+          "key": "B_3051",
+          "id": "1211803749",
+          "query": "https://map.kakao.com/link/roadview/37.41599614,126.98217441",
+          "redirect": "https://map.kakao.com/?panoid=1211803749&pan=240.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496076.0&urlY=1087911.0",
+          "redirectSHA256": "47d0c5fa47fc8f93a9358128878b9076698162746541a912c5fe01db7ca17d98",
+          "xy": [
+            -19.6,
+            414.4
+          ],
+          "distance": 28.3,
+          "pan": 270,
+          "tilt": -5,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803749&pan=270&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -46.109,
+                  426.229
+                ],
+                [
+                  -42.295,
+                  419.313
+                ]
+              ],
+              "lengthM": 7.898,
+              "bearing": 289,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.639,
+                  418.554
+                ],
+                [
+                  -40.022,
+                  412.018
+                ]
+              ],
+              "lengthM": 7.47,
+              "bearing": 272,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -40.022,
+                  412.018
+                ],
+                [
+                  -42.854,
+                  410.491
+                ]
+              ],
+              "lengthM": 3.217,
+              "bearing": 262,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -45.115,
+                  409.825
+                ],
+                [
+                  -43.223,
+                  406.313
+                ]
+              ],
+              "lengthM": 3.989,
+              "bearing": 256,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.223,
+                  406.313
+                ],
+                [
+                  -48.882,
+                  403.141
+                ]
+              ],
+              "lengthM": 6.487,
+              "bearing": 250,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803745": {
+          "key": "B_3051",
+          "id": "1211803745",
+          "query": "https://map.kakao.com/link/roadview/37.41609526,126.98217438",
+          "redirect": "https://map.kakao.com/?panoid=1211803745&pan=239.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496097.0&urlY=1087924.0",
+          "redirectSHA256": "ad5a68faeff41e948f33a7aa1c674842d3526d9e3632874a6ad425e6ae0dac37",
+          "xy": [
+            -11.2,
+            419.6
+          ],
+          "distance": 37.0,
+          "pan": 262,
+          "tilt": -4,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803745&pan=262&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -46.109,
+                  426.229
+                ],
+                [
+                  -42.295,
+                  419.313
+                ]
+              ],
+              "lengthM": 7.898,
+              "bearing": 275,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.639,
+                  418.554
+                ],
+                [
+                  -40.022,
+                  412.018
+                ]
+              ],
+              "lengthM": 7.47,
+              "bearing": 262,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -40.022,
+                  412.018
+                ],
+                [
+                  -42.854,
+                  410.491
+                ]
+              ],
+              "lengthM": 3.217,
+              "bearing": 255,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -45.115,
+                  409.825
+                ],
+                [
+                  -43.223,
+                  406.313
+                ]
+              ],
+              "lengthM": 3.989,
+              "bearing": 251,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.223,
+                  406.313
+                ],
+                [
+                  -48.882,
+                  403.141
+                ]
+              ],
+              "lengthM": 6.487,
+              "bearing": 247,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803141": {
+          "key": "B_3051",
+          "id": "1211803141",
+          "query": "https://map.kakao.com/link/roadview/37.41624839,126.98194842",
+          "redirect": "https://map.kakao.com/?panoid=1211803141&pan=195.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495933.0&urlY=1088032.0",
+          "redirectSHA256": "c58de73569afe9d8879bf20837e49f4314c26122230c4ad03c84c2f4f5359fc8",
+          "xy": [
+            -76.8,
+            462.8
+          ],
+          "distance": 56.3,
+          "pan": 149,
+          "tilt": -2,
+          "block": [
+            "B_13073"
+          ],
+          "view": "https://map.kakao.com/?panoid=1211803141&pan=149&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -50.0,
+                  418.787
+                ],
+                [
+                  -48.02,
+                  419.935
+                ]
+              ],
+              "lengthM": 2.289,
+              "bearing": 147,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.02,
+                  419.935
+                ],
+                [
+                  -50.19,
+                  424.341
+                ]
+              ],
+              "lengthM": 4.911,
+              "bearing": 146,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -50.19,
+                  424.341
+                ],
+                [
+                  -46.109,
+                  426.229
+                ]
+              ],
+              "lengthM": 4.497,
+              "bearing": 143,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -56.342,
+                  417.3
+                ],
+                [
+                  -51.032,
+                  420.369
+                ]
+              ],
+              "lengthM": 6.133,
+              "bearing": 152,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803070": {
+          "key": "B_3051",
+          "id": "1211803070",
+          "query": "https://map.kakao.com/link/roadview/37.41552760,126.98209545",
+          "redirect": "https://map.kakao.com/?panoid=1211803070&pan=286.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496022.0&urlY=1087775.0",
+          "redirectSHA256": "c7957356d1a6a3e6b1948ab5aa41e9b5e579eca0da4677a776ba560a448352de",
+          "xy": [
+            -41.2,
+            360.0
+          ],
+          "distance": 54.9,
+          "pan": 353,
+          "tilt": -2,
+          "block": [
+            "B_9854"
+          ],
+          "view": "https://map.kakao.com/?panoid=1211803070&pan=353&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -40.022,
+                  412.018
+                ],
+                [
+                  -42.854,
+                  410.491
+                ]
+              ],
+              "lengthM": 3.217,
+              "bearing": 360,
+              "otherBuildings": [
+                "B_9854"
+              ],
+              "crown": 1,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -43.223,
+                  406.313
+                ],
+                [
+                  -48.882,
+                  403.141
+                ]
+              ],
+              "lengthM": 6.487,
+              "bearing": 354,
+              "otherBuildings": [
+                "B_9854"
+              ],
+              "crown": 1,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 347,
+              "otherBuildings": [],
+              "crown": 1,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 1,
+            "pole": 0
+          }
+        },
+        "1211803153": {
+          "key": "B_3051",
+          "id": "1211803153",
+          "query": "https://map.kakao.com/link/roadview/37.41599606,126.98163218",
+          "redirect": "https://map.kakao.com/?panoid=1211803153&pan=198.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495911.0&urlY=1087960.0",
+          "redirectSHA256": "8454d61d3bb5bd8b6046c2c0acd0fd327dbc850a7c683f95c1438ba816fc1505",
+          "xy": [
+            -85.6,
+            434.0
+          ],
+          "distance": 42.5,
+          "pan": 117,
+          "tilt": -3,
+          "block": [],
+          "view": "https://map.kakao.com/?panoid=1211803153&pan=117&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -48.02,
+                  419.935
+                ],
+                [
+                  -50.19,
+                  424.341
+                ]
+              ],
+              "lengthM": 4.911,
+              "bearing": 108,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -50.19,
+                  424.341
+                ],
+                [
+                  -46.109,
+                  426.229
+                ]
+              ],
+              "lengthM": 4.497,
+              "bearing": 103,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 126,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -56.342,
+                  417.3
+                ],
+                [
+                  -51.032,
+                  420.369
+                ]
+              ],
+              "lengthM": 6.133,
+              "bearing": 115,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        },
+        "1211803145": {
+          "key": "B_3051",
+          "id": "1211803145",
+          "query": "https://map.kakao.com/link/roadview/37.41613123,126.98171123",
+          "redirect": "https://map.kakao.com/?panoid=1211803145&pan=196.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495926.0&urlY=1088008.0",
+          "redirectSHA256": "03e79888f95dfd4b2caeecf687247b623fdb14e3cfb0fcea6d5afba99c79ca0d",
+          "xy": [
+            -79.6,
+            453.2
+          ],
+          "distance": 50.1,
+          "pan": 141,
+          "tilt": -3,
+          "block": [
+            "B_13073"
+          ],
+          "view": "https://map.kakao.com/?panoid=1211803145&pan=141&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "visibleEdgeCentres": [
+            {
+              "edge": [
+                [
+                  -50.0,
+                  418.787
+                ],
+                [
+                  -48.02,
+                  419.935
+                ]
+              ],
+              "lengthM": 2.289,
+              "bearing": 138,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.02,
+                  419.935
+                ],
+                [
+                  -50.19,
+                  424.341
+                ]
+              ],
+              "lengthM": 4.911,
+              "bearing": 136,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -50.19,
+                  424.341
+                ],
+                [
+                  -46.109,
+                  426.229
+                ]
+              ],
+              "lengthM": 4.497,
+              "bearing": 132,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -48.882,
+                  403.141
+                ],
+                [
+                  -56.342,
+                  417.3
+                ]
+              ],
+              "lengthM": 16.004,
+              "bearing": 148,
+              "otherBuildings": [],
+              "crown": 0,
+              "pole": 0
+            },
+            {
+              "edge": [
+                [
+                  -56.342,
+                  417.3
+                ],
+                [
+                  -51.032,
+                  420.369
+                ]
+              ],
+              "lengthM": 6.133,
+              "bearing": 143,
+              "otherBuildings": [
+                "B_13073"
+              ],
+              "crown": 0,
+              "pole": 0
+            }
+          ],
+          "centreLine": {
+            "crown": 0,
+            "pole": 0
+          }
+        }
+      },
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "url": "https://heyzip.kr/building/4129010300103550001",
+          "bytes": 66639,
+          "sha256": "995a753472e3995188081261b7c8063ea481eb87fce74f13d14827c4bfc037e7",
+          "evidence": "2002년 준공, 2층 사무소. 토지대장 재게시 면적 317㎡는 건축물대장 대지 329㎡ 및 지적도 면적 318.278㎡와 출처가 다르다."
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://www.knowingasset.com/app/land/building/4129010300103550001",
+          "bytes": 67536,
+          "sha256": "1c774329272650edc1c59de0148dd75fbe9cb14c27024de15bfafff7fe13abd8",
+          "buildingManagementNo": "4129010300103550001002719",
+          "evidence": "새주소와 시군구용 건물명 대조. 실제 간판·영업·설비를 판독한 자료가 아니다."
+        }
+      ],
+      "otherAngles": [
+        {
+          "pano": 1211803243,
+          "pan": 51,
+          "tilt": -7,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211803243&pan=51&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211803251,
+          "pan": 64,
+          "tilt": -7,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211803251&pan=64&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211803749,
+          "pan": 289,
+          "tilt": -5,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211803749&pan=289&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211803749,
+          "pan": 272,
+          "tilt": -5,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211803749&pan=272&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211803749,
+          "pan": 256,
+          "tilt": -5,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211803749&pan=256&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211803745,
+          "pan": 262,
+          "tilt": -4,
+          "status": "geometryCandidateOnly",
+          "url": "https://map.kakao.com/?panoid=1211803745&pan=262&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pano": 1211803247,
+          "pan": 56,
+          "tilt": -8,
+          "status": "archivedFront",
+          "url": "https://map.kakao.com/?panoid=1211803247&pan=56&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "geometryDecision": "정면 원자료와 대장 표고·층수·외곽선 등 일치. 실제 신규 영상 대조 전에는 측후면·추가 차양·설비·간판을 변경할 근거가 없다.",
+      "roofText": "도로에서 보이는 밝은 평지붕 외곽과 진회색 두겁의 일부만 표현했다. 기존 대장의 평스라브, 기단 및 옥상 형상은 유지했다.",
+      "signHeld": true,
+      "matchingAddressShape": {
+        "buildingID": "4129010300103550001002719",
+        "centroid": [
+          198402.14651949226,
+          535164.4824259501
+        ],
+        "area": 187.250918976066
+      }
+    }
+  },
+  "excluded": [
+    {
+      "url": "https://m.blog.naver.com/ectyui/223373889840",
+      "sha256": "f09f7d9d7dec955e76548900a274bf62f76cd4e3c2c64b81890d1b518da4f3fc",
+      "reason": "검색 이미지 후보의 게시물과 촬영지는 대전 도룡동 메종 갤러리아다. 과천 갈현동 건물 근거에서 제외했다."
+    }
+  ],
+  "search": "송와미술관·갈현리미술관 명칭, 각 도로명주소와 지번, 표구점·콘크리트·사무소·외관·설계도면과 공개 이미지 확인. 주소와 촬영 대상을 함께 검증할 신규 측·후면 사진과 도면은 확보되지 않았다.",
+  "limits": "거리 영상의 실제 가림은 주 작업자 검수 사항이다. B_3051 1211803753은 기존 현장 대조에서 수목에 가렸다. 현재 GLB 수관 교차가 0이어도 실제 관찰이 우선이다. 항공사진 및 도면의 신규 직접 판독 없음."
+}

@@ -1,0 +1,58 @@
+{
+  "B_459": {
+    "silhouetteHeightM": 12.4,
+    "triangles": 17625,
+    "minAreaM2": 6.22271822422844e-05,
+    "maxZ": 12.393,
+    "removedLegacyTrianglesBySelectedEdge": {
+      "0": 606,
+      "2": 418,
+      "4": 606,
+      "5": 66,
+      "1": 24
+    },
+    "baseSamples": 531,
+    "baseFitRangeM": [
+      -0.02200000000000024,
+      -0.020999999999999908
+    ],
+    "otherBuildingClearanceM": 0.24951583463129776
+  },
+  "B_3969": {
+    "silhouetteHeightM": 11.8,
+    "triangles": 7146,
+    "minAreaM2": 0.0003379999999997643,
+    "maxZ": 13.221,
+    "removedLegacyTrianglesBySelectedEdge": {
+      "0": 846,
+      "1": 284,
+      "2": 460
+    },
+    "baseSamples": 399,
+    "baseFitRangeM": [
+      -0.02200000000000024,
+      -0.02200000000000024
+    ],
+    "otherBuildingClearanceM": 3.456082546131624,
+    "projection144px": {
+      "shaft": 95.98235749669996,
+      "panelSamples": [
+        86.3834361537193,
+        104.00610823446803,
+        121.12111922299272
+      ]
+    }
+  },
+  "signs": [
+    [
+      "과천정보부동산",
+      "Yellow",
+      10.371184610554659,
+      2.645,
+      0.868,
+      3.947,
+      0.295
+    ]
+  ],
+  "moduleSHA256": "09cea2d67072c5b3d57f2bc6635d16facc2b1f8ea8d950cf8c95d4ca53c3223c"
+}

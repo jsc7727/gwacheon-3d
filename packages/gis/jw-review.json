@@ -1,0 +1,133 @@
+{
+  "B_11711": {
+    "date": "2023-06",
+    "url": "https://www.jw-pharma.co.kr/pharma/ko/prcenter/all_view.jsp?contentsCd=230612091027238DNMUR",
+    "view": "남서쪽 주출입구와 저층 연결부, 서쪽 격자, 동쪽 테라스, 북동쪽 뒷면 일부",
+    "scope": "visible",
+    "sign": "JW",
+    "addressSource": "https://www.jw-bioscience.co.kr/download/2022%20JW%20Annual%20Report.pdf#page=18",
+    "note": "과천대로7길 38의 11층 사옥을 JW 공식 전경과 정면 야간 사진으로 대조했다. 흰색 격자 17칸, 중앙 브리지 밑으로 들어간 공간과 차양을 단 유리 출입구, 흰 격자 위 긴 수평 틈, 상층 오른쪽의 파란 JW 글자, 동쪽 낮은 유리동을 구분했다. 북동쪽은 하층 스팬드럴 가로줄과 푸른 반사유리를 반영했다.",
+    "limits": "대장 최고 높이와 지도 바닥 외곽선을 보존했다. 돌처럼 보이는 밝은 격자의 정확한 재질, 저층 높이와 테라스 분리선, 후퇴 깊이, 유리 반사색, 간판 외곽·위치 및 부분적으로 가려진 뒤쪽의 창호 수는 추정이다. 2023년 게시 사진과 2026년 6월 로드뷰에 시차가 있다. 태양광 모듈 수는 보고서 기준이며 배열과 패널 치수는 항공영상에 맞춘 근사치다. 실내와 지하층, 실제 통행 여부는 확인하지 않았다.",
+    "otherViews": [
+      [
+        "JW 주출입구와 동쪽 저층부",
+        "2023-06 게시",
+        "https://www.jw-pharma.co.kr/pharma/ko/prcenter/all_view.jsp?contentsCd=230612091027238DNMUR"
+      ],
+      [
+        "정면 야간 전경",
+        "2023-06 게시",
+        "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1154004"
+      ],
+      [
+        "JW 연차보고서 18쪽",
+        "2022년판",
+        "https://www.jw-bioscience.co.kr/download/2022%20JW%20Annual%20Report.pdf#page=18"
+      ],
+      [
+        "JW 본사 층별 안내",
+        "2023-06 게시",
+        "https://www.jw-pharma.co.kr/pharma/ko/board/jwstory_view.jsp?contentsCd=230616091023310HM6TL"
+      ],
+      [
+        "남서쪽 공원과 출입부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808285&pan=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북서측 격자와 밝은 돌출부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805126&pan=103&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남동쪽 유리동",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805085&pan=332&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동쪽 유리벽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803306&pan=274&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동쪽 뒷면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803330&pan=233&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "JW중외제약 본사 이전 보도자료",
+        "published": "2023-06-12",
+        "url": "https://www.jw-pharma.co.kr/pharma/ko/prcenter/all_view.jsp?contentsCd=230612091027238DNMUR",
+        "image": "https://www.jw-holdings.co.kr/admin/media/ckeditor/multiupload/93f3c671-79fe-41c1-8d32-aa5f034d3f20.jpg",
+        "sha256": "9e6a8af70635eb99a743a7afcbf3fb6f35eb19b42b07cbc452b8c83f65d6de4b",
+        "use": "사진에서 남서쪽 유리 박스의 아래 음영선과 상부의 긴 틈, 흰색 격자, 동쪽 테라스의 투명 난간과 상층 측면의 어두운 직사각형 두 곳을 확인했다."
+      },
+      {
+        "title": "메디칼타임즈 · JW그룹 본사 이전 보도 사진",
+        "published": "2023-06-12",
+        "url": "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1154004",
+        "image": "https://pdscdn.medicaltimes.com/NewsPhoto/20230612/1686535332.jpg",
+        "sha256": "b7577aae32bc81c26fcae36b6cd36a4cc5450a1bede194d10a63935d5ad05b17",
+        "use": "정면 사진을 기준으로 흰색 격자 17칸과 왼쪽 꺾임, 저층 연결부, 금속 출입 차양 및 JW 상호를 대조했다. 창 세로줄 간격을 비교하여 높이 분할과 연결부 폭을 추정했다. 사진의 어두운 부분을 개방 통로로 단정하지 않았다."
+      },
+      {
+        "title": "JW Annual Report 2022, Group Overview 18쪽",
+        "url": "https://www.jw-bioscience.co.kr/download/2022%20JW%20Annual%20Report.pdf#page=18",
+        "use": "기업 보고서에서 과천대로7길 38, 지상 11층과 지하 4층, 태양광 580W 모듈 252개 및 146.16kW를 확인했다. 공조기 7대 표기는 개별 팬이나 외부 기계 위치의 근거로 사용하지 않았다."
+      },
+      {
+        "title": "JW중외제약 · 융복합 R&D·스마트워킹이 하나로",
+        "published": "2023-06-16",
+        "url": "https://www.jw-pharma.co.kr/pharma/ko/board/jwstory_view.jsp?contentsCd=230616091023310HM6TL",
+        "use": "본사 이전과 지상 11층 규모, 1·2층 개방형 공간과 연구층 구분을 확인했다."
+      },
+      {
+        "title": "네이버 위성지도와 카카오 스카이뷰",
+        "naver": "https://map.naver.com/p?c=14135121.470,4497068.430,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495121&urlY=1087591&map_type=TYPE_SKYVIEW&map_level=2",
+        "use": "기존 항공 대조의 패널 두 구역, 팬 열 두 구역, 설비와 테라스 상대 위치를 유지하며 동쪽 단차를 구분했다."
+      },
+      {
+        "title": "카카오 로드뷰 · 남서쪽 공원과 출입부",
+        "date": "2026-06",
+        "url": "https://map.kakao.com/?panoid=1211808285&pan=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "왼쪽 흰 세로 격자와 중앙 브리지 밑의 후퇴부, 오른쪽의 가는 금색 테두리."
+      },
+      {
+        "title": "카카오 로드뷰 · 북서측 격자와 밝은 돌출부",
+        "date": "2026-06",
+        "url": "https://map.kakao.com/?panoid=1211805126&pan=103&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "화면 오른쪽 JW의 옅은 색 격자와 돌출 벽. 왼쪽 크리에이션타워는 별도 건물로 구분했다."
+      },
+      {
+        "title": "카카오 로드뷰 · 남동쪽 유리동",
+        "date": "2026-06",
+        "url": "https://map.kakao.com/?panoid=1211805085&pan=332&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "낮은 유리동 지붕 뒤로 높은 주동이 보인다. 수평 틈과 테라스가 주간 사진과 일치한다."
+      },
+      {
+        "title": "카카오 로드뷰 · 동쪽 유리벽",
+        "date": "2026-06",
+        "url": "https://map.kakao.com/?panoid=1211803306&pan=274&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "수직 줄눈과 드문드문 보이는 상부 두 짝 창호."
+      },
+      {
+        "title": "카카오 로드뷰 · 북동쪽 뒷면",
+        "date": "2026-06",
+        "url": "https://map.kakao.com/?panoid=1211803330&pan=233&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "푸른 반사유리의 하부 스팬드럴과 가는 가로줄. 옆 건물 베이지색 기단은 제외했다."
+      }
+    ],
+    "estimatesM": {
+      "terrace": 29.3,
+      "gallerySoffit": 14.94,
+      "courtDepth": 12.1,
+      "courtWidth": 11.18,
+      "stoneFrameTop": 33.48,
+      "towerSplitFromWest": 63.25
+    },
+    "levelsReference": "지도 서쪽 꼭짓점의 건물 중심 상대 좌표 (-39.024, 5.142)m에서 긴 북동측 경계를 따라 남동 방향으로 투영했다. 추정 분리선 63.25m보다 동쪽은 29.30m, 그 밖의 주동 지붕은 대장 높이 53.85m다."
+  }
+}

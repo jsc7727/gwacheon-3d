@@ -1,0 +1,95 @@
+{
+  "batch": "20261216-foothills",
+  "asOf": "2026-12-16",
+  "status": "pending",
+  "approved": false,
+  "applied": false,
+  "blenderChecked": false,
+  "buildingIds": [
+    "B_429",
+    "B_11460"
+  ],
+  "signCharacters": [
+    "3",
+    "4"
+  ],
+  "scope": "현장 자료와 입면 변경 후보의 독립 보관본. r1 사본, 현재 승인 대기열 및 공용 지도에는 적용하지 않았다.",
+  "sourceSHA256": {
+    "packages/gis/gail1-terraces-review.json": "e8fa957227233a147f8ea00a9f940cb82d1f7cda5f6f3db75060d46a027334e1",
+    "apps/blender/gail1_terraces.py": "6b3b42ed28e85fee28b9cbd0357b2cafef7c7138810b191cdb828819a30ae236",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+  },
+  "publicRecords": [
+    {
+      "label": "23번 대장 재게시",
+      "url": "https://heyzip.kr/building/4129010300104160002",
+      "bytes": 66586,
+      "sha256": "d6aed290b2c7c6f80bbc4d29d6eef068d8b2a8cc78f1834f3663e239938ca2eb"
+    },
+    {
+      "label": "34번 대장 재게시",
+      "url": "https://heyzip.kr/building/4129010300104100000",
+      "bytes": 68363,
+      "sha256": "facbfe35c5809702fba3f8698baff972c293bdcedf08a6d654b32fabce74253a"
+    },
+    {
+      "label": "장연재 사진과 도면을 게재한 기사",
+      "url": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+      "bytes": 211225,
+      "sha256": "acfdb8f0876c0ad0d9715fe41e225f68c9cb4dac71ce565f65ff529149e5e60d"
+    },
+    {
+      "label": "23번 주소 대조",
+      "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B0%80%EC%9D%BC1%EB%A1%9C/23",
+      "bytes": 126551,
+      "sha256": "c1373873a4c1f90f289240a84f56f007c1e3d85e20745134620c3ed7af8b9a0c"
+    },
+    {
+      "label": "34번 주소 대조",
+      "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B0%80%EC%9D%BC1%EB%A1%9C/34",
+      "bytes": 119509,
+      "sha256": "3ee147ba9b5d67c8bf0ee87e9c572de01524fac50369f5c263dcdc83d9cdb374"
+    }
+  ],
+  "counts": {
+    "photosAndDrawings": {
+      "B_429": 1,
+      "B_11460": 15
+    },
+    "cameras": 22,
+    "views": {
+      "B_429": 59,
+      "B_11460": 58
+    }
+  },
+  "numericalCheck": {
+    "id": "B_11460",
+    "state": "simulatedOnly",
+    "minAreaM2": 1.6760124708525836e-05,
+    "triangles": 9196,
+    "top": 10.956999778747559,
+    "bottomGap": -0.022001225629367127,
+    "atBase": 1122,
+    "roadGap": 1.4505251652779936,
+    "sign": [
+      "34"
+    ],
+    "keep": [
+      "B_11460_Equipment_Concrete",
+      "B_11460_Equipment_Frame",
+      "B_11460_Equipment_Shade",
+      "B_11460_Equipment_Steel",
+      "B_11460_Foundation_Stone",
+      "B_11460_Roof_Roof1"
+    ],
+    "units": "m",
+    "method": "GIS 건물 정점 및 지면 삼각망과 공용 GLB에서 읽은 기존 부품으로 비문자 형상을 계산했다. top은 모형 기단 상대 최대 z, bottomGap은 최저 지면 차, atBase는 지표 ±0.028m 내 고유 정점 수, roadGap은 기존 Roads·RoadWidths까지 수평거리다. 렌더 검수와 실측이 남아 있다."
+  },
+  "candidateSHA256": {
+    "gail1-terraces-review.json": "552fa82900de0c0fcf9cf96dae6f8944c413d32abfcd15c0dc576c0848cb0455",
+    "gail1_terraces.py": "9aa2ef71493134956ef334c08d6bb0ba13d3945a05c2824ae0ac477cc91f236b",
+    "sightlines.json": "70e4f5c49cd7b547f1ed8feb8abe132e4fbe21b4d2a200e623d289dafe3f4abe"
+  }
+}

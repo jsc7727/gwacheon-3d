@@ -1,0 +1,840 @@
+{
+  "B_13531": {
+    "url": "https://map.kakao.com/?panoid=1211808551&pan=349&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300108200007",
+    "date": "미래하우징 2025-03-17 촬영 · 네이버 2026-04 · 카카오 2026-06",
+    "scope": "visible",
+    "view": "12다길 16 남측 정면 4→3, 서면 5→4와 북측으로 추정한 7→5의 저층 일부",
+    "sign": "16",
+    "note": "미래하우징 The South 현장 사진 DSC06741·06747에서 읽은 16 표찰과 세로 기둥, 좌측 스테인리스 우편함 두 줄, 작은 기둥등과 금속 난간, 우측 주차기둥의 검정·황색 사선 보호대를 반영했다. 남측 2·3층 중앙 십자와 가는 분할창, 4층 좌측 2연창과 가운데·우측 3연창은 정면의 창 비례로 조정했다. 6월 카카오 1211808541의 71°/−12°를 재대조했다. 서측 회백색 긴 벽돌 위 중앙 2·3층에 작은 세로창 두 개씩, 박공 중앙에 작은 가로 2연창 한 곳과 낮고 얇은 은색 난간, 오른쪽 끝에 가는 수직 빗물관이 보인다. r2의 연속 세로 통창을 제거했다. DSC06725의 저층 긴 유리문과 벽등·차양은 가림이 심한 북측의 일부로 추정했다.",
+    "limits": "기단·기존 본체·대장 높이 14.86m와 지붕·설비를 유지한다. 원근에 따른 사진 비례, 글자와 조명 기구의 폭, 화단측 창 귀속·위치·칸 수·돌출 깊이는 미실측이다. 일조 색은 추정이다. 명칭 자체·우편함 문자·컨테이너 표식은 추가하지 않았다. 화면에 보인 화단의 바닥 경계는 보류하고 통행을 열지 않았다. 서면 창의 위치·폭과 난간 높이, 벽돌 규격, 빗물관 직경 및 고정구는 사진 비례 추정이다. 우측 지붕창과 박공 본체는 이 수정에서 제외했다.",
+    "rearEvidence": "1211808510의 북측 정면은 21개 시선 전부 EG빌딩에 가린다. 1211808502는 북면 일부의 기하상 대체 시점이다. DSC06725에 남면 우측에서 보이는 어두운 이웃 건물이 왼쪽에 보여 같은 동 북측 면으로 추정한다. 1층 창과 차양만 보완하고 가려진 상층과 동벽은 보존한다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰 최초 기록",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=qrmyG_jbL9PgmielAyaqiA,359,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 최초 기록",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808551&pan=349&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "대장명·지번과 층수 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300108200007"
+      ],
+      [
+        "네이버 위성지도 위치 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14136193.003,4497196.579,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=497252&urlY=1087845&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "남측 기단·주소와 상부 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808551&pan=349&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남측 1층과 흑백 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808551&pan=349&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "미래하우징 준공 사진과 다락",
+        "2025-03-17 EXIF",
+        "https://miraehousing.co.kr/index/view/5299099"
+      ],
+      [
+        "서면 재판독. 흰 회색 벽돌, 작은 세로창 네 개, 다락 2연창, 하단 난간, 남단 수직관",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808541&pan=71&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [
+      {
+        "title": "DSC06741-Enhanced-NR.jpg",
+        "url": "https://lh3.googleusercontent.com/wySd3ZNQFifCI2oV5g4DW3MdHJqTYTvvz4fG5ajIp1GhNA9uiz7QQBJZH9eMb1in6mBAEIRM8Tp5WHEVUB1cyIpKyYQaWKnxXgjv7P-1IPOFZ6N5c5H7EQ=s0",
+        "source": "https://miraehousing.co.kr/index/view/5299099",
+        "bytes": 2806369,
+        "sha256": "01fa0b67c030a9c8ad92f44916a0c31f4e6c40d810046691edbe29062ca4d796",
+        "observed": "남쪽 16 표찰과 전면 가로 벽돌, 2·3층 가는 분할창과 십자, 4층 2·3·3열 창, 박공과 돌출창",
+        "dateOriginal": "2025:03:17 18:30:41",
+        "publisher": "미래하우징",
+        "date": "2025-03-17",
+        "basis": "EXIF"
+      },
+      {
+        "title": "DSC06747-Enhanced-NR.jpg",
+        "url": "https://lh3.googleusercontent.com/rhxqZ1cGH_DISTUP4IBBnzlI0X8v5OgRwNakmPlmlrFKycIj2NrBHIEZ9VBiJiohE-CXzrksdVjgdKLzMeZNNH7r-qnEaSDo_E8CYvW006m3T6pE8xAdoA=s0",
+        "source": "https://miraehousing.co.kr/index/view/5299099",
+        "bytes": 2381430,
+        "sha256": "c6dde113d59bd1864a5b90b495cb450beaf57a00d5a1d8b506a42a45d980f87b",
+        "observed": "금속 우편함, 하부 난간과 상단 등, 기둥 사선 보호대, 주차 천장과 필로티",
+        "dateOriginal": "2025:03:17 18:42:08",
+        "publisher": "미래하우징",
+        "date": "2025-03-17",
+        "basis": "EXIF"
+      },
+      {
+        "title": "DSC06725-Enhanced-NR.jpg",
+        "url": "https://lh3.googleusercontent.com/n07zT6ANJRtIN2W2ZMNPLQmItlSV_hKIQDeRG7qCFUhrNmUbtdix-xKYZesI0nZzTfojER5orZ1SlAUADAS2gf0Q6ogTqTaFHkFtuqPQ9bcKkDJCEqqbcw=s0",
+        "source": "https://miraehousing.co.kr/index/view/5299099",
+        "bytes": 2347258,
+        "sha256": "e444e88ce3f24b963878a37bd38ba689b9aa0f8e84601666f01e8b961b24fdbe",
+        "observed": "화단을 향한 저층 접이식 긴 유리문과 캐노피, 벽등·하부등. 어두운 옆 건물이 왼쪽이므로 북면으로 추정.",
+        "dateOriginal": "2025:03:17 18:13:44",
+        "publisher": "미래하우징",
+        "date": "2025-03-17",
+        "basis": "EXIF"
+      },
+      {
+        "title": "DSC06657-Enhanced-NR.jpg",
+        "url": "https://lh3.googleusercontent.com/wkki63zmTliavZqkvA0ANckidYHxiC5_fpVU5IPuYc7IMma6S8ZQP3z3dnyiC5W5LHjVKIy73nWdoEuQGrRVnNqDHYN5jguATHTePhM9qizyNJIL3diNqQ=s0",
+        "source": "https://miraehousing.co.kr/index/view/5299099",
+        "bytes": 843240,
+        "sha256": "99e28bec8def9fcbdc524571bc3f10c5976f94a8a821cac38d801f8be8d434b9",
+        "observed": "다락 내부의 삼각 천장만 확인",
+        "dateOriginal": "2025:03:17 17:48:40",
+        "publisher": "미래하우징",
+        "date": "2025-03-17",
+        "basis": "EXIF"
+      },
+      {
+        "title": "DSC06660-Enhanced-NR.jpg",
+        "url": "https://lh3.googleusercontent.com/-Lghb0GhHIL9Fi_pc06J0uNb7xkgyPciJEmUUtfTebO8uKgaBg26qQijkZcrHvvDXbfMdcDideY9F1fjB6HZ7t6qUqqxRDnmcQMeVGcDiWFKVm05L0fnUg=s0",
+        "source": "https://miraehousing.co.kr/index/view/5299099",
+        "bytes": 1173069,
+        "sha256": "3f65bb32502ba7e85f3c3b5d03c8262edbbcbe0e0eb59a452e2354d5cf2bb5b8",
+        "observed": "다락 내부와 2칸 돌출창. 외벽 전체 깊이는 미확인.",
+        "dateOriginal": "2025:03:17 17:49:16",
+        "publisher": "미래하우징",
+        "date": "2025-03-17",
+        "basis": "EXIF"
+      }
+    ],
+    "addressEvidence": {
+      "url": "https://heyzip.kr/building/4129010300108200007",
+      "sha256": "2259154cdcea4c094f7427f284b52fb10acb1bea8499c965bd2460ab6ee7c0c7",
+      "bytes": 66425,
+      "date": "2026-12-16",
+      "scope": "지번·도로명·대장명과 4층 대조. 미래하우징의 별도 준공 사진과 표찰 16 확인."
+    },
+    "roofPhoto": "DSC06741의 이음선이 선 금속 박공지붕과 남측 오른쪽 2칸 돌출창, DSC06657·06660 내부의 경사 천장과 창을 확인했다. 이 사본은 입면의 처마 띠까지 반영하고 기존 평지붕과 설비를 보존한다. 용마루·후퇴부·설비 치수 확인과 지붕 교체는 별도 검토한다.",
+    "obstacles": [
+      [
+        [
+          445.29878,
+          381.04806
+        ],
+        [
+          449.76877,
+          381.05664
+        ],
+        [
+          449.76894,
+          380.97264
+        ],
+        [
+          445.29894,
+          380.96406
+        ]
+      ]
+    ],
+    "estimatesM": {
+      "brickCourse": 0.086,
+      "pilotisCanopyDepth": 0.367,
+      "addressCenterZ": 1.155,
+      "gableFrameApex": 14.809,
+      "addressPierX": 4.79,
+      "mailboxWidth": 1.67,
+      "railProjection": 0.492,
+      "westNarrowWidth": 0.828,
+      "westNarrowHeight": 1.411,
+      "westAtticWidth": 1.936,
+      "westRailHeight": 0.383,
+      "westPipeRadius": 0.043
+    },
+    "groundFit": {
+      "basis": "frontage_grade에서 지표 삼각망을 0.15m 이하 간격으로 표본화한다. 유리와 문틀은 지표 경사에 맞추고 상부 띠는 수평이다.",
+      "limits": "현장의 실제 보행면과 고정 문턱의 높이는 실측하지 않았다.",
+      "baseEmbedM": 0.012,
+      "sampleMaxSpacingM": 0.15,
+      "samples": 826,
+      "signedGapRangeM": [
+        -0.012002,
+        0.0
+      ],
+      "minRoadClearanceM": 1.90887,
+      "method": "변경부의 비문자 지오메트리와 기존 GIS·조경 삼각면을 모의 대조했다. 20mm 안 지면 근접 정점 수와 최저 매입값을 기록한다. Blender 렌더 전 수치다."
+    },
+    "gis": {
+      "register": "1000000000000005486885",
+      "height": 14.86,
+      "floors": 4,
+      "groundM": 65.9566,
+      "pnu": "4129010300108200007",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "meshSHA256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "vertices": [
+        7,
+        5,
+        4,
+        3
+      ]
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "south-entry",
+          "Ground",
+          [
+            453.6,
+            373.6,
+            13.475
+          ],
+          [
+            450.67,
+            381.25,
+            12.48
+          ],
+          19,
+          [
+            0.36,
+            -0.84,
+            1.27
+          ]
+        ],
+        [
+          "south-front",
+          "Ground",
+          [
+            449.85,
+            371.0,
+            18.5386
+          ],
+          [
+            450.68,
+            381.33,
+            17.62
+          ],
+          17,
+          [
+            0.11,
+            -0.89,
+            1.12
+          ]
+        ],
+        [
+          "south-west",
+          "Ground",
+          [
+            426.23,
+            385.42,
+            16.52
+          ],
+          [
+            444.12,
+            387.86,
+            18.45
+          ],
+          20,
+          [
+            -0.92,
+            0.13,
+            1.21
+          ]
+        ],
+        [
+          "south-north-shop",
+          "Ground",
+          [
+            456.81,
+            397.21,
+            12.4
+          ],
+          [
+            452.04,
+            394.251,
+            12.27
+          ],
+          14,
+          [
+            -1.0,
+            0.245,
+            0.49
+          ]
+        ],
+        [
+          "south-full-roof",
+          "Ground",
+          [
+            450.78,
+            369.36,
+            20.025
+          ],
+          [
+            450.7,
+            383.41,
+            18.445
+          ],
+          14,
+          [
+            0.18,
+            -0.93,
+            1.46
+          ]
+        ]
+      ],
+      "check": [
+        "미래하우징 남측 16 표찰·금속 우편함과 난간, 흑황 기둥 보호대, 북면 추정 차양과 창문 확인",
+        "십자 벽돌과 중앙 두 열·우측 한 열의 창 연결, 4층 창 분할",
+        "서면의 긴 세로 통창 없음. 중앙 2·3층 세로창 네 곳, 다락 가운데 가로 2연창과 낮은 은색 난간, 우측 끝 수직관 및 기존 박공선. 별동이나 탑은 추가하지 않음.",
+        "기단 지표 접지, 원래 지붕과 기존 설비의 높이 보존",
+        "출입부 가독성 및 근접 차량·수목의 가림, 실측 전 창 분할과 재료 색"
+      ]
+    },
+    "sightAudit": {
+      "limits": "카카오 리디렉션에서 추정한 카메라와 외곽선 21개 지점 사이 2차원 시선이다. 이동 가능한 경로, 수목·건축 높이, 촬영 위치 실측이나 영상 판독을 뜻하지 않는다. 실제 관찰은 otherViews에서 구분했다.",
+      "runs": [
+        {
+          "edge": [
+            [
+              457.232,
+              394.204
+            ],
+            [
+              444.199,
+              394.179
+            ]
+          ],
+          "panoId": "1211808510",
+          "link": "https://map.kakao.com/link/roadview/37.41589313,126.98758159",
+          "redirect": "https://map.kakao.com/?panoid=1211808510&pan=93.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497247.0&urlY=1087924.0",
+          "camera": [
+            448.8,
+            419.6
+          ],
+          "sight": {
+            "pan": 175.7,
+            "obliquity": 4.2,
+            "distanceM": 25.48,
+            "clear": 0,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_12235"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              444.199,
+              394.179
+            ],
+            [
+              444.223,
+              381.455
+            ]
+          ],
+          "panoId": "1211808545",
+          "link": "https://map.kakao.com/link/roadview/37.41548543,126.98721711",
+          "redirect": "https://map.kakao.com/?panoid=1211808545&pan=89.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497183.0&urlY=1087810.0",
+          "camera": [
+            423.2,
+            374.0
+          ],
+          "sight": {
+            "pan": 56.7,
+            "obliquity": 33.2,
+            "distanceM": 25.15,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        }
+      ]
+    },
+    "obstacleKinds": [
+      "rail"
+    ],
+    "obstacleBasis": "DSC06747에서 본 금속 난간·조명 위치. 돌출 깊이는 추정이며 기존 외벽에 가까운 구간만 포함했다.",
+    "officialGallery": {
+      "publisher": "미래하우징",
+      "title": "The South · 과천시 갈현동",
+      "url": "https://miraehousing.co.kr/index/view/5299099",
+      "sha256": "59c3d15e3be80f423da52f8cdf47e5cd810343399bddc7308e826b613be15c4d",
+      "scope": "사업자 포트폴리오 명칭과 남면 번호 16, 가로 벽돌·개구부 배치·동측 인접 건물 대조. EXIF 촬영일과 게시일은 구분한다. 사진은 재질로 쓰지 않는다.",
+      "bytes": 122282
+    }
+  },
+  "B_13431": {
+    "url": "https://map.kakao.com/?panoid=1211808545&pan=192&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://tenant.zaritalk.com/real-residence-review/residence/building/1514854",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "scope": "visible",
+    "view": "12다길 19 북면의 중앙 아치와 양쪽 계단식 후퇴부, 12길 남면의 U자 창·루버·유리 난간",
+    "sign": "19",
+    "note": "갈현동 821-7, 4층, 북쪽 3.301m 돌출면과 좌우 후퇴부를 대조했다. 밝은 석재 사이 왼쪽 작은 반아치와 오른쪽 큰 반아치, 금속 차양·검은 문·화분과 19 주소, 왼쪽 어두운 천장과 사각창 두 열을 표현했다. 돌출부 위쪽의 짙은 수직 루버를 아래로 갈수록 곡선으로 좁혔다. 남쪽은 1층 왼쪽 검은 반원 상가창과 오른쪽 넓은 통유리를 분리했다. 2026년 6월 카카오 확대 대조에서 서쪽 첫 판의 2~4층에는 검은 사각창 한 열과 그 위의 작은 개구 한 곳, 두 번째 판에는 2·3층 두 칸 가로창 및 4층 한 칸을 판독했다. 동쪽은 기존 사각창 두 열을 유지하고 바깥 판의 가로창과 세로 관을 추가했다. 북면에서 양쪽 하부의 검은 수평 마감과 바깥 띠를 확인했고 서쪽 검은 천장 아래의 원형 등 두 곳을 표현했다.",
+    "limits": "기단·대장 높이·본체·지붕을 유지했다. 정확한 창호·문짝 치수, 줄눈·프레임·재료 색과 돌출 깊이는 사진 비례 추정이다. 도로 수직면을 다듬었으며 건물 내부와 실제 진입 가능 여부는 확인하지 않았다. 북면에 직각인 네 면 24→21·20→17·5→25·4→3과 건물 사이로 이어지는 측벽은 판독하지 않았다. 북쪽 중앙 25→24는 기존 차도와 최소 0.227m 떨어져 있어 금속 차양은 최대 0.212m, 화분은 0.207m 이내의 얕은 입체로 축소했다. 아치 비대칭 폭과 루버 곡률, 난간의 구간·높이와 주차 구간은 추정이다. 화분을 별도 보행 장애물로 추가하지 않았다. 북쪽에서 바라본 좌측은 동쪽, 우측은 서쪽이다. 추가 창과 등·배관의 정확한 치수·위치, 유리 색, 금속 접합부와 판석 줄눈 간격은 추정이다. 위쪽 작은 개구의 용도는 확정하지 않았다. 동쪽 바깥 창의 층별 반복과 가운데 창틀은 지적 외곽 꺾임에 맞춘 가정이다. 배관은 눈에 보이는 범위에서만 나타내고 지면 아래 연결을 만들지 않았다.",
+    "rearEvidence": "카카오 1211805667 남측을 직접 대조했다. 2층 왼쪽 낮은 3연창·3층 U자 하단 창·4층 일반창과 오른쪽 2·3층 두 열의 창, 사이 진갈색 세로루버 십자, 4층 길게 이어진 3연창을 구분했다. 도로면 13→11에서 관찰한 실루엣을 사용했다. 이웃에 가린 동서측 창은 기존 추정 배치를 유지했다. 북쪽 계단식 후퇴부는 1211808543·1211808547 두 방향에서 구분했다. 남면 본체와 기존 후면 상세는 그대로 두었다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰 최초 기록",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=m74nySKj3p5xNM44iMeTiA,179,15,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 최초 기록",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808545&pan=192&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "지번과 층수 대조",
+        "2026-12-16 확인",
+        "https://tenant.zaritalk.com/real-residence-review/residence/building/1514854"
+      ],
+      [
+        "네이버 위성지도 위치 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14136154.628,4497160.644,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=497176&urlY=1087773&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "북쪽 돌출면의 비대칭 아치와 상부 루버",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808545&pan=192&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "하부 금속 차양, 화분과 주소",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808545&pan=192&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "돌출부 좌측 상단과 둥글게 좁아지는 루버",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808545&pan=192&tilt=-39&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남쪽 12길 1층 상가, 2~4층 창과 난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805667&pan=340&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "갈현동 821-7 도로명·4층·근생 용도 재대조",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300108210007"
+      ],
+      [
+        "화면 오른쪽 서편 후퇴 두 면과 검은 천장·원형 등 두 곳",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808543&pan=151&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "화면 왼쪽 동편 바깥 가로창과 세로 관·작은 아치",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808547&pan=234&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [],
+    "addressEvidence": {
+      "url": "https://tenant.zaritalk.com/real-residence-review/residence/building/1514854",
+      "sha256": "732980c31b5b6e64889a05ec17be51d1d828b30570250bebc49ccaf0fc3334de",
+      "bytes": 297189,
+      "date": "2026-12-16",
+      "scope": "도로명·지번과 4층을 대조했다. 주소에 직접 연결되는 공개 준공 사진이나 건축 입면도는 찾지 못했다. 거리 영상 또는 위성화면을 복제하지 않는다."
+    },
+    "roofPhoto": "남면에서 유리 난간 두 줄을 판독했다. 두 구간과 바깥 프레임을 입면에서만 표현하고 지붕 외곽과 기존 설비는 유지했다. 위성자료는 공사 시점이라 옥상 장비와 내부 후퇴 깊이를 확정하지 않았다.",
+    "obstacles": [],
+    "estimatesM": {
+      "panelPitch": 0.594,
+      "addressCenterZ": 1.709,
+      "smallArchCrown": 3.08,
+      "largeArchCrown": 3.933,
+      "rearArchCrown": 4.028,
+      "rearUWindowRadius": 1.166,
+      "glassRailHeight": 1.108,
+      "northCanopyDepth": 0.212,
+      "setbackWindowWidth": 0.739,
+      "westOuterWidth": 1.584,
+      "westUpperLightWidth": 0.469,
+      "setbackSoffitZ": 3.248,
+      "setbackFasciaDepth": 0.318,
+      "roundLampDiameter": 0.128,
+      "eastPipeDiameter": 0.098
+    },
+    "groundFit": {
+      "basis": "frontage_grade에서 지표 삼각망을 0.15m 이하 간격으로 표본화한다. 유리와 문틀은 지표 경사에 맞추고 상부 띠는 수평이다.",
+      "limits": "현장의 실제 보행면과 고정 문턱의 높이는 실측하지 않았다.",
+      "baseEmbedM": 0.012,
+      "sampleMaxSpacingM": 0.15,
+      "samples": 4086,
+      "signedGapRangeM": [
+        -0.012202,
+        -0.011646
+      ],
+      "minRoadClearanceM": 0.01511,
+      "method": "기존 GLB의 보행면과 원본 지표 삼각형에서 계산한 저층 외피·유리 하단의 9점 표본을 모서리별로 비교했다. 차도와 이웃 입체 건물에 대한 수평 교차 검사는 추가 삼각형 모서리와 주소 표지 외접 상자를 사용했다. 지면 아래 방향이 음수다. Blender 검수 전 모형 수치다."
+    },
+    "gis": {
+      "register": "1000000000000006357036",
+      "height": 19.18,
+      "floors": 4,
+      "groundM": 69.2181,
+      "pnu": "4129010300108210007",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "meshSHA256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "vertices": [
+        25,
+        24,
+        21,
+        20,
+        17,
+        16,
+        13,
+        11,
+        10,
+        9,
+        4,
+        3,
+        5
+      ]
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "da19-entry",
+          "Ground",
+          [
+            423.2,
+            374,
+            14.9315
+          ],
+          [
+            420.26,
+            369.72,
+            15.47
+          ],
+          17,
+          [
+            0.56,
+            0.79,
+            1.24
+          ]
+        ],
+        [
+          "da19-north",
+          "Ground",
+          [
+            419.1,
+            380.35,
+            18.0415
+          ],
+          [
+            420.27,
+            369.72,
+            23.04
+          ],
+          17,
+          [
+            0.24,
+            0.81,
+            1.35
+          ]
+        ],
+        [
+          "da19-return",
+          "Ground",
+          [
+            411.15,
+            375.2,
+            14.6146
+          ],
+          [
+            417.41,
+            366.79,
+            18.53
+          ],
+          19,
+          [
+            -0.62,
+            0.74,
+            1.25
+          ]
+        ],
+        [
+          "da19-rear",
+          "Ground",
+          [
+            425.2,
+            338,
+            24.2472
+          ],
+          [
+            420.21,
+            351.62,
+            22.63
+          ],
+          17,
+          [
+            0.25,
+            -0.94,
+            1.29
+          ]
+        ],
+        [
+          "da19-step-west",
+          "Ground",
+          [
+            409.65,
+            384.1,
+            22.8181
+          ],
+          [
+            416.215,
+            365.79,
+            24.1651
+          ],
+          28.1,
+          [
+            -0.43,
+            0.91,
+            1.35
+          ]
+        ],
+        [
+          "da19-step-east",
+          "Ground",
+          [
+            430.77,
+            385.5,
+            22.8181
+          ],
+          [
+            424.16,
+            365.94,
+            23.3691
+          ],
+          28.0,
+          [
+            0.49,
+            0.91,
+            1.32
+          ]
+        ]
+      ],
+      "check": [
+        "19 표지와 비대칭 아치 벽, 금속 차양·화분의 차도 간섭",
+        "좌측 검정 천장과 사각 창 두 열, 좁아지는 세로 루버",
+        "남측 U자 창·갈색 루버 십자·반원 상가창, 상단 유리 난간 두 구간",
+        "기단 지표 접지, 원래 지붕과 기존 설비의 높이 보존",
+        "출입부 가독성 및 근접 차량·수목의 가림, 실측 전 창 분할과 재료 색",
+        "북측 서편 첫 판의 2~4층 작은 사각창 한 열과 그 위 작은 개구, 두 번째 판의 가로창 분할 확인",
+        "동편 맨 바깥 가로창과 수직 배관, 기존 사각창 두 열 및 계단 모서리 줄눈 대조",
+        "서편 등 두 곳·검은 처마 및 좌우 띠가 기존 아치와 19 주소판, 금속 후드나 차도를 가리지 않는지 확인"
+      ]
+    },
+    "sightAudit": {
+      "limits": "카카오 리디렉션에서 추정한 카메라와 외곽선 21개 지점 사이 2차원 시선이다. 이동 가능한 경로, 수목·건축 높이, 촬영 위치 실측이나 영상 판독을 뜻하지 않는다. 실제 관찰은 otherViews에서 구분했다.",
+      "runs": [
+        {
+          "edge": [
+            [
+              413.975,
+              351.82
+            ],
+            [
+              426.471,
+              351.845
+            ]
+          ],
+          "panoId": "1211805667",
+          "link": "https://map.kakao.com/link/roadview/37.41518604,126.98723679",
+          "redirect": "https://map.kakao.com/?panoid=1211805667&pan=83.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497188.0&urlY=1087720.0",
+          "camera": [
+            425.2,
+            338.0
+          ],
+          "sight": {
+            "pan": 340.2,
+            "obliquity": 19.7,
+            "distanceM": 14.7,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        },
+        {
+          "edge": [
+            [
+              421.848,
+              369.526
+            ],
+            [
+              418.547,
+              369.52
+            ]
+          ],
+          "panoId": "1211808545",
+          "link": "https://map.kakao.com/link/roadview/37.41548576,126.98725748",
+          "redirect": "https://map.kakao.com/?panoid=1211808545&pan=89.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497183.0&urlY=1087810.0",
+          "camera": [
+            423.2,
+            374.0
+          ],
+          "sight": {
+            "pan": 213.8,
+            "obliquity": 34.0,
+            "distanceM": 5.39,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        }
+      ]
+    },
+    "setbackReview": {
+      "estimate": true,
+      "approved": false,
+      "origin": [
+        198450,
+        534750
+      ],
+      "west": [
+        [
+          21,
+          20
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "east": [
+        [
+          3,
+          5
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "preserved": [
+        [
+          25,
+          24
+        ],
+        [
+          13,
+          11
+        ]
+      ],
+      "siteViews": [
+        {
+          "panoId": "1211808543",
+          "pan": 151,
+          "tilt": -25,
+          "month": "2026-06"
+        },
+        {
+          "panoId": "1211808547",
+          "pan": 234,
+          "tilt": -20,
+          "month": "2026-06"
+        },
+        {
+          "panoId": "1211808545",
+          "pan": 192,
+          "tilt": -22,
+          "month": "2026-06"
+        }
+      ],
+      "geometry": {
+        "trianglesSimulated": 2346,
+        "highestNewM": 18.990999221801758,
+        "minGroundOffsetM": 3.3092557579908615,
+        "nearestRoadM": 2.8803731084060367,
+        "otherBuildings": {
+          "B_13172": 2.04043188476561,
+          "B_13611": 1.1635819140414023
+        }
+      },
+      "angleCheck": "서편·동편별로 원도형 두 판에 각각 가로 13점과 높이 5단을 적용했다. 추천 시선은 각 130점이 435개 외곽과 수관을 통과하지 않았다. 기존 돌출물과 렌더 광량은 따로 확인한다.",
+      "limits": "수치는 추가 함수만을 대상으로 한다. 기존 사본의 다른 입면·보행 상태와 실물 치수를 보증하지 않는다."
+    }
+  }
+}

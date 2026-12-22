@@ -1,0 +1,63 @@
+{
+  "B_1952": {
+    "scope": "visible",
+    "view": "과천대로 쪽 남측 전면·북서 단부·후면 안쪽 코어",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211729522&pan=353&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://juso.zzxxccvv.com/a/경기/과천시/별양로/12",
+    "sign": "310",
+    "note": "별양로 12 래미안 슈르 310동. 흰 프레임과 옅은 옥색 유리, 발코니 은색 난간, 북서측 짙은 석재 기단과 세로로 이어지는 작은 창, 후면 중앙의 짙은 유리 띠와 가로창을 대조했다. 입구 양옆에 녹색 관목과 분홍·붉은 꽃을 반영했다. 두 날개 뒤쪽의 은백색 경사면과 양쪽 흰 옥탑, ㄴ자 밝은 패널을 표현했다. 인방의 금색 글자는 판독되지 않아 지도 동 번호 310만 추정 표기했다.",
+    "limits": "외곽과 높이 66.73m는 지도·대장 기준이다. 310동의 준공 입면도와 원본 평면도를 확보하지 못해 2~23층의 88세대를 각 층 네 구획으로 해석했다. 옅은 옥색과 회색·올리브색의 창, 밝은 블라인드는 관찰한 인상을 참고해 배치했다. 세대별 색과 개폐 방식, 난간 간격, 수목에 가린 1층, 동측 단부의 마감, 옥탑·경사면 치수와 설비 용도는 미확인이다. 흰 인방의 실제 문구와 브랜드 로고는 확인할 수 없었다.",
+    "estimatesM": {
+      "firstFloor": 3.32,
+      "residentialPitch": 2.7682,
+      "mainRoof": 64.22,
+      "roofHousingRise": 2.51,
+      "rearCoreWidth": 3.06
+    },
+    "planting": {
+      "view": "북서쪽 출입구의 석재 기둥 바깥 양쪽",
+      "url": "https://map.naver.com/p?c=19.00,0,0,1,adh&p=__jKHek_T6mXzDYDz1n0dw,148,24,80,Float",
+      "date": "2026-04",
+      "estimatedBoxwoodCount": 8,
+      "estimatedAzaleaCount": 8,
+      "approximateHeightM": [0.65, 0.9],
+      "limits": "연두색과 진녹색 관목, 앞쪽의 낮은 붉은 꽃 군락을 참고했다. 회양목·철쭉으로 보이는 외형, 수량, 개별 위치와 개화 상태는 추정이며 공공 가로수 원자료에는 추가하지 않았다."
+    },
+    "otherViews": [
+      ["남측 창호와 발코니 난간", "2026-06", "https://map.kakao.com/?panoid=1211729522&pan=353&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["북서측 막힌 단부와 후면 유리띠", "2026-04", "https://map.naver.com/p?c=19.00,0,0,1,adh&p=__jKHek_T6mXzDYDz1n0dw,148,24,80,Float"],
+      ["네이버 위성지도", "촬영일 미상", "https://map.naver.com/p?c=14136589.262,4497619.634,18,0,0,1,dh"],
+      ["카카오 스카이뷰", "촬영일 미상", "https://map.kakao.com/?urlX=498040&urlY=1088682&map_type=TYPE_SKYVIEW&map_level=2"],
+      ["동별 층수·세대수와 면적 집계", "2026-12 열람", "https://land.wardenstone.com/단지/경기도/과천시/b9d0b5796a29f0ab72b4"],
+      ["래미안 단지 공통 사진", "2014-11 게시", "https://www.raemian.co.kr/community/times/photoContest/view.do?seq=27"]
+    ],
+    "sources": [
+      {
+        "title": "도로명주소 건물도형 B_1952와 건축물대장 표제부",
+        "register": "11081100173224",
+        "use": "원문동 별양로 12의 310동과 연결한 23층 철근콘크리트 구조, 높이 66.73m 및 34변 외곽선. 전면 24.02m와 양 날개 12.04m씩의 실제 지도 폭을 사용했다."
+      },
+      {
+        "title": "워든스톤 래미안슈르 동별 집계",
+        "url": "https://land.wardenstone.com/단지/경기도/과천시/b9d0b5796a29f0ab72b4",
+        "use": "310동에 전용 84.95㎡와 84.96㎡가 각각 44세대 있고 모두 2~23층에 분포하는 것으로 기재됐다. 타워의 남향 두 구획과 양측 사선 한 구획씩은 GIS 비례와 사진에 따른 해석이다."
+      },
+      {
+        "title": "래미안 슈르 동별 주소",
+        "url": "https://juso.zzxxccvv.com/a/경기/과천시/별양로/12",
+        "use": "310동의 23층·88세대 표기를 교차 확인했다."
+      },
+      {
+        "title": "과천아파트는 현대부동산 310동 공개 매물 설명",
+        "url": "https://www.youtube.com/watch?v=wfR0_TJn2lA",
+        "use": "2026년 7월 게시물 설명의 109TA 유형, 거실 남향과 최고 23층을 참고했다. 이 설명을 동 전체의 평면으로 간주하지 않았다."
+      },
+      {
+        "title": "삼성물산 래미안 타임즈의 단지 사진 게시물",
+        "url": "https://www.raemian.co.kr/community/times/photoContest/view.do?seq=27",
+        "use": "과천 3단지의 공통 자료다. 310동의 창, 동 번호나 개별 텍스처의 근거로 사용하지 않았다."
+      }
+    ]
+  }
+}

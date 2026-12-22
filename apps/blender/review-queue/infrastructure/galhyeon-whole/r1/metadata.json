@@ -1,0 +1,1597 @@
+{
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "verifiedElevation": false,
+  "notNavigable": true,
+  "fit": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450.0,
+      534750.0
+    ],
+    "datumM": 55,
+    "estimate": true,
+    "approved": false,
+    "scope": "A1과 A2의 이음 추정 위치를 기준으로 한 교량 13경간. 양쪽 접속로 및 교대 아래 지반은 미연결.",
+    "spanM": 532.7669969888923,
+    "widthM": 31.8,
+    "segmentLengthsM": [
+      30.093925393194276,
+      30.222254599090938,
+      30.148297727878305,
+      35.481696196902114,
+      34.89927791017495,
+      44.48543352886774,
+      64.99999280318586,
+      45.06563941467933,
+      40.619789990684644,
+      39.66116009663384,
+      45.26440264310324,
+      44.674682116077356,
+      47.15044456841972
+    ],
+    "registerLengthM": 530,
+    "registerHeightM": 7,
+    "image": {
+      "date": "2026-06",
+      "size": [
+        1280,
+        720
+      ],
+      "tilt": 0,
+      "zoom": 0,
+      "focalPx": 362.15,
+      "assumedHeadToDeckM": 4.86
+    },
+    "provisionalGrade": 0.009581187884875383,
+    "interpolatedAtJ104M": 64.69494520500211,
+    "earlierJ104M": 64.32,
+    "heldOut": [
+      "P6",
+      "P7"
+    ],
+    "piers": [
+      {
+        "label": "A1",
+        "centre": [
+          -410.490962305,
+          -70.632064237
+        ],
+        "centreXY5186": [
+          198039.509037695,
+          534679.367935763
+        ],
+        "along": [
+          0.832931036,
+          -0.553376805
+        ],
+        "across": [
+          -0.434105596,
+          -0.912171595
+        ],
+        "axisM": 30.093925393,
+        "skew": 0.14319458,
+        "stationM": -237.830881758,
+        "crownZ": 7.416242842,
+        "estimate": true,
+        "approved": false,
+        "notNavigable": true,
+        "faceEquationLocalXYC": [
+          0.912171595,
+          -0.434105596,
+          343.776421681
+        ],
+        "faceEquation5186XYC": [
+          0.912171595,
+          -0.434105596,
+          51461.29054172
+        ],
+        "left": [
+          -403.610388615,
+          -56.17414445
+        ],
+        "right": [
+          -417.371535995,
+          -85.089984025
+        ],
+        "deckENU": {
+          "left": [
+            -403.610388615,
+            -56.17414445,
+            7.118242842
+          ],
+          "centre": [
+            -410.490962305,
+            -70.632064237,
+            7.416242842
+          ],
+          "right": [
+            -417.371535995,
+            -85.089984025,
+            7.118242842
+          ],
+          "frameLeft": [
+            -403.679845511,
+            -56.320091905,
+            7.121442842
+          ],
+          "frameRight": [
+            -417.3020791,
+            -84.944036569,
+            7.121442842
+          ]
+        },
+        "toP2M": 60.316179992,
+        "straightToP2M": 60.312151522
+      },
+      {
+        "label": "P1",
+        "centre": [
+          -385.457292124,
+          -87.334151018
+        ],
+        "centreXY5186": [
+          198064.542707876,
+          534662.665848982
+        ],
+        "along": [
+          0.838223493,
+          -0.545326853
+        ],
+        "across": [
+          -0.400872935,
+          -0.932201532
+        ],
+        "axisM": 30.222254599,
+        "skew": 0.172333416,
+        "stationM": -207.736956364,
+        "crownZ": 7.704578395,
+        "estimate": true,
+        "approved": false,
+        "notNavigable": true,
+        "faceEquationLocalXYC": [
+          0.932201532,
+          -0.400872935,
+          324.313980766
+        ],
+        "faceEquation5186XYC": [
+          0.932201532,
+          -0.400872935,
+          29695.721965449
+        ],
+        "left": [
+          -379.103456104,
+          -72.558756737
+        ],
+        "right": [
+          -391.811128144,
+          -102.109545299
+        ],
+        "deckENU": {
+          "left": [
+            -379.103456104,
+            -72.558756737,
+            7.406578395
+          ],
+          "centre": [
+            -385.457292124,
+            -87.334151018,
+            7.704578395
+          ],
+          "right": [
+            -391.811128144,
+            -102.109545299,
+            7.406578395
+          ],
+          "frameLeft": [
+            -379.167595774,
+            -72.707908982,
+            7.409778395
+          ],
+          "frameRight": [
+            -391.746988474,
+            -101.960393054,
+            7.409778395
+          ]
+        },
+        "groundZs": [
+          -6.307888774,
+          -6.374920059
+        ],
+        "footingZs": [
+          -6.729925745,
+          -6.795644614
+        ],
+        "shaftCentresXY5186": [
+          [
+            198067.689560416,
+            534669.983631007
+          ],
+          [
+            198061.395855336,
+            534655.348066956
+          ]
+        ],
+        "pierAveragingM": 0.003190525,
+        "rawNormalSeparationM": 15.693711645,
+        "fieldLabelVerified": false
+      },
+      {
+        "label": "P2",
+        "centre": [
+          -359.9359000000113,
+          -103.52190000005066
+        ],
+        "along": [
+          0.8167691662819845,
+          -0.576964582111443
+        ],
+        "across": [
+          -0.425152207421415,
+          -0.9240092127214184
+        ],
+        "groundZs": [
+          -6.760375277256166,
+          -6.792695003557554
+        ],
+        "footingZs": [
+          -7.1725473313561405,
+          -7.2060790651459
+        ],
+        "stationM": -177.51470176541605,
+        "observations": [
+          {
+            "camera": 1211808938,
+            "pan": 37,
+            "side": "R",
+            "headY": 275,
+            "footY": 372,
+            "apparentShaftM": 10.013,
+            "estimatedAbsoluteDeckM": 63.08,
+            "url": "https://map.kakao.com/?panoid=1211808938&pan=37&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808938,
+            "pan": 37,
+            "side": "L",
+            "headY": 304,
+            "footY": 374,
+            "apparentShaftM": 10.241,
+            "estimatedAbsoluteDeckM": 63.341,
+            "url": "https://map.kakao.com/?panoid=1211808938&pan=37&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 1,
+        "medianDeckM": 63.210499999999996,
+        "pierAveragingM": 0.6729652778741136,
+        "crownZ": 7.994143495060044,
+        "photoMinusLineM": 0.2163565049399523,
+        "deckToEstimatedGroundM": [
+          14.75451877231621,
+          14.786838498617598
+        ]
+      },
+      {
+        "label": "P3",
+        "centre": [
+          -335.3116999999911,
+          -120.91639999998733
+        ],
+        "along": [
+          0.8302338668210103,
+          -0.5574152190095217
+        ],
+        "across": [
+          -0.3746902874718897,
+          -0.9529145497008228
+        ],
+        "groundZs": [
+          -7.1418442643948055,
+          -7.2476179716171885
+        ],
+        "footingZs": [
+          -8.138949066162752,
+          -9.229529705902092
+        ],
+        "stationM": -147.36640403753773,
+        "observations": [
+          {
+            "camera": 1211808938,
+            "pan": 37,
+            "side": "R",
+            "headY": 250,
+            "footY": 355,
+            "apparentShaftM": 11.124,
+            "estimatedAbsoluteDeckM": 63.736,
+            "url": "https://map.kakao.com/?panoid=1211808938&pan=37&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808938,
+            "pan": 37,
+            "side": "L",
+            "headY": 294,
+            "footY": 362,
+            "apparentShaftM": 10.112,
+            "estimatedAbsoluteDeckM": 62.83,
+            "url": "https://map.kakao.com/?panoid=1211808938&pan=37&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803845,
+            "pan": 175,
+            "side": "L",
+            "headY": 281,
+            "footY": 324,
+            "apparentShaftM": 6.649,
+            "estimatedAbsoluteDeckM": 59.367,
+            "url": "https://map.kakao.com/?panoid=1211803845&pan=175&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803845,
+            "pan": 175,
+            "side": "R",
+            "headY": 296,
+            "footY": 350,
+            "apparentShaftM": 10.496,
+            "estimatedAbsoluteDeckM": 63.108,
+            "url": "https://map.kakao.com/?panoid=1211803845&pan=175&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803810,
+            "pan": 277,
+            "side": "L",
+            "headY": 286,
+            "footY": 375,
+            "apparentShaftM": 10.681,
+            "estimatedAbsoluteDeckM": 63.399,
+            "url": "https://map.kakao.com/?panoid=1211803810&pan=277&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803810,
+            "pan": 277,
+            "side": "R",
+            "headY": 284,
+            "footY": 368,
+            "apparentShaftM": 11.012,
+            "estimatedAbsoluteDeckM": 63.624,
+            "url": "https://map.kakao.com/?panoid=1211803810&pan=277&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 3,
+        "medianDeckM": 63.283,
+        "pierAveragingM": 0.021738914036937097,
+        "crownZ": 8.283000000000008,
+        "photoMinusLineM": -7.105427357601002e-15,
+        "deckToEstimatedGroundM": [
+          15.424844264394814,
+          15.530617971617197
+        ]
+      },
+      {
+        "label": "P4",
+        "centre": [
+          -305.460699999996,
+          -140.0962999999756
+        ],
+        "along": [
+          0.8424127010977506,
+          -0.5388328507331303
+        ],
+        "across": [
+          -0.3901488827876929,
+          -0.9375155007136091
+        ],
+        "groundZs": [
+          -7.27025531368335,
+          -7.570077771104181
+        ],
+        "footingZs": [
+          -7.692090418417412,
+          -7.991340949456588
+        ],
+        "stationM": -111.88470784063563,
+        "observations": [
+          {
+            "camera": 1211803845,
+            "pan": 175,
+            "side": "L",
+            "headY": 289,
+            "footY": 335,
+            "apparentShaftM": 9.887,
+            "estimatedAbsoluteDeckM": 62.477,
+            "url": "https://map.kakao.com/?panoid=1211803845&pan=175&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803979,
+            "pan": 205,
+            "side": "L",
+            "headY": 290,
+            "footY": 382,
+            "apparentShaftM": 9.278,
+            "estimatedAbsoluteDeckM": 61.868,
+            "url": "https://map.kakao.com/?panoid=1211803979&pan=205&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803979,
+            "pan": 205,
+            "side": "R",
+            "headY": 300,
+            "footY": 382,
+            "apparentShaftM": 11.876,
+            "estimatedAbsoluteDeckM": 64.166,
+            "url": "https://map.kakao.com/?panoid=1211803979&pan=205&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803794,
+            "pan": 214,
+            "side": "R",
+            "headY": 319,
+            "footY": 407,
+            "apparentShaftM": 11.358,
+            "estimatedAbsoluteDeckM": 63.648,
+            "url": "https://map.kakao.com/?panoid=1211803794&pan=214&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 3,
+        "medianDeckM": 63.016999999999996,
+        "pierAveragingM": 0.08923877421080895,
+        "crownZ": 8.622956797736592,
+        "photoMinusLineM": -0.6059567977365958,
+        "deckToEstimatedGroundM": [
+          15.893212111419942,
+          16.193034568840773
+        ]
+      },
+      {
+        "label": "P5",
+        "centre": [
+          -276.0219999999972,
+          -158.83990000002086
+        ],
+        "along": [
+          0.837260617650526,
+          -0.5468040399736088
+        ],
+        "across": [
+          -0.4014897700573506,
+          -0.9321634808462141
+        ],
+        "groundZs": [
+          -6.7906673754348645,
+          -7.200323166805418
+        ],
+        "footingZs": [
+          -7.226059677732911,
+          -7.635203975658801
+        ],
+        "stationM": -76.98542993046067,
+        "observations": [
+          {
+            "camera": 1211803979,
+            "pan": 205,
+            "side": "L",
+            "headY": 289,
+            "footY": 367,
+            "apparentShaftM": 8.845,
+            "estimatedAbsoluteDeckM": 61.915,
+            "url": "https://map.kakao.com/?panoid=1211803979&pan=205&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803979,
+            "pan": 205,
+            "side": "R",
+            "headY": 305,
+            "footY": 367,
+            "apparentShaftM": 9.758,
+            "estimatedAbsoluteDeckM": 62.418,
+            "url": "https://map.kakao.com/?panoid=1211803979&pan=205&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803794,
+            "pan": 214,
+            "side": "R",
+            "headY": 315,
+            "footY": 398,
+            "apparentShaftM": 10.505,
+            "estimatedAbsoluteDeckM": 63.164,
+            "url": "https://map.kakao.com/?panoid=1211803794&pan=214&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 2,
+        "medianDeckM": 62.66525,
+        "pierAveragingM": 0.44151439730285313,
+        "crownZ": 8.957333336440463,
+        "photoMinusLineM": -1.292083336440463,
+        "deckToEstimatedGroundM": [
+          15.748000711875328,
+          16.15765650324588
+        ]
+      },
+      {
+        "label": "P6",
+        "centre": [
+          -238.99849999998696,
+          -183.50190000003204
+        ],
+        "along": [
+          0.8408631700235204,
+          -0.5412477522336665
+        ],
+        "across": [
+          -0.4060321909159642,
+          -0.927898874807894
+        ],
+        "groundZs": [
+          -5.820507638043452,
+          -6.296264593213202
+        ],
+        "footingZs": [
+          -6.261762239752253,
+          -6.7348504127402045
+        ],
+        "stationM": -32.49999640159294,
+        "observations": [
+          {
+            "camera": 1211803794,
+            "pan": 214,
+            "side": "L",
+            "headY": 293,
+            "footY": 376,
+            "apparentShaftM": 6.859,
+            "estimatedAbsoluteDeckM": 60.898,
+            "url": "https://map.kakao.com/?panoid=1211803794&pan=214&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211803794,
+            "pan": 214,
+            "side": "R",
+            "headY": 315,
+            "footY": 380,
+            "apparentShaftM": 8.179,
+            "estimatedAbsoluteDeckM": 61.743,
+            "url": "https://map.kakao.com/?panoid=1211803794&pan=214&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211729099,
+            "pan": 4,
+            "side": "R",
+            "headY": 335,
+            "footY": 389,
+            "apparentShaftM": 8.876,
+            "estimatedAbsoluteDeckM": 62.44,
+            "url": "https://map.kakao.com/?panoid=1211729099&pan=4&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211729099,
+            "pan": 4,
+            "side": "L",
+            "headY": 344,
+            "footY": 383,
+            "apparentShaftM": 8.023,
+            "estimatedAbsoluteDeckM": 62.063,
+            "url": "https://map.kakao.com/?panoid=1211729099&pan=4&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808450,
+            "pan": 195,
+            "side": "R",
+            "headY": 298,
+            "footY": 382,
+            "apparentShaftM": 8.779,
+            "estimatedAbsoluteDeckM": 62.342,
+            "url": "https://map.kakao.com/?panoid=1211808450&pan=195&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808450,
+            "pan": 195,
+            "side": "L",
+            "headY": 264,
+            "footY": 405,
+            "apparentShaftM": 8.614,
+            "estimatedAbsoluteDeckM": 62.654,
+            "url": "https://map.kakao.com/?panoid=1211808450&pan=195&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211728507,
+            "pan": 181,
+            "side": "R",
+            "headY": 317,
+            "footY": 417,
+            "apparentShaftM": 9.755,
+            "estimatedAbsoluteDeckM": 63.319,
+            "url": "https://map.kakao.com/?panoid=1211728507&pan=181&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211728507,
+            "pan": 181,
+            "side": "L",
+            "headY": 275,
+            "footY": 439,
+            "apparentShaftM": 9.352,
+            "estimatedAbsoluteDeckM": 63.391,
+            "url": "https://map.kakao.com/?panoid=1211728507&pan=181&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 4,
+        "medianDeckM": 62.374750000000006,
+        "pierAveragingM": 4.7701643110083866e-05,
+        "crownZ": 9.383556633220678,
+        "photoMinusLineM": -2.008806633220672,
+        "deckToEstimatedGroundM": [
+          15.20406427126413,
+          15.67982122643388
+        ]
+      },
+      {
+        "label": "P7",
+        "centre": [
+          -184.3423999999941,
+          -218.68299999996088
+        ],
+        "along": [
+          0.8408631700235204,
+          -0.5412477522336665
+        ],
+        "across": [
+          -0.4060321909159642,
+          -0.927898874807894
+        ],
+        "groundZs": [
+          -4.811184738573978,
+          -5.384973529617781
+        ],
+        "footingZs": [
+          -5.253031165718402,
+          -5.825767016489279
+        ],
+        "stationM": 32.49999640159294,
+        "observations": [
+          {
+            "camera": 1211729099,
+            "pan": 4,
+            "side": "R",
+            "headY": 254,
+            "footY": 400,
+            "apparentShaftM": 11.386,
+            "estimatedAbsoluteDeckM": 65.861,
+            "url": "https://map.kakao.com/?panoid=1211729099&pan=4&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211729099,
+            "pan": 4,
+            "side": "L",
+            "headY": 303,
+            "footY": 391,
+            "apparentShaftM": 10.502,
+            "estimatedAbsoluteDeckM": 65.551,
+            "url": "https://map.kakao.com/?panoid=1211729099&pan=4&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808450,
+            "pan": 195,
+            "side": "R",
+            "headY": 288,
+            "footY": 359,
+            "apparentShaftM": 11.309,
+            "estimatedAbsoluteDeckM": 65.784,
+            "url": "https://map.kakao.com/?panoid=1211808450&pan=195&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808450,
+            "pan": 195,
+            "side": "L",
+            "headY": 268,
+            "footY": 354,
+            "apparentShaftM": 9.965,
+            "estimatedAbsoluteDeckM": 65.014,
+            "url": "https://map.kakao.com/?panoid=1211808450&pan=195&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211728507,
+            "pan": 181,
+            "side": "R",
+            "headY": 328,
+            "footY": 389,
+            "apparentShaftM": 11.715,
+            "estimatedAbsoluteDeckM": 66.19,
+            "url": "https://map.kakao.com/?panoid=1211728507&pan=181&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211728507,
+            "pan": 181,
+            "side": "L",
+            "headY": 318,
+            "footY": 384,
+            "apparentShaftM": 10.0,
+            "estimatedAbsoluteDeckM": 65.049,
+            "url": "https://map.kakao.com/?panoid=1211728507&pan=181&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808442,
+            "pan": 213,
+            "side": "L",
+            "headY": 268,
+            "footY": 394,
+            "apparentShaftM": 10.598,
+            "estimatedAbsoluteDeckM": 65.647,
+            "url": "https://map.kakao.com/?panoid=1211808442&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808434,
+            "pan": 213,
+            "side": "R",
+            "headY": 322,
+            "footY": 378,
+            "apparentShaftM": 7.131,
+            "estimatedAbsoluteDeckM": 61.606,
+            "url": "https://map.kakao.com/?panoid=1211808434&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 5,
+        "medianDeckM": 65.6195,
+        "pierAveragingM": 4.7701643110083866e-05,
+        "crownZ": 10.00633377678355,
+        "photoMinusLineM": 0.613166223216453,
+        "deckToEstimatedGroundM": [
+          14.817518515357527,
+          15.39130730640133
+        ]
+      },
+      {
+        "label": "P8",
+        "centre": [
+          -146.7000999999873,
+          -243.46140000002924
+        ],
+        "along": [
+          0.836080129837094,
+          -0.5486073427248197
+        ],
+        "across": [
+          -0.4091479375298762,
+          -0.9275886479463444
+        ],
+        "groundZs": [
+          -5.088636159952827,
+          -5.493272283717751
+        ],
+        "footingZs": [
+          -5.522443136813086,
+          -5.93213266160446
+        ],
+        "stationM": 77.56563581627228,
+        "observations": [
+          {
+            "camera": 1211808442,
+            "pan": 213,
+            "side": "L",
+            "headY": 238,
+            "footY": 353,
+            "apparentShaftM": 9.758,
+            "estimatedAbsoluteDeckM": 64.53,
+            "url": "https://map.kakao.com/?panoid=1211808442&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808442,
+            "pan": 213,
+            "side": "R",
+            "headY": 272,
+            "footY": 367,
+            "apparentShaftM": 12.183,
+            "estimatedAbsoluteDeckM": 66.549,
+            "url": "https://map.kakao.com/?panoid=1211808442&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808434,
+            "pan": 213,
+            "side": "L",
+            "headY": 272,
+            "footY": 398,
+            "apparentShaftM": 10.68,
+            "estimatedAbsoluteDeckM": 65.451,
+            "url": "https://map.kakao.com/?panoid=1211808434&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808427,
+            "pan": 213,
+            "side": "R",
+            "headY": 297,
+            "footY": 391,
+            "apparentShaftM": 11.489,
+            "estimatedAbsoluteDeckM": 65.856,
+            "url": "https://map.kakao.com/?panoid=1211808427&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 3,
+        "medianDeckM": 65.5395,
+        "pierAveragingM": 0.24309689796041495,
+        "crownZ": 10.438116135167633,
+        "photoMinusLineM": 0.10138386483237127,
+        "deckToEstimatedGroundM": [
+          15.52675229512046,
+          15.931388418885383
+        ]
+      },
+      {
+        "label": "P9",
+        "centre": [
+          -112.70259999998962,
+          -265.6905999999726
+        ],
+        "along": [
+          0.8392414228778929,
+          -0.543758985328877
+        ],
+        "across": [
+          -0.39699129590859056,
+          -0.9343347389401174
+        ],
+        "groundZs": [
+          -6.4850619400812235,
+          -6.905862239271137
+        ],
+        "footingZs": [
+          -6.926178645520482,
+          -7.353413093730271
+        ],
+        "stationM": 118.18542580695694,
+        "observations": [
+          {
+            "camera": 1211808434,
+            "pan": 213,
+            "side": "R",
+            "headY": 304,
+            "footY": 391,
+            "apparentShaftM": 11.177,
+            "estimatedAbsoluteDeckM": 64.132,
+            "url": "https://map.kakao.com/?panoid=1211808434&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808427,
+            "pan": 213,
+            "side": "L",
+            "headY": 271,
+            "footY": 393,
+            "apparentShaftM": 9.663,
+            "estimatedAbsoluteDeckM": 63.038,
+            "url": "https://map.kakao.com/?panoid=1211808427&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 2,
+        "medianDeckM": 63.585,
+        "pierAveragingM": 0.07641269437088877,
+        "crownZ": 10.827301974912572,
+        "photoMinusLineM": -2.2423019749125714,
+        "deckToEstimatedGroundM": [
+          17.312363914993796,
+          17.73316421418371
+        ]
+      },
+      {
+        "label": "P10",
+        "centre": [
+          -79.32560000001104,
+          -287.11450000002515
+        ],
+        "along": [
+          0.841339199088571,
+          -0.5405074949313856
+        ],
+        "across": [
+          -0.3891448229156512,
+          -0.9385801915039652
+        ],
+        "groundZs": [
+          -7.523430400468058,
+          -7.881917075541892
+        ],
+        "footingZs": [
+          -7.948512444997901,
+          -8.30525975956446
+        ],
+        "stationM": 157.8465859035908,
+        "observations": [
+          {
+            "camera": 1211808427,
+            "pan": 213,
+            "side": "R",
+            "headY": 280,
+            "footY": 398,
+            "apparentShaftM": 14.39,
+            "estimatedAbsoluteDeckM": 66.368,
+            "url": "https://map.kakao.com/?panoid=1211808427&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808411,
+            "pan": 213,
+            "side": "R",
+            "headY": 285,
+            "footY": 419,
+            "apparentShaftM": 15.535,
+            "estimatedAbsoluteDeckM": 67.513,
+            "url": "https://map.kakao.com/?panoid=1211808411&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 2,
+        "medianDeckM": 66.9405,
+        "pierAveragingM": 0.09293946986875955,
+        "crownZ": 11.207303001530533,
+        "photoMinusLineM": 0.7331969984694666,
+        "deckToEstimatedGroundM": [
+          18.73073340199859,
+          19.089220077072426
+        ]
+      },
+      {
+        "label": "P11",
+        "centre": [
+          -41.25140000000829,
+          -311.593499999959
+        ],
+        "along": [
+          0.83812819615112,
+          -0.545473305319765
+        ],
+        "across": [
+          -0.4122393503263726,
+          -0.9248399499673189
+        ],
+        "groundZs": [
+          -7.692675044818465,
+          -7.893868798170232
+        ],
+        "footingZs": [
+          -8.107069763625319,
+          -8.310321771907763
+        ],
+        "stationM": 203.11098854669407,
+        "observations": [
+          {
+            "camera": 1211808411,
+            "pan": 213,
+            "side": "L",
+            "headY": 227,
+            "footY": 416,
+            "apparentShaftM": 13.613,
+            "estimatedAbsoluteDeckM": 65.78,
+            "url": "https://map.kakao.com/?panoid=1211808411&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808411,
+            "pan": 213,
+            "side": "R",
+            "headY": 281,
+            "footY": 419,
+            "apparentShaftM": 15.923,
+            "estimatedAbsoluteDeckM": 67.889,
+            "url": "https://map.kakao.com/?panoid=1211808411&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808407,
+            "pan": 213,
+            "side": "L",
+            "headY": 240,
+            "footY": 415,
+            "apparentShaftM": 12.649,
+            "estimatedAbsoluteDeckM": 64.817,
+            "url": "https://map.kakao.com/?panoid=1211808407&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808407,
+            "pan": 213,
+            "side": "R",
+            "headY": 284,
+            "footY": 411,
+            "apparentShaftM": 14.686,
+            "estimatedAbsoluteDeckM": 66.652,
+            "url": "https://map.kakao.com/?panoid=1211808407&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808401,
+            "pan": 213,
+            "side": "R",
+            "headY": 307,
+            "footY": 392,
+            "apparentShaftM": 13.106,
+            "estimatedAbsoluteDeckM": 65.072,
+            "url": "https://map.kakao.com/?panoid=1211808401&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808188,
+            "pan": 213,
+            "side": "R",
+            "headY": 313,
+            "footY": 393,
+            "apparentShaftM": 12.968,
+            "estimatedAbsoluteDeckM": 64.934,
+            "url": "https://map.kakao.com/?panoid=1211808188&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808188,
+            "pan": 213,
+            "side": "L",
+            "headY": 291,
+            "footY": 397,
+            "apparentShaftM": 12.586,
+            "estimatedAbsoluteDeckM": 64.753,
+            "url": "https://map.kakao.com/?panoid=1211808188&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808413,
+            "pan": 149,
+            "side": "L",
+            "headY": 248,
+            "footY": 396,
+            "apparentShaftM": 13.483,
+            "estimatedAbsoluteDeckM": 65.65,
+            "url": "https://map.kakao.com/?panoid=1211808413&pan=149&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808413,
+            "pan": 149,
+            "side": "R",
+            "headY": 279,
+            "footY": 413,
+            "apparentShaftM": 15.579,
+            "estimatedAbsoluteDeckM": 67.545,
+            "url": "https://map.kakao.com/?panoid=1211808413&pan=149&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 5,
+        "medianDeckM": 65.7345,
+        "pierAveragingM": 0.0361116079915549,
+        "crownZ": 11.640989747750766,
+        "photoMinusLineM": -0.9064897477507685,
+        "deckToEstimatedGroundM": [
+          19.33366479256923,
+          19.534858545920997
+        ]
+      },
+      {
+        "label": "P12",
+        "centre": [
+          -3.946300000010524,
+          -336.17310000001453
+        ],
+        "along": [
+          0.8350389579285343,
+          -0.5501908202993098
+        ],
+        "across": [
+          -0.4057443275993631,
+          -0.9302119238762425
+        ],
+        "groundZs": [
+          -7.116103693090601,
+          -7.043843503174315
+        ],
+        "footingZs": [
+          -8.512062811949157,
+          -8.965231531340109
+        ],
+        "stationM": 247.78567066277142,
+        "observations": [
+          {
+            "camera": 1211808407,
+            "pan": 213,
+            "side": "R",
+            "headY": 265,
+            "footY": 400,
+            "apparentShaftM": 15.725,
+            "estimatedAbsoluteDeckM": 68.541,
+            "url": "https://map.kakao.com/?panoid=1211808407&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808401,
+            "pan": 213,
+            "side": "L",
+            "headY": 279,
+            "footY": 403,
+            "apparentShaftM": 13.842,
+            "estimatedAbsoluteDeckM": 66.586,
+            "url": "https://map.kakao.com/?panoid=1211808401&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808401,
+            "pan": 213,
+            "side": "R",
+            "headY": 306,
+            "footY": 398,
+            "apparentShaftM": 14.263,
+            "estimatedAbsoluteDeckM": 67.079,
+            "url": "https://map.kakao.com/?panoid=1211808401&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808405,
+            "pan": 171,
+            "side": "L",
+            "headY": 255,
+            "footY": 390,
+            "apparentShaftM": 14.579,
+            "estimatedAbsoluteDeckM": 67.323,
+            "url": "https://map.kakao.com/?panoid=1211808405&pan=171&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808405,
+            "pan": 171,
+            "side": "R",
+            "headY": 283,
+            "footY": 396,
+            "apparentShaftM": 16.393,
+            "estimatedAbsoluteDeckM": 69.209,
+            "url": "https://map.kakao.com/?panoid=1211808405&pan=171&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808413,
+            "pan": 149,
+            "side": "L",
+            "headY": 293,
+            "footY": 356,
+            "apparentShaftM": 12.736,
+            "estimatedAbsoluteDeckM": 65.48,
+            "url": "https://map.kakao.com/?panoid=1211808413&pan=149&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "camera": 1211808413,
+            "pan": 149,
+            "side": "R",
+            "headY": 310,
+            "footY": 363,
+            "apparentShaftM": 12.066,
+            "estimatedAbsoluteDeckM": 64.882,
+            "url": "https://map.kakao.com/?panoid=1211808413&pan=149&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "photoCount": 4,
+        "medianDeckM": 67.54925,
+        "pierAveragingM": 0.292513898789143,
+        "crownZ": 12.069026270801984,
+        "photoMinusLineM": 0.48022372919801626,
+        "deckToEstimatedGroundM": [
+          19.185129963892585,
+          19.1128697739763
+        ]
+      },
+      {
+        "label": "A2",
+        "estimate": true,
+        "approved": false,
+        "notNavigable": true,
+        "centre": [
+          35.426158098,
+          -362.114841775
+        ],
+        "centreXY5186": [
+          198485.426158098,
+          534387.885158225
+        ],
+        "along": [
+          0.835038958,
+          -0.55019082
+        ],
+        "across": [
+          -0.394866946,
+          -0.937378818
+        ],
+        "axisM": 47.150444569,
+        "skew": 0.186007938,
+        "crownZ": 12.520783539,
+        "stationM": 294.936115231,
+        "left": [
+          41.684799192,
+          -347.257387515
+        ],
+        "right": [
+          29.167517005,
+          -376.972296035
+        ],
+        "acrossRightUnit": [
+          -0.55019082,
+          -0.835038958
+        ],
+        "faceEquationLocalXYC": [
+          0.937378818,
+          -0.394866946,
+          -176.194911855
+        ],
+        "faceEquation5186XYC": [
+          0.937378818,
+          -0.394866946,
+          24956.07808096
+        ],
+        "P12": {
+          "left": [
+            2.484747592,
+            -321.429241007,
+            11.771026271
+          ],
+          "centre": [
+            -3.9463,
+            -336.1731,
+            12.069026271
+          ],
+          "right": [
+            -10.377347592,
+            -350.916958993,
+            11.771026271
+          ],
+          "frameLeft": [
+            2.4198285,
+            -321.578074914,
+            11.774226271
+          ],
+          "frameRight": [
+            -10.3124285,
+            -350.768125086,
+            11.774226271
+          ]
+        },
+        "A2": {
+          "left": [
+            41.684799192,
+            -347.257387515,
+            12.222783539
+          ],
+          "centre": [
+            35.426158098,
+            -362.114841775,
+            12.520783539
+          ],
+          "right": [
+            29.167517005,
+            -376.972296035,
+            12.222783539
+          ],
+          "frameLeft": [
+            41.621620481,
+            -347.407368125,
+            12.225983539
+          ],
+          "frameRight": [
+            29.230695716,
+            -376.822315424,
+            12.225983539
+          ]
+        },
+        "deckCornersENU": [
+          [
+            2.484747592,
+            -321.429241007,
+            11.771026271
+          ],
+          [
+            -10.377347592,
+            -350.916958993,
+            11.771026271
+          ],
+          [
+            29.167517005,
+            -376.972296035,
+            12.222783539
+          ],
+          [
+            41.684799192,
+            -347.257387515,
+            12.222783539
+          ]
+        ],
+        "widthM": 31.7,
+        "planAreaM2": 1494.669092822,
+        "sideLengthsM": {
+          "left": 46.943979353,
+          "right": 47.356909784
+        },
+        "description": "좌표는 도시 원점 기준 m. P12와 A2는 좌·중·우 포장면 높이의 검토용 꼭짓점이다. 성남 방향 along의 직각 우측을 x로 둔다. 경계의 P12 기준 종거리 s=axisM+skew·x이며 A2 단면의 위치는 centre+x·across다. faceEquation의 세 수는 aE+bN+c=0의 계수이며 음수가 P12 쪽이다. stationM은 r3 내부 기준이다. 신축이음 중심을 시각화하는 후보로 교대 흉벽·받침·기초의 확정 위치는 없다."
+      }
+    ],
+    "method": "카카오 로드뷰에서 기둥과 가로보 접점부터 바닥까지 보이는 높이를 읽었다. 양쪽이 한 영상에 보이면 중앙값 하나를 쓰고 교각별 중앙값을 구했다. P6·P7을 제외한 아홉 쌍의 기울기 중앙값으로 종단을 근사했다.",
+    "limits": [
+      "촬영 좌표·방위각과 기둥 하단의 공사 가림, 렌즈 왜곡·기울기는 미보정이다.",
+      "기존 격자 지반은 실측 포장 고도가 아니다. 보이는 기둥 위 약 4.86m는 가정이다.",
+      "교량 조서 교고와 불일치한다. 실측 종단과 차도 통과 높이로 사용하지 않는다.",
+      "기둥 축은 관측 중점과 방향을 유지하며 양방향 간격을 단면 기준으로 맞췄다.",
+      "양쪽 신축이음 위치와 조서의 흉벽 기준 길이는 별개다. 길이 차이에 맞추기 위한 축척 변경은 없다."
+    ],
+    "sourceSHA256": {
+      "galhyeon-viewpoints.json": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25",
+      "galhyeon-baselines.json": "71283663d72fa321b6422b79880e0d7aba2653d4ea52cafd669042c888a83482",
+      "galhyeon-west.json": "e4c45ad346d2cbc88180a9416c6fcc8ff09e3243f193ef61ce14e05566d93091",
+      "galhyeon-east.json": "3fee97438bddce6cc3c7bf3e8057106cac74f5d73a4af92406b5a2f872f19767",
+      "galhyeon-span-fit.json": "9fe6f293587cb4a68ca379e6dfd332e330a5fd146f696c79b9056a97aa617583",
+      "galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+      "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+      "galhyeon-abutment-review.json": "efacfa40f22ecd4ab57232d0bee4be5e8a76dd40940c1978bb243ce9a6935f59",
+      "galhyeon-north-end-review.json": "f7175d908462e8a0291bc8cd49144e62fef63e1d56258c4f65514fadbf73dc2f"
+    }
+  },
+  "segments": [
+    {
+      "segment": "A1-P1",
+      "lengthM": 30.093925393194276,
+      "bays": 10,
+      "kind": "light",
+      "medianScreen": false
+    },
+    {
+      "segment": "P1-P2",
+      "lengthM": 30.222254599090938,
+      "bays": 10,
+      "kind": "light",
+      "medianScreen": false
+    },
+    {
+      "segment": "P2-P3",
+      "lengthM": 30.148297727878305,
+      "bays": 10,
+      "kind": "light",
+      "medianScreen": false
+    },
+    {
+      "segment": "P3-P4",
+      "lengthM": 35.481696196902114,
+      "bays": 12,
+      "kind": "light",
+      "medianScreen": false
+    },
+    {
+      "segment": "P4-P5",
+      "lengthM": 34.89927791017495,
+      "bays": 12,
+      "kind": "light",
+      "medianScreen": false
+    },
+    {
+      "segment": "P5-P6",
+      "lengthM": 44.48543352886774,
+      "bays": 14,
+      "kind": "steel",
+      "medianScreen": false
+    },
+    {
+      "segment": "P6-P7",
+      "lengthM": 64.99999280318586,
+      "bays": 22,
+      "kind": "steel",
+      "medianScreen": false
+    },
+    {
+      "segment": "P7-P8",
+      "lengthM": 45.06563941467933,
+      "bays": 16,
+      "kind": "steel",
+      "medianScreen": false
+    },
+    {
+      "segment": "P8-P9",
+      "lengthM": 40.619789990684644,
+      "bays": 14,
+      "kind": "light",
+      "medianScreen": true
+    },
+    {
+      "segment": "P9-P10",
+      "lengthM": 39.66116009663384,
+      "bays": 14,
+      "kind": "light",
+      "medianScreen": true
+    },
+    {
+      "segment": "P10-P11",
+      "lengthM": 45.26440264310324,
+      "bays": 16,
+      "kind": "light",
+      "medianScreen": true
+    },
+    {
+      "segment": "P11-P12",
+      "lengthM": 44.674682116077356,
+      "bays": 14,
+      "kind": "light",
+      "medianScreen": false
+    },
+    {
+      "segment": "P12-A2",
+      "lengthM": 47.15044456841972,
+      "bays": 16,
+      "kind": "light",
+      "medianScreen": false
+    }
+  ],
+  "wallSources": {
+    "A1": {
+      "label": "A1",
+      "provider": "카카오 로드뷰",
+      "views": [
+        {
+          "panoId": "1208328186",
+          "month": "2026-04",
+          "pan": 3,
+          "tilt": 0,
+          "observed": "삼현로에서 가까운 교각 왼쪽으로 보이는 옅은 회색 사선과 비탈 상부",
+          "url": "https://map.kakao.com/?panoid=1208328186&pan=3&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1208328185",
+          "month": "2026-04",
+          "pan": 17,
+          "tilt": 0,
+          "observed": "평행한 밝은 거더 아래의 회색 피복과 경사 위 녹지",
+          "url": "https://map.kakao.com/?panoid=1208328185&pan=17&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211803848",
+          "month": "2026-06",
+          "pan": 215,
+          "tilt": 0,
+          "observed": "반대측 교대 상부와 식재에 가려진 둑",
+          "url": "https://map.kakao.com/?panoid=1211803848&pan=215&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "orientation": "상판 중심을 원점으로 둔다. +Y는 성남 쪽 P1, +X는 그 방향의 오른쪽이다.",
+      "girderInterface": {
+        "centreX": [
+          1.37,
+          3.53,
+          5.69,
+          7.85,
+          10.01,
+          12.17,
+          14.33
+        ],
+        "bearingOffsetY": 0.583,
+        "bearingWidth": 0.84,
+        "bearingLength": 0.964,
+        "depth": 1.55,
+        "endInset": 0.06
+      },
+      "assumedDimensionsM": {
+        "shelfFront": 1.226,
+        "shelfBack": -0.241,
+        "shelfTop": -2.354,
+        "shelfDepth": 0.504,
+        "shelfOuterX": 15.424,
+        "medianGap": 0.088,
+        "coverInnerX": 5.28,
+        "coverOuterX": 15.39,
+        "coverUpperY": 1.102,
+        "coverCutY": 3.332,
+        "coverDrop": 1.794,
+        "coverThickness": 0.128,
+        "greenRelief": 0.047
+      },
+      "limitations": [
+        "성남 진행 기준 오른쪽에서 확인한 회색 피복과 위쪽 식재의 일부만 묘사했다. 가려진 반대편의 경사·벽체 마감은 보류했다.",
+        "양쪽의 거더 축 7개씩과 받침 간격은 기존 검토용 단면에 맞췄다. 받침 내부와 재질, 지지턱 깊이, 피복 경사·끝선 및 수풀 분포는 사진 비례에 따른 추정이다.",
+        "표시된 비탈의 끝은 관찰 범위의 절단면이다. 흙채움·옹벽 하단·기초·접속도로를 만들지 않으며 노출 하부를 실제 통로로 사용하지 않는다."
+      ],
+      "estimate": true,
+      "approved": false,
+      "notNavigable": true
+    },
+    "A2": {
+      "photo": {
+        "key": "2046-1",
+        "date": "2026-04-20",
+        "publisher": "과천시",
+        "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2046&mId=0301140000",
+        "sha256": "8fb77c1f4cd9cc4beada451086027e6da4735bf59cbab9d319dd5896a66a7619",
+        "observed": "평행한 밝은 보 끝과 받침부, 줄무늬 경사면, 계단식 두겁과 회색 블록 위 적갈색 띠·마름모 무늬"
+      },
+      "month": "2026-06",
+      "observations": "좌측 거더 끝의 받침부, 녹색 비탈면 일부, 경사면의 반복 줄과 옹벽 상단 단차·가로띠, 윗면의 풀과 수풀",
+      "urls": [
+        "https://map.kakao.com/?panoid=1211808405&pan=153&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "https://map.kakao.com/?panoid=1211808401&pan=163&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "https://map.kakao.com/?panoid=1211808411&pan=140&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "https://map.kakao.com/?panoid=1211807974&pan=191&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "https://map.kakao.com/?panoid=1211807885&pan=243&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      "limitations": [
+        "단면 치수와 반복 개수, 색상·줄눈·단차는 비교용 추정이다. 방위와 실제 기초 위치는 실측하지 않았다.",
+        "14개 받침은 기존 검토 모형의 7개씩 두 줄 거더 단면에 맞춘다. 개별 받침 내부는 사진에서 식별되지 않는다.",
+        "좌측에 보이는 비탈·옹벽의 상부만 표현한다. 가려진 우측은 거더 접속부와 지지턱만 남긴다.",
+        "옹벽 저면과 지형 사이의 빈 공간은 미확인 영역이다. 토공, 지중부, 도로변 난간의 연장과 통행은 구현하지 않는다."
+      ],
+      "assumedDimensionsM": {
+        "shelfFront": -1.226,
+        "shelfBack": 0.241,
+        "shelfTop": -2.354,
+        "shelfDepth": 0.504,
+        "shelfOuterX": 15.424,
+        "medianGap": 0.088,
+        "faceY": -4.045,
+        "leftEndX": -15.57,
+        "blockPitch": 0.465,
+        "courseHeight": 0.215,
+        "courses": 9,
+        "faceDepth": 0.241,
+        "capDepth": 0.123,
+        "slopeThickness": 0.153,
+        "terraces": [
+          [
+            5,
+            -4.911
+          ],
+          [
+            5,
+            -4.743
+          ],
+          [
+            14,
+            -4.574
+          ],
+          [
+            8,
+            -4.727
+          ]
+        ]
+      },
+      "girderInterface": {
+        "centreX": [
+          1.37,
+          3.53,
+          5.69,
+          7.85,
+          10.01,
+          12.17,
+          14.33
+        ],
+        "bearingOffsetY": 0.583,
+        "bearingWidth": 0.84,
+        "bearingLength": 0.964,
+        "depth": 1.55,
+        "endInset": 0.06
+      },
+      "estimate": true,
+      "approved": false
+    }
+  },
+  "scripts": {
+    "galhyeon_whole.py": "3798cc7155d65ecd978ff9d49e1ef3742c0160d3b581edbeac9eaed7ea8f40bb",
+    "galhyeon_a1_wall.py": "2f782638b3cb73ec8aa48233725d70ab4e35a5e1208ebf6748173b33c9d69887",
+    "galhyeon-north-end-review.json": "f7175d908462e8a0291bc8cd49144e62fef63e1d56258c4f65514fadbf73dc2f",
+    "galhyeon_north_end.py": "3cc8345f371c0c730f12dad06f2dbc6fa49b3714f0cf56ba4bdd245ca0195ce3",
+    "galhyeon_a2.py": "c4059d2e26d37130cc1ae73b57f17efc9f3290da76c942ea7a35383fd594b793",
+    "galhyeon-abutment-review.json": "efacfa40f22ecd4ab57232d0bee4be5e8a76dd40940c1978bb243ce9a6935f59",
+    "galhyeon_abutment.py": "3727127ff13ee93a14f3820376d52ecaef8eb500d379b965d382e27c9ab1c5ae",
+    "galhyeon_a2_wall.py": "71ac4f1a041297ec499e0ce18db9aa11fde8d1cd93d0bb99dc3e3f5b37fb653a",
+    "galhyeon_line.py": "30fc199c9fc79d28f583fe97a3b10ad919cfddb7ca559bf1a7894d4799a85892",
+    "galhyeon_profile.py": "314114218900a34a39bdbc04b830b59270e0a9a099aea6b0bb6797eb9110a309",
+    "galhyeon-profile.json": "346111809b5a57cfc15b282189365960cb3ce3920295035f79191f08701098e7",
+    "galhyeon_crossing.py": "1119745dfa4103cf6e3bb2171b7cf3cdf13a231ac4f5a2b5bef19518ee38072c",
+    "galhyeon_girders.py": "3f72f2bce054f00af5dd7c6ae3d73c6e834376971836a7c67eed4a86a4898e3f",
+    "galhyeon_light_girders.py": "0a7328ec04e2e9bb75fdc43c63798795567b40be0e6a4bb7c6b3ca15ca51fed6",
+    "galhyeon_section.py": "8c0064b68284be431efce7dfa382987501baf268f0f71da6de8ef0ed932ac2c7",
+    "galhyeon_line_piers.py": "69caa89368db9fc589db2b62ea897e5806fb5c9fb196823bd0eb86b5530b5c7c",
+    "galhyeon_piers.py": "9743c123ccb731e6026008f33b2d31c310490ff9b65941ba8a14cced9d04d5bc"
+  },
+  "partCount": 6108,
+  "triangles": 3812396,
+  "parent": {
+    "name": "Galhyeon-P2-A2.blend",
+    "sha256": "089e7485f494fe38e7eaeb8e02c551cb0a921356295f81852145078ef682e2e9",
+    "glbSHA256": "1be516bce3221a80b665edd8679b50656f581170e801e44dd0a409df8f17a316",
+    "metadataSHA256": "f73dbc7662e93bd3c29124866730c3d3068465178350d9a11e4b6ece7cf107ec",
+    "partCount": 5297,
+    "changedSeats": 14
+  },
+  "terminalDetail": {
+    "jointInsetM": 0.45,
+    "plaqueInsetM": 0.666,
+    "plaqueCount": 4
+  },
+  "limitations": [
+    "A1과 A2의 이음 추정 위치를 기준으로 한 교량 13경간. 양쪽 접속로 및 교대 아래 지반은 미연결.",
+    "양쪽 신축이음 위치와 조서의 흉벽 기준 길이는 별개다. 길이 차이에 맞추기 위한 축척 변경은 없다.",
+    "P5–P8의 6열 강재 거더와 그 바깥 밝은 14열 보의 깊이·형식과 개수는 사진에 근거한 모형값이다.",
+    "연결부의 고무 이음과 표지, 방음터널 기둥 간격, P8–P11 녹색망 위치는 추정이다.",
+    "카카오 2024년 3월 두 차도의 A2 표찰 및 신축이음과 2026년 6월 측면을 대조했다. 표찰 크기와 아스팔트 끝에서의 이격은 근사다.",
+    "현재 지형과 제방의 표고 차이가 크다. 교대 하단, 기초와 우측 비탈, 연결로·도로 종단은 보류했다.",
+    "P1 기둥 순서는 추정이며 표찰은 생략했다. A1 양쪽의 명패와 이음은 2024년 3월 영상을 대조했다.",
+    "A1 교대는 가시 우측 경사부와 상부 지지턱만 모델링했다. 양단 흙쌓기와 현재 사면은 확인되지 않았다."
+  ],
+  "outputs": {
+    "Galhyeon-A1-A2.blend": "1c6fea66b1ecc3d60b3ce7ecbec05c158165ac6fca74bb8a6aeeef3d4247b6ca",
+    "Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3"
+  }
+}

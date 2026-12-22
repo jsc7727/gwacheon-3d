@@ -1,0 +1,385 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "approved": false,
+  "geometryChanged": [
+    "B_5662 south face"
+  ],
+  "public": {
+    "B_414": {
+      "address": "가일1로 4",
+      "areaM2": 111.04897,
+      "areaMapM2": 111.05102,
+      "differenceM2": 0.0057,
+      "register": "110811062",
+      "floors": 2,
+      "belowGround": 0,
+      "buildingCode": "01001",
+      "height": 6.4,
+      "groundM": 58.262,
+      "roof": "아스팔트슁글"
+    },
+    "B_415": {
+      "address": "가일1로 4",
+      "areaM2": 136.83717,
+      "areaMapM2": 136.83936,
+      "differenceM2": 0.01168,
+      "register": "110811062",
+      "floors": 2,
+      "belowGround": 0,
+      "buildingCode": "01000",
+      "height": 6.4,
+      "groundM": 58.523,
+      "roof": "아스팔트슁글"
+    },
+    "B_5662": {
+      "address": "가일1로 8",
+      "areaM2": 143.31768,
+      "areaMapM2": 143.32,
+      "differenceM2": 0.00588,
+      "register": "11081100186614",
+      "floors": 3,
+      "belowGround": 1,
+      "buildingCode": "04402",
+      "height": 11.1,
+      "groundM": 59.8393,
+      "roof": "(철근)콘크리트"
+    }
+  },
+  "links": {
+    "B_415": {
+      "kakao": [
+        {
+          "face": "남면 좌측",
+          "status": "screen checked by primary reviewer",
+          "pan": 55,
+          "tilt": -7,
+          "url": "https://map.kakao.com/?panoid=1211805385&pan=55&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -284.424,
+              481.472
+            ],
+            [
+              -289.722,
+              482.515
+            ]
+          ],
+          "kakao": "1211805385",
+          "clear": 21,
+          "obliquity": 40.8,
+          "distance": 33.7,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41628262,126.97894026",
+          "eye": [
+            -313.5999999990454,
+            461.2000000005355
+          ],
+          "computedEdgePan": 51.9,
+          "date": "2026-06",
+          "note": "남면 반원창·우측 유리·좌측 목제문 재대조"
+        },
+        {
+          "face": "남면 우측",
+          "status": "recorded",
+          "pan": 65,
+          "tilt": -5,
+          "url": "https://map.kakao.com/?panoid=1211805382&pan=65&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -277.507,
+              479.291
+            ],
+            [
+              -284.126,
+              480.614
+            ]
+          ],
+          "kakao": "1211805382",
+          "clear": 21,
+          "obliquity": 64.1,
+          "distance": 34.7,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41635449,126.97894719",
+          "eye": [
+            -314.4000000001397,
+            471.20000000018626
+          ],
+          "computedEdgePan": 75.4
+        },
+        {
+          "face": "북면",
+          "status": "screen checked by primary reviewer",
+          "pan": 157,
+          "tilt": -3,
+          "url": "https://map.kakao.com/?panoid=1211805362&pan=157&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -289.133,
+              492.312
+            ],
+            [
+              -276.86,
+              489.846
+            ]
+          ],
+          "kakao": "1211805362",
+          "clear": 21,
+          "obliquity": 34.5,
+          "distance": 40.2,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41689552,126.97914831",
+          "eye": [
+            -298.7999999989988,
+            528.0000000009313
+          ],
+          "computedEdgePan": 156.8,
+          "date": "2026-06",
+          "note": "북면 상층 반원 유리, 동 귀속 보류"
+        },
+        {
+          "face": "동면",
+          "status": "screen checked by primary reviewer",
+          "pan": 233,
+          "tilt": -2,
+          "url": "https://map.kakao.com/?panoid=1211802484&pan=233&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -276.023,
+              489.031
+            ],
+            [
+              -277.507,
+              479.291
+            ]
+          ],
+          "kakao": "1211802484",
+          "clear": 21,
+          "obliquity": 45.7,
+          "distance": 82.7,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41692283,126.98014297",
+          "eye": [
+            -210.80000000089058,
+            533.9999999994179
+          ],
+          "computedEdgePan": 232.9,
+          "date": "2026-06",
+          "note": "동면 수목 가림"
+        }
+      ],
+      "naver": [
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uKkapU1vuQKI9M7ad6xYGA,57,8,90,0,0,Float",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=SauvXR5wvfQdx0qXi0ftwg,67,2,90,0,0,Float"
+      ],
+      "overhead": {
+        "naver": "https://map.naver.com/p?c=14135270.023,4497320.331,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495417&urlY=1088090&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_5662": {
+      "kakao": [
+        {
+          "face": "북서 모서리",
+          "status": "recorded",
+          "pan": 136,
+          "tilt": -13,
+          "url": "https://map.kakao.com/?panoid=1211805359&pan=136&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -289.112,
+              531.035
+            ],
+            [
+              -279.712,
+              529.435
+            ]
+          ],
+          "kakao": "1211805359",
+          "clear": 21,
+          "obliquity": 66.4,
+          "distance": 10.5,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41695361,126.97920183",
+          "eye": [
+            -293.20000000088476,
+            535.9999999996508
+          ],
+          "computedEdgePan": 123.3
+        },
+        {
+          "face": "서면 직각",
+          "status": "screen checked by primary reviewer",
+          "pan": 101,
+          "tilt": -17,
+          "url": "https://map.kakao.com/?panoid=1211805362&pan=101&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -290.812,
+              521.635
+            ],
+            [
+              -289.112,
+              531.035
+            ]
+          ],
+          "kakao": "1211805362",
+          "clear": 21,
+          "obliquity": 0.4,
+          "distance": 9.0,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41689552,126.97914831",
+          "eye": [
+            -298.7999999989988,
+            528.0000000009313
+          ],
+          "computedEdgePan": 100.7,
+          "date": "2026-06",
+          "note": "서측 정면 재대조"
+        },
+        {
+          "face": "남면",
+          "status": "screen checked by primary reviewer",
+          "pan": 55,
+          "tilt": -7,
+          "url": "https://map.kakao.com/?panoid=1211805373&pan=55&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -274.912,
+              518.935
+            ],
+            [
+              -290.812,
+              521.635
+            ]
+          ],
+          "kakao": "1211805373",
+          "clear": 21,
+          "obliquity": 45.9,
+          "distance": 34.4,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41664055,126.97899146",
+          "eye": [
+            -311.20000000094296,
+            500.7999999996973
+          ],
+          "computedEdgePan": 55.5,
+          "date": "2026-06",
+          "note": "남면 색상과 창호 위치 교차 대조"
+        },
+        {
+          "face": "남면 사선",
+          "status": "screen checked by primary reviewer",
+          "pan": 69,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805369&pan=69&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -274.912,
+              518.935
+            ],
+            [
+              -290.812,
+              521.635
+            ]
+          ],
+          "kakao": "1211805369",
+          "clear": 21,
+          "obliquity": 59.5,
+          "distance": 27.8,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41671065,126.97901114",
+          "eye": [
+            -308.8000000010943,
+            510.40000000130385
+          ],
+          "computedEdgePan": 69.1,
+          "date": "2026-06",
+          "note": "남면 필로티·세로 유리와 상층 창·금속띠"
+        },
+        {
+          "face": "동면 북쪽",
+          "status": "candidate",
+          "pan": 248,
+          "tilt": -6,
+          "url": "https://map.kakao.com/?panoid=1211802493&pan=248&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -274.612,
+              526.035
+            ],
+            [
+              -275.112,
+              522.835
+            ]
+          ],
+          "kakao": "1211802493",
+          "clear": 21,
+          "obliquity": 28.6,
+          "distance": 48.5,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41697120,126.97994921",
+          "eye": [
+            -229.1999999997206,
+            540.8000000012107
+          ],
+          "computedEdgePan": 250.3
+        },
+        {
+          "face": "동면 남쪽",
+          "status": "screen checked by primary reviewer",
+          "pan": 260,
+          "tilt": -4,
+          "url": "https://map.kakao.com/?panoid=1211802484&pan=260&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "edge": [
+            [
+              -274.212,
+              522.735
+            ],
+            [
+              -274.912,
+              518.935
+            ]
+          ],
+          "kakao": "1211802484",
+          "clear": 21,
+          "obliquity": 22.1,
+          "distance": 65.1,
+          "blocked": [],
+          "link": "https://map.kakao.com/link/roadview/37.41692283,126.98014297",
+          "eye": [
+            -210.80000000089058,
+            533.9999999994179
+          ],
+          "computedEdgePan": 258.3,
+          "date": "2026-06",
+          "note": "동측 후면 수목 가림"
+        }
+      ],
+      "naver": [
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=kbydRFuNX64WzogvTLBXEQ,126,14,90,0,0,Float"
+      ],
+      "overhead": {
+        "naver": "https://map.naver.com/p?c=14135270.906,4497369.444,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495419&urlY=1088187&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    }
+  },
+  "sourceHashes": {
+    "gail1_entry.py": "dbe99af5cb8c2d480039159dacff3a6faf57b5957e35eab2be12521cdd08dc0a",
+    "gail1-entry-review.json": "c71cf4a038f9712fe52a327130c2982c4134f432482c28be5a704f6d254fe400",
+    "meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450"
+  },
+  "notes": [
+    "가일1로 4 주택·부속사 개별 대응 보류. 8호 남면 판독을 반영했다.",
+    "두 건물에 직접 연결된 후면·지붕의 공개 사진 또는 도면은 확인하지 못했다. 과천 갈현동 상가주택 H7place는 4층 CU 상가인 다른 건물로 제외했다.",
+    "4호 남면은 1211805376 촬영점에서 앞동 B_414로 가린다. 8호 북면은 1211805356에서 4/21점이 B_7650에 막힌다. 다른 지점은 개별 JSON 참고.",
+    "가일1로와 가일로 중심선 후보에서 카카오 공개 링크의 HTTP 302 촬영 좌표를 확인했다. urlX·urlY에 0.4를 곱한 뒤 EPSG:5181→5186 변환, 원점 [198450,534750] 차감. 각 벽의 끝을 뺀 등간격 21개 점에서 기존 435개 건물 도형의 평면 선분 교차를 검사했다. 건물 높이·수목·유리·차량·담장·실제 화각은 검사하지 않았다.",
+    "recorded는 종전 대조, screen checked by primary reviewer는 2026년 6월 실화면의 주 작업자 대조다. candidate의 촬영월·화각과 위성 링크는 새로 검증하지 않았다."
+  ]
+}

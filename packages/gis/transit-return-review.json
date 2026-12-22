@@ -1,0 +1,247 @@
+{
+  "asOf": "2026-12-21",
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "dedicatedOnly": true,
+  "sha256": "1d90802c00243089456e9c79da55f72323143e368ee70139bf959d0db7c3127a",
+  "inputs": {
+    "apps/web/overview-buses.json": "cb1462da81fd7591c9f35083460e463f407b7d1c1b0c9d4170e1a7b17201e670",
+    "packages/gis/overview-buses.json": "fb111041c946d1d7ad4bef810f50b0e7127416480b775b017d173600df825e9b",
+    "apps/web/transit/service.json": "ea79159f1f63636c5348023386d9a02d8ab8755cf6ed2264d2c482904a8570a2",
+    "apps/web/traffic-signals.json": "be70240f69650178b15b065222ee4200a4743fac7cf636fcc206fd3a40a5435a",
+    "apps/web/overview-car-paths.json": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+    "apps/web/overview-person-paths.json": "5bcf23c4a380abaf133341b8c9e7972cfc8b72a0bf73b2ffe2e8beffaeaa29b7",
+    "packages/assets/walk-grid.bin": "039cd93fb68607d693c28d9e7b9754754f751e5ebe8c02685d13bb343e2d872d",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/inspection.json": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "packages/gis/transit.py": "a5265a26d0fa1d590b1c85daa9f42d2c91f0e375d76b8172d5d47da7cd73c2fe",
+    "packages/gis/overview_traffic.py": "d37d77bb407a642cce71de6ef2524a1c37c44e60cb68016e23a37dec2e77260f"
+  },
+  "gbis": {
+    "StationInfo": {
+      "url": "https://www.gbis.go.kr/service/adm/banner/download.action?cmd=download&fName=GGD_StationInfo_M.xlsx",
+      "sha256": "37f49e6381a58d8a238a500ffaf22dc8a9b83908e491cc76eed3d41ea64c6a10",
+      "bytes": 3661918,
+      "createdKST": "2026-12-21T06:00:02+09:00",
+      "sheets": [
+        "Sheet0",
+        "좌표계안내"
+      ],
+      "rows": 43349
+    },
+    "RouteInfo": {
+      "url": "https://www.gbis.go.kr/service/adm/banner/download.action?cmd=download&fName=GGD_RouteInfo_M.xlsx",
+      "sha256": "8094130047c1fe1551424d908edd36c0dd87548fe5023b4254ac68a599572329",
+      "bytes": 306237,
+      "createdKST": "2026-12-21T06:00:00+09:00",
+      "sheets": [
+        "Sheet0"
+      ],
+      "rows": 3709
+    },
+    "RouteStationInfo": {
+      "url": "https://www.gbis.go.kr/service/adm/banner/download.action?cmd=download&fName=GGD_RouteStationInfo_M.xlsx",
+      "sha256": "605592f1f3323c22d14379b72604863e384ad5141f6499d17b75fc069df91832",
+      "bytes": 7653104,
+      "createdKST": "2026-12-21T06:00:28+09:00",
+      "sheets": [
+        "Sheet0",
+        "Sheet1",
+        "Sheet2",
+        "Sheet3"
+      ],
+      "rows": 198277
+    }
+  },
+  "municipal": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "official": [
+    {
+      "url": "https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4129000000&cmd=searchMetroCenter&currentPage=&rowPerPage=",
+      "role": "과천시 일반 6번 과천여객과 기종점 확인"
+    },
+    {
+      "url": "https://www.gccity.go.kr/dept/contents.do?mId=0404070000",
+      "role": "과천시 목록의 귀가 방향 62·63번과 GBIS 60·61번의 두 정류장 이름과 순서가 일치한다. 전체 순번과 반대 방향 경유 명칭은 자료 차이가 있어 GBIS의 정류소 ID를 기준으로 삼았다."
+    },
+    {
+      "url": "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=185368&mId=0301010000&ptIdx=111",
+      "role": "과천시 2025년 8월 4일 공지에서 21001이 린파밀리에 방면이고 6번이 경유하며 8월 25일에 이전한다는 내용을 확인했다. 이전 공지의 좌표를 추정하지 않았다."
+    }
+  ],
+  "route": {
+    "id": "220000012",
+    "no": "6",
+    "type": "경기버스",
+    "agency": "과천시",
+    "operator": "과천여객",
+    "from": "과천린파밀리에",
+    "to": "양재역.양재1동민원분소",
+    "stops": [
+      "220000092",
+      "220000028",
+      "220000027",
+      "220000030",
+      "220000029",
+      "220000082"
+    ],
+    "seq": [
+      1,
+      2,
+      3,
+      59,
+      60,
+      61
+    ]
+  },
+  "stops": [
+    {
+      "id": "220000029",
+      "ars": "21001",
+      "name": "과천지식정보타운",
+      "seq": 60,
+      "at": 0.0,
+      "wait": [
+        -187.5,
+        -66.5,
+        -1.6874570952829613
+      ],
+      "door": [
+        -183.43494872041813,
+        -66.3236849164841,
+        -1.4862006211218282
+      ]
+    },
+    {
+      "id": "220000082",
+      "ars": "21072",
+      "name": "과천린파밀리에",
+      "seq": 61,
+      "at": 378.2509305606625,
+      "wait": [
+        -284.5,
+        -430.5,
+        -10.140171232514176
+      ],
+      "door": [
+        -279.8212246382088,
+        -431.4312745963343,
+        -10.19092591745453
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "gbisId": "220000029",
+      "registeredENU": [
+        -195.515,
+        -77.218,
+        -2.338
+      ],
+      "waitToPinM": 13.38341,
+      "waitToDoorM": 4.06887,
+      "sidewalkMarginM": 0.42366,
+      "expandedBodyToStopLineM": 0.72501,
+      "expandedBodyToCrosswalkM": 7.79519
+    },
+    {
+      "gbisId": "220000082",
+      "registeredENU": [
+        -287.071,
+        -430.509,
+        -10.126
+      ],
+      "waitToPinM": 2.57102,
+      "waitToDoorM": 4.77056,
+      "sidewalkMarginM": 1.37903,
+      "expandedBodyToStopLineM": 340.41663,
+      "expandedBodyToCrosswalkM": 248.35543
+    }
+  ],
+  "metres": 378.2509305606625,
+  "underpass": {
+    "lowerBoundM": 12.28413,
+    "projectedTrianglePairs": 217542,
+    "segments": 24
+  },
+  "signal": {
+    "junction": "J07",
+    "phase": 0,
+    "at": 0.0,
+    "lineAt": 7.80025,
+    "simulated": true
+  },
+  "registeredCarriagewayCoversBody": true,
+  "exportedRoadCoversBody": true,
+  "gapsM": {
+    "paving": 1.08243,
+    "median": 583.03543,
+    "build": 8.58254,
+    "curb": 0.28385,
+    "river": 13.55086,
+    "piers": 10.41265,
+    "signals": 35.03578,
+    "poles": 1.78582,
+    "build2": 8.02269,
+    "Road_Paving": 1.08243,
+    "Road_Concrete": 583.03543,
+    "Road_Curb": 0.28385,
+    "Road_Dash": 0.44345,
+    "Road_Stripe": 10.72711,
+    "Water": 25.78527
+  },
+  "conflictsWithNormalTraffic": [
+    "R199-58"
+  ],
+  "vehiclePaths": 148,
+  "minPedestrianLineGapM": 5.0309206889626195,
+  "heightSamples": 2431,
+  "maxVerticalErrorM": 0.011431811968112271,
+  "maxGrade": 0.07200807054437727,
+  "maxHeadingStepDeg": 1.5891718449025438,
+  "notes": [
+    "GBIS 등록 좌표는 그대로 보존하고 현재 모형 보도 및 안전 격자에 있는 모의 대기 지점을 별도로 지정했다. 21001 바로 앞에는 횡단면이 걸려 같은 쪽 보도에서 정지선 앞 차문에 대응하는 위치로 정했다. 21072 등록점은 모델 보도 밖이다.",
+    "아침 1→2와 귀가 60→61은 도로 양측의 서로 다른 정류소다. 과천대로 199를 남쪽으로 따라가며 기존 포장 폭에서 가능한 차체 중심을 계산했다. 새 도로나 유턴·정류장 실측 위치, 실제 차선·운행 시간·배차·신호 주기를 뜻하지 않는다.",
+    "일반 모드 R199-58과 이동면이 겹치므로 다른 지상 교통과 함께 재생하지 않는다. 양단에서 보도와 차문 사이로 걷는 경로를 만들지 않는다.",
+    "지형 삼각형에 맞춰 높이를 보간하고 10.5×2.45m 차체에 양쪽 16cm 및 코너 회전 여유를 더했다. 과천시 차도·GLB 도로 안에서 보도·중앙분리대·기둥·신호·건물·하천·연석·차선과 대조했다. 고가교 평면 기호는 제외하고 추정 구조물 아래의 모형 간격만 측정했다."
+  ]
+}

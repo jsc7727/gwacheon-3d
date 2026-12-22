@@ -1,0 +1,16 @@
+{
+  "name": "@gc/blender",
+  "private": true,
+  "scripts": {
+    "model": "node blender.mjs model",
+    "export": "node blender.mjs export",
+    "daylight": "node blender.mjs daylight",
+    "buildings": "node blender.mjs split && node blender.mjs package && node blender.mjs check",
+    "realism": "node blender.mjs realism",
+    "drafts": "node blender.mjs drafts",
+    "queue": "python3 review_status.py"
+  },
+  "dependencies": {
+    "@gc/gis": "workspace:*"
+  }
+}

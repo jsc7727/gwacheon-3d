@@ -1,0 +1,602 @@
+{
+  "B_462": {
+    "sign": "원주민부동산 · 부동산 · 공인중개사",
+    "view": "가일로 38의 동면·남동 모따기와 남쪽 주차면에 접한 외장, 상단 수평 난간",
+    "note": "가일로 40과 함께 보이는 카카오 1211805445의 오른쪽 밝은 석재 건물이다. 3→5 남면의 동쪽 60%만 추가하고, 금색 원주민부동산 여섯 글자를 5→25 모따기 검정 띠에 배치했다. 남면 노란 판의 붉은 부동산 세 글자는 동측 공인중개사와 구분했다. 25→23의 11.484m 유리 입면·검은 띠와 윗층 은빛 난간, 모따기를 잇는 창과 남측 상단의 수평 난간을 대조했다. 381-1 지번·도로명·상가 자료를 보조 근거로 확인했다.",
+    "limits": "주소 36 또는 38-1의 간판과 외장을 옮기지 않았다. 명칭과 배색은 2026년 6월 촬영 화면 기준이다. 입구 위치, 주차부 안쪽, 판재·창틀·난간·글자 크기와 비례는 추정이다. 노란 판의 전화번호와 차량은 넣지 않았다. 주차부는 얕은 외장 음영으로 표현했다. 실제 차량 이동 가능 여부는 알 수 없다.",
+    "rearEvidence": "1211802465에서 북면은 두 건물에 가려 판독을 보류했다. 서쪽과 남쪽 왼편 두 칸은 기존 추정 배치를 유지했다.",
+    "estimatesM": {
+      "shopHead": 3.232,
+      "bands": [
+        4.472,
+        8.634
+      ],
+      "upperLightSill": 12.189,
+      "southVisibleRun": 9.98273,
+      "cornerWordWidth": 2.3203,
+      "cornerWordHeightLimit": 0.376,
+      "cornerWordCentreZ": 3.594,
+      "yellowBoardWidth": 4.299,
+      "redWordHeightLimit": 0.407
+    },
+    "parcel": {
+      "pnu": "4129010300103810001",
+      "lot": "갈현동 381-1",
+      "titleArea": 384,
+      "polygonArea": 389.324,
+      "meshIntersectionArea": 234.809
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "대체 시선에서 38-1 및 36과 분리",
+        "모서리의 두 수평 띠와 3층 은빛 난간",
+        "저층 글자 판독성과 창 하단, 문턱 접지",
+        "대장 모임지붕과 기존 옥상 차이 별도 확인",
+        "원주민부동산 여섯 글자의 금색 대비와 2.546m 모따기 끝 이격",
+        "남면 노란 판과 부동산 글자, 차량에 가려진 주차부와 기존 서쪽 두 칸의 경계",
+        "동쪽 공인중개사 표지와 난간 상단의 지붕 간섭"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            -146.18,
+            495.13,
+            6.429
+          ],
+          [
+            -161.37,
+            493.2,
+            11.358
+          ],
+          23,
+          [
+            0.86,
+            -0.32,
+            1.33
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -154.05,
+            491.11,
+            6.562
+          ],
+          [
+            -161.65,
+            491.253,
+            7.639
+          ],
+          20,
+          [
+            0.81,
+            -0.57,
+            1.18
+          ]
+        ],
+        [
+          "gail38-gold",
+          "Ground",
+          [
+            -157.3,
+            480.9,
+            7.34
+          ],
+          [
+            -163.25,
+            486.89,
+            9.01
+          ],
+          31,
+          [
+            0.67,
+            -0.78,
+            1.24
+          ]
+        ],
+        [
+          "gail38-south",
+          "Ground",
+          [
+            -165.2,
+            469.2,
+            6.28
+          ],
+          [
+            -171.7,
+            487.95,
+            11.51
+          ],
+          30,
+          [
+            0.15,
+            -0.92,
+            1.27
+          ]
+        ]
+      ]
+    },
+    "scope": "visible",
+    "date": "카카오 2026-06 대체 시선 · 네이버 2026-04 식별 보류",
+    "url": "https://map.kakao.com/?panoid=1211805454&pan=276&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103810001",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기단 높이는 고정하고 유리 하단과 기둥 받침은 도로·보행면의 삼각형 표고에 따라 분할했다.",
+      "limits": "현관 바닥·보도 기울기·실측 문턱과의 편차는 미확인이다.",
+      "sampleMaxSpacingM": 0.159,
+      "baseEmbedM": 0.022,
+      "samples": 2619,
+      "signedGapRangeM": [
+        -0.022416,
+        -0.021904
+      ],
+      "minRoadClearanceM": 2.09697,
+      "method": "저층 기둥과 유리·하부 외피 중 지표에 맞춘 각 모서리의 9개 표본을 공용 GLB의 지표 삼각형과 대조했다. 음수는 지표 아래 방향이다. 신규 삼각형 경계와 실폭도로·타 입체 건물의 교차는 0건이다. 글자는 외접 상자로 검사했다."
+    },
+    "mapCheck": {
+      "register": "11081100186192",
+      "heightM": 13.33,
+      "groundM": 60.4652,
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "localEnuEdges": [
+        [
+          [
+            -164.383,
+            486.233
+          ],
+          [
+            -162.579,
+            488.03
+          ]
+        ],
+        [
+          [
+            -162.579,
+            488.03
+          ],
+          [
+            -159.259,
+            499.024
+          ]
+        ]
+      ],
+      "widthsM": [
+        2.5463,
+        11.4844
+      ],
+      "plannedSightlineFrom": [
+        198303.82,
+        535245.13
+      ],
+      "pan": 276,
+      "firstFootprint": "B_462",
+      "firstDistanceM": 13.892,
+      "limits": "출발점은 도로상의 조사 계획 좌표이다. 실제 카메라 위치나 측량 경계로 해석하지 않는다. 중첩 면적은 미터 단위 GIS 메시에 투영해 계산했다."
+    },
+    "sourceFiles": [
+      {
+        "file": "source/15144894.zip",
+        "version": "2026-07-27",
+        "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+      },
+      {
+        "file": "source/15146680.zip",
+        "version": "2026-08-06",
+        "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+      },
+      {
+        "file": "source/register.csv",
+        "version": "2026-10",
+        "sha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    ],
+    "otherViews": [
+      [
+        "카카오 대체 시선",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805454&pan=276&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 첫 관찰 · 이웃과 혼동하여 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805451&pan=300&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 첫 관찰 · 식별 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=N3K44mY0CwyVhDVU-llBpg,315,14,90,0,0,Float"
+      ],
+      [
+        "지번과 건물 대조",
+        "2026-12 확인",
+        "https://heyzip.kr/building/4129010300103810001"
+      ],
+      [
+        "네이버 위성 위치",
+        "추가 판독 보류",
+        "https://map.naver.com/p?c=14135412.783,4497331.548,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "추가 판독 보류",
+        "https://map.kakao.com/?urlX=495701&urlY=1088112&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "추가 실물 판독",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805445&pan=340&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "수목·인접동 가림 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802465&pan=188&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "가일로38 원주민부동산 별도 주소 대조",
+        "2026-12-16 확인",
+        "https://www.placeview.co.kr/id/NTY5MjE2OTAz"
+      ]
+    ],
+    "roofPhoto": "상부 난간 뒤쪽의 물러난 지붕과 경사 상단은 확인했다. 실제 용마루와 옥탑 범위는 불명확하다. 기존 Roof1과 옥상 설비 네 종류를 보존하고 대장 높이 13.33m 아래에서만 금속 난간을 표현했다.",
+    "evidenceUpdate": {
+      "date": "2026-12-16",
+      "baseline": "20261216-local/r1",
+      "priorModuleSha256": "5c76dd772d58bd167e69a628ac7a4f8fd22ab3f36cae31da13ee7851ea87ed21",
+      "priorSourceSha256": "fc8ef17fe0b7f78281d1a979fbe786035eb4822379a1aed494c016232c5b9ef3",
+      "additionalViews": [
+        {
+          "screenChecked": true,
+          "panoId": "1211805445",
+          "month": "2026-06",
+          "pan": 340,
+          "tilt": -9,
+          "url": "https://map.kakao.com/?panoid=1211805445&pan=340&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "가일로 40의 오른쪽에 있는 38의 남쪽 면과 모따기를 대조했다. 검은 띠의 금색 원주민부동산과 노란 바탕 부동산 문구, 상단 수평 난간과 후퇴한 지붕 일부를 관찰했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211805454",
+          "month": "2026-06",
+          "pan": 276,
+          "tilt": -14,
+          "url": "https://map.kakao.com/?panoid=1211805454&pan=276&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "동면의 검은 수평띠와 공인중개사 문구, 경사진 상단을 대조했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211802465",
+          "month": "2026-06",
+          "pan": 188,
+          "tilt": -10,
+          "url": "https://map.kakao.com/?panoid=1211802465&pan=188&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "북쪽 영상에서는 앞쪽 두 건물에 가려 후면 판독을 보류했다."
+        }
+      ],
+      "reference": "local-proof-b.json",
+      "frontCapture": {
+        "url": "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "source": "카카오 로드뷰, 두 건물 공통 1360×860 검토 화면",
+        "month": "2026-06",
+        "captureSha256": "e698c33f553443897bd0042993d2f5402f5b868dde40b3857d1b34a4a243a510",
+        "localReviewFile": "B_4037-K-1211805445-325.png",
+        "scope": "실물 대조 전용. 지도 화면은 모델·배포 자료에 복제하지 않는다."
+      },
+      "registerEvidence": {
+        "url": "https://heyzip.kr/building/4129010300103810001",
+        "source": "https://heyzip.kr/building/4129010300103810001",
+        "sha256": "76b20c73bd88ab243aff9a10cac55eb2095af80f5c62cdc354c9319042204648",
+        "bytes": 69955,
+        "scope": "갈현동 381-1. 원주민부동산공인중개사사무소와 원주민부동산 주소를 도로 실물 판독과 비교했다. 38-1은 별도 건물이다."
+      },
+      "status": "pending"
+    }
+  },
+  "B_4037": {
+    "sign": "카빌드 · 신차장기렌트 | 리스",
+    "view": "가일로 40 전진한 왼쪽 벽돌면과 2.63m 후퇴한 오른쪽 카빌드 점포, 별도 건물 출입문과 서남쪽 측창",
+    "note": "카카오 1211805445에서 38과 40을 함께 대조했다. 전진한 11→10에는 청록색 필름 유리 두 칸과 2·3층의 짧은 흰 두 칸 창, 홈통 두 개가 있다. 10→5에서 약 2.63m 물러난 5→7 점포에만 파란 간판, 흰 카빌드 세 글자와 노란 신차장기렌트 | 리스를 붙였다. 유리의 차량 그림 두 곳은 색면과 윤곽으로 표현했다. 점포 오른쪽 유리문과 그 옆의 어두운 건물 출입문, 위층 연속창 네 칸과 검정 장식 난간, 계단실 쪽 세로 유리, 왼쪽 측면의 돌출 창틀을 구분했다.",
+    "limits": "2026년 6월의 글자와 현장 배색을 기준으로 삼았다. 과거 편의점이나 9월 상가 목록의 이름을 현재 간판으로 확정하지 않는다. 차량 광고의 사진과 글씨·번호·연락처는 옮기지 않았다. 점포 폭과 필름 높이, 난간 장식과 글씨체, 출입문 폭과 지붕 단차는 추정이다. 지도 평면 73.524㎡ 중 약 3.501%는 인접 381-1과 겹치며 재게시된 층별 면적과도 일치하지 않아 대장과 원래 외곽을 유지했다.",
+    "rearEvidence": "왼쪽 3→11의 돌출부는 노출된 끝 창틀만 보강했다. 계단실 안쪽과 뒷면·동쪽 막힌 구간은 별도로 확정하지 않았다.",
+    "estimatesM": {
+      "shopHead": 2.519,
+      "brickCourses": 0.106,
+      "upperLightSills": [
+        3.776,
+        6.943
+      ],
+      "forwardLightSills": [
+        4.132,
+        7.308
+      ],
+      "setback": 2.63,
+      "blueBoardWidth": 4.935,
+      "blueBoardHeight": 0.985,
+      "whiteWordCentreZ": 3.109,
+      "whiteLetterHeightLimit": 0.586,
+      "yellowLetterHeightLimit": 0.249,
+      "shopDoorWidth": 1.127,
+      "mainDoorWidth": 1.19
+    },
+    "parcel": {
+      "pnu": "4129010300103840002",
+      "lot": "갈현동 384-2",
+      "titleArea": 330,
+      "polygonArea": 334.967,
+      "meshIntersectionArea": 70.95,
+      "overlapOtherPnu": "4129010300103810001",
+      "overlapOtherM2": 2.574
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "사선 시야에서 38·38-1을 가린 채 두 점포 확인",
+        "두 유리의 필름 및 후퇴한 점포와 문턱 접지",
+        "검정 난간·흰 프레임과 홈통 간섭",
+        "지붕 용마루·기단·외곽선 불변 확인",
+        "카빌드·신차장기렌트 | 리스의 글씨와 색, 두 광고면을 점포 경계와 대조",
+        "상가 오른쪽 유리문과 별도 검은 건물 출입문 분리",
+        "왼쪽 두 칸 창과 오른쪽 네 칸 난간, 측면 창틀 돌출과 용마루 간섭"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            -171.85,
+            459.61,
+            5.701
+          ],
+          [
+            -178.03,
+            481.55,
+            10.166
+          ],
+          31,
+          [
+            0.61,
+            -0.82,
+            1.3
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -169.077,
+            474.13,
+            6.137
+          ],
+          [
+            -175.85,
+            484.35,
+            7.168
+          ],
+          24,
+          [
+            0.61,
+            -0.82,
+            1.3
+          ]
+        ],
+        [
+          "gail40-both",
+          "Ground",
+          [
+            -165.2,
+            469.2,
+            6.28
+          ],
+          [
+            -174.49,
+            482.51,
+            9.85
+          ],
+          25,
+          [
+            0.55,
+            -0.79,
+            1.25
+          ]
+        ],
+        [
+          "gail40-sign",
+          "Ground",
+          [
+            -170.5,
+            476.7,
+            6.37
+          ],
+          [
+            -175.824,
+            483.193,
+            8.08
+          ],
+          34,
+          [
+            0.57,
+            -0.83,
+            1.25
+          ]
+        ]
+      ]
+    },
+    "scope": "visible",
+    "date": "카카오 2026-06 대체 시선 · 네이버 2026-04 식별 보류",
+    "url": "https://map.kakao.com/?panoid=1211805442&pan=338&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103840002",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기단 높이는 고정하고 유리 하단과 기둥 받침은 도로·보행면의 삼각형 표고에 따라 분할했다.",
+      "limits": "현관 바닥·보도 기울기·실측 문턱과의 편차는 미확인이다.",
+      "sampleMaxSpacingM": 0.159,
+      "baseEmbedM": 0.022,
+      "samples": 1278,
+      "signedGapRangeM": [
+        -0.022029,
+        -0.021933
+      ],
+      "minRoadClearanceM": 8.84331,
+      "method": "저층 기둥과 유리·하부 외피 중 지표에 맞춘 각 모서리의 9개 표본을 공용 GLB의 지표 삼각형과 대조했다. 음수는 지표 아래 방향이다. 신규 삼각형 경계와 실폭도로·타 입체 건물의 교차는 0건이다. 글자는 외접 상자로 검사했다."
+    },
+    "mapCheck": {
+      "register": "11081100180974",
+      "heightM": 11.95,
+      "groundM": 60.0781,
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "localEnuEdges": [
+        [
+          [
+            -180.571,
+            476.927
+          ],
+          [
+            -176.831,
+            479.578
+          ]
+        ],
+        [
+          [
+            -178.005,
+            481.969
+          ],
+          [
+            -172.657,
+            485.793
+          ]
+        ]
+      ],
+      "widthsM": [
+        4.5843,
+        6.5745
+      ],
+      "plannedSightlineFrom": [
+        198278.15,
+        535209.61
+      ],
+      "pan": 338,
+      "firstFootprint": "B_4037",
+      "firstDistanceM": 19.702,
+      "limits": "출발점은 도로상의 조사 계획 좌표이다. 실제 카메라 위치나 측량 경계로 해석하지 않는다. 중첩 면적은 미터 단위 GIS 메시에 투영해 계산했다."
+    },
+    "sourceFiles": [
+      {
+        "file": "source/15144894.zip",
+        "version": "2026-07-27",
+        "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+      },
+      {
+        "file": "source/15146680.zip",
+        "version": "2026-08-06",
+        "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+      },
+      {
+        "file": "source/register.csv",
+        "version": "2026-10",
+        "sha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    ],
+    "otherViews": [
+      [
+        "카카오 대체 시선",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805442&pan=338&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 첫 관찰 · 이웃과 혼동하여 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805448&pan=287&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 첫 관찰 · 식별 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iYgsOgU1D4nKg8yicCrUcA,301,8,90,0,0,Float"
+      ],
+      [
+        "지번과 건물 대조",
+        "2026-12 확인",
+        "https://heyzip.kr/building/4129010300103840002"
+      ],
+      [
+        "네이버 위성 위치",
+        "추가 판독 보류",
+        "https://map.naver.com/p?c=14135400.930,4497317.362,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "추가 판독 보류",
+        "https://map.kakao.com/?urlX=495677&urlY=1088084&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "과거 점포 주소 · 현행 표지로 사용하지 않음",
+        "2024-10-22 자료",
+        "https://dataviewtech.tistory.com/197"
+      ],
+      [
+        "추가 실물 판독",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "roofPhoto": "카카오 1211805442에서 상부 기와와 안테나로 보이는 일부 장비가 있다. 옥상 설비의 수량과 받침 높이·위치가 불확실해 기존 경사 지붕 Zinc와 대장 최고점 11.95m를 보존하고 장비는 추가하지 않았다.",
+    "evidenceUpdate": {
+      "date": "2026-12-16",
+      "baseline": "20261216-local/r1",
+      "priorModuleSha256": "5c76dd772d58bd167e69a628ac7a4f8fd22ab3f36cae31da13ee7851ea87ed21",
+      "priorSourceSha256": "fc8ef17fe0b7f78281d1a979fbe786035eb4822379a1aed494c016232c5b9ef3",
+      "additionalViews": [
+        {
+          "screenChecked": true,
+          "panoId": "1211805445",
+          "month": "2026-06",
+          "pan": 325,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "왼쪽 전진한 벽돌면의 두 필름창과 상층 흰 두 칸 창, 오른쪽 물러난 점포의 파란 판과 흰 카빌드·노란 신차장기렌트 | 리스 문구, 오른쪽 유리문과 그 옆 별도 검은 출입문을 확인했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211805442",
+          "month": "2026-06",
+          "pan": 338,
+          "tilt": -14,
+          "url": "https://map.kakao.com/?panoid=1211805442&pan=338&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "왼쪽 측면의 돌출창과 옥상 장비 일부가 보인다. 안테나 형식과 전체 위치는 미확인이다."
+        }
+      ],
+      "reference": "local-proof-b.json",
+      "frontCapture": {
+        "url": "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "source": "카카오 로드뷰, 두 건물 공통 1360×860 검토 화면",
+        "month": "2026-06",
+        "captureSha256": "e698c33f553443897bd0042993d2f5402f5b868dde40b3857d1b34a4a243a510",
+        "localReviewFile": "B_4037-K-1211805445-325.png",
+        "scope": "실물 대조 전용. 지도 화면은 모델·배포 자료에 복제하지 않는다."
+      },
+      "registerEvidence": {
+        "url": "https://heyzip.kr/building/4129010300103840002",
+        "source": "https://heyzip.kr/building/4129010300103840002",
+        "sha256": "b624afc73f3b0f84576d67443f61825895e76711131c6363615a7bcbf79052cb",
+        "bytes": 71194,
+        "scope": "갈현동 384-2. 9월 목록의 중개업소·편의점과 영상의 카빌드 문구를 구분한다. 왼쪽 청록 필름에 남은 예전 상표는 현행 영업의 근거가 아니다."
+      },
+      "status": "pending"
+    }
+  }
+}

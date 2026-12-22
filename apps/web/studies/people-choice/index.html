@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg"><title>과천 3D · 보행 인물 시안</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#1c2c3b;font:500 16px system-ui,sans-serif;background:#eef0ee}
+main{position:relative;width:min(100vw,1440px);margin:auto;isolation:isolate}
+header{display:grid;grid-template-columns:1fr 1fr;text-align:center;align-items:center;height:7.1vw;min-height:52px;max-height:102px}
+h2{font-size:clamp(12px,2vw,29px);margin:0;letter-spacing:-.045em;display:flex;align-items:center;gap:.55em;justify-content:center}
+b{background:#304860;color:white;border-radius:50%;height:1.65em;width:1.65em;line-height:1.65;font-size:.83em}
+h2+h2 b{background:#ab4b30}
+canvas{display:block;width:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+main:after{content:"";position:absolute;left:50%;top:4%;height:92%;width:1px;background:#0d2c3f1c}
+footer{text-align:center;margin:15px;color:#5e717f;font-size:13px}
+</style>
+<main><header><h2><b>A</b>일상복을 입은 청년</h2><h2><b>B</b>모자 쓴 캐릭터</h2></header></main>
+<footer>드래그로 돌려보기　·　더블클릭으로 처음 시점　·　<a href="#cd">C / D</a>　<a href="#ab">A / B</a></footer>
+<script type="module">
+import * as T from 'three'
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
+import model from '@gc/assets/Walker.glb?url'
+const more=location.hash==='#cd'
+const [{dress:realist},{dress:character}]=await Promise.all(more?
+  [import('./commuter.js'),import('./resident.js')]:[import('./realist.js'),import('./character.js')])
+if(more){
+ document.querySelector('header').innerHTML='<h2><b>C</b>출근길 직장인</h2><h2><b>D</b>산책하는 주민</h2>'
+}
+addEventListener('hashchange',()=>location.reload())
+const renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true})
+renderer.setSize(1920,885,false)
+renderer.shadowMap.enabled=true
+renderer.shadowMap.type=T.PCFSoftShadowMap
+renderer.toneMapping=T.NeutralToneMapping
+const canvas=renderer.domElement
+document.querySelector('main').append(canvas)
+const scene=new T.Scene()
+const cam=new T.OrthographicCamera(-2.4,2.4,1.10625,-1.10625,.1,50)
+cam.position.set(0,1.97,11);cam.lookAt(0,.97,0)
+const sun=new T.DirectionalLight(0xfff5ed,2.45)
+sun.position.set(-3,7,4)
+sun.castShadow=true
+sun.shadow.mapSize.set(2048,2048)
+Object.assign(sun.shadow.camera,{near:.1,far:19,left:-3,right:3,bottom:-3,top:3})
+sun.shadow.normalBias=.004
+sun.shadow.bias=-.00015
+sun.shadow.camera.updateProjectionMatrix()
+const edge=new T.DirectionalLight(0xddebff,2.2)
+edge.position.set(2,4,-4)
+scene.add(sun,edge,new T.HemisphereLight(0xfffeff,0xd1d7e0,1.86))
+const floor=new T.Mesh(new T.PlaneGeometry(24,24),new T.ShadowMaterial({opacity:.135,color:0x26343d}))
+floor.rotation.x=-Math.PI/2
+floor.receiveShadow=true
+scene.add(floor)
+const base=(await new GLTFLoader().loadAsync(model)).scene
+const people=[]
+for(const [i,dress] of [realist,character].entries())for(const rear of [false,true]){
+ const body=base.clone(true)
+ dress(body)
+ body.traverse(o=>{if(o.isMesh)o.castShadow=o.receiveShadow=true})
+ body.position.x=-1.2+2.4*i+(rear?.53:-.53)
+ const joint=name=>body.getObjectByName(name)
+ joint('Hips').position.y=.955
+ for(const side of ['L','R']){
+   const s=side==='R'?1:-1
+   joint('Upper'+side).rotation.z=s*.08
+   joint('Lower'+side).rotation.x=.19
+   joint('Upper'+side).rotation.x=-.062
+   joint('Thigh'+side).rotation.z=s*.048
+   joint('Shoe'+side).rotation.y=-s*.11
+ }
+ const initial=rear?-.46:Math.PI-.24
+ people.push({body,initial})
+ scene.add(body)
+}
+function render(angle=0){
+ for(const {body,initial} of people)body.rotation.y=initial+angle
+ renderer.render(scene,cam)
+}
+let start=0,angle=0
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);start=e.clientX-angle*canvas.clientWidth/6}
+canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId)){angle=(e.clientX-start)*6/canvas.clientWidth;render(angle)}}
+canvas.ondblclick=()=>render(angle=0)
+render()
+document.body.dataset.ready='yes'
+</script>
+</html>

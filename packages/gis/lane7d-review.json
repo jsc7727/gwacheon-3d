@@ -1,0 +1,356 @@
+{
+  "B_14131": {
+    "view": "7다길 16 남남서측의 두 상가 유리·흰 기둥·난간과 상층 창 배열",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211802908&pan=27&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://dining.ayo.pe.kr/restaurant/ca13eb3b44c95b4e21f6bf2ad8495856",
+    "sign": "",
+    "note": "네이버 거리뷰의 밝은 석판과 난간 기록을 카카오 로드뷰에서 다시 대조했다. 가운데 흰 기둥 좌우의 1층 검정틀 네 칸씩과 청록색 대형 창, 2·3층 검은 난간과 가운데 낮은 창 둘을 반영했다. 4층은 가로창과 환기창 두 개, 오른쪽 난간창을 구별했다. 양 끝의 좁은 세로창을 별도로 배치했다.",
+    "limits": "현장 사진은 2026년 9월 10일 손의손 과천점 인허가보다 이르다. 당시 임대 안내문과 이후 상호·현행 영업 여부는 반영하지 않았다. 상부 돌출부 두 곳은 평면 위치와 치수를 확인하지 못해 원래 지붕을 유지했다. 외곽선과 기단·대장 높이는 유지했다. 문 위치, 유리 두께, 층 경계, 줄눈, 정확한 색상과 경사지붕의 용마루는 추정이다.",
+    "rearEvidence": "남남서측 전면을 대조했다. 북쪽 후면과 가려진 측면의 창 배열 및 외장 재료는 미확인이다.",
+    "estimatesM": {
+      "shopHead": 3.55,
+      "railOffset": 0.27,
+      "upperBayPitch": 3.64
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 건물별 기준 표고와 기단을 유지하고 저층 유리와 문틀 하단에 포장 삼각면의 보행 높이를 적용했다.",
+      "limits": "보행면은 보간값이다. 실제 출입문 문턱과 실내외 높이, 보행 가능 여부는 확인하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "lot": {
+      "pnu": "4129010300108040004",
+      "parcel": "갈현동 804-4 대",
+      "areaM2": 239.1059
+    },
+    "edgeTrace": {
+      "source": "generated/meshes.json",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "localXY": [
+        [
+          -252.738,
+          355.316
+        ],
+        [
+          -236.428,
+          351.236
+        ]
+      ],
+      "vertices": [
+        3,
+        9
+      ],
+      "lengthM": 16.81257
+    },
+    "sources": [
+      {
+        "url": "https://www.data.go.kr/data/15144894/fileData.do",
+        "layer": "LP_PA_BBND",
+        "date": "2026-07-27",
+        "zipSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "layer": "TL_SPBD_BULD",
+        "date": "2026-08-06",
+        "zipSha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15145195/fileData.do",
+        "layer": "TL_SPRD_RW",
+        "date": "2026-08-06",
+        "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      }
+    ],
+    "otherViews": [
+      [
+        "네이버 거리뷰 남측 전면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eorwjdSB3iJocyVHlGL4EA,16,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 남측 전면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802908&pan=27&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 촬영 이후의 인허가 주소 · 간판 미확인",
+        "2026-09-10",
+        "https://dining.ayo.pe.kr/restaurant/ca13eb3b44c95b4e21f6bf2ad8495856"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135320.157,4497158.789,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495517&urlY=1087770&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "상가 유리 하단과 흰 기둥의 경사 접지",
+        "4층 환기창과 청록 유리, 검정 난간의 깊이",
+        "기존 지붕과 양 끝 모서리 연결"
+      ],
+      "views": [
+        [
+          "lane7d-16",
+          "Ground",
+          [
+            -247.0159,
+            343.5765,
+            7.8125
+          ],
+          [
+            -244.5891,
+            353.2775,
+            8.5625
+          ],
+          14,
+          [
+            -0.2427,
+            -0.9701,
+            1.25
+          ]
+        ],
+        [
+          "lane7d-16-shop",
+          "Ground",
+          [
+            -249.3921,
+            347.6756,
+            2.3825
+          ],
+          [
+            -244.6182,
+            353.1611,
+            2.8825
+          ],
+          20,
+          [
+            -0.2427,
+            -0.9701,
+            1.25
+          ]
+        ]
+      ]
+    }
+  },
+  "B_13052": {
+    "view": "7다길 8 남남서측 밝은 무늬석과 세로창, 1층 상가 유리와 우측 곡면 차양",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211802924&pan=350&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.albamon.com/jobs/detail-company/ENM4di8OAizXsGeTWXN9cQ%3D%3D",
+    "sign": "MAXCIO Wear House",
+    "note": "원래 22도 시선은 인접 건물과 교차하므로 대체 지점 350도에서 확인했다. 흰색과 회색이 섞인 판재, 검은 창틀과 가운데 세 층을 잇는 긴 유리대, 오른쪽 좁은 세로창과 모서리 긴 창을 분리했다. 저층 유리 앞 오른쪽의 어두운 곡면 차양과 기둥을 반영했다. 2026년 4월 네이버 거리뷰에서 오른쪽 상가 위 두 줄을 확인했고, 정호빌딩 1층 막스시오 과천의 업체 정보와 등록 로고를 대조해 윗줄 MAXCIO와 아랫줄 Wear House를 반영했다.",
+    "limits": "6월 카카오 로드뷰만으로는 간판 문구가 불명확하다. 업체 로고의 MAXCIO Cafe는 외벽 표기를 확인하지 못했다. 영문 서체와 기울기·치수·돌출·색은 추정했고 임시 수입의류 현수막을 제외했다. 현재 영업 여부는 미확인이다. 옆 건물의 FLOWER 표지와 베이지 벽돌을 제외했다. 차양 곡률·깊이와 세로창 간격은 추정했다. 외곽선과 기단·대장 높이는 유지했다. 문 위치, 유리 두께, 층 경계, 줄눈, 정확한 색상과 경사지붕의 용마루는 추정이다.",
+    "rearEvidence": "남남서측 전면을 대조했다. 북쪽 후면과 가려진 측면의 창 배열 및 외장 재료는 미확인이다.",
+    "estimatesM": {
+      "shopHead": 2.97,
+      "canopyReach": 1.019,
+      "canopyBottom": 2.362,
+      "windowBandBase": 3.788,
+      "signFromWest": 11.48,
+      "signTopLineCenter": 3.307,
+      "signBottomLineCenter": 3.106
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 건물별 기준 표고와 기단을 유지하고 저층 유리와 문틀 하단에 포장 삼각면의 보행 높이를 적용했다.",
+      "limits": "보행면은 보간값이다. 실제 출입문 문턱과 실내외 높이, 보행 가능 여부는 확인하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "lot": {
+      "pnu": "4129010300108050001",
+      "parcel": "갈현동 805-1 대",
+      "areaM2": 247.1928
+    },
+    "edgeTrace": {
+      "source": "generated/meshes.json",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "localXY": [
+        [
+          -225.482,
+          368.138
+        ],
+        [
+          -212.568,
+          364.891
+        ]
+      ],
+      "vertices": [
+        21,
+        16,
+        15
+      ],
+      "lengthM": 13.315946
+    },
+    "sources": [
+      {
+        "url": "https://www.data.go.kr/data/15144894/fileData.do",
+        "layer": "LP_PA_BBND",
+        "date": "2026-07-27",
+        "zipSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "layer": "TL_SPBD_BULD",
+        "date": "2026-08-06",
+        "zipSha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15145195/fileData.do",
+        "layer": "TL_SPRD_RW",
+        "date": "2026-08-06",
+        "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      }
+    ],
+    "otherViews": [
+      [
+        "네이버 거리뷰 남측 전면",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=5co6h9D-qGBT15kSkPhZLQ,348,7,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 남측 전면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802924&pan=350&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "저층 유리와 오른쪽 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802924&pan=350&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135352.570,4497177.021,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495581&urlY=1087806&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "막스시오 과천 업체 정보",
+        "2026-12-16 열람",
+        "https://www.albamon.com/jobs/detail-company/ENM4di8OAizXsGeTWXN9cQ%3D%3D"
+      ],
+      [
+        "과천점 기업 로고",
+        "2026-12-16 열람",
+        "https://file.albamon.com/Albamon/Recruit/Photo/C-Photo-View?FN=2025%2F8%2F20%2FJK_CO_jtakor25082022071819.jpg"
+      ],
+      [
+        "이집 상가 정보",
+        "2026-12-16 열람",
+        "https://ijip.app/s/whrctpw3"
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "대체 시야에서 1층 곡면 차양과 통유리 위치",
+        "가운데 긴 세로창과 동측 모서리 분리",
+        "꺾이는 지붕선과 상층 판재의 연결",
+        "오른쪽 상가 위 두 줄 MAXCIO와 Wear House의 기울임·자간·인방 접촉을 확인하고 인접 점포와 구분"
+      ],
+      "views": [
+        [
+          "lane7d-8",
+          "Ground",
+          [
+            -220.1675,
+            352.366,
+            7.1391
+          ],
+          [
+            -219.0327,
+            366.5164,
+            8.9391
+          ],
+          20,
+          [
+            -0.2438,
+            -0.9698,
+            1.25
+          ]
+        ],
+        [
+          "lane7d-8-hood",
+          "Ground",
+          [
+            -219.8358,
+            360.9028,
+            3.0391
+          ],
+          [
+            -214.4215,
+            365.2127,
+            3.8391
+          ],
+          23,
+          [
+            -0.2438,
+            -0.9698,
+            1.25
+          ]
+        ]
+      ]
+    },
+    "signEvidence": {
+      "store": "막스시오 과천",
+      "lines": [
+        "MAXCIO",
+        "Wear House"
+      ],
+      "confirmations": [
+        {
+          "source": "막스시오 과천 업체 정보",
+          "url": "https://www.albamon.com/jobs/detail-company/ENM4di8OAizXsGeTWXN9cQ%3D%3D",
+          "evidence": "정호빌딩 1층 상가 주소와 수입 의류 매장 표기"
+        },
+        {
+          "source": "과천점 기업 로고",
+          "url": "https://file.albamon.com/Albamon/Recruit/Photo/C-Photo-View?FN=2025%2F8%2F20%2FJK_CO_jtakor25082022071819.jpg",
+          "sha256": "cbd088ac2f988583b5cb999c6271c1e69098f7c33f8a08f683e33f556398f490",
+          "evidence": "MAXCIO 대문자와 Wear House 기울임꼴이 함께 있는 첫 줄을 확인했다. 거리 사진에서 두 줄로 나뉜 위치에 맞추고 로고 이미지 자체는 쓰지 않는다."
+        },
+        {
+          "source": "이집 상가 정보",
+          "url": "https://ijip.app/s/whrctpw3",
+          "evidence": "막스시오과천 여성 의류 소매업, 과천대로7다길 8 1층 정호빌딩 주소 대조"
+        }
+      ],
+      "excluded": [
+        "다른 줄의 MAXCIO Cafe는 실제 외부 표기 미확인",
+        "인접 FLOWER 글자와 베이지 벽돌은 이 건물에 적용하지 않음",
+        "임시 수입의류 현수막 제외"
+      ],
+      "limits": "4월 네이버 거리뷰를 주 관찰 근거로 사용했다. 등록 로고는 영문 철자와 기울임의 근거다. 거리 글자 크기와 위치·서체·돌출량은 모델에서 추정했다. 현재 입점 상태는 확인하지 않았다."
+    }
+  }
+}

@@ -1,0 +1,32 @@
+#turnPanel:not([hidden]){
+  position:absolute;left:var(--gap);top:calc(var(--gap) + 65px);width:min(306px,45vw);padding:16px;z-index:1;
+  max-height:calc(100dvh - 106px);overflow:auto;box-shadow:0 10px 32px #162a4838;
+  font-variant-numeric:tabular-nums;color:#21334e
+}
+#turnPanel .turnHead,#turnPanel .turnStatus,#turnPanel .turnActions{display:flex;align-items:center;gap:8px}
+#turnPanel strong{font-size:16px}
+#turnType{font-size:12px;color:#4b50c7;background:#efefff;border-radius:6px;padding:4px 7px;font-weight:700}
+#turnClose{font-size:22px;font-weight:400;width:32px;height:32px;margin:-5px -5px -5px auto}
+#turnPath{display:block;width:100%;font:600 13px system-ui;color:#304363;padding:9px 5px;margin:13px 0;border:1px solid #d7dfeb;background:#fff;border-radius:8px}
+#turnPanel .turnStatus{font-size:13px;white-space:nowrap}
+#turnSignal{border-radius:50%;background:#e5514a;width:20px;height:20px;color:white;display:grid;place-items:center;font:800 15px/1 system-ui}
+#turnSignal[data-light=green]{background:#098959}
+#turnSignal[data-light=yellow]{background:#ecad1b}
+#turnSpeed{margin-left:auto;font-weight:700}
+#turnLeft,#turnPanel small{font-size:12px;color:#54647a}
+#turnPanel small{display:block;font-size:11px;line-height:1.5;word-break:keep-all;margin-top:9px}
+#turnSeek{width:100%;accent-color:#484dcb;margin:10px 0;cursor:ew-resize;touch-action:pan-y}
+.turnActions button{height:36px;flex:1;border-radius:8px;font-size:13px;white-space:nowrap;background:#edf1f7}
+.turnActions button:hover{background:#e0e7f1}
+.turnActions #turnPlay{background:#283a56;color:white}
+.turning :is(footer,#districtTools){display:none!important}
+@media(max-width:690px) and (min-height:571px){
+  #turnPanel:not([hidden]){width:calc(100vw - 2 * var(--gap));top:auto;bottom:var(--gap);padding:13px 14px}
+  .turning nav{bottom:calc(var(--gap) + 238px)}
+}
+@media(max-width:595px) and (max-height:570px){
+  #turnPanel:not([hidden]){width:min(250px,49vw);padding:10px}
+  #turnPanel .turnStatus{flex-wrap:wrap;gap:3px;font-size:12px}
+  #turnPath{margin:7px 0;font-size:11px}
+  .turnActions button{font-size:11px;padding:0}
+}

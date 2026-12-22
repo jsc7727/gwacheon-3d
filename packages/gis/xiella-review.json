@@ -1,0 +1,119 @@
+{
+  "B_14351": {
+    "view": "남동·남서·과천대로8길·북측 단부·동쪽 공개공지와 4층 정원",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808228&pan=299&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.nocktown.com/web-front/gxe98/",
+    "sign": "ENTRANCE · 과천연세소아청소년과의원 · 온가족진료 · 수액치료 · OFFROAD · BARBERSHOP · 리안헤어 · RIAHN · 수학학원 · 자이엘라 · 부동산",
+    "note": "과천자이엘라 에디션. 남동면 저층의 분홍빛 석재 아치와 오른쪽 ENTRANCE, 3층 흰 시트와 흰색·금색 병원명, 남서면 노란 차양, 과천대로8길 이발소와 북면 상가 표기를 거리뷰에 맞췄다. 상부 흰 세로 프레임과 짙은 가로 패널·개폐창, 북측 단부의 흑백 패널과 동쪽 안마당을 향한 두 줄의 발코니를 구분했다. 4층 옥상정원 위치는 분양 평면에 맞춰 추정한 단차다.",
+    "limits": "대장 10층·40.84m와 GIS 기단 11변을 유지했다. 정원 높이와 내부 굴곡·발코니 폭, 창호 분할과 개폐 상태, 유리 반사와 석재 색, 개별 아치 폭·상가 간판 크기와 정확한 위치, 식재·포장 수량은 추정이다. 분양 당시 시안은 준공 사진과 구분했다. 하부 통로는 입면의 음영과 테두리만 표현했으며 실내·보행 연결은 확인하지 않았다. 작은 안내 문구·전화번호와 공사 중 영상에서만 보이는 옥상 시설은 제외했다.",
+    "estimatesM": {
+      "fourthFloorGarden": 14.65,
+      "archBandTop": 9.12,
+      "thirdFloorGlazingTop": 13.14,
+      "balconyRecess": 1.3
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "GIS 기단의 11변과 지반 표고를 유지하고 1층 아치와 유리 하단을 보이는 지표 삼각형의 최고면에 맞췄다. 남동 출입구 앞 기준면은 Garden_Plaza다. 손잡이, 인방, ENTRANCE 간판과 차양은 문 가운데의 지표를 기준으로 수평을 유지한다.",
+      "limits": "수치 지형과 포장면 사이의 모델 접지 보정이다. 현장 문턱 높이와 실제 경사를 실측하지 않았다. 통로와 계단을 추가하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.019
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 남동쪽 병원명·3층 유리 시트와 상층 개폐창",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Su2zUzxy8iF1-DmOfMY5MQ,299,26,90,0,0,Float"
+      ],
+      [
+        "남동쪽 큰 통로 아치와 오른쪽 연속 아치 7칸·ENTRANCE",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808228&pan=299&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남동 3층 진료 문구와 그 위 병원명",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808228&pan=279&tilt=-24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천대로8길 아치 상단 OFFROAD·BARBERSHOP",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807756&pan=118&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 단부 흑백 외장·리안헤어 RIAHN·수학학원",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807768&pan=181&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남서면 두 번째 아치 아래 자이엘라·세로 표기와 황색 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807750&pan=57&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 커튼월과 상부 안마당·계단식 발코니",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808238&pan=248&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "분양 당시 4층 옥상정원 배치도",
+        "열람 2026-12",
+        "https://sskmodelhouse.quv.kr/design"
+      ],
+      [
+        "상가 1~3층 분양 평면",
+        "열람 2026-12",
+        "https://gyongju.or.kr/d1/"
+      ],
+      [
+        "사업개요 외관 시안",
+        "열람 2026-12",
+        "https://gyongju.or.kr/a1/"
+      ],
+      [
+        "네이버 위성지도 · 상부 방수면과 크레인, 설비 판독 보류",
+        "공사 중",
+        "https://map.naver.com/p?c=14135574.336,4496640.460,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 · 준공 전 크레인, 설비 판독 보류",
+        "공사 중",
+        "https://map.kakao.com/?urlX=496022&urlY=1086744&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "과천자이엘라에디션 단지 홈페이지",
+        "url": "https://www.nocktown.com/web-front/gxe98/",
+        "use": "현행 주소 과천대로6가길 39 대조."
+      },
+      {
+        "title": "당근부동산 과천자이엘라에디션 단지정보",
+        "url": "https://realty.daangn.com/complexes/20832122/reviews",
+        "use": "2025년 12월 31일 사용승인 표기와 98실 규모 확인. 분양 예정일과 구분."
+      },
+      {
+        "title": "상업시설 층별 안내",
+        "url": "https://gyongju.or.kr/d1/",
+        "use": "분양 시점 지상 1~3층 평면에서 상가 분할과 공개공지 방향을 확인했다."
+      },
+      {
+        "title": "과천자이엘라 에디션 배치도",
+        "url": "https://sskmodelhouse.quv.kr/design",
+        "use": "분양 배치도와 오피스텔 분양광고의 지상 4층 조경 계획을 대조했다. 안마당과 두 곳의 후퇴부를 지도 외곽 안에서 근사했다."
+      },
+      {
+        "title": "사업개요에 실린 분양용 조감도·투시도",
+        "url": "https://gyongju.or.kr/a1/",
+        "use": "상가 석재 아치 단면과 상부 창대·수직선 리듬을 보완했다. 거리뷰에서 수량이나 상호가 다르면 거리뷰를 반영했다. 시안의 옥상 장비·태양광·브랜드 로고는 추가하지 않았다."
+      }
+    ],
+    "obstacles": []
+  }
+}

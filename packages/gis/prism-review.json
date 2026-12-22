@@ -1,0 +1,348 @@
+{
+  "B_12251": {
+    "note": "프리즘스퀘어1. 북측에서 확인한 6층 두 동과 낮은 2층 유리 연결부를 분리했다. 서측의 밝은 반사 유리와 세로 핀, 검은 환기구, 1층 CU와 PARIS BAGUETTE를 반영했다. 북쪽에서 좌측은 2~3층 사이에, 우측은 4~5층 사이에 짙은 가로 띠가 보인다.",
+    "view": "서측·북측과 남동쪽 옥상",
+    "limits": "남동쪽 ㄱ자 부분은 항공영상상의 연속된 지붕 윤곽을 따랐다. 타워 사이의 간격 약 6.5m, 2층 연결부 높이와 창 모듈·환기구 간격, 상가 유리창 세부는 추정이다. 광장을 향한 면의 가려진 부분과 서측의 다른 검은 간판은 식별하지 못했다.",
+    "estimatesM": {
+      "connection": 11.2,
+      "gap": 6.5,
+      "firstFloor": 5.84
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=m_HvWHR8JvI6CyfI_ZCoEw,127,10,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803609&pan=103&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 두 동과 유리 연결부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802970&pan=199&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "프리즘스퀘어1 임대 자료",
+        "열람 2026-12",
+        "https://smatch.kr/property/26938/rent"
+      ],
+      [
+        "과천시 시민기자단 두 건물 비교",
+        "촬영일 미상",
+        "https://www.welfarehello.com/community/hometownNews/대형-뷔페와-카페-미술관과-편의시설까지-가득-프리즘스퀘어12--6f77ec54-7d06-442b-aa35-ddb5ebadbd2e"
+      ],
+      [
+        "한화 건설부문 실적 사진 · PDF 21쪽",
+        "2025 발행",
+        "https://m.hwenc.co.kr/resourceMo/file/2025_brochure_kr.pdf#page=21"
+      ],
+      [
+        "해안건축 지식 7블록 당선안 · PDF 5쪽",
+        "2018 설계",
+        "https://www.haeahn.com/upload/prompte/20180327094351833721.pdf#page=5"
+      ]
+    ],
+    "obstacles": [],
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211803609&pan=103&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "CU · PARIS BAGUETTE",
+    "addressSource": "https://www.welfarehello.com/community/hometownNews/대형-뷔페와-카페-미술관과-편의시설까지-가득-프리즘스퀘어12--6f77ec54-7d06-442b-aa35-ddb5ebadbd2e",
+    "sources": [
+      {
+        "title": "과천시 시민기자단 프리즘스퀘어 1·2 방문기",
+        "url": "https://blog.naver.com/gccity_blog/223778182171",
+        "publicCopy": "https://www.welfarehello.com/community/hometownNews/대형-뷔페와-카페-미술관과-편의시설까지-가득-프리즘스퀘어12--6f77ec54-7d06-442b-aa35-ddb5ebadbd2e",
+        "use": "두 주소와 서로 마주한 저층 및 고층 건물, 정원과 1층 점포 구성을 대조했다. 상호는 2026년 6월 외벽에서 확인한 경우만 반영했다."
+      },
+      {
+        "title": "한화 건설부문 2025 회사소개서 21쪽 사진 ③",
+        "url": "https://m.hwenc.co.kr/resourceMo/file/2025_brochure_kr.pdf#page=21",
+        "sha256": "16bd960b52dbe3fba6976be811c1939b61745522b28707b9eb73b03538b3d571",
+        "use": "과천 프리즘스퀘어 7-1·7-2 블록 4개 동 지상 최고 14층. 사진에서 고층동 반복 수직선 간격을 대조했다."
+      },
+      {
+        "title": "해안건축 과천지식정보타운 7BL 2018년 당선작",
+        "url": "https://www.haeahn.com/upload/prompte/20180327094351833721.pdf#page=5",
+        "sha256": "f6f817ab7e9665a07633288317b9353dd69021ed01af9b00fd6356659a2b5458",
+        "use": "중앙 광장 양쪽의 4개 동 분절과 수직 루버·유리 저층부 구성을 참고했다. 초기 설계의 층수는 현재 모형에 사용하지 않았다."
+      },
+      {
+        "title": "네이버 위성지도와 카카오 스카이뷰",
+        "naver": "https://map.naver.com/p?c=14135461.892,4497009.090,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495798&urlY=1087474&map_type=TYPE_SKYVIEW&map_level=2",
+        "use": "동별 상부 경계와 연결부를 GIS 외곽에 비교했다. 촬영일은 미상이다."
+      }
+    ]
+  },
+  "B_12252": {
+    "note": "프리즘스퀘어2. 남서쪽 두 14층 타워가 낮은 유리 로비에서 만난다. 3층 높이의 연결부, 세로 핀과 동측 검은 수평 띠 2개, 흰 원기둥을 반영했다. 잔디와 포장 광장의 흰 고리·서로 다른 높이의 아치, 하나은행·OLIVE YOUNG·STARBUCKS 표기와 서쪽 계단을 참고했다.",
+    "view": "남서 정면·서측·동측·북동쪽 지붕 단차",
+    "limits": "GIS 외곽의 북동쪽 꺾인 점을 따라 두 타워를 분리했다. 중앙 연결부와 후면 데크의 높이, 층별 띠와 세로 핀의 간격, 계단·상가 글자 크기, 조형물의 형태·위치·치수는 추정이다. 후면 창호는 관찰한 면을 참고했다. 2018년 설계 당선안의 15층과 준공 건물의 14층을 구분했다.",
+    "estimatesM": {
+      "connection": 15.9,
+      "gap": 18.63,
+      "firstFloor": 5.9,
+      "rearDeckDepth": 11.22
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Pj_fvEuahhBCOimg7x5Ddw,29,24,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805019&pan=29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 상가와 계단",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803574&pan=104&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 커튼월과 수평 띠",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729215&pan=302&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "안국약품 입주·지상 14층",
+        "2024-04 보도",
+        "https://www.newsis.com/view/NISX20240430_0002718473"
+      ],
+      [
+        "과천시 시민기자단 두 건물 비교",
+        "촬영일 미상",
+        "https://www.welfarehello.com/community/hometownNews/대형-뷔페와-카페-미술관과-편의시설까지-가득-프리즘스퀘어12--6f77ec54-7d06-442b-aa35-ddb5ebadbd2e"
+      ],
+      [
+        "한화 건설부문 실적 사진 · PDF 21쪽",
+        "2025 발행",
+        "https://m.hwenc.co.kr/resourceMo/file/2025_brochure_kr.pdf#page=21"
+      ],
+      [
+        "해안건축 지식 7블록 당선안 · PDF 5쪽",
+        "2018 설계",
+        "https://www.haeahn.com/upload/prompte/20180327094351833721.pdf#page=5"
+      ]
+    ],
+    "obstacleBasis": "회전된 건물 축에서 추정한 원기둥·조형물 접지부와 계단 범위다. 기존 도시 원점을 뺀 동북 방향 미터 좌표다. 큰 아치 중앙은 비워 두었다.",
+    "obstacles": [
+      [
+        [
+          -183.6139,
+          146.0534
+        ],
+        [
+          -182.9568,
+          145.7132
+        ],
+        [
+          -182.6175,
+          146.3685
+        ],
+        [
+          -183.2746,
+          146.7088
+        ]
+      ],
+      [
+        [
+          -178.6231,
+          143.4696
+        ],
+        [
+          -177.9659,
+          143.1294
+        ],
+        [
+          -177.6266,
+          143.7848
+        ],
+        [
+          -178.2838,
+          144.125
+        ]
+      ],
+      [
+        [
+          -173.4901,
+          140.8123
+        ],
+        [
+          -172.833,
+          140.4721
+        ],
+        [
+          -172.4937,
+          141.1275
+        ],
+        [
+          -173.1509,
+          141.4677
+        ]
+      ],
+      [
+        [
+          -168.3661,
+          138.1596
+        ],
+        [
+          -167.7089,
+          137.8193
+        ],
+        [
+          -167.3696,
+          138.4747
+        ],
+        [
+          -168.0268,
+          138.8149
+        ]
+      ],
+      [
+        [
+          -195.7533,
+          146.5094
+        ],
+        [
+          -190.3628,
+          143.7188
+        ],
+        [
+          -189.7835,
+          144.8377
+        ],
+        [
+          -195.174,
+          147.6284
+        ]
+      ],
+      [
+        [
+          -182.3985,
+          139.4831
+        ],
+        [
+          -181.3862,
+          138.959
+        ],
+        [
+          -180.9218,
+          139.8559
+        ],
+        [
+          -181.9342,
+          140.38
+        ]
+      ],
+      [
+        [
+          -174.9744,
+          135.6396
+        ],
+        [
+          -173.962,
+          135.1155
+        ],
+        [
+          -173.4977,
+          136.0124
+        ],
+        [
+          -174.5101,
+          136.5365
+        ]
+      ],
+      [
+        [
+          -166.5307,
+          131.7863
+        ],
+        [
+          -159.9236,
+          128.3658
+        ],
+        [
+          -159.5604,
+          129.0673
+        ],
+        [
+          -166.1675,
+          132.4878
+        ]
+      ],
+      [
+        [
+          -190.3325,
+          193.457
+        ],
+        [
+          -193.2749,
+          187.7735
+        ],
+        [
+          -191.0903,
+          186.6425
+        ],
+        [
+          -188.1479,
+          192.326
+        ]
+      ],
+      [
+        [
+          -198.9168,
+          176.8754
+        ],
+        [
+          -201.8592,
+          171.1919
+        ],
+        [
+          -199.6746,
+          170.0609
+        ],
+        [
+          -196.7322,
+          175.7444
+        ]
+      ]
+    ],
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805019&pan=29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "하나은행 · OLIVE YOUNG · STARBUCKS",
+    "addressSource": "https://www.welfarehello.com/community/hometownNews/대형-뷔페와-카페-미술관과-편의시설까지-가득-프리즘스퀘어12--6f77ec54-7d06-442b-aa35-ddb5ebadbd2e",
+    "sources": [
+      {
+        "title": "과천시 시민기자단 프리즘스퀘어 1·2 방문기",
+        "url": "https://blog.naver.com/gccity_blog/223778182171",
+        "publicCopy": "https://www.welfarehello.com/community/hometownNews/대형-뷔페와-카페-미술관과-편의시설까지-가득-프리즘스퀘어12--6f77ec54-7d06-442b-aa35-ddb5ebadbd2e",
+        "use": "두 주소와 서로 마주한 저층 및 고층 건물, 정원과 1층 점포 구성을 대조했다. 상호는 2026년 6월 외벽에서 확인한 경우만 반영했다."
+      },
+      {
+        "title": "한화 건설부문 2025 회사소개서 21쪽 사진 ③",
+        "url": "https://m.hwenc.co.kr/resourceMo/file/2025_brochure_kr.pdf#page=21",
+        "sha256": "16bd960b52dbe3fba6976be811c1939b61745522b28707b9eb73b03538b3d571",
+        "use": "과천 프리즘스퀘어 7-1·7-2 블록 4개 동 지상 최고 14층. 사진에서 고층동 반복 수직선 간격을 대조했다."
+      },
+      {
+        "title": "해안건축 과천지식정보타운 7BL 2018년 당선작",
+        "url": "https://www.haeahn.com/upload/prompte/20180327094351833721.pdf#page=5",
+        "sha256": "f6f817ab7e9665a07633288317b9353dd69021ed01af9b00fd6356659a2b5458",
+        "use": "중앙 광장 양쪽의 4개 동 분절과 수직 루버·유리 저층부 구성을 참고했다. 초기 설계의 층수는 현재 모형에 사용하지 않았다."
+      },
+      {
+        "title": "네이버 위성지도와 카카오 스카이뷰",
+        "naver": "https://map.naver.com/p?c=14135423.937,4496917.447,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495723&urlY=1087292&map_type=TYPE_SKYVIEW&map_level=2",
+        "use": "동별 상부 경계와 연결부를 GIS 외곽에 비교했다. 촬영일은 미상이다."
+      }
+    ]
+  }
+}

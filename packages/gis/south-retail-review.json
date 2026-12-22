@@ -1,0 +1,154 @@
+{
+  "B_11671": {
+    "url": "https://map.kakao.com/?panoid=1211808737&pan=198&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "scope": "visible",
+    "view": "북측 과천대로2길 상가와 서측 과천대로 코너, 옥상 일부",
+    "date": "2026-05 네이버 · 2026-06 카카오 · 2022-01~02 분양 자료",
+    "sign": "정육공방 · 얌샘김밥 · 다파농 · 다파는농부 · 행복약국 · 너를,봄 헤어 · 서울행복내과의원 · 진심을보는치과의원 · 잉글리시아이 · 헤라매쓰 수학 · VIOLIN VIOLA CELLO",
+    "note": "테라스 원의 두 층 상가에서 갈색 금속판, 왼쪽 밝은 석재 띠, 적색 및 초록색 어닝과 상호를 확인했다. 중앙의 후퇴 공간에 유리 난간이 있고 양쪽 상부 유리창에 두꺼운 베이지 수평 띠가 돌아간다. 서측의 접힘과 세로 창틀을 따로 대조했다. 네이버 위성지도에서 중앙 북쪽의 어두운 후퇴 구간과 서쪽 격자, 남쪽의 밝은 구조 두 곳을 확인했다. 기존 옥상 설비 4개 구역의 평면 좌표를 유지했다. 5월·6월 거리영상의 북측 상가 순서에 맞춰 정육공방과 얌샘김밥 사이 일반 창, 식료점·약국과 서쪽 공용문을 분리했다. 갈색 패널의 너를,봄 헤어, 양쪽 상부 학원 간판 위치와 색은 사진을 참고했다. 간판 경계·양측 쇼윈도와 미용실 표지 위치를 사진에 따라 재조정했다.",
+    "limits": "상가 앞면 위주로 대조했다. 뒤쪽과 측벽의 창호 리듬, 2층 위 테라스 경계와 식재·외장 크기, 간판 색상과 상대 위치는 추정이다. 보도자료의 조감도는 설계 의도만 참고했다. 상호는 촬영 시점의 판독이며 현재 영업 여부는 미확인이다.",
+    "estimatesM": {
+      "lowerRoofs": [
+        9.84
+      ],
+      "terrace": 9.84,
+      "storeyLines": [
+        5.14,
+        9.84,
+        14.4,
+        18.96,
+        23.52
+      ]
+    },
+    "groundFit": {
+      "basis": "건물 기단과 지붕은 고정하고 보이는 지형·보행로 삼각형을 수직 투영했다. 유리 하단과 문설주를 따라 표고를 보간했고, 손잡이와 인방은 문 가운데의 보도 높이에서 계산했다.",
+      "limits": "지형의 경사, 포장 단차와 문턱은 모델용 추정값이다. 유리 앞 기둥, 계단이나 경사로의 실제 상세 및 실내 통행 가능성은 미확인이다.",
+      "sampleMaxSpacingM": 0.159
+    },
+    "otherViews": [
+      [
+        "정면과 2층 상호",
+        "2026-05",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=E0cAJPXKu30bTyYYMw72Hg,192,14,90,0,0,Float"
+      ],
+      [
+        "상층 수평 띠와 중앙 후퇴부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808737&pan=198&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "점포 어닝과 출입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808737&pan=195&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 대로면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729017&pan=102&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "옥상정원과 일부 테라스 계획",
+        "2022-01 분양 안내",
+        "https://www.ikld.kr/news/articleView.html?idxno=248404"
+      ],
+      [
+        "분양 당시 외관 시안",
+        "2022-02 게시",
+        "https://www.thefirstmedia.net/news/articleView.html?idxno=88801"
+      ],
+      [
+        "네이버 위성지도 지붕",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135331.905,4496015.575,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 지붕",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495539&urlY=1085507&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "남서쪽으로부터 낮은 테라스와 코어 일부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211728997&pan=37.7&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "rearEvidence": "남서쪽 원거리 영상을 추가 대조했다. 일부 계단실의 작은 창만 보이고 뒷면의 점포 구성과 외장 상세는 미확인이다."
+  },
+  "B_11831": {
+    "url": "https://blog.naver.com/lee128000/223512422921",
+    "scope": "visible",
+    "view": "북측 과천대로2길 상가 정면, 동쪽 모서리, 4·6층 테라스와 후면 꺾임",
+    "date": "2026-05 네이버 · 2026-06 카카오 · 2024-07 현장 사진과 분양 평면도",
+    "sign": "COMPOSE COFFEE · GS25 · 제이엘 태권도 · 유치부 · 다이어트 · ART-STAR 미술 · 프랜스영어학원 · 하늘목교회 · JOY'S ENGLISH · 유투엠 수학학원 · 다옴 독서논술 · 금정 수학 · 뉴욕피아노 · 한피아노음악학원 · 직장인 · 쌀국수 · 초 중 고 · 국어",
+    "note": "2024년 현장 사진의 청색 유리막과 흑색 격자, 동측 예각 모서리, 1층 출입창을 두 지도와 대조했다. 1~6층 평면도의 주차장 입구는 서쪽 끝이다. 4층 서쪽과 6층 동쪽은 열린 테라스다. 최근 거리 사진에서 상가의 노랑·흰색·하늘색 차양, 상층 학원·교회 간판, 주차구를 식별했다. 네이버 위성지도에서 중앙 지붕 직선과 동쪽 대각 경계를 대조했다. 지붕 설비 3구역은 원래 수평 좌표에 두고 각 지붕 높이에 얹었다. 상가의 상부 고창·문틀·유리 하부와 상층 필름 및 피아노 표지 위치는 5월과 6월 북측 영상을 참고해 보완했다. 판독하지 못한 점포 글자는 표기하지 않았다. 전면 저층 창의 차양과 단문·양문을 구분했다. 창을 덮는 필름은 색과 구획 위주로 근사했다.",
+    "limits": "분양 평면도는 준공 후 실측 자료가 아니다. 저층 주차 통로는 외관만 표현했다. 뒤쪽 서비스 창, 층고, 테라스 단차와 깊이, 상부 돌출부, 간판 위치·색과 크기는 추정이다. 상호는 2024년과 2026년 사진을 참고했으며 영업 현황은 미확인이다.",
+    "estimatesM": {
+      "lowerRoofs": [
+        13.98,
+        22.84
+      ],
+      "westTerrace": 13.98,
+      "eastTerrace": 22.84,
+      "storeyLines": [
+        5.01,
+        9.55,
+        13.98,
+        18.41,
+        22.84
+      ]
+    },
+    "groundFit": {
+      "basis": "건물 기단과 지붕은 고정하고 보이는 지형·보행로 삼각형을 수직 투영했다. 유리 하단과 문설주를 따라 표고를 보간했고, 손잡이와 인방은 문 가운데의 보도 높이에서 계산했다.",
+      "limits": "지형의 경사, 포장 단차와 문턱은 모델용 추정값이다. 유리 앞 기둥, 계단이나 경사로의 실제 상세 및 실내 통행 가능성은 미확인이다.",
+      "sampleMaxSpacingM": 0.159
+    },
+    "otherViews": [
+      [
+        "준공 후 전면·동측 유리와 층별 배치",
+        "2024-07 게시",
+        "https://blog.naver.com/lee128000/223512422921"
+      ],
+      [
+        "1층과 4~6층 점포 평면도",
+        "2023-01 게시",
+        "https://blog.naver.com/house_model/222997325791"
+      ],
+      [
+        "전면 상가 및 상층",
+        "2026-05",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Y2AWSApX96XT5iMBQNklTw,192,25,90,0,0,Float"
+      ],
+      [
+        "상단 계단식 유리면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808729&pan=194&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "저층 간판과 입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808729&pan=187&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동쪽 꺾임과 유리창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808721&pan=230&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성지도 지붕",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135383.945,4496006.295,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 지붕",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495643&urlY=1085488&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "남서측 시야 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729000&pan=71&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "rearEvidence": "후면의 꺾임은 지도 원본과 분양 평면에 근거한다. 남서측에서는 테라스 원에 가려 배면 서비스창·색과 위치를 새로 확인하지 못했다."
+  }
+}

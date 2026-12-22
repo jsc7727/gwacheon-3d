@@ -1,0 +1,490 @@
+{
+  "counts": {
+    "trees": 773,
+    "lamps": 181,
+    "crossings": 49,
+    "signals": 62
+  },
+  "colors": {
+    "Alu": "c3cbd0",
+    "Aqua": "288bbd",
+    "Bark": "71563e",
+    "Blind": "8b9eaa",
+    "Blue": "405b74",
+    "Brass": "dcb774",
+    "Brick": "a86957",
+    "Building": "e4e3dd",
+    "Clay": "996a57",
+    "Concrete": "999e9f",
+    "Cover": "889ba5",
+    "Crimson": "b61940",
+    "Cross": "fbfaf2",
+    "Curb": "d4cdc1",
+    "DarkBrick": "433f3e",
+    "Dash": "eeeade",
+    "DesianRose": "b6968e",
+    "Earth": "5f5040",
+    "Footprint": "a8b3b9",
+    "Forest": "68834b",
+    "Frame": "f4f3ec",
+    "GoLight": "16ed8d",
+    "Graphite": "4a535d",
+    "Green": "409778",
+    "Ground": "deddd5",
+    "Ivory": "d9c6aa",
+    "Lamp": "4d5961",
+    "Lawn": "adbe86",
+    "Leaf0": "426941",
+    "Leaf1": "588044",
+    "Leaf2": "779644",
+    "Leaf3": "90ac54",
+    "Leaf4": "37634d",
+    "Light": "fff3d4",
+    "Lime": "98bf47",
+    "Navy": "1c3986",
+    "Obsidian": "1a1d26",
+    "Ochre": "c7824a",
+    "Pane0": "577991",
+    "Pane1": "7296aa",
+    "Pane2": "95b6c8",
+    "Pane3": "436379",
+    "Park": "97b868",
+    "Paving": "c5baa7",
+    "Pearl": "234653",
+    "PearlWhite": "edece5",
+    "Plaza": "bfc1bd",
+    "Riprap": "898371",
+    "Riverbed": "746956",
+    "Road": "626974",
+    "Roof0": "bec4c4",
+    "Roof1": "99b1a9",
+    "Roof2": "afa79a",
+    "Rose": "ba9b92",
+    "Sand": "cfbba2",
+    "Shade": "253c4a",
+    "Smoked": "405564",
+    "Solar": "364f6f",
+    "Steel": "435362",
+    "Stone": "454847",
+    "StopLight": "ff321c",
+    "Stripe": "ecb54d",
+    "Teal": "488488",
+    "Violet": "5d3aaf",
+    "Walk": "c4bdb2",
+    "Water": "436667",
+    "Wave": "afcfd4",
+    "WhiteBrick": "e3dfd7",
+    "Width": "737b84",
+    "Yellow": "e0b345",
+    "Zinc": "59626c"
+  },
+  "surfaces": {
+    "Rose": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "whitewashed_brick",
+      "tileM": 1.15,
+      "weight": 0.44,
+      "normal": 0.31
+    },
+    "Building": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "concrete_tile_facade",
+      "tileM": 2.09,
+      "weight": 0.44,
+      "normal": 0.31
+    },
+    "Ground": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "concrete_pavement",
+      "tileM": 1.8,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Solar": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Plaza": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "concrete_pavement",
+      "tileM": 1.8,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Lawn": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "aerial_grass_rock",
+      "tileM": 10.0,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Walk": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "concrete_pavement",
+      "tileM": 1.8,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Footprint": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Forest": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "aerial_grass_rock",
+      "tileM": 10.0,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Park": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "aerial_grass_rock",
+      "tileM": 10.0,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Water": {
+      "roughness": 0.19,
+      "metallic": 0.27
+    },
+    "Road": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "clean_asphalt",
+      "tileM": 2.1,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "Width": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "clean_asphalt",
+      "tileM": 2.1,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "Curb": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "granite_tile_03",
+      "tileM": 1.8,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "Paving": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "concrete_pavement",
+      "tileM": 1.8,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Stripe": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Dash": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Cross": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Roof0": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "grey_plaster",
+      "tileM": 1.4,
+      "weight": 0.17,
+      "normal": 0.31
+    },
+    "Roof1": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "grey_plaster",
+      "tileM": 1.4,
+      "weight": 0.17,
+      "normal": 0.31
+    },
+    "Roof2": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "grey_plaster",
+      "tileM": 1.4,
+      "weight": 0.17,
+      "normal": 0.31
+    },
+    "Frame": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "grey_plaster",
+      "tileM": 1.4,
+      "weight": 0.17,
+      "normal": 0.31
+    },
+    "Steel": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "Concrete": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "concrete_tile_facade",
+      "tileM": 2.09,
+      "weight": 0.44,
+      "normal": 0.31
+    },
+    "Clay": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "red_brick_03",
+      "tileM": 1.0,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "Sand": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "whitewashed_brick",
+      "tileM": 1.15,
+      "weight": 0.44,
+      "normal": 0.31
+    },
+    "Pane0": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Pane1": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Pane2": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Pane3": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Pearl": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Shade": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Wave": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Cover": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Zinc": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "Stone": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "granite_tile_03",
+      "tileM": 1.8,
+      "weight": 0.57,
+      "normal": 0.66
+    },
+    "Alu": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "Blue": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Brick": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "red_brick_03",
+      "tileM": 1.0,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "Ivory": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "whitewashed_brick",
+      "tileM": 1.15,
+      "weight": 0.44,
+      "normal": 0.31
+    },
+    "Ochre": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Green": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Yellow": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Teal": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Graphite": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "PearlWhite": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "grey_plaster",
+      "tileM": 1.4,
+      "weight": 0.17,
+      "normal": 0.31
+    },
+    "Bark": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Leaf0": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Leaf1": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Leaf2": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Leaf3": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Leaf4": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Lamp": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "Light": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Riverbed": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "river_small_rocks",
+      "tileM": 2.9,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "Riprap": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "river_small_rocks",
+      "tileM": 4.45,
+      "weight": 0.68,
+      "normal": 0.66
+    },
+    "GoLight": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "emission": 3.4
+    },
+    "StopLight": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "emission": 3.4
+    },
+    "Violet": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Lime": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Aqua": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Navy": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Blind": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Smoked": {
+      "roughness": 0.103,
+      "metallic": 0.71
+    },
+    "Earth": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Brass": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "Crimson": {
+      "roughness": 0.83,
+      "metallic": 0
+    },
+    "Obsidian": {
+      "roughness": 0.32,
+      "metallic": 0.64
+    },
+    "DarkBrick": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "dark_brick_wall",
+      "tileM": 1.05,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "WhiteBrick": {
+      "roughness": 0.83,
+      "metallic": 0,
+      "asset": "whitewashed_brick",
+      "tileM": 1.15,
+      "weight": 0.83,
+      "normal": 0.66
+    },
+    "DesianRose": {
+      "roughness": 0.83,
+      "metallic": 0
+    }
+  },
+  "environment": "turning_area_1k.hdr",
+  "terrain": {
+    "datumM": 55,
+    "estimated": true,
+    "sourceResolutionM": 30,
+    "controlCount": 8,
+    "notice": "produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "rangeM": [
+      41.15,
+      105.66
+    ]
+  },
+  "heightSpanM": 137.17075443267822
+}

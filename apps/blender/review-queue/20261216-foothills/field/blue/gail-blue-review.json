@@ -1,0 +1,1541 @@
+{
+  "B_458": {
+    "url": "https://map.kakao.com/?panoid=1211805494&pan=45&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103570006",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "scope": "visible",
+    "view": "가일로24 도로변 15→12 파란 차양 두 곳과 꺾인 5→7의 출입구, 양끝의 좁은 회색 외장",
+    "sign": "Gien · 24",
+    "note": "갈현동 357-6의 9.244m 벽과 오른쪽 2.506m 면을 지도에서 대조했다. 큰 유리창 두 묶음 위에 파란 차양이 있고 2층 3분할창 두 곳 앞에 각각 돌출 검정 장식 난간이 있다. 위층 4분할창 두 곳과 진회색 양옆 석판, 상단 수평 난간 네 줄을 구분했다. 꺾임 뒤쪽에 짧은 2분할 가로창 세 줄과 그 위의 정사각형 창, 흰 Gien 글자와 주소 24를 보았다. Gien은 꺾임 아래 출입구의 차양 한 곳에만 붙였다. 2026년 6월 1211805491의 76° 시선에서 추가로 확인한 범위다. 화면 왼쪽 3층 건물에서 흰색 정방형 외장 패널, 1층의 넓은 청색 차양 두 곳과 오른쪽 좁은 청색 차양·현관, 2층 철제 난간 두 곳, 3층 남색 띠창 두 곳과 우측 회색 세로 코어를 확인했다. 화면 오른쪽 적벽돌 박공은 별개 건물로 구분했다.",
+    "limits": "기단·대장 높이·본체·지붕을 유지했다. 정확한 창호·문짝 치수, 줄눈·프레임·재료 색과 돌출 깊이는 사진 비례 추정이다. 거리에서 보이는 부분을 표현했으며 건물 내부와 실제 진입 가능 여부는 확인하지 않았다. 차양의 경사과 색, 장식 난간의 고리 무늬와 개수, 주소 글씨체는 추정이다. 12번 꼭짓점에서 차도와 건물 외곽의 간격은 약 19.7mm다. 모서리 바탕은 9mm까지 좁히고 주벽의 오른쪽 차양과 난간 깊이를 줄였다. 상호는 6월 영상에 판독된 글자만 사용했다. 신규 화면의 흰색 정방형 패널과 r1의 회색 직사각형 패널은 차이가 있다. 3층 띠창의 실제 분할 수와 패널 줄눈 치수는 미확인이다. 76°에서 간판 글자를 다시 읽었다고 보지 않는다.",
+    "rearEvidence": "1211802024에서 3→19를 향한 수평 시선은 21개 모두 다른 건물의 평면 외곽과 겹치지 않지만 실제 영상에는 가림이 있어 실물 세부를 확정하지 않았다. 19→18과 3→19 등의 미확인 창호에는 기존 추정 배치를 유지했다. 1211802028 224°와 1211802032 220°도 수목 가림으로 세부 확인을 보류했다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰 최초 기록",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ek7IGNcPWrzcU1icUnwpAg,49,10,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 최초 기록",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805494&pan=45&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "지번과 층별개요 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300103570006"
+      ],
+      [
+        "네이버 위성지도 위치 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135606.226,4497365.498,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496085&urlY=1088179&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "도로변 1층 차양 두 곳, 장식 난간과 상층 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805494&pan=45&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "오른편 꺾임과 Gien·24 번호, 짧은 가로창 세 열",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805494&pan=62&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "뒤쪽 가림 확인, 후면 형상 확정 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802024&pan=248&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "지앙 상품 반품지의 가일로24·갈현동357-6 대조. 방문 매장 영업 여부는 미확인",
+        "2026-12-16 확인",
+        "https://www.11st.co.kr/products/1482804280"
+      ],
+      [
+        "24번지 서남면 외장과 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805491&pan=76&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802028&pan=224&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802032&pan=220&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [],
+    "addressEvidence": {
+      "url": "https://heyzip.kr/building/4129010300103570006",
+      "sha256": "8dfc9fe002c2b79f3fde3d622c089df52e12403fe03274f06cf195dd489c80c2",
+      "bytes": 67445,
+      "date": "2026-12-16",
+      "scope": "도로명·지번·층수를 대조했다. 주소에 직접 연결되는 공개 준공 사진이나 건축 입면도는 찾지 못했다. 거리 영상 또는 위성화면을 복제하지 않는다."
+    },
+    "roofPhoto": "슬라브 구조와 기존 Roof2를 보존했다. 영상에서 보이는 수평 난간 네 줄만 처마선 아래에 표현했다. 네이버 위성지도와 카카오 스카이뷰 링크는 위치 참고용이다. 위성 촬영 시기와 옥상 설비 배치, 최상층 후퇴 깊이는 확인하지 못했다.",
+    "obstacles": [],
+    "estimatesM": {
+      "panelModule": 0.644,
+      "frontAwningDepths": [
+        0.731,
+        0.343
+      ],
+      "entryAwningDepth": 0.623,
+      "balustradeDepth": 0.323,
+      "cornerCladding": 0.009,
+      "letterCenterZ": 2.4
+    },
+    "groundFit": {
+      "basis": "frontage_grade에서 지표 삼각망을 0.15m 이하 간격으로 표본화한다. 유리와 문틀은 지표 경사에 맞추고 상부 띠는 수평이다.",
+      "limits": "현장의 실제 보행면과 고정 문턱의 높이는 실측하지 않았다.",
+      "baseEmbedM": 0.012,
+      "sampleMaxSpacingM": 0.15,
+      "samples": 3051,
+      "signedGapRangeM": [
+        -0.012569,
+        -0.011554
+      ],
+      "minRoadClearanceM": 0.01118,
+      "method": "원본 지표 삼각망으로 계산한 낮은 외피와 유리 하단을 기존 GLB 보행면에 모서리별 9점씩 대조했다. 음수는 지표 아래를 나타낸다. 원점·지붕·기단과 기존 설비, 새 부품과 차도·다른 입체건물의 교차를 수치로 확인했다. 글자는 외접 상자를 사용했다. 실물 치수나 Blender 렌더 검증 결과는 아니다."
+    },
+    "gis": {
+      "register": "11081100179772",
+      "height": 9.85,
+      "floors": 3,
+      "groundM": 60.065,
+      "pnu": "4129010300103570006",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "meshSHA256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "vertices": [
+        19,
+        18,
+        13,
+        15,
+        12,
+        11,
+        5,
+        7,
+        4,
+        3
+      ],
+      "parcelFootprintCoverage": 1.0,
+      "baseMeshAreaM2": 120.421
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail24-canopy",
+          "Ground",
+          [
+            -26.0,
+            511.6,
+            6.1354
+          ],
+          [
+            -20.82,
+            519.72,
+            8.15
+          ],
+          22,
+          [
+            -0.74,
+            -0.58,
+            1.24
+          ]
+        ],
+        [
+          "gail24-gien",
+          "Ground",
+          [
+            -21.76,
+            512.85,
+            6.48
+          ],
+          [
+            -16.726,
+            515.262,
+            7.465
+          ],
+          33,
+          [
+            -0.86,
+            -0.35,
+            1.26
+          ]
+        ],
+        [
+          "gail24-south",
+          "Ground",
+          [
+            -13.2,
+            503.8,
+            6.4306
+          ],
+          [
+            -12.04,
+            515.74,
+            9.85
+          ],
+          23,
+          [
+            0.15,
+            -0.9,
+            1.23
+          ]
+        ],
+        [
+          "gail24-east",
+          "Ground",
+          [
+            9.6,
+            532.0,
+            8.0719
+          ],
+          [
+            -11.34,
+            523.7,
+            10.2
+          ],
+          35,
+          [
+            0.89,
+            0.33,
+            1.34
+          ]
+        ],
+        [
+          "gail24-roof",
+          "Ground",
+          [
+            -29.0,
+            506.0,
+            22.3517
+          ],
+          [
+            -15.4,
+            521.6,
+            15.14
+          ],
+          29,
+          [
+            -0.51,
+            -0.81,
+            1.34
+          ]
+        ],
+        [
+          "blue24-name",
+          "Ground",
+          [
+            -22.8,
+            512.55,
+            6.2867
+          ],
+          [
+            -16.15,
+            515.52,
+            7.225
+          ],
+          32,
+          [
+            -0.88,
+            -0.42,
+            1.16
+          ]
+        ],
+        [
+          "blue24-lip",
+          "Ground",
+          [
+            -12.8,
+            496.8,
+            6.3523
+          ],
+          [
+            -11.98,
+            516.042,
+            9.371
+          ],
+          27,
+          [
+            0.0,
+            -0.97,
+            1.27
+          ]
+        ],
+        [
+          "blue24-northeast",
+          "Ground",
+          [
+            5.2,
+            540.8,
+            8.4659
+          ],
+          [
+            -11.55,
+            523.42,
+            10.947
+          ],
+          31,
+          [
+            0.76,
+            0.64,
+            1.25
+          ]
+        ],
+        [
+          "blue24-north",
+          "Ground",
+          [
+            0.4,
+            549.6,
+            8.3864
+          ],
+          [
+            -18.25,
+            527.548,
+            11.557
+          ],
+          33,
+          [
+            0.58,
+            0.92,
+            1.29
+          ]
+        ]
+      ],
+      "check": [
+        "오른쪽 출입구 Gien 글자와 24 주소 읽힘, 벽 꺾임 간섭",
+        "2층 장식 난간 두 개와 상단 수평 난간 네 줄, 회색 외장 줄눈",
+        "오른쪽 차양 끝과 12번 꼭짓점 차도 이격 및 창 하단 접지",
+        "후면 가림으로 유지한 기존 추정 창의 경계",
+        "기단 지표 접지, 원래 지붕과 기존 설비의 높이 보존",
+        "정방형 흰 패널과 기존 직사각형 회색 줄눈의 차이, 남색 띠창 두 곳과 회색 세로 코어를 재대조",
+        "1211805491의 76°와 15°를 분리하고 오른쪽 적벽돌 박공의 디테일을 적용하지 않았는지 확인"
+      ]
+    },
+    "sightAudit": {
+      "limits": "카카오 리디렉션에서 추정한 카메라와 외곽선 21개 지점 사이 2차원 시선이다. 이동 가능한 경로, 수목·건축 높이, 촬영 위치 실측이나 영상 판독을 뜻하지 않는다. 실제 관찰은 otherViews에서 구분했다.",
+      "runs": [
+        {
+          "edge": [
+            [
+              -14.267,
+              529.367
+            ],
+            [
+              -22.241,
+              525.737
+            ]
+          ],
+          "panoId": "1211802036",
+          "link": "https://map.kakao.com/link/roadview/37.41713452,126.98245240",
+          "redirect": "https://map.kakao.com/?panoid=1211802036&pan=347.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496115.0&urlY=1088272.0",
+          "camera": [
+            -4.0,
+            558.8
+          ],
+          "sight": {
+            "pan": 204.5,
+            "obliquity": 49.0,
+            "distanceM": 34.35,
+            "clear": 19,
+            "blockedFromLeft": [
+              19,
+              20
+            ],
+            "blockers": [
+              "B_455"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              -22.597,
+              524.122
+            ],
+            [
+              -18.767,
+              515.709
+            ]
+          ],
+          "panoId": "1211805494",
+          "link": "https://map.kakao.com/link/roadview/37.41676435,126.98217151",
+          "redirect": "https://map.kakao.com/?panoid=1211805494&pan=130.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496060.0&urlY=1088154.0",
+          "camera": [
+            -26.0,
+            511.6
+          ],
+          "sight": {
+            "pan": 32.6,
+            "obliquity": 32.9,
+            "distanceM": 9.87,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        },
+        {
+          "edge": [
+            [
+              -8.851,
+              517.468
+            ],
+            [
+              -14.267,
+              529.367
+            ]
+          ],
+          "panoId": "1211802024",
+          "link": "https://map.kakao.com/link/roadview/37.41691141,126.98259577",
+          "redirect": "https://map.kakao.com/?panoid=1211802024&pan=331.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496149.0&urlY=1088205.0",
+          "camera": [
+            9.6,
+            532.0
+          ],
+          "sight": {
+            "pan": 247.9,
+            "obliquity": 2.4,
+            "distanceM": 22.83,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        },
+        {
+          "edge": [
+            [
+              -15.118,
+              514.616
+            ],
+            [
+              -8.851,
+              517.468
+            ]
+          ],
+          "panoId": "1211805504",
+          "link": "https://map.kakao.com/link/roadview/37.41653323,126.98241973",
+          "redirect": "https://map.kakao.com/?panoid=1211805504&pan=141.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496109.0&urlY=1088097.0",
+          "camera": [
+            -6.4,
+            488.8
+          ],
+          "sight": {
+            "pan": 348.4,
+            "obliquity": 12.9,
+            "distanceM": 27.81,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        }
+      ]
+    },
+    "registerComparison": "가일로 24 갈현동 357-6. 공개 주소 자료에서 2011년 준공, 1층 휴게음식점 106.2㎡와 2층 사무소 106.2㎡, 3층 사무소 90.0㎡가 확인된다. 새주소 외곽선의 면적 120.421㎡는 각 층 면적과 달라 상부 외곽을 자르지 않았다.",
+    "followUp": {
+      "approved": false,
+      "date": "2026-12-16",
+      "scope": "거리 판독 후의 검수 대기 후보. r1 사본을 수정하지 않았다.",
+      "visibilityLimit": "2D 도형 수평 가시성은 시점 선택용이다. 촬영·통행·수목 차폐·지붕 설비의 근거가 아니다. 카카오 촬영점은 도로 좌표 질의의 공식 리디렉션에서 변환한 0.4m 단위 좌표다. 네이버는 같은 촬영점이 아니라 기존 survey.json 도로 투영점 근사라 오차가 더 크다.",
+      "geometryCheck": {
+        "assemblySHA256": "a09d4435f9312c70129e25c514e12f806ee039a9b8a075fab7bb06abc39b65dd",
+        "preserved": [
+          "B_458",
+          "B_458_Foundation_Stone",
+          "B_458_Roof_Roof2"
+        ],
+        "lowPointToRoadM": 0.011162908012183809,
+        "cornerRoadGapM": 0.019656153957331078,
+        "signLocations": {
+          "24": [
+            [
+              0.06721,
+              0.1677,
+              1.417
+            ],
+            [
+              0.22285,
+              0.17832,
+              1.519
+            ]
+          ],
+          "Gien": [
+            [
+              1.03889,
+              0.62545,
+              2.3205
+            ],
+            [
+              1.46614,
+              0.64057,
+              2.4795
+            ]
+          ]
+        },
+        "units": "m. 5→7 벽의 왼쪽 기준 수평 위치, 바깥쪽 돌출 깊이, 기단 기준 높이 순서다."
+      },
+      "addressOnly": [
+        {
+          "url": "https://www.gienkorea.co.kr/company",
+          "sha256": "47fe7b7b6c78ab1eb0443c8dd88e4e8a9fe60c5659280a038a6e328beebb7335",
+          "bytes": 600169
+        },
+        {
+          "url": "https://www.gienkorea.co.kr/store",
+          "sha256": "29f62c7bbcd36a135fefe9d36745c9c74fe4df88383b61c6c7a9952ddcfa7c0e",
+          "bytes": 358982
+        },
+        {
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/48677540",
+          "sha256": "251c992ba61f10179be85de6e5f7345ff08d6862ddb638aa9922f5f67ade7826",
+          "bytes": 95579
+        }
+      ],
+      "addressLimits": "채용 자료의 주소만으로 외부 표기를 정하지 않는다. 지앙 판매처 목록으로 현재 과천점 운영 여부를 확인하지 못했다. 외장 글자는 최초 거리 판독 범위인 Gien과 24만 유지했다.",
+      "unverifiedViews": [
+        {
+          "name": "북쪽 보조",
+          "source": "kakao",
+          "pano": "1211802036",
+          "cameraXY": [
+            -4.0,
+            558.8
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41716231,126.98243766",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211802036&pan=347.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496115.0&urlY=1088272.0",
+          "indexRedirectSHA256": "eac919b94a63ce91df214423d7ac2b1af7055ac0171c543cf727e576d4daccc5",
+          "screenChecked": false,
+          "edge": [
+            19,
+            18
+          ],
+          "clear": 18,
+          "samples": 21,
+          "buildingBlocks": {
+            "B_455": 3
+          },
+          "station": 33.855,
+          "incidence": 0.666,
+          "targetXY": [
+            -17.659,
+            527.823
+          ],
+          "pan": 204,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211802036&pan=204&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "남동쪽",
+          "source": "kakao",
+          "pano": "1211805500",
+          "cameraXY": [
+            -12.8,
+            496.8
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41662325,126.98232896",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211805500&pan=141.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496093.0&urlY=1088117.0",
+          "indexRedirectSHA256": "45f82f626309027ee184070711281386ad637c7f5a6b4d4a640892701219c074",
+          "screenChecked": false,
+          "edge": [
+            4,
+            3
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 19.259,
+          "incidence": 0.892,
+          "targetXY": [
+            -11.984,
+            516.042
+          ],
+          "pan": 2,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211805500&pan=2&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "출입구",
+          "source": "kakao",
+          "pano": "1211805497",
+          "cameraXY": [
+            -19.2,
+            504.4
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41668554,126.98226388",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+          "indexRedirectSHA256": "ad936da86ba16b191db86375da43fcbe1a939e0023129f9f26da1ffcc58cc5cf",
+          "screenChecked": false,
+          "edge": [
+            5,
+            7
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 11.534,
+          "incidence": 0.64,
+          "targetXY": [
+            -16.149,
+            515.523
+          ],
+          "pan": 15,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211805497&pan=15&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "동측 후면",
+          "source": "naver",
+          "pano": "P1_drVT3w8gQCTjclTLl5w",
+          "cameraXY": [
+            10.9,
+            529.59
+          ],
+          "basis": "survey.json road target",
+          "index": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P1_drVT3w8gQCTjclTLl5w,62,14,90,0,0,Float",
+          "indexRedirect": null,
+          "indexRedirectSHA256": null,
+          "screenChecked": false,
+          "edge": [
+            3,
+            19
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 23.292,
+          "incidence": 0.987,
+          "targetXY": [
+            -11.559,
+            523.417
+          ],
+          "pan": 255,
+          "tilt": 8,
+          "link": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P1_drVT3w8gQCTjclTLl5w,255,8,90,0,0,Float",
+          "treeCandidates": []
+        },
+        {
+          "name": "북쪽",
+          "source": "naver",
+          "pano": "UKry9brnFL_cEJI9wzSHfw",
+          "cameraXY": [
+            0.09,
+            550.25
+          ],
+          "basis": "survey.json road target",
+          "index": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UKry9brnFL_cEJI9wzSHfw,243,2,90,0,0,Float",
+          "indexRedirect": null,
+          "indexRedirectSHA256": null,
+          "screenChecked": false,
+          "edge": [
+            19,
+            18
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 29.184,
+          "incidence": 0.447,
+          "targetXY": [
+            -18.254,
+            527.552
+          ],
+          "pan": 219,
+          "tilt": 8,
+          "link": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UKry9brnFL_cEJI9wzSHfw,219,8,90,0,0,Float",
+          "treeCandidates": []
+        },
+        {
+          "name": "남동쪽",
+          "source": "naver",
+          "pano": "rs1CU8BRes6c2alSMakHCw",
+          "cameraXY": [
+            -13.89,
+            500.08
+          ],
+          "basis": "survey.json road target",
+          "index": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rs1CU8BRes6c2alSMakHCw,231,14,90,0,0,Float",
+          "indexRedirect": null,
+          "indexRedirectSHA256": null,
+          "screenChecked": false,
+          "edge": [
+            4,
+            3
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 16.075,
+          "incidence": 0.855,
+          "targetXY": [
+            -11.984,
+            516.042
+          ],
+          "pan": 7,
+          "tilt": 8,
+          "link": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rs1CU8BRes6c2alSMakHCw,7,8,90,0,0,Float",
+          "treeCandidates": []
+        }
+      ],
+      "panelDifference": {
+        "status": "pending",
+        "wallVertices": [
+          15,
+          12
+        ],
+        "r1Material": "Concrete",
+        "r1Grid": [
+          8,
+          15
+        ],
+        "r1EstimatedPitchM": [
+          1.15547,
+          0.65667
+        ],
+        "newObservation": "밝은 흰색 정방형 패널",
+        "measuredPanelSizeM": null,
+        "action": "촬영 화면의 줄눈 간격 대조 후 별도 사본에서 수정할 후보"
+      },
+      "status": "pending",
+      "blenderChecked": false,
+      "applied": false,
+      "siteVerification": "pending"
+    },
+    "newRoadViews": [
+      {
+        "panoId": "1211805491",
+        "pan": 76,
+        "tilt": -10,
+        "date": "2026-06",
+        "scope": "visible",
+        "screenChecked": true,
+        "note": "화면 왼쪽 3층 건물에서 흰색 정방형 외장 패널, 1층의 넓은 청색 차양 두 곳과 오른쪽 좁은 청색 차양·현관, 2층 철제 난간 두 곳, 3층 남색 띠창 두 곳과 우측 회색 세로 코어를 확인했다. 화면 오른쪽 적벽돌 박공은 별개 건물로 구분했다.",
+        "url": "https://map.kakao.com/?panoid=1211805491&pan=76&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "xy": [
+          -34.4,
+          517.2
+        ],
+        "epsg5186": [
+          198415.6,
+          535267.2
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41678277,126.98213298",
+        "redirectURL": "https://map.kakao.com/?panoid=1211805491&pan=114.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496039.0&urlY=1088168.0",
+        "redirectSHA256": "827171bc3d02ebbbb2e91b20f3edabe3de922f4aed113c29e0d68e2e7e2d1aa9",
+        "planFirstHit": {
+          "id": "B_458",
+          "edge": [
+            15,
+            12
+          ],
+          "xy": [
+            -20.9701,
+            520.5484
+          ],
+          "distanceM": 13.841
+        }
+      },
+      {
+        "panoId": "1211802028",
+        "pan": 224,
+        "tilt": -8,
+        "date": "2026-06",
+        "scope": "occluded",
+        "screenChecked": true,
+        "note": "동측 3→19 방향은 수목에 가려 창호와 후면 마감 판독을 보류했다.",
+        "url": "https://map.kakao.com/?panoid=1211802028&pan=224&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "xy": [
+          5.2,
+          540.8
+        ],
+        "epsg5186": [
+          198455.2,
+          535290.8
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41699264,126.98254238",
+        "redirectURL": "https://map.kakao.com/?panoid=1211802028&pan=333.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496138.0&urlY=1088227.0",
+        "redirectSHA256": "639c0dcc37d1ae21a1ed8af4c821a9ded8243ded79d288ab56ffc531cca55a43",
+        "planFirstHit": {
+          "id": "B_458",
+          "edge": [
+            3,
+            19
+          ],
+          "xy": [
+            -11.5677,
+            523.4366
+          ],
+          "distanceM": 24.138
+        }
+      },
+      {
+        "panoId": "1211802032",
+        "pan": 220,
+        "tilt": -8,
+        "date": "2026-06",
+        "scope": "occluded",
+        "screenChecked": true,
+        "note": "북측 19→18 방향은 수목에 가려 후면 창호와 지붕 단면 판독을 보류했다.",
+        "url": "https://map.kakao.com/?panoid=1211802032&pan=220&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "xy": [
+          0.4,
+          549.6
+        ],
+        "epsg5186": [
+          198450.4,
+          535299.6
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41706456,126.98249544",
+        "redirectURL": "https://map.kakao.com/?panoid=1211802032&pan=332.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496126.0&urlY=1088249.0",
+        "redirectSHA256": "e61d454c5e1edb65702276696cbe828ba0b826fae0e25556035c73dc18bb04bc",
+        "planFirstHit": {
+          "id": "B_458",
+          "edge": [
+            19,
+            18
+          ],
+          "xy": [
+            -18.0056,
+            527.6651
+          ],
+          "distanceM": 28.634
+        }
+      }
+    ]
+  },
+  "B_456": {
+    "url": "https://map.kakao.com/?panoid=1211805491&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103570005",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "scope": "visible",
+    "view": "가일로26 주동 7→5 벽돌 외장·중앙 반원 계단창과 낮은 박공, 3→7 서쪽 상부 기와 일부",
+    "sign": "",
+    "note": "갈현동 357-5의 두 지도 도형 중 7→5가 도로를 향하는 폭 12.843m 주동에 한정했다. 짙은 회갈색과 붉은색 혼합 벽돌, 흰 틀의 긴 가로 3연창과 오른편 2연창, 가운데 높고 좁은 반원 계단실 창을 반영했다. 가운데 낮은 박공과 양옆의 낮고 선명한 푸른 기와 처마를 나누었다. 처마에 굴곡, 줄 사이의 겹침과 원형 단부를 두고 좌측 모서리에서 서측 기와에 이었다. 두 날개의 난간 일부도 표현했다.",
+    "limits": "기단·대장 높이·본체·지붕을 유지했다. 정확한 창호·문짝 치수, 줄눈·프레임·재료 색과 돌출 깊이는 사진 비례 추정이다. 거리에서 보이는 부분을 표현했으며 건물 내부와 실제 진입 가능 여부는 확인하지 않았다. 26 표기는 주동 벽이 아닌 외부 검정 대문 오른쪽 붉은 기둥의 파란 표지다. 대문 위 흰 띠와 긴 기와는 관찰했으나 외곽선, 기둥 좌표와 폭을 확인하지 못해 대문과 표지를 보류했다. 주동 하부는 담장·수목의 가림으로 개구부 위치와 재료가 불확실하다. 벽돌의 혼합비, 기와 곡률과 수, 중앙 박공·난간 경사는 추정이다. B_455의 외관과 높이는 변경하지 않았다.",
+    "rearEvidence": "1211802049에서 나무 너머 서측 상부의 파란 기와만 보였다. 1211802032 방향에서는 동쪽 수평 시선 21개 모두 B_455와 겹친다. 북측 1211802070은 건물선 기준 12개만 열리는 계산 후보로 아직 미판독이다. 서측 하부와 동·북측 창은 이전 추정 배치를 그대로 두었다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰 최초 기록",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=7DEi06m3mlVQpTgzEMrAsQ,13,2,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 최초 기록",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805491&pan=15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "지번과 층수 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300103570005"
+      ],
+      [
+        "네이버 위성지도 위치 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135589.075,4497382.337,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496051&urlY=1088212&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "가일로 쪽 주동, 계단창과 대문 표기 위치",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805491&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "수목 너머 서측 기와와 상부만 관찰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802049&pan=53&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [],
+    "addressEvidence": {
+      "url": "https://heyzip.kr/building/4129010300103570005",
+      "sha256": "e18dfd3f2b314fa2da2b52a10f988fd1121dfe72b55b24adf04a992acc1b8ec1",
+      "bytes": 66509,
+      "date": "2026-12-16",
+      "scope": "도로명·지번·층수를 대조했다. 주소에 직접 연결되는 공개 준공 사진이나 건축 입면도는 찾지 못했다. 거리 영상 또는 위성화면을 복제하지 않는다."
+    },
+    "roofPhoto": "대장은 슬라브다. 가려진 상판은 원래 지붕 도형과 옥상 설비를 보존했다. 전면과 서측에서 보이는 기와 및 낮은 중앙 박공을 대장 높이 아래의 처마 부품으로 표현했다. 건물 전체를 덮는 경사지붕 여부, 지붕 후면과 설비 형식은 확인하지 못했다.",
+    "obstacles": [],
+    "estimatesM": {
+      "brickCourse": 0.088,
+      "tilePitch": 0.238,
+      "lowerEaveZ": 5.995,
+      "frontEaveDepth": 0.52,
+      "stairRise": 0.589,
+      "archSpringZ": 5.962,
+      "stairWindowRadius": 0.723
+    },
+    "groundFit": {
+      "basis": "frontage_grade에서 지표 삼각망을 0.15m 이하 간격으로 표본화한다. 유리와 문틀은 지표 경사에 맞추고 상부 띠는 수평이다.",
+      "limits": "현장의 실제 보행면과 고정 문턱의 높이는 실측하지 않았다.",
+      "baseEmbedM": 0.012,
+      "sampleMaxSpacingM": 0.15,
+      "samples": 1548,
+      "signedGapRangeM": [
+        -0.012529,
+        -0.011824
+      ],
+      "minRoadClearanceM": 0.98604,
+      "method": "원본 지표 삼각망으로 계산한 낮은 외피와 유리 하단을 기존 GLB 보행면에 모서리별 9점씩 대조했다. 음수는 지표 아래를 나타낸다. 원점·지붕·기단과 기존 설비, 새 부품과 차도·다른 입체건물의 교차를 수치로 확인했다. 글자는 외접 상자를 사용했다. 실물 치수나 Blender 렌더 검증 결과는 아니다."
+    },
+    "gis": {
+      "register": "110811043",
+      "height": 7.9,
+      "floors": 2,
+      "groundM": 60.1099,
+      "pnu": "4129010300103570005",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "meshSHA256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "vertices": [
+        7,
+        5,
+        4,
+        3
+      ],
+      "parcelFootprintCoverage": 1.0,
+      "baseMeshAreaM2": 135.005
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail26-front",
+          "Ground",
+          [
+            -31.6,
+            518.9,
+            6.2078
+          ],
+          [
+            -27.8,
+            529.79,
+            8.11
+          ],
+          23,
+          [
+            -0.36,
+            -0.93,
+            1.22
+          ]
+        ],
+        [
+          "gail26-tile",
+          "Ground",
+          [
+            -26.0,
+            511.6,
+            6.1354
+          ],
+          [
+            -27.4,
+            529.98,
+            11.6
+          ],
+          40,
+          [
+            0.31,
+            -0.87,
+            1.32
+          ]
+        ],
+        [
+          "gail26-west",
+          "Ground",
+          [
+            -40.8,
+            528.4,
+            6.2271
+          ],
+          [
+            -35.56,
+            532.22,
+            8.71
+          ],
+          17,
+          [
+            -0.84,
+            -0.41,
+            1.23
+          ]
+        ],
+        [
+          "gail26-roof",
+          "Ground",
+          [
+            -43.0,
+            520.0,
+            22.4029
+          ],
+          [
+            -29.42,
+            534.11,
+            13.35
+          ],
+          28,
+          [
+            -0.74,
+            -0.63,
+            1.22
+          ]
+        ],
+        [
+          "blue26-north",
+          "Ground",
+          [
+            -40.0,
+            544.0,
+            6.6564
+          ],
+          [
+            -33.404,
+            539.094,
+            10.5719
+          ],
+          18,
+          [
+            -0.8,
+            0.56,
+            1.27
+          ]
+        ],
+        [
+          "blue26-tile-corner",
+          "Ground",
+          [
+            -44.0,
+            520.0,
+            5.9043
+          ],
+          [
+            -33.28,
+            527.61,
+            11.3239
+          ],
+          31,
+          [
+            -0.77,
+            -0.68,
+            1.23
+          ]
+        ],
+        [
+          "blue26-gable",
+          "Ground",
+          [
+            -26.0,
+            511.6,
+            6.1654
+          ],
+          [
+            -27.382,
+            530.12,
+            10.9849
+          ],
+          37,
+          [
+            0.13,
+            -0.93,
+            1.12
+          ]
+        ]
+      ],
+      "check": [
+        "주동 계단실 반원창과 낮은 중앙 박공, 양쪽 푸른 처마 높이",
+        "서측 수목 너머 기와와 모서리 이음, 붉은 벽돌 줄눈 및 창틀",
+        "같은 대장 B_455와 지붕 장비의 보존, 외부 대문 26 미전사",
+        "기단 지표 접지, 원래 지붕과 기존 설비의 높이 보존"
+      ]
+    },
+    "sightAudit": {
+      "limits": "카카오 리디렉션에서 추정한 카메라와 외곽선 21개 지점 사이 2차원 시선이다. 이동 가능한 경로, 수목·건축 높이, 촬영 위치 실측이나 영상 판독을 뜻하지 않는다. 실제 관찰은 otherViews에서 구분했다.",
+      "runs": [
+        {
+          "edge": [
+            [
+              -33.35,
+              527.526
+            ],
+            [
+              -21.606,
+              532.723
+            ]
+          ],
+          "panoId": "1211805494",
+          "link": "https://map.kakao.com/link/roadview/37.41672323,126.98222327",
+          "redirect": "https://map.kakao.com/?panoid=1211805494&pan=130.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496060.0&urlY=1088154.0",
+          "camera": [
+            -26.0,
+            511.6
+          ],
+          "sight": {
+            "pan": 355.4,
+            "obliquity": 19.3,
+            "distanceM": 18.58,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        },
+        {
+          "edge": [
+            [
+              -37.339,
+              537.391
+            ],
+            [
+              -33.35,
+              527.526
+            ]
+          ],
+          "panoId": "1211802049",
+          "link": "https://map.kakao.com/link/roadview/37.41689271,126.98202262",
+          "redirect": "https://map.kakao.com/?panoid=1211802049&pan=2.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496023.0&urlY=1088196.0",
+          "camera": [
+            -40.8,
+            528.4
+          ],
+          "sight": {
+            "pan": 53.4,
+            "obliquity": 14.6,
+            "distanceM": 6.8,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          }
+        },
+        {
+          "edge": [
+            [
+              -25.717,
+              542.423
+            ],
+            [
+              -37.339,
+              537.391
+            ]
+          ],
+          "panoId": "1211802070",
+          "link": "https://map.kakao.com/link/roadview/37.41708269,126.98202814",
+          "redirect": "https://map.kakao.com/?panoid=1211802070&pan=348.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496022.0&urlY=1088260.0",
+          "camera": [
+            -41.2,
+            554.0
+          ],
+          "sight": {
+            "pan": 145.5,
+            "obliquity": 11.1,
+            "distanceM": 17.09,
+            "clear": 12,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "blockers": [
+              "B_898"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              -21.606,
+              532.723
+            ],
+            [
+              -25.717,
+              542.423
+            ]
+          ],
+          "panoId": "1211802032",
+          "link": "https://map.kakao.com/link/roadview/37.41705273,126.98250315",
+          "redirect": "https://map.kakao.com/?panoid=1211802032&pan=332.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496126.0&urlY=1088249.0",
+          "camera": [
+            0.4,
+            549.6
+          ],
+          "sight": {
+            "pan": 243.4,
+            "obliquity": 3.6,
+            "distanceM": 26.9,
+            "clear": 0,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_455"
+            ]
+          }
+        }
+      ]
+    },
+    "registerComparison": "가일로 26 갈현동 357-5. 1994년 준공, 1·2층 주택 각 99.8㎡와 1층 부속사 32.4㎡가 별도로 기재됐다. 지도 B_456 135.005㎡와 B_455 45.847㎡는 각 층 면적과 일치하지 않는다. 대장 110811043과 도로명을 공유하지만 46㎡ 도형을 창고로 단정하거나 이곳의 표지·창을 옮기지 않았다.",
+    "followUp": {
+      "approved": false,
+      "date": "2026-12-16",
+      "scope": "기존 r1 판독과 신규 촬영점 후보를 분리했다. 신규 실물 판독 보류.",
+      "visibilityLimit": "2D 도형 수평 가시성은 시점 선택용이다. 촬영·통행·수목 차폐·지붕 설비의 근거가 아니다. 카카오 촬영점은 도로 좌표 질의의 공식 리디렉션에서 변환한 0.4m 단위 좌표다. 네이버는 같은 촬영점이 아니라 기존 survey.json 도로 투영점 근사라 오차가 더 크다.",
+      "geometryCheck": {
+        "assemblySHA256": "0d01fe46a7b3353565e40667caabceef393104a1320d588648086a27fb764592",
+        "preserved": [
+          "B_456",
+          "B_456_Foundation_Stone",
+          "B_456_Roof_Roof2"
+        ],
+        "lowPointToRoadM": 1.2176613019209828,
+        "units": "m. B_455와 구분한 B_456만 해당한다."
+      },
+      "separateGeometry": {
+        "id": "B_455",
+        "height": 7.9,
+        "address": "가일로 26",
+        "register": "110811043",
+        "floors": 2,
+        "area": 45.847,
+        "scope": "같은 지번과 대장의 별도 건축물 도형이다. 표기 대상에서 제외했다."
+      },
+      "unverifiedViews": [
+        {
+          "name": "북쪽",
+          "source": "kakao",
+          "pano": "1211802066",
+          "cameraXY": [
+            -40.0,
+            544.0
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41701522,126.98203281",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211802066&pan=356.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496025.0&urlY=1088235.0",
+          "indexRedirectSHA256": "64bbbe4a23bac9adb14786a2c1cbcb0123ddb63fa49eb61d9e4bc9d50c40e5f3",
+          "screenChecked": false,
+          "edge": [
+            4,
+            3
+          ],
+          "clear": 17,
+          "samples": 21,
+          "buildingBlocks": {
+            "B_898": 4
+          },
+          "station": 8.637,
+          "incidence": 0.825,
+          "targetXY": [
+            -32.687,
+            539.405
+          ],
+          "pan": 122,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211802066&pan=122&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "북쪽 보조",
+          "source": "kakao",
+          "pano": "1211802070",
+          "cameraXY": [
+            -41.2,
+            554.0
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41709618,126.98202720",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211802070&pan=348.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496022.0&urlY=1088260.0",
+          "indexRedirectSHA256": "b1b5f8f1c6eee70026d2c40c9df01ff14ed17017cd4272c4747a743fe7e19165",
+          "screenChecked": false,
+          "edge": [
+            4,
+            3
+          ],
+          "clear": 12,
+          "samples": 21,
+          "buildingBlocks": {
+            "B_898": 9
+          },
+          "station": 16.781,
+          "incidence": 1.0,
+          "targetXY": [
+            -34.135,
+            538.778
+          ],
+          "pan": 155,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211802070&pan=155&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "서쪽",
+          "source": "kakao",
+          "pano": "1211805485",
+          "cameraXY": [
+            -53.6,
+            522.0
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41681914,126.98192812",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211805485&pan=95.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495991.0&urlY=1088180.0",
+          "indexRedirectSHA256": "fd4ec135f62577b4841aaa9fc7ce9ffbccce8c64c689dca05f139d363fe7c7de",
+          "screenChecked": false,
+          "edge": [
+            3,
+            7
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 21.039,
+          "incidence": 0.991,
+          "targetXY": [
+            -35.344,
+            532.458
+          ],
+          "pan": 60,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211805485&pan=60&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "서쪽 보조",
+          "source": "kakao",
+          "pano": "1211805488",
+          "cameraXY": [
+            -44.0,
+            520.0
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41680493,126.98202822",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211805488&pan=103.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496015.0&urlY=1088175.0",
+          "indexRedirectSHA256": "a3b9ce99d8293fa55eba41074f764046f350987d47c60e1f2d0885647909c862",
+          "screenChecked": false,
+          "edge": [
+            3,
+            7
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 15.17,
+          "incidence": 0.837,
+          "targetXY": [
+            -35.344,
+            532.458
+          ],
+          "pan": 35,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211805488&pan=35&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "남쪽 도로면",
+          "source": "kakao",
+          "pano": "1211805494",
+          "cameraXY": [
+            -26.0,
+            511.6
+          ],
+          "basis": "Kakao roadview redirect",
+          "index": "https://map.kakao.com/link/roadview/37.41675061,126.98219187",
+          "indexRedirect": "https://map.kakao.com/?panoid=1211805494&pan=130.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496060.0&urlY=1088154.0",
+          "indexRedirectSHA256": "34dcce5526d14a23188e758434758fb6661d907b86a6b37b5b169c3c4e22e214",
+          "screenChecked": false,
+          "edge": [
+            7,
+            5
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 18.583,
+          "incidence": 0.944,
+          "targetXY": [
+            -27.478,
+            530.124
+          ],
+          "pan": 355,
+          "tilt": -8,
+          "link": "https://map.kakao.com/?panoid=1211805494&pan=355&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "treeCandidates": []
+        },
+        {
+          "name": "북쪽",
+          "source": "naver",
+          "pano": "Z0y8POoUjhnQ6OjOkxDTPw",
+          "cameraXY": [
+            -40.8,
+            549.24
+          ],
+          "basis": "survey.json road target",
+          "index": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Z0y8POoUjhnQ6OjOkxDTPw,87,11,90,0,0,Float",
+          "indexRedirect": null,
+          "indexRedirectSHA256": null,
+          "screenChecked": false,
+          "edge": [
+            4,
+            3
+          ],
+          "clear": 14,
+          "samples": 21,
+          "buildingBlocks": {
+            "B_898": 7
+          },
+          "station": 12.52,
+          "incidence": 0.978,
+          "targetXY": [
+            -33.555,
+            539.029
+          ],
+          "pan": 145,
+          "tilt": 8,
+          "link": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Z0y8POoUjhnQ6OjOkxDTPw,145,8,90,0,0,Float",
+          "treeCandidates": []
+        },
+        {
+          "name": "남쪽 도로면",
+          "source": "naver",
+          "pano": "ek7IGNcPWrzcU1icUnwpAg",
+          "cameraXY": [
+            -25.28,
+            513.58
+          ],
+          "basis": "survey.json road target",
+          "index": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ek7IGNcPWrzcU1icUnwpAg,49,10,90,0,0,Float",
+          "indexRedirect": null,
+          "indexRedirectSHA256": null,
+          "screenChecked": false,
+          "edge": [
+            7,
+            5
+          ],
+          "clear": 21,
+          "samples": 21,
+          "buildingBlocks": {},
+          "station": 16.69,
+          "incidence": 0.96,
+          "targetXY": [
+            -27.478,
+            530.124
+          ],
+          "pan": 352,
+          "tilt": 8,
+          "link": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ek7IGNcPWrzcU1icUnwpAg,352,8,90,0,0,Float",
+          "treeCandidates": []
+        }
+      ],
+      "status": "pending",
+      "blenderChecked": false,
+      "priorFrontReference": {
+        "panoId": "1211805491",
+        "pan": 15,
+        "tilt": -12,
+        "date": "2026-06",
+        "scope": "visible",
+        "screenChecked": true,
+        "note": "기존 r1의 주동 방향이다. 76° 시선의 흰색 상가와 구별한다.",
+        "url": "https://map.kakao.com/?panoid=1211805491&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "xy": [
+          -34.4,
+          517.2
+        ],
+        "epsg5186": [
+          198415.6,
+          535267.2
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41678959,126.98211651",
+        "redirectURL": "https://map.kakao.com/?panoid=1211805491&pan=114.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496039.0&urlY=1088168.0",
+        "redirectSHA256": "827171bc3d02ebbbb2e91b20f3edabe3de922f4aed113c29e0d68e2e7e2d1aa9",
+        "planFirstHit": {
+          "id": "B_456",
+          "edge": [
+            7,
+            5
+          ],
+          "xy": [
+            -31.4022,
+            528.3879
+          ],
+          "distanceM": 11.5826
+        }
+      },
+      "applied": false,
+      "siteVerification": "pending"
+    }
+  }
+}

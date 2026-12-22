@@ -1,0 +1,871 @@
+{
+  "B_13971": [
+    {
+      "pano": "1211805320",
+      "naver": null,
+      "eye5186": [
+        198162.98,
+        535410.94
+      ],
+      "lonlat": [
+        126.9792478637475,
+        37.4180674689615
+      ],
+      "faces": [
+        {
+          "edge": [
+            9,
+            8
+          ],
+          "pan": 291.3,
+          "distanceM": 29.1,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 306.0,
+          "distanceM": 21.2,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 316.3,
+          "distanceM": 24.1,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805317",
+      "naver": "uqsDGqjpRVeVsXOUsSfw0Q",
+      "eye5186": [
+        198161.08,
+        535427.83
+      ],
+      "lonlat": [
+        126.97922635811624,
+        37.41821964722981
+      ],
+      "faces": [
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 254.0,
+          "distanceM": 15.9,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 272.2,
+          "distanceM": 14.8,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805314",
+      "naver": "iUR1nxt22RiQ0LPjT1E1dQ",
+      "eye5186": [
+        198159.35,
+        535433.82
+      ],
+      "lonlat": [
+        126.97920679998549,
+        37.418273614806026
+      ],
+      "faces": [
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 232.5,
+          "distanceM": 17.1,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 247.4,
+          "distanceM": 14.1,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 263.9,
+          "distanceM": 22.6,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211802544",
+      "naver": "uei5hNlzRSeaiTk_CRmpWg",
+      "eye5186": [
+        198157.42,
+        535450.93
+      ],
+      "lonlat": [
+        126.97918495476287,
+        37.418427775242606
+      ],
+      "faces": [
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 202.9,
+          "distanceM": 29.8,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 206.2,
+          "distanceM": 25.1,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 226.5,
+          "distanceM": 28.4,
+          "occlusion": [
+            "B_429"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211805305",
+      "naver": "HIBVW7o5OGJRXF6xgfLkpA",
+      "eye5186": [
+        198145.36,
+        535461.67
+      ],
+      "lonlat": [
+        126.97904868979627,
+        37.41852452056683
+      ],
+      "faces": [
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 195.7,
+          "distanceM": 31.4,
+          "occlusion": [
+            "B_429"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211805332",
+      "naver": "ryPkBQfwYK3335yb19D_Jg",
+      "eye5186": [
+        198165.4,
+        535371.56
+      ],
+      "lonlat": [
+        126.97927529936617,
+        37.4177126526256
+      ],
+      "faces": [
+        {
+          "edge": [
+            9,
+            8
+          ],
+          "pan": 329.4,
+          "distanceM": 58.1,
+          "occlusion": [
+            "B_12873"
+          ]
+        },
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 339.3,
+          "distanceM": 55.5,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 341.4,
+          "distanceM": 59.9,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805296",
+      "naver": "zg3S0jktdhb4eccZEeTA6Q",
+      "eye5186": [
+        198121.75,
+        535476.79
+      ],
+      "lonlat": [
+        126.97878193630969,
+        37.41866070699709
+      ],
+      "faces": [
+        {
+          "edge": [
+            5,
+            9
+          ],
+          "pan": 174.3,
+          "distanceM": 49.6,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 161.6,
+          "distanceM": 47.8,
+          "occlusion": [
+            "B_429"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211802564",
+      "naver": "HHqi6qszPIE9ez6fDeyl6w",
+      "eye5186": [
+        198166.18,
+        535491.15
+      ],
+      "lonlat": [
+        126.97928381389359,
+        37.41879018226825
+      ],
+      "faces": [
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 196.7,
+          "distanceM": 70.7,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 197.6,
+          "distanceM": 65.8,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 206.1,
+          "distanceM": 66.6,
+          "occlusion": [
+            "B_429"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211802572",
+      "naver": "_JI71jm5qhTLzNSH1fGcng",
+      "eye5186": [
+        198176.44,
+        535505.76
+      ],
+      "lonlat": [
+        126.97939968237216,
+        37.41892184132004
+      ],
+      "faces": [
+        {
+          "edge": [
+            8,
+            4
+          ],
+          "pan": 200.4,
+          "distanceM": 87.8,
+          "occlusion": [
+            "B_3531"
+          ]
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 201.3,
+          "distanceM": 83.0,
+          "occlusion": [
+            "B_3531"
+          ]
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 208.0,
+          "distanceM": 84.2,
+          "occlusion": [
+            "B_429"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211805288",
+      "naver": "8VWzkIxsb6eqI779110HWQ",
+      "eye5186": [
+        198083.85,
+        535471.14
+      ],
+      "lonlat": [
+        126.9783538053146,
+        37.4186097218347
+      ],
+      "faces": [
+        {
+          "edge": [
+            5,
+            9
+          ],
+          "pan": 135.6,
+          "distanceM": 61.1,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "pan": 126.9,
+          "distanceM": 66.2,
+          "occlusion": []
+        }
+      ]
+    }
+  ],
+  "B_417": [
+    {
+      "pano": "1211805320",
+      "naver": null,
+      "eye5186": [
+        198162.98,
+        535410.94
+      ],
+      "lonlat": [
+        126.9792478637475,
+        37.4180674689615
+      ],
+      "faces": [
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 55.0,
+          "distanceM": 38.7,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            14,
+            11
+          ],
+          "pan": 63.9,
+          "distanceM": 33.9,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 64.9,
+          "distanceM": 33.9,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            10,
+            9
+          ],
+          "pan": 67.4,
+          "distanceM": 35.2,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805317",
+      "naver": "uqsDGqjpRVeVsXOUsSfw0Q",
+      "eye5186": [
+        198161.08,
+        535427.83
+      ],
+      "lonlat": [
+        126.97922635811624,
+        37.41821964722981
+      ],
+      "faces": [
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 81.0,
+          "distanceM": 34.0,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            14,
+            11
+          ],
+          "pan": 93.5,
+          "distanceM": 32.4,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 94.4,
+          "distanceM": 32.7,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            10,
+            9
+          ],
+          "pan": 95.6,
+          "distanceM": 34.6,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805314",
+      "naver": "iUR1nxt22RiQ0LPjT1E1dQ",
+      "eye5186": [
+        198159.35,
+        535433.82
+      ],
+      "lonlat": [
+        126.97920679998549,
+        37.418273614806026
+      ],
+      "faces": [
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 91.1,
+          "distanceM": 35.4,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            14,
+            11
+          ],
+          "pan": 103.1,
+          "distanceM": 35.0,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 103.9,
+          "distanceM": 35.4,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            10,
+            9
+          ],
+          "pan": 104.5,
+          "distanceM": 37.3,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211802544",
+      "naver": "uei5hNlzRSeaiTk_CRmpWg",
+      "eye5186": [
+        198157.42,
+        535450.93
+      ],
+      "lonlat": [
+        126.97918495476287,
+        37.418427775242606
+      ],
+      "faces": [
+        {
+          "edge": [
+            18,
+            15
+          ],
+          "pan": 105.0,
+          "distanceM": 46.7,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 115.5,
+          "distanceM": 41.3,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 125.2,
+          "distanceM": 44.4,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805305",
+      "naver": "HIBVW7o5OGJRXF6xgfLkpA",
+      "eye5186": [
+        198145.36,
+        535461.67
+      ],
+      "lonlat": [
+        126.97904868979627,
+        37.41852452056683
+      ],
+      "faces": [
+        {
+          "edge": [
+            18,
+            15
+          ],
+          "pan": 111.8,
+          "distanceM": 61.5,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 120.0,
+          "distanceM": 57.0,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 126.9,
+          "distanceM": 60.5,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211805332",
+      "naver": "ryPkBQfwYK3335yb19D_Jg",
+      "eye5186": [
+        198165.4,
+        535371.56
+      ],
+      "lonlat": [
+        126.97927529936617,
+        37.4177126526256
+      ],
+      "faces": [
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 25.4,
+          "distanceM": 68.2,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            14,
+            11
+          ],
+          "pan": 27.3,
+          "distanceM": 61.1,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 27.8,
+          "distanceM": 60.8,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            10,
+            9
+          ],
+          "pan": 29.6,
+          "distanceM": 60.8,
+          "occlusion": [
+            "B_416"
+          ]
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "pan": 31.6,
+          "distanceM": 63.6,
+          "occlusion": [
+            "B_416"
+          ]
+        },
+        {
+          "edge": [
+            5,
+            19
+          ],
+          "pan": 34.2,
+          "distanceM": 67.1,
+          "occlusion": [
+            "B_416"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211805296",
+      "naver": "zg3S0jktdhb4eccZEeTA6Q",
+      "eye5186": [
+        198121.75,
+        535476.79
+      ],
+      "lonlat": [
+        126.97878193630969,
+        37.41866070699709
+      ],
+      "faces": [
+        {
+          "edge": [
+            18,
+            15
+          ],
+          "pan": 115.2,
+          "distanceM": 89.2,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 120.9,
+          "distanceM": 85.0,
+          "occlusion": []
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 125.6,
+          "distanceM": 88.5,
+          "occlusion": []
+        }
+      ]
+    },
+    {
+      "pano": "1211802564",
+      "naver": "HHqi6qszPIE9ez6fDeyl6w",
+      "eye5186": [
+        198166.18,
+        535491.15
+      ],
+      "lonlat": [
+        126.97928381389359,
+        37.41879018226825
+      ],
+      "faces": [
+        {
+          "edge": [
+            18,
+            15
+          ],
+          "pan": 145.2,
+          "distanceM": 63.7,
+          "occlusion": [
+            "B_418",
+            "B_3531",
+            "B_3532"
+          ]
+        },
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 153.8,
+          "distanceM": 64.6,
+          "occlusion": [
+            "B_3531"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211802572",
+      "naver": "_JI71jm5qhTLzNSH1fGcng",
+      "eye5186": [
+        198176.44,
+        535505.76
+      ],
+      "lonlat": [
+        126.97939968237216,
+        37.41892184132004
+      ],
+      "faces": [
+        {
+          "edge": [
+            18,
+            15
+          ],
+          "pan": 158.7,
+          "distanceM": 71.8,
+          "occlusion": [
+            "B_418",
+            "B_3532",
+            "B_8005"
+          ]
+        },
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 165.9,
+          "distanceM": 74.9,
+          "occlusion": [
+            "B_3532",
+            "B_8005"
+          ]
+        }
+      ]
+    },
+    {
+      "pano": "1211805288",
+      "naver": "8VWzkIxsb6eqI779110HWQ",
+      "eye5186": [
+        198083.85,
+        535471.14
+      ],
+      "lonlat": [
+        126.9783538053146,
+        37.4186097218347
+      ],
+      "faces": [
+        {
+          "edge": [
+            18,
+            15
+          ],
+          "pan": 105.2,
+          "distanceM": 123.0,
+          "occlusion": [
+            "B_14192"
+          ]
+        },
+        {
+          "edge": [
+            15,
+            14
+          ],
+          "pan": 108.9,
+          "distanceM": 117.2,
+          "occlusion": [
+            "B_14192"
+          ]
+        },
+        {
+          "edge": [
+            14,
+            11
+          ],
+          "pan": 112.5,
+          "distanceM": 118.5,
+          "occlusion": [
+            "B_429",
+            "B_14192"
+          ]
+        },
+        {
+          "edge": [
+            11,
+            10
+          ],
+          "pan": 112.6,
+          "distanceM": 119.0,
+          "occlusion": [
+            "B_429",
+            "B_14192"
+          ]
+        }
+      ]
+    }
+  ]
+}

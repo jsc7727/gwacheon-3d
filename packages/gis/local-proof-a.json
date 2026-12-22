@@ -1,0 +1,811 @@
+{
+  "dateKST": "2026-12-16",
+  "batch": "20261216-local",
+  "revision": "r1",
+  "applied": false,
+  "scope": "선별한 네 도형의 당시 근거와 추가 대조 후보를 기록한다. 영상 및 지도 이미지를 모델에 포함하지 않는다.",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "axis": [
+    "easting_m",
+    "northing_m"
+  ],
+  "method": "원 대장 연결과 건물 외곽·지적도 포함 여부를 확인했다. localXY는 새주소 도로명 구간의 조회 위치다. 공개 로드뷰 링크가 반환한 urlX·urlY를 2.5로 나누고 북쪽 값에 100000m를 더해 환산한 위치가 point다. 두 값은 원점 기준 m다. 중복 촬영점은 한 번만 기록했다. 시선은 이 지점과 원도형 중심 사이의 평면 계산이며 건물 높이·수목과 판독 가능성을 보장하지 않는다.",
+  "limits": "screenChecked가 참인 추가 구도만 후속 화면 판독이다. 기존 확인 내용은 r1 자료에서 가져왔으며, 위성·스카이뷰 링크는 위치 대조용이다. 웹 페이지의 게시일과 실제 촬영일, 대장 근린생활시설 용도와 입점 상태를 구분한다.",
+  "sourceSHA256": {
+    "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+    "source/15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+  },
+  "manifestSHA256": "dc92f1d694df0337ffda484b5cd726e9f426b5d626fb2a369687fb184a6c0fd1",
+  "buildings": {
+    "B_13012": {
+      "name": "갈현동 과천지식정보타운 공공주택지구 단독2 7-1",
+      "address": "과천대로6나길 30",
+      "register": "1000000000000004334414",
+      "pnu": "4129010300108400000",
+      "heightM": 18.3,
+      "groundM": 52.878,
+      "titleFloors": 4,
+      "centreXY": [
+        198471.245,
+        534619.055
+      ],
+      "localXY": [
+        21.245,
+        -130.945
+      ],
+      "polygonAreaM2": 195.872061,
+      "parcelAreaM2": 300.747894,
+      "parcelBoundaryClearanceM": 0.56025,
+      "coveredByParcel": true,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/lane6-shops-review.json",
+        "sha256": "5b432a82b7d2b788b572efe635be582271218d3e8fceece5ce31047fdc8ab19a",
+        "view": "과천대로6나길 30의 서북쪽 전면, 사선 모서리와 북쪽 창",
+        "observation": "1층은 왼쪽 유리 세 칸과 오른쪽 네 칸, 윗부분의 높은 고정창과 석재 기둥을 나눴다. 가운데 기둥의 검정 벽등 두 개, 위쪽 세로 흰 석판과 약간 어두운 수평 띠, 왼쪽 식재가 있는 세로 틈을 표현했다. 오른쪽에는 큰 2분할 창, 작은 정방형 창, 세로창과 모서리를 짧게 감싸는 창을 배치했다. 원형 지도에서 단일 직선상에 있는 전면 두 벽은 15.466m이고 사선부는 4.135m다. 사선부의 흰 세로 루버 6개와 북쪽 2·3층 두 창, 4층 한 창을 구분했다.",
+        "limits": "대장 지상 4층, 높이 18.3m와 기존 외곽선, 기단, 옥상 도형을 유지했다. 층별 단차와 창틀 치수·패널 깊이 및 색은 사진과 지도에 맞춘 추정값이다. 지붕 설비와 실제 출입 가능 여부를 확인하지 않았다. 모서리에서 보이는 비대칭 지붕은 상부 마감과 루버 끝의 경사로만 표현했다. 사진에서 전체 지붕의 경사 방향과 최고점을 확인하지 못해 원래 옥상면은 보존했다. 사선부 1층 유리의 안쪽, 북쪽 1층과 창 개폐 방향, 식재 수량은 추정이다. 상호는 판독을 보류했다.",
+        "rear": "동쪽 후면은 이번 서북·북쪽 거리 영상에서 보이지 않는다. 후면 창·설비는 기존 추정 상태를 유지했다.",
+        "sign": "",
+        "date": "네이버 2026-04 · 카카오 2026-06",
+        "link": "https://map.kakao.com/?panoid=1211808162&pan=98&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "streetViews": [
+          [
+            "네이버 거리뷰 원래 촬영점",
+            "2026-04",
+            "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P7OA7HSruR_DhSgnkpapBA,119,15,90,0,0,Float"
+          ],
+          [
+            "카카오 세로 판재·입면 창·모서리 꺾임",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211808162&pan=118&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ],
+          [
+            "카카오 북측 창과 사선부 흰 루버, 옥상 끝",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211808158&pan=163&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ]
+        ]
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135653.050,4496541.386,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496178&urlY=1086548&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300108400000",
+        "sha256": "9d7638f3d98e6c1f4a0c76a147927c6681066d5f52e1f24634fc02412570ff3b",
+        "scope": "1층 사무소 154.3㎡와 계단실 13.2㎡. 별도 실물 외관 사진이나 준공도는 확보하지 못했다."
+      },
+      "additionalPhotos": [],
+      "originalPhotos": [],
+      "additionalViews": [
+        {
+          "id": "B_13012",
+          "name": "과천대로6나길",
+          "road": 1651,
+          "offsetM": -10,
+          "localXY": [
+            5.965,
+            -133.937
+          ],
+          "angle": 79,
+          "link": "https://map.kakao.com/link/roadview/37.41090601,126.98255927",
+          "redirect": "https://map.kakao.com/?panoid=1211808164&pan=206.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496135.0&urlY=1086530.0",
+          "pano": "1211808164",
+          "point": [
+            4.0,
+            -138.0
+          ],
+          "shift": 4.513,
+          "range": 18.632,
+          "blocked": [],
+          "redirectSHA256": "e975952e9b9432057fc2ec6518c60f9604a42660d3fe54d97c331b43525baeec",
+          "angleToCentroidDeg": 68,
+          "pan": 68,
+          "tilt": -12,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "서남쪽의 두 개구부와 모서리창, 벽등과 창틀을 대조했다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211808164&pan=68&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_13012",
+          "name": "과천대로6나길",
+          "road": 1651,
+          "offsetM": 10,
+          "localXY": [
+            15.625,
+            -116.425
+          ],
+          "angle": 159,
+          "link": "https://map.kakao.com/link/roadview/37.41106381,126.98266835",
+          "redirect": "https://map.kakao.com/?panoid=1211808160&pan=207.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496158.0&urlY=1086575.0",
+          "pano": "1211808160",
+          "point": [
+            13.2,
+            -120.0
+          ],
+          "shift": 4.32,
+          "range": 13.584,
+          "blocked": [],
+          "redirectSHA256": "569c8395187454499706c3c657fa5e396f2060c2f67b0d519520620bf16b9856",
+          "angleToCentroidDeg": 144,
+          "pan": 144,
+          "tilt": -10,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "3칸과 4칸으로 나뉜 큰 유리, 왼쪽의 작은 창 장식과 벽등이 보인다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211808160&pan=144&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_13012",
+          "name": "과천대로6나길",
+          "road": 1651,
+          "offsetM": -20,
+          "localXY": [
+            1.135,
+            -142.694
+          ],
+          "angle": 60,
+          "link": "https://map.kakao.com/link/roadview/37.41082710,126.98250473",
+          "redirect": "https://map.kakao.com/?panoid=1211808166&pan=210.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496124.0&urlY=1086508.0",
+          "pano": "1211808166",
+          "point": [
+            -0.4,
+            -146.8
+          ],
+          "shift": 4.384,
+          "range": 26.83,
+          "blocked": [],
+          "redirectSHA256": "4b1330d82b39ae0afa3d0fa50880b612a1bce35f8cb9cda1e1ef2778618487e5",
+          "angleToCentroidDeg": 54,
+          "pan": 54,
+          "tilt": -9,
+          "screenChecked": false,
+          "date": null,
+          "observation": null,
+          "viewURL": "https://map.kakao.com/?panoid=1211808166&pan=54&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    "B_13272": {
+      "name": "재정희하우스",
+      "address": "과천대로6라길 46",
+      "register": "1000000000000005211201",
+      "pnu": "4129010300108480003",
+      "heightM": 16.5,
+      "groundM": 48.9107,
+      "titleFloors": 4,
+      "centreXY": [
+        198483.07,
+        534486.648
+      ],
+      "localXY": [
+        33.07,
+        -263.352
+      ],
+      "polygonAreaM2": 142.366652,
+      "parcelAreaM2": 243.509469,
+      "parcelBoundaryClearanceM": 0.95808,
+      "coveredByParcel": true,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/lane6-houses-review.json",
+        "sha256": "0ef5512e51c60e82acc687865a69768b010146637b5d461bd0dc68ab7b83df0a",
+        "view": "재정희하우스 남서쪽 모따기 아치와 101호 차양·낮은 유리창, 회백색 외장",
+        "observation": "갈현동 848-3 도형에서 남서쪽 3.789m 모따기 면을 따라 들어가는 검은 아치문과 두 겹의 벽돌 테두리, 검은 벽부등·금속 전선관, 왼쪽 주차면의 격자창을 반영했다. 101호의 방문 기록 세 곳에서 아치문과 남쪽 베이지색 두 차양의 Sunhaus 표기를 대조했다. 긴 면은 큰 창과 오른쪽 두 칸 창 사이로 3층에 좁은 아치가 보인다.",
+        "limits": "관찰한 상호만 표현했다. 영업 상태·상호의 서체·글자 크기, 아치 반경과 처마 깊이, 개폐 방식·표면 색은 미확인 또는 추정이다. 모따기는 GIS 원형을 유지하고 모서리만 둥근 부재로 표현했다. 차량·실외기·안내지와 실내는 생략했다.",
+        "rear": "카페 옆 주차면 저층은 방문 사진을 참고했다. 위쪽과 북동쪽 뒤편·동측의 창 위치 및 재료는 추정이다.",
+        "sign": "Sunhaus · 46",
+        "date": "카카오 2026-06 · 방문 사진 2026-09, 11",
+        "link": "https://blog.naver.com/zoozoo130/224404959417",
+        "streetViews": [
+          [
+            "기존 네이버 거리뷰의 외장·상가창",
+            "2026-04",
+            "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P6T5o_IrQFHIsB1dqKWMgA,26,14,90,0,0,Float"
+          ],
+          [
+            "카카오 건물 정면",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211807968&pan=50&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ],
+          [
+            "카카오 하부 근접 시선",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211807968&pan=26&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ],
+          [
+            "카카오 위층 개구부",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211807968&pan=50&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ]
+        ]
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135667.949,4496374.191,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496208&urlY=1086217&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300108480003",
+        "sha256": "53cfc678fb0be49173a49bea839695004e317a6fef6543aeaeeb794c94ac077a",
+        "scope": "1층 일반음식점 94.6㎡와 계단실. 추가 사진 두 장에서 아치문과 낮은 유리창, 두 차양을 대조했다."
+      },
+      "additionalPhotos": [
+        {
+          "url": "https://revitguide.com/stores/4095",
+          "ordinal": 3,
+          "imageURL": "https://cdn.revitguide.com/derived/v1/store-images/2026070111202580435888-f301-4fe4-a588-e8dc1bd59fdf_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%20(6).jpg/w1920.webp",
+          "localReference": "/tmp/gc24/ref-a/sun2.webp",
+          "sha256": "552c179176f9d1b6631bcf562fc2fe912deaee3fec615c8bb8122ad79c5bce49",
+          "pageSHA256": "67750e0a7c23eb078ec9a221abf6f3138244cd1e94f54dacb6f2b1805a14de74",
+          "date": "촬영일 미확인",
+          "bytes": 81736,
+          "observed": "낮은 유리 아래까지 보이는 실내와 진회색 하부 프레임, 큰 유리 위 두 차양과 각각의 글씨, 가운데 밝은 지주."
+        },
+        {
+          "url": "https://revitguide.com/stores/4095",
+          "ordinal": 4,
+          "imageURL": "https://cdn.revitguide.com/derived/v1/store-images/20260701112025c53d5e68-182f-4cc1-86d4-4ce41a534c05_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%20(5).jpg/w1920.webp",
+          "localReference": "/tmp/gc24/ref-a/sun3.webp",
+          "sha256": "3fd53d04cc756fad8f0ec54d9da565c14d913c696fd818fb6862b40f372f0fe5",
+          "pageSHA256": "67750e0a7c23eb078ec9a221abf6f3138244cd1e94f54dacb6f2b1805a14de74",
+          "date": "촬영일 미확인",
+          "bytes": 195658,
+          "observed": "얇은 줄눈과 둥근 귀의 회색 벽돌, 입구의 이중 아치와 검은 세로틀, 오른쪽 고정창 가로대, 밝은 금속 손잡이와 흰 글자."
+        },
+        {
+          "url": "https://blog.naver.com/zoozoo130/224404959417",
+          "ordinal": 1,
+          "localReference": "/tmp/gc16/lane6h/0-0.jpg",
+          "sha256": "2d1f67ce7d35b218432169bb33774b9114ea4af0be8d5e3a3f0f9cc024433147",
+          "date": "2026-09-08 게시",
+          "bytes": 202762,
+          "observed": "열린 문 옆의 가는 세로 손잡이와 상하 연결부, 벽등까지 휘어 이어지는 어두운 전선관, 회색 문턱."
+        }
+      ],
+      "originalPhotos": [
+        {
+          "url": "https://blog.naver.com/zoozoo130/224404959417",
+          "ordinal": 2,
+          "observed": "아치문과 정면 상호, 문손잡이, 벽부등",
+          "bytes": 191106,
+          "sha256": "a52914a13440670525060656ac42a6eaf9cc1026821333f47a11e62e90fc9327",
+          "localReference": "/tmp/gc16/lane6h/0-1.jpg"
+        },
+        {
+          "url": "https://blog.naver.com/94dudcks/224466662858",
+          "ordinal": 1,
+          "observed": "주차 쪽 검정 격자창과 코너의 연결",
+          "bytes": 117609,
+          "sha256": "3aa7d79880b930a6863394d945b2ba9695a6b11292dc17d9b5fe60f457296d05",
+          "localReference": "/tmp/gc16/lane6h/1-0.jpg"
+        },
+        {
+          "url": "https://blog.naver.com/cjj0125/224464998300",
+          "ordinal": 1,
+          "observed": "위층 두 갈래 창과 남쪽 긴 벽",
+          "bytes": 34351,
+          "sha256": "a2b6ace80f4a09e117046b97da22fcb8d16316ef270f443f7bbc5ab04747783b",
+          "localReference": "/tmp/gc16/lane6h/2-0.jpg"
+        },
+        {
+          "url": "https://blog.naver.com/cjj0125/224464998300",
+          "ordinal": 2,
+          "observed": "두 개 차양, Sunhaus 문자, 큰 창의 블라인드",
+          "bytes": 36086,
+          "sha256": "b12bc06bfd495ae07c488c25a77fe2edfe07fab8614862236f866db24820c890",
+          "localReference": "/tmp/gc16/lane6h/2-1.jpg"
+        }
+      ],
+      "additionalViews": [
+        {
+          "id": "B_13272",
+          "name": "과천대로6길",
+          "road": 1636,
+          "offsetM": 0,
+          "localXY": [
+            21.035,
+            -257.058
+          ],
+          "angle": 118,
+          "link": "https://map.kakao.com/link/roadview/37.40979669,126.98272975",
+          "redirect": "https://map.kakao.com/?panoid=1211808395&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496173.0&urlY=1086230.0",
+          "pano": "1211808395",
+          "point": [
+            19.2,
+            -258.0
+          ],
+          "shift": 2.063,
+          "range": 14.866,
+          "blocked": [],
+          "redirectSHA256": "19802eb949fe25dd75dcbe50bf834baf9b3991cdcaaea86b8967c072499ed63b",
+          "angleToCentroidDeg": 111,
+          "pan": 111,
+          "tilt": -10,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "모따기 아치 왼쪽의 4칸 유리와 상인방, 미색 벽돌과 상층의 큰창·작은창 조합, 뒤로 열린 주차부와 회색 기둥, 두 단의 실외기가 보인다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211808395&pan=111&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_13272",
+          "name": "과천대로6길",
+          "road": 1636,
+          "offsetM": 10,
+          "localXY": [
+            25.67,
+            -248.196
+          ],
+          "angle": 154,
+          "link": "https://map.kakao.com/link/roadview/37.40987655,126.98278208",
+          "redirect": "https://map.kakao.com/?panoid=1211808393&pan=209.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496185.0&urlY=1086252.0",
+          "pano": "1211808393",
+          "point": [
+            24.0,
+            -249.2
+          ],
+          "shift": 1.949,
+          "range": 16.808,
+          "blocked": [],
+          "redirectSHA256": "ef90edaf460737b407013c023224b67412b6bd765d886343fa77725b8fe98d63",
+          "angleToCentroidDeg": 147,
+          "pan": 147,
+          "tilt": -13,
+          "screenChecked": false,
+          "date": null,
+          "observation": null,
+          "viewURL": "https://map.kakao.com/?panoid=1211808393&pan=147&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_13272",
+          "name": "과천대로6라길",
+          "road": 1653,
+          "offsetM": -10,
+          "localXY": [
+            36.357,
+            -279.263
+          ],
+          "angle": 348,
+          "link": "https://map.kakao.com/link/roadview/37.40959664,126.98290286",
+          "redirect": "https://map.kakao.com/?panoid=1211807972&pan=112.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496229.0&urlY=1086176.0",
+          "pano": "1211807972",
+          "point": [
+            41.6,
+            -279.6
+          ],
+          "shift": 5.254,
+          "range": 18.352,
+          "blocked": [],
+          "redirectSHA256": "62ada8ffb253407bc4c5657bd3d731cd1ff1b810c82fd06293ab8cffbbfa5d55",
+          "angleToCentroidDeg": 332,
+          "pan": 332,
+          "tilt": -12,
+          "screenChecked": false,
+          "date": null,
+          "observation": null,
+          "viewURL": "https://map.kakao.com/?panoid=1211807972&pan=332&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "roadLimits": {
+        "sourceURL": "https://www.data.go.kr/data/15145195/fileData.do",
+        "date": "2026-08-06",
+        "layer": "TL_SPRD_RW",
+        "rwSn": 654,
+        "rawPolygonOverlapM2": 33.389659,
+        "adjustedSurfaceLayer": "Roads",
+        "adjustedSurfaceOverlapM2": 0.000215,
+        "note": "실폭도로 원자료와 848-3 건물의 겹침이다. 현재 적용된 지상 노면은 서쪽 원벽 가까이 닿는다. 주차벽 앞의 실제 보행선과 실외기 깊이를 측정했다는 뜻은 아니다. 지도 도로·충돌은 변경하지 않았다."
+      }
+    },
+    "B_12191": {
+      "name": "카사벨라",
+      "address": "과천대로6라길 35",
+      "register": "1000000000000002952618",
+      "pnu": "4129010300108490001",
+      "heightM": 18.013,
+      "groundM": 49.6616,
+      "titleFloors": 4,
+      "centreXY": [
+        198524.482,
+        534471.126
+      ],
+      "localXY": [
+        74.482,
+        -278.874
+      ],
+      "polygonAreaM2": 153.899124,
+      "parcelAreaM2": 225.152965,
+      "parcelBoundaryClearanceM": 0.45809,
+      "coveredByParcel": true,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/lane6-houses-review.json",
+        "sha256": "0ef5512e51c60e82acc687865a69768b010146637b5d461bd0dc68ab7b83df0a",
+        "view": "카사벨라 서쪽 출입부와 주차 기둥, 동쪽 수변 통창·비대칭 밀폐창, 양쪽 측벽",
+        "observation": "시공사 카사벨라 사진의 크림색 외벽·검정 창과 지도상 북쪽 세로 홈을 대조했다. 상가 설명과 임대 사진에서 수변으로 향하는 동쪽의 큰 유리와 서향 입구를 구분했다. 서쪽에는 주차 기둥과 35 번호, 위층 중앙 큰 창·부분 환기창과 작은 좌우 창, 박공 속 오각형 난간을 반영했다. 동쪽은 비대칭 경사창과 오른쪽 유리 난간, 북쪽 좁은 개구부와 진한 수직 마감, 남쪽 작은 창과 홈통이다.",
+        "limits": "101호 인허가 재게시의 상호는 간판 글자를 확인하지 못해 적용하지 않았다. 시공 당시의 측·후면은 달라졌을 수 있다. 창 크기와 깊이, 우물천장·주차장의 안쪽 깊이와 조명, 유리 난간 간격, 주차 기둥의 치수·위치는 추정이다. 필로티와 발코니는 외벽 음영으로 표현하고 실내 진입은 구현하지 않았다.",
+        "rear": "시공사에서 동쪽 수변 유리창과 맞은편 필로티, 남북 측벽을 확인했다. 실내에서 본 수변 통창과 고창의 가로살은 상가 매물 사진도 대조했다. 가려진 홈통·후퇴부와 개구부 상세는 추정이다.",
+        "sign": "35",
+        "date": "카카오 2026-06 · 시공사 사진 2024-11 게시",
+        "link": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+        "streetViews": [
+          [
+            "기존 네이버 거리뷰의 외장·상가창",
+            "2026-04",
+            "https://map.naver.com/p?c=16.00,0,0,0,adh&p=KGZwRMfmaepFhmO0nW3dtg,117,14,90,0,0,Float"
+          ],
+          [
+            "카카오 건물 정면",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211807978&pan=131&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ],
+          [
+            "카카오 하부 근접 시선",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211807978&pan=117&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ]
+        ]
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135720.024,4496354.600,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496311&urlY=1086178&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300108490001",
+        "sha256": "f5578b134b9499d09ed3eacd04f716495ca28ed724be017fc1bfcbc2a576782e",
+        "scope": "대장상 849-1 상가주택과 시공사 카사벨라를 구분해 대조했다. 시공 사진은 공사 당시로 현재 상태와 다를 수 있다."
+      },
+      "additionalPhotos": [
+        {
+          "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+          "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/f1ea1b9e4d0e0.jpg",
+          "localReference": "/tmp/gc16/lane6h/1.jpg",
+          "sha256": "b4868983c5fe47e8b4b68f99d6a77f62101708a470b11c5ff81eeb6212bb23f1",
+          "date": "2024-11-08 게시",
+          "bytes": 258061,
+          "observed": "수변 상층 비대칭 개구와 유리 난간 및 금속 마감, 세로 홈통.",
+          "additionalReadingOfOriginal": true
+        },
+        {
+          "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+          "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/2253e0978e121.jpg",
+          "localReference": "/tmp/gc16/lane6h/2.jpg",
+          "sha256": "fb04f3fdb0dbcb7c16bd0422f8e9a43ae950940cba691f1e14f04e122823483a",
+          "date": "2024-11-08 게시",
+          "bytes": 1122540,
+          "observed": "반대편 박공의 좌우 경사와 안쪽 오각형 창, 2·3층 가운데 큰 창 한쪽의 두 단 환기창.",
+          "additionalReadingOfOriginal": true
+        },
+        {
+          "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+          "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/01d9a6c1c2e71.jpg",
+          "localReference": "/tmp/gc16/lane6h/3.jpg",
+          "sha256": "97d2a3da83ccb867e21ceb3dbd41c066ff4ae6d3060864de266abc209108eef3",
+          "date": "2024-11-08 게시",
+          "bytes": 129123,
+          "observed": "실내에서 본 출입구 위의 검은 가로 프레임과 천장 줄무늬. 정확한 면은 미확인.",
+          "additionalReadingOfOriginal": false
+        },
+        {
+          "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+          "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/a81f90d06a01a.jpg",
+          "localReference": "/tmp/gc16/lane6h/4.jpg",
+          "sha256": "8770f1ce08d152c2258b804ec48554c26cf28c9a0944e70a9d65b54e975e3a8a",
+          "date": "2024-11-08 게시",
+          "bytes": 155651,
+          "observed": "내부에서 본 대창과 한쪽 작은 창의 상·하부 분할 사례. 정확한 층과 면은 미확인.",
+          "additionalReadingOfOriginal": false
+        },
+        {
+          "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+          "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/e23c532113f22.jpg",
+          "localReference": "/tmp/gc16/lane6h/13.jpg",
+          "sha256": "6f27a0930a1748f8f41c491377491ba9ad1ba0a85db0fd4d874a6890345e224c",
+          "date": "2024-11-08 게시",
+          "bytes": 161009,
+          "observed": "넓은 창 좌우의 가는 세로 개폐부와 중간 가로대 사례. 위치는 확정하지 않았다.",
+          "additionalReadingOfOriginal": false
+        }
+      ],
+      "originalPhotos": [
+        {
+          "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/f1ea1b9e4d0e0.jpg",
+          "ordinal": 1,
+          "observed": "수변쪽·북쪽 모서리와 테라스",
+          "bytes": 258061,
+          "sha256": "b4868983c5fe47e8b4b68f99d6a77f62101708a470b11c5ff81eeb6212bb23f1",
+          "localReference": "/tmp/gc16/lane6h/1.jpg"
+        },
+        {
+          "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/2253e0978e121.jpg",
+          "ordinal": 2,
+          "observed": "서쪽·남쪽 모서리와 박공형 발코니",
+          "bytes": 1122540,
+          "sha256": "fb04f3fdb0dbcb7c16bd0422f8e9a43ae950940cba691f1e14f04e122823483a",
+          "localReference": "/tmp/gc16/lane6h/2.jpg"
+        },
+        {
+          "url": "https://realty.daangn.com/articles/4002242",
+          "ordinal": 1,
+          "observed": "상가의 1층 대형 유리와 가로살",
+          "bytes": 85406,
+          "sha256": "a57c28e39c43029de920a6c4790054a0c8da7c5990ae7ced977a835ebbc778e9",
+          "localReference": "/tmp/gc16/lane6h/14.jpg"
+        }
+      ],
+      "additionalViews": [
+        {
+          "id": "B_12191",
+          "name": "과천대로6다길",
+          "road": 1652,
+          "offsetM": 20,
+          "localXY": [
+            103.021,
+            -267.911
+          ],
+          "angle": 249,
+          "link": "https://map.kakao.com/link/roadview/37.40969903,126.98365583",
+          "redirect": "https://map.kakao.com/?panoid=1211807703&pan=298.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496384.0&urlY=1086211.0",
+          "pano": "1211807703",
+          "point": [
+            103.6,
+            -265.6
+          ],
+          "shift": 2.382,
+          "range": 32.0,
+          "blocked": [],
+          "redirectSHA256": "ed09d97d8a88c974d057f3b9103a622a07854aa3afc29eb57de5b2b2235f3aa9",
+          "angleToCentroidDeg": 245,
+          "pan": 245,
+          "tilt": -8,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "수변 쪽 밝은 전면을 확인했다. 왼쪽 위 경사창을 이웃 회색 건물과 구분했다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211807703&pan=245&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_12191",
+          "name": "과천대로6바길",
+          "road": 1655,
+          "offsetM": 0,
+          "localXY": [
+            110.795,
+            -298.063
+          ],
+          "angle": 298,
+          "link": "https://map.kakao.com/link/roadview/37.40942737,126.98374370",
+          "redirect": "https://map.kakao.com/?panoid=1211807889&pan=28.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496408.0&urlY=1086138.0",
+          "pano": "1211807889",
+          "point": [
+            113.2,
+            -294.8
+          ],
+          "shift": 4.054,
+          "range": 41.865,
+          "blocked": [],
+          "redirectSHA256": "d9271750f248f2b96d3b11e97e3e16fe08483d6733c9249c4fb3829ec507d1f0",
+          "angleToCentroidDeg": 292,
+          "pan": 292,
+          "tilt": -8,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "수변 전면의 1층 전폭 유리, 2·3층 중앙 큰창과 양쪽 작은창, 4층 왼쪽 큰창 위 검정 띠와 삼각 경사창, 그 옆의 세로창과 가로창을 대조했다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211807889&pan=292&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_12191",
+          "name": "과천대로6라길",
+          "road": 1653,
+          "offsetM": 10,
+          "localXY": [
+            57.366,
+            -281.405
+          ],
+          "angle": 82,
+          "link": "https://map.kakao.com/link/roadview/37.40957738,126.98314017",
+          "redirect": "https://map.kakao.com/?panoid=1211807976&pan=36.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496273.0&urlY=1086179.0",
+          "pano": "1211807976",
+          "point": [
+            59.2,
+            -278.4
+          ],
+          "shift": 3.52,
+          "range": 15.29,
+          "blocked": [],
+          "redirectSHA256": "e7762774891a0b22217947664d2b6787cef7f8f787edf1f71bc95227762b8af1",
+          "angleToCentroidDeg": 92,
+          "pan": 92,
+          "tilt": -12,
+          "screenChecked": false,
+          "date": null,
+          "observation": null,
+          "viewURL": "https://map.kakao.com/?panoid=1211807976&pan=92&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    "B_12371": {
+      "name": "갈현동 과천지식정보타운 6구역 28-3",
+      "address": "과천대로7다길 12",
+      "register": "1000000000000003331004",
+      "pnu": "4129010300108040005",
+      "heightM": 17.72,
+      "groundM": 56.1622,
+      "titleFloors": 4,
+      "centreXY": [
+        198223.632,
+        535104.498
+      ],
+      "localXY": [
+        -226.368,
+        354.498
+      ],
+      "polygonAreaM2": 162.663494,
+      "parcelAreaM2": 239.098437,
+      "parcelBoundaryClearanceM": 0.58613,
+      "coveredByParcel": true,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/two-lanes-review.json",
+        "sha256": "d4098034416ed680ace40f786010c30ba3fa12954ede51c527efd5913239b186",
+        "view": "7다길 12 남남서측 미색 가로 벽돌과 두 점포, 동쪽 후퇴부",
+        "observation": "네이버 거리뷰의 미색 외벽과 은색 창틀 기록을 카카오 로드뷰에서 대조했다. 왼쪽 반투명 창 두 칸, 흰 미용실 간판과 베이지 천차양, 오른쪽 꽃집의 작은 간판과 유리 위 흰 글자를 구분했다. 두 상호는 상권정보 재게시 자료의 7다길 12 다복재와 갈현동 804-5가 일치한다. 2~4층 가운데 오른쪽 큰 세로창 사이의 흰 판, 양옆의 크고 작은 창과 짧은 가로창을 반영했다. 오른쪽 끝 개구부는 지도의 1.28m 후퇴 경계를 따라 별도의 면으로 표현했다.",
+        "limits": "벽돌 크기와 줄눈, 창과 금속 프레임 간격, 점포별 폭과 출입문, 천차양의 길이와 설치 각도는 사진에 맞춘 추정이다. 통로처럼 보이는 동단 사각 개구부의 깊이는 불명확해 어두운 면과 테두리로만 표현했다. 통행이 가능한 것으로 처리하지 않았다. 상호는 거리 영상 촬영 시점에 보인 범위다. 현재 입점 상태와 서체·치수·재료·경사는 확정하지 않았다.",
+        "rear": "북북동측 뒤편과 가려진 동쪽 측벽은 별도 대조하지 않아 기존 추정 창 배열을 유지했다.",
+        "sign": "FROM.B.HAIR · 쉴꽃 · REST IN FLOWER · Flower",
+        "date": "네이버 거리뷰 2026-04 기존 판독 · 카카오 로드뷰 2026-06 재대조",
+        "link": "https://map.kakao.com/?panoid=1211802917&pan=17&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "streetViews": [
+          [
+            "네이버 거리뷰 기존 입면 대조",
+            "2026-04",
+            "https://map.naver.com/p?c=16.00,0,0,0,adh&p=BH3DMhiSPmDhvR_fZfaOlw,16,14,90,0,0,Float"
+          ],
+          [
+            "카카오 로드뷰 전면",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211802917&pan=17&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ],
+          [
+            "동단 꺾임과 유리면의 꽃집 표기",
+            "2026-06",
+            "https://map.kakao.com/?panoid=1211802917&pan=40&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          ],
+          [
+            "네이버 위성지도 위치",
+            "촬영일 미확인",
+            "https://map.naver.com/p?c=14135341.568,4497154.341,18,0,0,1,dh"
+          ],
+          [
+            "카카오 스카이뷰 위치",
+            "촬영일 미확인",
+            "https://map.kakao.com/?urlX=495559&urlY=1087761&map_type=TYPE_SKYVIEW&map_level=2"
+          ]
+        ]
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135341.568,4497154.341,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495559&urlY=1087761&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300108040005",
+        "sha256": "cfc180d2fdfb496cb8fc6ee84a97223b5c25e63dda8fd38b429825a7bb02a35e",
+        "scope": "1층 미용원 35.4㎡·소매점 25.9㎡·계단실 13.7㎡. 프롬비헤어와 쉴꽃은 주소가 일치하며 헤어 홍보 사진은 시술·실내 위주라 외장 치수에 쓰지 않았다.",
+        "sources": [
+          {
+            "url": "https://daejeon.ferrorium.com/p/hair/1588405305",
+            "sha256": "3e2843c60360251a22e76d9883aa153e18f00768971dba4e4da2c65a337cc249"
+          },
+          {
+            "url": "https://commercial.platformdodam.com/stores/617175",
+            "sha256": "6ea9346f6ed0fc79df83812998e0b3657e97ab0b764d6f4f90f02223c3053f3c"
+          },
+          {
+            "url": "https://commercial.platformdodam.com/stores/616254",
+            "sha256": "e60289adc7d589065f5e2288e72b328387eb79893b9ef5c20b1b00d126e916ae"
+          }
+        ]
+      },
+      "additionalPhotos": [],
+      "originalPhotos": [],
+      "additionalViews": [
+        {
+          "id": "B_12371",
+          "name": "과천대로7다길",
+          "road": 1659,
+          "offsetM": -10,
+          "localXY": [
+            -220.33,
+            339.148
+          ],
+          "angle": 339,
+          "link": "https://map.kakao.com/link/roadview/37.41516819,126.98000201",
+          "redirect": "https://map.kakao.com/?panoid=1211802921&pan=102.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495572.0&urlY=1087718.0",
+          "pano": "1211802921",
+          "point": [
+            -221.2,
+            337.2
+          ],
+          "shift": 2.133,
+          "range": 18.054,
+          "blocked": [],
+          "redirectSHA256": "99deec88368d338ac059a1d6de243dca5714d1077d612449bd3825660e3c0357",
+          "angleToCentroidDeg": 343,
+          "pan": 343,
+          "tilt": -9,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "2912 구도와 함께 3단 수평창과 주차 쪽 오른쪽의 열린 벽, 왼쪽의 문 두 개와 베이지색 천차양, 세로창과 가로창을 확인했다. 후면은 미확인이다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211802921&pan=343&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_12371",
+          "name": "과천대로7다길",
+          "road": 1659,
+          "offsetM": 10,
+          "localXY": [
+            -239.57,
+            344.609
+          ],
+          "angle": 53,
+          "link": "https://map.kakao.com/link/roadview/37.41521736,126.97978465",
+          "redirect": "https://map.kakao.com/?panoid=1211802912&pan=105.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495524.0&urlY=1087730.0",
+          "pano": "1211802912",
+          "point": [
+            -240.4,
+            342.0
+          ],
+          "shift": 2.738,
+          "range": 18.791,
+          "blocked": [],
+          "redirectSHA256": "b352aae3efbf090192ab31bc8451cfd273d380fa9d4956bbfca2c1e9934ddb5b",
+          "angleToCentroidDeg": 48,
+          "pan": 48,
+          "tilt": -12,
+          "screenChecked": true,
+          "date": "2026-06",
+          "observation": "2921 구도와 함께 왼쪽의 닫힌 문 두 개와 베이지색 차양, 상층의 가로창·세로창, 오른쪽의 열린 부분을 확인했다. 후면은 보이지 않는다.",
+          "viewURL": "https://map.kakao.com/?panoid=1211802912&pan=48&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "id": "B_12371",
+          "name": "과천대로7다길",
+          "road": 1659,
+          "offsetM": -20,
+          "localXY": [
+            -210.71,
+            336.418
+          ],
+          "angle": 319,
+          "link": "https://map.kakao.com/link/roadview/37.41514361,126.98011068",
+          "redirect": "https://map.kakao.com/?panoid=1211802924&pan=102.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495597.0&urlY=1087713.0",
+          "pano": "1211802924",
+          "point": [
+            -211.2,
+            335.2
+          ],
+          "shift": 1.313,
+          "range": 24.546,
+          "blocked": [],
+          "redirectSHA256": "25b6f4b40ab146c119d6f6e6c2d8e0facee9352d28b580170995a050a9bd4d0a",
+          "angleToCentroidDeg": 322,
+          "pan": 322,
+          "tilt": -9,
+          "screenChecked": false,
+          "date": null,
+          "observation": null,
+          "viewURL": "https://map.kakao.com/?panoid=1211802924&pan=322&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    }
+  },
+  "catalogue": "원 보관 경로와 localReference는 조사 당시 임시 파일의 위치다. 원문을 찾을 때는 URL과 사진 번호, SHA-256을 사용한다. 사진의 게시일과 촬영일, 건물 전용 출입구와 차량 통행 여부는 혼동하지 않는다."
+}

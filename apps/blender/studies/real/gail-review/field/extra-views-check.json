@@ -1,0 +1,519 @@
+{
+  "method": "435개 건물 외곽과 대장 높이 +0.9m를 확인했다. 높이 미상인 도형은 높이에 관계없이 걸러냈다. 수목은 도시 GLB 수관과 줄기, 조경 수목의 중심과 render_trees 배율, Zelkova 근경·원경 최대 반경에 수평 10cm와 수직 여유를 더해 검사했다. 실화면이나 렌더 확인은 별도다.",
+  "trees": 774,
+  "zelkovaMaxRadiusM": [
+    3.0118093490600586,
+    3.053734302520752
+  ],
+  "records": {
+    "B_415": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail1-entry-review.json",
+      "sha256": "81ac79e5311297cca1edbbf633194f650346072b8351dfadd4acaca44de429fc",
+      "existing": 4,
+      "views": {
+        "gail415-roof": {
+          "probes": 25,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -299.56859999999676,
+            471.24430000004844,
+            40.4756
+          ],
+          "focusENU": [
+            -283.23399999999674,
+            485.95200000004843,
+            9.923000000000004
+          ],
+          "buildingGap": 13.091,
+          "angularGapDeg": 65.33
+        },
+        "gail415-side": {
+          "probes": 27,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -270.23399999999674,
+            485.95200000004843,
+            10.523000000000003
+          ],
+          "focusENU": [
+            -277.67399999999674,
+            485.3320000000484,
+            6.793000000000003
+          ],
+          "buildingGap": 1.667,
+          "angularGapDeg": 74.46
+        }
+      }
+    },
+    "B_5662": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail1-entry-review.json",
+      "sha256": "81ac79e5311297cca1edbbf633194f650346072b8351dfadd4acaca44de429fc",
+      "existing": 6,
+      "views": {
+        "gail5662-roof": {
+          "probes": 29,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -302.6110999999865,
+            541.254199999946,
+            52.319700000000005
+          ],
+          "focusENU": [
+            -282.5229999999865,
+            524.841999999946,
+            15.2733
+          ],
+          "buildingGap": 4.04,
+          "angularGapDeg": 64.58
+        },
+        "gail5662-rear": {
+          "probes": 30,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -271.7207999999865,
+            504.310999999946,
+            15.618400000000001
+          ],
+          "focusENU": [
+            -280.8075999999865,
+            521.581699999946,
+            10.389300000000002
+          ],
+          "buildingGap": 14.968,
+          "angularGapDeg": 41.52
+        }
+      }
+    },
+    "B_3887": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail1-ten-review.json",
+      "sha256": "d4e63f6ff24582aa7eae15add923dc4a744d6ee654465aac308da9e675fd7dd6",
+      "existing": 6,
+      "views": {
+        "gail3887-roof": {
+          "probes": 25,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -278.6081000000065,
+            568.6977999999636,
+            50.9709
+          ],
+          "focusENU": [
+            -258.9070000000065,
+            554.5359999999637,
+            16.3198
+          ],
+          "buildingGap": 6.963,
+          "angularGapDeg": 54.94
+        },
+        "gail3887-side": {
+          "probes": 33,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -261.2898000000065,
+            534.2824999999636,
+            16.4056
+          ],
+          "focusENU": [
+            -259.22240000000653,
+            551.8548999999637,
+            11.6646
+          ],
+          "buildingGap": 4.563,
+          "angularGapDeg": 92.65
+        }
+      }
+    },
+    "B_7650": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail1-ten-review.json",
+      "sha256": "d4e63f6ff24582aa7eae15add923dc4a744d6ee654465aac308da9e675fd7dd6",
+      "existing": 3,
+      "views": {
+        "gail7650-roof": {
+          "probes": 38,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -290.2192999999953,
+            563.4853999999776,
+            59.8971
+          ],
+          "focusENU": [
+            -272.86999999999534,
+            536.5509999999776,
+            14.141500000000004
+          ],
+          "buildingGap": 18.764,
+          "angularGapDeg": 66.16
+        },
+        "gail7650-rear": {
+          "probes": 33,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -255.51699999999533,
+            530.1617999999777,
+            14.077300000000003
+          ],
+          "focusENU": [
+            -269.62319999999534,
+            535.3555999999777,
+            10.049500000000004
+          ],
+          "buildingGap": 11.207,
+          "angularGapDeg": 103.32
+        },
+        "gail7650-side": {
+          "probes": 27,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -254.43009999999535,
+            546.6828999999776,
+            14.550800000000004
+          ],
+          "focusENU": [
+            -269.15309999999533,
+            538.5932999999776,
+            10.049500000000004
+          ],
+          "buildingGap": 2.95,
+          "angularGapDeg": 47.23
+        }
+      }
+    },
+    "B_8311": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail1-woods-review.json",
+      "sha256": "3b41ffa40167a4ee4433e82f6890db77e89b2b37119a20fc19354c83e977c3a7",
+      "existing": 6,
+      "views": {
+        "gail8311-roof": {
+          "probes": 31,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -296.77380000000744,
+            588.4653999999459,
+            69.95750000000001
+          ],
+          "focusENU": [
+            -264.35800000000745,
+            572.091999999946,
+            18.0924
+          ],
+          "buildingGap": 19.699,
+          "angularGapDeg": 61.83
+        },
+        "gail8311-side": {
+          "probes": 30,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -262.23120000000745,
+            593.035499999946,
+            23.024500000000003
+          ],
+          "focusENU": [
+            -263.93720000000746,
+            576.235899999946,
+            12.878400000000003
+          ],
+          "buildingGap": 1.125,
+          "angularGapDeg": 44.61
+        }
+      }
+    },
+    "B_416": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail1-woods-review.json",
+      "sha256": "3b41ffa40167a4ee4433e82f6890db77e89b2b37119a20fc19354c83e977c3a7",
+      "existing": 7,
+      "views": {
+        "gail416-roof": {
+          "probes": 34,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -298.6504999999886,
+            634.3332999999525,
+            53.0261
+          ],
+          "focusENU": [
+            -274.5689999999886,
+            622.1239999999525,
+            14.4665
+          ],
+          "buildingGap": 1.029,
+          "angularGapDeg": 59.61
+        },
+        "gail416-side": {
+          "probes": 27,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -275.3875999999886,
+            644.2908999999524,
+            15.7428
+          ],
+          "focusENU": [
+            -274.7269999999886,
+            626.4030999999525,
+            10.9465
+          ],
+          "buildingGap": 12.121,
+          "angularGapDeg": 61.27
+        }
+      }
+    },
+    "B_896": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail-villas-review.json",
+      "sha256": "f363cd8850c83eeb1bbe3933070d2feda9d356f7af128035194fcdfe7f34e3df",
+      "existing": 4,
+      "views": {
+        "gail896-roof": {
+          "probes": 37,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            50.29090000000582,
+            501.3373999999646,
+            81.67760000000001
+          ],
+          "focusENU": [
+            7.350000000005821,
+            511.4869999999646,
+            18.661900000000003
+          ],
+          "buildingGap": 23.479,
+          "angularGapDeg": 62.41
+        },
+        "gail896-side": {
+          "probes": 27,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -3.21369999999418,
+            549.0647999999646,
+            21.770500000000002
+          ],
+          "focusENU": [
+            5.960800000005821,
+            516.4287999999646,
+            12.686700000000002
+          ],
+          "buildingGap": 16.902,
+          "angularGapDeg": 91.72
+        }
+      }
+    },
+    "B_7847": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail-villas-review.json",
+      "sha256": "f363cd8850c83eeb1bbe3933070d2feda9d356f7af128035194fcdfe7f34e3df",
+      "existing": 6,
+      "views": {
+        "gail7847-roof": {
+          "probes": 18,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            5.735999999988358,
+            573.5047999999637,
+            56.1681
+          ],
+          "focusENU": [
+            6.1749999999883585,
+            596.7859999999637,
+            22.913200000000003
+          ],
+          "buildingGap": 14.792,
+          "angularGapDeg": 72.36
+        },
+        "gail7847-rear": {
+          "probes": 33,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            3.2556999999883587,
+            610.6154999999637,
+            24.330900000000003
+          ],
+          "focusENU": [
+            5.777299999988358,
+            598.6700999999637,
+            16.995200000000004
+          ],
+          "buildingGap": 9.597,
+          "angularGapDeg": 93.28
+        }
+      }
+    },
+    "B_897": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail-galleries-review.json",
+      "sha256": "6358945cf59e65f7a10257aa162e62b58c0ea2552aefe71c26628309c5bea0b0",
+      "existing": 7,
+      "views": {
+        "gail897-roof": {
+          "probes": 36,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -11.81799999999977,
+            539.9177999999441,
+            80.46050000000001
+          ],
+          "focusENU": [
+            28.269000000000233,
+            538.8149999999441,
+            23.188700000000008
+          ],
+          "buildingGap": 5.485,
+          "angularGapDeg": 63.99
+        },
+        "gail897-rear": {
+          "probes": 24,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            65.30090000000024,
+            558.0302999999441,
+            25.934300000000007
+          ],
+          "focusENU": [
+            35.289800000000234,
+            542.4579999999441,
+            16.874700000000008
+          ],
+          "buildingGap": 23.417,
+          "angularGapDeg": 56.56
+        }
+      }
+    },
+    "B_3051": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/gail-galleries-review.json",
+      "sha256": "6358945cf59e65f7a10257aa162e62b58c0ea2552aefe71c26628309c5bea0b0",
+      "existing": 6,
+      "views": {
+        "gail3051-roof": {
+          "probes": 35,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -76.3517000000028,
+            415.09329999996,
+            51.9056
+          ],
+          "focusENU": [
+            -47.853000000002794,
+            414.48199999995995,
+            11.195799999999998
+          ],
+          "buildingGap": 1.669,
+          "angularGapDeg": 66.55
+        },
+        "gail3051-rear": {
+          "probes": 33,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -21.603900000002795,
+            428.30459999996,
+            14.905999999999997
+          ],
+          "focusENU": [
+            -45.188900000002796,
+            415.88489999995994,
+            7.763799999999998
+          ],
+          "buildingGap": 18.797,
+          "angularGapDeg": 105.82
+        }
+      }
+    },
+    "B_8804": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/spring-village-review.json",
+      "sha256": "f2adfd7d6b6e961daf2397314a8debc768b7d31a83b3018bd180ad72f45de3c3",
+      "existing": 5,
+      "views": {
+        "gail8804-roof": {
+          "probes": 26,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            30.62279999998766,
+            454.7341000000121,
+            64.7147
+          ],
+          "focusENU": [
+            19.74299999998766,
+            422.2380000000121,
+            15.773499999999999
+          ],
+          "buildingGap": 9.819,
+          "angularGapDeg": 69.21
+        },
+        "gail8804-rear": {
+          "probes": 30,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            32.07519999998766,
+            404.2874000000121,
+            16.196399999999997
+          ],
+          "focusENU": [
+            22.02249999998766,
+            418.9200000000121,
+            11.439499999999999
+          ],
+          "buildingGap": 13.694,
+          "angularGapDeg": 96.97
+        }
+      }
+    },
+    "B_8805": {
+      "source": "apps/blender/review-queue/20261216-gail/r2/sources/spring-village-review.json",
+      "sha256": "f2adfd7d6b6e961daf2397314a8debc768b7d31a83b3018bd180ad72f45de3c3",
+      "existing": 5,
+      "views": {
+        "gail8805-roof": {
+          "probes": 34,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            32.34089999999558,
+            471.81420000004096,
+            72.83070000000001
+          ],
+          "focusENU": [
+            35.763999999995576,
+            433.094000000041,
+            17.3169
+          ],
+          "buildingGap": 4.409,
+          "angularGapDeg": 62.12
+        },
+        "gail8805-rear": {
+          "probes": 21,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            39.81929999999558,
+            410.217200000041,
+            27.461100000000002
+          ],
+          "focusENU": [
+            36.702299999995574,
+            427.80060000004096,
+            12.4769
+          ],
+          "buildingGap": 10.438,
+          "angularGapDeg": 84.9
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "dateKST": "2026-12-17",
+  "version": 29,
+  "public": {
+    "visibility": "public",
+    "project": "appgprj_LOCAL",
+    "version": 29,
+    "versionId": "appgprj_LOCAL~appgver_LOCAL",
+    "commit": "e3fdb83152ee0343009709a71b5e6fa2d2dcb547",
+    "hostedTarHash": "sha256:cbc18c96f7569e24b7cbab2658cb6887a3b5807e46e47aa7b82ababcda2cb78b",
+    "archivedFiles": 487,
+    "deploymentId": "appgdep_LOCAL",
+    "status": "succeeded",
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site",
+    "archiveSHA256": "93210a5f9ac3ab23bf6b5a8e0246956f252421bb03cc44b991a7c3d4035b5601",
+    "testedSHA256": "64c4862b74eb07fcdd10ec0775c53d389362aa10e4ae2d18d01a60fef23622d1",
+    "staticBytes": 263564399,
+    "staticFiles": 486,
+    "maxFileBytes": 13408839,
+    "cityPieces": 15,
+    "decodedBytes": 240196400,
+    "decodedSHA256": "7773ca631d0148752e06a49eb26c1b7a4ac1bc3009f84280cbd547747f9ec62a",
+    "compression": "zstd",
+    "compressedBytes": 101618138,
+    "catalog": "assets/blend-index-6d281ed00ef201d4b682.json",
+    "blenderFiles": 371,
+    "sharedFrames": 14,
+    "blendIndexVersion": 2,
+    "blenderBytes": 156028240,
+    "expandedBytes": 264443904,
+    "availableBytes": 3991552,
+    "anonymousRequests": 487,
+    "anonymousBytes": 263597402,
+    "anonymousBlenderFiles": 371
+  },
+  "gis": {
+    "changedStarts": [],
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750
+    ],
+    "bodies": 435,
+    "unmodifiedNodes": 11103,
+    "unmodifiedTriangles": 6991109,
+    "sha256": {
+      "Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+      "map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+      "walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+      "walk-grid.bin": "039cd93fb68607d693c28d9e7b9754754f751e5ebe8c02685d13bb343e2d872d",
+      "stops.json": "99d838a3f871742b9886deb630842e2c426cf75c88cb515793bac928c657aa22",
+      "daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "Gwacheon-buildings.zip": "6ac03addf186f862e563c9f99031b26f3e58d97e084e82e44ea05c734a6cb72d"
+    },
+    "walkableCells": 2232551,
+    "checkedRoutes": 870,
+    "referencePairs": 16900
+  },
+  "blender": {
+    "batch": "20261216-nagil",
+    "revision": "r2",
+    "manifestSHA256": "6f5cd810afde33372f2aa667065d6dd954f7bc17b2309e5db24a29c285f496e9",
+    "sourceDistrictSHA256": "1f76537f9e9f15ef196f7543a309621c449fb97a0b9fa4728bea8ff4ac948a90",
+    "renderCount": 34,
+    "buildings": [
+      {
+        "id": "B_446",
+        "address": "가일로 10-1",
+        "reviewDecisionSHA256": "20a29c5a900a56694403572489e08429c5cc680d598efd19258cb5dc5ee4e5a0",
+        "individualSHA256": "9f0ac3c336c9721067117adb079e181b64e5db3b7538cd4d7d0f3299bf150c64",
+        "reviewedAt": "2026-12-17T02:10:28.106223+00:00",
+        "reviewNote": "네이버 4월과 카카오 1211805538·5535·5547을 r2 다섯 시점에 대조했다. 노란 정면의 가로 창과 파란 상단부, 옥탑·통풍 격자, 왼쪽 유리문과 분홍 판 사이 노란 문, 동쪽 넓은 처마를 확인했다. 원래 간판을 유지했다. 사진보다 노랑의 채도가 낮고 간판은 단색 근사다. 가림막과 후면·현수막은 추가하지 않고 판독한 입면만 승인한다.",
+        "renders": {
+          "renders/B_446/ten-east.png": "31ea784e18f43428e8e0fbe15225ea457a007ab6d1e213f08e0ec291a3f791cd",
+          "renders/B_446/ten-front.png": "2f9c3674f055766afdf824fca15ccebc9e60517c1566363fc1109194bec90b29",
+          "renders/B_446/ten-lower.png": "7ef823d67f0575add83b44cf5e6e07dd9b633344eacafb84635ca08442965f28",
+          "renders/B_446/ten-rear.png": "2d585fd6a576d1e4c732abfcf626235179bc6abfb49023e3977044b72aada536",
+          "renders/B_446/ten-roof.png": "d8c631d8a752a55475d274a79e106226ddf1b725a502467e2b2bdd44548eeba8"
+        },
+        "sourceModule": "gail_ten",
+        "limits": "현장 치수와 공개 준공 도면은 미확보다. 키움어린이집 간판 원문·위치·글꼴 호출을 유지하고 작은 로고와 현수막, 차량, 가림 시설은 복제하지 않았다. 표지의 색은 기존 단색이며 하단 분홍은 공통 무광 Crimson 근사다. 색상·벽 두께·창의 폭과 돌출 길이는 추정이다. 동면의 흰 면을 출입구로 확정하지 않았다. 동면의 기존 추정 창은 확인한 넓은 황색 벽과 상단 띠에 맞추어 제거했고 실제 영상의 하부는 타이어와 이웃 시설에 가려져 있어 무창 여부를 확정할 수 없다. 서면 저층과 북면은 유지한다. 별도 유도 시설이나 새 보행 경로를 만들지 않았다.",
+        "titleHeightM": 10.9,
+        "estimatedGroundM": 62.8844,
+        "coordinates": [
+          198539.057,
+          535216.224
+        ],
+        "register": "11081904",
+        "floors": 2,
+        "restoredSHA256": "4a127db43080aed62962cb5bf2552bb6f6ca11f995ea4d78873a626f38495d1e",
+        "restoredBytes": 278733
+      },
+      {
+        "id": "B_12096",
+        "address": "과천대로6나길 80",
+        "reviewDecisionSHA256": "dcebf13d0574f07b1a217213fe034c618e9b43d8c08cad6f84b1564b1e4c2188",
+        "individualSHA256": "b1bc8b6cdd4daf6580458149995ad8557b2214664e18c5a6e3bb7e2f2a0d0c93",
+        "reviewedAt": "2026-12-17T02:14:44.066418+00:00",
+        "reviewNote": "네이버 4월과 카카오 1211808112 북쪽, 7958·7960 서쪽에서 갈현파크뷰·80, 기존 TIGER VAPE 부품과 북측 세로 표지, 서측의 두 점포 글자와 노란 차양·돌출 표지를 구분했다. 난간과 상부 모서리를 비교했고 이웃 건물에 가린 후면 구도를 고각으로 교체했다. 후면 하부, 천막·테이블과 내부 통행은 미확인이다. 확인된 외벽을 승인하고 상호는 촬영 시점 표기로 제한한다.",
+        "renders": {
+          "renders/B_12096/parkview-back-high.png": "5c128e1fb8f6ac2e91d29de667f1b0e1ed0df36a62bd250b768f71d73a1b8b21",
+          "renders/B_12096/parkview-blade.png": "68271fc36f23e5adcd69962c0a6d86e3289f9849070d1668fd590a2bbdf62d4d",
+          "renders/B_12096/parkview-corner.png": "0be6acf73972aa8a692e94f189cf2fa9bc9c7303ac77c3fc5a68b187eeb0d4a3",
+          "renders/B_12096/parkview-door.png": "e393292f9ab6ecf8c3a35d3be74978489dc1de2eac47be918332867e8c7d7beb",
+          "renders/B_12096/parkview-north.png": "059dc89963cc5bbbc03b1f7669448dbc41cb409d576ed9641c17189442239af9",
+          "renders/B_12096/parkview-west-grilles.png": "67a56d5804e0057a030534d598bd262388bdd26b81a67cdd2a0603afd3109163",
+          "renders/B_12096/parkview-west-signs.png": "a2055a58354e0e033341960c48ab918299576adc7233071fa696e81476fa27a4",
+          "renders/B_12096/parkview-west.png": "fa6390975050c90d34266ba2e5f3a9cb3e08cecca01dfcd0ed24675f52ca532d",
+          "renders/B_12096/top-12096.png": "9f0e6da1a44ea60d8a65068575ecb9e948fb2d5d7fd13c44be53dfa244c9eaf5"
+        },
+        "sourceModule": "nagil_parkview_details",
+        "limits": "재게시 면적은 용도 확인에만 사용했다. 외벽·창·철제 난간·차양·표지 치수와 채색은 사진 비례 및 지적 경계 안의 추정이다. 건물 원형을 유지해 실제 주차부 관통과 실내 진입을 만들지 않았다. 서측 외부 테이블과 길 쪽 낮은 난간은 설치 위치·통행 폭 미확인으로 보류했다. 광고 문구·전화번호·이동 물품과 미확인 후면 창은 추가하지 않았다.",
+        "titleHeightM": 18.75,
+        "estimatedGroundM": 53.4924,
+        "coordinates": [
+          198635.49,
+          534663.175
+        ],
+        "register": "1000000000000002655138",
+        "floors": 4,
+        "restoredSHA256": "ace21f6be711d2306a9abbf52bdd022937c95068454c9e06659f9632242eb0f2",
+        "restoredBytes": 1565916
+      },
+      {
+        "id": "B_12734",
+        "address": "과천대로6나길 78-7",
+        "reviewDecisionSHA256": "af848ee80b33f5d42f37f5efb94e21f8f13f0fb32b66b3defa0c456e59c749d7",
+        "individualSHA256": "cbbdfdada2cf82fb47e567cbd18ee90e690920c1513711506f34b1ea2e745ba1",
+        "reviewedAt": "2026-12-17T02:15:49.085961+00:00",
+        "reviewNote": "카카오 1211807962 134° 및 7964·7966의 사선과 네이버 4월을 r2 여섯 장에 대조했다. 기둥 노란 주소판, 우편함과 짙은 상단 띠, 세로로 긴 창과 모서리 가로창을 구분했다. 측면은 전신주 너머만 참고했다. 후면과 지붕설비·주차부 내부, 상호는 미확인이며 지도 이름을 입면에 새기지 않았다.",
+        "renders": {
+          "renders/B_12734/moy-base.png": "ece538b0dcb990905e243bb12db7dc82065f7550ab6ab096ab19de8dfbfa3061",
+          "renders/B_12734/moy-front.png": "b73887de565789dd8580b4885f8ea84a109d2703b67d3e1d4720e51e1d781932",
+          "renders/B_12734/moy-glass.png": "59dc534129b2409465267fe4d2444a929c4e385c59b64d4ce535e805ca0bdc6c",
+          "renders/B_12734/moy-rear.png": "f455a3eb2d39c7673e09b1b0ba7d853592d9338beee47fa6664769582fd1b337",
+          "renders/B_12734/moy-side.png": "c7c280d1a02c28787e2d8e3e6dd9122a1b7205b9ecce903f25e2dc1f61dec85d",
+          "renders/B_12734/top-12734.png": "22a0a6ebc642085fe64104f33e77e40cbe845742aa56ee876a2ed412c77ab117"
+        },
+        "sourceModule": "nagil_parkview_details",
+        "limits": "출입구·우편함·슬랫·창과 유리블록 크기 및 개수는 추정이다. 사진에서 창 하단과 분리된 돌출 난간은 확인되지 않는다. 대장의 MOYEORA와 동 표기 MOYERA를 구분하며 글자를 외벽에 넣지 않았다. 차량, 임대 전단·전화번호, 가린 출입문의 개폐는 재현하지 않았다. 점포 면적은 용도만 대조했다.",
+        "titleHeightM": 20.65,
+        "estimatedGroundM": 52.7929,
+        "coordinates": [
+          198622.271,
+          534639.434
+        ],
+        "register": "1000000000000004911192",
+        "floors": 4,
+        "restoredSHA256": "2f717c9f959982eb9d750292b108d4dc78fd0aa4fd139889b423ac666da2acfc",
+        "restoredBytes": 613143
+      },
+      {
+        "id": "B_13391",
+        "address": "과천대로6나길 129",
+        "reviewDecisionSHA256": "f1d5b9759b3910fd6497d52151c075ac85c3c59d47c1100cbeb9a7693d89c822",
+        "individualSHA256": "6360a4c5c4dad7b17da9504902b959044b64c4b800e721d07f121dc2f5fc0887",
+        "reviewedAt": "2026-12-17T02:19:59.441420+00:00",
+        "reviewNote": "네이버 2026.04와 카카오 2026.06의 비대칭 두 검은 창띠·현관 수평띠·꺾인 측벽·돌출 다락과 박공을 chu-front, chu-door, chu-north, chuwon-side, chuwon-fold 및 상공에서 대조했다. 7개 저면 정점과 대장 12.56m를 지켰다. 이웃에 가린 두 시점은 제외했다. 후면 기존 창, 판재 폭과 계량기, 다락 깊이·가로창 치수는 실물 확정에서 제외한다.",
+        "renders": {
+          "renders/B_13391/chu-back.png": "d545f9952db70d995538e3903af2f12828bc4ab9ce59ac3365cd170f8c8247c6",
+          "renders/B_13391/chu-door.png": "22a00c3465aef0c53c4d27e20ff43d110b375a6cca2c7fa710be1edfb8740362",
+          "renders/B_13391/chu-front.png": "af2ffae2bee046f548d71668b0c4d077854842af018852185a0b8226777de1b2",
+          "renders/B_13391/chu-north.png": "ace4e9dbf42658b506e701ff23e045c79f0d630738524ecdafb70c08964025c9",
+          "renders/B_13391/chuwon-fold.png": "29bae2f623714903521baf4f8e36ea8c78e08aa73423dc47e7d2251b61f1930a",
+          "renders/B_13391/chuwon-side.png": "9ea94eb78557ad287b1451e6d215090fe204a24512c08198843ed079a2a8fa4a",
+          "renders/B_13391/top-13391.png": "b2dfd5168af2a4d052a14d5948285bd40283b5666dcb4ac797e37fba01c32384"
+        },
+        "sourceModule": "nagil_gables",
+        "limits": "대장 3층·12.56m, 기존 7개 저면 정점과 기단을 유지했다. 창틀·개폐·판재 폭·물받이와 계량기 수·치수는 영상 비례 추정이다. 다락을 별도 층으로 세지 않는다. 꺾인 끝 가로창의 폭은 시점에 따라 가려져 추정했다. 대장명과 불명확한 표찰은 간판으로 옮기지 않았다.",
+        "titleHeightM": 12.56,
+        "estimatedGroundM": 51.7228,
+        "coordinates": [
+          198700.819,
+          534498.314
+        ],
+        "register": "1000000000000005557603",
+        "floors": 3,
+        "restoredSHA256": "45cfa9e8a956f0307baf7e53433e4666be496216ac3d415aaf28fa5eafca95be",
+        "restoredBytes": 311213
+      },
+      {
+        "id": "B_14234",
+        "address": "과천대로6나길 131",
+        "reviewDecisionSHA256": "924305870fc289763ccc8108a595f85fad0682640ff2d86b0d56d26fbd833873",
+        "individualSHA256": "e8996a3b3380b6b993a672d4a0ce892074a376fcd0731f484d8115359be1d6c0",
+        "reviewedAt": "2026-12-17T02:21:10.950078+00:00",
+        "reviewNote": "네이버 2026.04와 카카오 2026.06에서 좁고 넓은 검은 창의 엇갈림, 어두운 저층 벽돌·왼쪽 현관·오른쪽 주차부, 옆 무창 벽을 osu-front, entrance, parking, northwest와 맞췄다. 옥상과 후면은 상공 및 반대편에서 간섭을 확인했다. 대장 13.75m와 기존 바닥, 주차부 충돌을 유지하고 가려진 후면과 실제 옥상 단차·주차 깊이는 미확인으로 남긴다.",
+        "renders": {
+          "renders/B_14234/osu-back.png": "6dd1f3a36f2535c20632721c51e6ba861fa4b2cacc0707aac45deebebabb4658",
+          "renders/B_14234/osu-entrance.png": "0733612decbc49bb3d8783bf7fe7f06fbe24e7b13c27de19575a14f0cbccbf1f",
+          "renders/B_14234/osu-front.png": "3fd1d4d5980d3e462ab4e2e321aedf2fc944626409a786c119a03491d14b77d2",
+          "renders/B_14234/osu-northwest.png": "103ec16b0502114a43783da21cef717b06bc2edcc01a7079fefb46e17336eb95",
+          "renders/B_14234/osu-parking.png": "e050b997ad54348cda99050e56877415a67efc052ea0bd6ce472680ae707153b",
+          "renders/B_14234/osu-top.png": "6685d1ef27ac7a21ea6b41c045f07b6a3786b9b3a4de0d803effb65c149ffc00",
+          "renders/B_14234/top-14234.png": "aebc768d95f47499471fe74d341314c2fcabb424e8dadd3868e8c8bca705d18c"
+        },
+        "sourceModule": "nagil_gables",
+        "limits": "3층·대장 높이 13.75m와 수평 본체·기단·기존 설비·충돌을 유지했다. 주차장 안쪽을 열거나 주차·보행 경로를 추가하지 않았다. 주차부 깊이, 기준 턱과 창 높이, 돌기 용도, 난간 분할은 추정이다. 거리뷰에서 보이는 뒤쪽 낮은 단과 수평 본체가 일치하지 않아 전체 지붕과 후면은 보류한다. 표찰·대장명은 간판으로 추가하지 않았다.",
+        "titleHeightM": 13.75,
+        "estimatedGroundM": 51.5477,
+        "coordinates": [
+          198687.635,
+          534507.883
+        ],
+        "register": "1000000000000006806162",
+        "floors": 3,
+        "restoredSHA256": "e34b836c8a13cf88220d6d7cfd714413abaa5699739f6001e6800c15fb98ca1a",
+        "restoredBytes": 244771
+      }
+    ],
+    "held": [
+      "B_5698",
+      "B_12473"
+    ],
+    "heldReviews": [
+      {
+        "id": "B_5698",
+        "address": "가일로 12",
+        "reviewDecisionSHA256": "0571b47c1d5fddd837d2fb069d5d58ed1eb8b6ad801536d5f9f64b5f6133bdc9",
+        "individualSHA256": "fa481a3c792e022445b7bc7cc9e444511a067028056f2bded0e2449d234b8917",
+        "reviewedAt": "2026-12-17T02:12:24.642437+00:00",
+        "reviewNote": "네이버 4월과 카카오 1211805532·1990·5538의 서쪽 차고와 식재, 남측 벽돌·창은 일부 일치한다. 수목에 막힌 구도는 제외하고 북측 고각과 남동측으로 다시 확인했다. 공시 도형은 장방형이고 배치도상 남쪽 본채 선이 약 3.45m 떨어져 있어 현 상태에서는 마당과 담장·상부 후퇴부가 실물보다 납작하게 붙어 보인다. 대지와 GIS 본체의 대응을 재검하기 전까지 이관과 보행 장애물 변경을 보류한다.",
+        "renders": {
+          "renders/B_5698/twelve-back-high.png": "e6c76b2aa8d193da4e95c614f1daf68511a182d21e4b1c713d98440091ce7de2",
+          "renders/B_5698/twelve-front.png": "5289cff6e26bded15799e5cc9ce25d34957509297e2d9addcee230ff375b9069",
+          "renders/B_5698/twelve-roof.png": "49ceda0aba660ed615fce57b63f25b80ce5ae1794b941d5d3faa8570e03ed939",
+          "renders/B_5698/twelve-southeast.png": "e498d389459b26b6915ddbc2bd7dc19923f33e5038067f5cae95ca7c2b89e0c2",
+          "renders/B_5698/twelve-wall.png": "986e0fd6089dadde639e1e20eb4d4c36e6a98e3cc1a6acc5f160a496a978683d",
+          "renders/B_5698/twelve-west.png": "65d5b92c5a526ad8d86cbefffd8057d04156d01f599fe5598be4f3d51ea11f4a"
+        },
+        "sourceModule": "gail_ten",
+        "limits": "협회 작품 기록의 2013은 수상년도다. 대한경제의 2014-09-17 기사는 설계·시공 기록으로 활용했다. 기사에 함께 실린 제주 사진은 사용하지 않았다. 공개 배치도의 지적도 정합에서 본채 남쪽 면과 GIS 외곽 간 거리가 약 3.45m이고 남동쪽 마당 일부가 도형에 겹친다. 도로측 본채와 동쪽 후퇴부의 차이를 입면에만 반영했다. 외곽·위치·기단·대장 높이와 옥상, 담장의 기존 수평 충돌 범위를 변경하지 않았다. 입면의 창과 난간의 치수·색, 담장 표고와 담쟁이, 상부 후퇴는 실측 전 추정으로 둔다. 도면에 없는 공간을 새 통행로로 열지 않았다."
+      },
+      {
+        "id": "B_12473",
+        "address": "과천대로6나길 149",
+        "reviewDecisionSHA256": "4ef2b17fa8c3fa41252f0addcdbe1f28010f3c03c441fb11cf523a1da5142f0d",
+        "individualSHA256": "9f3e526185a606a2549336c5415f736a49d022b084a1ac6c7a70764a4a1e48b3",
+        "reviewedAt": "2026-12-17T02:22:37.913785+00:00",
+        "reviewNote": "네이버 2026.04와 카카오 2026.06의 전면 아치와 좁은 가로창, 측면 박공과 장단창, CU 전면·돌출 간판을 mokha-arch, cu, east, sign에서 대조했다. 반대편과 상공은 간섭 확인용이다. r2의 측면 보라색 받침 Elevation_Violet는 이관 허용 범위와 맞지 않는다. 원래 여섯 부품을 유지한 채 받침만 별도 레이어로 분리한 새 사본을 재검한다. 주차 내부와 가려진 설비는 보류한다.",
+        "renders": {
+          "renders/B_12473/mokha-arch.png": "9b608b125af565eede9cfb1a88b55bc70eb774be3ac6920226198a990b574275",
+          "renders/B_12473/mokha-cu.png": "68e13623d4d45754dff7239c027036283ded84aadb24cae8830f57e772dc27f2",
+          "renders/B_12473/mokha-east.png": "b922bf3e9f78f2c7661e59ea1faa2c43c4fdb04dafd4857391ef8c988e694da3",
+          "renders/B_12473/mokha-sign.png": "513280e247eade080b33a5ffd10a0bc22505ad2fd472bca19eaafe76dcb095f5",
+          "renders/B_12473/return-12473.png": "77956e6328942e0f6c54f14a0222d52da9e75708564ac63ebc59d8b55f61e36d",
+          "renders/B_12473/top-12473.png": "f2a60608c035fc4e4e2ae893d7773770b6ff4c0a15986f956b5085fc8c60ce51"
+        },
+        "sourceModule": "nagil_mokha",
+        "limits": "점포 띠의 길이·짧은 창의 폭·윗층 박공의 깊이·난간 두께는 화면 비례 추정이다. 광원에 가린 옥상 기기와 지점명은 확정하지 않았다. 서측 끝의 원본 건물과 필지 차이 약 0.043㎡는 유지한다. 기단·외곽과 기존 충돌선은 유지했다. 실내나 주차 동선을 열지 않는다."
+      }
+    ],
+    "pending": [
+      "B_13151",
+      "B_12254",
+      "B_12057"
+    ],
+    "stageSHA256": "60eede6792c9c72e9bef56a940ae8728423596d5683ec9ba1695dd43561e5c3d",
+    "masterSHA256": "4573eb603e3d2a581b917c5912504266194196bb76093109dfb036e86b247c9d",
+    "reopened": 371,
+    "baselineSHA256": "5d8dd839b768855043f0d11c22aa053d1d8e38fc9c6180961bb328acf2ba17df",
+    "priorMasterSHA256": "605d63e85bbfc773fda42ae721c0d42914b0a4a089cf5d0fbb5ae638a67a2000"
+  },
+  "checks": {
+    "gallery.log": "035007720c4606494619897d16c3299094ead2868d0b3cf6e595d5c989076470",
+    "gallery-test.log": "035007720c4606494619897d16c3299094ead2868d0b3cf6e595d5c989076470",
+    "stage.log": "73328e7ed460b8c60d66d0fedaa1ef2c002c351f23df6ef13776edf4f3e02e28",
+    "partial.log": "03717dbc19530fd8673fdda878f9bc46c41763365daf9f2674f9e12817d758c2",
+    "import.log": "0bf2dd74058a59b8d02bdd4f821c0818bd95e1ed0437e9ef91b343c74272c7c8",
+    "dry.log": "2c6834161ebd92487a83e2d6d24fad1f189fa46c711fbc70a87581a73f264117",
+    "report.log": "163fb7d6d69c4641617f0f5094ddd6a71077e8f27517236eda813cb917dcbcb3",
+    "individual.log": "74acd2c5d0cb0f4e98ed7e403439c80ce30784c1b3de2d325b96ed296cbb92b2",
+    "replay.log": "8628ef432614251683ffe507e0a419670395d08c254a505a484243b65a53007c",
+    "compare.log": "8628ef432614251683ffe507e0a419670395d08c254a505a484243b65a53007c",
+    "contact.log": "724761344315674ab06da3292323bb2cbb10771a2ce55c5030743274578ec51f",
+    "roads.log": "324646b5b54cfb787cf5c134159c93a521555710dc87e4b46b56127e21821b8f",
+    "rivers.log": "7e683d4b1483e374cd1f2a45f9bb5301b69db58a301e68fc96572c227dd6a3cd",
+    "frontages.log": "c544514264619e7d0d29961db4850959c6ee59f78243c58425105279cd20b9fc",
+    "obstacles.log": "8947b194879ca9ae46121a5ff30c42983b46d3609faa9b9dc416ff0a4df56004",
+    "invariants.log": "0bb740df85d3f5cc3993adc938f6b2129d56ace6b5f243f8275533d685fa72da",
+    "queue.log": "fd6e12f311927512b69dfc2a321b2169f0ff7f7ff3f5a9b879eff983ec63bda6",
+    "texture.log": "dbb55abc2487725c0130753c1e693dc258bf58c02b38fb7cf14e7e2b20275b3a",
+    "blend-smoke.log": "89ee068f0a212668c06ec6b79cf491f5ff388d84d9c341e9779cb8e3782cefcf",
+    "blend-extended.log": "89ee068f0a212668c06ec6b79cf491f5ff388d84d9c341e9779cb8e3782cefcf",
+    "map-build.log": "0548b08df598060e13b5aa4e1388016c9d850c544ae9ea1057ca8d46eee1cf5e",
+    "map-check.log": "e06cca7b6b555232ed0cd7cf4eae50a187ffab58e499350bd9913d8f16a34d4e",
+    "routes.log": "bc4c254a7797b82341cc7634bfa5878b1037aa31d5b4d6e9c97b1c1b6209588f",
+    "zip.log": "2118b4fdaecb005bf216e2fb6d02eaf7c5958100e970fc9293089563931b95ba",
+    "mask.log": "1284ab25c9f3883b3238d5f64a48b717011ff51f8026da7093550c7d356390f6",
+    "model.log": "27245ebfac1a6a2ff8f0f8949db7aa346112b534ba74d62e3be2f86b6d1357f0",
+    "view.log": "f98213129ac87ea0ab6e3a0ac8edf71ae6b9c411363daa39a85cde78856ed43a",
+    "views.log": "56147b167374b74c642d18a33d79ae09a5aaa26866e6685467081b7770c19784",
+    "v28-snapshot.log": "853fcca6e36db397d8e42d9f5cd6af4dd475f1f64a91198664e902b001c89c42",
+    "public.log": "be24aa2d1fed34d905971842f9b00b8322412dc7ebc0a929fbf6c18104219d4e",
+    "expanded.log": "a6f33f7284eda5e17c769c9659bf8f157b8ea90a0353b35f83a6d11b88f9a68d",
+    "download.log": "d57797cd6efd3517ded4e5aa261e368c98874e75f4cdd3f8723fdb26b269dba4",
+    "ids.txt": "4e327b32776727703cb368db25a0982df7c24b8d59ac3130d31fd91dcf6641ad",
+    "site.json": "3fe8c5f527e00f88ee06e53fbf8ed8ccb4887c0446876b25d9146c44aeda3a75",
+    "tested.json": "64c4862b74eb07fcdd10ec0775c53d389362aa10e4ae2d18d01a60fef23622d1",
+    "package.json": "155d7d9ea17a492a9b68e1aff874140bdd0378ba4547a9dd6115c4b7c98389be"
+  }
+}

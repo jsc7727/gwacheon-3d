@@ -1,0 +1,5208 @@
+[
+  {
+    "id": "B_14092",
+    "name": "과천대로5길 24",
+    "address": "과천대로5길 24",
+    "floors": 15,
+    "height": 75.6,
+    "xy": [
+      198269.505,
+      534765.239
+    ],
+    "road": [
+      198237.56,
+      534780.38
+    ],
+    "angle": 115,
+    "distance": 35.4,
+    "naver": "https://map.naver.com/p?c=14135359.171,4496745.050,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41238619,126.98009190"
+  },
+  {
+    "id": "B_12252",
+    "name": "프리즘스퀘어2",
+    "address": "과천대로7길 12",
+    "floors": 14,
+    "height": 73.6,
+    "xy": [
+      198289.097,
+      534916.894
+    ],
+    "road": [
+      198264.01,
+      534872.15
+    ],
+    "angle": 29,
+    "distance": 51.3,
+    "naver": "https://map.naver.com/p?c=14135392.400,4496860.944,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41321311,126.98039040"
+  },
+  {
+    "id": "B_13454",
+    "name": "지에프알앤디",
+    "address": "과천대로7나길 33",
+    "floors": 14,
+    "height": 73.4,
+    "xy": [
+      198060.389,
+      535233.496
+    ],
+    "road": [
+      198069.07,
+      535262.73
+    ],
+    "angle": 197,
+    "distance": 30.5,
+    "naver": "https://map.naver.com/p?c=14135147.161,4497354.126,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41673192,126.97818738"
+  },
+  {
+    "id": "B_13192",
+    "name": "이노스피어",
+    "address": "과천대로12길 140",
+    "floors": 15,
+    "height": 73.32,
+    "xy": [
+      199164.795,
+      534989.669
+    ],
+    "road": [
+      199219.6,
+      534991.92
+    ],
+    "angle": 268,
+    "distance": 54.9,
+    "naver": "https://map.naver.com/p?c=14136593.999,4497012.367,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41429351,126.99118455"
+  },
+  {
+    "id": "B_14091",
+    "name": "과천대로 112",
+    "address": "과천대로 112",
+    "floors": 15,
+    "height": 73.08,
+    "xy": [
+      198367.997,
+      534752.618
+    ],
+    "road": [
+      198327.51,
+      534772.33
+    ],
+    "angle": 116,
+    "distance": 45.0,
+    "naver": "https://map.naver.com/p?c=14135472.281,4496734.908,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41231382,126.98110798"
+  },
+  {
+    "id": "B_1952",
+    "name": "래미안 슈르",
+    "address": "별양로 12",
+    "floors": 23,
+    "height": 66.73,
+    "xy": [
+      199215.878,
+      535472.789
+    ],
+    "road": [
+      199224.64,
+      535401.49
+    ],
+    "angle": 353,
+    "distance": 71.8,
+    "naver": "https://map.naver.com/p?c=14136600.292,4497529.591,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41798381,126.99124107"
+  },
+  {
+    "id": "B_13591",
+    "name": "렉서",
+    "address": "과천대로 111",
+    "floors": 15,
+    "height": 58.4,
+    "xy": [
+      198291.637,
+      534811.749
+    ],
+    "road": [
+      198336.15,
+      534790.07
+    ],
+    "angle": 296,
+    "distance": 49.5,
+    "naver": "https://map.naver.com/p?c=14135483.138,4496757.306,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41247364,126.98120551"
+  },
+  {
+    "id": "B_14351",
+    "name": "과천자이엘라 에디션",
+    "address": "과천대로6가길 39",
+    "floors": 10,
+    "height": 40.84,
+    "xy": [
+      198408.66,
+      534697.525
+    ],
+    "road": [
+      198441.84,
+      534679.47
+    ],
+    "angle": 299,
+    "distance": 37.8,
+    "naver": "https://map.naver.com/p?c=14135616.063,4496617.675,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41147734,126.98239960"
+  },
+  {
+    "id": "B_12251",
+    "name": "프리즘스퀘어1",
+    "address": "과천대로7가길 20",
+    "floors": 6,
+    "height": 35.3,
+    "xy": [
+      198319.295,
+      534989.458
+    ],
+    "road": [
+      198256.45,
+      535005.48
+    ],
+    "angle": 104,
+    "distance": 64.9,
+    "naver": "https://map.naver.com/p?c=14135382.866,4497029.311,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41441441,126.98030476"
+  },
+  {
+    "id": "B_14011",
+    "name": "과천플랫폼",
+    "address": "과천대로7길 85",
+    "floors": 6,
+    "height": 32.7,
+    "xy": [
+      197934.594,
+      535453.426
+    ],
+    "road": [
+      197977.37,
+      535446.39
+    ],
+    "angle": 279,
+    "distance": 43.4,
+    "naver": "https://map.naver.com/p?c=14135031.792,4497586.031,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41838648,126.97715100"
+  },
+  {
+    "id": "B_3171",
+    "name": "과천시정보과학도서관",
+    "address": "중앙로 24",
+    "floors": 4,
+    "height": 28.2,
+    "xy": [
+      199089.763,
+      535485.875
+    ],
+    "road": [
+      198980.23,
+      535532.05
+    ],
+    "angle": 113,
+    "distance": 118.9,
+    "naver": "https://map.naver.com/p?c=14136292.921,4497694.442,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41915995,126.98847992"
+  },
+  {
+    "id": "B_13072",
+    "name": "소호프라자",
+    "address": "과천대로6가길 22",
+    "floors": 6,
+    "height": 28.15,
+    "xy": [
+      198427.17,
+      534601.804
+    ],
+    "road": [
+      198405.89,
+      534613.38
+    ],
+    "angle": 119,
+    "distance": 24.2,
+    "naver": "https://map.naver.com/p?c=14135570.869,4496534.206,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41088177,126.98199362"
+  },
+  {
+    "id": "B_11671",
+    "name": "과천 테라스 원",
+    "address": "과천대로2길 6",
+    "floors": 6,
+    "height": 28.1,
+    "xy": [
+      198215.755,
+      534202.698
+    ],
+    "road": [
+      198221.22,
+      534228.07
+    ],
+    "angle": 192,
+    "distance": 26.0,
+    "naver": "https://map.naver.com/p?c=14135338.774,4496047.608,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40740966,126.97990867"
+  },
+  {
+    "id": "B_11831",
+    "name": "M타워 과천",
+    "address": "과천대로2길 12",
+    "floors": 6,
+    "height": 27.25,
+    "xy": [
+      198257.142,
+      534195.34
+    ],
+    "road": [
+      198262.29,
+      534219.21
+    ],
+    "angle": 192,
+    "distance": 24.4,
+    "naver": "https://map.naver.com/p?c=14135390.410,4496036.440,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40732997,126.98037252"
+  },
+  {
+    "id": "B_12211",
+    "name": "과천 어반프라자",
+    "address": "과천대로6가길 52",
+    "floors": 5,
+    "height": 26.67,
+    "xy": [
+      198498.238,
+      534730.874
+    ],
+    "road": [
+      198476.3,
+      534742.81
+    ],
+    "angle": 119,
+    "distance": 25.0,
+    "naver": "https://map.naver.com/p?c=14135659.372,4496697.662,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41204806,126.98278865"
+  },
+  {
+    "id": "B_12734",
+    "name": "MOYEORA",
+    "address": "과천대로6나길 78-7",
+    "floors": 4,
+    "height": 20.65,
+    "xy": [
+      198622.271,
+      534639.434
+    ],
+    "road": [
+      198609.54,
+      534645.89
+    ],
+    "angle": 117,
+    "distance": 14.3,
+    "naver": "https://map.naver.com/p?c=14135826.935,4496575.308,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41117504,126.98429390"
+  },
+  {
+    "id": "B_12915",
+    "name": "이림홈",
+    "address": "과천대로6마길 18",
+    "floors": 4,
+    "height": 19.65,
+    "xy": [
+      198556.492,
+      534628.209
+    ],
+    "road": [
+      198562.74,
+      534640.03
+    ],
+    "angle": 208,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135768.090,4496567.888,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41112209,126.98376528"
+  },
+  {
+    "id": "B_13431",
+    "name": "과천대로12다길 19",
+    "address": "과천대로12다길 19",
+    "floors": 4,
+    "height": 19.18,
+    "xy": [
+      198870.207,
+      535109.377
+    ],
+    "road": [
+      198870.06,
+      535124.26
+    ],
+    "angle": 179,
+    "distance": 14.9,
+    "naver": "https://map.naver.com/p?c=14136154.435,4497179.442,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41548558,126.98723588"
+  },
+  {
+    "id": "B_13671",
+    "name": "과천대로12길 55",
+    "address": "과천대로12길 55",
+    "floors": 4,
+    "height": 19.09,
+    "xy": [
+      198911.674,
+      535109.187
+    ],
+    "road": [
+      198911.76,
+      535091.23
+    ],
+    "angle": 360,
+    "distance": 18.0,
+    "naver": "https://map.naver.com/p?c=14136206.888,4497137.729,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41518797,126.98770707"
+  },
+  {
+    "id": "B_13091",
+    "name": "갈현동 과천지식정보타운 공공주택지구 단독2 5-4",
+    "address": "과천대로6나길 78-11",
+    "floors": 4,
+    "height": 18.9,
+    "xy": [
+      198615.524,
+      534627.169
+    ],
+    "road": [
+      198603.21,
+      534633.42
+    ],
+    "angle": 117,
+    "distance": 13.8,
+    "naver": "https://map.naver.com/p?c=14135818.978,4496559.552,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41106262,126.98422242"
+  },
+  {
+    "id": "B_12096",
+    "name": "갈현파크뷰",
+    "address": "과천대로6나길 80",
+    "floors": 4,
+    "height": 18.75,
+    "xy": [
+      198635.49,
+      534663.175
+    ],
+    "road": [
+      198640.48,
+      534675.93
+    ],
+    "angle": 201,
+    "distance": 13.7,
+    "naver": "https://map.naver.com/p?c=14135865.841,4496613.242,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41144571,126.98464339"
+  },
+  {
+    "id": "B_12473",
+    "name": "목하",
+    "address": "과천대로6나길 149",
+    "floors": 4,
+    "height": 18.64,
+    "xy": [
+      198598.023,
+      534550.717
+    ],
+    "road": [
+      198605.92,
+      534565.5
+    ],
+    "angle": 208,
+    "distance": 16.8,
+    "naver": "https://map.naver.com/p?c=14135822.401,4496473.791,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41045068,126.98425316"
+  },
+  {
+    "id": "B_12233",
+    "name": "루이스 스테이",
+    "address": "과천대로7마길 3",
+    "floors": 4,
+    "height": 18.6,
+    "xy": [
+      198311.362,
+      535078.555
+    ],
+    "road": [
+      198324.07,
+      535073.98
+    ],
+    "angle": 290,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135467.879,4497115.824,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41503168,126.98106844"
+  },
+  {
+    "id": "B_13012",
+    "name": "갈현동 과천지식정보타운 공공주택지구 단독2 7-1",
+    "address": "과천대로6나길 30",
+    "floors": 4,
+    "height": 18.3,
+    "xy": [
+      198471.245,
+      534619.055
+    ],
+    "road": [
+      198460.79,
+      534624.82
+    ],
+    "angle": 119,
+    "distance": 11.9,
+    "naver": "https://map.naver.com/p?c=14135639.909,4496548.662,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41098491,126.98261381"
+  },
+  {
+    "id": "B_12367",
+    "name": "과천지식정보타운 공공주택지구 단독3-13-1",
+    "address": "과천대로6라길 18",
+    "floors": 4,
+    "height": 18.28,
+    "xy": [
+      198509.644,
+      534537.455
+    ],
+    "road": [
+      198515.69,
+      534548.73
+    ],
+    "angle": 208,
+    "distance": 12.8,
+    "naver": "https://map.naver.com/p?c=14135708.949,4496452.591,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41029941,126.98323401"
+  },
+  {
+    "id": "B_13131",
+    "name": "H7팰리스",
+    "address": "과천대로12다길 7",
+    "floors": 4,
+    "height": 18.205,
+    "xy": [
+      198939.991,
+      535134.959
+    ],
+    "road": [
+      198927.36,
+      535134.96
+    ],
+    "angle": 90,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14136226.494,4497192.959,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41558203,126.98788320"
+  },
+  {
+    "id": "B_13172",
+    "name": "과천대로12길 51",
+    "address": "과천대로12길 51",
+    "floors": 4,
+    "height": 18.19,
+    "xy": [
+      198884.063,
+      535109.709
+    ],
+    "road": [
+      198884.16,
+      535091.09
+    ],
+    "angle": 360,
+    "distance": 18.6,
+    "naver": "https://map.naver.com/p?c=14136172.172,4497137.550,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41518669,126.98739521"
+  },
+  {
+    "id": "B_13173",
+    "name": "갈현동 과천지식정보타운 단독3 10-1",
+    "address": "과천대로6라길 3",
+    "floors": 4,
+    "height": 18.19,
+    "xy": [
+      198458.533,
+      534594.741
+    ],
+    "road": [
+      198452.13,
+      534582.8
+    ],
+    "angle": 28,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135629.027,4496495.605,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41060633,126.98251605"
+  },
+  {
+    "id": "B_14334",
+    "name": "과천대로6바길 4",
+    "address": "과천대로6바길 4",
+    "floors": 4,
+    "height": 18.15,
+    "xy": [
+      198652.53,
+      534656.959
+    ],
+    "road": [
+      198665.51,
+      534650.1
+    ],
+    "angle": 298,
+    "distance": 14.7,
+    "naver": "https://map.naver.com/p?c=14135897.322,4496580.626,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41121299,126.98492619"
+  },
+  {
+    "id": "B_12831",
+    "name": "유유한가",
+    "address": "과천대로7마길 29",
+    "floors": 4,
+    "height": 18.04,
+    "xy": [
+      198356.355,
+      535203.49
+    ],
+    "road": [
+      198369.07,
+      535198.91
+    ],
+    "angle": 290,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135524.425,4497273.609,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41615745,126.98157640"
+  },
+  {
+    "id": "B_14272",
+    "name": "과천대로6나길 163",
+    "address": "과천대로6나길 163",
+    "floors": 4,
+    "height": 18.032,
+    "xy": [
+      198534.295,
+      534585.096
+    ],
+    "road": [
+      198542.04,
+      534599.61
+    ],
+    "angle": 208,
+    "distance": 16.5,
+    "naver": "https://map.naver.com/p?c=14135742.078,4496516.845,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41075789,126.98353161"
+  },
+  {
+    "id": "B_12191",
+    "name": "카사벨라",
+    "address": "과천대로6라길 35",
+    "floors": 4,
+    "height": 18.013,
+    "xy": [
+      198524.482,
+      534471.126
+    ],
+    "road": [
+      198511.89,
+      534477.51
+    ],
+    "angle": 117,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135704.188,4496362.663,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40965774,126.98319124"
+  },
+  {
+    "id": "B_14271",
+    "name": "과천대로6다길 25",
+    "address": "과천대로6다길 25",
+    "floors": 4,
+    "height": 17.9,
+    "xy": [
+      198540.296,
+      534502.405
+    ],
+    "road": [
+      198534.68,
+      534491.89
+    ],
+    "angle": 28,
+    "distance": 11.9,
+    "naver": "https://map.naver.com/p?c=14135732.839,4496380.827,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40978735,126.98344862"
+  },
+  {
+    "id": "B_13011",
+    "name": "갈현동 과천지식정보타운 공공주택지구 2-6",
+    "address": "과천대로6마길 12",
+    "floors": 4,
+    "height": 17.89,
+    "xy": [
+      198536.095,
+      534638.793
+    ],
+    "road": [
+      198542.42,
+      534650.76
+    ],
+    "angle": 208,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135742.543,4496581.443,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41121882,126.98353579"
+  },
+  {
+    "id": "B_12511",
+    "name": "갈현동 과천지식정보타운 공공주택지구 단독7 33-4",
+    "address": "과천대로7마길 5",
+    "floors": 4,
+    "height": 17.73,
+    "xy": [
+      198315.622,
+      535090.035
+    ],
+    "road": [
+      198328.22,
+      535085.5
+    ],
+    "angle": 290,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135473.093,4497130.373,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41513548,126.98111528"
+  },
+  {
+    "id": "B_13611",
+    "name": "과천대로12다길 23",
+    "address": "과천대로12다길 23",
+    "floors": 4,
+    "height": 17.725,
+    "xy": [
+      198857.296,
+      535109.143
+    ],
+    "road": [
+      198857.14,
+      535124.13
+    ],
+    "angle": 179,
+    "distance": 15.0,
+    "naver": "https://map.naver.com/p?c=14136138.198,4497179.274,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41548438,126.98709002"
+  },
+  {
+    "id": "B_12371",
+    "name": "갈현동 과천지식정보타운 6구역 28-3",
+    "address": "과천대로7다길 12",
+    "floors": 4,
+    "height": 17.72,
+    "xy": [
+      198223.632,
+      535104.498
+    ],
+    "road": [
+      198220.05,
+      535091.88
+    ],
+    "angle": 16,
+    "distance": 13.1,
+    "naver": "https://map.naver.com/p?c=14135337.067,4497138.404,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41519278,126.97989333"
+  },
+  {
+    "id": "B_13273",
+    "name": "갈현동  7-30-8",
+    "address": "과천대로7마길 19",
+    "floors": 4,
+    "height": 17.72,
+    "xy": [
+      198340.191,
+      535158.265
+    ],
+    "road": [
+      198352.79,
+      535153.73
+    ],
+    "angle": 290,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135503.974,4497216.542,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41575029,126.98139268"
+  },
+  {
+    "id": "B_14131",
+    "name": "과천대로7다길 16",
+    "address": "과천대로7다길 16",
+    "floors": 4,
+    "height": 17.68,
+    "xy": [
+      198206.606,
+      535108.024
+    ],
+    "road": [
+      198203.37,
+      535096.61
+    ],
+    "angle": 16,
+    "distance": 11.9,
+    "naver": "https://map.naver.com/p?c=14135316.087,4497144.379,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41523541,126.97970487"
+  },
+  {
+    "id": "B_13672",
+    "name": "가일재",
+    "address": "과천대로7라길 55",
+    "floors": 4,
+    "height": 17.64,
+    "xy": [
+      198442.621,
+      535084.785
+    ],
+    "road": [
+      198446.27,
+      535094.82
+    ],
+    "angle": 200,
+    "distance": 10.7,
+    "naver": "https://map.naver.com/p?c=14135621.537,4497142.177,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41521970,126.98244877"
+  },
+  {
+    "id": "B_14352",
+    "name": "과천대로6나길 60",
+    "address": "과천대로6나길 60",
+    "floors": 4,
+    "height": 17.535,
+    "xy": [
+      198533.503,
+      534697.933
+    ],
+    "road": [
+      198540.25,
+      534715.17
+    ],
+    "angle": 201,
+    "distance": 18.5,
+    "naver": "https://map.naver.com/p?c=14135739.798,4496662.771,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41179911,126.98351112"
+  },
+  {
+    "id": "B_12031",
+    "name": "과천 아르떼",
+    "address": "과천대로7라길 47",
+    "floors": 4,
+    "height": 17.5,
+    "xy": [
+      198458.095,
+      535079.175
+    ],
+    "road": [
+      198461.74,
+      535089.2
+    ],
+    "angle": 200,
+    "distance": 10.7,
+    "naver": "https://map.naver.com/p?c=14135640.989,4497135.075,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41516903,126.98262351"
+  },
+  {
+    "id": "B_14034",
+    "name": "과천대로12나길 9",
+    "address": "과천대로12나길 9",
+    "floors": 4,
+    "height": 17.45,
+    "xy": [
+      198915.382,
+      535154.691
+    ],
+    "road": [
+      198915.6,
+      535169.26
+    ],
+    "angle": 181,
+    "distance": 14.6,
+    "naver": "https://map.naver.com/p?c=14136211.701,4497236.280,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41589111,126.98775031"
+  },
+  {
+    "id": "B_13752",
+    "name": "과천대로7마길 35",
+    "address": "과천대로7마길 35",
+    "floors": 4,
+    "height": 17.352,
+    "xy": [
+      198364.087,
+      535226.859
+    ],
+    "road": [
+      198377.2,
+      535225.2
+    ],
+    "angle": 277,
+    "distance": 13.2,
+    "naver": "https://map.naver.com/p?c=14135534.652,4497306.811,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41639434,126.98166827"
+  },
+  {
+    "id": "B_14212",
+    "name": "과천대로7다길 18",
+    "address": "과천대로7다길 18",
+    "floors": 4,
+    "height": 17.35,
+    "xy": [
+      198216.874,
+      535125.106
+    ],
+    "road": [
+      198208.38,
+      535095.19
+    ],
+    "angle": 16,
+    "distance": 31.1,
+    "naver": "https://map.naver.com/p?c=14135322.394,4497142.583,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41522260,126.97976153"
+  },
+  {
+    "id": "B_13511",
+    "name": "과천대로7바길 12",
+    "address": "과천대로7바길 12",
+    "floors": 4,
+    "height": 17.29,
+    "xy": [
+      198398.434,
+      535100.299
+    ],
+    "road": [
+      198385.81,
+      535104.77
+    ],
+    "angle": 110,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135545.508,4497154.727,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41530925,126.98176579"
+  },
+  {
+    "id": "B_13711",
+    "name": "과천대로7마길 14",
+    "address": "과천대로7마길 14",
+    "floors": 4,
+    "height": 17.279,
+    "xy": [
+      198355.226,
+      535116.204
+    ],
+    "road": [
+      198341.11,
+      535121.29
+    ],
+    "angle": 110,
+    "distance": 15.0,
+    "naver": "https://map.naver.com/p?c=14135489.292,4497175.573,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41545798,126.98126079"
+  },
+  {
+    "id": "B_12532",
+    "name": "갈현동 과천지식정보타운 단독2 5-2 상가주",
+    "address": "과천대로6나길 78-5",
+    "floors": 4,
+    "height": 17.25,
+    "xy": [
+      198628.34,
+      534650.413
+    ],
+    "road": [
+      198615.21,
+      534657.07
+    ],
+    "angle": 117,
+    "distance": 14.7,
+    "naver": "https://map.naver.com/p?c=14135834.066,4496589.427,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41127579,126.98435795"
+  },
+  {
+    "id": "B_12298",
+    "name": "더 럭스(THE LUX)",
+    "address": "과천대로7마길 27",
+    "floors": 4,
+    "height": 17.205,
+    "xy": [
+      198352.436,
+      535192.134
+    ],
+    "road": [
+      198365.0,
+      535187.61
+    ],
+    "angle": 290,
+    "distance": 13.3,
+    "naver": "https://map.naver.com/p?c=14135519.310,4497259.336,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41605561,126.98153045"
+  },
+  {
+    "id": "B_13271",
+    "name": "갈현 써밋 빌",
+    "address": "과천대로6나길 169",
+    "floors": 4,
+    "height": 17.18,
+    "xy": [
+      198512.724,
+      534597.054
+    ],
+    "road": [
+      198520.29,
+      534611.22
+    ],
+    "angle": 208,
+    "distance": 16.1,
+    "naver": "https://map.naver.com/p?c=14135714.722,4496531.508,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41086251,126.98328587"
+  },
+  {
+    "id": "B_12071",
+    "name": "다온당라이프",
+    "address": "과천대로12다길 3",
+    "floors": 4,
+    "height": 17.1,
+    "xy": [
+      198939.228,
+      535154.748
+    ],
+    "road": [
+      198927.36,
+      535154.75
+    ],
+    "angle": 90,
+    "distance": 11.9,
+    "naver": "https://map.naver.com/p?c=14136226.491,4497217.950,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41576033,126.98788316"
+  },
+  {
+    "id": "B_11871",
+    "name": "갈현동 지식정보타운 27 1",
+    "address": "과천대로7나길 18",
+    "floors": 4,
+    "height": 17.1,
+    "xy": [
+      198125.914,
+      535133.506
+    ],
+    "road": [
+      198108.11,
+      535136.29
+    ],
+    "angle": 99,
+    "distance": 18.0,
+    "naver": "https://map.naver.com/p?c=14135196.286,4497194.463,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41559275,126.97862868"
+  },
+  {
+    "id": "B_13691",
+    "name": "케이제이빌",
+    "address": "과천대로7마길 17",
+    "floors": 4,
+    "height": 17.1,
+    "xy": [
+      198336.394,
+      535146.967
+    ],
+    "road": [
+      198348.76,
+      535142.52
+    ],
+    "angle": 290,
+    "distance": 13.1,
+    "naver": "https://map.naver.com/p?c=14135498.900,4497202.383,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41564926,126.98134710"
+  },
+  {
+    "id": "B_14031",
+    "name": "과천대로12다길 11",
+    "address": "과천대로12다길 11",
+    "floors": 4,
+    "height": 17.05,
+    "xy": [
+      198925.162,
+      535109.85
+    ],
+    "road": [
+      198925.01,
+      535124.82
+    ],
+    "angle": 179,
+    "distance": 15.0,
+    "naver": "https://map.naver.com/p?c=14136223.539,4497180.155,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41549067,126.98785665"
+  },
+  {
+    "id": "B_12234",
+    "name": "아바하우스(ABBA House)",
+    "address": "과천대로6나길 40",
+    "floors": 4,
+    "height": 17.02,
+    "xy": [
+      198494.944,
+      534661.015
+    ],
+    "road": [
+      198484.07,
+      534667.01
+    ],
+    "angle": 119,
+    "distance": 12.4,
+    "naver": "https://map.naver.com/p?c=14135669.164,4496601.949,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41136513,126.98287662"
+  },
+  {
+    "id": "B_13174",
+    "name": "민디모라",
+    "address": "과천대로6라길 33",
+    "floors": 4,
+    "height": 17.016,
+    "xy": [
+      198528.352,
+      534482.626
+    ],
+    "road": [
+      198517.32,
+      534488.22
+    ],
+    "angle": 117,
+    "distance": 12.4,
+    "naver": "https://map.naver.com/p?c=14135711.015,4496376.186,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40975423,126.98325257"
+  },
+  {
+    "id": "B_13733",
+    "name": "갈현동 과천지식정보타운 단독3 10-2",
+    "address": "과천대로6라길 5",
+    "floors": 4,
+    "height": 16.91,
+    "xy": [
+      198473.468,
+      534586.57
+    ],
+    "road": [
+      198467.14,
+      534574.76
+    ],
+    "angle": 28,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135647.893,4496485.451,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41053388,126.98268554"
+  },
+  {
+    "id": "B_14353",
+    "name": "과천대로6마길 20",
+    "address": "과천대로6마길 20",
+    "floors": 4,
+    "height": 16.9,
+    "xy": [
+      198567.628,
+      534620.136
+    ],
+    "road": [
+      198574.78,
+      534633.66
+    ],
+    "angle": 208,
+    "distance": 15.3,
+    "naver": "https://map.naver.com/p?c=14135783.230,4496559.855,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41106478,126.98390129"
+  },
+  {
+    "id": "B_12913",
+    "name": "과천p&k",
+    "address": "과천대로7라길 43",
+    "floors": 4,
+    "height": 16.9,
+    "xy": [
+      198449.546,
+      535054.774
+    ],
+    "road": [
+      198461.39,
+      535050.72
+    ],
+    "angle": 289,
+    "distance": 12.5,
+    "naver": "https://map.naver.com/p?c=14135640.563,4497086.482,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41482232,126.98261968"
+  },
+  {
+    "id": "B_13032",
+    "name": "갈현동 과천정부지식타운 3-12-1BL",
+    "address": "과천대로6길 74",
+    "floors": 4,
+    "height": 16.875,
+    "xy": [
+      198522.12,
+      534561.777
+    ],
+    "road": [
+      198510.27,
+      534567.97
+    ],
+    "angle": 118,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135702.137,4496476.889,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41047279,126.98317281"
+  },
+  {
+    "id": "B_13851",
+    "name": "과천대로6라길 23",
+    "address": "과천대로6라길 23",
+    "floors": 4,
+    "height": 16.85,
+    "xy": [
+      198562.836,
+      534538.952
+    ],
+    "road": [
+      198541.1,
+      534535.1
+    ],
+    "angle": 80,
+    "distance": 22.1,
+    "naver": "https://map.naver.com/p?c=14135740.906,4496435.392,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41017669,126.98352108"
+  },
+  {
+    "id": "B_13334",
+    "name": "갈현동 과천지식정보타운 단3 11-8",
+    "address": "과천대로6다길 11",
+    "floors": 4,
+    "height": 16.81,
+    "xy": [
+      198479.602,
+      534536.158
+    ],
+    "road": [
+      198473.44,
+      534524.63
+    ],
+    "angle": 28,
+    "distance": 13.1,
+    "naver": "https://map.naver.com/p?c=14135655.830,4496422.148,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41008219,126.98275683"
+  },
+  {
+    "id": "B_14231",
+    "name": "과천대로6나길 157",
+    "address": "과천대로6나길 157",
+    "floors": 4,
+    "height": 16.8,
+    "xy": [
+      198555.557,
+      534573.693
+    ],
+    "road": [
+      198563.33,
+      534588.24
+    ],
+    "angle": 208,
+    "distance": 16.5,
+    "naver": "https://map.naver.com/p?c=14135768.842,4496502.499,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41065553,126.98377203"
+  },
+  {
+    "id": "B_14033",
+    "name": "과천대로6라길 27",
+    "address": "과천대로6라길 27",
+    "floors": 4,
+    "height": 16.8,
+    "xy": [
+      198546.713,
+      534512.496
+    ],
+    "road": [
+      198533.13,
+      534519.39
+    ],
+    "angle": 117,
+    "distance": 15.2,
+    "naver": "https://map.naver.com/p?c=14135730.885,4496415.543,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41003506,126.98343106"
+  },
+  {
+    "id": "B_12916",
+    "name": "YJ뷰",
+    "address": "과천대로7마길 7",
+    "floors": 4,
+    "height": 16.8,
+    "xy": [
+      198319.898,
+      535101.851
+    ],
+    "road": [
+      198332.48,
+      535097.32
+    ],
+    "angle": 290,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135478.444,4497145.304,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41524201,126.98116335"
+  },
+  {
+    "id": "B_13732",
+    "name": "과천대로6라길 19",
+    "address": "과천대로6라길 19",
+    "floors": 4,
+    "height": 16.76,
+    "xy": [
+      198536.392,
+      534553.309
+    ],
+    "road": [
+      198529.86,
+      534541.13
+    ],
+    "angle": 28,
+    "distance": 13.8,
+    "naver": "https://map.naver.com/p?c=14135726.773,4496442.998,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41023096,126.98339412"
+  },
+  {
+    "id": "B_12631",
+    "name": "아망디에",
+    "address": "과천대로7마길 37",
+    "floors": 4,
+    "height": 16.75,
+    "xy": [
+      198366.694,
+      535238.162
+    ],
+    "road": [
+      198369.81,
+      535248.65
+    ],
+    "angle": 197,
+    "distance": 10.9,
+    "naver": "https://map.naver.com/p?c=14135525.345,4497336.416,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41660557,126.98158467"
+  },
+  {
+    "id": "B_13054",
+    "name": "젠하우스",
+    "address": "과천대로7나길 20",
+    "floors": 4,
+    "height": 16.67,
+    "xy": [
+      198141.325,
+      535127.763
+    ],
+    "road": [
+      198107.6,
+      535133.05
+    ],
+    "angle": 99,
+    "distance": 34.1,
+    "naver": "https://map.naver.com/p?c=14135195.647,4497190.359,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41556347,126.97862294"
+  },
+  {
+    "id": "B_13753",
+    "name": "과천대로7라길 74",
+    "address": "과천대로7라길 74",
+    "floors": 4,
+    "height": 16.591,
+    "xy": [
+      198373.936,
+      535135.18
+    ],
+    "road": [
+      198369.42,
+      535122.77
+    ],
+    "angle": 20,
+    "distance": 13.2,
+    "naver": "https://map.naver.com/p?c=14135524.894,4497177.457,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41547142,126.98158061"
+  },
+  {
+    "id": "B_12952",
+    "name": "과천대로7마길 42",
+    "address": "과천대로7마길 42",
+    "floors": 4,
+    "height": 16.59,
+    "xy": [
+      198385.547,
+      535260.335
+    ],
+    "road": [
+      198379.79,
+      535245.68
+    ],
+    "angle": 21,
+    "distance": 15.7,
+    "naver": "https://map.naver.com/p?c=14135537.900,4497332.676,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41657888,126.98169745"
+  },
+  {
+    "id": "B_13272",
+    "name": "재정희하우스",
+    "address": "과천대로6라길 46",
+    "floors": 4,
+    "height": 16.5,
+    "xy": [
+      198483.07,
+      534486.648
+    ],
+    "road": [
+      198477.39,
+      534475.17
+    ],
+    "angle": 26,
+    "distance": 12.8,
+    "naver": "https://map.naver.com/p?c=14135660.814,4496359.694,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40963656,126.98280161"
+  },
+  {
+    "id": "B_13673",
+    "name": "다원",
+    "address": "과천대로6라길 26",
+    "floors": 4,
+    "height": 16.41,
+    "xy": [
+      198523.834,
+      534529.051
+    ],
+    "road": [
+      198535.13,
+      534523.32
+    ],
+    "angle": 297,
+    "distance": 12.7,
+    "naver": "https://map.naver.com/p?c=14135733.395,4496420.515,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41007054,126.98345361"
+  },
+  {
+    "id": "B_12192",
+    "name": "UBER HOUSE",
+    "address": "과천대로6라길 34",
+    "floors": 4,
+    "height": 16.34,
+    "xy": [
+      198504.617,
+      534493.403
+    ],
+    "road": [
+      198516.81,
+      534487.22
+    ],
+    "angle": 297,
+    "distance": 13.7,
+    "naver": "https://map.naver.com/p?c=14135710.375,4496374.918,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40974519,126.98324682"
+  },
+  {
+    "id": "B_13331",
+    "name": "갈현동 지식정보타운공공주택지구 단독 7-3",
+    "address": "과천대로7바길 5",
+    "floors": 4,
+    "height": 16.33,
+    "xy": [
+      198359.506,
+      535073.726
+    ],
+    "road": [
+      198373.1,
+      535068.91
+    ],
+    "angle": 290,
+    "distance": 14.4,
+    "naver": "https://map.naver.com/p?c=14135529.536,4497109.434,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41498608,126.98162232"
+  },
+  {
+    "id": "B_12235",
+    "name": "EG빌딩",
+    "address": "과천대로12나길 11",
+    "floors": 4,
+    "height": 16.3,
+    "xy": [
+      198899.814,
+      535155.435
+    ],
+    "road": [
+      198900.03,
+      535169.5
+    ],
+    "angle": 181,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14136192.115,4497236.574,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41589321,126.98757436"
+  },
+  {
+    "id": "B_13275",
+    "name": "Villa Rossa",
+    "address": "과천대로6나길 155",
+    "floors": 4,
+    "height": 16.3,
+    "xy": [
+      198566.904,
+      534568.498
+    ],
+    "road": [
+      198574.31,
+      534582.38
+    ],
+    "angle": 208,
+    "distance": 15.7,
+    "naver": "https://map.naver.com/p?c=14135782.659,4496495.093,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41060268,126.98389616"
+  },
+  {
+    "id": "B_12711",
+    "name": "과천지식정보 타운내 김애순씨 상가주택",
+    "address": "과천대로6라길 21",
+    "floors": 4,
+    "height": 16.3,
+    "xy": [
+      198548.398,
+      534546.451
+    ],
+    "road": [
+      198541.1,
+      534535.1
+    ],
+    "angle": 33,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135740.906,4496435.392,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41017669,126.98352108"
+  },
+  {
+    "id": "B_13831",
+    "name": "과천대로7마길 25",
+    "address": "과천대로7마길 25",
+    "floors": 4,
+    "height": 16.029,
+    "xy": [
+      198348.673,
+      535180.529
+    ],
+    "road": [
+      198360.86,
+      535176.14
+    ],
+    "angle": 290,
+    "distance": 13.0,
+    "naver": "https://map.naver.com/p?c=14135514.118,4497244.847,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41595224,126.98148381"
+  },
+  {
+    "id": "B_13274",
+    "name": "과천지식정보타운 단독1-1-12",
+    "address": "과천대로12다길 6",
+    "floors": 4,
+    "height": 16.021,
+    "xy": [
+      198914.59,
+      535138.36
+    ],
+    "road": [
+      198927.36,
+      535138.36
+    ],
+    "angle": 270,
+    "distance": 12.8,
+    "naver": "https://map.naver.com/p?c=14136226.494,4497197.255,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41561267,126.98788319"
+  },
+  {
+    "id": "B_13291",
+    "name": "갈현동 과천지식정보타운 단독7블록 35-5 상가주택",
+    "address": "과천대로7바길 4",
+    "floors": 4,
+    "height": 16.01,
+    "xy": [
+      198381.995,
+      535052.077
+    ],
+    "road": [
+      198368.8,
+      535056.75
+    ],
+    "angle": 110,
+    "distance": 14.0,
+    "naver": "https://map.naver.com/p?c=14135524.124,4497094.084,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41487656,126.98157369"
+  },
+  {
+    "id": "B_11937",
+    "name": "Edelweiss",
+    "address": "과천대로6나길 175",
+    "floors": 4,
+    "height": 16.0,
+    "xy": [
+      198486.328,
+      534610.946
+    ],
+    "road": [
+      198493.98,
+      534625.27
+    ],
+    "angle": 208,
+    "distance": 16.2,
+    "naver": "https://map.naver.com/p?c=14135681.634,4496549.243,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41098906,126.98298863"
+  },
+  {
+    "id": "B_12692",
+    "name": "Edmond",
+    "address": "과천대로6다길 18",
+    "floors": 4,
+    "height": 16.0,
+    "xy": [
+      198490.02,
+      534501.518
+    ],
+    "road": [
+      198495.94,
+      534512.6
+    ],
+    "angle": 208,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135684.130,4496406.963,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40997384,126.98301105"
+  },
+  {
+    "id": "B_13277",
+    "name": "갈현동 과천지식정보타운공공주택지구 단독",
+    "address": "과천대로6마길 31",
+    "floors": 4,
+    "height": 16.0,
+    "xy": [
+      198630.799,
+      534618.473
+    ],
+    "road": [
+      198624.84,
+      534607.2
+    ],
+    "angle": 28,
+    "distance": 12.7,
+    "naver": "https://map.naver.com/p?c=14135846.186,4496526.450,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41082643,126.98446683"
+  },
+  {
+    "id": "B_13871",
+    "name": "과천지식정보타운 단독 2-8 13",
+    "address": "과천대로6나길 152",
+    "floors": 4,
+    "height": 15.97,
+    "xy": [
+      198601.728,
+      534582.0
+    ],
+    "road": [
+      198595.8,
+      534570.9
+    ],
+    "angle": 28,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135809.681,4496480.609,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41049933,126.98413890"
+  },
+  {
+    "id": "B_13052",
+    "name": "갈현동 과천지식정보타운 공공주택지구 6블",
+    "address": "과천대로7다길 8",
+    "floors": 4,
+    "height": 15.97,
+    "xy": [
+      198232.385,
+      535122.456
+    ],
+    "road": [
+      198223.43,
+      535090.92
+    ],
+    "angle": 16,
+    "distance": 32.8,
+    "naver": "https://map.naver.com/p?c=14135341.322,4497137.192,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41518413,126.97993155"
+  },
+  {
+    "id": "B_13053",
+    "name": "카라하우스",
+    "address": "과천대로6마길 26",
+    "floors": 4,
+    "height": 15.95,
+    "xy": [
+      198589.007,
+      534610.998
+    ],
+    "road": [
+      198595.26,
+      534622.83
+    ],
+    "angle": 208,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135808.992,4496546.186,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41096724,126.98413271"
+  },
+  {
+    "id": "B_13332",
+    "name": "갈현동 과천지식정보타운 단독2 9-6",
+    "address": "과천대로6나길 151",
+    "floors": 4,
+    "height": 15.9,
+    "xy": [
+      198588.217,
+      534557.238
+    ],
+    "road": [
+      198595.58,
+      534571.02
+    ],
+    "angle": 208,
+    "distance": 15.6,
+    "naver": "https://map.naver.com/p?c=14135809.398,4496480.761,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41050042,126.98413636"
+  },
+  {
+    "id": "B_12300",
+    "name": "갈현동 과천지식정보타운 단독2 6-7",
+    "address": "과천대로6나길 172",
+    "floors": 4,
+    "height": 15.9,
+    "xy": [
+      198513.535,
+      534630.963
+    ],
+    "road": [
+      198506.83,
+      534618.41
+    ],
+    "angle": 28,
+    "distance": 14.2,
+    "naver": "https://map.naver.com/p?c=14135697.798,4496540.579,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41092724,126.98313384"
+  },
+  {
+    "id": "B_12677",
+    "name": "갈현동 과천지식정보타운공공주택지구 단독",
+    "address": "과천대로6다길 5",
+    "floors": 4,
+    "height": 15.9,
+    "xy": [
+      198453.535,
+      534549.973
+    ],
+    "road": [
+      198447.42,
+      534538.53
+    ],
+    "angle": 28,
+    "distance": 13.0,
+    "naver": "https://map.naver.com/p?c=14135623.112,4496439.703,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41020745,126.98246292"
+  },
+  {
+    "id": "B_14051",
+    "name": "과천대로6마길 5",
+    "address": "과천대로6마길 5",
+    "floors": 4,
+    "height": 15.9,
+    "xy": [
+      198524.545,
+      534679.751
+    ],
+    "road": [
+      198516.47,
+      534664.48
+    ],
+    "angle": 28,
+    "distance": 17.3,
+    "naver": "https://map.naver.com/p?c=14135709.911,4496598.757,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41134236,126.98324265"
+  },
+  {
+    "id": "B_13817",
+    "name": "과천대로7마길 40",
+    "address": "과천대로7마길 40",
+    "floors": 4,
+    "height": 15.85,
+    "xy": [
+      198395.793,
+      535255.961
+    ],
+    "road": [
+      198379.79,
+      535245.68
+    ],
+    "angle": 57,
+    "distance": 19.0,
+    "naver": "https://map.naver.com/p?c=14135537.900,4497332.676,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41657888,126.98169745"
+  },
+  {
+    "id": "B_14196",
+    "name": "과천대로6나길 178",
+    "address": "과천대로6나길 178",
+    "floors": 4,
+    "height": 15.84,
+    "xy": [
+      198486.501,
+      534643.185
+    ],
+    "road": [
+      198480.72,
+      534632.35
+    ],
+    "angle": 28,
+    "distance": 12.3,
+    "naver": "https://map.naver.com/p?c=14135664.958,4496558.181,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41105284,126.98283883"
+  },
+  {
+    "id": "B_13512",
+    "name": "갈현동 과천지식정보타운공공주택지구 단독",
+    "address": "과천대로6마길 30",
+    "floors": 4,
+    "height": 15.691,
+    "xy": [
+      198609.774,
+      534598.398
+    ],
+    "road": [
+      198616.7,
+      534611.5
+    ],
+    "angle": 208,
+    "distance": 14.8,
+    "naver": "https://map.naver.com/p?c=14135835.950,4496531.882,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41086518,126.98437488"
+  },
+  {
+    "id": "B_12731",
+    "name": "갈현동 과천지식정보타운 3 10-3",
+    "address": "과천대로6라길 9",
+    "floors": 4,
+    "height": 15.6,
+    "xy": [
+      198486.214,
+      534579.657
+    ],
+    "road": [
+      198479.92,
+      534567.91
+    ],
+    "angle": 28,
+    "distance": 13.3,
+    "naver": "https://map.naver.com/p?c=14135663.963,4496476.802,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41047217,126.98282990"
+  },
+  {
+    "id": "B_13311",
+    "name": "과천대로6나길 154",
+    "address": "과천대로6나길 154",
+    "floors": 4,
+    "height": 15.515,
+    "xy": [
+      198591.082,
+      534588.346
+    ],
+    "road": [
+      198584.88,
+      534576.73
+    ],
+    "angle": 28,
+    "distance": 13.2,
+    "naver": "https://map.naver.com/p?c=14135795.948,4496487.970,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41055186,126.98401553"
+  },
+  {
+    "id": "B_14232",
+    "name": "과천대로6마길 28",
+    "address": "과천대로6마길 28",
+    "floors": 4,
+    "height": 15.497,
+    "xy": [
+      198600.262,
+      534604.457
+    ],
+    "road": [
+      198606.76,
+      534616.76
+    ],
+    "angle": 208,
+    "distance": 13.9,
+    "naver": "https://map.naver.com/p?c=14135823.453,4496538.513,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41091249,126.98426261"
+  },
+  {
+    "id": "B_12914",
+    "name": "갈현동 과천지식정보타운 공공주택지구 단독7 3",
+    "address": "과천대로6나길 171",
+    "floors": 4,
+    "height": 15.47,
+    "xy": [
+      198498.233,
+      534603.92
+    ],
+    "road": [
+      198506.16,
+      534618.77
+    ],
+    "angle": 208,
+    "distance": 16.8,
+    "naver": "https://map.naver.com/p?c=14135696.954,4496541.031,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41093047,126.98312626"
+  },
+  {
+    "id": "B_13312",
+    "name": "지식정보타운 단독3-14-4",
+    "address": "과천대로6라길 38",
+    "floors": 4,
+    "height": 15.46,
+    "xy": [
+      198496.727,
+      534480.231
+    ],
+    "road": [
+      198490.92,
+      534468.48
+    ],
+    "angle": 26,
+    "distance": 13.1,
+    "naver": "https://map.naver.com/p?c=14135677.820,4496351.253,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40957633,126.98295437"
+  },
+  {
+    "id": "B_12591",
+    "name": "갈현동 과천지식정보타운 단독2 6-2",
+    "address": "과천대로6마길 8",
+    "floors": 4,
+    "height": 15.43,
+    "xy": [
+      198508.058,
+      534653.796
+    ],
+    "road": [
+      198514.31,
+      534665.62
+    ],
+    "angle": 208,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135707.190,4496600.201,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41135266,126.98321820"
+  },
+  {
+    "id": "B_12678",
+    "name": "동명다온",
+    "address": "과천대로6나길 156",
+    "floors": 4,
+    "height": 15.382,
+    "xy": [
+      198580.315,
+      534594.259
+    ],
+    "road": [
+      198574.05,
+      534582.52
+    ],
+    "angle": 28,
+    "distance": 13.3,
+    "naver": "https://map.naver.com/p?c=14135782.322,4496495.274,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41060397,126.98389313"
+  },
+  {
+    "id": "B_12751",
+    "name": "DS빌",
+    "address": "과천대로7라길 27-6",
+    "floors": 4,
+    "height": 15.35,
+    "xy": [
+      198428.679,
+      535048.174
+    ],
+    "road": [
+      198415.44,
+      535053.02
+    ],
+    "angle": 110,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135582.772,4497089.382,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41484302,126.98210054"
+  },
+  {
+    "id": "B_14111",
+    "name": "과천대로6나길 20",
+    "address": "과천대로6나길 20",
+    "floors": 4,
+    "height": 15.25,
+    "xy": [
+      198446.915,
+      534570.566
+    ],
+    "road": [
+      198434.61,
+      534577.35
+    ],
+    "angle": 119,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135606.997,4496488.716,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41055718,126.98231816"
+  },
+  {
+    "id": "B_14093",
+    "name": "과천대로7마길 8",
+    "address": "과천대로7마길 8",
+    "floors": 4,
+    "height": 15.177,
+    "xy": [
+      198347.575,
+      535091.453
+    ],
+    "road": [
+      198332.34,
+      535096.94
+    ],
+    "angle": 110,
+    "distance": 16.2,
+    "naver": "https://map.naver.com/p?c=14135478.272,4497144.823,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41523858,126.98116180"
+  },
+  {
+    "id": "B_13816",
+    "name": "과천대로7바길 7",
+    "address": "과천대로7바길 7",
+    "floors": 4,
+    "height": 15.17,
+    "xy": [
+      198362.969,
+      535085.965
+    ],
+    "road": [
+      198377.34,
+      535080.87
+    ],
+    "angle": 290,
+    "distance": 15.3,
+    "naver": "https://map.naver.com/p?c=14135534.864,4497124.544,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41509389,126.98167018"
+  },
+  {
+    "id": "B_13231",
+    "name": "과천대로7라길 25",
+    "address": "과천대로7라길 25",
+    "floors": 4,
+    "height": 15.15,
+    "xy": [
+      198397.629,
+      535046.73
+    ],
+    "road": [
+      198393.81,
+      535035.69
+    ],
+    "angle": 19,
+    "distance": 11.7,
+    "naver": "https://map.naver.com/p?c=14135555.584,4497067.494,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41468684,126.98185631"
+  },
+  {
+    "id": "B_13151",
+    "name": "갈현동 지식정보타운 공공주택지구 2 8-14",
+    "address": "과천대로6나길 150",
+    "floors": 4,
+    "height": 15.14,
+    "xy": [
+      198612.928,
+      534577.782
+    ],
+    "road": [
+      198606.27,
+      534565.31
+    ],
+    "angle": 28,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135822.844,4496473.553,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41044899,126.98425715"
+  },
+  {
+    "id": "B_3417",
+    "name": "갈현동 7-2 공동주택",
+    "address": "찬우물로 24-10",
+    "floors": 4,
+    "height": 15.09,
+    "xy": [
+      198698.078,
+      535367.907
+    ],
+    "road": [
+      198683.46,
+      535369.4
+    ],
+    "angle": 96,
+    "distance": 14.7,
+    "naver": "https://map.naver.com/p?c=14135919.747,4497488.976,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41769404,126.98512763"
+  },
+  {
+    "id": "B_12358",
+    "name": "과천대로7라길 76",
+    "address": "과천대로7라길 76",
+    "floors": 4,
+    "height": 15.08,
+    "xy": [
+      198361.188,
+      535140.562
+    ],
+    "road": [
+      198356.44,
+      535127.5
+    ],
+    "angle": 20,
+    "distance": 13.9,
+    "naver": "https://map.naver.com/p?c=14135508.561,4497183.419,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41551396,126.98143389"
+  },
+  {
+    "id": "B_12058",
+    "name": "휴(休)",
+    "address": "과천대로7마길 10",
+    "floors": 4,
+    "height": 15.02,
+    "xy": [
+      198351.078,
+      535101.712
+    ],
+    "road": [
+      198336.01,
+      535107.14
+    ],
+    "angle": 110,
+    "distance": 16.0,
+    "naver": "https://map.naver.com/p?c=14135482.887,4497157.702,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41533047,126.98120326"
+  },
+  {
+    "id": "B_12171",
+    "name": "S.R 하우스",
+    "address": "과천대로6라길 6",
+    "floors": 4,
+    "height": 15.019,
+    "xy": [
+      198459.551,
+      534562.601
+    ],
+    "road": [
+      198466.31,
+      534575.2
+    ],
+    "angle": 208,
+    "distance": 14.3,
+    "naver": "https://map.naver.com/p?c=14135646.852,4496486.011,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41053788,126.98267618"
+  },
+  {
+    "id": "B_8308",
+    "name": "솔하임",
+    "address": "가일로 26-14",
+    "floors": 4,
+    "height": 15.0,
+    "xy": [
+      198252.846,
+      535291.291
+    ],
+    "road": [
+      198251.03,
+      535282.13
+    ],
+    "angle": 11,
+    "distance": 9.3,
+    "naver": "https://map.naver.com/p?c=14135375.979,4497378.676,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41690708,126.98024289"
+  },
+  {
+    "id": "B_12456",
+    "name": "다온 빌리지",
+    "address": "과천대로6마길 9",
+    "floors": 4,
+    "height": 15.0,
+    "xy": [
+      198536.311,
+      534672.948
+    ],
+    "road": [
+      198528.48,
+      534658.13
+    ],
+    "angle": 28,
+    "distance": 16.8,
+    "naver": "https://map.naver.com/p?c=14135725.010,4496590.746,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41128519,126.98337829"
+  },
+  {
+    "id": "B_12872",
+    "name": "갈현동 과천지식정보타운 단독2-6-6블럭 -D",
+    "address": "과천대로6나길 176",
+    "floors": 4,
+    "height": 14.91,
+    "xy": [
+      198500.171,
+      534637.633
+    ],
+    "road": [
+      198493.66,
+      534625.44
+    ],
+    "angle": 28,
+    "distance": 13.8,
+    "naver": "https://map.naver.com/p?c=14135681.236,4496549.457,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41099058,126.98298505"
+  },
+  {
+    "id": "B_12891",
+    "name": "JYP빌딩",
+    "address": "과천대로6길 75",
+    "floors": 4,
+    "height": 14.9,
+    "xy": [
+      198499.136,
+      534573.462
+    ],
+    "road": [
+      198510.14,
+      534567.71
+    ],
+    "angle": 298,
+    "distance": 12.4,
+    "naver": "https://map.naver.com/p?c=14135701.964,4496476.557,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41047042,126.98317126"
+  },
+  {
+    "id": "B_12299",
+    "name": "더브릿지빌",
+    "address": "과천대로6다길 17",
+    "floors": 4,
+    "height": 14.9,
+    "xy": [
+      198502.124,
+      534523.543
+    ],
+    "road": [
+      198496.2,
+      534512.46
+    ],
+    "angle": 28,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135684.453,4496406.789,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40997260,126.98301396"
+  },
+  {
+    "id": "B_11533",
+    "name": "찬우물로 24-7",
+    "address": "찬우물로 24-7",
+    "floors": 4,
+    "height": 14.9,
+    "xy": [
+      198667.581,
+      535356.616
+    ],
+    "road": [
+      198679.0,
+      535353.52
+    ],
+    "angle": 285,
+    "distance": 11.8,
+    "naver": "https://map.naver.com/p?c=14135914.137,4497468.927,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41755099,126.98507724"
+  },
+  {
+    "id": "B_13731",
+    "name": "성원재",
+    "address": "과천대로7라길 15",
+    "floors": 4,
+    "height": 14.89,
+    "xy": [
+      198354.326,
+      535062.404
+    ],
+    "road": [
+      198350.29,
+      535050.74
+    ],
+    "angle": 19,
+    "distance": 12.3,
+    "naver": "https://map.naver.com/p?c=14135500.856,4497086.485,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41482234,126.98136467"
+  },
+  {
+    "id": "B_13531",
+    "name": "THE SOUTH",
+    "address": "과천대로12다길 16",
+    "floors": 4,
+    "height": 14.86,
+    "xy": [
+      198900.728,
+      535137.829
+    ],
+    "road": [
+      198900.86,
+      535124.57
+    ],
+    "angle": 359,
+    "distance": 13.3,
+    "naver": "https://map.naver.com/p?c=14136193.174,4497179.842,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41548844,126.98758388"
+  },
+  {
+    "id": "B_12254",
+    "name": "오월의햇살",
+    "address": "과천대로6나길 162",
+    "floors": 4,
+    "height": 14.85,
+    "xy": [
+      198558.451,
+      534606.06
+    ],
+    "road": [
+      198552.13,
+      534594.22
+    ],
+    "angle": 28,
+    "distance": 13.4,
+    "naver": "https://map.naver.com/p?c=14135754.762,4496510.046,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41070938,126.98364555"
+  },
+  {
+    "id": "B_8309",
+    "name": "솔하임",
+    "address": "가일로 26-14",
+    "floors": 4,
+    "height": 14.8,
+    "xy": [
+      198265.512,
+      535290.625
+    ],
+    "road": [
+      198264.99,
+      535280.34
+    ],
+    "angle": 3,
+    "distance": 10.3,
+    "naver": "https://map.naver.com/p?c=14135393.533,4497376.410,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41689091,126.98040057"
+  },
+  {
+    "id": "B_13333",
+    "name": "스타30 하우스",
+    "address": "과천대로7바길 19",
+    "floors": 4,
+    "height": 14.68,
+    "xy": [
+      198385.804,
+      535133.088
+    ],
+    "road": [
+      198394.73,
+      535129.93
+    ],
+    "angle": 290,
+    "distance": 9.5,
+    "naver": "https://map.naver.com/p?c=14135556.710,4497186.497,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41553592,126.98186642"
+  },
+  {
+    "id": "B_7726",
+    "name": "원_하우스빌",
+    "address": "가일로 36-1",
+    "floors": 4,
+    "height": 14.6,
+    "xy": [
+      198274.393,
+      535265.02
+    ],
+    "road": [
+      198275.81,
+      535279.4
+    ],
+    "angle": 186,
+    "distance": 14.4,
+    "naver": "https://map.naver.com/p?c=14135407.140,4497375.223,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41688245,126.98052281"
+  },
+  {
+    "id": "B_13071",
+    "name": "센타우리",
+    "address": "과천대로6나길 153",
+    "floors": 4,
+    "height": 14.6,
+    "xy": [
+      198577.572,
+      534562.737
+    ],
+    "road": [
+      198585.01,
+      534576.67
+    ],
+    "angle": 208,
+    "distance": 15.8,
+    "naver": "https://map.naver.com/p?c=14135796.108,4496487.884,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41055124,126.98401697"
+  },
+  {
+    "id": "B_12533",
+    "name": "세정원",
+    "address": "과천대로7라길 27-8",
+    "floors": 4,
+    "height": 14.49,
+    "xy": [
+      198433.481,
+      535060.591
+    ],
+    "road": [
+      198420.01,
+      535065.52
+    ],
+    "angle": 110,
+    "distance": 14.3,
+    "naver": "https://map.naver.com/p?c=14135588.522,4497105.169,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41495565,126.98215220"
+  },
+  {
+    "id": "B_12531",
+    "name": "윤성빌딩",
+    "address": "과천대로7라길 27-9",
+    "floors": 4,
+    "height": 14.4,
+    "xy": [
+      198411.794,
+      535081.404
+    ],
+    "road": [
+      198424.17,
+      535076.88
+    ],
+    "angle": 290,
+    "distance": 13.2,
+    "naver": "https://map.naver.com/p?c=14135593.745,4497119.508,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41505796,126.98219912"
+  },
+  {
+    "id": "B_3081",
+    "name": "찬우물로 21",
+    "address": "찬우물로 21",
+    "floors": 3,
+    "height": 14.38,
+    "xy": [
+      198697.483,
+      535266.933
+    ],
+    "road": [
+      198697.99,
+      535283.37
+    ],
+    "angle": 182,
+    "distance": 16.4,
+    "naver": "https://map.naver.com/p?c=14135938.038,4497380.335,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41691892,126.98529195"
+  },
+  {
+    "id": "B_897",
+    "name": "송와미술관",
+    "address": "가일로 14-20",
+    "floors": 3,
+    "height": 14.35,
+    "xy": [
+      198478.269,
+      535288.815
+    ],
+    "road": [
+      198460.9,
+      535279.59
+    ],
+    "angle": 62,
+    "distance": 19.7,
+    "naver": "https://map.naver.com/p?c=14135639.893,4497375.518,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41688455,126.98261366"
+  },
+  {
+    "id": "B_12057",
+    "name": "갈현동 과천지식정보타운 단독2-9 2",
+    "address": "과천대로6나길 161",
+    "floors": 4,
+    "height": 14.33,
+    "xy": [
+      198544.326,
+      534580.101
+    ],
+    "road": [
+      198551.92,
+      534594.33
+    ],
+    "angle": 208,
+    "distance": 16.1,
+    "naver": "https://map.naver.com/p?c=14135754.503,4496510.185,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41071037,126.98364323"
+  },
+  {
+    "id": "B_12271",
+    "name": "익근전",
+    "address": "과천대로6나길 98",
+    "floors": 3,
+    "height": 13.97,
+    "xy": [
+      198720.264,
+      534633.05
+    ],
+    "road": [
+      198724.22,
+      534643.15
+    ],
+    "angle": 201,
+    "distance": 10.8,
+    "naver": "https://map.naver.com/p?c=14135971.137,4496571.864,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41115047,126.98558928"
+  },
+  {
+    "id": "B_13073",
+    "name": "과천대로7마길 30",
+    "address": "과천대로7마길 30",
+    "floors": 4,
+    "height": 13.91,
+    "xy": [
+      198385.411,
+      535197.593
+    ],
+    "road": [
+      198370.52,
+      535202.96
+    ],
+    "angle": 110,
+    "distance": 15.8,
+    "naver": "https://map.naver.com/p?c=14135526.255,4497278.714,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41619387,126.98159284"
+  },
+  {
+    "id": "B_494",
+    "name": "갈현2통마을회관",
+    "address": "가일로 7",
+    "floors": 2,
+    "height": 13.9,
+    "xy": [
+      198551.054,
+      535177.419
+    ],
+    "road": [
+      198556.77,
+      535201.56
+    ],
+    "angle": 193,
+    "distance": 24.8,
+    "naver": "https://map.naver.com/p?c=14135760.459,4497276.992,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41618159,126.98369673"
+  },
+  {
+    "id": "B_12357",
+    "name": "과천대로7바길 8",
+    "address": "과천대로7바길 8",
+    "floors": 4,
+    "height": 13.868,
+    "xy": [
+      198389.852,
+      535075.366
+    ],
+    "road": [
+      198377.01,
+      535079.92
+    ],
+    "angle": 110,
+    "distance": 13.6,
+    "naver": "https://map.naver.com/p?c=14135534.440,4497123.339,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41508530,126.98166636"
+  },
+  {
+    "id": "B_11051",
+    "name": "갈현동",
+    "address": "찬우물로 36",
+    "floors": 3,
+    "height": 13.776,
+    "xy": [
+      198588.493,
+      535212.546
+    ],
+    "road": [
+      198599.05,
+      535205.64
+    ],
+    "angle": 303,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135813.634,4497282.160,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41621846,126.98417441"
+  },
+  {
+    "id": "B_12411",
+    "name": "투이빌딩",
+    "address": "가일로 54",
+    "floors": 3,
+    "height": 13.77,
+    "xy": [
+      198168.179,
+      535190.474
+    ],
+    "road": [
+      198161.12,
+      535178.96
+    ],
+    "angle": 32,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135262.944,4497248.362,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41597732,126.97922747"
+  },
+  {
+    "id": "B_14234",
+    "name": "과천대로6나길 131",
+    "address": "과천대로6나길 131",
+    "floors": 3,
+    "height": 13.75,
+    "xy": [
+      198687.635,
+      534507.883
+    ],
+    "road": [
+      198691.36,
+      534519.88
+    ],
+    "angle": 197,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135929.845,4496416.199,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41003974,126.98521835"
+  },
+  {
+    "id": "B_11931",
+    "name": "갈현동 7-8 제1종근린생활시설 (정경호)",
+    "address": "찬우물로 24-6",
+    "floors": 3,
+    "height": 13.72,
+    "xy": [
+      198688.899,
+      535332.241
+    ],
+    "road": [
+      198701.48,
+      535329.7
+    ],
+    "angle": 281,
+    "distance": 12.8,
+    "naver": "https://map.naver.com/p?c=14135942.408,4497438.851,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41733641,126.98533121"
+  },
+  {
+    "id": "B_896",
+    "name": "빌라트해오름",
+    "address": "가일로 14-15",
+    "floors": 4,
+    "height": 13.58,
+    "xy": [
+      198457.35,
+      535261.487
+    ],
+    "road": [
+      198467.77,
+      535268.33
+    ],
+    "angle": 237,
+    "distance": 12.5,
+    "naver": "https://map.naver.com/p?c=14135648.529,4497361.295,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41678307,126.98269124"
+  },
+  {
+    "id": "B_11971",
+    "name": "gallery house 1",
+    "address": "과천대로6나길 96",
+    "floors": 3,
+    "height": 13.55,
+    "xy": [
+      198694.269,
+      534641.692
+    ],
+    "road": [
+      198698.74,
+      534653.12
+    ],
+    "angle": 201,
+    "distance": 12.3,
+    "naver": "https://map.naver.com/p?c=14135939.103,4496584.452,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41124029,126.98530152"
+  },
+  {
+    "id": "B_14191",
+    "name": "과천대로6바길 87",
+    "address": "과천대로6바길 87",
+    "floors": 3,
+    "height": 13.55,
+    "xy": [
+      198647.756,
+      534462.736
+    ],
+    "road": [
+      198652.93,
+      534472.85
+    ],
+    "angle": 207,
+    "distance": 11.4,
+    "naver": "https://map.naver.com/p?c=14135881.535,4496356.804,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40961594,126.98478437"
+  },
+  {
+    "id": "B_14251",
+    "name": "과천대로6다길 46",
+    "address": "과천대로6다길 46",
+    "floors": 3,
+    "height": 13.5,
+    "xy": [
+      198616.65,
+      534433.321
+    ],
+    "road": [
+      198622.79,
+      534444.8
+    ],
+    "angle": 208,
+    "distance": 13.0,
+    "naver": "https://map.naver.com/p?c=14135843.635,4496321.377,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40936315,126.98444391"
+  },
+  {
+    "id": "B_14112",
+    "name": "과천대로6라길 10",
+    "address": "과천대로6라길 10",
+    "floors": 4,
+    "height": 13.5,
+    "xy": [
+      198473.317,
+      534555.403
+    ],
+    "road": [
+      198480.0,
+      534567.86
+    ],
+    "angle": 208,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135664.068,4496476.746,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41047177,126.98283083"
+  },
+  {
+    "id": "B_7847",
+    "name": "가일로 14-30",
+    "address": "가일로 14-30",
+    "floors": 3,
+    "height": 13.45,
+    "xy": [
+      198456.175,
+      535346.786
+    ],
+    "road": [
+      198444.31,
+      535340.4
+    ],
+    "angle": 62,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135619.008,4497452.311,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41743244,126.98242606"
+  },
+  {
+    "id": "B_11893",
+    "name": "갈현동 단독 4 19-3",
+    "address": "과천대로6나길 109",
+    "floors": 3,
+    "height": 13.45,
+    "xy": [
+      198753.439,
+      534600.384
+    ],
+    "road": [
+      198738.9,
+      534608.21
+    ],
+    "angle": 118,
+    "distance": 16.5,
+    "naver": "https://map.naver.com/p?c=14135989.604,4496527.747,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41083568,126.98575517"
+  },
+  {
+    "id": "B_11052",
+    "name": "갈현동",
+    "address": "찬우물로 34",
+    "floors": 3,
+    "height": 13.401,
+    "xy": [
+      198577.09,
+      535228.906
+    ],
+    "road": [
+      198604.04,
+      535213.7
+    ],
+    "angle": 299,
+    "distance": 30.9,
+    "naver": "https://map.naver.com/p?c=14135819.900,4497292.331,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41629103,126.98423069"
+  },
+  {
+    "id": "B_462",
+    "name": "가일로 38",
+    "address": "가일로 38",
+    "floors": 3,
+    "height": 13.33,
+    "xy": [
+      198280.294,
+      535244.81
+    ],
+    "road": [
+      198291.49,
+      535233.44
+    ],
+    "angle": 315,
+    "distance": 16.0,
+    "naver": "https://map.naver.com/p?c=14135426.862,4497317.191,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41646840,126.98069997"
+  },
+  {
+    "id": "B_13314",
+    "name": "과천대로6바길 95",
+    "address": "과천대로6바길 95",
+    "floors": 3,
+    "height": 13.15,
+    "xy": [
+      198608.868,
+      534482.154
+    ],
+    "road": [
+      198614.24,
+      534492.65
+    ],
+    "angle": 207,
+    "distance": 11.8,
+    "naver": "https://map.naver.com/p?c=14135832.879,4496381.798,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40979428,126.98434729"
+  },
+  {
+    "id": "B_7725",
+    "name": "원_하우스",
+    "address": "가일로 36",
+    "floors": 3,
+    "height": 13.0,
+    "xy": [
+      198295.835,
+      535261.041
+    ],
+    "road": [
+      198299.27,
+      535274.25
+    ],
+    "angle": 195,
+    "distance": 13.6,
+    "naver": "https://map.naver.com/p?c=14135436.638,4497368.727,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41683609,126.98078780"
+  },
+  {
+    "id": "B_12491",
+    "name": "과천지식정보타운 공공주택지구 단독4 20-6",
+    "address": "과천대로6마길 50",
+    "floors": 3,
+    "height": 13.0,
+    "xy": [
+      198697.428,
+      534553.024
+    ],
+    "road": [
+      198703.96,
+      534565.38
+    ],
+    "angle": 208,
+    "distance": 14.0,
+    "naver": "https://map.naver.com/p?c=14135945.679,4496473.658,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41044974,126.98536059"
+  },
+  {
+    "id": "B_3062",
+    "name": "예다움",
+    "address": "찬우물로 24",
+    "floors": 3,
+    "height": 12.8,
+    "xy": [
+      198679.976,
+      535304.199
+    ],
+    "road": [
+      198670.03,
+      535304.78
+    ],
+    "angle": 93,
+    "distance": 10.0,
+    "naver": "https://map.naver.com/p?c=14135902.866,4497407.375,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41711184,126.98497599"
+  },
+  {
+    "id": "B_11251",
+    "name": "NOTTING HILL",
+    "address": "찬우물로 6-6",
+    "floors": 3,
+    "height": 12.652,
+    "xy": [
+      198735.396,
+      535425.327
+    ],
+    "road": [
+      198730.34,
+      535417.17
+    ],
+    "angle": 32,
+    "distance": 9.6,
+    "naver": "https://map.naver.com/p?c=14135978.691,4497549.318,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41812455,126.98565714"
+  },
+  {
+    "id": "B_11252",
+    "name": "NOTTING HILL",
+    "address": "찬우물로 6-6",
+    "floors": 3,
+    "height": 12.652,
+    "xy": [
+      198739.919,
+      535440.205
+    ],
+    "road": [
+      198726.95,
+      535419.27
+    ],
+    "angle": 32,
+    "distance": 24.6,
+    "naver": "https://map.naver.com/p?c=14135974.425,4497551.971,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41814348,126.98561882"
+  },
+  {
+    "id": "B_13391",
+    "name": "추원재",
+    "address": "과천대로6나길 129",
+    "floors": 3,
+    "height": 12.56,
+    "xy": [
+      198700.819,
+      534498.314
+    ],
+    "road": [
+      198691.36,
+      534519.88
+    ],
+    "angle": 156,
+    "distance": 23.5,
+    "naver": "https://map.naver.com/p?c=14135929.845,4496416.199,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41003974,126.98521835"
+  },
+  {
+    "id": "B_8125",
+    "name": "찬우물로 26-1",
+    "address": "찬우물로 26-1",
+    "floors": 4,
+    "height": 12.5,
+    "xy": [
+      198629.949,
+      535327.61
+    ],
+    "road": [
+      198671.11,
+      535325.65
+    ],
+    "angle": 273,
+    "distance": 41.2,
+    "naver": "https://map.naver.com/p?c=14135904.221,4497433.726,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41729985,126.98498817"
+  },
+  {
+    "id": "B_8127",
+    "name": "찬우물로 26-2",
+    "address": "찬우물로 26-2",
+    "floors": 4,
+    "height": 12.5,
+    "xy": [
+      198644.877,
+      535333.21
+    ],
+    "road": [
+      198671.23,
+      535328.1
+    ],
+    "angle": 281,
+    "distance": 26.8,
+    "naver": "https://map.naver.com/p?c=14135904.368,4497436.825,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41732195,126.98498948"
+  },
+  {
+    "id": "B_8128",
+    "name": "찬우물로 26-2",
+    "address": "찬우물로 26-2",
+    "floors": 3,
+    "height": 12.5,
+    "xy": [
+      198662.562,
+      535311.365
+    ],
+    "road": [
+      198670.39,
+      535310.91
+    ],
+    "angle": 273,
+    "distance": 7.8,
+    "naver": "https://map.naver.com/p?c=14135903.316,4497415.108,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41716701,126.98498004"
+  },
+  {
+    "id": "B_12912",
+    "name": "갈현동 과천지식정보타운택지개발지구 5-23",
+    "address": "과천대로6다길 41",
+    "floors": 3,
+    "height": 12.48,
+    "xy": [
+      198615.331,
+      534464.144
+    ],
+    "road": [
+      198608.94,
+      534452.2
+    ],
+    "angle": 28,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135826.231,4496330.715,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40942978,126.98428757"
+  },
+  {
+    "id": "B_7564",
+    "name": "나무와사람들",
+    "address": "찬우물로 30",
+    "floors": 3,
+    "height": 12.48,
+    "xy": [
+      198630.156,
+      535268.785
+    ],
+    "road": [
+      198639.05,
+      535261.34
+    ],
+    "angle": 310,
+    "distance": 11.6,
+    "naver": "https://map.naver.com/p?c=14135863.918,4497352.501,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41672033,126.98462612"
+  },
+  {
+    "id": "B_459",
+    "name": "갈현동 357-7 공동주택",
+    "address": "가일로 22",
+    "floors": 3,
+    "height": 12.4,
+    "xy": [
+      198458.454,
+      535244.145
+    ],
+    "road": [
+      198447.58,
+      535235.66
+    ],
+    "angle": 52,
+    "distance": 13.8,
+    "naver": "https://map.naver.com/p?c=14135623.151,4497320.040,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41648872,126.98246327"
+  },
+  {
+    "id": "B_12451",
+    "name": "gallery house 3",
+    "address": "과천대로6다길 39",
+    "floors": 3,
+    "height": 12.29,
+    "xy": [
+      198601.603,
+      534469.835
+    ],
+    "road": [
+      198595.9,
+      534459.17
+    ],
+    "angle": 28,
+    "distance": 12.1,
+    "naver": "https://map.naver.com/p?c=14135809.829,4496339.516,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40949258,126.98414023"
+  },
+  {
+    "id": "B_14151",
+    "name": "과천대로6마길 53",
+    "address": "과천대로6마길 53",
+    "floors": 3,
+    "height": 12.26,
+    "xy": [
+      198733.885,
+      534563.089
+    ],
+    "road": [
+      198728.3,
+      534552.52
+    ],
+    "angle": 28,
+    "distance": 12.0,
+    "naver": "https://map.naver.com/p?c=14135976.284,4496457.419,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41033386,126.98563552"
+  },
+  {
+    "id": "B_3053",
+    "name": "아자리아빌",
+    "address": "찬우물로 8",
+    "floors": 4,
+    "height": 12.2,
+    "xy": [
+      198736.427,
+      535394.232
+    ],
+    "road": [
+      198725.8,
+      535398.01
+    ],
+    "angle": 110,
+    "distance": 11.3,
+    "naver": "https://map.naver.com/p?c=14135972.986,4497525.123,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41795193,126.98560589"
+  },
+  {
+    "id": "B_12453",
+    "name": "갈현동 과천지식정보타운 단독4 20-3",
+    "address": "과천대로6마길 42",
+    "floors": 3,
+    "height": 12.12,
+    "xy": [
+      198665.519,
+      534569.747
+    ],
+    "road": [
+      198672.11,
+      534582.22
+    ],
+    "angle": 208,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135905.628,4496494.910,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41060138,126.98500080"
+  },
+  {
+    "id": "B_12871",
+    "name": "이오주택",
+    "address": "과천대로6바길 55",
+    "floors": 3,
+    "height": 12.096,
+    "xy": [
+      198582.778,
+      534435.043
+    ],
+    "road": [
+      198576.73,
+      534423.44
+    ],
+    "angle": 28,
+    "distance": 13.1,
+    "naver": "https://map.naver.com/p?c=14135785.730,4496294.399,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40917064,126.98392375"
+  },
+  {
+    "id": "B_12059",
+    "name": "헵시바",
+    "address": "과천대로6바길 59",
+    "floors": 3,
+    "height": 12.032,
+    "xy": [
+      198596.365,
+      534428.396
+    ],
+    "road": [
+      198590.14,
+      534416.45
+    ],
+    "angle": 28,
+    "distance": 13.5,
+    "naver": "https://map.naver.com/p?c=14135802.591,4496285.575,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40910769,126.98407521"
+  },
+  {
+    "id": "B_4037",
+    "name": "가일로 40",
+    "address": "가일로 40",
+    "floors": 3,
+    "height": 11.95,
+    "xy": [
+      198270.866,
+      535233.579
+    ],
+    "road": [
+      198285.03,
+      535225.12
+    ],
+    "angle": 301,
+    "distance": 16.5,
+    "naver": "https://map.naver.com/p?c=14135418.749,4497306.688,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41639346,126.98062709"
+  },
+  {
+    "id": "B_8311",
+    "name": "가일1로 12",
+    "address": "가일1로 12",
+    "floors": 3,
+    "height": 11.85,
+    "xy": [
+      198185.642,
+      535322.092
+    ],
+    "road": [
+      198168.0,
+      535321.11
+    ],
+    "angle": 87,
+    "distance": 17.7,
+    "naver": "https://map.naver.com/p?c=14135271.551,4497427.879,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41725813,126.97930480"
+  },
+  {
+    "id": "B_3969",
+    "name": "갈현동 다가구주택",
+    "address": "가일로 23",
+    "floors": 4,
+    "height": 11.8,
+    "xy": [
+      198417.19,
+      535234.777
+    ],
+    "road": [
+      198436.11,
+      535250.08
+    ],
+    "angle": 231,
+    "distance": 24.3,
+    "naver": "https://map.naver.com/p?c=14135608.722,4497338.248,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41661863,126.98233365"
+  },
+  {
+    "id": "B_13313",
+    "name": "갈현동 과천지식정보타운 단독4 20-12",
+    "address": "과천대로6나길 126",
+    "floors": 3,
+    "height": 11.74,
+    "xy": [
+      198688.726,
+      534536.325
+    ],
+    "road": [
+      198697.63,
+      534531.53
+    ],
+    "angle": 298,
+    "distance": 10.1,
+    "naver": "https://map.naver.com/p?c=14135937.729,4496430.914,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41014474,126.98528917"
+  },
+  {
+    "id": "B_8484",
+    "name": "찬우물로 24-3",
+    "address": "찬우물로 24-3",
+    "floors": 4,
+    "height": 11.7,
+    "xy": [
+      198661.17,
+      535324.909
+    ],
+    "road": [
+      198671.05,
+      535324.44
+    ],
+    "angle": 273,
+    "distance": 9.9,
+    "naver": "https://map.naver.com/p?c=14135904.149,4497432.197,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41728894,126.98498752"
+  },
+  {
+    "id": "B_11651",
+    "name": "찬우물로 24-8",
+    "address": "찬우물로 24-8",
+    "floors": 4,
+    "height": 11.7,
+    "xy": [
+      198670.935,
+      535390.148
+    ],
+    "road": [
+      198682.47,
+      535391.28
+    ],
+    "angle": 264,
+    "distance": 11.6,
+    "naver": "https://map.naver.com/p?c=14135918.489,4497516.610,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41789120,126.98511634"
+  },
+  {
+    "id": "B_429",
+    "name": "가일1로 23",
+    "address": "가일1로 23",
+    "floors": 3,
+    "height": 11.68,
+    "xy": [
+      198138.829,
+      535440.835
+    ],
+    "road": [
+      198154.55,
+      535447.51
+    ],
+    "angle": 247,
+    "distance": 17.1,
+    "naver": "https://map.naver.com/p?c=14135254.607,4497587.496,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41839694,126.97915258"
+  },
+  {
+    "id": "B_466",
+    "name": "가일로 38-1",
+    "address": "가일로 38-1",
+    "floors": 3,
+    "height": 11.5,
+    "xy": [
+      198261.328,
+      535247.724
+    ],
+    "road": [
+      198287.55,
+      535228.81
+    ],
+    "angle": 306,
+    "distance": 32.3,
+    "naver": "https://map.naver.com/p?c=14135421.910,4497311.345,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41642669,126.98065550"
+  },
+  {
+    "id": "B_13491",
+    "name": "갈현동 과천지식정보타운 단독4 17-6",
+    "address": "과천대로6나길 96-6",
+    "floors": 3,
+    "height": 11.5,
+    "xy": [
+      198684.72,
+      534627.467
+    ],
+    "road": [
+      198697.98,
+      534620.52
+    ],
+    "angle": 298,
+    "distance": 15.0,
+    "naver": "https://map.naver.com/p?c=14135938.149,4496543.290,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41094658,126.98529294"
+  },
+  {
+    "id": "B_8144",
+    "name": "삼현로 53-85",
+    "address": "삼현로 53-85",
+    "floors": 2,
+    "height": 11.5,
+    "xy": [
+      197711.913,
+      535062.326
+    ],
+    "road": [
+      197859.72,
+      535127.08
+    ],
+    "angle": 246,
+    "distance": 161.4,
+    "naver": "https://map.naver.com/p?c=14134883.945,4497182.750,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41550919,126.97582287"
+  },
+  {
+    "id": "B_12253",
+    "name": "이공빌딩",
+    "address": "과천대로6마길 40",
+    "floors": 3,
+    "height": 11.475,
+    "xy": [
+      198653.236,
+      534574.809
+    ],
+    "road": [
+      198660.42,
+      534588.4
+    ],
+    "angle": 208,
+    "distance": 15.4,
+    "naver": "https://map.naver.com/p?c=14135890.925,4496502.712,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41065704,126.98486872"
+  },
+  {
+    "id": "B_3550",
+    "name": "삼현로 53-107",
+    "address": "삼현로 53-107",
+    "floors": 2,
+    "height": 11.45,
+    "xy": [
+      197602.154,
+      535246.078
+    ],
+    "road": [
+      197621.41,
+      535290.95
+    ],
+    "angle": 203,
+    "distance": 48.8,
+    "naver": "https://map.naver.com/p?c=14134584.219,4497389.617,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41698514,126.97313038"
+  },
+  {
+    "id": "B_419",
+    "name": "가일1로 26",
+    "address": "가일1로 26",
+    "floors": 2,
+    "height": 11.15,
+    "xy": [
+      198209.048,
+      535484.777
+    ],
+    "road": [
+      198176.44,
+      535505.76
+    ],
+    "angle": 123,
+    "distance": 38.8,
+    "naver": "https://map.naver.com/p?c=14135282.118,4497661.064,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41892181,126.97939972"
+  },
+  {
+    "id": "B_5662",
+    "name": "가일1로 8",
+    "address": "가일1로 8",
+    "floors": 3,
+    "height": 11.1,
+    "xy": [
+      198167.477,
+      535274.842
+    ],
+    "road": [
+      198155.94,
+      535283.32
+    ],
+    "angle": 126,
+    "distance": 14.3,
+    "naver": "https://map.naver.com/p?c=14135256.397,4497380.153,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41691762,126.97916866"
+  },
+  {
+    "id": "B_14332",
+    "name": "과천대로6나길 135",
+    "address": "과천대로6나길 135",
+    "floors": 3,
+    "height": 11.1,
+    "xy": [
+      198661.175,
+      534519.76
+    ],
+    "road": [
+      198667.92,
+      534532.39
+    ],
+    "angle": 208,
+    "distance": 14.3,
+    "naver": "https://map.naver.com/p?c=14135900.371,4496431.997,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41015247,126.98495358"
+  },
+  {
+    "id": "B_3419",
+    "name": "갈현동 5-2 제2종근린생활시설",
+    "address": "찬우물로 24-11",
+    "floors": 3,
+    "height": 11.1,
+    "xy": [
+      198660.093,
+      535424.417
+    ],
+    "road": [
+      198682.36,
+      535409.49
+    ],
+    "angle": 304,
+    "distance": 26.8,
+    "naver": "https://map.naver.com/p?c=14135918.357,4497539.607,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41805527,126.98511515"
+  },
+  {
+    "id": "B_3113",
+    "name": "과천대로 157",
+    "address": "과천대로 157",
+    "floors": 2,
+    "height": 11.08,
+    "xy": [
+      198585.713,
+      535172.377
+    ],
+    "road": [
+      198622.45,
+      535137.76
+    ],
+    "angle": 313,
+    "distance": 50.5,
+    "naver": "https://map.naver.com/p?c=14135843.066,4497196.442,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41560688,126.98443880"
+  },
+  {
+    "id": "B_11460",
+    "name": "갈현동 410 단독주택",
+    "address": "가일1로 34",
+    "floors": 3,
+    "height": 11.0,
+    "xy": [
+      198084.213,
+      535487.049
+    ],
+    "road": [
+      198085.76,
+      535471.33
+    ],
+    "angle": 354,
+    "distance": 15.8,
+    "naver": "https://map.naver.com/p?c=14135168.090,4497617.560,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41861143,126.97837539"
+  },
+  {
+    "id": "B_8805",
+    "name": "봄빌리지",
+    "address": "가일로 15-3",
+    "floors": 3,
+    "height": 11.0,
+    "xy": [
+      198485.764,
+      535183.094
+    ],
+    "road": [
+      198477.02,
+      535194.25
+    ],
+    "angle": 142,
+    "distance": 14.2,
+    "naver": "https://map.naver.com/p?c=14135660.184,4497267.749,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41611564,126.98279594"
+  },
+  {
+    "id": "B_7607",
+    "name": "찬우물로 30-1",
+    "address": "찬우물로 30-1",
+    "floors": 3,
+    "height": 10.97,
+    "xy": [
+      198608.826,
+      535273.781
+    ],
+    "road": [
+      198632.71,
+      535253.77
+    ],
+    "angle": 310,
+    "distance": 31.2,
+    "naver": "https://map.naver.com/p?c=14135855.953,4497342.948,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41665217,126.98455457"
+  },
+  {
+    "id": "B_11892",
+    "name": "반야문화재보존 사옥",
+    "address": "가일로 21",
+    "floors": 3,
+    "height": 10.95,
+    "xy": [
+      198428.447,
+      535220.736
+    ],
+    "road": [
+      198447.58,
+      535235.66
+    ],
+    "angle": 232,
+    "distance": 24.3,
+    "naver": "https://map.naver.com/p?c=14135623.153,4497320.038,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41648871,126.98246329"
+  },
+  {
+    "id": "B_446",
+    "name": "가일로 10-1",
+    "address": "가일로 10-1",
+    "floors": 2,
+    "height": 10.9,
+    "xy": [
+      198539.057,
+      535216.224
+    ],
+    "road": [
+      198538.62,
+      535204.46
+    ],
+    "angle": 2,
+    "distance": 11.8,
+    "naver": "https://map.naver.com/p?c=14135737.638,4497280.657,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41620774,126.98349172"
+  },
+  {
+    "id": "B_8005",
+    "name": "갈현동 404-7 다가구주택",
+    "address": "가일1로 26-12",
+    "floors": 3,
+    "height": 10.83,
+    "xy": [
+      198184.089,
+      535492.789
+    ],
+    "road": [
+      198172.89,
+      535500.78
+    ],
+    "angle": 126,
+    "distance": 13.8,
+    "naver": "https://map.naver.com/p?c=14135277.653,4497654.778,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41887697,126.97935961"
+  },
+  {
+    "id": "B_12116",
+    "name": "찬우물로 26-1",
+    "address": "찬우물로 26-1",
+    "floors": 3,
+    "height": 10.66,
+    "xy": [
+      198618.408,
+      535343.81
+    ],
+    "road": [
+      198671.23,
+      535328.1
+    ],
+    "angle": 287,
+    "distance": 55.1,
+    "naver": "https://map.naver.com/p?c=14135904.368,4497436.825,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41732195,126.98498948"
+  },
+  {
+    "id": "B_8124",
+    "name": "찬우물로 26-1",
+    "address": "찬우물로 26-1",
+    "floors": 3,
+    "height": 10.66,
+    "xy": [
+      198604.121,
+      535331.936
+    ],
+    "road": [
+      198671.23,
+      535328.1
+    ],
+    "angle": 273,
+    "distance": 67.2,
+    "naver": "https://map.naver.com/p?c=14135904.368,4497436.825,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41732195,126.98498948"
+  },
+  {
+    "id": "B_12115",
+    "name": "찬우물로 26-2",
+    "address": "찬우물로 26-2",
+    "floors": 3,
+    "height": 10.66,
+    "xy": [
+      198648.514,
+      535357.396
+    ],
+    "road": [
+      198677.89,
+      535349.43
+    ],
+    "angle": 285,
+    "distance": 30.4,
+    "naver": "https://map.naver.com/p?c=14135912.744,4497463.764,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41751415,126.98506473"
+  },
+  {
+    "id": "B_8126",
+    "name": "찬우물로 26-2",
+    "address": "찬우물로 26-2",
+    "floors": 3,
+    "height": 10.66,
+    "xy": [
+      198632.379,
+      535351.639
+    ],
+    "road": [
+      198674.47,
+      535338.42
+    ],
+    "angle": 287,
+    "distance": 44.1,
+    "naver": "https://map.naver.com/p?c=14135908.450,4497449.853,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41741491,126.98502615"
+  },
+  {
+    "id": "B_3887",
+    "name": "가일1로 10",
+    "address": "가일1로 10",
+    "floors": 3,
+    "height": 10.58,
+    "xy": [
+      198191.093,
+      535304.536
+    ],
+    "road": [
+      198167.94,
+      535307.15
+    ],
+    "angle": 96,
+    "distance": 23.3,
+    "naver": "https://map.naver.com/p?c=14135271.476,4497410.243,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41713230,126.97930413"
+  },
+  {
+    "id": "B_431",
+    "name": "가일1로 35",
+    "address": "가일1로 35",
+    "floors": 3,
+    "height": 10.5,
+    "xy": [
+      198050.586,
+      535443.975
+    ],
+    "road": [
+      198055.7,
+      535471.93
+    ],
+    "angle": 190,
+    "distance": 28.4,
+    "naver": "https://map.naver.com/p?c=14135130.281,4497618.310,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41861679,126.97803575"
+  },
+  {
+    "id": "B_432",
+    "name": "가일1로 35",
+    "address": "가일1로 35",
+    "floors": 3,
+    "height": 10.5,
+    "xy": [
+      198040.6,
+      535441.732
+    ],
+    "road": [
+      198055.7,
+      535471.93
+    ],
+    "angle": 207,
+    "distance": 33.8,
+    "naver": "https://map.naver.com/p?c=14135130.281,4497618.310,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41861679,126.97803575"
+  },
+  {
+    "id": "B_472",
+    "name": "오페라박물관 과천",
+    "address": "가일로 56",
+    "floors": 3,
+    "height": 10.5,
+    "xy": [
+      198182.387,
+      535202.996
+    ],
+    "road": [
+      198170.06,
+      535174.55
+    ],
+    "angle": 23,
+    "distance": 31.0,
+    "naver": "https://map.naver.com/p?c=14135274.177,4497242.793,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41593758,126.97932838"
+  },
+  {
+    "id": "B_3531",
+    "name": "가일1로 26-8",
+    "address": "가일1로 26-8",
+    "floors": 3,
+    "height": 10.44,
+    "xy": [
+      198170.162,
+      535471.32
+    ],
+    "road": [
+      198158.33,
+      535474.67
+    ],
+    "angle": 106,
+    "distance": 12.3,
+    "naver": "https://map.naver.com/p?c=14135259.347,4497621.796,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41864166,126.97919517"
+  },
+  {
+    "id": "B_10191",
+    "name": "가일로 15-9",
+    "address": "가일로 15-9",
+    "floors": 3,
+    "height": 10.35,
+    "xy": [
+      198452.914,
+      535159.567
+    ],
+    "road": [
+      198444.3,
+      535173.81
+    ],
+    "angle": 149,
+    "distance": 16.6,
+    "naver": "https://map.naver.com/p?c=14135619.036,4497241.925,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41593139,126.98242630"
+  },
+  {
+    "id": "B_3532",
+    "name": "가일1로 26-10",
+    "address": "가일1로 26-10",
+    "floors": 3,
+    "height": 10.12,
+    "xy": [
+      198186.657,
+      535477.042
+    ],
+    "road": [
+      198166.18,
+      535491.15
+    ],
+    "angle": 125,
+    "distance": 24.9,
+    "naver": "https://map.naver.com/p?c=14135269.215,4497642.617,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41879020,126.97928381"
+  },
+  {
+    "id": "B_418",
+    "name": "가일1로 24",
+    "address": "가일1로 24",
+    "floors": 3,
+    "height": 10.1,
+    "xy": [
+      198204.471,
+      535450.257
+    ],
+    "road": [
+      198157.42,
+      535450.93
+    ],
+    "angle": 91,
+    "distance": 47.1,
+    "naver": "https://map.naver.com/p?c=14135258.209,4497591.813,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41842774,126.97918494"
+  },
+  {
+    "id": "B_13471",
+    "name": "찬우물로 6-12",
+    "address": "찬우물로 6-12",
+    "floors": 3,
+    "height": 10.0,
+    "xy": [
+      198716.3,
+      535480.691
+    ],
+    "road": [
+      198704.66,
+      535480.57
+    ],
+    "angle": 89,
+    "distance": 11.6,
+    "naver": "https://map.naver.com/p?c=14135946.375,4497629.380,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41869576,126.98536684"
+  },
+  {
+    "id": "B_3085",
+    "name": "소이전자",
+    "address": "찬우물로 21-5",
+    "floors": 3,
+    "height": 9.98,
+    "xy": [
+      198686.329,
+      535254.739
+    ],
+    "road": [
+      198675.89,
+      535259.49
+    ],
+    "angle": 114,
+    "distance": 11.5,
+    "naver": "https://map.naver.com/p?c=14135910.247,4497350.177,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41670375,126.98504229"
+  },
+  {
+    "id": "B_13551",
+    "name": "과천동 과천지식정보타운 단5 23-10",
+    "address": "과천대로6다길 49",
+    "floors": 3,
+    "height": 9.96,
+    "xy": [
+      198643.143,
+      534448.704
+    ],
+    "road": [
+      198637.0,
+      534437.2
+    ],
+    "angle": 28,
+    "distance": 13.0,
+    "naver": "https://map.naver.com/p?c=14135861.504,4496311.788,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40929473,126.98460444"
+  },
+  {
+    "id": "B_3057",
+    "name": "찬우물로 15",
+    "address": "찬우물로 15",
+    "floors": 3,
+    "height": 9.95,
+    "xy": [
+      198745.5,
+      535315.696
+    ],
+    "road": [
+      198726.85,
+      535318.55
+    ],
+    "angle": 99,
+    "distance": 18.9,
+    "naver": "https://map.naver.com/p?c=14135974.322,4497424.769,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41723594,126.98561789"
+  },
+  {
+    "id": "B_3114",
+    "name": "과천대로 155",
+    "address": "과천대로 155",
+    "floors": 3,
+    "height": 9.9,
+    "xy": [
+      198562.993,
+      535154.475
+    ],
+    "road": [
+      198602.83,
+      535116.94
+    ],
+    "angle": 313,
+    "distance": 54.7,
+    "naver": "https://map.naver.com/p?c=14135818.396,4497170.143,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41541924,126.98421719"
+  },
+  {
+    "id": "B_8804",
+    "name": "봄빌리지",
+    "address": "가일로 15-3",
+    "floors": 3,
+    "height": 9.85,
+    "xy": [
+      198469.743,
+      535172.238
+    ],
+    "road": [
+      198461.87,
+      535184.51
+    ],
+    "angle": 147,
+    "distance": 14.6,
+    "naver": "https://map.naver.com/p?c=14135641.128,4497255.446,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41602786,126.98262476"
+  },
+  {
+    "id": "B_6040",
+    "name": "가일로 19",
+    "address": "가일로 19",
+    "floors": 3,
+    "height": 9.85,
+    "xy": [
+      198442.72,
+      535202.28
+    ],
+    "road": [
+      198460.72,
+      535219.34
+    ],
+    "angle": 227,
+    "distance": 24.8,
+    "naver": "https://map.naver.com/p?c=14135639.676,4497299.433,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41634170,126.98261172"
+  },
+  {
+    "id": "B_458",
+    "name": "가일로 24",
+    "address": "가일로 24",
+    "floors": 3,
+    "height": 9.85,
+    "xy": [
+      198434.129,
+      535271.663
+    ],
+    "road": [
+      198424.72,
+      535263.58
+    ],
+    "angle": 49,
+    "distance": 12.4,
+    "naver": "https://map.naver.com/p?c=14135594.397,4497355.287,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41674021,126.98220497"
+  },
+  {
+    "id": "B_3418",
+    "name": "찬우물로 24-4",
+    "address": "찬우물로 24-4",
+    "floors": 3,
+    "height": 9.75,
+    "xy": [
+      198684.878,
+      535315.955
+    ],
+    "road": [
+      198698.16,
+      535313.27
+    ],
+    "angle": 281,
+    "distance": 13.6,
+    "naver": "https://map.naver.com/p?c=14135938.242,4497418.104,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41718839,126.98529378"
+  },
+  {
+    "id": "B_3844",
+    "name": "가일1로 14",
+    "address": "가일1로 14",
+    "floors": 3,
+    "height": 9.71,
+    "xy": [
+      198180.919,
+      535343.913
+    ],
+    "road": [
+      198166.79,
+      535343.22
+    ],
+    "angle": 87,
+    "distance": 14.1,
+    "naver": "https://map.naver.com/p?c=14135270.021,4497455.795,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41745730,126.97929105"
+  },
+  {
+    "id": "B_7650",
+    "name": "엘리시움",
+    "address": "가일1로 10-1",
+    "floors": 3,
+    "height": 9.3,
+    "xy": [
+      198177.13,
+      535286.551
+    ],
+    "road": [
+      198162.68,
+      535293.35
+    ],
+    "angle": 115,
+    "distance": 16.0,
+    "naver": "https://map.naver.com/p?c=14135264.869,4497392.811,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41700793,126.97924477"
+  },
+  {
+    "id": "B_417",
+    "name": "가일1로 22",
+    "address": "가일1로 22",
+    "floors": 2,
+    "height": 9.1,
+    "xy": [
+      198200.559,
+      535432.355
+    ],
+    "road": [
+      198161.08,
+      535427.83
+    ],
+    "angle": 83,
+    "distance": 39.7,
+    "naver": "https://map.naver.com/p?c=14135262.818,4497562.651,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41821968,126.97922634"
+  },
+  {
+    "id": "B_898",
+    "name": "김영철길 6",
+    "address": "김영철길 6",
+    "floors": 3,
+    "height": 9.1,
+    "xy": [
+      198420.433,
+      535299.859
+    ],
+    "road": [
+      198409.2,
+      535299.24
+    ],
+    "angle": 87,
+    "distance": 11.2,
+    "naver": "https://map.naver.com/p?c=14135574.876,4497400.319,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41706149,126.98202961"
+  },
+  {
+    "id": "B_3552",
+    "name": "삼현로 53-87",
+    "address": "삼현로 53-87",
+    "floors": 2,
+    "height": 9.1,
+    "xy": [
+      197799.142,
+      535172.994
+    ],
+    "road": [
+      197811.62,
+      535192.8
+    ],
+    "angle": 212,
+    "distance": 23.4,
+    "naver": "https://map.naver.com/p?c=14134823.433,4497265.727,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41610121,126.97527928"
+  },
+  {
+    "id": "B_3553",
+    "name": "삼현로 53-87",
+    "address": "삼현로 53-87",
+    "floors": 2,
+    "height": 9.1,
+    "xy": [
+      197795.37,
+      535161.928
+    ],
+    "road": [
+      197813.91,
+      535191.36
+    ],
+    "angle": 212,
+    "distance": 34.8,
+    "naver": "https://map.naver.com/p?c=14134826.313,4497263.906,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41608822,126.97530515"
+  },
+  {
+    "id": "B_899",
+    "name": "김영철길 12",
+    "address": "김영철길 12",
+    "floors": 2,
+    "height": 9.0,
+    "xy": [
+      198419.592,
+      535331.756
+    ],
+    "road": [
+      198400.81,
+      535324.02
+    ],
+    "angle": 68,
+    "distance": 20.3,
+    "naver": "https://map.naver.com/p?c=14135564.313,4497431.604,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41728471,126.98193472"
+  },
+  {
+    "id": "B_3554",
+    "name": "양정님공인중개사",
+    "address": "삼현로 53-77",
+    "floors": 2,
+    "height": 9.0,
+    "xy": [
+      197843.98,
+      535109.255
+    ],
+    "road": [
+      197861.43,
+      535125.21
+    ],
+    "angle": 228,
+    "distance": 23.6,
+    "naver": "https://map.naver.com/p?c=14134886.098,4497180.385,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41549231,126.97584221"
+  },
+  {
+    "id": "B_12611",
+    "name": "과천대로6마길 38",
+    "address": "과천대로6마길 38",
+    "floors": 2,
+    "height": 8.99,
+    "xy": [
+      198642.557,
+      534581.58
+    ],
+    "road": [
+      198649.27,
+      534594.29
+    ],
+    "angle": 208,
+    "distance": 14.4,
+    "naver": "https://map.naver.com/p?c=14135876.911,4496510.148,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41071010,126.98474283"
+  },
+  {
+    "id": "B_3076",
+    "name": "찬우물로 26",
+    "address": "찬우물로 26",
+    "floors": 2,
+    "height": 8.85,
+    "xy": [
+      198643.148,
+      535309.19
+    ],
+    "road": [
+      198670.19,
+      535307.6
+    ],
+    "angle": 273,
+    "distance": 27.1,
+    "naver": "https://map.naver.com/p?c=14135903.073,4497410.937,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41713725,126.98497786"
+  },
+  {
+    "id": "B_13971",
+    "name": "가일1로 21",
+    "address": "가일1로 21",
+    "floors": 1,
+    "height": 8.8,
+    "xy": [
+      198136.328,
+      535426.452
+    ],
+    "road": [
+      198159.35,
+      535433.82
+    ],
+    "angle": 252,
+    "distance": 24.2,
+    "naver": "https://map.naver.com/p?c=14135260.642,4497570.208,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41827360,126.97920680"
+  },
+  {
+    "id": "B_445",
+    "name": "가일로 10",
+    "address": "가일로 10",
+    "floors": 2,
+    "height": 8.69,
+    "xy": [
+      198556.755,
+      535233.731
+    ],
+    "road": [
+      198549.74,
+      535203.22
+    ],
+    "angle": 13,
+    "distance": 31.3,
+    "naver": "https://map.naver.com/p?c=14135751.617,4497279.092,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41619657,126.98361730"
+  },
+  {
+    "id": "B_5698",
+    "name": "가일로 12",
+    "address": "가일로 12",
+    "floors": 3,
+    "height": 8.46,
+    "xy": [
+      198521.4,
+      535214.305
+    ],
+    "road": [
+      198521.69,
+      535204.4
+    ],
+    "angle": 358,
+    "distance": 9.9,
+    "naver": "https://map.naver.com/p?c=14135716.351,4497280.576,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41620715,126.98330050"
+  },
+  {
+    "id": "B_3082",
+    "name": "찬우물로 22-21",
+    "address": "찬우물로 22-21",
+    "floors": 2,
+    "height": 8.4,
+    "xy": [
+      198712.778,
+      535386.283
+    ],
+    "road": [
+      198720.63,
+      535383.49
+    ],
+    "angle": 290,
+    "distance": 8.3,
+    "naver": "https://map.naver.com/p?c=14135966.489,4497506.779,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41782105,126.98554753"
+  },
+  {
+    "id": "B_10891",
+    "name": "선정사",
+    "address": "가일1로 33",
+    "floors": 2,
+    "height": 8.3,
+    "xy": [
+      198084.645,
+      535437.403
+    ],
+    "road": [
+      198083.85,
+      535471.14
+    ],
+    "angle": 179,
+    "distance": 33.7,
+    "naver": "https://map.naver.com/p?c=14135165.685,4497617.321,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41860973,126.97835379"
+  },
+  {
+    "id": "B_428",
+    "name": "선정사",
+    "address": "가일1로 33",
+    "floors": 2,
+    "height": 8.3,
+    "xy": [
+      198073.621,
+      535436.67
+    ],
+    "road": [
+      198073.7,
+      535471.16
+    ],
+    "angle": 180,
+    "distance": 34.5,
+    "naver": "https://map.naver.com/p?c=14135152.918,4497617.346,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41860991,126.97823910"
+  },
+  {
+    "id": "B_6359",
+    "name": "구리안로 149",
+    "address": "구리안로 149",
+    "floors": 2,
+    "height": 8.3,
+    "xy": [
+      199187.232,
+      534620.649
+    ],
+    "road": [
+      199171.06,
+      534620.7
+    ],
+    "angle": 90,
+    "distance": 16.2,
+    "naver": "https://map.naver.com/p?c=14136533.006,4496543.587,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41094870,126.99063664"
+  },
+  {
+    "id": "B_13951",
+    "name": "가일1로 32",
+    "address": "가일1로 32",
+    "floors": 2,
+    "height": 8.28,
+    "xy": [
+      198100.184,
+      535493.435
+    ],
+    "road": [
+      198106.27,
+      535477.63
+    ],
+    "angle": 339,
+    "distance": 16.9,
+    "naver": "https://map.naver.com/p?c=14135193.878,4497625.525,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41866826,126.97860705"
+  },
+  {
+    "id": "B_3066",
+    "name": "찬우물로 24-5",
+    "address": "찬우물로 24-5",
+    "floors": 2,
+    "height": 8.26,
+    "xy": [
+      198659.084,
+      535342.101
+    ],
+    "road": [
+      198674.14,
+      535337.37
+    ],
+    "angle": 287,
+    "distance": 15.8,
+    "naver": "https://map.naver.com/p?c=14135908.036,4497448.530,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41740547,126.98502244"
+  },
+  {
+    "id": "B_13051",
+    "name": "갈현동 375-2  근생시설",
+    "address": "김영철길 19",
+    "floors": 2,
+    "height": 8.1,
+    "xy": [
+      198386.956,
+      535376.342
+    ],
+    "road": [
+      198397.0,
+      535375.75
+    ],
+    "angle": 273,
+    "distance": 10.1,
+    "naver": "https://map.naver.com/p?c=14135559.508,4497496.935,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41775082,126.98189156"
+  },
+  {
+    "id": "B_3415",
+    "name": "찬우물로 24-13",
+    "address": "찬우물로 24-13",
+    "floors": 2,
+    "height": 8.1,
+    "xy": [
+      198667.186,
+      535450.762
+    ],
+    "road": [
+      198704.96,
+      535451.15
+    ],
+    "angle": 269,
+    "distance": 37.8,
+    "naver": "https://map.naver.com/p?c=14135946.765,4497592.231,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41843072,126.98537035"
+  },
+  {
+    "id": "B_416",
+    "name": "가일1로 18",
+    "address": "가일1로 18",
+    "floors": 2,
+    "height": 8.0,
+    "xy": [
+      198175.431,
+      535372.124
+    ],
+    "road": [
+      198165.4,
+      535371.56
+    ],
+    "angle": 87,
+    "distance": 10.1,
+    "naver": "https://map.naver.com/p?c=14135268.263,4497491.586,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41771266,126.97927525"
+  },
+  {
+    "id": "B_3058",
+    "name": "찬우물로 14",
+    "address": "찬우물로 14",
+    "floors": 2,
+    "height": 8.0,
+    "xy": [
+      198721.817,
+      535352.477
+    ],
+    "road": [
+      198710.86,
+      535356.53
+    ],
+    "angle": 110,
+    "distance": 11.7,
+    "naver": "https://map.naver.com/p?c=14135954.209,4497472.731,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41757813,126.98543721"
+  },
+  {
+    "id": "B_455",
+    "name": "가일로 26",
+    "address": "가일로 26",
+    "floors": 2,
+    "height": 7.9,
+    "xy": [
+      198429.836,
+      535289.709
+    ],
+    "road": [
+      198450.09,
+      535300.25
+    ],
+    "angle": 243,
+    "distance": 22.8,
+    "naver": "https://map.naver.com/p?c=14135626.290,4497401.601,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41707064,126.98249147"
+  },
+  {
+    "id": "B_456",
+    "name": "가일로 26",
+    "address": "가일로 26",
+    "floors": 2,
+    "height": 7.9,
+    "xy": [
+      198420.493,
+      535285.0
+    ],
+    "road": [
+      198416.89,
+      535269.06
+    ],
+    "angle": 13,
+    "distance": 16.3,
+    "naver": "https://map.naver.com/p?c=14135584.550,4497362.209,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41678959,126.98211651"
+  },
+  {
+    "id": "B_3051",
+    "name": "갈현리미술관",
+    "address": "가일로 15-18",
+    "floors": 2,
+    "height": 7.8,
+    "xy": [
+      198402.147,
+      535164.482
+    ],
+    "road": [
+      198407.96,
+      535153.3
+    ],
+    "angle": 333,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135573.344,4497216.011,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41574649,126.98201585"
+  },
+  {
+    "id": "B_423",
+    "name": "숲속의하얀집",
+    "address": "가일1로 30",
+    "floors": 2,
+    "height": 7.4,
+    "xy": [
+      198126.977,
+      535491.495
+    ],
+    "road": [
+      198122.21,
+      535476.65
+    ],
+    "angle": 18,
+    "distance": 15.6,
+    "naver": "https://map.naver.com/p?c=14135213.928,4497624.286,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41865942,126.97878716"
+  },
+  {
+    "id": "B_3888",
+    "name": "가일1로 10",
+    "address": "가일1로 10",
+    "floors": 2,
+    "height": 7.28,
+    "xy": [
+      198180.666,
+      535300.898
+    ],
+    "road": [
+      198167.25,
+      535304.76
+    ],
+    "angle": 106,
+    "distance": 14.0,
+    "naver": "https://map.naver.com/p?c=14135270.613,4497407.231,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41711081,126.97929637"
+  },
+  {
+    "id": "B_13215",
+    "name": "별양지구대",
+    "address": "과천대로6길 52",
+    "floors": 2,
+    "height": 6.834,
+    "xy": [
+      198478.039,
+      534458.976
+    ],
+    "road": [
+      198458.59,
+      534469.15
+    ],
+    "angle": 118,
+    "distance": 21.9,
+    "naver": "https://map.naver.com/p?c=14135637.173,4496352.086,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40958227,126.98258924"
+  },
+  {
+    "id": "B_9110",
+    "name": "삼현로 53-109",
+    "address": "삼현로 53-109",
+    "floors": 1,
+    "height": 6.7,
+    "xy": [
+      197617.056,
+      535268.14
+    ],
+    "road": [
+      197626.0,
+      535288.98
+    ],
+    "angle": 203,
+    "distance": 22.7,
+    "naver": "https://map.naver.com/p?c=14134589.989,4497387.132,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41696741,126.97318222"
+  },
+  {
+    "id": "B_3416",
+    "name": "찬우물로 24-12",
+    "address": "찬우물로 24-12",
+    "floors": 1,
+    "height": 6.7,
+    "xy": [
+      198701.029,
+      535409.789
+    ],
+    "road": [
+      198692.98,
+      535419.46
+    ],
+    "angle": 140,
+    "distance": 12.6,
+    "naver": "https://map.naver.com/p?c=14135931.704,4497552.202,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41814513,126.98523505"
+  },
+  {
+    "id": "B_477",
+    "name": "가일로 55",
+    "address": "가일로 55",
+    "floors": 1,
+    "height": 6.65,
+    "xy": [
+      198152.786,
+      535163.36
+    ],
+    "road": [
+      198162.02,
+      535178.42
+    ],
+    "angle": 212,
+    "distance": 17.7,
+    "naver": "https://map.naver.com/p?c=14135264.065,4497247.672,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41597240,126.97923754"
+  },
+  {
+    "id": "B_478",
+    "name": "가일로 55",
+    "address": "가일로 55",
+    "floors": 1,
+    "height": 6.65,
+    "xy": [
+      198164.09,
+      535159.482
+    ],
+    "road": [
+      198170.53,
+      535174.34
+    ],
+    "angle": 203,
+    "distance": 16.2,
+    "naver": "https://map.naver.com/p?c=14135274.777,4497242.532,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41593572,126.97933378"
+  },
+  {
+    "id": "B_13811",
+    "name": "구리안로 174",
+    "address": "구리안로 174",
+    "floors": 1,
+    "height": 6.63,
+    "xy": [
+      199137.597,
+      534372.747
+    ],
+    "road": [
+      199193.0,
+      534396.44
+    ],
+    "angle": 247,
+    "distance": 60.3,
+    "naver": "https://map.naver.com/p?c=14136560.626,4496260.413,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40892814,126.99088475"
+  },
+  {
+    "id": "B_434",
+    "name": "가일1로 37-1",
+    "address": "가일1로 37-1",
+    "floors": 1,
+    "height": 6.55,
+    "xy": [
+      198001.603,
+      535463.015
+    ],
+    "road": [
+      198047.8,
+      535484.21
+    ],
+    "angle": 245,
+    "distance": 50.8,
+    "naver": "https://map.naver.com/p?c=14135120.349,4497633.820,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41872744,126.97794653"
+  },
+  {
+    "id": "B_471",
+    "name": "가일로 48",
+    "address": "가일로 48",
+    "floors": 2,
+    "height": 6.5,
+    "xy": [
+      198219.28,
+      535196.556
+    ],
+    "road": [
+      198227.91,
+      535175.6
+    ],
+    "angle": 338,
+    "distance": 22.7,
+    "naver": "https://map.naver.com/p?c=14135346.931,4497244.130,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41594712,126.97998194"
+  },
+  {
+    "id": "B_3074",
+    "name": ".",
+    "address": "찬우물로 28",
+    "floors": 2,
+    "height": 6.5,
+    "xy": [
+      198629.217,
+      535296.883
+    ],
+    "road": [
+      198650.06,
+      535273.29
+    ],
+    "angle": 319,
+    "distance": 31.5,
+    "naver": "https://map.naver.com/p?c=14135877.764,4497367.606,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41682809,126.98475050"
+  },
+  {
+    "id": "B_5595",
+    "name": ".",
+    "address": "찬우물로 28",
+    "floors": 2,
+    "height": 6.5,
+    "xy": [
+      198616.701,
+      535312.839
+    ],
+    "road": [
+      198650.95,
+      535274.08
+    ],
+    "angle": 319,
+    "distance": 51.7,
+    "naver": "https://map.naver.com/p?c=14135878.883,4497368.598,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41683518,126.98476055"
+  },
+  {
+    "id": "B_414",
+    "name": "가일1로 4",
+    "address": "가일1로 4",
+    "floors": 2,
+    "height": 6.4,
+    "xy": [
+      198153.848,
+      535238.883
+    ],
+    "road": [
+      198138.56,
+      535241.08
+    ],
+    "angle": 98,
+    "distance": 15.4,
+    "naver": "https://map.naver.com/p?c=14135234.556,4497326.796,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41653693,126.97897247"
+  },
+  {
+    "id": "B_415",
+    "name": "가일1로 4",
+    "address": "가일1로 4",
+    "floors": 2,
+    "height": 6.4,
+    "xy": [
+      198166.766,
+      535235.952
+    ],
+    "road": [
+      198138.41,
+      535240.02
+    ],
+    "angle": 98,
+    "distance": 28.6,
+    "naver": "https://map.naver.com/p?c=14135234.366,4497325.464,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41652742,126.97897076"
+  },
+  {
+    "id": "B_3537",
+    "name": "가일로 26-13",
+    "address": "가일로 26-13",
+    "floors": 1,
+    "height": 6.4,
+    "xy": [
+      198250.5,
+      535268.732
+    ],
+    "road": [
+      198253.06,
+      535281.74
+    ],
+    "angle": 191,
+    "distance": 13.3,
+    "naver": "https://map.naver.com/p?c=14135378.523,4497378.174,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41690349,126.98026574"
+  },
+  {
+    "id": "B_461",
+    "name": "가일로 26-2",
+    "address": "가일로 26-2",
+    "floors": 1,
+    "height": 6.4,
+    "xy": [
+      198328.425,
+      535293.91
+    ],
+    "road": [
+      198336.52,
+      535266.7
+    ],
+    "angle": 343,
+    "distance": 28.4,
+    "naver": "https://map.naver.com/p?c=14135483.480,4497359.212,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41676821,126.98120858"
+  },
+  {
+    "id": "B_447",
+    "name": "애니카 랜드",
+    "address": "가일로 8",
+    "floors": 2,
+    "height": 6.35,
+    "xy": [
+      198569.502,
+      535212.985
+    ],
+    "road": [
+      198565.1,
+      535199.13
+    ],
+    "angle": 18,
+    "distance": 14.5,
+    "naver": "https://map.naver.com/p?c=14135770.945,4497273.922,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41615969,126.98379093"
+  },
+  {
+    "id": "B_10651",
+    "name": "가일1로 33-1",
+    "address": "가일1로 33-1",
+    "floors": 1,
+    "height": 6.0,
+    "xy": [
+      198077.577,
+      535452.038
+    ],
+    "road": [
+      198077.62,
+      535471.15
+    ],
+    "angle": 180,
+    "distance": 19.1,
+    "naver": "https://map.naver.com/p?c=14135157.851,4497617.337,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41860984,126.97828341"
+  },
+  {
+    "id": "B_3034",
+    "name": "구리안로 131",
+    "address": "구리안로 131",
+    "floors": 1,
+    "height": 5.7,
+    "xy": [
+      199232.133,
+      534782.832
+    ],
+    "road": [
+      199211.57,
+      534802.21
+    ],
+    "angle": 133,
+    "distance": 28.3,
+    "naver": "https://map.naver.com/p?c=14136583.925,4496772.798,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41258417,126.99109405"
+  },
+  {
+    "id": "B_3112",
+    "name": "이쁜오리B동",
+    "address": "과천대로 165",
+    "floors": 1,
+    "height": 5.49,
+    "xy": [
+      198636.916,
+      535238.192
+    ],
+    "road": [
+      198677.98,
+      535195.46
+    ],
+    "angle": 316,
+    "distance": 59.3,
+    "naver": "https://map.naver.com/p?c=14135912.890,4497269.315,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41612681,126.98506604"
+  },
+  {
+    "id": "B_3107",
+    "name": "이쁜오리C동",
+    "address": "과천대로 167",
+    "floors": 1,
+    "height": 5.49,
+    "xy": [
+      198650.501,
+      535254.083
+    ],
+    "road": [
+      198692.98,
+      535209.87
+    ],
+    "angle": 316,
+    "distance": 61.3,
+    "naver": "https://map.naver.com/p?c=14135931.752,4497287.524,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41625673,126.98523548"
+  },
+  {
+    "id": "B_10892",
+    "name": "선정사",
+    "address": "가일1로 33",
+    "floors": 1,
+    "height": 5.3,
+    "xy": [
+      198079.781,
+      535418.766
+    ],
+    "road": [
+      198079.89,
+      535471.15
+    ],
+    "angle": 180,
+    "distance": 52.4,
+    "naver": "https://map.naver.com/p?c=14135160.713,4497617.331,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41860980,126.97830912"
+  },
+  {
+    "id": "B_867",
+    "name": "샛말로 33",
+    "address": "샛말로 33",
+    "floors": 1,
+    "height": 5.0,
+    "xy": [
+      198983.658,
+      534899.143
+    ],
+    "road": [
+      198997.09,
+      534878.99
+    ],
+    "angle": 326,
+    "distance": 24.2,
+    "naver": "https://map.naver.com/p?c=14136314.214,4496869.722,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41327574,126.98867120"
+  },
+  {
+    "id": "B_868",
+    "name": "샛말로 35",
+    "address": "샛말로 35",
+    "floors": 1,
+    "height": 5.0,
+    "xy": [
+      198997.516,
+      534903.156
+    ],
+    "road": [
+      199010.36,
+      534888.38
+    ],
+    "angle": 319,
+    "distance": 19.6,
+    "naver": "https://map.naver.com/p?c=14136330.906,4496881.587,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41336040,126.98882114"
+  },
+  {
+    "id": "B_14192",
+    "name": "가일1로 29",
+    "address": "가일1로 29",
+    "floors": 1,
+    "height": 4.9,
+    "xy": [
+      198116.525,
+      535460.505
+    ],
+    "road": [
+      198121.75,
+      535476.79
+    ],
+    "angle": 198,
+    "distance": 17.1,
+    "naver": "https://map.naver.com/p?c=14135213.349,4497624.472,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41866075,126.97878196"
+  },
+  {
+    "id": "B_866",
+    "name": "샛말로 31",
+    "address": "샛말로 31",
+    "floors": 1,
+    "height": 4.9,
+    "xy": [
+      198970.146,
+      534892.28
+    ],
+    "road": [
+      198981.9,
+      534870.25
+    ],
+    "angle": 332,
+    "distance": 25.0,
+    "naver": "https://map.naver.com/p?c=14136295.116,4496858.688,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41319701,126.98849964"
+  },
+  {
+    "id": "B_869",
+    "name": "샛말로 35-1",
+    "address": "샛말로 35-1",
+    "floors": 1,
+    "height": 4.9,
+    "xy": [
+      198994.072,
+      534920.665
+    ],
+    "road": [
+      199019.25,
+      534896.6
+    ],
+    "angle": 314,
+    "distance": 34.8,
+    "naver": "https://map.naver.com/p?c=14136342.078,4496891.965,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41343444,126.98892150"
+  },
+  {
+    "id": "B_9853",
+    "name": "가일로 15-17",
+    "address": "가일로 15-17",
+    "floors": 1,
+    "height": 4.86,
+    "xy": [
+      198426.363,
+      535139.485
+    ],
+    "road": [
+      198416.33,
+      535157.77
+    ],
+    "angle": 151,
+    "distance": 20.9,
+    "naver": "https://map.naver.com/p?c=14135583.870,4497221.660,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41578680,126.98211040"
+  },
+  {
+    "id": "B_9854",
+    "name": "가일로 15-17",
+    "address": "가일로 15-17",
+    "floors": 1,
+    "height": 4.86,
+    "xy": [
+      198412.13,
+      535132.295
+    ],
+    "road": [
+      198403.26,
+      535150.85
+    ],
+    "angle": 154,
+    "distance": 20.6,
+    "naver": "https://map.naver.com/p?c=14135567.432,4497212.925,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41572448,126.98196274"
+  },
+  {
+    "id": "B_870",
+    "name": "샛말로 37",
+    "address": "샛말로 37",
+    "floors": 1,
+    "height": 4.8,
+    "xy": [
+      199014.855,
+      534918.562
+    ],
+    "road": [
+      199030.0,
+      534909.28
+    ],
+    "angle": 302,
+    "distance": 17.8,
+    "naver": "https://map.naver.com/p?c=14136355.590,4496907.983,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41354873,126.98904288"
+  },
+  {
+    "id": "B_3109",
+    "name": "이쁜오리",
+    "address": "과천대로 163",
+    "floors": 1,
+    "height": 4.75,
+    "xy": [
+      198624.293,
+      535210.562
+    ],
+    "road": [
+      198659.65,
+      535177.24
+    ],
+    "angle": 313,
+    "distance": 48.6,
+    "naver": "https://map.naver.com/p?c=14135889.842,4497246.308,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41596266,126.98485900"
+  },
+  {
+    "id": "B_3108",
+    "name": "이쁜오리",
+    "address": "과천대로 163",
+    "floors": 1,
+    "height": 4.7,
+    "xy": [
+      198627.843,
+      535223.195
+    ],
+    "road": [
+      198665.77,
+      535183.72
+    ],
+    "angle": 316,
+    "distance": 54.7,
+    "naver": "https://map.naver.com/p?c=14135897.538,4497254.495,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41602108,126.98492813"
+  },
+  {
+    "id": "B_3052",
+    "name": "가일로 15-6",
+    "address": "가일로 15-6",
+    "floors": 1,
+    "height": 4.6,
+    "xy": [
+      198458.587,
+      535193.612
+    ],
+    "road": [
+      198463.68,
+      535185.67
+    ],
+    "angle": 327,
+    "distance": 9.4,
+    "naver": "https://map.naver.com/p?c=14135643.405,4497256.914,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41603833,126.98264522"
+  },
+  {
+    "id": "B_3414",
+    "name": "찬우물로 6-5",
+    "address": "찬우물로 6-5",
+    "floors": 1,
+    "height": 4.4,
+    "xy": [
+      198713.462,
+      535402.527
+    ],
+    "road": [
+      198725.84,
+      535398.12
+    ],
+    "angle": 290,
+    "distance": 13.1,
+    "naver": "https://map.naver.com/p?c=14135973.035,4497525.261,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41795292,126.98560633"
+  },
+  {
+    "id": "B_3946",
+    "name": "가일1로 6",
+    "address": "가일1로 6",
+    "floors": 1,
+    "height": 4.1,
+    "xy": [
+      198151.734,
+      535252.183
+    ],
+    "road": [
+      198140.54,
+      535254.21
+    ],
+    "angle": 100,
+    "distance": 11.4,
+    "naver": "https://map.naver.com/p?c=14135237.043,4497343.383,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41665527,126.97899480"
+  },
+  {
+    "id": "B_6343",
+    "name": "삼현로 48",
+    "address": "삼현로 48",
+    "floors": 1,
+    "height": 3.7,
+    "xy": [
+      197891.672,
+      534315.092
+    ],
+    "road": [
+      197880.17,
+      534320.42
+    ],
+    "angle": 115,
+    "distance": 12.7,
+    "naver": "https://map.naver.com/p?c=14134909.915,4496164.129,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40824110,126.97605617"
+  },
+  {
+    "id": "B_3086",
+    "name": "찬우물로 21-11",
+    "address": "찬우물로 21-11",
+    "floors": 1,
+    "height": 3.6,
+    "xy": [
+      198681.173,
+      535239.445
+    ],
+    "road": [
+      198674.78,
+      535237.55
+    ],
+    "angle": 74,
+    "distance": 6.7,
+    "naver": "https://map.naver.com/p?c=14135908.854,4497322.473,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41650608,126.98502978"
+  },
+  {
+    "id": "B_13251",
+    "name": "과천대로7마길 6",
+    "address": "과천대로7마길 6",
+    "floors": 1,
+    "height": 3.36,
+    "xy": [
+      198346.669,
+      535079.586
+    ],
+    "road": [
+      198328.46,
+      535086.15
+    ],
+    "angle": 110,
+    "distance": 19.4,
+    "naver": "https://map.naver.com/p?c=14135473.386,4497131.191,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41514132,126.98111791"
+  },
+  {
+    "id": "B_8744",
+    "name": "가루개 경로당",
+    "address": "구리안로 143",
+    "floors": 1,
+    "height": 2.9,
+    "xy": [
+      199181.946,
+      534685.455
+    ],
+    "road": [
+      199171.43,
+      534685.72
+    ],
+    "angle": 91,
+    "distance": 10.5,
+    "naver": "https://map.naver.com/p?c=14136533.470,4496625.693,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.41153455,126.99064081"
+  },
+  {
+    "id": "B_14331",
+    "name": "과천대로 36",
+    "address": "과천대로 36",
+    "floors": 1,
+    "height": 2.8,
+    "xy": [
+      198216.008,
+      534060.046
+    ],
+    "road": [
+      198140.98,
+      534075.76
+    ],
+    "angle": 102,
+    "distance": 76.7,
+    "naver": "https://map.naver.com/p?c=14135237.919,4495855.276,19,0,0,0,dh",
+    "kakao": "https://map.kakao.com/link/roadview/37.40603723,126.97900268"
+  }
+]

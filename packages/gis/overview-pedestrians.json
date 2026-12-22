@@ -1,0 +1,1590 @@
+{
+  "scope": "웹 3D 전체 지도에서 보이는 가상 보행자용 개방 선분. 실제 인원·통행 가능 여부·출입구를 나타내지 않는다.",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "axis": "east, north, up; metres relative to origin and datum",
+  "datumM": 55,
+  "sources": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "inputs": {
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/gis/generated/river-bridges.wkb": "a43f54f5134707559e1dc5fbe7f7c1c03104fc80f1aebbc08b5bff3aa443aff3",
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "packages/assets/walk-grid.bin": "039cd93fb68607d693c28d9e7b9754754f751e5ebe8c02685d13bb343e2d872d",
+    "packages/gis/waterways.json": "1e2cec84a544b9e86e9634e77282ed0902a60291e0f76533516e647ec22361e5",
+    "packages/gis/grandrev-garden.json": "334b701c42d3bcf8dcff2d6d1c61c3b8e193e0a06498c3187f3577c3563d3dc7",
+    "packages/gis/lecento-garden.json": "1d7f24ed119a2834cb3f6c6552f3e5805371576e65af04703f705745455717ab",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/geometry.json": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2"
+  },
+  "limits": {
+    "sidewalk": "과천시 RDL_SWAR_AS와 지도 Road_Paving에 모두 포함되는 구간.",
+    "stream": "기존 갈현천·제비울천 River_Sand 단면에서 고른 하천 산책로. 단면과 높이는 추정.",
+    "garden": "그랑레브·르센토 배치도상의 보행 축을 기존 단지 조경 포장 안으로 제한. 위치와 높이는 추정.",
+    "apron": "기존 도로변 Garden_Walk 포장 추정 구간. 현장 보도 확인 아님."
+  },
+  "checks": [
+    "GIS 차도·실폭도로·보완 도로·단지 차량 진입로·횡단보도·고가교와 접속부 제외.",
+    "도형 435개 및 공통 보행 장애물, 가로시설과 수목을 피하고 금지 셀·차도 비용 셀의 닫힌 사각형 모서리도 제외.",
+    "도시 GLB에서 보행과 같은 레이어의 가장 높은 지면을 선택해 선형 보간 오차를 최대 12cm 간격으로 검사.",
+    "이동은 저장한 좌표를 선형으로 잇는다. 보행 시작점·길 안내·실제 통행량·교통 신호를 변경하지 않는다."
+  ],
+  "summary": {
+    "paths": 180,
+    "byKind": {
+      "sidewalk": 5,
+      "stream": 22,
+      "garden": 25,
+      "apron": 128
+    },
+    "lengthM": 15923.488,
+    "boundsLocalEN": [
+      -848.75,
+      -798.75,
+      848.75,
+      748.75
+    ],
+    "heightSamples": 135266,
+    "maxVerticalErrorM": 0.01399,
+    "maxGrade": 0.1826,
+    "maxTurnDegrees": 21.9,
+    "crossings": {
+      "carriageways": 0,
+      "buildings": 0,
+      "walls": 0,
+      "fixtureMargins": 0,
+      "grid": 0
+    },
+    "within4mPairs": 0
+  },
+  "renderedPaving": {
+    "sidewalk": {
+      "meshes": [
+        "Road_Paving"
+      ],
+      "count": 5,
+      "lengthM": 682.628,
+      "minM": 78.194,
+      "maxM": 196.436,
+      "outsideM": 0.0
+    },
+    "stream": {
+      "meshes": [
+        "River_Sand"
+      ],
+      "count": 22,
+      "lengthM": 1505.195,
+      "minM": 20.462,
+      "maxM": 275.365,
+      "outsideM": 0.0
+    },
+    "garden": {
+      "meshes": [
+        "GardenGround_Walk",
+        "GardenGround_Sand",
+        "GardenGround_Plaza",
+        "GardenGround_Curb",
+        "GardenGround_Concrete",
+        "GardenGround_Earth"
+      ],
+      "count": 25,
+      "lengthM": 1126.657,
+      "minM": 21.233,
+      "maxM": 112.175,
+      "outsideM": 0.0
+    },
+    "apron": {
+      "meshes": [
+        "Garden_Walk"
+      ],
+      "count": 128,
+      "lengthM": 12609.008,
+      "minM": 41.016,
+      "maxM": 332.23,
+      "outsideM": 0.0
+    }
+  },
+  "records": [
+    {
+      "id": "sidewalk-001",
+      "lengthM": 196.436,
+      "heightSamples": 1683,
+      "maxVerticalErrorM": 0.01377,
+      "maxGrade": 0.0843,
+      "maxTurnDegrees": 2.74
+    },
+    {
+      "id": "sidewalk-002",
+      "lengthM": 176.938,
+      "heightSamples": 1487,
+      "maxVerticalErrorM": 0.00241,
+      "maxGrade": 0.0209,
+      "maxTurnDegrees": 0.57
+    },
+    {
+      "id": "sidewalk-003",
+      "lengthM": 139.696,
+      "heightSamples": 1173,
+      "maxVerticalErrorM": 0.00088,
+      "maxGrade": 0.0146,
+      "maxTurnDegrees": 1.24
+    },
+    {
+      "id": "sidewalk-004",
+      "lengthM": 91.364,
+      "heightSamples": 768,
+      "maxVerticalErrorM": 0.00499,
+      "maxGrade": 0.0527,
+      "maxTurnDegrees": 3.07
+    },
+    {
+      "id": "sidewalk-005",
+      "lengthM": 78.194,
+      "heightSamples": 676,
+      "maxVerticalErrorM": 0.00268,
+      "maxGrade": 0.0347,
+      "maxTurnDegrees": 2.56
+    },
+    {
+      "id": "stream-006",
+      "lengthM": 275.365,
+      "heightSamples": 2349,
+      "maxVerticalErrorM": 0.00266,
+      "maxGrade": 0.0128,
+      "maxTurnDegrees": 4.23
+    },
+    {
+      "id": "stream-007",
+      "lengthM": 169.175,
+      "heightSamples": 1467,
+      "maxVerticalErrorM": 0.01329,
+      "maxGrade": 0.1112,
+      "maxTurnDegrees": 10.8
+    },
+    {
+      "id": "stream-008",
+      "lengthM": 134.929,
+      "heightSamples": 1128,
+      "maxVerticalErrorM": 0.00224,
+      "maxGrade": 0.0084,
+      "maxTurnDegrees": 5.77
+    },
+    {
+      "id": "stream-009",
+      "lengthM": 121.255,
+      "heightSamples": 1047,
+      "maxVerticalErrorM": 0.00748,
+      "maxGrade": 0.0448,
+      "maxTurnDegrees": 6.02
+    },
+    {
+      "id": "stream-010",
+      "lengthM": 83.114,
+      "heightSamples": 697,
+      "maxVerticalErrorM": 0.00179,
+      "maxGrade": 0.016,
+      "maxTurnDegrees": 4.65
+    },
+    {
+      "id": "stream-011",
+      "lengthM": 73.79,
+      "heightSamples": 625,
+      "maxVerticalErrorM": 0.0017,
+      "maxGrade": 0.0155,
+      "maxTurnDegrees": 3.46
+    },
+    {
+      "id": "stream-012",
+      "lengthM": 71.362,
+      "heightSamples": 600,
+      "maxVerticalErrorM": 0.00228,
+      "maxGrade": 0.0151,
+      "maxTurnDegrees": 3.34
+    },
+    {
+      "id": "stream-013",
+      "lengthM": 64.395,
+      "heightSamples": 544,
+      "maxVerticalErrorM": 0.01205,
+      "maxGrade": 0.056,
+      "maxTurnDegrees": 4.2
+    },
+    {
+      "id": "stream-014",
+      "lengthM": 62.891,
+      "heightSamples": 533,
+      "maxVerticalErrorM": 0.00492,
+      "maxGrade": 0.0093,
+      "maxTurnDegrees": 6.27
+    },
+    {
+      "id": "stream-015",
+      "lengthM": 62.6,
+      "heightSamples": 535,
+      "maxVerticalErrorM": 0.00066,
+      "maxGrade": 0.0027,
+      "maxTurnDegrees": 2.46
+    },
+    {
+      "id": "stream-016",
+      "lengthM": 50.556,
+      "heightSamples": 438,
+      "maxVerticalErrorM": 0.01053,
+      "maxGrade": 0.0366,
+      "maxTurnDegrees": 7.0
+    },
+    {
+      "id": "stream-017",
+      "lengthM": 47.376,
+      "heightSamples": 396,
+      "maxVerticalErrorM": 0.01155,
+      "maxGrade": 0.0199,
+      "maxTurnDegrees": 6.17
+    },
+    {
+      "id": "stream-018",
+      "lengthM": 44.148,
+      "heightSamples": 372,
+      "maxVerticalErrorM": 0.00203,
+      "maxGrade": 0.0102,
+      "maxTurnDegrees": 5.88
+    },
+    {
+      "id": "stream-019",
+      "lengthM": 38.247,
+      "heightSamples": 325,
+      "maxVerticalErrorM": 0.00091,
+      "maxGrade": 0.0184,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "stream-020",
+      "lengthM": 34.785,
+      "heightSamples": 297,
+      "maxVerticalErrorM": 0.01058,
+      "maxGrade": 0.0245,
+      "maxTurnDegrees": 7.02
+    },
+    {
+      "id": "stream-021",
+      "lengthM": 34.45,
+      "heightSamples": 295,
+      "maxVerticalErrorM": 0.00058,
+      "maxGrade": 0.0007,
+      "maxTurnDegrees": 5.34
+    },
+    {
+      "id": "stream-022",
+      "lengthM": 26.194,
+      "heightSamples": 226,
+      "maxVerticalErrorM": 0.0005,
+      "maxGrade": 0.0004,
+      "maxTurnDegrees": 1.63
+    },
+    {
+      "id": "stream-023",
+      "lengthM": 26.188,
+      "heightSamples": 221,
+      "maxVerticalErrorM": 0.00077,
+      "maxGrade": 0.0,
+      "maxTurnDegrees": 2.15
+    },
+    {
+      "id": "stream-024",
+      "lengthM": 22.506,
+      "heightSamples": 194,
+      "maxVerticalErrorM": 0.00341,
+      "maxGrade": 0.0257,
+      "maxTurnDegrees": 3.83
+    },
+    {
+      "id": "stream-025",
+      "lengthM": 20.799,
+      "heightSamples": 177,
+      "maxVerticalErrorM": 0.0138,
+      "maxGrade": 0.0397,
+      "maxTurnDegrees": 2.82
+    },
+    {
+      "id": "stream-026",
+      "lengthM": 20.609,
+      "heightSamples": 179,
+      "maxVerticalErrorM": 0.00047,
+      "maxGrade": 0.0,
+      "maxTurnDegrees": 5.05
+    },
+    {
+      "id": "stream-027",
+      "lengthM": 20.462,
+      "heightSamples": 172,
+      "maxVerticalErrorM": 0.00041,
+      "maxGrade": 0.0,
+      "maxTurnDegrees": 2.77
+    },
+    {
+      "id": "garden-028",
+      "lengthM": 112.175,
+      "heightSamples": 963,
+      "maxVerticalErrorM": 0.01391,
+      "maxGrade": 0.142,
+      "maxTurnDegrees": 8.72
+    },
+    {
+      "id": "garden-029",
+      "lengthM": 109.836,
+      "heightSamples": 962,
+      "maxVerticalErrorM": 0.0134,
+      "maxGrade": 0.127,
+      "maxTurnDegrees": 7.45
+    },
+    {
+      "id": "garden-030",
+      "lengthM": 97.221,
+      "heightSamples": 817,
+      "maxVerticalErrorM": 0.00357,
+      "maxGrade": 0.049,
+      "maxTurnDegrees": 4.61
+    },
+    {
+      "id": "garden-031",
+      "lengthM": 71.469,
+      "heightSamples": 609,
+      "maxVerticalErrorM": 0.00823,
+      "maxGrade": 0.0941,
+      "maxTurnDegrees": 8.88
+    },
+    {
+      "id": "garden-032",
+      "lengthM": 58.871,
+      "heightSamples": 498,
+      "maxVerticalErrorM": 0.01149,
+      "maxGrade": 0.0379,
+      "maxTurnDegrees": 10.77
+    },
+    {
+      "id": "garden-033",
+      "lengthM": 52.987,
+      "heightSamples": 446,
+      "maxVerticalErrorM": 0.00602,
+      "maxGrade": 0.0325,
+      "maxTurnDegrees": 8.38
+    },
+    {
+      "id": "garden-034",
+      "lengthM": 49.747,
+      "heightSamples": 430,
+      "maxVerticalErrorM": 0.01263,
+      "maxGrade": 0.049,
+      "maxTurnDegrees": 3.22
+    },
+    {
+      "id": "garden-035",
+      "lengthM": 45.635,
+      "heightSamples": 384,
+      "maxVerticalErrorM": 0.01193,
+      "maxGrade": 0.0818,
+      "maxTurnDegrees": 4.22
+    },
+    {
+      "id": "garden-036",
+      "lengthM": 45.398,
+      "heightSamples": 381,
+      "maxVerticalErrorM": 0.01316,
+      "maxGrade": 0.0976,
+      "maxTurnDegrees": 7.14
+    },
+    {
+      "id": "garden-037",
+      "lengthM": 44.71,
+      "heightSamples": 377,
+      "maxVerticalErrorM": 0.01129,
+      "maxGrade": 0.0472,
+      "maxTurnDegrees": 5.15
+    },
+    {
+      "id": "garden-038",
+      "lengthM": 44.496,
+      "heightSamples": 380,
+      "maxVerticalErrorM": 0.01214,
+      "maxGrade": 0.025,
+      "maxTurnDegrees": 9.46
+    },
+    {
+      "id": "garden-039",
+      "lengthM": 44.329,
+      "heightSamples": 375,
+      "maxVerticalErrorM": 0.01119,
+      "maxGrade": 0.0596,
+      "maxTurnDegrees": 12.14
+    },
+    {
+      "id": "garden-040",
+      "lengthM": 38.997,
+      "heightSamples": 333,
+      "maxVerticalErrorM": 0.01109,
+      "maxGrade": 0.0241,
+      "maxTurnDegrees": 5.84
+    },
+    {
+      "id": "garden-041",
+      "lengthM": 35.706,
+      "heightSamples": 305,
+      "maxVerticalErrorM": 0.01141,
+      "maxGrade": 0.0413,
+      "maxTurnDegrees": 7.4
+    },
+    {
+      "id": "garden-042",
+      "lengthM": 32.146,
+      "heightSamples": 276,
+      "maxVerticalErrorM": 0.00283,
+      "maxGrade": 0.0767,
+      "maxTurnDegrees": 3.98
+    },
+    {
+      "id": "garden-043",
+      "lengthM": 30.007,
+      "heightSamples": 255,
+      "maxVerticalErrorM": 0.01338,
+      "maxGrade": 0.0737,
+      "maxTurnDegrees": 5.61
+    },
+    {
+      "id": "garden-044",
+      "lengthM": 28.388,
+      "heightSamples": 246,
+      "maxVerticalErrorM": 0.01261,
+      "maxGrade": 0.0498,
+      "maxTurnDegrees": 10.32
+    },
+    {
+      "id": "garden-045",
+      "lengthM": 26.143,
+      "heightSamples": 221,
+      "maxVerticalErrorM": 0.01177,
+      "maxGrade": 0.1212,
+      "maxTurnDegrees": 3.76
+    },
+    {
+      "id": "garden-046",
+      "lengthM": 25.648,
+      "heightSamples": 216,
+      "maxVerticalErrorM": 0.01028,
+      "maxGrade": 0.1349,
+      "maxTurnDegrees": 8.53
+    },
+    {
+      "id": "garden-047",
+      "lengthM": 24.361,
+      "heightSamples": 210,
+      "maxVerticalErrorM": 0.00455,
+      "maxGrade": 0.0429,
+      "maxTurnDegrees": 12.07
+    },
+    {
+      "id": "garden-048",
+      "lengthM": 22.466,
+      "heightSamples": 193,
+      "maxVerticalErrorM": 0.00116,
+      "maxGrade": 0.0065,
+      "maxTurnDegrees": 8.95
+    },
+    {
+      "id": "garden-049",
+      "lengthM": 21.667,
+      "heightSamples": 185,
+      "maxVerticalErrorM": 0.00936,
+      "maxGrade": 0.0463,
+      "maxTurnDegrees": 6.75
+    },
+    {
+      "id": "garden-050",
+      "lengthM": 21.614,
+      "heightSamples": 190,
+      "maxVerticalErrorM": 0.01151,
+      "maxGrade": 0.1104,
+      "maxTurnDegrees": 3.51
+    },
+    {
+      "id": "garden-051",
+      "lengthM": 21.41,
+      "heightSamples": 181,
+      "maxVerticalErrorM": 0.00982,
+      "maxGrade": 0.0918,
+      "maxTurnDegrees": 8.91
+    },
+    {
+      "id": "garden-052",
+      "lengthM": 21.233,
+      "heightSamples": 183,
+      "maxVerticalErrorM": 0.00305,
+      "maxGrade": 0.0357,
+      "maxTurnDegrees": 13.31
+    },
+    {
+      "id": "apron-053",
+      "lengthM": 332.23,
+      "heightSamples": 2857,
+      "maxVerticalErrorM": 0.00746,
+      "maxGrade": 0.0271,
+      "maxTurnDegrees": 12.36
+    },
+    {
+      "id": "apron-054",
+      "lengthM": 329.991,
+      "heightSamples": 2823,
+      "maxVerticalErrorM": 0.00394,
+      "maxGrade": 0.028,
+      "maxTurnDegrees": 13.94
+    },
+    {
+      "id": "apron-055",
+      "lengthM": 319.593,
+      "heightSamples": 2695,
+      "maxVerticalErrorM": 0.00315,
+      "maxGrade": 0.0362,
+      "maxTurnDegrees": 7.04
+    },
+    {
+      "id": "apron-056",
+      "lengthM": 241.083,
+      "heightSamples": 2038,
+      "maxVerticalErrorM": 0.00508,
+      "maxGrade": 0.0331,
+      "maxTurnDegrees": 1.88
+    },
+    {
+      "id": "apron-057",
+      "lengthM": 231.599,
+      "heightSamples": 1951,
+      "maxVerticalErrorM": 0.01378,
+      "maxGrade": 0.1118,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-058",
+      "lengthM": 227.176,
+      "heightSamples": 1905,
+      "maxVerticalErrorM": 0.01181,
+      "maxGrade": 0.069,
+      "maxTurnDegrees": 6.05
+    },
+    {
+      "id": "apron-059",
+      "lengthM": 199.756,
+      "heightSamples": 1693,
+      "maxVerticalErrorM": 0.01157,
+      "maxGrade": 0.0319,
+      "maxTurnDegrees": 7.08
+    },
+    {
+      "id": "apron-060",
+      "lengthM": 198.717,
+      "heightSamples": 1675,
+      "maxVerticalErrorM": 0.00128,
+      "maxGrade": 0.0121,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-061",
+      "lengthM": 195.809,
+      "heightSamples": 1666,
+      "maxVerticalErrorM": 0.01374,
+      "maxGrade": 0.0863,
+      "maxTurnDegrees": 4.39
+    },
+    {
+      "id": "apron-062",
+      "lengthM": 192.91,
+      "heightSamples": 1651,
+      "maxVerticalErrorM": 0.01399,
+      "maxGrade": 0.1288,
+      "maxTurnDegrees": 10.7
+    },
+    {
+      "id": "apron-063",
+      "lengthM": 183.982,
+      "heightSamples": 1560,
+      "maxVerticalErrorM": 0.01286,
+      "maxGrade": 0.1052,
+      "maxTurnDegrees": 8.93
+    },
+    {
+      "id": "apron-064",
+      "lengthM": 183.923,
+      "heightSamples": 1561,
+      "maxVerticalErrorM": 0.0043,
+      "maxGrade": 0.0602,
+      "maxTurnDegrees": 4.69
+    },
+    {
+      "id": "apron-065",
+      "lengthM": 182.324,
+      "heightSamples": 1528,
+      "maxVerticalErrorM": 0.01244,
+      "maxGrade": 0.1305,
+      "maxTurnDegrees": 0.04
+    },
+    {
+      "id": "apron-066",
+      "lengthM": 180.188,
+      "heightSamples": 1545,
+      "maxVerticalErrorM": 0.00958,
+      "maxGrade": 0.096,
+      "maxTurnDegrees": 7.85
+    },
+    {
+      "id": "apron-067",
+      "lengthM": 173.448,
+      "heightSamples": 1495,
+      "maxVerticalErrorM": 0.00915,
+      "maxGrade": 0.0777,
+      "maxTurnDegrees": 7.58
+    },
+    {
+      "id": "apron-068",
+      "lengthM": 157.133,
+      "heightSamples": 1350,
+      "maxVerticalErrorM": 0.00488,
+      "maxGrade": 0.089,
+      "maxTurnDegrees": 13.65
+    },
+    {
+      "id": "apron-069",
+      "lengthM": 154.801,
+      "heightSamples": 1300,
+      "maxVerticalErrorM": 0.00481,
+      "maxGrade": 0.0114,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-070",
+      "lengthM": 152.563,
+      "heightSamples": 1284,
+      "maxVerticalErrorM": 0.01186,
+      "maxGrade": 0.041,
+      "maxTurnDegrees": 5.81
+    },
+    {
+      "id": "apron-071",
+      "lengthM": 148.853,
+      "heightSamples": 1253,
+      "maxVerticalErrorM": 0.01144,
+      "maxGrade": 0.0537,
+      "maxTurnDegrees": 0.05
+    },
+    {
+      "id": "apron-072",
+      "lengthM": 148.035,
+      "heightSamples": 1243,
+      "maxVerticalErrorM": 0.00618,
+      "maxGrade": 0.0363,
+      "maxTurnDegrees": 3.08
+    },
+    {
+      "id": "apron-073",
+      "lengthM": 141.33,
+      "heightSamples": 1200,
+      "maxVerticalErrorM": 0.00746,
+      "maxGrade": 0.0537,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-074",
+      "lengthM": 141.243,
+      "heightSamples": 1206,
+      "maxVerticalErrorM": 0.00666,
+      "maxGrade": 0.0372,
+      "maxTurnDegrees": 6.75
+    },
+    {
+      "id": "apron-075",
+      "lengthM": 140.898,
+      "heightSamples": 1175,
+      "maxVerticalErrorM": 0.004,
+      "maxGrade": 0.0334,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-076",
+      "lengthM": 140.67,
+      "heightSamples": 1198,
+      "maxVerticalErrorM": 0.00863,
+      "maxGrade": 0.067,
+      "maxTurnDegrees": 4.39
+    },
+    {
+      "id": "apron-077",
+      "lengthM": 140.416,
+      "heightSamples": 1217,
+      "maxVerticalErrorM": 0.01399,
+      "maxGrade": 0.1117,
+      "maxTurnDegrees": 9.52
+    },
+    {
+      "id": "apron-078",
+      "lengthM": 134.779,
+      "heightSamples": 1128,
+      "maxVerticalErrorM": 0.01165,
+      "maxGrade": 0.0735,
+      "maxTurnDegrees": 0.05
+    },
+    {
+      "id": "apron-079",
+      "lengthM": 132.479,
+      "heightSamples": 1125,
+      "maxVerticalErrorM": 0.00839,
+      "maxGrade": 0.0757,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-080",
+      "lengthM": 132.096,
+      "heightSamples": 1132,
+      "maxVerticalErrorM": 0.01275,
+      "maxGrade": 0.1826,
+      "maxTurnDegrees": 4.45
+    },
+    {
+      "id": "apron-081",
+      "lengthM": 131.17,
+      "heightSamples": 1101,
+      "maxVerticalErrorM": 0.01218,
+      "maxGrade": 0.1016,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-082",
+      "lengthM": 129.234,
+      "heightSamples": 1080,
+      "maxVerticalErrorM": 0.0025,
+      "maxGrade": 0.029,
+      "maxTurnDegrees": 4.06
+    },
+    {
+      "id": "apron-083",
+      "lengthM": 127.097,
+      "heightSamples": 1090,
+      "maxVerticalErrorM": 0.00997,
+      "maxGrade": 0.0511,
+      "maxTurnDegrees": 11.5
+    },
+    {
+      "id": "apron-084",
+      "lengthM": 126.588,
+      "heightSamples": 1081,
+      "maxVerticalErrorM": 0.00509,
+      "maxGrade": 0.0644,
+      "maxTurnDegrees": 8.7
+    },
+    {
+      "id": "apron-085",
+      "lengthM": 126.093,
+      "heightSamples": 1056,
+      "maxVerticalErrorM": 0.01189,
+      "maxGrade": 0.0467,
+      "maxTurnDegrees": 7.03
+    },
+    {
+      "id": "apron-086",
+      "lengthM": 125.653,
+      "heightSamples": 1063,
+      "maxVerticalErrorM": 0.01271,
+      "maxGrade": 0.1601,
+      "maxTurnDegrees": 2.09
+    },
+    {
+      "id": "apron-087",
+      "lengthM": 121.825,
+      "heightSamples": 1035,
+      "maxVerticalErrorM": 0.00581,
+      "maxGrade": 0.0178,
+      "maxTurnDegrees": 2.52
+    },
+    {
+      "id": "apron-088",
+      "lengthM": 120.276,
+      "heightSamples": 1028,
+      "maxVerticalErrorM": 0.01338,
+      "maxGrade": 0.1223,
+      "maxTurnDegrees": 8.56
+    },
+    {
+      "id": "apron-089",
+      "lengthM": 116.737,
+      "heightSamples": 1023,
+      "maxVerticalErrorM": 0.01339,
+      "maxGrade": 0.0734,
+      "maxTurnDegrees": 7.99
+    },
+    {
+      "id": "apron-090",
+      "lengthM": 115.58,
+      "heightSamples": 985,
+      "maxVerticalErrorM": 0.00127,
+      "maxGrade": 0.0085,
+      "maxTurnDegrees": 6.43
+    },
+    {
+      "id": "apron-091",
+      "lengthM": 115.558,
+      "heightSamples": 993,
+      "maxVerticalErrorM": 0.00684,
+      "maxGrade": 0.0547,
+      "maxTurnDegrees": 8.55
+    },
+    {
+      "id": "apron-092",
+      "lengthM": 114.925,
+      "heightSamples": 960,
+      "maxVerticalErrorM": 0.00711,
+      "maxGrade": 0.0169,
+      "maxTurnDegrees": 6.81
+    },
+    {
+      "id": "apron-093",
+      "lengthM": 110.195,
+      "heightSamples": 924,
+      "maxVerticalErrorM": 0.00763,
+      "maxGrade": 0.0168,
+      "maxTurnDegrees": 3.44
+    },
+    {
+      "id": "apron-094",
+      "lengthM": 109.456,
+      "heightSamples": 935,
+      "maxVerticalErrorM": 0.01077,
+      "maxGrade": 0.0512,
+      "maxTurnDegrees": 8.96
+    },
+    {
+      "id": "apron-095",
+      "lengthM": 107.664,
+      "heightSamples": 900,
+      "maxVerticalErrorM": 0.0094,
+      "maxGrade": 0.1277,
+      "maxTurnDegrees": 7.97
+    },
+    {
+      "id": "apron-096",
+      "lengthM": 107.043,
+      "heightSamples": 902,
+      "maxVerticalErrorM": 0.01026,
+      "maxGrade": 0.0345,
+      "maxTurnDegrees": 15.43
+    },
+    {
+      "id": "apron-097",
+      "lengthM": 105.696,
+      "heightSamples": 903,
+      "maxVerticalErrorM": 0.00319,
+      "maxGrade": 0.0586,
+      "maxTurnDegrees": 6.24
+    },
+    {
+      "id": "apron-098",
+      "lengthM": 104.353,
+      "heightSamples": 880,
+      "maxVerticalErrorM": 0.01075,
+      "maxGrade": 0.1139,
+      "maxTurnDegrees": 0.06
+    },
+    {
+      "id": "apron-099",
+      "lengthM": 103.487,
+      "heightSamples": 877,
+      "maxVerticalErrorM": 0.01221,
+      "maxGrade": 0.0758,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-100",
+      "lengthM": 102.886,
+      "heightSamples": 876,
+      "maxVerticalErrorM": 0.00815,
+      "maxGrade": 0.0548,
+      "maxTurnDegrees": 0.04
+    },
+    {
+      "id": "apron-101",
+      "lengthM": 100.721,
+      "heightSamples": 850,
+      "maxVerticalErrorM": 0.01168,
+      "maxGrade": 0.0982,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-102",
+      "lengthM": 97.447,
+      "heightSamples": 816,
+      "maxVerticalErrorM": 0.00894,
+      "maxGrade": 0.0602,
+      "maxTurnDegrees": 8.03
+    },
+    {
+      "id": "apron-103",
+      "lengthM": 96.134,
+      "heightSamples": 811,
+      "maxVerticalErrorM": 0.00224,
+      "maxGrade": 0.0243,
+      "maxTurnDegrees": 8.24
+    },
+    {
+      "id": "apron-104",
+      "lengthM": 95.941,
+      "heightSamples": 804,
+      "maxVerticalErrorM": 0.0122,
+      "maxGrade": 0.0645,
+      "maxTurnDegrees": 7.68
+    },
+    {
+      "id": "apron-105",
+      "lengthM": 94.692,
+      "heightSamples": 810,
+      "maxVerticalErrorM": 0.0121,
+      "maxGrade": 0.1334,
+      "maxTurnDegrees": 14.89
+    },
+    {
+      "id": "apron-106",
+      "lengthM": 93.422,
+      "heightSamples": 781,
+      "maxVerticalErrorM": 0.00861,
+      "maxGrade": 0.0615,
+      "maxTurnDegrees": 7.32
+    },
+    {
+      "id": "apron-107",
+      "lengthM": 90.249,
+      "heightSamples": 777,
+      "maxVerticalErrorM": 0.00833,
+      "maxGrade": 0.034,
+      "maxTurnDegrees": 0.04
+    },
+    {
+      "id": "apron-108",
+      "lengthM": 89.152,
+      "heightSamples": 753,
+      "maxVerticalErrorM": 0.01009,
+      "maxGrade": 0.0855,
+      "maxTurnDegrees": 0.04
+    },
+    {
+      "id": "apron-109",
+      "lengthM": 88.466,
+      "heightSamples": 745,
+      "maxVerticalErrorM": 0.01229,
+      "maxGrade": 0.0511,
+      "maxTurnDegrees": 8.58
+    },
+    {
+      "id": "apron-110",
+      "lengthM": 87.61,
+      "heightSamples": 743,
+      "maxVerticalErrorM": 0.01155,
+      "maxGrade": 0.0302,
+      "maxTurnDegrees": 6.07
+    },
+    {
+      "id": "apron-111",
+      "lengthM": 87.22,
+      "heightSamples": 730,
+      "maxVerticalErrorM": 0.00678,
+      "maxGrade": 0.0325,
+      "maxTurnDegrees": 12.37
+    },
+    {
+      "id": "apron-112",
+      "lengthM": 86.967,
+      "heightSamples": 726,
+      "maxVerticalErrorM": 0.01021,
+      "maxGrade": 0.0527,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-113",
+      "lengthM": 86.323,
+      "heightSamples": 725,
+      "maxVerticalErrorM": 0.00708,
+      "maxGrade": 0.0621,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-114",
+      "lengthM": 85.284,
+      "heightSamples": 734,
+      "maxVerticalErrorM": 0.00351,
+      "maxGrade": 0.0145,
+      "maxTurnDegrees": 5.51
+    },
+    {
+      "id": "apron-115",
+      "lengthM": 85.078,
+      "heightSamples": 712,
+      "maxVerticalErrorM": 0.0126,
+      "maxGrade": 0.0428,
+      "maxTurnDegrees": 8.01
+    },
+    {
+      "id": "apron-116",
+      "lengthM": 84.774,
+      "heightSamples": 739,
+      "maxVerticalErrorM": 0.01226,
+      "maxGrade": 0.1447,
+      "maxTurnDegrees": 2.75
+    },
+    {
+      "id": "apron-117",
+      "lengthM": 83.562,
+      "heightSamples": 725,
+      "maxVerticalErrorM": 0.01231,
+      "maxGrade": 0.0298,
+      "maxTurnDegrees": 5.6
+    },
+    {
+      "id": "apron-118",
+      "lengthM": 80.944,
+      "heightSamples": 681,
+      "maxVerticalErrorM": 0.0119,
+      "maxGrade": 0.1206,
+      "maxTurnDegrees": 17.41
+    },
+    {
+      "id": "apron-119",
+      "lengthM": 80.936,
+      "heightSamples": 692,
+      "maxVerticalErrorM": 0.01289,
+      "maxGrade": 0.0379,
+      "maxTurnDegrees": 5.36
+    },
+    {
+      "id": "apron-120",
+      "lengthM": 80.586,
+      "heightSamples": 675,
+      "maxVerticalErrorM": 0.00246,
+      "maxGrade": 0.0198,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-121",
+      "lengthM": 78.147,
+      "heightSamples": 675,
+      "maxVerticalErrorM": 0.0081,
+      "maxGrade": 0.0245,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-122",
+      "lengthM": 78.048,
+      "heightSamples": 663,
+      "maxVerticalErrorM": 0.01294,
+      "maxGrade": 0.081,
+      "maxTurnDegrees": 21.9
+    },
+    {
+      "id": "apron-123",
+      "lengthM": 74.318,
+      "heightSamples": 623,
+      "maxVerticalErrorM": 0.01094,
+      "maxGrade": 0.0492,
+      "maxTurnDegrees": 14.64
+    },
+    {
+      "id": "apron-124",
+      "lengthM": 71.948,
+      "heightSamples": 600,
+      "maxVerticalErrorM": 0.01298,
+      "maxGrade": 0.0949,
+      "maxTurnDegrees": 4.65
+    },
+    {
+      "id": "apron-125",
+      "lengthM": 71.108,
+      "heightSamples": 612,
+      "maxVerticalErrorM": 0.01359,
+      "maxGrade": 0.0607,
+      "maxTurnDegrees": 7.08
+    },
+    {
+      "id": "apron-126",
+      "lengthM": 70.405,
+      "heightSamples": 594,
+      "maxVerticalErrorM": 0.0133,
+      "maxGrade": 0.0428,
+      "maxTurnDegrees": 5.41
+    },
+    {
+      "id": "apron-127",
+      "lengthM": 70.285,
+      "heightSamples": 600,
+      "maxVerticalErrorM": 0.0031,
+      "maxGrade": 0.0253,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-128",
+      "lengthM": 69.842,
+      "heightSamples": 588,
+      "maxVerticalErrorM": 0.00516,
+      "maxGrade": 0.029,
+      "maxTurnDegrees": 4.36
+    },
+    {
+      "id": "apron-129",
+      "lengthM": 67.676,
+      "heightSamples": 582,
+      "maxVerticalErrorM": 0.00178,
+      "maxGrade": 0.0112,
+      "maxTurnDegrees": 5.97
+    },
+    {
+      "id": "apron-130",
+      "lengthM": 66.962,
+      "heightSamples": 568,
+      "maxVerticalErrorM": 0.01338,
+      "maxGrade": 0.0793,
+      "maxTurnDegrees": 8.62
+    },
+    {
+      "id": "apron-131",
+      "lengthM": 66.694,
+      "heightSamples": 564,
+      "maxVerticalErrorM": 0.00365,
+      "maxGrade": 0.0382,
+      "maxTurnDegrees": 7.56
+    },
+    {
+      "id": "apron-132",
+      "lengthM": 65.854,
+      "heightSamples": 556,
+      "maxVerticalErrorM": 0.01235,
+      "maxGrade": 0.1578,
+      "maxTurnDegrees": 4.87
+    },
+    {
+      "id": "apron-133",
+      "lengthM": 62.939,
+      "heightSamples": 540,
+      "maxVerticalErrorM": 0.0091,
+      "maxGrade": 0.0337,
+      "maxTurnDegrees": 9.15
+    },
+    {
+      "id": "apron-134",
+      "lengthM": 62.438,
+      "heightSamples": 525,
+      "maxVerticalErrorM": 0.00385,
+      "maxGrade": 0.0642,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-135",
+      "lengthM": 62.1,
+      "heightSamples": 542,
+      "maxVerticalErrorM": 0.01321,
+      "maxGrade": 0.036,
+      "maxTurnDegrees": 6.16
+    },
+    {
+      "id": "apron-136",
+      "lengthM": 61.577,
+      "heightSamples": 520,
+      "maxVerticalErrorM": 0.01392,
+      "maxGrade": 0.1173,
+      "maxTurnDegrees": 9.41
+    },
+    {
+      "id": "apron-137",
+      "lengthM": 60.885,
+      "heightSamples": 526,
+      "maxVerticalErrorM": 0.00504,
+      "maxGrade": 0.0486,
+      "maxTurnDegrees": 0.6
+    },
+    {
+      "id": "apron-138",
+      "lengthM": 60.841,
+      "heightSamples": 522,
+      "maxVerticalErrorM": 0.00426,
+      "maxGrade": 0.0195,
+      "maxTurnDegrees": 3.34
+    },
+    {
+      "id": "apron-139",
+      "lengthM": 60.733,
+      "heightSamples": 525,
+      "maxVerticalErrorM": 0.00216,
+      "maxGrade": 0.0263,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-140",
+      "lengthM": 58.841,
+      "heightSamples": 500,
+      "maxVerticalErrorM": 0.00299,
+      "maxGrade": 0.0133,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-141",
+      "lengthM": 58.269,
+      "heightSamples": 495,
+      "maxVerticalErrorM": 0.00844,
+      "maxGrade": 0.0744,
+      "maxTurnDegrees": 7.09
+    },
+    {
+      "id": "apron-142",
+      "lengthM": 56.813,
+      "heightSamples": 475,
+      "maxVerticalErrorM": 0.00186,
+      "maxGrade": 0.0147,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-143",
+      "lengthM": 55.26,
+      "heightSamples": 468,
+      "maxVerticalErrorM": 0.00674,
+      "maxGrade": 0.0151,
+      "maxTurnDegrees": 8.45
+    },
+    {
+      "id": "apron-144",
+      "lengthM": 54.784,
+      "heightSamples": 475,
+      "maxVerticalErrorM": 0.00053,
+      "maxGrade": 0.0184,
+      "maxTurnDegrees": 0.0
+    },
+    {
+      "id": "apron-145",
+      "lengthM": 54.437,
+      "heightSamples": 456,
+      "maxVerticalErrorM": 0.00698,
+      "maxGrade": 0.057,
+      "maxTurnDegrees": 3.84
+    },
+    {
+      "id": "apron-146",
+      "lengthM": 54.37,
+      "heightSamples": 464,
+      "maxVerticalErrorM": 0.01284,
+      "maxGrade": 0.0632,
+      "maxTurnDegrees": 10.2
+    },
+    {
+      "id": "apron-147",
+      "lengthM": 54.332,
+      "heightSamples": 467,
+      "maxVerticalErrorM": 0.00772,
+      "maxGrade": 0.0432,
+      "maxTurnDegrees": 19.05
+    },
+    {
+      "id": "apron-148",
+      "lengthM": 52.999,
+      "heightSamples": 447,
+      "maxVerticalErrorM": 0.01245,
+      "maxGrade": 0.0822,
+      "maxTurnDegrees": 6.01
+    },
+    {
+      "id": "apron-149",
+      "lengthM": 52.791,
+      "heightSamples": 444,
+      "maxVerticalErrorM": 0.00533,
+      "maxGrade": 0.0487,
+      "maxTurnDegrees": 4.42
+    },
+    {
+      "id": "apron-150",
+      "lengthM": 52.686,
+      "heightSamples": 444,
+      "maxVerticalErrorM": 0.00875,
+      "maxGrade": 0.0528,
+      "maxTurnDegrees": 7.72
+    },
+    {
+      "id": "apron-151",
+      "lengthM": 51.995,
+      "heightSamples": 449,
+      "maxVerticalErrorM": 0.01228,
+      "maxGrade": 0.0333,
+      "maxTurnDegrees": 6.63
+    },
+    {
+      "id": "apron-152",
+      "lengthM": 51.923,
+      "heightSamples": 450,
+      "maxVerticalErrorM": 0.00921,
+      "maxGrade": 0.0413,
+      "maxTurnDegrees": 0.01
+    },
+    {
+      "id": "apron-153",
+      "lengthM": 51.399,
+      "heightSamples": 432,
+      "maxVerticalErrorM": 0.00441,
+      "maxGrade": 0.0462,
+      "maxTurnDegrees": 4.2
+    },
+    {
+      "id": "apron-154",
+      "lengthM": 51.215,
+      "heightSamples": 432,
+      "maxVerticalErrorM": 0.01398,
+      "maxGrade": 0.0977,
+      "maxTurnDegrees": 0.04
+    },
+    {
+      "id": "apron-155",
+      "lengthM": 50.972,
+      "heightSamples": 435,
+      "maxVerticalErrorM": 0.00264,
+      "maxGrade": 0.0481,
+      "maxTurnDegrees": 3.83
+    },
+    {
+      "id": "apron-156",
+      "lengthM": 50.313,
+      "heightSamples": 425,
+      "maxVerticalErrorM": 0.00692,
+      "maxGrade": 0.0787,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-157",
+      "lengthM": 49.781,
+      "heightSamples": 421,
+      "maxVerticalErrorM": 0.00328,
+      "maxGrade": 0.0304,
+      "maxTurnDegrees": 6.74
+    },
+    {
+      "id": "apron-158",
+      "lengthM": 49.469,
+      "heightSamples": 420,
+      "maxVerticalErrorM": 0.00171,
+      "maxGrade": 0.0306,
+      "maxTurnDegrees": 4.37
+    },
+    {
+      "id": "apron-159",
+      "lengthM": 49.168,
+      "heightSamples": 418,
+      "maxVerticalErrorM": 0.00529,
+      "maxGrade": 0.008,
+      "maxTurnDegrees": 5.85
+    },
+    {
+      "id": "apron-160",
+      "lengthM": 48.432,
+      "heightSamples": 408,
+      "maxVerticalErrorM": 0.01209,
+      "maxGrade": 0.0913,
+      "maxTurnDegrees": 0.11
+    },
+    {
+      "id": "apron-161",
+      "lengthM": 47.984,
+      "heightSamples": 400,
+      "maxVerticalErrorM": 0.00385,
+      "maxGrade": 0.028,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-162",
+      "lengthM": 47.93,
+      "heightSamples": 408,
+      "maxVerticalErrorM": 0.00724,
+      "maxGrade": 0.0241,
+      "maxTurnDegrees": 4.09
+    },
+    {
+      "id": "apron-163",
+      "lengthM": 47.752,
+      "heightSamples": 407,
+      "maxVerticalErrorM": 0.00164,
+      "maxGrade": 0.0458,
+      "maxTurnDegrees": 6.92
+    },
+    {
+      "id": "apron-164",
+      "lengthM": 47.675,
+      "heightSamples": 412,
+      "maxVerticalErrorM": 0.00386,
+      "maxGrade": 0.0313,
+      "maxTurnDegrees": 1.36
+    },
+    {
+      "id": "apron-165",
+      "lengthM": 46.231,
+      "heightSamples": 401,
+      "maxVerticalErrorM": 0.00139,
+      "maxGrade": 0.0214,
+      "maxTurnDegrees": 6.84
+    },
+    {
+      "id": "apron-166",
+      "lengthM": 45.152,
+      "heightSamples": 384,
+      "maxVerticalErrorM": 0.00224,
+      "maxGrade": 0.0418,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-167",
+      "lengthM": 45.1,
+      "heightSamples": 384,
+      "maxVerticalErrorM": 0.00907,
+      "maxGrade": 0.0751,
+      "maxTurnDegrees": 6.11
+    },
+    {
+      "id": "apron-168",
+      "lengthM": 44.32,
+      "heightSamples": 377,
+      "maxVerticalErrorM": 0.0121,
+      "maxGrade": 0.1279,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-169",
+      "lengthM": 44.165,
+      "heightSamples": 376,
+      "maxVerticalErrorM": 0.01211,
+      "maxGrade": 0.1091,
+      "maxTurnDegrees": 8.85
+    },
+    {
+      "id": "apron-170",
+      "lengthM": 44.013,
+      "heightSamples": 376,
+      "maxVerticalErrorM": 0.0139,
+      "maxGrade": 0.0562,
+      "maxTurnDegrees": 0.02
+    },
+    {
+      "id": "apron-171",
+      "lengthM": 43.369,
+      "heightSamples": 381,
+      "maxVerticalErrorM": 0.01315,
+      "maxGrade": 0.0892,
+      "maxTurnDegrees": 0.11
+    },
+    {
+      "id": "apron-172",
+      "lengthM": 42.957,
+      "heightSamples": 360,
+      "maxVerticalErrorM": 0.0132,
+      "maxGrade": 0.0802,
+      "maxTurnDegrees": 7.03
+    },
+    {
+      "id": "apron-173",
+      "lengthM": 42.456,
+      "heightSamples": 360,
+      "maxVerticalErrorM": 0.00572,
+      "maxGrade": 0.0442,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-174",
+      "lengthM": 42.102,
+      "heightSamples": 360,
+      "maxVerticalErrorM": 0.00879,
+      "maxGrade": 0.0484,
+      "maxTurnDegrees": 5.21
+    },
+    {
+      "id": "apron-175",
+      "lengthM": 42.066,
+      "heightSamples": 360,
+      "maxVerticalErrorM": 0.0042,
+      "maxGrade": 0.0107,
+      "maxTurnDegrees": 0.03
+    },
+    {
+      "id": "apron-176",
+      "lengthM": 41.961,
+      "heightSamples": 363,
+      "maxVerticalErrorM": 0.00271,
+      "maxGrade": 0.0171,
+      "maxTurnDegrees": 6.51
+    },
+    {
+      "id": "apron-177",
+      "lengthM": 41.937,
+      "heightSamples": 366,
+      "maxVerticalErrorM": 0.013,
+      "maxGrade": 0.0747,
+      "maxTurnDegrees": 5.4
+    },
+    {
+      "id": "apron-178",
+      "lengthM": 41.389,
+      "heightSamples": 348,
+      "maxVerticalErrorM": 0.0091,
+      "maxGrade": 0.0144,
+      "maxTurnDegrees": 4.41
+    },
+    {
+      "id": "apron-179",
+      "lengthM": 41.332,
+      "heightSamples": 348,
+      "maxVerticalErrorM": 0.0011,
+      "maxGrade": 0.0133,
+      "maxTurnDegrees": 4.32
+    },
+    {
+      "id": "apron-180",
+      "lengthM": 41.016,
+      "heightSamples": 350,
+      "maxVerticalErrorM": 0.00131,
+      "maxGrade": 0.0048,
+      "maxTurnDegrees": 0.02
+    }
+  ],
+  "output": {
+    "file": "overview-person-paths.json",
+    "bytes": 169489,
+    "sha256": "5bcf23c4a380abaf133341b8c9e7972cfc8b72a0bf73b2ffe2e8beffaeaa29b7"
+  }
+}

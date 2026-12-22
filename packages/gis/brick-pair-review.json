@@ -1,0 +1,264 @@
+{
+  "B_13172": {
+    "view": "남쪽 도로면의 밝은 기둥 세 곳, 두 유리 상가와 진회갈색 조적, 4층 난간과 오른쪽 다락창",
+    "sign": "",
+    "addressSource": "https://cdn.zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-821-6/bvuzar",
+    "note": "과천대로12길 51의 지도 정면 두 변을 한 줄로 보고 짧은 왼쪽 유리와 그 두 배 정도인 오른쪽 유리 사이에 밝은 조적 기둥을 넣었다. 상부 고창 아래 검정 격자와 양쪽 출입문을 표현하고 긴 벽돌을 엇갈려 쌓았다. 2~3층은 왼쪽 세로창, 가운데 큰 창, 오른쪽 작은 창을 구분했다. 4층의 넓은 창 두 개 중 왼쪽에 유리 난간을, 오른쪽 상부에 가로 다락창을 반영했다.",
+    "limits": "기둥과 출입문 폭, 창의 분할·개폐 방식, 난간 길이, 벽돌의 치수와 색, 다락부 높이는 거리 영상에서 본 특징을 참고한 추정이다. 임대 안내는 상호로 표시하지 않았다. 북쪽 후면과 양측 개구부, 옥상 설비는 추가 판독하지 않았다. 대장 4층과 18.19m, 기존 지붕 및 기단을 유지한다.",
+    "rearEvidence": "북측 후면 및 가려진 좌우 벽의 기존 창 배치 추정 유지",
+    "estimatesM": {
+      "pierWidth": 0.46,
+      "storefrontGlassTop": 3.86,
+      "atticSill": 16.384,
+      "atticHead": 17.118
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "Ground",
+          [
+            433.77,
+            332.45,
+            19.56
+          ],
+          [
+            433.77,
+            351.75,
+            22.19
+          ],
+          22,
+          [
+            0.19,
+            -0.97,
+            1.31
+          ]
+        ],
+        [
+          "Ground",
+          [
+            431.622,
+            344.291,
+            16.2
+          ],
+          [
+            431.53,
+            351.64,
+            16.51
+          ],
+          20,
+          [
+            0.31,
+            -0.91,
+            1.24
+          ]
+        ]
+      ],
+      "check": [
+        "전면 11.892m를 나눈 GIS 정점 유지",
+        "기둥 세 개와 두 점포 하단 접지",
+        "4층 왼쪽 유리 난간과 오른쪽 위 가로 다락창",
+        "북측 후면·기단·지붕 메시 보존 확인"
+      ]
+    },
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211805670&pan=357&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "mappedEdges": {
+      "frame": "EPSG:5186 ENU · origin 198450 534750",
+      "runs": [
+        [
+          [
+            427.843,
+            351.735
+          ],
+          [
+            437.381,
+            351.735
+          ],
+          [
+            439.735,
+            351.735
+          ]
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "각 유리 하단과 조적 기둥을 해당 위치의 지면 삼각형에 맞춘다. 건물의 대장 높이와 추정 지반 표고는 그대로 유지한다.",
+      "limits": "턱, 창틀 하단, 포장의 종단과 횡단 경사는 미측량이다.",
+      "sampleMaxSpacingM": 0.159,
+      "baseEmbedM": 0.022
+    },
+    "otherViews": [
+      [
+        "네이버 정면 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=LPT4EfQBNwd8-dQ4AYxMsQ,360,11,90,0,0,Float"
+      ],
+      [
+        "카카오 정면 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805670&pan=357&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기존 도형 위치 확인용 네이버 위성지도",
+        "추가 판독 보류",
+        "https://map.naver.com/p?c=14136172.051,4497161.066,18,0,0,1,dh"
+      ],
+      [
+        "기존 도형 위치 확인용 카카오 스카이뷰",
+        "추가 판독 보류",
+        "https://map.kakao.com/?urlX=497210&urlY=1087774&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "갈현동 821-6과 과천대로12길 51 주소 대조",
+        "2026-12 확인",
+        "https://cdn.zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-821-6/bvuzar"
+      ]
+    ]
+  },
+  "B_11937": {
+    "displayName": "에델바이스",
+    "view": "북동측 점포 간판과 175 표지, 유리 출입구 및 오른쪽 아치문, 회색 벽돌과 층별 창호",
+    "sign": "emart24 · 과천사랑부동산 · 175",
+    "addressSource": "https://dining.ayo.pe.kr/convenience/5960e8ac2d6e9ec644ddb5cefe8b8df1",
+    "note": "6월 카카오에서 노란 띠 중앙 emart24, 오른쪽 위 과천사랑부동산 간판과 175 표지를 확인했다. 차량에 가려진 저층은 4월 네이버에서 보이는 편의점 아래 유리문과 왼쪽 노란 광고창, 오른쪽의 짙은 벽·검은 아치문을 참조했다. 점포 주소와 국토교통부 전자계약 중개사무소 목록의 102호를 대조했다. 회색 조적 2~3층은 좁은 왼쪽 창·중앙 큰 창·오른쪽 가로창, 4층은 정사각 창 세 개로 나눴다.",
+    "limits": "거리 사진에서는 상층이 이어져 보이지만 지도상 왼쪽 벽이 약 3.62m 물러나 있다. 원본 외곽에 따라 띠를 꺾어 표현했다. 저층 출입문 개수와 너비·세부 위치, 우측 아치 곡률, 광고창 크기, 간판 비례와 색, 층별 높이는 추정이다. 6월 이후의 영업 여부와 후면·옥상은 미확인이다. 대장 4층과 16m, 기존 지붕 및 기단을 유지한다.",
+    "rearEvidence": "남서쪽과 양옆 가림 구간의 기존 창·개구부 추정 유지",
+    "estimatesM": {
+      "signBandLower": 2.869,
+      "signBandUpper": 3.304,
+      "archedDoorRadius": 0.474,
+      "upperSquareWidth": 1.647
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "Ground",
+          [
+            49.2,
+            -115.29,
+            1.33
+          ],
+          [
+            38.84,
+            -133.25,
+            4.19
+          ],
+          26,
+          [
+            0.49,
+            0.85,
+            1.25
+          ]
+        ],
+        [
+          "Ground",
+          [
+            42.95,
+            -126.94,
+            -1.062
+          ],
+          [
+            40.24,
+            -132.91,
+            -0.929
+          ],
+          19,
+          [
+            0.49,
+            0.85,
+            1.25
+          ]
+        ]
+      ],
+      "check": [
+        "입구 중심과 emart24 글자 가림 확인",
+        "노란 띠·후퇴면과 오른쪽 윗간판 연결",
+        "175 표지 옆 아치문과 기둥 접지",
+        "4층 세 창 및 남서측 후면·기단·지붕 보존 확인"
+      ]
+    },
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211808018&pan=211&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "mappedEdges": {
+      "frame": "EPSG:5186 ENU · origin 198450 534750",
+      "runs": [
+        [
+          [
+            43.388,
+            -137.911
+          ],
+          [
+            39.776,
+            -135.963
+          ]
+        ],
+        [
+          [
+            41.493,
+            -132.78
+          ],
+          [
+            39.876,
+            -131.908
+          ],
+          [
+            35.856,
+            -129.74
+          ]
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "각 유리 하단과 조적 기둥을 해당 위치의 지면 삼각형에 맞춘다. 건물의 대장 높이와 추정 지반 표고는 그대로 유지한다.",
+      "limits": "턱, 창틀 하단, 포장의 종단과 횡단 경사는 미측량이다.",
+      "sampleMaxSpacingM": 0.159,
+      "baseEmbedM": 0.022
+    },
+    "otherViews": [
+      [
+        "네이버 정면 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UYxPa-6iJf6xHQhlBhvjmg,208,14,90,0,0,Float"
+      ],
+      [
+        "카카오 정면 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808018&pan=211&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기존 도형 위치 확인용 네이버 위성지도",
+        "추가 판독 보류",
+        "https://map.naver.com/p?c=14135672.017,4496531.149,18,0,0,1,dh"
+      ],
+      [
+        "기존 도형 위치 확인용 카카오 스카이뷰",
+        "추가 판독 보류",
+        "https://map.kakao.com/?urlX=496216&urlY=1086527&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "이마트24 R과천지정타점 도로명 주소",
+        "2026-12 확인",
+        "https://dining.ayo.pe.kr/convenience/5960e8ac2d6e9ec644ddb5cefe8b8df1"
+      ],
+      [
+        "국토교통부 중개사무소 검색 · 과천대로6나길 175 102호",
+        "2026-12 확인",
+        "https://irts.molit.go.kr/usr/cmn/main/home/RtecsLreaSearch.do?pageIndex=843"
+      ]
+    ]
+  }
+}

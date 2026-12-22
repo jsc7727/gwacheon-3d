@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:">
+<title>갈현고가교 · P6–P7</title>
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;width:100%}
+header>div:first-child,footer span,#axisNote{background:#f8fafae8;box-shadow:0 0 0 6px #f8fafae8;border-radius:4px}
+button:disabled{opacity:.42;pointer-events:none}
+body{margin:0;overflow:hidden;background:linear-gradient(#e9edf0,#f8f9f8 58%,#edf1f1);color:#1c343a;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#stage{position:fixed;inset:0}
+header,footer{position:fixed;left:3.2%;right:3.2%;display:flex;justify-content:space-between;align-items:start;pointer-events:none;gap:12px}
+header{top:4%}h1{font-size:clamp(23px,2.4vw,38px);line-height:1.18;letter-spacing:-.045em;margin:6px 0}small{font-size:12px;font-weight:700;letter-spacing:.08em;color:#19665f}
+.tag{font-size:13px;padding:7px 13px;border-radius:8px;color:#804e12;background:#fff5df;border:1px solid #edd6a6;font-weight:650}
+p{margin:0;color:#4e656a}
+footer{bottom:3%;font-size:12px;align-items:end;color:#4a6064}
+button{font:inherit;cursor:pointer;border:none;color:inherit;background:transparent;border-radius:8px;padding:10px 15px;white-space:nowrap;font-weight:600}
+button:hover{background:#edf3f2}
+button:focus-visible{outline:3px solid #d49531}
+button[aria-pressed=true]{background:#175f59;color:white}
+nav,aside{position:fixed;display:flex;gap:4px;background:#fffffff7;border:1px solid #d3dddd;box-shadow:0 6px 22px #20394013;padding:5px;border-radius:13px}
+nav{bottom:9%;left:50%;transform:translateX(-50%)}aside{right:3%;top:50%;transform:translateY(-50%);flex-direction:column}
+aside button{font-size:13px;padding:10px}
+#status{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:white;border:1px solid #d3dddd;border-radius:10px;padding:14px 20px}
+.pin{position:fixed;top:0;left:0;pointer-events:none;background:#174d4c;color:white;border-radius:6px;padding:4px 10px;white-space:nowrap;font-size:12px;box-shadow:0 3px 10px #17273226}
+.pin:after{content:"";position:absolute;top:100%;left:50%;height:17px;width:1px;background:#195e57}
+#axisNote{position:fixed;top:4%;left:50%;transform:translateX(-50%);font-size:12px;font-weight:650;color:#216660;white-space:nowrap}
+#axisNote:before{content:"";display:inline-block;width:30px;border-top:2px dashed #23786d;vertical-align:middle;margin-right:8px}
+@media(max-width:740px),(max-height:570px){
+header{top:15px;left:14px;right:14px}header p,small,.tag{font-size:11px}.tag{max-width:101px;text-align:center;padding:5px}
+nav{bottom:66px;gap:1px}button{font-size:13px;padding:10px 11px}
+aside{top:auto;bottom:14px;left:50%;right:auto;transform:translateX(-50%);flex-direction:row;gap:1px}aside button{font-size:12px;padding:8px 12px}
+footer{top:113px;bottom:auto;left:14px;font-size:11px}footer span+span{display:none}
+#axisNote{top:auto;bottom:126px}.pin{font-size:11px;padding:3px 6px}
+}
+@media(max-height:570px){footer,#axisNote{display:none}nav{bottom:10px;left:12px;transform:none}aside{bottom:10px;left:auto;right:12px;transform:none}header p{display:none}button,aside button{padding:7px}}
+</style></head>
+<body>
+<main id="stage" aria-label="갈현고가교 3D 검토 모형"></main>
+<header><div><small>J104　/　과천대로 횡단부</small><h1>갈현고가교</h1>
+<p id="dimensions">P6–P7 한 경간</p></div><div class="tag">위치·높이 추정 · 도시 미반영</div></header>
+<div id="axisNote">P6 ― P7　종방향 중심축</div>
+<span class="pin" id="p6" hidden>P6 · 안양 쪽</span><span class="pin" id="p7" hidden>P7 · 성남 쪽</span>
+<footer><span>경간 길이는 모델 가정 · 그림자 바닥은 실제 지형과 다름</span><span>드래그로 회전 · 휠 또는 두 손가락으로 확대 · 우클릭 이동</span></footer>
+<nav aria-label="검토 시점">
+<button data-view="all" aria-pressed="true">전체</button><button data-view="p6">P6</button><button data-view="p7">P7</button><button data-view="under">하부</button><button data-view="road">차도</button></nav>
+<aside aria-label="보기 도구">
+<button id="zoomIn" aria-label="확대">＋</button><button id="zoomOut" aria-label="축소">−</button>
+<button id="orbit" aria-pressed="false">회전</button><button id="axis" aria-pressed="true">축 표시</button><button id="ortho" aria-pressed="false">평행 투영</button></aside>
+<div role="status" id="status">검토 모형을 여는 중…</div>
+<script type="application/json" id="config">@@CONFIG@@</script>
+<script type="application/octet-stream" id="data">@@GLB@@</script>
+<script>@@CODE@@</script>
+<template>@@LICENSES@@</template>
+</body></html>

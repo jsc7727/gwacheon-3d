@@ -1,0 +1,1928 @@
+{
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "realTime": false,
+  "scope": "웹 모의 주행용 신호·정지표시 연동. 교차로 신호 주기와 차로 운영은 현장 확인값이 아니다.",
+  "sources": {
+    "15129910": {
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "date": "2026-02-04",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    "15145144": {
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    "15145195": {
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    "15129912": {
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "date": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    }
+  },
+  "observations": {
+    "J02": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211798432",
+      "pan": 45.4,
+      "url": "https://map.kakao.com/?panoid=1211798432&pan=45.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "삼각 교통섬 두 곳 주위 회색 신호등 여러 개와 횡단보도. 도로 정비로 공공 좌표와 차이 있음.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          199,
+          226,
+          32
+        ],
+        [
+          199,
+          86,
+          55
+        ]
+      ]
+    },
+    "J05": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211729328",
+      "pan": 42.8,
+      "url": "https://map.kakao.com/?panoid=1211729328&pan=42.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "갈현동주민센터앞 J04·J05 과천대로 양방향 회색 차량등과 보행등. 측면의 기존 횡단면 100423·100424는 별도.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          199,
+          43,
+          28
+        ],
+        [
+          199,
+          223,
+          28
+        ]
+      ],
+      "center": [
+        192.526,
+        409.069
+      ]
+    },
+    "J06": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211804064",
+      "pan": 115.7,
+      "url": "https://map.kakao.com/?panoid=1211804064&pan=115.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "사거리 전방 회색 차량 4구, 보행등과 횡단보도.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          199,
+          32,
+          21
+        ],
+        [
+          199,
+          212,
+          21
+        ],
+        [
+          1664,
+          114,
+          32
+        ],
+        [
+          1656,
+          299,
+          32
+        ]
+      ]
+    },
+    "J13": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805203",
+      "pan": 11.4,
+      "url": "https://map.kakao.com/?panoid=1211805203&pan=11.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "흰 횡단보도와 보행등, 회색 4구 차량등.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1656,
+          9,
+          11
+        ],
+        [
+          1656,
+          189,
+          11
+        ],
+        [
+          1658,
+          107,
+          15
+        ],
+        [
+          1658,
+          287,
+          15
+        ]
+      ]
+    },
+    "J14": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211802793",
+      "pan": 106.6,
+      "url": "https://map.kakao.com/?panoid=1211802793&pan=106.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "흰 횡단보도, 회색 4구 차량등과 보행등. 7다길 동남동 106도는 도로 경계 647을 따르고, 2019년 옛 도로 571과 겹치는 남측 기둥 위치는 보류.",
+      "singleEdge": {
+        "1659": 647
+      },
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1656,
+          9,
+          11
+        ],
+        [
+          1659,
+          106,
+          16
+        ]
+      ]
+    },
+    "J16": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211888028",
+      "pan": 4.9,
+      "url": "https://map.kakao.com/?panoid=1211888028&pan=4.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥, 4구 차량등과 보행 표시.",
+      "color": "yellow",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1667,
+          0,
+          14
+        ],
+        [
+          1665,
+          181,
+          14
+        ],
+        [
+          1666,
+          90,
+          15
+        ],
+        [
+          1666,
+          270,
+          15
+        ]
+      ]
+    },
+    "J22": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211804107",
+      "pan": 108.2,
+      "url": "https://map.kakao.com/?panoid=1211804107&pan=108.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥과 차량 4구. 보행등 형상은 미확인.",
+      "color": "yellow",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1664,
+          111,
+          15
+        ],
+        [
+          1664,
+          294,
+          15
+        ],
+        [
+          1637,
+          209,
+          20
+        ]
+      ]
+    },
+    "J24": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211804143",
+      "pan": 111.0,
+      "url": "https://map.kakao.com/?panoid=1211804143&pan=111.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "트럭 너머로 회색 차량 신호등. 횡단면과 보행등은 보류.",
+      "color": "white",
+      "lenses": 4,
+      "walk": false,
+      "approaches": [
+        [
+          1664,
+          291,
+          15
+        ]
+      ]
+    },
+    "J27": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211808571",
+      "pan": 208.2,
+      "url": "https://map.kakao.com/?panoid=1211808571&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥, 4구 차량등과 보행 표시. 대각선 횡단은 미확인.",
+      "color": "yellow",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1665,
+          27,
+          21
+        ],
+        [
+          1664,
+          114,
+          17
+        ],
+        [
+          1634,
+          208,
+          21
+        ],
+        [
+          1664,
+          290,
+          24
+        ]
+      ]
+    },
+    "J38": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211808621",
+      "pan": 208.2,
+      "url": "https://map.kakao.com/?panoid=1211808621&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥, 3구 차량등과 보행등.",
+      "color": "yellow",
+      "lenses": 3,
+      "walk": true,
+      "approaches": [
+        [
+          1634,
+          28,
+          11
+        ],
+        [
+          1634,
+          208,
+          11
+        ],
+        [
+          1652,
+          298,
+          16
+        ]
+      ]
+    },
+    "S12": {
+      "source": "과천시 공지·네이버 위성지도",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2585&mId=0301140000",
+      "aerial": [
+        "https://map.naver.com/p?c=14136261.233,4497328.140,17,0,0,1,dh",
+        "https://map.naver.com/p?c=14136261.229,4497362.238,17,0,0,1,dh"
+      ],
+      "observed": "과천대로12가길 S1·S2 사이 횡단보도 신호등 가동 공지. 위성에서 횡단면 두 곳 대조. 각 기둥과 등기구 형식은 추정. 대로 합류부는 보류.",
+      "center": [
+        505.0,
+        505.5
+      ],
+      "color": "white",
+      "lenses": 3,
+      "walk": true,
+      "approaches": [
+        [
+          1667,
+          0,
+          13.5
+        ],
+        [
+          1667,
+          180,
+          13.5
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "packages/gis/signal-review.json": "c14d8978992973199abcd014282318fba6a7750e81ab79b54380f0d2c7cd8c8a",
+    "packages/gis/signal_plan.py": "871225dfce4ad1a14dfa4d075486803f3c2586d424e613450982f2b38e9e5360",
+    "packages/gis/markings.py": "ec827e2017d635c0a1a2ed4c4deb74b1b76bad1c1bee5916d508e86ad2ff70b1",
+    "packages/gis/overview-traffic.json": "972d86e08884a6f1a1bc015e07e0751d3a203262529dcdb1508d2a503022ce54",
+    "packages/gis/overview-streets.json": "888528600150ead1f7adbd9e94d4517433ecd9846b75d97dfe93ae52e95c3202",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "apps/web/overview-car-paths.json": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+    "apps/blender/signals.py": "d086789b352236e307eec196469452dd0e46342726b92e136f87193705a217bc"
+  },
+  "output": {
+    "path": "apps/web/traffic-signals.json",
+    "sha256": "be70240f69650178b15b065222ee4200a4743fac7cf636fcc206fd3a40a5435a"
+  },
+  "rules": [
+    "62개 지주 중 지자체 신호등 위치와 일치하는 두 곳은 100156과 100361이다. 나머지는 기존 영상 대조와 지형에 따른 추정이다. 등기의 방향·위치·색과 보행 표시 역시 연출이다.",
+    "head.x,y,z는 기존 소재 묶음에서 등기함의 중심을 원점 기준 동·북·위 m로 계산했다. site는 terrain.json의 signals 배열 순번이며 facing은 등기가 바라보는 방향이다.",
+    "교차로별 차량 직진축을 분리한다. 접근 방위가 165도 초과 차이인 맞은편끼리만 같은 현시다. 차량 0부터, 별도 보행 -1이다. 회전·비보호·점멸 운영의 근거로 쓰지 않는다.",
+    "crossingM은 같은 교차로 횡단면의 최소 회전 사각형의 긴 변 중 최댓값이다. 측량된 보행 시간이나 실측 유효폭이 아니다.",
+    "정지 위치 at은 원본 경로의 첫 점부터 GLB 정지 막대의 진입 경계까지의 XY 거리다. 실제 재생은 차체 반길이와 여유를 추가 차감한다. clear는 교차 중심과 해당 경로에 닿는 같은 교차로 횡단면의 끝 중 더 먼 위치다. 경로가 끊기면 종점을 넘기지 않는다.",
+    "vehicle은 차량등이 해당 도로·접근 방위를 바라본다. municipalWalk는 지자체 보행등 위치와 연결된 횡단면의 정지선이다. reverseWalk는 반대 접근의 정지표시와 같은 축의 횡단면을 사용한다. 후자의 두 분류에는 대응 차량등을 생성하지 않는다.",
+    "isolatedBar는 J24만으로 표시 생성기를 다시 실행해 GLB 막대와 면적 99% 초과 일치한 구간이다. 6길은 인접 J25의 신호로 간주하지 않는다. J24의 8길 맞은편 직진축은 0, 모의 6길 접근은 1이다. 기존 J24 보행등 및 횡단면 판독 보류는 유지한다.",
+    "J07은 100308 횡단면 중앙과 실제 보행등 지주 한 곳, J02는 100419와 199·200번 도로의 같은 축을 참고했다. J14 반대 접근은 독립 재현한 정지 막대를 기준으로 한다. head가 null이면 대응 차량등이 미확인이며 단계만 모의 연동한다.",
+    "고속도로와 입체교차 연결을 제외한다. 8길에서 보류한 정지표시는 사용하지 않는다. 기존 정적 적색등 후보 35m 안을 제외한 경로가 신호에 못 미치면 clipped에 근접 사례를 기록하며 임의 연장하지 않는다. J16은 통과하는 정지표시가 없다.",
+    "원본 전체 경로의 후보 개수이며 왕복 재생 시의 단축 구간 및 기종점 여유 필터를 적용하면 실제 재생 건수는 달라진다."
+  ],
+  "summary": {
+    "sites": 62,
+    "heads": {
+      "pedestrian": 61,
+      "vehicle": 31
+    },
+    "junctions": 12,
+    "paths": 148,
+    "controlledPaths": 43,
+    "stops": 63,
+    "matches": {
+      "J02": 14,
+      "J05": 6,
+      "J06": 6,
+      "J07": 8,
+      "J24": 5,
+      "J22": 6,
+      "J27": 5,
+      "J13": 3,
+      "J14": 2,
+      "S12": 4,
+      "J38": 4
+    },
+    "publicPostLocations": 2,
+    "controlledJunctions": 11,
+    "linkedBy": {
+      "reverseWalk": 10,
+      "vehicle": 35,
+      "municipalWalk": 13,
+      "isolatedBar": 5
+    },
+    "shortOfRedApproach": 18
+  },
+  "checks": {
+    "samePhaseVehiclePairs": 160,
+    "conflicts": 0,
+    "maxHeightDifferenceM": 0.006853,
+    "numberOfStopBarsChecked": 63,
+    "heldBarConflicts": 0
+  },
+  "accepted": [
+    {
+      "path": "R199-1",
+      "at": 26.756,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 33.771,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v0",
+      "officialCrossing": null,
+      "xy": [
+        372.209,
+        598.445
+      ],
+      "barEndM": 27.205,
+      "crossM": 28.771,
+      "directionErrorDeg": 0.136,
+      "pathLengthM": 1004.882,
+      "endAfterBarM": 978.125,
+      "vehicleMinusPaintM": 0.00011
+    },
+    {
+      "path": "R199-1",
+      "at": 255.496,
+      "junction": "J05",
+      "phase": 0,
+      "head": "J05-v0",
+      "clear": 318.586,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J05-v0",
+      "officialCrossing": null,
+      "xy": [
+        207.342,
+        439.888
+      ],
+      "barEndM": 255.946,
+      "crossM": 257.586,
+      "directionErrorDeg": 0.599,
+      "pathLengthM": 1004.882,
+      "endAfterBarM": 749.386,
+      "vehicleMinusPaintM": -0.00301
+    },
+    {
+      "path": "R199-1",
+      "at": 707.914,
+      "junction": "J06",
+      "phase": 0,
+      "head": "J06-v0",
+      "clear": 758.229,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J06-v0",
+      "officialCrossing": null,
+      "xy": [
+        -89.198,
+        99.503
+      ],
+      "barEndM": 708.364,
+      "crossM": 709.929,
+      "directionErrorDeg": 0.323,
+      "pathLengthM": 1004.882,
+      "endAfterBarM": 296.967,
+      "vehicleMinusPaintM": -0.00059
+    },
+    {
+      "path": "R199-1",
+      "at": 902.673,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 917.913,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -180.948,
+        -72.023
+      ],
+      "barEndM": 903.123,
+      "crossM": 909.355,
+      "directionErrorDeg": 1.018,
+      "pathLengthM": 1004.882,
+      "endAfterBarM": 102.209,
+      "vehicleMinusPaintM": 0.00017
+    },
+    {
+      "path": "R199-2",
+      "at": 24.598,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 31.613,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v0",
+      "officialCrossing": null,
+      "xy": [
+        374.599,
+        595.957
+      ],
+      "barEndM": 25.047,
+      "crossM": 26.613,
+      "directionErrorDeg": 0.142,
+      "pathLengthM": 1001.759,
+      "endAfterBarM": 977.161,
+      "vehicleMinusPaintM": -0.00408
+    },
+    {
+      "path": "R199-2",
+      "at": 253.191,
+      "junction": "J05",
+      "phase": 0,
+      "head": "J05-v0",
+      "clear": 316.257,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J05-v0",
+      "officialCrossing": null,
+      "xy": [
+        209.839,
+        437.501
+      ],
+      "barEndM": 253.641,
+      "crossM": 255.257,
+      "directionErrorDeg": 0.649,
+      "pathLengthM": 1001.759,
+      "endAfterBarM": 748.568,
+      "vehicleMinusPaintM": -0.00367
+    },
+    {
+      "path": "R199-2",
+      "at": 704.923,
+      "junction": "J06",
+      "phase": 0,
+      "head": "J06-v0",
+      "clear": 755.238,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J06-v0",
+      "officialCrossing": null,
+      "xy": [
+        -86.283,
+        97.659
+      ],
+      "barEndM": 705.373,
+      "crossM": 706.938,
+      "directionErrorDeg": 0.319,
+      "pathLengthM": 1001.759,
+      "endAfterBarM": 296.836,
+      "vehicleMinusPaintM": -0.00115
+    },
+    {
+      "path": "R199-2",
+      "at": 899.486,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 914.214,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -177.934,
+        -73.7
+      ],
+      "barEndM": 899.936,
+      "crossM": 905.654,
+      "directionErrorDeg": 0.991,
+      "pathLengthM": 1001.759,
+      "endAfterBarM": 102.273,
+      "vehicleMinusPaintM": 0.00041
+    },
+    {
+      "path": "R199-3",
+      "at": 25.431,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 32.446,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v0",
+      "officialCrossing": null,
+      "xy": [
+        376.99,
+        593.47
+      ],
+      "barEndM": 25.88,
+      "crossM": 27.446,
+      "directionErrorDeg": 0.135,
+      "pathLengthM": 1001.629,
+      "endAfterBarM": 976.198,
+      "vehicleMinusPaintM": -0.00407
+    },
+    {
+      "path": "R199-3",
+      "at": 253.879,
+      "junction": "J05",
+      "phase": 0,
+      "head": "J05-v0",
+      "clear": 316.919,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J05-v0",
+      "officialCrossing": null,
+      "xy": [
+        212.334,
+        435.115
+      ],
+      "barEndM": 254.328,
+      "crossM": 255.919,
+      "directionErrorDeg": 0.678,
+      "pathLengthM": 1001.629,
+      "endAfterBarM": 747.75,
+      "vehicleMinusPaintM": -0.00376
+    },
+    {
+      "path": "R199-3",
+      "at": 704.924,
+      "junction": "J06",
+      "phase": 0,
+      "head": "J06-v0",
+      "clear": 755.239,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J06-v0",
+      "officialCrossing": null,
+      "xy": [
+        -83.368,
+        95.815
+      ],
+      "barEndM": 705.374,
+      "crossM": 706.939,
+      "directionErrorDeg": 0.318,
+      "pathLengthM": 1001.629,
+      "endAfterBarM": 296.705,
+      "vehicleMinusPaintM": -0.00376
+    },
+    {
+      "path": "R199-3",
+      "at": 899.291,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 913.506,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -174.918,
+        -75.376
+      ],
+      "barEndM": 899.741,
+      "crossM": 904.945,
+      "directionErrorDeg": 0.997,
+      "pathLengthM": 1001.629,
+      "endAfterBarM": 102.338,
+      "vehicleMinusPaintM": -2e-05
+    },
+    {
+      "path": "R199-4",
+      "at": 84.821,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 97.142,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -172.77,
+        -95.253
+      ],
+      "barEndM": 85.271,
+      "crossM": 88.579,
+      "directionErrorDeg": 7.589,
+      "pathLengthM": 995.674,
+      "endAfterBarM": 910.853,
+      "vehicleMinusPaintM": -0.00399
+    },
+    {
+      "path": "R199-4",
+      "at": 242.693,
+      "junction": "J06",
+      "phase": 0,
+      "head": "J06-v1",
+      "clear": 293.007,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J06-v1",
+      "officialCrossing": null,
+      "xy": [
+        -102.555,
+        46.031
+      ],
+      "barEndM": 243.143,
+      "crossM": 244.708,
+      "directionErrorDeg": 0.302,
+      "pathLengthM": 995.674,
+      "endAfterBarM": 752.981,
+      "vehicleMinusPaintM": -0.00033
+    },
+    {
+      "path": "R199-4",
+      "at": 679.018,
+      "junction": "J05",
+      "phase": 0,
+      "head": "J05-v1",
+      "clear": 742.032,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J05-v1",
+      "officialCrossing": null,
+      "xy": [
+        175.266,
+        380.657
+      ],
+      "barEndM": 679.467,
+      "crossM": 681.033,
+      "directionErrorDeg": 0.304,
+      "pathLengthM": 995.674,
+      "endAfterBarM": 316.657,
+      "vehicleMinusPaintM": -0.00287
+    },
+    {
+      "path": "R199-4",
+      "at": 962.974,
+      "junction": "J02",
+      "phase": 0,
+      "head": "J02-v0",
+      "clear": 995.674,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J02-v0",
+      "officialCrossing": null,
+      "xy": [
+        377.685,
+        579.714
+      ],
+      "barEndM": 963.425,
+      "crossM": 964.99,
+      "directionErrorDeg": 0.137,
+      "pathLengthM": 995.674,
+      "endAfterBarM": 32.7,
+      "vehicleMinusPaintM": -0.00135
+    },
+    {
+      "path": "R199-5",
+      "at": 29.125,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 36.14,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v0",
+      "officialCrossing": null,
+      "xy": [
+        369.818,
+        600.932
+      ],
+      "barEndM": 29.574,
+      "crossM": 31.139,
+      "directionErrorDeg": 0.142,
+      "pathLengthM": 785.636,
+      "endAfterBarM": 756.511,
+      "vehicleMinusPaintM": -0.00363
+    },
+    {
+      "path": "R199-5",
+      "at": 258.011,
+      "junction": "J05",
+      "phase": 0,
+      "head": "J05-v0",
+      "clear": 321.126,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J05-v0",
+      "officialCrossing": null,
+      "xy": [
+        204.846,
+        442.274
+      ],
+      "barEndM": 258.461,
+      "crossM": 260.126,
+      "directionErrorDeg": 0.548,
+      "pathLengthM": 785.636,
+      "endAfterBarM": 527.626,
+      "vehicleMinusPaintM": -0.0036
+    },
+    {
+      "path": "R199-5",
+      "at": 711.115,
+      "junction": "J06",
+      "phase": 0,
+      "head": "J06-v0",
+      "clear": 761.43,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J06-v0",
+      "officialCrossing": null,
+      "xy": [
+        -92.114,
+        101.348
+      ],
+      "barEndM": 711.565,
+      "crossM": 713.13,
+      "directionErrorDeg": 0.319,
+      "pathLengthM": 785.636,
+      "endAfterBarM": 74.521,
+      "vehicleMinusPaintM": -0.00361
+    },
+    {
+      "path": "R199-11",
+      "at": 245.914,
+      "junction": "J05",
+      "phase": 0,
+      "head": "J05-v1",
+      "clear": 308.929,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J05-v1",
+      "officialCrossing": null,
+      "xy": [
+        172.756,
+        383.022
+      ],
+      "barEndM": 246.364,
+      "crossM": 247.929,
+      "directionErrorDeg": 0.298,
+      "pathLengthM": 563.919,
+      "endAfterBarM": 318.004,
+      "vehicleMinusPaintM": 0.00017
+    },
+    {
+      "path": "R199-11",
+      "at": 530.042,
+      "junction": "J02",
+      "phase": 0,
+      "head": "J02-v0",
+      "clear": 563.919,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J02-v0",
+      "officialCrossing": null,
+      "xy": [
+        375.294,
+        582.202
+      ],
+      "barEndM": 530.492,
+      "crossM": 532.057,
+      "directionErrorDeg": 0.141,
+      "pathLengthM": 563.919,
+      "endAfterBarM": 33.877,
+      "vehicleMinusPaintM": -0.00414
+    },
+    {
+      "path": "R199-14",
+      "at": 30.481,
+      "junction": "J02",
+      "phase": 1,
+      "head": null,
+      "clear": 37.496,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v1",
+      "officialCrossing": null,
+      "xy": [
+        447.685,
+        612.314
+      ],
+      "barEndM": 30.931,
+      "crossM": 32.496,
+      "directionErrorDeg": 0.465,
+      "pathLengthM": 428.877,
+      "endAfterBarM": 398.396,
+      "vehicleMinusPaintM": -0.00369
+    },
+    {
+      "path": "R199-15",
+      "at": 29.272,
+      "junction": "J02",
+      "phase": 1,
+      "head": null,
+      "clear": 36.287,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v1",
+      "officialCrossing": null,
+      "xy": [
+        447.954,
+        608.874
+      ],
+      "barEndM": 29.723,
+      "crossM": 31.288,
+      "directionErrorDeg": 0.474,
+      "pathLengthM": 428.821,
+      "endAfterBarM": 399.549,
+      "vehicleMinusPaintM": -0.00444
+    },
+    {
+      "path": "R199-16",
+      "at": 84.968,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 97.555,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -176.085,
+        -94.293
+      ],
+      "barEndM": 85.417,
+      "crossM": 88.993,
+      "directionErrorDeg": 7.545,
+      "pathLengthM": 401.904,
+      "endAfterBarM": 316.936,
+      "vehicleMinusPaintM": -0.00425
+    },
+    {
+      "path": "R199-16",
+      "at": 243.816,
+      "junction": "J06",
+      "phase": 0,
+      "head": "J06-v1",
+      "clear": 294.131,
+      "roadID": 199,
+      "control": "vehicle",
+      "pairedAxis": "J06-v1",
+      "officialCrossing": null,
+      "xy": [
+        -105.471,
+        47.876
+      ],
+      "barEndM": 244.266,
+      "crossM": 245.831,
+      "directionErrorDeg": 0.315,
+      "pathLengthM": 401.904,
+      "endAfterBarM": 158.088,
+      "vehicleMinusPaintM": -0.00439
+    },
+    {
+      "path": "R1664-17",
+      "at": 194.894,
+      "junction": "J24",
+      "phase": 0,
+      "head": null,
+      "clear": 208.793,
+      "simulated": true,
+      "roadID": 1664,
+      "control": "isolatedBar",
+      "pairedAxis": "J24-v0",
+      "officialCrossing": null,
+      "xy": [
+        155.709,
+        -28.713
+      ],
+      "barEndM": 195.344,
+      "crossM": null,
+      "directionErrorDeg": 0.757,
+      "isolatedOverlap": 0.999759,
+      "pathLengthM": 401.616,
+      "endAfterBarM": 206.722,
+      "vehicleMinusPaintM": -0.00403
+    },
+    {
+      "path": "R1664-17",
+      "at": 300.799,
+      "junction": "J22",
+      "phase": 0,
+      "head": "J22-v0",
+      "clear": 337.703,
+      "roadID": 1664,
+      "control": "vehicle",
+      "pairedAxis": "J22-v0",
+      "officialCrossing": null,
+      "xy": [
+        56.58,
+        8.561
+      ],
+      "barEndM": 301.249,
+      "crossM": 302.814,
+      "directionErrorDeg": 0.352,
+      "pathLengthM": 401.616,
+      "endAfterBarM": 100.817,
+      "vehicleMinusPaintM": -0.00404
+    },
+    {
+      "path": "R1664-18",
+      "at": 195.122,
+      "junction": "J24",
+      "phase": 0,
+      "head": null,
+      "clear": 209.001,
+      "simulated": true,
+      "roadID": 1664,
+      "control": "isolatedBar",
+      "pairedAxis": "J24-v0",
+      "officialCrossing": null,
+      "xy": [
+        156.903,
+        -25.476
+      ],
+      "barEndM": 195.573,
+      "crossM": null,
+      "directionErrorDeg": 0.757,
+      "isolatedOverlap": 0.999759,
+      "pathLengthM": 398.624,
+      "endAfterBarM": 203.502,
+      "vehicleMinusPaintM": -0.00303
+    },
+    {
+      "path": "R1664-18",
+      "at": 301.003,
+      "junction": "J22",
+      "phase": 0,
+      "head": "J22-v0",
+      "clear": 337.708,
+      "roadID": 1664,
+      "control": "vehicle",
+      "pairedAxis": "J22-v0",
+      "officialCrossing": null,
+      "xy": [
+        57.797,
+        11.79
+      ],
+      "barEndM": 301.453,
+      "crossM": 303.018,
+      "directionErrorDeg": 0.361,
+      "pathLengthM": 398.624,
+      "endAfterBarM": 97.62,
+      "vehicleMinusPaintM": -0.00441
+    },
+    {
+      "path": "R1664-24",
+      "at": 120.42,
+      "junction": "J24",
+      "phase": 0,
+      "head": null,
+      "clear": 134.275,
+      "simulated": true,
+      "roadID": 1664,
+      "control": "isolatedBar",
+      "pairedAxis": "J24-v0",
+      "officialCrossing": null,
+      "xy": [
+        158.097,
+        -22.24
+      ],
+      "barEndM": 120.87,
+      "crossM": null,
+      "directionErrorDeg": 0.757,
+      "isolatedOverlap": 0.999759,
+      "pathLengthM": 323.698,
+      "endAfterBarM": 203.278,
+      "vehicleMinusPaintM": 0.00217
+    },
+    {
+      "path": "R1664-24",
+      "at": 226.277,
+      "junction": "J22",
+      "phase": 0,
+      "head": "J22-v0",
+      "clear": 262.784,
+      "roadID": 1664,
+      "control": "vehicle",
+      "pairedAxis": "J22-v0",
+      "officialCrossing": null,
+      "xy": [
+        59.013,
+        15.018
+      ],
+      "barEndM": 226.727,
+      "crossM": 228.292,
+      "directionErrorDeg": 0.359,
+      "pathLengthM": 323.698,
+      "endAfterBarM": 97.421,
+      "vehicleMinusPaintM": -0.00497
+    },
+    {
+      "path": "R1636-30",
+      "at": 285.929,
+      "junction": "J24",
+      "phase": 1,
+      "head": null,
+      "clear": 296.968,
+      "simulated": true,
+      "roadID": 1636,
+      "control": "isolatedBar",
+      "pairedAxis": null,
+      "officialCrossing": null,
+      "xy": [
+        135.231,
+        -42.808
+      ],
+      "barEndM": 286.378,
+      "crossM": null,
+      "directionErrorDeg": 0.384,
+      "isolatedOverlap": 0.999678,
+      "pathLengthM": 296.968,
+      "endAfterBarM": 11.04,
+      "vehicleMinusPaintM": -0.00431
+    },
+    {
+      "path": "R1665-31",
+      "at": 10.677,
+      "junction": "J27",
+      "phase": 0,
+      "head": null,
+      "clear": 17.313,
+      "simulated": true,
+      "roadID": 1665,
+      "control": "reverseWalk",
+      "pairedAxis": "J27-v0",
+      "officialCrossing": null,
+      "xy": [
+        367.148,
+        -91.245
+      ],
+      "barEndM": 11.127,
+      "crossM": 12.692,
+      "directionErrorDeg": 0.436,
+      "pathLengthM": 293.862,
+      "endAfterBarM": 283.185,
+      "vehicleMinusPaintM": -0.00371
+    },
+    {
+      "path": "R1656-33",
+      "at": 98.822,
+      "junction": "J13",
+      "phase": 0,
+      "head": "J13-v1",
+      "clear": 127.458,
+      "roadID": 1656,
+      "control": "vehicle",
+      "pairedAxis": "J13-v1",
+      "officialCrossing": null,
+      "xy": [
+        -494.37,
+        531.253
+      ],
+      "barEndM": 99.272,
+      "crossM": 100.838,
+      "directionErrorDeg": 0.349,
+      "pathLengthM": 287.8,
+      "endAfterBarM": 188.978,
+      "vehicleMinusPaintM": 7e-05
+    },
+    {
+      "path": "R1665-34",
+      "at": 10.684,
+      "junction": "J27",
+      "phase": 0,
+      "head": null,
+      "clear": 17.319,
+      "simulated": true,
+      "roadID": 1665,
+      "control": "reverseWalk",
+      "pairedAxis": "J27-v0",
+      "officialCrossing": null,
+      "xy": [
+        364.062,
+        -89.702
+      ],
+      "barEndM": 11.134,
+      "crossM": 12.699,
+      "directionErrorDeg": 0.439,
+      "pathLengthM": 287.557,
+      "endAfterBarM": 276.873,
+      "vehicleMinusPaintM": -0.00328
+    },
+    {
+      "path": "R1656-36",
+      "at": 99.909,
+      "junction": "J13",
+      "phase": 0,
+      "head": "J13-v1",
+      "clear": 128.544,
+      "roadID": 1656,
+      "control": "vehicle",
+      "pairedAxis": "J13-v1",
+      "officialCrossing": null,
+      "xy": [
+        -497.774,
+        531.813
+      ],
+      "barEndM": 100.359,
+      "crossM": 101.924,
+      "directionErrorDeg": 0.341,
+      "pathLengthM": 284.885,
+      "endAfterBarM": 184.977,
+      "vehicleMinusPaintM": -0.00529
+    },
+    {
+      "path": "R1665-37",
+      "at": 267.412,
+      "junction": "J27",
+      "phase": 0,
+      "head": "J27-v0",
+      "clear": 284.745,
+      "roadID": 1665,
+      "control": "vehicle",
+      "pairedAxis": "J27-v0",
+      "officialCrossing": null,
+      "xy": [
+        364.523,
+        -80.26
+      ],
+      "barEndM": 267.862,
+      "crossM": 269.428,
+      "directionErrorDeg": 0.44,
+      "pathLengthM": 284.745,
+      "endAfterBarM": 17.333,
+      "vehicleMinusPaintM": -0.00245
+    },
+    {
+      "path": "R1656-38",
+      "at": 149.334,
+      "junction": "J13",
+      "phase": 0,
+      "head": "J13-v0",
+      "clear": 177.97,
+      "roadID": 1656,
+      "control": "vehicle",
+      "pairedAxis": "J13-v0",
+      "officialCrossing": null,
+      "xy": [
+        -496.558,
+        562.675
+      ],
+      "barEndM": 149.784,
+      "crossM": 151.35,
+      "directionErrorDeg": 0.347,
+      "pathLengthM": 278.786,
+      "endAfterBarM": 129.452,
+      "vehicleMinusPaintM": -0.00181
+    },
+    {
+      "path": "R1656-38",
+      "at": 274.738,
+      "junction": "J14",
+      "phase": 0,
+      "head": "J14-v0",
+      "clear": 278.786,
+      "roadID": 1656,
+      "control": "vehicle",
+      "pairedAxis": "J14-v0",
+      "officialCrossing": null,
+      "xy": [
+        -516.914,
+        438.934
+      ],
+      "barEndM": 275.188,
+      "crossM": 276.754,
+      "directionErrorDeg": 0.335,
+      "pathLengthM": 278.786,
+      "endAfterBarM": 4.048,
+      "vehicleMinusPaintM": -0.00288
+    },
+    {
+      "path": "R1667-47",
+      "at": 138.289,
+      "junction": "S12",
+      "phase": 0,
+      "head": "S12-v1",
+      "clear": 171.505,
+      "roadID": 1667,
+      "control": "vehicle",
+      "pairedAxis": "S12-v1",
+      "officialCrossing": null,
+      "xy": [
+        510.442,
+        487.872
+      ],
+      "barEndM": 138.739,
+      "crossM": 140.305,
+      "directionErrorDeg": 0.134,
+      "pathLengthM": 248.495,
+      "endAfterBarM": 110.206,
+      "vehicleMinusPaintM": -0.00349
+    },
+    {
+      "path": "R199-58",
+      "at": 114.436,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 130.19,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -183.964,
+        -70.347
+      ],
+      "barEndM": 114.886,
+      "crossM": 121.632,
+      "directionErrorDeg": 0.88,
+      "pathLengthM": 215.884,
+      "endAfterBarM": 101.448,
+      "vehicleMinusPaintM": -0.00409
+    },
+    {
+      "path": "R1667-67",
+      "at": 78.411,
+      "junction": "S12",
+      "phase": 0,
+      "head": "S12-v1",
+      "clear": 111.627,
+      "roadID": 1667,
+      "control": "vehicle",
+      "pairedAxis": "S12-v1",
+      "officialCrossing": null,
+      "xy": [
+        506.992,
+        487.88
+      ],
+      "barEndM": 78.861,
+      "crossM": 80.426,
+      "directionErrorDeg": 0.134,
+      "pathLengthM": 188.616,
+      "endAfterBarM": 110.206,
+      "vehicleMinusPaintM": -0.00162
+    },
+    {
+      "path": "R199-68",
+      "at": 87.675,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 99.728,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -169.453,
+        -96.214
+      ],
+      "barEndM": 88.126,
+      "crossM": 91.166,
+      "directionErrorDeg": 7.65,
+      "pathLengthM": 176.893,
+      "endAfterBarM": 89.218,
+      "vehicleMinusPaintM": -0.00406
+    },
+    {
+      "path": "R1667-69",
+      "at": 72.978,
+      "junction": "S12",
+      "phase": 0,
+      "head": "S12-v0",
+      "clear": 106.194,
+      "roadID": 1667,
+      "control": "vehicle",
+      "pairedAxis": "S12-v0",
+      "officialCrossing": null,
+      "xy": [
+        499.812,
+        523.127
+      ],
+      "barEndM": 73.428,
+      "crossM": 74.994,
+      "directionErrorDeg": 0.124,
+      "pathLengthM": 176.64,
+      "endAfterBarM": 103.663,
+      "vehicleMinusPaintM": -0.00365
+    },
+    {
+      "path": "R1667-70",
+      "at": 72.978,
+      "junction": "S12",
+      "phase": 0,
+      "head": "S12-v0",
+      "clear": 106.193,
+      "roadID": 1667,
+      "control": "vehicle",
+      "pairedAxis": "S12-v0",
+      "officialCrossing": null,
+      "xy": [
+        503.262,
+        523.119
+      ],
+      "barEndM": 73.428,
+      "crossM": 74.993,
+      "directionErrorDeg": 0.124,
+      "pathLengthM": 176.64,
+      "endAfterBarM": 103.663,
+      "vehicleMinusPaintM": -0.00501
+    },
+    {
+      "path": "R200-72",
+      "at": 25.07,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 35.392,
+      "simulated": true,
+      "roadID": 200,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100419,
+      "xy": [
+        414.806,
+        634.72
+      ],
+      "barEndM": 25.521,
+      "crossM": 27.252,
+      "directionErrorDeg": 2.723,
+      "pathLengthM": 167.808,
+      "endAfterBarM": 142.737,
+      "vehicleMinusPaintM": -0.00377
+    },
+    {
+      "path": "R200-73",
+      "at": 22.087,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 32.477,
+      "simulated": true,
+      "roadID": 200,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100419,
+      "xy": [
+        412.297,
+        637.088
+      ],
+      "barEndM": 22.537,
+      "crossM": 24.336,
+      "directionErrorDeg": 2.728,
+      "pathLengthM": 164.562,
+      "endAfterBarM": 142.475,
+      "vehicleMinusPaintM": -0.00412
+    },
+    {
+      "path": "R200-74",
+      "at": 131.404,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 164.288,
+      "simulated": true,
+      "roadID": 200,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100419,
+      "xy": [
+        418.276,
+        649.009
+      ],
+      "barEndM": 131.854,
+      "crossM": 133.711,
+      "directionErrorDeg": 2.791,
+      "pathLengthM": 164.288,
+      "endAfterBarM": 32.884,
+      "vehicleMinusPaintM": -0.0
+    },
+    {
+      "path": "R199-75",
+      "at": 87.225,
+      "junction": "J07",
+      "phase": 0,
+      "head": null,
+      "clear": 99.011,
+      "simulated": true,
+      "roadID": 199,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100308,
+      "xy": [
+        -166.141,
+        -97.173
+      ],
+      "barEndM": 87.676,
+      "crossM": 90.448,
+      "directionErrorDeg": 7.339,
+      "pathLengthM": 167.955,
+      "endAfterBarM": 80.73,
+      "vehicleMinusPaintM": -0.00329
+    },
+    {
+      "path": "R200-76",
+      "at": 128.114,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 167.929,
+      "simulated": true,
+      "roadID": 200,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100419,
+      "xy": [
+        415.762,
+        651.371
+      ],
+      "barEndM": 128.564,
+      "crossM": 130.346,
+      "directionErrorDeg": 2.783,
+      "pathLengthM": 167.929,
+      "endAfterBarM": 39.814,
+      "vehicleMinusPaintM": -0.00394
+    },
+    {
+      "path": "R200-78",
+      "at": 124.868,
+      "junction": "J02",
+      "phase": 0,
+      "head": null,
+      "clear": 164.682,
+      "simulated": true,
+      "roadID": 200,
+      "control": "municipalWalk",
+      "pairedAxis": null,
+      "officialCrossing": 100419,
+      "xy": [
+        413.248,
+        653.734
+      ],
+      "barEndM": 125.318,
+      "crossM": 127.024,
+      "directionErrorDeg": 2.784,
+      "pathLengthM": 164.682,
+      "endAfterBarM": 39.813,
+      "vehicleMinusPaintM": -0.00429
+    },
+    {
+      "path": "R1634-79",
+      "at": 142.22,
+      "junction": "J27",
+      "phase": 0,
+      "head": "J27-v2",
+      "clear": 161.925,
+      "roadID": 1634,
+      "control": "vehicle",
+      "pairedAxis": "J27-v2",
+      "officialCrossing": null,
+      "xy": [
+        341.913,
+        -126.541
+      ],
+      "barEndM": 142.67,
+      "crossM": 144.235,
+      "directionErrorDeg": 0.16,
+      "pathLengthM": 161.925,
+      "endAfterBarM": 19.705,
+      "vehicleMinusPaintM": -0.004
+    },
+    {
+      "path": "R1636-81",
+      "at": 147.88,
+      "junction": "J24",
+      "phase": 1,
+      "head": null,
+      "clear": 152.925,
+      "simulated": true,
+      "roadID": 1636,
+      "control": "isolatedBar",
+      "pairedAxis": null,
+      "officialCrossing": null,
+      "xy": [
+        138.288,
+        -44.407
+      ],
+      "barEndM": 148.33,
+      "crossM": null,
+      "directionErrorDeg": 0.392,
+      "isolatedOverlap": 0.999678,
+      "pathLengthM": 152.925,
+      "endAfterBarM": 5.045,
+      "vehicleMinusPaintM": -0.00378
+    },
+    {
+      "path": "R1634-82",
+      "at": 138.123,
+      "junction": "J27",
+      "phase": 0,
+      "head": "J27-v2",
+      "clear": 149.84,
+      "roadID": 1634,
+      "control": "vehicle",
+      "pairedAxis": "J27-v2",
+      "officialCrossing": null,
+      "xy": [
+        344.954,
+        -128.169
+      ],
+      "barEndM": 138.573,
+      "crossM": 140.138,
+      "directionErrorDeg": 0.164,
+      "pathLengthM": 149.84,
+      "endAfterBarM": 11.717,
+      "vehicleMinusPaintM": -0.00314
+    },
+    {
+      "path": "R199-84",
+      "at": 27.274,
+      "junction": "J02",
+      "phase": 1,
+      "head": null,
+      "clear": 34.288,
+      "simulated": true,
+      "roadID": 199,
+      "control": "reverseWalk",
+      "pairedAxis": "J02-v1",
+      "officialCrossing": null,
+      "xy": [
+        448.222,
+        605.435
+      ],
+      "barEndM": 27.724,
+      "crossM": 29.289,
+      "directionErrorDeg": 0.471,
+      "pathLengthM": 149.991,
+      "endAfterBarM": 122.717,
+      "vehicleMinusPaintM": -0.00055
+    },
+    {
+      "path": "R1664-86",
+      "at": 97.864,
+      "junction": "J22",
+      "phase": 0,
+      "head": "J22-v1",
+      "clear": 107.894,
+      "roadID": 1664,
+      "control": "vehicle",
+      "pairedAxis": "J22-v1",
+      "officialCrossing": null,
+      "xy": [
+        17.669,
+        16.761
+      ],
+      "barEndM": 98.314,
+      "crossM": 99.88,
+      "directionErrorDeg": 0.052,
+      "pathLengthM": 107.894,
+      "endAfterBarM": 10.03,
+      "vehicleMinusPaintM": -0.00685
+    },
+    {
+      "path": "R1634-87",
+      "at": 38.651,
+      "junction": "J38",
+      "phase": 0,
+      "head": "J38-v0",
+      "clear": 67.496,
+      "roadID": 1634,
+      "control": "vehicle",
+      "pairedAxis": "J38-v0",
+      "officialCrossing": null,
+      "xy": [
+        233.844,
+        -320.341
+      ],
+      "barEndM": 39.101,
+      "crossM": 40.666,
+      "directionErrorDeg": 0.16,
+      "pathLengthM": 125.948,
+      "endAfterBarM": 87.297,
+      "vehicleMinusPaintM": 0.00243
+    },
+    {
+      "path": "R1664-88",
+      "at": 94.868,
+      "junction": "J22",
+      "phase": 0,
+      "head": "J22-v1",
+      "clear": 104.899,
+      "roadID": 1664,
+      "control": "vehicle",
+      "pairedAxis": "J22-v1",
+      "officialCrossing": null,
+      "xy": [
+        19.068,
+        19.914
+      ],
+      "barEndM": 95.317,
+      "crossM": 96.883,
+      "directionErrorDeg": 0.067,
+      "pathLengthM": 104.899,
+      "endAfterBarM": 10.032,
+      "vehicleMinusPaintM": -0.00423
+    },
+    {
+      "path": "R1634-89",
+      "at": 38.772,
+      "junction": "J38",
+      "phase": 0,
+      "head": "J38-v0",
+      "clear": 67.617,
+      "roadID": 1634,
+      "control": "vehicle",
+      "pairedAxis": "J38-v0",
+      "officialCrossing": null,
+      "xy": [
+        230.802,
+        -318.713
+      ],
+      "barEndM": 39.221,
+      "crossM": 40.786,
+      "directionErrorDeg": 0.161,
+      "pathLengthM": 125.876,
+      "endAfterBarM": 87.105,
+      "vehicleMinusPaintM": 0.00411
+    },
+    {
+      "path": "R1664-90",
+      "at": 97.864,
+      "junction": "J22",
+      "phase": 0,
+      "head": "J22-v1",
+      "clear": 104.896,
+      "roadID": 1664,
+      "control": "vehicle",
+      "pairedAxis": "J22-v1",
+      "officialCrossing": null,
+      "xy": [
+        16.268,
+        13.608
+      ],
+      "barEndM": 98.314,
+      "crossM": 99.88,
+      "directionErrorDeg": 0.065,
+      "pathLengthM": 104.896,
+      "endAfterBarM": 7.032,
+      "vehicleMinusPaintM": -0.0018
+    },
+    {
+      "path": "R1634-91",
+      "at": 45.424,
+      "junction": "J38",
+      "phase": 0,
+      "head": "J38-v1",
+      "clear": 74.269,
+      "roadID": 1634,
+      "control": "vehicle",
+      "pairedAxis": "J38-v1",
+      "officialCrossing": null,
+      "xy": [
+        222.638,
+        -349.346
+      ],
+      "barEndM": 45.874,
+      "crossM": 47.439,
+      "directionErrorDeg": 0.159,
+      "pathLengthM": 116.945,
+      "endAfterBarM": 71.521,
+      "vehicleMinusPaintM": -0.00432
+    },
+    {
+      "path": "R1634-92",
+      "at": 44.232,
+      "junction": "J38",
+      "phase": 0,
+      "head": "J38-v1",
+      "clear": 73.077,
+      "roadID": 1634,
+      "control": "vehicle",
+      "pairedAxis": "J38-v1",
+      "officialCrossing": null,
+      "xy": [
+        225.68,
+        -350.974
+      ],
+      "barEndM": 44.682,
+      "crossM": 46.247,
+      "directionErrorDeg": 0.159,
+      "pathLengthM": 116.876,
+      "endAfterBarM": 72.644,
+      "vehicleMinusPaintM": -0.00381
+    },
+    {
+      "path": "R1659-96",
+      "at": 96.906,
+      "junction": "J14",
+      "phase": 1,
+      "head": null,
+      "clear": 128.4,
+      "simulated": true,
+      "roadID": 1659,
+      "control": "reverseWalk",
+      "pairedAxis": "J14-v1",
+      "officialCrossing": null,
+      "xy": [
+        -531.326,
+        425.745
+      ],
+      "barEndM": 97.356,
+      "crossM": 125.2,
+      "directionErrorDeg": 0.153,
+      "pathLengthM": 464.583,
+      "endAfterBarM": 367.677,
+      "isolatedOverlap": 0.998864,
+      "vehicleMinusPaintM": -0.00307
+    }
+  ],
+  "clipped": [
+    {
+      "id": "R1664-17",
+      "head": "J06-v2",
+      "remainingM": 30.988
+    },
+    {
+      "id": "R1664-18",
+      "head": "J06-v2",
+      "remainingM": 33.645
+    },
+    {
+      "id": "R199-19",
+      "head": "J02-v1",
+      "remainingM": 30.488
+    },
+    {
+      "id": "R199-20",
+      "head": "J02-v1",
+      "remainingM": 32.399
+    },
+    {
+      "id": "R1664-24",
+      "head": "J06-v2",
+      "remainingM": 33.691
+    },
+    {
+      "id": "R1656-27",
+      "head": "J06-v3",
+      "remainingM": 34.721
+    },
+    {
+      "id": "R1664-28",
+      "head": "J27-v1",
+      "remainingM": 33.324
+    },
+    {
+      "id": "R1664-29",
+      "head": "J27-v1",
+      "remainingM": 33.639
+    },
+    {
+      "id": "R1664-45",
+      "head": "J27-v3",
+      "remainingM": 31.594
+    },
+    {
+      "id": "R1664-46",
+      "head": "J27-v3",
+      "remainingM": 34.485
+    },
+    {
+      "id": "R1637-55",
+      "head": "J22-v2",
+      "remainingM": 34.276
+    },
+    {
+      "id": "R1637-56",
+      "head": "J22-v2",
+      "remainingM": 34.381
+    },
+    {
+      "id": "R1664-85",
+      "head": "J27-v1",
+      "remainingM": 33.365
+    },
+    {
+      "id": "R199-94",
+      "head": "J02-v1",
+      "remainingM": 29.134
+    },
+    {
+      "id": "R1659-104",
+      "head": "J14-v1",
+      "remainingM": 34.905
+    },
+    {
+      "id": "R1666-113",
+      "head": "J16-v2",
+      "remainingM": 33.447
+    },
+    {
+      "id": "R1658-134",
+      "head": "J13-v2",
+      "remainingM": 33.378
+    },
+    {
+      "id": "R1658-135",
+      "head": "J13-v3",
+      "remainingM": 34.781
+    }
+  ]
+}

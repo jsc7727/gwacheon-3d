@@ -1,0 +1,2420 @@
+{
+  "reviewedOn": "2026-12-16",
+  "scope": "과천 갈현고가교 후보 구간에서 제2경인고속도로와 지상도로가 평면상 겹치는 여섯 곳의 영상 대조 안내. 교대·교각·터널 및 실제 통행 위치의 측량 자료가 아니다.",
+  "applied": false,
+  "crs": "EPSG:5186",
+  "axis": [
+    "easting_m",
+    "northing_m"
+  ],
+  "origin": [
+    198450,
+    534750
+  ],
+  "geographicCRS": "EPSG:4326",
+  "geographicAxis": [
+    "longitude",
+    "latitude"
+  ],
+  "sources": {
+    "roadNames": {
+      "title": "경기도 과천시 새주소도로구간",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_MANAGE",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "zipSha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+    },
+    "roadAreas": {
+      "title": "경기도 과천시 새주소실폭도로",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_RW",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do",
+      "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+    },
+    "highway-review.json": {
+      "sha256": "8f710ac08c3144a7ff3dcee44cdb98fa37a6917c31adea86ca1577c9993133ef"
+    },
+    "signal-review.json": {
+      "sha256": "c14d8978992973199abcd014282318fba6a7750e81ab79b54380f0d2c7cd8c8a"
+    },
+    "generated/meshes.json": {
+      "sha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+    },
+    "generated/street.json": {
+      "sha256": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0"
+    }
+  },
+  "method": {
+    "junctions": "교점과 고속도로 기점부터의 창 내부 거리는 highway-review.json에서 가져왔다. 1591은 고속도로 도로명 구간, 581은 실폭도로 도형이다. fromNWm은 설계 측점이 아니다.",
+    "queries": "각 지상도로 원 선형의 교점에서 앞뒤로 이동한 거리다. 양수는 원 선형의 진행 방향, lateralM 양수는 그 오른쪽이다. 차로와 촬영 지점의 실제 위치를 확정하지 않는다.",
+    "kakao": "계산한 위치를 공개 /link/roadview에 입력하고 응답 Location의 panoid, urlX, urlY, 초기 pan을 보존했다. urlX와 urlY를 2.5로 나눈 뒤 EPSG:5181에서 5186으로 변환한 좌표가 redirectXY다. 정사영상 또는 현장 측량으로 보정하지 않았다.",
+    "precision": "반환값은 정수 단위로 관찰됐다. 좌표의 최소 표시 간격은 축별 0.4m다. 최근접 반올림일 때 양자화 오차만 ±0.2m일 수 있다. 실제 위치 오차와 카메라 보정량은 불명이다. 같은 ID의 재조회는 독립적인 측위 검증이 아니다.",
+    "angles": "방위각은 도북 0°, 시계 방향이다. 카카오 입구 방향은 반환 좌표에서 교점까지, 네이버는 후보 조회점에서 교점까지 계산했다. 틸트는 화면 대조를 위한 제안값이다. 촬영 위치를 선택한 후 방향을 다시 맞춘다.",
+    "naver": "지도 후보 링크에서 거리뷰 촬영 지점을 선택한다. 이 일대의 기존 건물 조사 파노라마는 교점에서 멀어 대입하지 않았다. panoramaId가 null인 것은 실제 제공 위치·촬영 시점·가시 여부가 미확인이라는 뜻이다.",
+    "layers": "지표 레이어는 후보점이 현재 XY 도형에 속하는지만 기록했다. 덮개 때문에 통로나 하천, 녹지가 가려질 수 있다. 상하 구조, 실제 차로 또는 보행 허용 여부는 화면에서 대조한다.",
+    "axisHint": "응답 기본 pan과 지도상 도로 접선의 방향 차이를 180° 주기로 비교해 가까운 축을 표시했다. 기본 pan은 도로 진행방향이나 상하부에 대한 증명이 아니다.",
+    "coordinateReferences": [
+      "https://apis.map.kakao.com/web/guide/",
+      "https://devtalk.kakao.com/t/drawing-library/139708",
+      "https://epsg.io/5181",
+      "https://epsg.io/5186",
+      "https://help.naver.com/service/5637/contents/8249"
+    ],
+    "status": "카카오의 fieldChecked는 observedKakao에 기록한 구도를 실제로 본 경우에만 참이다. 별도 suggestedViews는 같은 촬영점이라도 추가 확인용 계산 구도다. 실화면 판독은 자동 축 방향 추정보다 우선한다. 네이버 좌표와 위성 지도 링크는 계산 안내다."
+  },
+  "priority": [
+    "J104",
+    "J105",
+    "J103",
+    "J102",
+    "J101",
+    "J100"
+  ],
+  "observedKakao": [
+    {
+      "junction": "J104",
+      "panoId": "1211729099",
+      "date": "2026-06",
+      "scope": "roadCrossing",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198235.6,
+        534497.6
+      ],
+      "views": [
+        {
+          "pan": 4,
+          "tilt": 0,
+          "note": "남측에서 북쪽을 바라보면 왼쪽 P6, 오른쪽 P7",
+          "link": "https://map.kakao.com/?panoid=1211729099&pan=4&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 340,
+          "tilt": 0,
+          "note": "왼쪽 기둥 방향",
+          "link": "https://map.kakao.com/?panoid=1211729099&pan=340&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 43,
+          "tilt": 0,
+          "note": "오른쪽 기둥 방향",
+          "link": "https://map.kakao.com/?panoid=1211729099&pan=43&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J104",
+      "panoId": "1211729108",
+      "date": "2026-06",
+      "scope": "roadCrossing",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198242.4,
+        534526.8
+      ],
+      "views": [
+        {
+          "pan": 350,
+          "tilt": -9,
+          "note": "P6 표찰",
+          "link": "https://map.kakao.com/?panoid=1211729108&pan=350&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J104",
+      "panoId": "1211729113",
+      "date": "2026-06",
+      "scope": "roadCrossing",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198247.2,
+        534546.4
+      ],
+      "views": [
+        {
+          "pan": 304,
+          "tilt": 0,
+          "note": "P6 표찰",
+          "link": "https://map.kakao.com/?panoid=1211729113&pan=304&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 124,
+          "tilt": -8,
+          "note": "P7 표찰",
+          "link": "https://map.kakao.com/?panoid=1211729113&pan=124&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J104",
+      "panoId": "1211808450",
+      "date": "2026-06",
+      "scope": "roadCrossing",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198249.6,
+        534587.2
+      ],
+      "views": [
+        {
+          "pan": 195,
+          "tilt": 0,
+          "note": "북측에서 남쪽을 바라보면 왼쪽 P7, 오른쪽 P6",
+          "link": "https://map.kakao.com/?panoid=1211808450&pan=195&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 218,
+          "tilt": 0,
+          "note": "오른쪽 기둥 방향",
+          "link": "https://map.kakao.com/?panoid=1211808450&pan=218&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 166,
+          "tilt": 0,
+          "note": "왼쪽 기둥 방향",
+          "link": "https://map.kakao.com/?panoid=1211808450&pan=166&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J105",
+      "panoId": "1211808656",
+      "date": "2026-06",
+      "scope": "lowerArch",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198590.0,
+        534261.6
+      ],
+      "views": [
+        {
+          "pan": 35,
+          "tilt": -5,
+          "note": "과천대로2길 남쪽에서 북쪽을 바라본 아치형 통로 접근부.",
+          "link": "https://map.kakao.com/?panoid=1211808656&pan=35&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J105",
+      "panoId": "1211808650",
+      "date": "2026-06",
+      "scope": "lowerArch",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198604.0,
+        534288.0
+      ],
+      "views": [
+        {
+          "pan": 46,
+          "tilt": -10,
+          "note": "과천대로2길에서 본 하부 터널 입구 방향.",
+          "link": "https://map.kakao.com/?panoid=1211808650&pan=46&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J105",
+      "panoId": "1211808646",
+      "date": "2026-06",
+      "scope": "lowerArch",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198613.2,
+        534306.0
+      ],
+      "views": [
+        {
+          "pan": 304,
+          "tilt": -10,
+          "note": "하부 통로 내부에서 북서쪽으로 바라본 구도.",
+          "link": "https://map.kakao.com/?panoid=1211808646&pan=304&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J105",
+      "panoId": "1211808637",
+      "date": "2026-06",
+      "scope": "lowerArch",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198636.8,
+        534350.0
+      ],
+      "views": [
+        {
+          "pan": 202,
+          "tilt": -5,
+          "note": "과천대로2길 북쪽에서 남쪽을 바라본 반대편 접근부.",
+          "link": "https://map.kakao.com/?panoid=1211808637&pan=202&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J103",
+      "panoId": "1211803794",
+      "date": "2026-06",
+      "scope": "underStructure",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198198.0,
+        534620.8
+      ],
+      "views": [
+        {
+          "pan": 214,
+          "tilt": -6,
+          "note": "가려지지 않은 강박스 하부의 횡단부와 기둥을 확인했다.",
+          "link": "https://map.kakao.com/?panoid=1211803794&pan=214&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J103",
+      "panoId": "1180280951",
+      "date": "2024-03",
+      "scope": "expresswayDeck",
+      "useForLowerLevel": false,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198192.4,
+        534592.4
+      ],
+      "views": [
+        {
+          "pan": 255,
+          "tilt": -10,
+          "note": "고속도로 상부 본선 주행면이다. 하부 통행로나 교각 근거에서 제외한다.",
+          "link": "https://map.kakao.com/?panoid=1180280951&pan=255&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J103",
+      "panoId": "1180281989",
+      "date": "2024-03",
+      "scope": "expresswayDeck",
+      "useForLowerLevel": false,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198168.4,
+        534582.0
+      ],
+      "views": [
+        {
+          "pan": 51,
+          "tilt": -11,
+          "note": "고속도로 상부 본선 주행면이다. 하부 통행로나 교각 근거에서 제외한다.",
+          "link": "https://map.kakao.com/?panoid=1180281989&pan=51&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J102",
+      "panoId": "1211803979",
+      "date": "2026-06",
+      "scope": "underStructure",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198178.4,
+        534643.2
+      ],
+      "views": [
+        {
+          "pan": 205,
+          "tilt": -5,
+          "note": "하부 거더의 형상이 달라지는 구간과 교각이 보인다.",
+          "link": "https://map.kakao.com/?panoid=1211803979&pan=205&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J101",
+      "panoId": "1211808938",
+      "date": "2026-06",
+      "scope": "bridgeSide",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198048.0,
+        534621.6
+      ],
+      "views": [
+        {
+          "pan": 37,
+          "tilt": -5,
+          "note": "P2 식별 표찰과 보, 한 쌍의 원형 기둥이 보인다.",
+          "link": "https://map.kakao.com/?panoid=1211808938&pan=37&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J101",
+      "panoId": "1211803845",
+      "date": "2026-06",
+      "scope": "bridgeSide",
+      "useForLowerLevel": true,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        198099.6,
+        534691.2
+      ],
+      "views": [
+        {
+          "pan": 216,
+          "tilt": -5,
+          "note": "청색 투광 지붕과 기둥이 보인다.",
+          "link": "https://map.kakao.com/?panoid=1211803845&pan=216&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J100",
+      "panoId": "1208328170",
+      "date": "2026-04",
+      "scope": "embankment",
+      "useForLowerLevel": false,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        197939.2,
+        534693.6
+      ],
+      "views": [
+        {
+          "pan": 2,
+          "tilt": -5,
+          "note": "토공부 비탈면 위에 방음벽이 보인다.",
+          "link": "https://map.kakao.com/?panoid=1208328170&pan=2&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "junction": "J100",
+      "panoId": "1211803910",
+      "date": "2026-06",
+      "scope": "embankment",
+      "useForLowerLevel": false,
+      "source": "주 작업자가 카카오 로드뷰 실화면에서 대조했다. 화면 중심을 교각 중심 측량값으로 사용하지 않는다.",
+      "redirectXY": [
+        197951.6,
+        534809.6
+      ],
+      "views": [
+        {
+          "pan": 190,
+          "tilt": -5,
+          "note": "반대편에서도 비탈면과 방음벽이 보인다.",
+          "link": "https://map.kakao.com/?panoid=1211803910&pan=190&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    }
+  ],
+  "junctions": [
+    {
+      "id": "J104",
+      "otherRoad": "과천대로",
+      "otherRoadId": 199,
+      "xy": [
+        198238.727,
+        534546.68
+      ],
+      "fromNWm": 696.198,
+      "roadTangent": 15.49,
+      "highwayTangent": 123.39,
+      "centerLonLat": [
+        126.98010561,
+        37.41028047
+      ],
+      "modelLayers": [
+        "Roads",
+        "Highway_Cover"
+      ],
+      "skyview": {
+        "naver": "https://map.naver.com/p?c=14135360.697,4496449.936,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495597&urlY=1086367&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "naver": [
+        {
+          "offsetM": -48,
+          "lookupXY": [
+            198228.554,
+            534499.779
+          ],
+          "lonLat": [
+            126.97999081,
+            37.40985786
+          ],
+          "map": "https://map.naver.com/p?c=14135347.918,4496390.709,19,0,0,0,dh",
+          "pan": 12,
+          "tilt": 5,
+          "panoramaId": null
+        },
+        {
+          "offsetM": 48,
+          "lookupXY": [
+            198252.076,
+            534592.786
+          ],
+          "lonLat": [
+            126.98025629,
+            37.41069592
+          ],
+          "map": "https://map.naver.com/p?c=14135377.471,4496508.160,19,0,0,0,dh",
+          "pan": 196,
+          "tilt": 5,
+          "panoramaId": null
+        }
+      ],
+      "kakao": [
+        {
+          "panoId": "1211729099",
+          "offsetM": -48,
+          "lateralM": 0,
+          "queryXY": [
+            198228.554,
+            534499.779
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40985786,126.97999081",
+          "locationURL": "https://map.kakao.com/?panoid=1211729099&pan=12.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495589.0&urlY=1086244.0",
+          "locationSHA256": "26b61cf185f478ab9bcdd93407dd1781c9a4aceaf0aa4682c07aeb60a63c4e61",
+          "rawXY": [
+            495589.0,
+            1086244.0
+          ],
+          "redirectXY": [
+            198235.6,
+            534497.6
+          ],
+          "redirectLonLat": [
+            126.98007041,
+            37.40983824
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 7.38,
+          "centerDistanceM": 49.18,
+          "defaultPan": 12.0,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 7.34,
+            "expressway": 42.7
+          },
+          "suggestedViews": [],
+          "redirectRepeatURL": "https://map.kakao.com/link/roadview/37.40983824,126.98007041",
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211729108",
+          "offsetM": -21,
+          "lateralM": 0,
+          "queryXY": [
+            198234.138,
+            534526.195
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41009589,126.98005383",
+          "locationURL": "https://map.kakao.com/?panoid=1211729108&pan=13.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495606.0&urlY=1086317.0",
+          "locationSHA256": "941d804f108346153740618e069d38c29bc6f961f584e308c88c1e18aa303ac2",
+          "rawXY": [
+            495606.0,
+            1086317.0
+          ],
+          "redirectXY": [
+            198242.4,
+            534526.8
+          ],
+          "redirectLonLat": [
+            126.98014714,
+            37.41010135
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 8.28,
+          "centerDistanceM": 20.22,
+          "defaultPan": 13.3,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 7.96,
+            "expressway": 14.58
+          },
+          "suggestedViews": [
+            {
+              "pan": 318,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211729108&pan=318&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 94,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211729108&pan=94&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "redirectRepeatURL": "https://map.kakao.com/link/roadview/37.41010135,126.98014714",
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211729113",
+          "offsetM": 0,
+          "lateralM": 0,
+          "queryXY": [
+            198238.727,
+            534546.68
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41028047,126.98010561",
+          "locationURL": "https://map.kakao.com/?panoid=1211729113&pan=14.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495618.0&urlY=1086366.0",
+          "locationSHA256": "0d662084edce61b767c3ad2f45c1acd0365d830fbfb83893e79cd2efe5b82b0d",
+          "rawXY": [
+            495618.0,
+            1086366.0
+          ],
+          "redirectXY": [
+            198247.2,
+            534546.4
+          ],
+          "redirectLonLat": [
+            126.98020132,
+            37.41027796
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 8.48,
+          "centerDistanceM": 8.48,
+          "defaultPan": 14.5,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 8.22,
+            "expressway": 4.43
+          },
+          "suggestedViews": [
+            {
+              "pan": 298,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211729113&pan=298&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 131,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211729113&pan=131&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "redirectRepeatURL": "https://map.kakao.com/link/roadview/37.41027796,126.98020132",
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211808450",
+          "offsetM": 48,
+          "lateralM": 0,
+          "queryXY": [
+            198252.076,
+            534592.786
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41069592,126.98025629",
+          "locationURL": "https://map.kakao.com/?panoid=1211808450&pan=302.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495624.0&urlY=1086468.0",
+          "locationSHA256": "3db4912f4d426776c458550298bd50465c790273ff4bf7e0fc1bf47884bd111f",
+          "rawXY": [
+            495624.0,
+            1086468.0
+          ],
+          "redirectXY": [
+            198249.6,
+            534587.2
+          ],
+          "redirectLonLat": [
+            126.98022833,
+            37.41064558
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 6.11,
+          "centerDistanceM": 41.95,
+          "defaultPan": 302.8,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 0.83,
+            "expressway": 39.82
+          },
+          "suggestedViews": [],
+          "redirectRepeatURL": "https://map.kakao.com/link/roadview/37.41064558,126.98022833",
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211728507",
+          "offsetM": 46,
+          "lateralM": -8,
+          "queryXY": [
+            198243.836,
+            534593.09
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41069864,126.98016320",
+          "locationURL": "https://map.kakao.com/?panoid=1211728507&pan=197.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495598.0&urlY=1086485.0",
+          "locationSHA256": "4b071208af72579ef019e01e07623dfae251851f8e0963baa14372534e6b8f8f",
+          "rawXY": [
+            495598.0,
+            1086485.0
+          ],
+          "redirectXY": [
+            198239.2,
+            534594.0
+          ],
+          "redirectLonLat": [
+            126.98011084,
+            37.41070683
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 4.72,
+          "centerDistanceM": 47.32,
+          "defaultPan": 197.7,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 12.71,
+            "expressway": 39.77
+          },
+          "suggestedViews": [
+            {
+              "pan": 181,
+              "tilt": -5,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211728507&pan=181&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "redirectRepeatURL": "https://map.kakao.com/link/roadview/37.41070683,126.98011084",
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1211729125",
+          "offsetM": 45,
+          "lateralM": 8,
+          "queryXY": [
+            198258.926,
+            534587.68
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41064992,126.98033367",
+          "locationURL": "https://map.kakao.com/?panoid=1211729125&pan=16.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495644.0&urlY=1086462.0",
+          "locationSHA256": "bde65a9014850cc63e9ed3716ad104798b3f5482dee9f6f167f71de0dc3c780a",
+          "rawXY": [
+            495644.0,
+            1086462.0
+          ],
+          "redirectXY": [
+            198257.6,
+            534584.8
+          ],
+          "redirectLonLat": [
+            126.9803187,
+            37.41062397
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 3.17,
+          "centerDistanceM": 42.54,
+          "defaultPan": 16.5,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 7.53,
+            "expressway": 42.21
+          },
+          "suggestedViews": [
+            {
+              "pan": 206,
+              "tilt": -5,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211729125&pan=206&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "redirectRepeatURL": "https://map.kakao.com/link/roadview/37.41062397,126.98031870",
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1211728521",
+          "offsetM": -8,
+          "lateralM": -8,
+          "queryXY": [
+            198229.0,
+            534540.569
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41022539,126.97999575",
+          "locationURL": "https://map.kakao.com/?panoid=1211728521&pan=194.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495564.0&urlY=1086364.0",
+          "locationSHA256": "d4d21285c1014c645ab34a95da7ac5ddc9ab2970fe19fe27d77bce57dc664c09",
+          "rawXY": [
+            495564.0,
+            1086364.0
+          ],
+          "redirectXY": [
+            198225.6,
+            534545.6
+          ],
+          "redirectLonLat": [
+            126.97995734,
+            37.41027071
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 6.07,
+          "centerDistanceM": 13.17,
+          "defaultPan": 194.5,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 12.37,
+            "expressway": 8.13
+          },
+          "suggestedViews": [
+            {
+              "pan": 85,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211728521&pan=85&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 319,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211728521&pan=319&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 114,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211728521&pan=114&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1211729116",
+          "offsetM": 8,
+          "lateralM": 8,
+          "queryXY": [
+            198248.637,
+            534552.139
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41032968,126.98021753",
+          "locationURL": "https://map.kakao.com/?panoid=1211729116&pan=15.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495624.0&urlY=1086390.0",
+          "locationSHA256": "531953254a5ab7e203ca7c0e7ff7efec05d26685bdba87f1b865f12462a1fbbc",
+          "rawXY": [
+            495624.0,
+            1086390.0
+          ],
+          "redirectXY": [
+            198249.6,
+            534556.0
+          ],
+          "redirectLonLat": [
+            126.9802284,
+            37.41036446
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 3.98,
+          "centerDistanceM": 14.32,
+          "defaultPan": 15.1,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 7.85,
+            "expressway": 13.77
+          },
+          "suggestedViews": [
+            {
+              "pan": 229,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211729116&pan=229&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 286,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211729116&pan=286&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 144,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211729116&pan=144&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1180280910",
+          "offsetM": 21,
+          "lateralM": 0,
+          "queryXY": [
+            198244.568,
+            534566.851
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41046223,126.98017153",
+          "locationURL": "https://map.kakao.com/?panoid=1180280910&pan=303.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495608.0&urlY=1086398.0",
+          "locationSHA256": "95cd66c01c082211e7b6b14103732a466c96db9fa80e99fdec27670e830102a2",
+          "rawXY": [
+            495608.0,
+            1086398.0
+          ],
+          "redirectXY": [
+            198243.2,
+            534559.2
+          ],
+          "redirectLonLat": [
+            126.9801561,
+            37.41039328
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 7.77,
+          "centerDistanceM": 13.3,
+          "defaultPan": 303.3,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 0.81,
+            "expressway": 12.92
+          },
+          "suggestedViews": [
+            {
+              "pan": 200,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180280910&pan=200&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 284,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180280910&pan=284&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 140,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180280910&pan=140&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        }
+      ],
+      "fieldSummary": "과천대로와 상부 고속도로의 입체 분리를 확인했다. 남쪽에서 북쪽을 보면 왼쪽에 P6, 오른쪽에 P7이 있고 북쪽에서 남쪽을 바라보면 순서가 바뀐다. 1211808450의 남향 시야도 과천대로 횡단부 대조에 유효하다."
+    },
+    {
+      "id": "J105",
+      "otherRoad": "과천대로2길",
+      "otherRoadId": 1634,
+      "xy": [
+        198616.916,
+        534300.602
+      ],
+      "fromNWm": 1147.406,
+      "roadTangent": 28.16,
+      "highwayTangent": 122.67,
+      "centerLonLat": [
+        126.98437789,
+        37.4080639
+      ],
+      "modelLayers": [
+        "Roads",
+        "Highway_Cover"
+      ],
+      "skyview": {
+        "naver": "https://map.naver.com/p?c=14135836.285,4496139.295,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496542&urlY=1085752&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "naver": [
+        {
+          "offsetM": -48,
+          "lookupXY": [
+            198594.262,
+            534258.284
+          ],
+          "lonLat": [
+            126.98412209,
+            37.40768257
+          ],
+          "map": "https://map.naver.com/p?c=14135807.810,4496085.855,19,0,0,0,dh",
+          "pan": 28,
+          "tilt": 5,
+          "panoramaId": null
+        },
+        {
+          "offsetM": 48,
+          "lookupXY": [
+            198639.57,
+            534342.92
+          ],
+          "lonLat": [
+            126.98463369,
+            37.40844522
+          ],
+          "map": "https://map.naver.com/p?c=14135864.761,4496192.735,19,0,0,0,dh",
+          "pan": 208,
+          "tilt": 5,
+          "panoramaId": null
+        }
+      ],
+      "kakao": [
+        {
+          "panoId": "1211808656",
+          "offsetM": -48,
+          "lateralM": 0,
+          "queryXY": [
+            198594.262,
+            534258.284
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40768257,126.98412209",
+          "locationURL": "https://map.kakao.com/?panoid=1211808656&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496475.0&urlY=1085654.0",
+          "locationSHA256": "d51eac82ecccbade77daadf63cb252aa5b6f704afe77982712a5691878d022c4",
+          "rawXY": [
+            496475.0,
+            1085654.0
+          ],
+          "redirectXY": [
+            198590.0,
+            534261.6
+          ],
+          "redirectLonLat": [
+            126.98407394,
+            37.40771244
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 5.4,
+          "centerDistanceM": 47.39,
+          "defaultPan": 208.2,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 5.32,
+            "expressway": 47.36
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211808650",
+          "offsetM": -21,
+          "lateralM": 0,
+          "queryXY": [
+            198607.005,
+            534282.088
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40789707,126.98426598",
+          "locationURL": "https://map.kakao.com/?panoid=1211808650&pan=208.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496510.0&urlY=1085720.0",
+          "locationSHA256": "f58aa9c2978df7e441da6d3b4d86a31749f18677fc65f7c311a4cad26fa05e45",
+          "rawXY": [
+            496510.0,
+            1085720.0
+          ],
+          "redirectXY": [
+            198604.0,
+            534288.0
+          ],
+          "redirectLonLat": [
+            126.98423202,
+            37.40795033
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 6.63,
+          "centerDistanceM": 18.05,
+          "defaultPan": 208.1,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 5.44,
+            "expressway": 17.58
+          },
+          "suggestedViews": [
+            {
+              "pan": 329,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808650&pan=329&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 101,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808650&pan=101&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211808646",
+          "offsetM": 0,
+          "lateralM": 0,
+          "queryXY": [
+            198616.916,
+            534300.602
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40806390,126.98437789",
+          "locationURL": "https://map.kakao.com/?panoid=1211808646&pan=208.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496533.0&urlY=1085765.0",
+          "locationSHA256": "fc40acd2c534dfb0ecfe2b1027510245f92532a0fd876be5c748bb7ccf7b6779",
+          "rawXY": [
+            496533.0,
+            1085765.0
+          ],
+          "redirectXY": [
+            198613.2,
+            534306.0
+          ],
+          "redirectLonLat": [
+            126.98433591,
+            37.40811253
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 6.55,
+          "centerDistanceM": 6.55,
+          "defaultPan": 208.1,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 5.82,
+            "expressway": 2.54
+          },
+          "suggestedViews": [
+            {
+              "pan": 298,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808646&pan=298&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 126,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808646&pan=126&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211808644",
+          "offsetM": 12,
+          "lateralM": -6,
+          "queryXY": [
+            198617.29,
+            534314.013
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40818473,126.98438209",
+          "locationURL": "https://map.kakao.com/?panoid=1211808644&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496545.0&urlY=1085787.0",
+          "locationSHA256": "101cc3652d37b2d503aa0e92edae1caa12226e31c98f6cf7fd7640383813db73",
+          "rawXY": [
+            496545.0,
+            1085787.0
+          ],
+          "redirectXY": [
+            198618.0,
+            534314.8
+          ],
+          "redirectLonLat": [
+            126.98439011,
+            37.40819183
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 1.06,
+          "centerDistanceM": 14.24,
+          "defaultPan": 208.2,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 5.75,
+            "expressway": 12.54
+          },
+          "suggestedViews": [
+            {
+              "pan": 184,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211808644&pan=184&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 282,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808644&pan=282&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 138,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808644&pan=138&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1211808642",
+          "offsetM": 21,
+          "lateralM": 0,
+          "queryXY": [
+            198626.827,
+            534319.116
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40823073,126.98448980",
+          "locationURL": "https://map.kakao.com/?panoid=1211808642&pan=208.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496556.0&urlY=1085809.0",
+          "locationSHA256": "36a193723d7dc8b9acb7310987d6746a8f022ccedf2d706f5d17e54673b7671f",
+          "rawXY": [
+            496556.0,
+            1085809.0
+          ],
+          "redirectXY": [
+            198622.4,
+            534323.6
+          ],
+          "redirectLonLat": [
+            126.98443979,
+            37.40827112
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 6.3,
+          "centerDistanceM": 23.64,
+          "defaultPan": 208.3,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 6.02,
+            "expressway": 22.32
+          },
+          "suggestedViews": [
+            {
+              "pan": 193,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211808642&pan=193&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 268,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808642&pan=268&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 148,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1211808642&pan=148&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1211808637",
+          "offsetM": 48,
+          "lateralM": 0,
+          "queryXY": [
+            198639.57,
+            534342.92
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.40844522,126.98463369",
+          "locationURL": "https://map.kakao.com/?panoid=1211808637&pan=208.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496592.0&urlY=1085875.0",
+          "locationSHA256": "dc382cd4cf428c82f733e4c5c14a729b611f9da2676d62cca698030ba86ec1db",
+          "rawXY": [
+            496592.0,
+            1085875.0
+          ],
+          "redirectXY": [
+            198636.8,
+            534350.0
+          ],
+          "redirectLonLat": [
+            126.98460239,
+            37.40850901
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 7.6,
+          "centerDistanceM": 53.25,
+          "defaultPan": 208.5,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 5.78,
+            "expressway": 52.32
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        }
+      ],
+      "fieldSummary": "네 구도를 함께 대조했다. 과천대로2길이 통과하는 하부는 콘크리트 아치 터널이다. 입구의 돌망태와 사면 식재, 세로로 긴 패널을 금속 틀로 세 단 나눠 차도와 보행로를 분리한 모습, 천장 중앙의 두 줄 조명과 도로 중앙의 노란 사선 표시가 보인다. 이 통로와 고속도로 위의 방음터널을 구분한다."
+    },
+    {
+      "id": "J103",
+      "otherRoad": "삼현로",
+      "otherRoadId": 246,
+      "xy": [
+        198175.931,
+        534588.067
+      ],
+      "fromNWm": 620.99,
+      "roadTangent": 41.43,
+      "highwayTangent": 123.39,
+      "centerLonLat": [
+        126.9793962,
+        37.41065325
+      ],
+      "modelLayers": [
+        "Highway_Cover"
+      ],
+      "skyview": {
+        "naver": "https://map.naver.com/p?c=14135281.726,4496502.180,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495440&urlY=1086470&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "naver": [
+        {
+          "offsetM": -48,
+          "lookupXY": [
+            198140.079,
+            534556.232
+          ],
+          "lonLat": [
+            126.97899131,
+            37.41036634
+          ],
+          "map": "https://map.naver.com/p?c=14135236.654,4496461.970,19,0,0,0,dh",
+          "pan": 48,
+          "tilt": 5,
+          "panoramaId": null
+        },
+        {
+          "offsetM": 48,
+          "lookupXY": [
+            198205.386,
+            534625.967
+          ],
+          "lonLat": [
+            126.97972882,
+            37.41099479
+          ],
+          "map": "https://map.naver.com/p?c=14135318.753,4496550.047,19,0,0,0,dh",
+          "pan": 218,
+          "tilt": 5,
+          "panoramaId": null
+        }
+      ],
+      "kakao": [
+        {
+          "panoId": "1211803794",
+          "offsetM": 48,
+          "lateralM": 0,
+          "queryXY": [
+            198205.386,
+            534625.967
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41099479,126.97972882",
+          "locationURL": "https://map.kakao.com/?panoid=1211803794&pan=302.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495495.0&urlY=1086552.0",
+          "locationSHA256": "cb3a8a3409fecb8704896c082c71eb3a564e1506a1ede95f7d665db293dc1d2e",
+          "rawXY": [
+            495495.0,
+            1086552.0
+          ],
+          "redirectXY": [
+            198198.0,
+            534620.8
+          ],
+          "redirectLonLat": [
+            126.9796454,
+            37.41094823
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 9.01,
+          "centerDistanceM": 39.48,
+          "defaultPan": 302.9,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 2.66,
+            "expressway": 39.48
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1180280951",
+          "offsetM": 21,
+          "lateralM": 0,
+          "queryXY": [
+            198188.818,
+            534604.648
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41080268,126.97954172",
+          "locationURL": "https://map.kakao.com/?panoid=1180280951&pan=303.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495481.0&urlY=1086481.0",
+          "locationSHA256": "27b202a896cda3df20538f1753d5b854f1a0d8045b1aa0760220d7db2c95d08a",
+          "rawXY": [
+            495481.0,
+            1086481.0
+          ],
+          "redirectXY": [
+            198192.4,
+            534592.4
+          ],
+          "redirectLonLat": [
+            126.97958221,
+            37.41069232
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 12.76,
+          "centerDistanceM": 17.03,
+          "defaultPan": 303.3,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 10.34,
+            "expressway": 12.68
+          },
+          "suggestedViews": [
+            {
+              "pan": 290,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180280951&pan=290&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 147,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180280951&pan=147&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1180281989",
+          "offsetM": 0,
+          "lateralM": 0,
+          "queryXY": [
+            198175.931,
+            534588.067
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41065325,126.97939620",
+          "locationURL": "https://map.kakao.com/?panoid=1180281989&pan=123.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495421.0&urlY=1086455.0",
+          "locationSHA256": "882552cf7babcfa03642ee9fef17ceea51fafaa5758cb62a522d7a950eb4926b",
+          "rawXY": [
+            495421.0,
+            1086455.0
+          ],
+          "redirectXY": [
+            198168.4,
+            534582.0
+          ],
+          "redirectLonLat": [
+            126.97931115,
+            37.41059857
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 9.67,
+          "centerDistanceM": 9.67,
+          "defaultPan": 123.4,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 0.89,
+            "expressway": 9.21
+          },
+          "suggestedViews": [
+            {
+              "pan": 317,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281989&pan=317&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 111,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281989&pan=111&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211728492",
+          "offsetM": 80,
+          "lateralM": 0,
+          "queryXY": [
+            198225.071,
+            534651.196
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41122215,126.97995111",
+          "locationURL": "https://map.kakao.com/?panoid=1211728492&pan=200.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495638.0&urlY=1086602.0",
+          "locationSHA256": "2faad03e0015035ec0bf4588cc2f0f4c8e986e8419d55c1efd208550c4d096d4",
+          "rawXY": [
+            495638.0,
+            1086602.0
+          ],
+          "redirectXY": [
+            198255.2,
+            534640.8
+          ],
+          "redirectLonLat": [
+            126.98029146,
+            37.41112854
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 31.87,
+          "centerDistanceM": 95.21,
+          "defaultPan": 200.3,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 30.41,
+            "expressway": 87.65
+          },
+          "suggestedViews": [
+            {
+              "pan": 236,
+              "tilt": -5,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211728492&pan=236&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        }
+      ],
+      "fieldSummary": "강박스 아래의 횡단부와 기둥이 보인다. 2024년 3월 두 구도는 상부 본선이어서 하부 대조에서 제외한다."
+    },
+    {
+      "id": "J102",
+      "otherRoad": "삼현로",
+      "otherRoadId": 343,
+      "xy": [
+        198157.923,
+        534599.935
+      ],
+      "fromNWm": 599.422,
+      "roadTangent": 4.1,
+      "highwayTangent": 123.39,
+      "centerLonLat": [
+        126.97919276,
+        37.41076015
+      ],
+      "modelLayers": [
+        "Roads",
+        "Highway_Cover"
+      ],
+      "skyview": {
+        "naver": "https://map.naver.com/p?c=14135259.079,4496517.162,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495395&urlY=1086500&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "naver": [
+        {
+          "offsetM": -28,
+          "lookupXY": [
+            198154.727,
+            534572.18
+          ],
+          "lonLat": [
+            126.97915673,
+            37.41051006
+          ],
+          "map": "https://map.naver.com/p?c=14135255.068,4496482.113,19,0,0,0,dh",
+          "pan": 7,
+          "tilt": 5,
+          "panoramaId": null
+        },
+        {
+          "offsetM": 48,
+          "lookupXY": [
+            198166.514,
+            534647.117
+          ],
+          "lonLat": [
+            126.97928968,
+            37.41118529
+          ],
+          "map": "https://map.naver.com/p?c=14135269.869,4496576.744,19,0,0,0,dh",
+          "pan": 190,
+          "tilt": 5,
+          "panoramaId": null
+        }
+      ],
+      "kakao": [
+        {
+          "panoId": "1211803979",
+          "offsetM": 48,
+          "lateralM": 0,
+          "queryXY": [
+            198166.514,
+            534647.117
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41118529,126.97928968",
+          "locationURL": "https://map.kakao.com/?panoid=1211803979&pan=13.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495446.0&urlY=1086608.0",
+          "locationSHA256": "a2632fc1e05534ae3fccbfe8751503f070f11c9228e1be95de4ec801072eaa64",
+          "rawXY": [
+            495446.0,
+            1086608.0
+          ],
+          "redirectXY": [
+            198178.4,
+            534643.2
+          ],
+          "redirectLonLat": [
+            126.97942395,
+            37.41115002
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 12.51,
+          "centerDistanceM": 47.87,
+          "defaultPan": 13.3,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 12.35,
+            "expressway": 47.39
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1180280975",
+          "offsetM": 21,
+          "lateralM": 0,
+          "queryXY": [
+            198161.708,
+            534620.55
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41094591,126.97923546",
+          "locationURL": "https://map.kakao.com/?panoid=1180280975&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495397.0&urlY=1086535.0",
+          "locationSHA256": "20bd98ab04961a102f5dca11df80f9304fe531f9f298a9ebc71fba101755c5aa",
+          "rawXY": [
+            495397.0,
+            1086535.0
+          ],
+          "redirectXY": [
+            198158.8,
+            534614.0
+          ],
+          "redirectLonLat": [
+            126.97920263,
+            37.41088688
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 7.17,
+          "centerDistanceM": 14.09,
+          "defaultPan": 303.5,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 1.46,
+            "expressway": 12.23
+          },
+          "suggestedViews": [
+            {
+              "pan": 184,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180280975&pan=184&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 283,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180280975&pan=283&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 138,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180280975&pan=138&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        },
+        {
+          "panoId": "1180281975",
+          "offsetM": 0,
+          "lateralM": 0,
+          "queryXY": [
+            198157.923,
+            534599.935
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41076015,126.97919275",
+          "locationURL": "https://map.kakao.com/?panoid=1180281975&pan=123.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495379.0&urlY=1086482.0",
+          "locationSHA256": "d9bea0e6ae838c77c9239305753695be9926ec424e01df91b18c9ba1d8a1c500",
+          "rawXY": [
+            495379.0,
+            1086482.0
+          ],
+          "redirectXY": [
+            198151.6,
+            534592.8
+          ],
+          "redirectLonLat": [
+            126.97912135,
+            37.41069585
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 9.53,
+          "centerDistanceM": 9.53,
+          "defaultPan": 123.4,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 5.81,
+            "expressway": 9.44
+          },
+          "suggestedViews": [
+            {
+              "pan": 317,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281975&pan=317&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 111,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281975&pan=111&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        }
+      ],
+      "fieldSummary": "하부 거더 형상이 바뀌는 부분과 교각을 확인했다. 바뀌는 위치의 측점과 거더 제원은 미확인이다."
+    },
+    {
+      "id": "J101",
+      "otherRoad": "삼현로",
+      "otherRoadId": 361,
+      "xy": [
+        198073.776,
+        534655.782
+      ],
+      "fromNWm": 498.428,
+      "roadTangent": 39.11,
+      "highwayTangent": 124.09,
+      "centerLonLat": [
+        126.97824213,
+        37.41126317
+      ],
+      "modelLayers": [
+        "Roads",
+        "Highway_Cover"
+      ],
+      "skyview": {
+        "naver": "https://map.naver.com/p?c=14135153.255,4496587.659,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495184&urlY=1086639&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "naver": [
+        {
+          "offsetM": -48,
+          "lookupXY": [
+            198057.737,
+            534612.291
+          ],
+          "lonLat": [
+            126.97806107,
+            37.41087127
+          ],
+          "map": "https://map.naver.com/p?c=14135133.100,4496532.736,19,0,0,0,dh",
+          "pan": 20,
+          "tilt": 5,
+          "panoramaId": null
+        },
+        {
+          "offsetM": 48,
+          "lookupXY": [
+            198101.643,
+            534694.812
+          ],
+          "lonLat": [
+            126.97855681,
+            37.4116149
+          ],
+          "map": "https://map.naver.com/p?c=14135188.285,4496636.953,19,0,0,0,dh",
+          "pan": 216,
+          "tilt": 5,
+          "panoramaId": null
+        }
+      ],
+      "kakao": [
+        {
+          "panoId": "1211808938",
+          "offsetM": -48,
+          "lateralM": 0,
+          "queryXY": [
+            198057.737,
+            534612.291
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41087127,126.97806107",
+          "locationURL": "https://map.kakao.com/?panoid=1211808938&pan=35.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495120.0&urlY=1086554.0",
+          "locationSHA256": "52e9e13145cd632a627468ff6c1664e906cff965a9c66d6d67597bf8517ba2a5",
+          "rawXY": [
+            495120.0,
+            1086554.0
+          ],
+          "redirectXY": [
+            198048.0,
+            534621.6
+          ],
+          "redirectLonLat": [
+            126.97795106,
+            37.41095513
+          ],
+          "modelLayers": [],
+          "queryShiftM": 13.47,
+          "centerDistanceM": 42.81,
+          "defaultPan": 35.9,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 9.06,
+            "expressway": 42.76
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1208328186",
+          "offsetM": -21,
+          "lateralM": 0,
+          "queryXY": [
+            198062.379,
+            534638.246
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41110514,126.97811344",
+          "locationURL": "https://map.kakao.com/?panoid=1208328186&pan=29.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495157.0&urlY=1086608.0",
+          "locationSHA256": "c9d487b19c4002ab90a1697566b19e2f25591ec789f39bf0740b1a5c4d56677e",
+          "rawXY": [
+            495157.0,
+            1086608.0
+          ],
+          "redirectXY": [
+            198062.8,
+            534643.2
+          ],
+          "redirectLonLat": [
+            126.97811818,
+            37.41114978
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 4.97,
+          "centerDistanceM": 16.7,
+          "defaultPan": 29.1,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 1.92,
+            "expressway": 16.57
+          },
+          "suggestedViews": [
+            {
+              "pan": 41,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1208328186&pan=41&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 328,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1208328186&pan=328&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 102,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1208328186&pan=102&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1180281911",
+          "offsetM": 0,
+          "lateralM": 0,
+          "queryXY": [
+            198073.776,
+            534655.782
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41126317,126.97824213",
+          "locationURL": "https://map.kakao.com/?panoid=1180281911&pan=123.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495170.0&urlY=1086619.0",
+          "locationSHA256": "ab705621416f092b5bd40ffc182df8b8e5e8cc1c7d0bfddd2f663bd88d9ac8da",
+          "rawXY": [
+            495170.0,
+            1086619.0
+          ],
+          "redirectXY": [
+            198068.0,
+            534647.6
+          ],
+          "redirectLonLat": [
+            126.97817691,
+            37.41118944
+          ],
+          "modelLayers": [
+            "Roads",
+            "Highway_Cover"
+          ],
+          "queryShiftM": 10.02,
+          "centerDistanceM": 10.02,
+          "defaultPan": 123.3,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 0.52,
+            "expressway": 10.01
+          },
+          "suggestedViews": [
+            {
+              "pan": 35,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180281911&pan=35&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 318,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281911&pan=318&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 110,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281911&pan=110&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        },
+        {
+          "panoId": "1180281042",
+          "offsetM": 21,
+          "lateralM": 0,
+          "queryXY": [
+            198086.527,
+            534672.441
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41141329,126.97838612",
+          "locationURL": "https://map.kakao.com/?panoid=1180281042&pan=303.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495188.0&urlY=1086672.0",
+          "locationSHA256": "b9b0bee85b1577814723d7264f8fa4b463b0884d4495ba5fee4451162a0fc159",
+          "rawXY": [
+            495188.0,
+            1086672.0
+          ],
+          "redirectXY": [
+            198075.2,
+            534668.8
+          ],
+          "redirectLonLat": [
+            126.97825818,
+            37.41138047
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 11.9,
+          "centerDistanceM": 13.1,
+          "defaultPan": 303.7,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 7.21,
+            "expressway": 11.58
+          },
+          "suggestedViews": [
+            {
+              "pan": 186,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180281042&pan=186&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 285,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281042&pan=285&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 138,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281042&pan=138&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        },
+        {
+          "panoId": "1211803845",
+          "offsetM": 48,
+          "lateralM": 0,
+          "queryXY": [
+            198101.643,
+            534694.812
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41161490,126.97855681",
+          "locationURL": "https://map.kakao.com/?panoid=1211803845&pan=347.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495249.0&urlY=1086728.0",
+          "locationSHA256": "52b86d4b759bc76cc951533e4504a727df07498b2f491049bc9890fc17ef5f10",
+          "rawXY": [
+            495249.0,
+            1086728.0
+          ],
+          "redirectXY": [
+            198099.6,
+            534691.2
+          ],
+          "redirectLonLat": [
+            126.97853373,
+            37.41158235
+          ],
+          "modelLayers": [
+            "Roads"
+          ],
+          "queryShiftM": 4.15,
+          "centerDistanceM": 43.83,
+          "defaultPan": 347.6,
+          "axisHint": "ambiguous",
+          "axisDistancesM": {
+            "ground": 0.29,
+            "expressway": 43.81
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        }
+      ],
+      "fieldSummary": "P2 표찰과 보, 원형 기둥 한 쌍 및 반대쪽 청색 투광 지붕과 기둥이 보인다. 개별 지점의 좌표와 단면은 미확정이다."
+    },
+    {
+      "id": "J100",
+      "otherRoad": "삼현로",
+      "otherRoadId": 247,
+      "xy": [
+        197941.257,
+        534751.978
+      ],
+      "fromNWm": 334.567,
+      "roadTangent": 353.35,
+      "highwayTangent": 128.27,
+      "centerLonLat": [
+        126.97674498,
+        37.41212963
+      ],
+      "modelLayers": [
+        "Highway_Cover"
+      ],
+      "skyview": {
+        "naver": "https://map.naver.com/p?c=14134986.593,4496709.093,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=494853&urlY=1086880&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "naver": [
+        {
+          "offsetM": -48,
+          "lookupXY": [
+            197943.773,
+            534704.238
+          ],
+          "lonLat": [
+            126.97677353,
+            37.41169948
+          ],
+          "map": "https://map.naver.com/p?c=14134989.772,4496648.808,19,0,0,0,dh",
+          "pan": 357,
+          "tilt": 5,
+          "panoramaId": null
+        },
+        {
+          "offsetM": 48,
+          "lookupXY": [
+            197940.288,
+            534799.278
+          ],
+          "lonLat": [
+            126.9767339,
+            37.41255581
+          ],
+          "map": "https://map.naver.com/p?c=14134985.361,4496768.823,19,0,0,0,dh",
+          "pan": 179,
+          "tilt": 5,
+          "panoramaId": null
+        }
+      ],
+      "kakao": [
+        {
+          "panoId": "1211808912",
+          "offsetM": -72,
+          "lateralM": 0,
+          "queryXY": [
+            197943.519,
+            534680.559
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41148613,126.97677073",
+          "locationURL": "https://map.kakao.com/?panoid=1211808912&pan=16.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494860.0&urlY=1086693.0",
+          "locationSHA256": "efd043d3ff25ee148bb5f58ac4ffeee07b25b43f8e93ec695f7e91614ddf60c7",
+          "rawXY": [
+            494860.0,
+            1086693.0
+          ],
+          "redirectXY": [
+            197944.0,
+            534677.2
+          ],
+          "redirectLonLat": [
+            126.97677617,
+            37.41145587
+          ],
+          "modelLayers": [
+            "Forest"
+          ],
+          "queryShiftM": 3.39,
+          "centerDistanceM": 74.83,
+          "defaultPan": 16.0,
+          "axisHint": "ground",
+          "axisDistancesM": {
+            "ground": 1.22,
+            "expressway": 57.01
+          },
+          "suggestedViews": [
+            {
+              "pan": 358,
+              "tilt": -5,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211808912&pan=358&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false
+        },
+        {
+          "panoId": "1208328170",
+          "offsetM": -48,
+          "lateralM": 0,
+          "queryXY": [
+            197943.773,
+            534704.238
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41169948,126.97677353",
+          "locationURL": "https://map.kakao.com/?panoid=1208328170&pan=133.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494848.0&urlY=1086734.0",
+          "locationSHA256": "bb1ad27805356e9360ad0f4dadc6434b117326b294a188ccbcfcfa8250ebff91",
+          "rawXY": [
+            494848.0,
+            1086734.0
+          ],
+          "redirectXY": [
+            197939.2,
+            534693.6
+          ],
+          "redirectLonLat": [
+            126.9767219,
+            37.41160363
+          ],
+          "modelLayers": [
+            "Forest"
+          ],
+          "queryShiftM": 11.58,
+          "centerDistanceM": 58.41,
+          "defaultPan": 133.7,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 5.8,
+            "expressway": 47.11
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1180281803",
+          "offsetM": -21,
+          "lateralM": 0,
+          "queryXY": [
+            197941.674,
+            534730.992
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41194054,126.97674975",
+          "locationURL": "https://map.kakao.com/?panoid=1180281803&pan=125.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494836.0&urlY=1086841.0",
+          "locationSHA256": "f550ff8c06b5b6df1953f46d7f58c8a009ffadd1cb9f7d5f88848b53c41b769f",
+          "rawXY": [
+            494836.0,
+            1086841.0
+          ],
+          "redirectXY": [
+            197934.4,
+            534736.4
+          ],
+          "redirectLonLat": [
+            126.97666757,
+            37.41198925
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 9.06,
+          "centerDistanceM": 17.02,
+          "defaultPan": 125.2,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 7.29,
+            "expressway": 16.48
+          },
+          "suggestedViews": [
+            {
+              "pan": 24,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180281803&pan=24&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 329,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281803&pan=329&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 104,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281803&pan=104&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        },
+        {
+          "panoId": "1180281153",
+          "offsetM": 0,
+          "lateralM": 0,
+          "queryXY": [
+            197941.257,
+            534751.978
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41212963,126.97674497",
+          "locationURL": "https://map.kakao.com/?panoid=1180281153&pan=310.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494880.0&urlY=1086903.0",
+          "locationSHA256": "d1729f433aabfbec736f7cccfdf044689152d1b8324f5db302d2faab704c51cd",
+          "rawXY": [
+            494880.0,
+            1086903.0
+          ],
+          "redirectXY": [
+            197952.0,
+            534761.2
+          ],
+          "redirectLonLat": [
+            126.9768663,
+            37.41221275
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 14.16,
+          "centerDistanceM": 14.16,
+          "defaultPan": 310.3,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 12.29,
+            "expressway": 13.89
+          },
+          "suggestedViews": [
+            {
+              "pan": 229,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180281153&pan=229&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 290,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281153&pan=290&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 149,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281153&pan=149&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        },
+        {
+          "panoId": "1180281167",
+          "offsetM": 21,
+          "lateralM": 0,
+          "queryXY": [
+            197937.28,
+            534772.471
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41231427,126.97669999",
+          "locationURL": "https://map.kakao.com/?panoid=1180281167&pan=311.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494843.0&urlY=1086935.0",
+          "locationSHA256": "b3bc3460d21deb3a34a04a22ba75c6de55942afd160d0b305239758d74644030",
+          "rawXY": [
+            494843.0,
+            1086935.0
+          ],
+          "redirectXY": [
+            197937.2,
+            534774.0
+          ],
+          "redirectLonLat": [
+            126.97669909,
+            37.41232804
+          ],
+          "modelLayers": [
+            "Highway_Cover"
+          ],
+          "queryShiftM": 1.53,
+          "centerDistanceM": 22.39,
+          "defaultPan": 311.8,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 0.03,
+            "expressway": 14.78
+          },
+          "suggestedViews": [
+            {
+              "pan": 170,
+              "tilt": -10,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1180281167&pan=170&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 276,
+              "tilt": -8,
+              "note": "고속도로 북서쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281167&pan=276&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            },
+            {
+              "pan": 143,
+              "tilt": -8,
+              "note": "고속도로 남동쪽 측면과 교각 후보",
+              "link": "https://map.kakao.com/?panoid=1180281167&pan=143&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        },
+        {
+          "panoId": "1211803910",
+          "offsetM": 48,
+          "lateralM": 0,
+          "queryXY": [
+            197940.288,
+            534799.278
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41255581,126.97673390",
+          "locationURL": "https://map.kakao.com/?panoid=1211803910&pan=310.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494879.0&urlY=1087024.0",
+          "locationSHA256": "8eba9e73640e86f9b2941ed51c90f3ed1dd3adc8d4e49d24db7ece9a35525786",
+          "rawXY": [
+            494879.0,
+            1087024.0
+          ],
+          "redirectXY": [
+            197951.6,
+            534809.6
+          ],
+          "redirectLonLat": [
+            126.97686165,
+            37.41264884
+          ],
+          "modelLayers": [],
+          "queryShiftM": 15.31,
+          "centerDistanceM": 58.54,
+          "defaultPan": 310.2,
+          "axisHint": "expressway",
+          "axisDistancesM": {
+            "ground": 9.24,
+            "expressway": 51.64
+          },
+          "suggestedViews": [],
+          "fieldChecked": true
+        },
+        {
+          "panoId": "1211803922",
+          "offsetM": 91,
+          "lateralM": 0,
+          "queryXY": [
+            197948.057,
+            534841.43
+          ],
+          "queryURL": "https://map.kakao.com/link/roadview/37.41293562,126.97682154",
+          "locationURL": "https://map.kakao.com/?panoid=1211803922&pan=339.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494827.0&urlY=1087101.0",
+          "locationSHA256": "b09a4b27cacf6eb5732635afd9de5a0c835fb6123ed99d95d6303accdb479413",
+          "rawXY": [
+            494827.0,
+            1087101.0
+          ],
+          "redirectXY": [
+            197930.8,
+            534840.4
+          ],
+          "redirectLonLat": [
+            126.97662661,
+            37.41292631
+          ],
+          "modelLayers": [],
+          "queryShiftM": 17.29,
+          "centerDistanceM": 89.04,
+          "defaultPan": 339.8,
+          "axisHint": "ambiguous",
+          "axisDistancesM": {
+            "ground": 17.16,
+            "expressway": 62.54
+          },
+          "suggestedViews": [
+            {
+              "pan": 173,
+              "tilt": -5,
+              "note": "평면 교점 방향",
+              "link": "https://map.kakao.com/?panoid=1211803922&pan=173&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+            }
+          ],
+          "fieldChecked": false,
+          "warning": "교점과 다른 차로·고가 상부 또는 인접 도로 영상으로 연결될 수 있다."
+        }
+      ],
+      "fieldSummary": "양쪽에서 토공 사면과 그 위의 방음벽을 확인했다. 도로명 중심선 교점만으로 하부 통행이나 교량 시작을 표시하지 않는다."
+    }
+  ],
+  "counts": {
+    "intersections": 6,
+    "naverCandidates": 12,
+    "kakaoQueries": 34,
+    "kakaoInspectedPanoramas": 16,
+    "kakaoInspectedViews": 21
+  }
+}

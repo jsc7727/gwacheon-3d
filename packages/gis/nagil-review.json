@@ -1,0 +1,155 @@
+{
+  "B_14332": {
+    "displayName": "SCAPE835",
+    "view": "북동쪽 앞면·동남쪽 장변·남서쪽 후면 일부",
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211808057&pan=208&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "sign": "",
+    "addressSource": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+    "note": "갈현동 835-6의 건축물대장 명칭은 SCAPE835이다. 불연속으로 보이는 두 날개와 약 3m 물린 연결부를 지도 윤곽에 맞췄다. 두 날개 왼쪽의 세로 유리 띠, 갈색 목재 차고문과 출입문, 중앙의 작은 창과 루버를 구분했다. 동남쪽 벽의 투공 벽돌과 좁은 세로창 두 개, 숲 너머 보이는 후면 창과 어두운 계단실을 참고했다.",
+    "limits": "대장 이름은 주소 확인용이며 현장 간판으로 판독하지 않았다. 후면은 수목에 가려진 부분이 있고 북서쪽 창 배열은 직접 대조하지 못했다. 벽돌 구멍의 수량과 패턴, 창호·차고문의 정확한 폭과 깊이는 추정이다. 옥상 설비는 확인되지 않아 넣지 않았으며 평지붕의 가장자리와 층별 높이는 추정이다.",
+    "alignment": "기존 주소 도형은 사용승인 전 지상 1층으로 기록됐다. 지도 윤곽 177.843㎡를 유지하고 사용승인 자료와 건축물대장 1000000000000006860059에서 지상 3층과 최고 높이 11.1m를 적용했다. 대장 건축면적 128.86㎡와 지도 도형의 수평투영 면적은 구분한다.",
+    "estimatesM": {
+      "recess": 3.028,
+      "screenWidth": 3.692,
+      "garageTop": 2.91
+    },
+    "otherViews": [
+      [
+        "동남 장변과 투공 벽돌",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=tclE1w6jX9t_jP3TcPou7Q,282,8,90,0,0,Float"
+      ],
+      [
+        "두 날개와 목재 차고문",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808057&pan=208&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "정면의 수직 창 띠와 후퇴부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808057&pan=236&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "수목 뒤쪽의 후면 일부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807848&pan=27&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "네이버 거리뷰",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=tclE1w6jX9t_jP3TcPou7Q,282,8,90,0,0,Float",
+        "published": "2026-04 촬영",
+        "use": "동남 장변과 투공 벽돌"
+      },
+      {
+        "title": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211808057&pan=208&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "published": "2026-06 촬영",
+        "use": "두 날개와 목재 차고문 · 정면의 수직 창 띠와 후퇴부 · 수목 뒤쪽의 후면 일부"
+      },
+      {
+        "title": "국토교통부 건축HUB 표제부",
+        "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+        "published": "2026-10 기준",
+        "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+        "use": "연계한 높이 11.1m와 3층을 유지했다."
+      },
+      {
+        "title": "과천시 건축사용승인현황",
+        "url": "https://www.gccity.go.kr/dept/saeol/archView.do?archGubun=C&mId=0302040000",
+        "published": "2025-12 사용승인 자료",
+        "sha256": "4b5651ef9e1d6e13c7ca34a893d2c4d32de9c861d1cfcdc40ab5e154ca8352a9",
+        "use": "신축 허가번호 2025--[신축허가]-20의 사용승인 시점을 거리 영상 촬영월과 구분했다."
+      },
+      {
+        "title": "경기도 과천시 새주소건물",
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "published": "2026-08-06",
+        "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "use": "건물관리번호 4129010300108350006000001의 원래 위치와 외곽선을 유지했다."
+      }
+    ]
+  },
+  "B_14272": {
+    "displayName": "과천대로6나길 163",
+    "view": "북동쪽 정면·북서쪽 과천대로6길 측면",
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211808028&pan=208&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "2026-06 카카오 · 사용승인 전",
+    "sign": "",
+    "addressSource": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+    "note": "갈현동 841의 4층 건물이다. 6월 공사 중 정면·측면 영상의 베이지색 벽돌, 검은 매입창과 좌측 개폐부, 1층 밝은 석재 띠와 두 기둥, 오른쪽 필로티를 반영했다. 2·3층 정면에 창 두 개씩, 4층 왼쪽에 하나를 배치했다. 과천대로6길 쪽은 2·3층에 두 짝과 한 짝이 교대로 놓인 다섯 창, 4층에는 왼쪽부터 한 짝·두 짝·한 짝을 표현했다. 1층 왼쪽 문과 중앙 개방부, 오른쪽 유리벽을 구분했다.",
+    "limits": "네이버 4월 영상은 회색 가림막 때문에 건물 외관을 확인할 수 없었다. 카카오 6월 영상은 10월 27일 사용승인 전이라 준공 후 외관과 상호, 창호 마감은 보류한다. 후면과 이웃 건물 쪽 벽, 필로티 내부 깊이와 문·창의 폭, 개폐부 비율과 석재 종류는 추정이다. 필로티는 외관만 열려 있고 보행 충돌은 원래 외곽선을 따른다. 옥상 설비는 확인되지 않아 넣지 않았으며 평지붕의 가장자리와 층별 높이는 추정이다.",
+    "alignment": "기존 주소 도형은 사용승인 전 지상 1층으로 기록됐다. 지도 윤곽 144.701㎡를 유지하고 사용승인 자료와 건축물대장 1000000000000007928926에서 지상 4층과 최고 높이 18.032m를 적용했다. 대장 건축면적 151.0㎡와 지도 도형의 수평투영 면적은 구분한다.",
+    "estimatesM": {
+      "pilotiSoffit": 4.17,
+      "frontWindowWidth": 2.471,
+      "sidePairWidth": 2.294
+    },
+    "otherViews": [
+      [
+        "공사 가림막으로 판독 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,259,17,90,0,0,Float"
+      ],
+      [
+        "정면 창과 필로티",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808028&pan=208&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "오른쪽 후퇴벽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=246&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천대로6길 쪽 긴 측면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808373&pan=118&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "측면 1층 유리와 개방부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808373&pan=92&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "네이버 거리뷰",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,259,17,90,0,0,Float",
+        "published": "2026-04 촬영",
+        "use": "공사 가림막으로 판독 보류"
+      },
+      {
+        "title": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211808028&pan=208&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "published": "2026-06 촬영",
+        "use": "정면 창과 필로티 · 오른쪽 후퇴벽 · 과천대로6길 쪽 긴 측면 · 측면 1층 유리와 개방부"
+      },
+      {
+        "title": "국토교통부 건축HUB 표제부",
+        "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+        "published": "2026-10 기준",
+        "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+        "use": "연계한 높이 18.032m와 4층을 유지했다."
+      },
+      {
+        "title": "과천시 건축사용승인현황",
+        "url": "https://www.gccity.go.kr/dept/saeol/archView.do?archGubun=C&mId=0302040000",
+        "published": "2026-10 사용승인 자료",
+        "sha256": "f16ae96dc86ba686c452f59d0a11d20dd43048ec91dc562ad40e2e98a9d4f908",
+        "use": "신축 허가번호 2025--[신축허가]-45의 사용승인 시점을 거리 영상 촬영월과 구분했다."
+      },
+      {
+        "title": "경기도 과천시 새주소건물",
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "published": "2026-08-06",
+        "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "use": "건물관리번호 4129010300108410000000001의 원래 위치와 외곽선을 유지했다."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2345 @@
+{
+  "date": "2026-12-16",
+  "applied": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "inputs": {
+    "source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "../assets/walk.json": "f616df4b63ef6fad9a18ee7ae34765c8f3772f8c558e1e726610c4adafd0133f"
+  },
+  "notes": [
+    "후보군의 지도 시선은 카카오 위치 링크의 리디렉션과 도형으로 계산했다. 판독 기록이 있는 지점만 직접 열어 본 범위를 표시한다. 하층이 가린 경우 높이나 창 위치를 보충하지 않는다.",
+    "xy는 요청용 도로 중심선 또는 보조 투영점이다. redirectLocal은 응답 좌표의 지역 환산값. 두 점 차이와 벽 양단의 방위각을 기록했다.",
+    "21개 가로 표본 중 양 끝에서 각각 4%를 제외하고 계산했다. 건물 가림은 평면 선분과 실형상의 교집합 길이가 6cm 넘을 때다. 건물 옆 번호는 생성 GIS 메시의 변 시작 정점이다.",
+    "나무는 원자료 가로수 반경 1.25m, 수관은 군락 영역 전체와 교차한 지점. 시선을 실제로 차단한다고 확정하지 않는다.",
+    "높이별 지표 가림은 10m 수치 모형의 삼각 보간으로 카메라 지상 2.3m와 대상 지상 1.6·5·12m 사이 99표본을 비교했다. 차량·벽·교각·지하차도·방음판이 빠질 수 있다.",
+    "주소 지도 위치 검토와 실제 사진에서 확인한 범위를 구분한다. 카메라의 이동·회전·가림을 고려해 시선 값은 근사치로 둔다."
+  ],
+  "candidates": [
+    {
+      "id": "B_11211",
+      "address": "과천대로2길 48",
+      "targetLineLocal": [
+        [
+          83.317,
+          -670.942
+        ],
+        [
+          113.016,
+          -652.024
+        ]
+      ],
+      "frontFacingPan": 327.5,
+      "road": "면에서 바깥쪽 18m 투영 · 도로 확인 전",
+      "xy": [
+        107.837,
+        -676.665
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40601609,126.98371103",
+      "estimate": {
+        "pan": 327.5,
+        "obliquity": 0.0,
+        "distanceM": 18.0,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211732324&pan=241.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496404.0&urlY=1085155.0",
+      "panoid": "1211732324",
+      "redirectLocal": [
+        111.6,
+        -688.0
+      ],
+      "redirectSight": {
+        "pan": 333.1,
+        "obliquity": 5.6,
+        "distanceM": 29.73,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211732324&pan=333.1&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 24,
+      "past": false,
+      "endpointPan": [
+        301.09,
+        2.25
+      ],
+      "apparentWidthDeg": 61.16,
+      "treeSamples": [],
+      "canopyZones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 65.962,
+      "meanWallGroundM": 56.99,
+      "tiltUpperThird": -55.7,
+      "cameraParallaxM": 11.94,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음.",
+      "observation": {
+        "month": "2026-06",
+        "result": "방음판과 가로수로 가려 저층 판독 보류"
+      }
+    },
+    {
+      "id": "B_11211",
+      "address": "과천대로2길 48",
+      "targetLineLocal": [
+        [
+          107.459,
+          -643.3
+        ],
+        [
+          140.447,
+          -622.287
+        ]
+      ],
+      "frontFacingPan": 327.5,
+      "road": "면에서 바깥쪽 18m 투영 · 도로 확인 전",
+      "xy": [
+        133.624,
+        -647.975
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40627463,126.98400223",
+      "estimate": {
+        "pan": 327.5,
+        "obliquity": 0.0,
+        "distanceM": 18.0,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211732308&pan=239.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496490.0&urlY=1085206.0",
+      "panoid": "1211732308",
+      "redirectLocal": [
+        146.0,
+        -667.6
+      ],
+      "redirectSight": {
+        "pan": 327.6,
+        "obliquity": 0.1,
+        "distanceM": 41.2,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211732308&pan=327.6&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 25,
+      "past": false,
+      "endpointPan": [
+        302.23,
+        353.01
+      ],
+      "apparentWidthDeg": 50.78,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 61.072,
+      "meanWallGroundM": 56.474,
+      "tiltUpperThird": -49.3,
+      "cameraParallaxM": 23.2,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음.",
+      "observation": {
+        "month": "2026-06",
+        "result": "방음판 사이 상부 격자 유리 일부만 확인"
+      }
+    },
+    {
+      "id": "B_11211",
+      "address": "과천대로2길 48",
+      "targetLineLocal": [
+        [
+          65.423,
+          -614.696
+        ],
+        [
+          79.002,
+          -636.014
+        ]
+      ],
+      "frontFacingPan": 57.5,
+      "road": "과천대로2길",
+      "xy": [
+        6.06,
+        -572.562
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40695391,126.98256125",
+      "estimate": {
+        "pan": 128.6,
+        "obliquity": 71.1,
+        "distanceM": 84.64,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808690&pan=282.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496150.0&urlY=1085450.0",
+      "panoid": "1211808690",
+      "redirectLocal": [
+        10.0,
+        -570.0
+      ],
+      "redirectSight": {
+        "pan": 131.7,
+        "obliquity": 74.2,
+        "distanceM": 83.27,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808690&pan=131.7&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 13,
+      "past": false,
+      "endpointPan": [
+        128.88,
+        133.73
+      ],
+      "apparentWidthDeg": 4.85,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 55.291,
+      "meanWallGroundM": 56.217,
+      "tiltUpperThird": -32.7,
+      "cameraParallaxM": 4.7,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_11671",
+      "address": "과천대로2길 6",
+      "targetLineLocal": [
+        [
+          -255.285,
+          -553.707
+        ],
+        [
+          -241.618,
+          -556.609
+        ]
+      ],
+      "frontFacingPan": 12.0,
+      "road": "과천대로",
+      "xy": [
+        -290.78,
+        -587.159
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40682185,126.97920850",
+      "estimate": {
+        "pan": 52.9,
+        "obliquity": 40.9,
+        "distanceM": 53.06,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211729002&pan=11.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495417.0&urlY=1085412.0",
+      "panoid": "1211729002",
+      "redirectLocal": [
+        -283.2,
+        -585.2
+      ],
+      "redirectSight": {
+        "pan": 49.2,
+        "obliquity": 37.2,
+        "distanceM": 45.93,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211729002&pan=49.2&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 16,
+      "past": false,
+      "endpointPan": [
+        41.55,
+        55.49
+      ],
+      "apparentWidthDeg": 13.93,
+      "treeSamples": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 47.809,
+      "meanWallGroundM": 46.534,
+      "tiltUpperThird": -20.9,
+      "cameraParallaxM": 7.83,
+      "locationKind": "도로명 중심선 부근",
+      "observation": {
+        "month": "2026-06",
+        "result": "뒤쪽 낮은 프레임과 코어가 보이나 인접 상가 경계와 상호 판독 보류"
+      }
+    },
+    {
+      "id": "B_11671",
+      "address": "과천대로2길 6",
+      "targetLineLocal": [
+        [
+          -232.018,
+          -558.639
+        ],
+        [
+          -220.556,
+          -561.072
+        ]
+      ],
+      "frontFacingPan": 12.0,
+      "road": "과천대로",
+      "xy": [
+        -292.636,
+        -596.02
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40674201,126.97918755",
+      "estimate": {
+        "pan": 61.4,
+        "obliquity": 49.4,
+        "distanceM": 75.57,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211729000&pan=11.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495412.0&urlY=1085388.0",
+      "panoid": "1211729000",
+      "redirectLocal": [
+        -285.2,
+        -594.8
+      ],
+      "redirectSight": {
+        "pan": 59.3,
+        "obliquity": 47.3,
+        "distanceM": 68.5,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211729000&pan=59.3&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 4,
+      "past": false,
+      "endpointPan": [
+        55.79,
+        62.45
+      ],
+      "apparentWidthDeg": 6.66,
+      "treeSamples": [],
+      "canopyZones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 47.844,
+      "meanWallGroundM": 46.986,
+      "tiltUpperThird": -14.7,
+      "cameraParallaxM": 7.54,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_11671",
+      "address": "과천대로2길 6",
+      "targetLineLocal": [
+        [
+          -255.285,
+          -553.707
+        ],
+        [
+          -241.618,
+          -556.609
+        ]
+      ],
+      "frontFacingPan": 12.0,
+      "road": "과천대로",
+      "xy": [
+        -293.856,
+        -601.84
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40668956,126.97917379",
+      "estimate": {
+        "pan": 44.2,
+        "obliquity": 32.2,
+        "distanceM": 65.12,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211728997&pan=11.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495408.0&urlY=1085363.0",
+      "panoid": "1211728997",
+      "redirectLocal": [
+        -286.8,
+        -604.8
+      ],
+      "redirectSight": {
+        "pan": 37.7,
+        "obliquity": 25.7,
+        "distanceM": 62.73,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211728997&pan=37.7&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 16,
+      "past": false,
+      "endpointPan": [
+        31.67,
+        43.15
+      ],
+      "apparentWidthDeg": 11.49,
+      "treeSamples": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "canopyZones": [
+        18,
+        19,
+        20
+      ],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 47.878,
+      "meanWallGroundM": 46.534,
+      "tiltUpperThird": -15.6,
+      "cameraParallaxM": 7.65,
+      "locationKind": "도로명 중심선 부근",
+      "observation": {
+        "month": "2026-06",
+        "result": "남서쪽의 후면 코어와 꺾임 일부 확인. 창·층별 단차는 추정"
+      }
+    },
+    {
+      "id": "B_11831",
+      "address": "과천대로2길 12",
+      "targetLineLocal": [
+        [
+          -202.756,
+          -564.271
+        ],
+        [
+          -192.785,
+          -566.344
+        ]
+      ],
+      "frontFacingPan": 11.7,
+      "road": "과천대로",
+      "xy": [
+        -293.147,
+        -598.456
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40672005,126.97918179",
+      "estimate": {
+        "pan": 70.8,
+        "obliquity": 59.1,
+        "distanceM": 100.97,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211729000&pan=11.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495412.0&urlY=1085388.0",
+      "panoid": "1211729000",
+      "redirectLocal": [
+        -285.2,
+        -594.8
+      ],
+      "redirectSight": {
+        "pan": 71.4,
+        "obliquity": 59.6,
+        "distanceM": 92.27,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211729000&pan=71.4&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 31,
+      "past": false,
+      "endpointPan": [
+        69.68,
+        72.89
+      ],
+      "apparentWidthDeg": 3.21,
+      "treeSamples": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "canopyZones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "terrainRiskByHeightM": {
+        "1.6": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 47.844,
+      "meanWallGroundM": 49.992,
+      "tiltUpperThird": -12.5,
+      "cameraParallaxM": 8.75,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음.",
+      "observation": {
+        "month": "2026-06",
+        "result": "테라스 원과 겹쳐 M타워의 후면 서비스창 판독 보류"
+      }
+    },
+    {
+      "id": "B_11831",
+      "address": "과천대로2길 12",
+      "targetLineLocal": [
+        [
+          -202.756,
+          -564.271
+        ],
+        [
+          -192.785,
+          -566.344
+        ]
+      ],
+      "frontFacingPan": 11.7,
+      "road": "과천대로",
+      "xy": [
+        -296.222,
+        -613.137
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40658777,126.97914709",
+      "estimate": {
+        "pan": 64.1,
+        "obliquity": 52.3,
+        "distanceM": 109.46,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211728994&pan=11.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495403.0&urlY=1085339.0",
+      "panoid": "1211728994",
+      "redirectLocal": [
+        -288.8,
+        -614.4
+      ],
+      "redirectSight": {
+        "pan": 61.7,
+        "obliquity": 49.9,
+        "distanceM": 103.42,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211728994&pan=61.7&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 31,
+      "past": false,
+      "endpointPan": [
+        59.78,
+        63.41
+      ],
+      "apparentWidthDeg": 3.64,
+      "treeSamples": [],
+      "canopyZones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "terrainRiskByHeightM": {
+        "1.6": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 47.853,
+      "meanWallGroundM": 49.992,
+      "tiltUpperThird": -11.2,
+      "cameraParallaxM": 7.53,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_11831",
+      "address": "과천대로2길 12",
+      "targetLineLocal": [
+        [
+          -182.828,
+          -563.83
+        ],
+        [
+          -168.339,
+          -554.94
+        ]
+      ],
+      "frontFacingPan": 328.5,
+      "road": "과천대로2길",
+      "xy": [
+        -117.479,
+        -545.928
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40719367,126.98116583",
+      "estimate": {
+        "pan": 257.0,
+        "obliquity": 71.5,
+        "distanceM": 59.64,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808715&pan=282.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495831.0&urlY=1085517.0",
+      "panoid": "1211808715",
+      "redirectLocal": [
+        -117.6,
+        -543.2
+      ],
+      "redirectSight": {
+        "pan": 254.4,
+        "obliquity": 74.1,
+        "distanceM": 60.2,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808715&pan=254.4&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 15,
+      "past": false,
+      "endpointPan": [
+        252.45,
+        256.97
+      ],
+      "apparentWidthDeg": 4.52,
+      "treeSamples": [],
+      "canopyZones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 50.854,
+      "meanWallGroundM": 49.585,
+      "tiltUpperThird": -15.8,
+      "cameraParallaxM": 2.73,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_13131",
+      "address": "과천대로12다길 7",
+      "targetLineLocal": [
+        [
+          494.785,
+          375.747
+        ],
+        [
+          494.769,
+          394.045
+        ]
+      ],
+      "frontFacingPan": 269.9,
+      "road": "과천대로12가길",
+      "xy": [
+        504.855,
+        385.607
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41558790,126.98819377",
+      "estimate": {
+        "pan": 266.0,
+        "obliquity": 4.0,
+        "distanceM": 10.1,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211888043&pan=359.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497404.0&urlY=1087845.0",
+      "panoid": "1211888043",
+      "redirectLocal": [
+        511.6,
+        388.0
+      ],
+      "redirectSight": {
+        "pan": 259.5,
+        "obliquity": 10.4,
+        "distanceM": 17.11,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211888043&pan=259.5&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 24,
+      "past": false,
+      "endpointPan": [
+        233.92,
+        289.76
+      ],
+      "apparentWidthDeg": 55.84,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 63.214,
+      "meanWallGroundM": 62.916,
+      "tiltUpperThird": -34.8,
+      "cameraParallaxM": 7.16,
+      "locationKind": "도로명 중심선 부근",
+      "observation": {
+        "month": "2026-06",
+        "result": "동측 CU 표지, 주황색과 검은색 차양 및 6열 창 확인"
+      }
+    },
+    {
+      "id": "B_13131",
+      "address": "과천대로12다길 7",
+      "targetLineLocal": [
+        [
+          488.818,
+          375.742
+        ],
+        [
+          494.785,
+          375.747
+        ]
+      ],
+      "frontFacingPan": 360.0,
+      "road": "과천대로12길",
+      "xy": [
+        490.974,
+        341.372
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41518932,126.98803703",
+      "estimate": {
+        "pan": 1.4,
+        "obliquity": 1.4,
+        "distanceM": 34.38,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211805688&pan=94.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497361.0&urlY=1087723.0",
+      "panoid": "1211805688",
+      "redirectLocal": [
+        494.4,
+        339.2
+      ],
+      "redirectSight": {
+        "pan": 355.9,
+        "obliquity": 4.0,
+        "distanceM": 36.64,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211805688&pan=355.9&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 25,
+      "past": false,
+      "endpointPan": [
+        351.31,
+        0.6
+      ],
+      "apparentWidthDeg": 9.29,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 69.107,
+      "meanWallGroundM": 63.709,
+      "tiltUpperThird": -10.5,
+      "cameraParallaxM": 4.06,
+      "locationKind": "도로명 중심선 부근",
+      "observation": {
+        "month": "2026-06",
+        "result": "남측 CU 띠와 좁은 창 확인. 차량과 임시 시설 뒤로 저층 가림"
+      }
+    },
+    {
+      "id": "B_13131",
+      "address": "과천대로12다길 7",
+      "targetLineLocal": [
+        [
+          494.785,
+          375.747
+        ],
+        [
+          494.769,
+          394.045
+        ]
+      ],
+      "frontFacingPan": 269.9,
+      "road": "과천대로12가길",
+      "xy": [
+        504.821,
+        370.607
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41545275,126.98819341",
+      "estimate": {
+        "pan": 324.9,
+        "obliquity": 54.9,
+        "distanceM": 17.47,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211888037&pan=0.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497404.0&urlY=1087795.0",
+      "panoid": "1211888037",
+      "redirectLocal": [
+        511.6,
+        368.0
+      ],
+      "redirectSight": {
+        "pan": 315.1,
+        "obliquity": 45.2,
+        "distanceM": 23.84,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211888037&pan=315.1&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 24,
+      "past": false,
+      "endpointPan": [
+        294.74,
+        327.13
+      ],
+      "apparentWidthDeg": 32.39,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 64.616,
+      "meanWallGroundM": 62.916,
+      "tiltUpperThird": -23.8,
+      "cameraParallaxM": 7.26,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          444.127,
+          412.556
+        ],
+        [
+          444.127,
+          398.314
+        ]
+      ],
+      "frontFacingPan": 90.0,
+      "road": "과천대로12나길",
+      "xy": [
+        415.868,
+        420.014
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41589781,126.98718850",
+      "estimate": {
+        "pan": 117.3,
+        "obliquity": 27.3,
+        "distanceM": 31.8,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808504&pan=92.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497172.0&urlY=1087929.0",
+      "panoid": "1211808504",
+      "redirectLocal": [
+        418.8,
+        421.6
+      ],
+      "redirectSight": {
+        "pan": 122.5,
+        "obliquity": 32.5,
+        "distanceM": 30.05,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808504&pan=122.5&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 7,
+      "past": false,
+      "endpointPan": [
+        109.65,
+        132.6
+      ],
+      "apparentWidthDeg": 22.94,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 65.519,
+      "meanWallGroundM": 64.149,
+      "tiltUpperThird": -17.6,
+      "cameraParallaxM": 3.33,
+      "locationKind": "도로명 중심선 부근",
+      "observation": {
+        "month": "2026-06",
+        "result": "공사 가림막에 가려 저층 판독 보류"
+      }
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          444.127,
+          412.556
+        ],
+        [
+          444.127,
+          398.314
+        ]
+      ],
+      "frontFacingPan": 90.0,
+      "road": "수직 보조 투영 14m",
+      "xy": [
+        430.127,
+        405.435
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41576647,126.98734960",
+      "estimate": {
+        "pan": 90.0,
+        "obliquity": 0.0,
+        "distanceM": 14.0,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808506&pan=92.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497197.0&urlY=1087928.0",
+      "panoid": "1211808506",
+      "redirectLocal": [
+        428.8,
+        421.2
+      ],
+      "redirectSight": {
+        "pan": 135.8,
+        "obliquity": 45.8,
+        "distanceM": 21.99,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808506&pan=135.8&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 7,
+      "past": false,
+      "endpointPan": [
+        119.42,
+        146.19
+      ],
+      "apparentWidthDeg": 26.77,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 65.348,
+      "meanWallGroundM": 64.149,
+      "tiltUpperThird": -23.8,
+      "cameraParallaxM": 15.82,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음.",
+      "observation": {
+        "month": "2026-06",
+        "result": "공사 중인 이웃 건물 뒤로 옆면 일부만 보임"
+      }
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          444.127,
+          398.314
+        ],
+        [
+          455.501,
+          398.314
+        ]
+      ],
+      "frontFacingPan": 0.0,
+      "road": "과천대로12다길",
+      "xy": [
+        389.373,
+        373.951
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41548274,126.98688928",
+      "estimate": {
+        "pan": 68.0,
+        "obliquity": 68.0,
+        "distanceM": 65.17,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808539&pan=92.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497108.0&urlY=1087810.0",
+      "panoid": "1211808539",
+      "redirectLocal": [
+        393.2,
+        374.0
+      ],
+      "redirectSight": {
+        "pan": 66.8,
+        "obliquity": 66.8,
+        "distanceM": 61.61,
+        "clear": 20,
+        "blockedFromLeft": [
+          20
+        ],
+        "blockers": [
+          "B_13531"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211808539&pan=66.8&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 4,
+      "past": false,
+      "endpointPan": [
+        64.48,
+        68.68
+      ],
+      "apparentWidthDeg": 4.2,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {
+        "B_13531": {
+          "address": "과천대로12다길 16",
+          "name": "THE SOUTH",
+          "height": 14.86,
+          "firstIntersectionsLocal": [
+            [
+              444.199,
+              394.05
+            ]
+          ]
+        }
+      },
+      "cameraHeightM": 69.501,
+      "meanWallGroundM": 64.46,
+      "tiltUpperThird": -5.5,
+      "cameraParallaxM": 3.83,
+      "locationKind": "도로명 중심선 부근",
+      "observation": {
+        "month": "2026-06",
+        "result": "전경의 다른 동과 구별하기 어려워 후면 개구부 판독 보류"
+      }
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          455.501,
+          398.314
+        ],
+        [
+          455.501,
+          412.556
+        ]
+      ],
+      "frontFacingPan": 270.0,
+      "road": "과천대로12나길",
+      "xy": [
+        460.863,
+        419.336
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41589175,126.98769678",
+      "estimate": {
+        "pan": 201.1,
+        "obliquity": 68.9,
+        "distanceM": 14.9,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808512&pan=94.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497272.0&urlY=1087923.0",
+      "panoid": "1211808512",
+      "redirectLocal": [
+        458.8,
+        419.2
+      ],
+      "redirectSight": {
+        "pan": 193.5,
+        "obliquity": 76.5,
+        "distanceM": 14.15,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808512&pan=193.5&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 3,
+      "past": false,
+      "endpointPan": [
+        188.98,
+        206.41
+      ],
+      "apparentWidthDeg": 17.43,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {},
+      "cameraHeightM": 64.743,
+      "meanWallGroundM": 63.798,
+      "tiltUpperThird": -35.2,
+      "cameraParallaxM": 2.07,
+      "locationKind": "도로명 중심선 부근"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "B_13131",
+      "address": "과천대로12다길 7",
+      "targetLineLocal": [
+        [
+          494.769,
+          394.045
+        ],
+        [
+          485.474,
+          394.037
+        ]
+      ],
+      "frontFacingPan": 180.0,
+      "road": "과천대로12다길",
+      "xy": [
+        477.361,
+        397.852
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41569819,126.98788317",
+      "estimate": {
+        "pan": 106.6,
+        "obliquity": 73.3,
+        "distanceM": 13.32,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808561&pan=358.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087880.0",
+      "panoid": "1211808561",
+      "redirectLocal": [
+        479.6,
+        402.0
+      ],
+      "redirectSight": {
+        "pan": 127.1,
+        "obliquity": 52.8,
+        "distanceM": 13.19,
+        "clear": 1,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "blockers": [
+          "B_12071"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211808561&pan=127.1&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 21,
+      "past": false,
+      "endpointPan": [
+        117.67,
+        143.59
+      ],
+      "apparentWidthDeg": 25.91,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {
+        "B_12071": {
+          "address": "과천대로12다길 3",
+          "name": "다온당라이프",
+          "height": 17.1,
+          "firstIntersectionsLocal": [
+            [
+              483.674,
+              399.81
+            ],
+            [
+              483.674,
+              399.745
+            ],
+            [
+              483.674,
+              399.675
+            ],
+            [
+              483.674,
+              399.602
+            ],
+            [
+              483.674,
+              399.523
+            ],
+            [
+              483.674,
+              399.439
+            ],
+            [
+              483.674,
+              399.349
+            ],
+            [
+              483.675,
+              399.253
+            ],
+            [
+              483.675,
+              399.15
+            ],
+            [
+              483.675,
+              399.038
+            ],
+            [
+              483.675,
+              398.917
+            ],
+            [
+              483.675,
+              398.786
+            ],
+            [
+              483.676,
+              398.644
+            ],
+            [
+              483.676,
+              398.488
+            ],
+            [
+              483.676,
+              398.317
+            ],
+            [
+              483.677,
+              398.129
+            ],
+            [
+              483.677,
+              397.92
+            ],
+            [
+              483.678,
+              397.688
+            ],
+            [
+              483.678,
+              397.428
+            ],
+            [
+              483.679,
+              397.134
+            ]
+          ]
+        }
+      },
+      "cameraHeightM": 64.358,
+      "meanWallGroundM": 62.407,
+      "tiltUpperThird": -37.8,
+      "cameraParallaxM": 4.71,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          444.127,
+          398.314
+        ],
+        [
+          455.501,
+          398.314
+        ]
+      ],
+      "frontFacingPan": 0.0,
+      "road": "과천대로12다길",
+      "xy": [
+        477.361,
+        394.852
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41567116,126.98788318",
+      "estimate": {
+        "pan": 277.2,
+        "obliquity": 82.8,
+        "distanceM": 27.76,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808559&pan=1.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087855.0",
+      "panoid": "1211808559",
+      "redirectLocal": [
+        479.6,
+        392.0
+      ],
+      "redirectSight": {
+        "pan": 282.0,
+        "obliquity": 78.0,
+        "distanceM": 30.45,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_13274"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211808559&pan=282.0&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 4,
+      "past": false,
+      "endpointPan": [
+        280.09,
+        284.68
+      ],
+      "apparentWidthDeg": 4.59,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {
+        "B_13274": {
+          "address": "과천대로12다길 6",
+          "name": "과천지식정보타운 단독1-1-12",
+          "height": 16.021,
+          "firstIntersectionsLocal": [
+            [
+              471.125,
+              393.528
+            ],
+            [
+              471.125,
+              393.551
+            ],
+            [
+              471.125,
+              393.575
+            ],
+            [
+              471.125,
+              393.6
+            ],
+            [
+              471.125,
+              393.625
+            ],
+            [
+              471.125,
+              393.651
+            ],
+            [
+              471.125,
+              393.679
+            ],
+            [
+              471.125,
+              393.707
+            ],
+            [
+              471.125,
+              393.736
+            ],
+            [
+              471.125,
+              393.765
+            ],
+            [
+              471.125,
+              393.796
+            ],
+            [
+              471.125,
+              393.829
+            ],
+            [
+              471.125,
+              393.862
+            ],
+            [
+              471.125,
+              393.896
+            ],
+            [
+              471.125,
+              393.932
+            ],
+            [
+              471.126,
+              393.969
+            ],
+            [
+              471.126,
+              394.008
+            ],
+            [
+              471.126,
+              394.048
+            ],
+            [
+              471.126,
+              394.09
+            ],
+            [
+              471.126,
+              394.134
+            ],
+            [
+              471.126,
+              394.179
+            ]
+          ]
+        }
+      },
+      "cameraHeightM": 65.162,
+      "meanWallGroundM": 64.46,
+      "tiltUpperThird": -18.6,
+      "cameraParallaxM": 3.63,
+      "locationKind": "도로명 중심선 부근"
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          444.127,
+          398.314
+        ],
+        [
+          455.501,
+          398.314
+        ]
+      ],
+      "frontFacingPan": 0.0,
+      "road": "수직 보조 투영 14m",
+      "xy": [
+        449.814,
+        384.314
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41557618,126.98757202",
+      "estimate": {
+        "pan": 0.0,
+        "obliquity": 0.0,
+        "distanceM": 14.0,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_13531"
+        ]
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808551&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497259.0&urlY=1087809.0",
+      "panoid": "1211808551",
+      "redirectLocal": [
+        453.6,
+        373.6
+      ],
+      "redirectSight": {
+        "pan": 351.3,
+        "obliquity": 8.7,
+        "distanceM": 25.0,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_13531"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211808551&pan=351.3&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 4,
+      "past": true,
+      "endpointPan": [
+        339.03,
+        4.4
+      ],
+      "apparentWidthDeg": 25.37,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {
+        "B_13531": {
+          "address": "과천대로12다길 16",
+          "name": "THE SOUTH",
+          "height": 14.86,
+          "firstIntersectionsLocal": [
+            [
+              450.729,
+              381.467
+            ],
+            [
+              450.896,
+              381.468
+            ],
+            [
+              451.062,
+              381.468
+            ],
+            [
+              451.229,
+              381.468
+            ],
+            [
+              451.395,
+              381.469
+            ],
+            [
+              451.562,
+              381.469
+            ],
+            [
+              451.728,
+              381.469
+            ],
+            [
+              451.895,
+              381.47
+            ],
+            [
+              452.061,
+              381.47
+            ],
+            [
+              452.228,
+              381.47
+            ],
+            [
+              452.394,
+              381.471
+            ],
+            [
+              452.561,
+              381.471
+            ],
+            [
+              452.727,
+              381.471
+            ],
+            [
+              452.894,
+              381.472
+            ],
+            [
+              453.061,
+              381.472
+            ],
+            [
+              453.227,
+              381.472
+            ],
+            [
+              453.394,
+              381.473
+            ],
+            [
+              453.561,
+              381.473
+            ],
+            [
+              453.727,
+              381.473
+            ],
+            [
+              453.894,
+              381.474
+            ],
+            [
+              454.061,
+              381.474
+            ]
+          ]
+        }
+      },
+      "cameraHeightM": 69.165,
+      "meanWallGroundM": 64.46,
+      "tiltUpperThird": -14.0,
+      "cameraParallaxM": 11.36,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음."
+    },
+    {
+      "id": "B_12235",
+      "address": "과천대로12나길 11",
+      "targetLineLocal": [
+        [
+          455.501,
+          398.314
+        ],
+        [
+          455.501,
+          412.556
+        ]
+      ],
+      "frontFacingPan": 270.0,
+      "road": "수직 보조 투영 14m",
+      "xy": [
+        469.501,
+        405.435
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41576651,126.98779438",
+      "estimate": {
+        "pan": 270.0,
+        "obliquity": 0.0,
+        "distanceM": 14.0,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_14034"
+        ]
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808561&pan=358.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087880.0",
+      "panoid": "1211808561",
+      "redirectLocal": [
+        479.6,
+        402.0
+      ],
+      "redirectSight": {
+        "pan": 278.1,
+        "obliquity": 8.1,
+        "distanceM": 24.34,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_14034"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211808561&pan=278.1&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 3,
+      "past": false,
+      "endpointPan": [
+        261.3,
+        293.65
+      ],
+      "apparentWidthDeg": 32.35,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {
+        "B_14034": {
+          "address": "과천대로12나길 9",
+          "name": "과천대로12나길 9",
+          "height": 17.45,
+          "firstIntersectionsLocal": [
+            [
+              470.922,
+              400.878
+            ],
+            [
+              470.909,
+              401.112
+            ],
+            [
+              470.895,
+              401.348
+            ],
+            [
+              470.882,
+              401.584
+            ],
+            [
+              470.869,
+              401.82
+            ],
+            [
+              470.855,
+              402.058
+            ],
+            [
+              470.842,
+              402.296
+            ],
+            [
+              470.828,
+              402.535
+            ],
+            [
+              470.814,
+              402.775
+            ],
+            [
+              470.801,
+              403.015
+            ],
+            [
+              470.787,
+              403.256
+            ],
+            [
+              470.773,
+              403.498
+            ],
+            [
+              470.759,
+              403.741
+            ],
+            [
+              470.746,
+              403.984
+            ],
+            [
+              470.732,
+              404.228
+            ],
+            [
+              470.718,
+              404.473
+            ],
+            [
+              470.704,
+              404.719
+            ],
+            [
+              470.69,
+              404.966
+            ],
+            [
+              470.676,
+              405.213
+            ],
+            [
+              470.662,
+              405.461
+            ],
+            [
+              470.648,
+              405.71
+            ]
+          ]
+        }
+      },
+      "cameraHeightM": 64.358,
+      "meanWallGroundM": 63.798,
+      "tiltUpperThird": -23.1,
+      "cameraParallaxM": 10.67,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음."
+    },
+    {
+      "id": "B_13131",
+      "address": "과천대로12다길 7",
+      "targetLineLocal": [
+        [
+          494.769,
+          394.045
+        ],
+        [
+          485.474,
+          394.037
+        ]
+      ],
+      "frontFacingPan": 180.0,
+      "road": "수직 보조 투영 14m",
+      "xy": [
+        490.109,
+        408.041
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41579002,126.98802717",
+      "estimate": {
+        "pan": 180.0,
+        "obliquity": 0.0,
+        "distanceM": 14.0,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_12071"
+        ]
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808518&pan=91.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497347.0&urlY=1087920.0",
+      "panoid": "1211808518",
+      "redirectLocal": [
+        488.8,
+        418.0
+      ],
+      "redirectSight": {
+        "pan": 176.8,
+        "obliquity": 3.1,
+        "distanceM": 24.0,
+        "clear": 0,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "blockers": [
+          "B_12071"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211808518&pan=176.8&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "edge": 21,
+      "past": false,
+      "endpointPan": [
+        166.01,
+        187.9
+      ],
+      "apparentWidthDeg": 21.89,
+      "treeSamples": [],
+      "canopyZones": [],
+      "terrainRiskByHeightM": {
+        "1.6": [],
+        "5": [],
+        "12": []
+      },
+      "blockers": {
+        "B_12071": {
+          "address": "과천대로12다길 3",
+          "name": "다온당라이프",
+          "height": 17.1,
+          "firstIntersectionsLocal": [
+            [
+              489.85,
+              413.505
+            ],
+            [
+              489.77,
+              413.505
+            ],
+            [
+              489.69,
+              413.505
+            ],
+            [
+              489.61,
+              413.504
+            ],
+            [
+              489.529,
+              413.504
+            ],
+            [
+              489.449,
+              413.504
+            ],
+            [
+              489.369,
+              413.504
+            ],
+            [
+              489.289,
+              413.504
+            ],
+            [
+              489.208,
+              413.504
+            ],
+            [
+              489.128,
+              413.504
+            ],
+            [
+              489.048,
+              413.503
+            ],
+            [
+              488.968,
+              413.503
+            ],
+            [
+              488.888,
+              413.503
+            ],
+            [
+              488.807,
+              413.503
+            ],
+            [
+              488.727,
+              413.503
+            ],
+            [
+              488.647,
+              413.503
+            ],
+            [
+              488.567,
+              413.502
+            ],
+            [
+              488.486,
+              413.502
+            ],
+            [
+              488.406,
+              413.502
+            ],
+            [
+              488.326,
+              413.502
+            ],
+            [
+              488.245,
+              413.502
+            ]
+          ]
+        }
+      },
+      "cameraHeightM": 62.912,
+      "meanWallGroundM": 62.407,
+      "tiltUpperThird": -26.0,
+      "cameraParallaxM": 10.04,
+      "locationKind": "카카오 리디렉션의 위치. 이 도로명으로 단정하지 않음."
+    }
+  ],
+  "originalSurveyChecks": [
+    {
+      "id": "B_11671",
+      "streetSurvey": "https://map.kakao.com/link/roadview/37.40740966,126.97990867",
+      "recordedPanorama": "1211808737",
+      "redirect": "https://map.kakao.com/?panoid=1211808737&pan=282.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495561.0&urlY=1085574.0",
+      "idMatch": true,
+      "local": [
+        -225.6,
+        -520.4
+      ],
+      "panToCentroid": 197.81,
+      "streetPan": 198,
+      "axisHits": [
+        [
+          18.36,
+          "B_11671"
+        ]
+      ]
+    },
+    {
+      "id": "B_11831",
+      "streetSurvey": "https://map.kakao.com/link/roadview/37.40732997,126.98037252",
+      "recordedPanorama": "1211808729",
+      "redirect": "https://map.kakao.com/?panoid=1211808729&pan=282.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495659.0&urlY=1085553.0",
+      "idMatch": true,
+      "local": [
+        -186.4,
+        -528.8
+      ],
+      "panToCentroid": 194.02,
+      "streetPan": 194,
+      "axisHits": [
+        [
+          18.43,
+          "B_11831"
+        ]
+      ]
+    },
+    {
+      "id": "B_13131",
+      "streetSurvey": "https://map.kakao.com/link/roadview/37.41558203,126.98788320",
+      "recordedPanorama": "1211808557",
+      "redirect": "https://map.kakao.com/?panoid=1211808557&pan=12.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087830.0",
+      "idMatch": true,
+      "local": [
+        478.8,
+        382.0
+      ],
+      "panToCentroid": 75.19,
+      "streetPan": 75,
+      "axisHits": [
+        [
+          6.08,
+          "B_13131"
+        ]
+      ]
+    },
+    {
+      "id": "B_12235",
+      "streetSurvey": "https://map.kakao.com/link/roadview/37.41589321,126.98757436",
+      "recordedPanorama": "1211808510",
+      "redirect": "https://map.kakao.com/?panoid=1211808510&pan=93.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497247.0&urlY=1087924.0",
+      "idMatch": true,
+      "local": [
+        448.8,
+        419.6
+      ],
+      "panToCentroid": 175.91,
+      "streetPan": 176,
+      "axisHits": [
+        [
+          7.06,
+          "B_12235"
+        ],
+        [
+          25.47,
+          "B_13531"
+        ]
+      ]
+    }
+  ],
+  "sourceNotes": [
+    "펄어비스 기존 카카오 1211808668은 북서쪽 광장만 확인했다. 남쪽으로 덧붙인 두 시점은 별도의 도로 링크 리디렉션에서 얻었으며 피사체 자체는 영상 대조가 필요하다.",
+    "M타워 1211808721은 동측 모서리 확인용이다. 대상 변 15→14나 31→29의 바깥쪽 시선으로는 성립하지 않아 후면의 완성 기하를 이 사진만으로 결정할 수 없다. 현재 기록의 분양 평면과 사진 근거 구분을 유지한다.",
+    "EG빌딩 1211808551은 도로 앞 B_13531과 전부 중첩된다. 기존 보류가 타당하다. H7 북면 역시 인접 B_12071의 가림에 주의한다.",
+    "기존 조사 ID가 리디렉션과 다르면 좌표를 기존 사진의 실제 카메라 위치로 사용하지 않는다."
+  ]
+}

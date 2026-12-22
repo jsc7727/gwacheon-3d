@@ -1,0 +1,148 @@
+{
+  "B_13192": {
+    "note": "동쪽 INNOSPHERE 글자와 경사 기둥, 층별로 달라지는 세로 핀, 옥상 남동쪽 H 표시와 집열판 형태의 배열, 서편 저층부를 반영했습니다. 서쪽 벽은 추정입니다.",
+    "sign": "INNOSPHERE",
+    "roof": "naver"
+  },
+  "B_12873": {
+    "note": "북측 별동의 백색 세로 패널과 어두운 개구부, 동쪽 하부 환기 그릴, 옥상 두 설비열과 배관을 참고했습니다. 남측 글자는 설계사 사진을 기준으로 배치했습니다.",
+    "sign": "gabia",
+    "roof": "naver",
+    "otherViews": [
+      [
+        "북측 일부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805308&pan=203&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805326&pan=226&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ]
+  },
+  "B_11211": {
+    "note": "위성영상에서 보이는 네 묶음의 팬과 중앙 옥탑, 남쪽 작은 유리 덮개를 참고했습니다. 팬 개수와 설비 높이는 추정입니다.",
+    "roof": "naver"
+  },
+  "B_13454": {
+    "note": "북쪽 어두운 석재 기단과 검은 캐노피의 GF 문자, 왼쪽의 주차 표식을 참고했습니다. 남쪽은 인접 동에 가려졌습니다.",
+    "sign": "GF"
+  },
+  "B_12096": {
+    "sign": "갈현파크뷰 · TIGER VAPE",
+    "note": "금색 건물명과 검은 표찰, 옆 점포의 빨간 간판과 황동색 현관 프레임을 반영했습니다."
+  },
+  "B_8311": {
+    "sign": "숲속하우스",
+    "note": "상층 오른쪽에 밝은 글자를 세로로 배치하고 기단을 어두운 석재로 구분했습니다."
+  },
+  "B_12235": {
+    "sign": "과천검도관",
+    "note": "저층 상부 흰색 돌출 간판의 검은 글자와 작은 붉은 사각형을 반영했습니다."
+  },
+  "B_3113": {
+    "sign": "T Station · 티스테이션 수입차 특화점",
+    "note": "박공 정면 상호, 검은색 광고판과 정비소 주황색 차양 모서리를 참고했습니다."
+  },
+  "B_12473": {
+    "sign": "Nice to CU",
+    "note": "북측 1층 보라색 간판과 세로창 세 열, 최상층의 좁은 가로창과 아치창을 반영했습니다."
+  },
+  "B_13131": {
+    "sign": "Nice to CU",
+    "note": "서쪽 저층 점포의 보라색 바탕과 연두색 띠"
+  },
+  "B_11051": {
+    "sign": "Nice to CU · 동화",
+    "note": "찬우물로 쪽 연두색 띠와 옆 청록색 점포 간판"
+  },
+  "B_11871": {
+    "sign": "가일 · GS25",
+    "note": "모서리 양면의 보라색·파란색 차양과 돌출 문자"
+  },
+  "B_447": {
+    "sign": "애니카랜드",
+    "note": "밝은 바탕의 파란 문자와 가로형 판재"
+  },
+  "B_13054": {
+    "sign": "복만당",
+    "note": "짙은 연속 차양 위 미색 표찰",
+    "addressSource": "https://dining.ayo.pe.kr/restaurant/6a504a1bf600bb603f56d2549c587d60"
+  },
+  "B_6359": {
+    "sign": "돈우리가든",
+    "note": "돌출 문자와 2층의 열린 테라스, 검정 난간과 상부 보를 반영했습니다. 테라스 깊이와 후면은 추정입니다.",
+    "addressSource": "https://db114.kr/place/food/view/F22_3970000_3970000-101-2024-00097"
+  },
+  "B_3034": {
+    "sign": "현장식당",
+    "note": "입구 위 노란 바탕의 빨간 글자"
+  },
+  "B_3552": {
+    "sign": "점심특선",
+    "note": "박공 아래 흰 현수막을 참고했습니다. 행사 가격은 생략했습니다."
+  },
+  "B_12151": {
+    "sign": "KSIGN",
+    "note": "동쪽 유리 로비의 검은 캐노피와 밝은 상호",
+    "otherViews": [
+      [
+        "동측 로비",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=286&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ]
+  },
+  "B_12811": {
+    "sign": "광동제약",
+    "note": "남쪽 로비의 흰 사각 프레임과 붉은 표지",
+    "otherViews": [
+      [
+        "남측 로비",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802838&pan=15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ]
+  },
+  "B_11551": {
+    "note": "건설사 기준 지상 15층 업무동과 수변 저층부를 구분했다. 지도상의 두 동 지붕은 각각 대장 높이 68.89m를 유지하고, 낮은 날개 높이는 2층 9.2m로 추정했다.",
+    "otherViews": [
+      [
+        "DL이앤씨 사업개요",
+        "확인 2026-12",
+        "https://www.dlenc.co.kr/m/acpt/constructionView.do?cd_mnu=KM016%3F&projectcode=180051"
+      ],
+      [
+        "저층 상가와 층별 도면",
+        "확인 2026-12",
+        "https://e-model.co.kr/properties/gwacheon-dtechtower/"
+      ]
+    ]
+  },
+  "B_11552": {
+    "note": "건설사 기준 지상 15층 업무동과 수변 저층부를 구분했다. 지도상의 두 동 지붕은 각각 대장 높이 68.89m를 유지하고, 낮은 날개 높이는 2층 9.2m로 추정했다.",
+    "otherViews": [
+      [
+        "DL이앤씨 사업개요",
+        "확인 2026-12",
+        "https://www.dlenc.co.kr/m/acpt/constructionView.do?cd_mnu=KM016%3F&projectcode=180051"
+      ],
+      [
+        "저층 상가와 층별 도면",
+        "확인 2026-12",
+        "https://e-model.co.kr/properties/gwacheon-dtechtower/"
+      ]
+    ]
+  },
+  "B_12091": {
+    "note": "중앙 야외정원의 외곽과 지붕의 개구를 대조했다. 실제 B1 정원은 모형의 연속 지표면을 뚫지 않도록 지반 위 0.4m에 표시했다. 안쪽 커튼월, 식재와 바닥 높이는 추정이다.",
+    "otherViews": [
+      [
+        "스퀘어가든과 옥상 정원",
+        "과천시 공개 자료",
+        "https://www.welfarehello.com/community/hometownNews/f756084f-fb22-431b-a33e-03a7afb96f7e"
+      ]
+    ]
+  }
+}

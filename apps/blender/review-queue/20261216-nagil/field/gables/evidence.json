@@ -1,0 +1,608 @@
+{
+  "batch": "20261216-nagil",
+  "sourceRevision": "r1",
+  "asOf": "2026-12-17",
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "inputs": {
+    "apps/blender/review-queue/20261216-nagil/r1/queue.json": "63bc475c731e7303bbd8fead5c35edf0811aaef5303bd70a4ff8c482f5c27fbd",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/nagil_gables.py": "aed5f31db32b2ab426756dbb3a0641dfb065e48c78440de9c025a20db2df3698",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/nagil-gables-review.json": "6d88f1c3b2674a6f3fa9c09c6c84e177b10d543da95a78e1347dcf8f96e9ca1a",
+    "apps/blender/review-queue/20261216-nagil/r1/B_13391.blend": "5d0def5f87016ea620369fdf23620718c87d174c3b214922c362c2d47ffdbd61",
+    "apps/blender/review-queue/20261216-nagil/r1/B_14234.blend": "526f847d81ee85ab2b1045bdf546efd4bbd90dfb678e341d1edd5f4821c728b7",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/daondang.py": "917fc4e29d7546b1af63a8fca60962df5b414ebd2bd00fdaa5431f674cbf455d",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/gail_fronts.py": "5ca4f17672053086101d0de8ee912280e27ee06ab7bd620a47bbaa0da199476b",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/gail_houses.py": "c9d3a1aa106ed281654b45a47489bf70213be7d20057f0e5c3f94832b4680601",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/lane6_shops.py": "9aa5a6987a1e5abf2366e0e26bec6ec65600312df6b7390fe55797561150b13c",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/lane12_panels.py": "309a87200eac333286ac8c08ea14d2fef63f75a75643288f28e472e1f5cbe17c",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/lane7d.py": "0385155ffd430c3759fc8525816aefa6ea47867afe5662b5ec6ecd615da33714",
+    "apps/blender/review-queue/20261216-nagil/r1/sources/two_lanes.py": "e4015f88d8b77ecdedacdea60036e8366b2f07c2a3df864fbd655c58af94faf9",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450"
+  },
+  "candidateSHA256": {
+    "nagil_gables.py": "2e7517cc81481e3ae9d5e53eb7c5439185fbbba33108a140bff0999d1146f1de",
+    "nagil-gables-review.json": "484565f193eba2dc7c33e2c2529f1d4c35365ade9378ccd05df6cf2b55ac3422",
+    "check.py": "4cc4c5d5cc0f816511f8c6d597e7e35f5c0373db00fe8afd4caf633995e20cbc"
+  },
+  "publicRecordLimits": "헤이집·집품·주소 목록은 건물 식별용이다. 집품 두 페이지의 대표 이미지 주소가 같고 HTML 이미지 설명이 NOTTINGHILL이어서 대상 외관 판독에서 제외했다. 재조회한 헤이집 HTML 해시는 r1 보관 시점과 달라 두 값을 모두 보존했다.",
+  "newGlyphs": [],
+  "obstacleChanges": [],
+  "records": {
+    "B_13391": {
+      "views": [
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=150&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "cf018393e9cdc75f49e3f86bff9ecfe5d3f62edad9e3f21219a2ca05623361a1",
+          "bytes": 258611,
+          "read": "129호 모서리 선홈통, 측면 창과 검은 세로 띠, 하부 계량기와 수직관"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=150&tilt=-6&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "cccff2152041e9599452a19756593a4ae7c225ddded834fa52ca1f79e214e095",
+          "bytes": 259860,
+          "read": "129호 정면 높인 작은 창 하단과 오른쪽 문, 북서 측면의 창 상하 간격"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808065&pan=207&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "800e1ddd7e9ccf9e4cda74ffd1284694ca2021147bf71b47762baf15423deca7",
+          "bytes": 271484,
+          "read": "박공 왼쪽 삼각창과 오른쪽 세로띠의 위치 및 밝은 측면 타일"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808065&pan=207&tilt=-27&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "3c2d7b2db12664bf35e8c60a280c8298b64a11e78596d1926e14088ea8436e12",
+          "bytes": 222137,
+          "read": "정면의 박공·검은 수평 띠, 한쪽으로 치우친 상층 창과 주 출입 유리"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=182&tilt=-3&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "19f208b06567962b13aa1927e1bd8f5f06048c214b572123160595ba88416316",
+          "bytes": 282647,
+          "read": "북서 귀의 수직관과 전면 하부의 유리 영역·검은 명판"
+        },
+        {
+          "provider": "네이버 거리뷰",
+          "captured": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=tclE1w6jX9t_jP3TcPou7Q,156,14,80,Float",
+          "sha256": "efa734f20b3fa2d0047f75ec3dc23bacb9d05cca29b53350cdbcc161f56e711d",
+          "bytes": 223979,
+          "read": "세로 검은 창 띠 두 열과 그 뒤 작은 창 한 열, 측면 다락창과 배관·계량기, 꺾이는 끝의 작은 수평창"
+        }
+      ],
+      "publicRecords": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108350003",
+          "bytes": 66497,
+          "sha256": "9f031000fcae765c8b61e82a54475a0fb1b5b4d2aec8c91e3b76b25df6fb6151",
+          "return": 0
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/zip/13824",
+          "bytes": 221758,
+          "sha256": "ef6e152bf46cdc26b3e2d0d89d794bf7d5856d041c0480f61f3f2d119b69e027",
+          "return": 0
+        },
+        {
+          "url": "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-%EC%B6%94%EC%9B%90%EC%9E%AC/0vjcj7",
+          "bytes": 313775,
+          "sha256": "3a9cdf1995451bc967704427b1e2a0003d417b8b2c5bca685cb26492ab70f0fd",
+          "return": 0
+        }
+      ],
+      "frontStudy": {
+        "wallPixels": [
+          [
+            356,
+            320
+          ],
+          [
+            493,
+            322
+          ],
+          [
+            482,
+            464
+          ],
+          [
+            336,
+            461
+          ]
+        ],
+        "topPixel": [
+          428,
+          276
+        ],
+        "wallReferenceHeightM": 9.293,
+        "limits": "정면 판독용 네 모서리와 대장 최고점을 사용한 단일평면 비례. 기단 아래 14cm 가정. 돌출·후퇴나 거리뷰 왜곡은 미보정.",
+        "rectangles": {
+          "gableBandL": {
+            "pixels": [
+              365,
+              395,
+              317,
+              440
+            ],
+            "low": [
+              1.725,
+              1.223
+            ],
+            "high": [
+              2.704,
+              9.547
+            ]
+          },
+          "gableBandR": {
+            "pixels": [
+              446,
+              462,
+              321,
+              422
+            ],
+            "low": [
+              6.964,
+              2.477
+            ],
+            "high": [
+              7.409,
+              9.332
+            ]
+          },
+          "leftLow": {
+            "pixels": [
+              356,
+              383,
+              421,
+              440
+            ],
+            "low": [
+              1.129,
+              1.211
+            ],
+            "high": [
+              2.762,
+              2.465
+            ]
+          },
+          "door": {
+            "pixels": [
+              431,
+              466,
+              424,
+              462
+            ],
+            "low": [
+              6.233,
+              -0.081
+            ],
+            "high": [
+              8.303,
+              2.373
+            ]
+          },
+          "band": {
+            "pixels": [
+              385,
+              480,
+              417,
+              426
+            ],
+            "low": [
+              2.936,
+              2.145
+            ],
+            "high": [
+              9.194,
+              2.842
+            ]
+          },
+          "left2": {
+            "pixels": [
+              362,
+              390,
+              379,
+              395
+            ],
+            "low": [
+              1.126,
+              4.145
+            ],
+            "high": [
+              2.886,
+              5.247
+            ]
+          },
+          "left3": {
+            "pixels": [
+              370,
+              398,
+              333,
+              355
+            ],
+            "low": [
+              1.307,
+              6.858
+            ],
+            "high": [
+              3.05,
+              8.418
+            ]
+          },
+          "right2": {
+            "pixels": [
+              443,
+              459,
+              383,
+              402
+            ],
+            "low": [
+              6.636,
+              3.778
+            ],
+            "high": [
+              7.592,
+              5.058
+            ]
+          },
+          "right3": {
+            "pixels": [
+              446,
+              462,
+              341,
+              360
+            ],
+            "low": [
+              6.562,
+              6.599
+            ],
+            "high": [
+              7.536,
+              7.927
+            ]
+          }
+        },
+        "url": "https://map.kakao.com/?panoid=1211808065&pan=207&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      "numeric": {
+        "profile": "nagil_chuwonjae",
+        "baseAreaM2": 151.871975,
+        "preservedBaseVertices": 7,
+        "bodyMaxM": 12.56,
+        "generatedMaxM": 12.56,
+        "vertices": 9364,
+        "triangles": 10172,
+        "minTriangleAreaM2": 3e-05,
+        "embeddedCorners": 273,
+        "minimumGapM": -0.037415,
+        "roadClearanceM": 2.72028
+      }
+    },
+    "B_14234": {
+      "views": [
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=150&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "cf018393e9cdc75f49e3f86bff9ecfe5d3f62edad9e3f21219a2ca05623361a1",
+          "bytes": 258611,
+          "read": "미색 외벽 2·3층의 창 높이 차이와 주차부의 천장·짙은 가로 줄눈"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808065&pan=207&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "800e1ddd7e9ccf9e4cda74ffd1284694ca2021147bf71b47762baf15423deca7",
+          "bytes": 271484,
+          "read": "단차를 둔 경사판과 오른쪽 열린 난간, 수평 턱과 높이 다른 창"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808065&pan=207&tilt=-27&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "3c2d7b2db12664bf35e8c60a280c8298b64a11e78596d1926e14088ea8436e12",
+          "bytes": 222137,
+          "read": "정면 창 배열·출입구·차량 차폐, 지붕 앞쪽 금속판의 유효폭"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=182&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "cf8fba49a009feca71cf08f1c9e73c0cce9c81ca86c92c7adf6ebc9a5e2c77a4",
+          "bytes": 277875,
+          "read": "서로 다른 창 분할과 정면 오른쪽으로 돌출된 상층, 바닥에 닿는 어두운 기둥"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=182&tilt=-3&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "19f208b06567962b13aa1927e1bd8f5f06048c214b572123160595ba88416316",
+          "bytes": 282647,
+          "read": "주차 틈 좌측 밝은 수평 줄눈과 우측 하부 기둥, 문 옆에 붙은 어두운 판"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808061&pan=182&tilt=-29&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "2092abd1d3b92a1057500a9441b2a45512d293a93a9b9dda37cd32a4850999de",
+          "bytes": 224552,
+          "read": "세 개의 작은 밝은 돌기와 3층 귀퉁이 큰 창의 좌측 세로 분할"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808057&pan=139&tilt=-13&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "0eb0fa3ff52cfc54f53de58830384289215ccb47f291035eebbbd5c498295176",
+          "bytes": 278484,
+          "read": "북서쪽 밝은 무창 벽·두 높이의 돌기, 열린 주차부와 짙은 하부, 뒤쪽 낮은 단차"
+        },
+        {
+          "provider": "네이버 거리뷰",
+          "captured": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=tclE1w6jX9t_jP3TcPou7Q,-163,14,80,Float",
+          "sha256": "9b8cc938629859e7e1714c15e8d6fa84111af907446cf23516220d22f632a015",
+          "bytes": 198011,
+          "read": "좌측 검은 유리문, 우측 큰 창의 좁은 구획과 가로살, 얇은 상부 난간과 올라온 우측 벽체"
+        }
+      ],
+      "publicRecords": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108350004",
+          "bytes": 66370,
+          "sha256": "096901553fa6981dd5f39d9d9f147c30ae3bb80b6d5b56d57f80ac3037f9bc0b",
+          "return": 0
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/zip/13824",
+          "bytes": 221758,
+          "sha256": "ef6e152bf46cdc26b3e2d0d89d794bf7d5856d041c0480f61f3f2d119b69e027",
+          "return": 0
+        },
+        {
+          "url": "https://findby.co.kr/details/13824-412904860662-st-68ff899ae5c3a2f6c5f30d24",
+          "bytes": 85473,
+          "sha256": "5f5baee2bf5548ab69ed413087fed5c30d98f3afd45045503bbf235aad817cf5",
+          "return": 0
+        },
+        {
+          "url": "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-835-4/gk7t0t",
+          "sha256": "8b38f175850ea90210e639b0fc3e3cc56b701fbfa3b68630733f68902764a505",
+          "bytes": 311129
+        }
+      ],
+      "frontStudy": {
+        "wallPixels": [
+          [
+            577,
+            306
+          ],
+          [
+            754,
+            305
+          ],
+          [
+            765,
+            473
+          ],
+          [
+            571,
+            469
+          ]
+        ],
+        "topPixel": [
+          753,
+          278
+        ],
+        "wallReferenceHeightM": 11.641,
+        "limits": "정면 판독용 네 모서리와 대장 최고점을 사용한 단일평면 비례. 기단 아래 14cm 가정. 돌출·후퇴나 거리뷰 왜곡은 미보정.",
+        "rectangles": {
+          "upperL": {
+            "pixels": [
+              586,
+              600,
+              323,
+              358
+            ],
+            "low": [
+              0.689,
+              7.651
+            ],
+            "high": [
+              1.519,
+              10.304
+            ]
+          },
+          "upperML": {
+            "pixels": [
+              623,
+              650,
+              323,
+              340
+            ],
+            "low": [
+              2.997,
+              9.003
+            ],
+            "high": [
+              4.695,
+              10.293
+            ]
+          },
+          "upperMR": {
+            "pixels": [
+              673,
+              682,
+              324,
+              341
+            ],
+            "low": [
+              6.118,
+              8.928
+            ],
+            "high": [
+              6.699,
+              10.21
+            ]
+          },
+          "upperR": {
+            "pixels": [
+              705,
+              737,
+              323,
+              350
+            ],
+            "low": [
+              8.07,
+              8.261
+            ],
+            "high": [
+              10.101,
+              10.274
+            ]
+          },
+          "lowerL": {
+            "pixels": [
+              584,
+              598,
+              372,
+              391
+            ],
+            "low": [
+              0.628,
+              5.239
+            ],
+            "high": [
+              1.465,
+              6.622
+            ]
+          },
+          "lowerML": {
+            "pixels": [
+              630,
+              649,
+              373,
+              410
+            ],
+            "low": [
+              3.463,
+              3.926
+            ],
+            "high": [
+              4.617,
+              6.567
+            ]
+          },
+          "lowerMR": {
+            "pixels": [
+              673,
+              706,
+              373,
+              391
+            ],
+            "low": [
+              6.063,
+              5.29
+            ],
+            "high": [
+              8.08,
+              6.588
+            ]
+          },
+          "lowerR": {
+            "pixels": [
+              729,
+              739,
+              373,
+              392
+            ],
+            "low": [
+              9.404,
+              5.251
+            ],
+            "high": [
+              10.056,
+              6.6
+            ]
+          },
+          "door": {
+            "pixels": [
+              580,
+              599,
+              429,
+              467
+            ],
+            "low": [
+              0.531,
+              0.004
+            ],
+            "high": [
+              1.607,
+              2.585
+            ]
+          },
+          "bay": {
+            "pixels": [
+              689,
+              728,
+              429,
+              468
+            ],
+            "low": [
+              6.907,
+              0.083
+            ],
+            "high": [
+              9.242,
+              2.707
+            ]
+          },
+          "roofSlope": {
+            "pixels": [
+              579,
+              689,
+              292,
+              306
+            ],
+            "low": [
+              0.13,
+              11.64
+            ],
+            "high": [
+              7.191,
+              12.687
+            ]
+          }
+        },
+        "url": "https://map.kakao.com/?panoid=1211808065&pan=207&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      "numeric": {
+        "profile": "nagil_osuheon",
+        "baseAreaM2": 129.5328175,
+        "preservedBaseVertices": 7,
+        "bodyMaxM": 13.75,
+        "generatedMaxM": 13.725,
+        "vertices": 6788,
+        "triangles": 5938,
+        "minTriangleAreaM2": 0.000225,
+        "embeddedCorners": 382,
+        "minimumGapM": -0.037748,
+        "roadClearanceM": 0.96657
+      }
+    }
+  }
+}

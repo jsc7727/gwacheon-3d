@@ -1,0 +1,83 @@
+{
+  "B_418": {
+    "view": "가일1로 24 서측의 밝은 박공과 아치창, 가려진 저층 돌출부",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 식별 보류",
+    "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,72,8,90,0,0,Float",
+    "addressSource": "https://zippoom.com/부동산/경기-과천시-갈현동-401-3/8auya8",
+    "sign": "",
+    "note": "갈현동 401-3의 서쪽 외벽이다. 인접한 22번 갈색 발코니 주택 왼쪽에 보이는 밝은 얼룩무늬 벽돌, 검은 박공 가장자리와 그 아래 흰 띠, 중앙의 3분할 창과 반원 아치를 구분했다. 서측 7.881m 벽 위에 창호 테두리, 창턱, 줄눈 및 경사 차양과 사각 돌출부를 추가했다.",
+    "limits": "지상 3층과 대장 높이 10.1m를 유지했다. 북쪽은 담과 수목에 가리고 카카오 원래 시점에서는 건물을 식별하기 어렵다. 동측 후면, 저층의 어두운 개구가 창인지 출입문인지, 단차·차양 크기와 벽돌 치수는 미확인이다. 경사지붕의 기존 용마루와 바탕 도형을 보존했다. 서측에서 보이는 작은 박공 가장자리의 위치와 경사는 추정이며 옥상 설비를 추가하지 않았다.",
+    "estimatesM": {
+      "archRadius": 0.96,
+      "canopyDepth": 0.872,
+      "pillarProjection": 0.504
+    },
+    "groundFit": {
+      "sources": ["generated/terrain.json","generated/gardens.json","source/15144894.zip"],
+      "basis": "서측 기단 앞 마감과 차양 지지부의 네 모서리를 현행 보행면에 맞춘다. 대지 경계에서 약 0.37m 안쪽인 사각 돌출부만 장애물에 포함한다.",
+      "limits": "지반 표고는 지형 추정값이다. 기존 하단 창과 지표의 차이를 출입문 결함으로 보지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "pillarEmbedM": 0.034
+    },
+    "otherViews": [
+      ["카카오 원래 시야는 담에 가려 판독 보류","2026-06","https://map.kakao.com/?panoid=1211802544&pan=95&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["과천시 연속지적도 갈현동 401-3","2026-07-27","https://www.data.go.kr/data/15144894/fileData.do"]
+    ],
+    "lot": {
+      "pnu": "4129010300104010003",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    "obstacles": [
+      [[-253.55181,698.94953],[-253.5464,698.57257],[-253.09345,698.57907],[-253.09885,698.95603]]
+    ],
+    "obstacleBasis": "EPSG:5186 원점에서 동·북으로 잰 m 단위의 추정 평면이다. 차양 전체를 가로막지 않는다.",
+    "reviewQueue": {
+      "views": [["B_418",[-19,-4,4.1],[-5,0,4.25],24,[-0.9,-0.3,1.2]]],
+      "check": ["서측 기존 아치와 새 테두리의 정렬","박공 아래 밝은 마감 연결","저층 돌출부 접지와 충돌"]
+    }
+  },
+  "B_12411": {
+    "view": "가일로 54 투이빌딩 남서측 유리 외벽과 남쪽 짧은 모서리",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 · 공개 임대 사진 촬영일 미확인",
+    "url": "https://realty.daangn.com/articles/4730226",
+    "addressSource": "https://realty.daangn.com/buildings/6243026",
+    "sign": "",
+    "note": "갈현동 391-1의 남서측 20.686m와 남측 6.327m 벽을 대조했다. 공개 임대 사진에서 붉은 벽돌과 반사 유리, 상층의 9칸 유리와 모서리를 따라 이어지는 3칸, 아래층 8칸과 벽돌 인방을 확인했다. 검은 가로 프레임과 상부 개폐창 여섯 쌍, 창틀 끝과 금속 두겁을 나누었다.",
+    "limits": "지상 3층, 대장 높이 13.77m와 기존 경사지붕을 유지했다. 붉은 띠 폭과 정확한 층 경계, 개폐창·벽돌 돌출부의 치수, 실내와 북동측 후면 창 구성은 추정이다. 기울어진 지붕의 실제 마루·처마 위치는 확인하지 못했다. 유리 안쪽 임대 안내와 상호를 재현하지 않았다.",
+    "estimatesM": {
+      "storefrontHead": 3.236,
+      "upperGlazingSill": 4.17,
+      "ventHeight": 0.589
+    },
+    "groundFit": {
+      "sources": ["generated/terrain.json","generated/gardens.json","source/15144894.zip"],
+      "basis": "기단을 보존하고 검은 기둥과 1층 유리·벽돌 하단을 경사진 지표 삼각형에 따로 맞춘다.",
+      "limits": "실측 단차와 실제 출입구는 미확인이다. 유리 하단의 접지 여부는 모형 내부의 수치 대조 결과다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "otherViews": [
+      ["네이버 거리뷰 남서측 유리와 벽돌","2026-04","https://map.naver.com/p?c=16.00,0,0,0,adh&p=9admbtnKbl5_fkWItX3bUw,32,14,90,0,0,Float"],
+      ["카카오 로드뷰 상층 개폐창과 저층 유리","2026-06","https://map.kakao.com/?panoid=1211805397&pan=42&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["과천시 연속지적도 갈현동 391-1","2026-07-27","https://www.data.go.kr/data/15144894/fileData.do"]
+    ],
+    "lot": {
+      "pnu": "4129010300103910001",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    "photo": {
+      "checkedOn": "2026-12-16",
+      "caption": "당근부동산 공개 임대 사진 1",
+      "source": "https://img.kr.gcp-karroter.net/realty/article/4730226/01M4YQR36KB3HWVQ8E4YXPK68K.png?q=95&s=1000x1000&service=realty&t=inside&f=webp",
+      "sha256": "9942e34f173c611966fe7781ef9b39e3939c44d4c9187ff342a86b39829fe1bd"
+    },
+    "obstacles": [],
+    "reviewQueue": {
+      "views": [["B_12411",[-15,-22,5],[0,0,6.3],24,[-0.6,-0.85,1.35]],["B_12411",[4,-20,3],[0,-5,4.9],20,[-0.2,-0.8,1.29]]],
+      "check": ["전면과 사선 모서리의 유리 이음","개폐창 여섯 쌍과 벽돌 띠","저층 유리와 보도 접지"]
+    }
+  }
+}

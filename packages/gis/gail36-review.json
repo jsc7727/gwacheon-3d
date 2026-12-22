@@ -1,0 +1,315 @@
+{
+  "B_7725": {
+    "scope": "visible",
+    "view": "가일로 36 원하우스 남동쪽 세 번 접히는 외장과 동쪽 기단·점포, 상층 코너창",
+    "date": "카카오 2026-06 대체 촬영점",
+    "url": "https://map.kakao.com/?panoid=1211805457&pan=308&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "PAINT PROTECT FILM · COLOR WRAPPING · WINDOW TINT",
+    "note": "가일로 36-1과 겹쳐 보인 최초 지점에서 벗어나, 새주소 좌표의 남동쪽 카카오 시야가 원하우스와 먼저 만나는 것을 대조했다. 갈색 벽돌과 검정 처마·난간, 은회색 판재의 불규칙한 이음과 어두운 수직 홈, 위층 모서리의 청록 유리를 구분했다. 아래쪽 검은 유리와 석재, 왼쪽 짙은 입구와 갈색 세 단을 맞추고 점포 유리에 자동차 작업 문구를 분리해 두었다.",
+    "limits": "첫 촬영 지점의 네이버·카카오에서는 이웃 건물과의 구별이 어려워 기존 보류를 유지한다. 공공 상가 자료에 나온 업체명을 실물 표지로 단정하지 않는다. WINDOW TINT 끝은 수목에 가려 그 뒤의 글자는 넣지 않았다. 작업 문구의 배치, 창 개수와 계단 위치·폭은 추정이다. 1층의 실제 점유 면적과 외곽도 사이 빈 공간은 별도로 자르지 않았으며 입구가 실제로 통과되는지는 미확인이다.",
+    "rearEvidence": "북쪽과 서쪽은 기존 창·마감을 유지했다. 지붕과 후면 전체를 직접 확인하지 못했다.",
+    "estimatesM": {
+      "shopHead": 2.962,
+      "eaveTrimTop": 10.256,
+      "steps": 3,
+      "stepRise": 0.131,
+      "stepProjection": 1.098,
+      "railDepth": 0.373
+    },
+    "parcel": {
+      "lot": "갈현동 381 및 부속 지번 384-3",
+      "pnu": [
+        "4129010300103810000",
+        "4129010300103840003"
+      ],
+      "titleAreaM2": 465.0,
+      "parcelAreasM2": [
+        435.3244,
+        29.3012
+      ],
+      "outlineInsideM2": 264.60426,
+      "register": "11081100186092"
+    },
+    "otherViews": [
+      [
+        "남동쪽 점포·계단 보조 시야",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805457&pan=282&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 원래 지점은 도형 식별 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=9adCDSMVHs2BgPPZfmDHIg,195,14,90,0,0,Float"
+      ],
+      [
+        "주소와 대장 층별 용도 대조",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300103810000"
+      ],
+      [
+        "과천시 연속지적도 경계",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ]
+    ],
+    "groundFit": {
+      "basis": "남동측 정점 23→18→17→19→13→12의 꺾이는 벽선에서 유리·하부 돌 띠를 기존 지표에 맞췄다. 왼쪽 입구 유리는 추정한 3단 계단참 위에 위치한다.",
+      "limits": "모형의 지표고는 추정치이며 문턱과 경사 실측치는 없다. 계단 아래 투영만 보행 장애물로 둔다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "obstacles": [
+      [
+        [
+          -152.60134,
+          501.43389
+        ],
+        [
+          -152.24783,
+          503.53311
+        ],
+        [
+          -151.25382,
+          503.36572
+        ],
+        [
+          -151.60734,
+          501.26649
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "stairs"
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "대체 시야의 도형 식별과 좌측 입구 계단의 단차",
+        "은회색 판재와 청록 코너창, 검은 난간과 영문 세 줄의 위치",
+        "계단참 유리가 지표보다 높게 보이는 부분, 꺾이는 외벽 이음과 경사지붕 경계"
+      ],
+      "views": [
+        [
+          "gail36-corner",
+          "Ground",
+          [
+            -142.73,
+            498.21,
+            6.39
+          ],
+          [
+            -150.1,
+            504.16,
+            8.31
+          ],
+          21,
+          [
+            0.72,
+            -0.88,
+            1.36
+          ]
+        ],
+        [
+          "gail36-glass",
+          "Ground",
+          [
+            -140.41,
+            503.22,
+            6.61
+          ],
+          [
+            -148.95,
+            504.72,
+            7.17
+          ],
+          19,
+          [
+            0.85,
+            -0.39,
+            1.24
+          ]
+        ],
+        [
+          "gail36-east",
+          "Ground",
+          [
+            -130.71,
+            508.61,
+            8.31
+          ],
+          [
+            -146.35,
+            511.98,
+            9.18
+          ],
+          23,
+          [
+            0.86,
+            -0.25,
+            1.25
+          ]
+        ],
+        [
+          "gail36-stair",
+          "Ground",
+          [
+            -148.51,
+            501.75,
+            6.55
+          ],
+          [
+            -152.39,
+            502.38,
+            6.3
+          ],
+          27,
+          [
+            0.648,
+            -0.762,
+            1.1
+          ]
+        ]
+      ]
+    },
+    "addressSource": "https://heyzip.kr/building/4129010300103810000",
+    "sourceSHA256": {
+      "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "https://heyzip.kr/building/4129010300103810000": "f12ff04386635f2ffa525e1a11b20f800a4bb4bb44562699d222f4ae761eab66"
+    },
+    "sourceDates": {
+      "15146680.zip": "2026-08-06",
+      "15144894.zip": "2026-07-27"
+    }
+  },
+  "B_13951": {
+    "scope": "visible",
+    "view": "가일1로 32 남면 적갈색 벽돌과 6칸 상가창, 오른쪽 계단실",
+    "date": "네이버 2026-04 기존 기록 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805293&pan=339&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "32",
+    "note": "대장과 지도는 갈현동 410-2의 경량철골 2층을 가리킨다. 남면 두 변의 왼쪽 약 65%에 적갈색 벽돌과 1층 검은 통유리 여섯 칸, 수평 처마, 2층의 연속창과 돌출 슬래브·가는 난간을 반영했다. 우측은 어두운 징크 세로 이음과 긴 세 칸 유리, 양문과 파란 번호판 32를 구분했다.",
+    "limits": "상호는 확인하지 못했다. 대장 지붕은 기타지붕이며 사진의 비대칭 박공은 기존 높이 안에 외장선과 음영으로만 표현했다. 지붕 실체와 기존 숨김 설비는 변경하지 않았다. 계단실 폭과 슬래브 돌출, 출입문·번호판 위치는 추정이다. 앞마당의 청색 도색은 도로·주차면과의 경계와 폭을 실측하지 못해 남겨 두었다.",
+    "rearEvidence": "건물 북쪽이 원본 추출창에 걸리며 북측 후면과 측면은 대조되지 않아 기존 추정을 유지한다.",
+    "parcel": {
+      "lot": "갈현동 410-2",
+      "pnu": [
+        "4129010300104100002"
+      ],
+      "titleAreaM2": 348.0,
+      "parcelAreasM2": [
+        342.52059
+      ],
+      "outlineInsideM2": 163.02707,
+      "register": "1000000000000006273840"
+    },
+    "estimatesM": {
+      "shopHead": 3.165,
+      "balconyProjection": 0.889,
+      "stairCoreWindowTop": 6.949,
+      "gableFrameTop": 8.271
+    },
+    "otherViews": [
+      [
+        "남면 계단실과 유리 상가",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805293&pan=355&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "가일1로 남면 기존 거리 관찰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=s73YzCfVXxfdZUM6PBClfg,339,2,90,0,0,Float"
+      ],
+      [
+        "주소와 대장 층별 용도 대조",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300104100002"
+      ],
+      [
+        "과천시 연속지적도 경계",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ]
+    ],
+    "groundFit": {
+      "basis": "남측 점 7→5→4의 10.638m와 1.611m 두 변이 거의 공선이다. 7→4 직선을 연속 창틀의 기준으로만 이용하고 해당 세 꼭짓점은 유지했다. 유리와 기둥 하단을 기존 지표에서 구했다.",
+      "limits": "모형 포장 경사는 실제 보도 실측치가 아니다. 주차 위치와 실내 동선은 미확인이다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "1층 여섯 칸 유리 하단과 중앙 기둥",
+        "오른쪽 문과 파란 도로명 번호, 발코니 난간",
+        "박공 외장과 원래 수평 상단의 차이·숨은 설비 간섭 및 미확인 후면"
+      ],
+      "views": [
+        [
+          "gail1-32-road",
+          "Ground",
+          [
+            -343.73,
+            727.63,
+            9.76
+          ],
+          [
+            -348.65,
+            736.38,
+            12.38
+          ],
+          19,
+          [
+            0.31,
+            -0.93,
+            1.28
+          ]
+        ],
+        [
+          "gail1-32-entry",
+          "Ground",
+          [
+            -343.79,
+            730.025,
+            9.825
+          ],
+          [
+            -344.577,
+            736.95,
+            10.762
+          ],
+          20,
+          [
+            0.22,
+            -0.91,
+            1.22
+          ]
+        ]
+      ]
+    },
+    "addressSource": "https://heyzip.kr/building/4129010300104100002",
+    "sourceSHA256": {
+      "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "https://heyzip.kr/building/4129010300104100002": "6eee9efae92a4a3f5dfa217be953fefe13964e49908be274a1e78264868adc4d"
+    },
+    "sourceDates": {
+      "15146680.zip": "2026-08-06",
+      "15144894.zip": "2026-07-27"
+    }
+  }
+}

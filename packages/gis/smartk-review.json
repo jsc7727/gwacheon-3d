@@ -1,0 +1,46 @@
+{
+  "B_11272": {
+    "scope": "visible",
+    "view": "남서 정면·동서 측면·북동 후면 일부",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805063&pan=29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "SMART-K A TOWER",
+    "note": "과천대로7길 20의 15층 A동이다. 남서면 2개 층 높이의 청록 유리와 민트색 기둥, 흰 이중 차양 위 SMART-K와 아래 A TOWER, 상층 석재 줄눈과 좁은 세로창, 동쪽 3층 ㄱ자형 기단 및 서측 노랑 차양을 반영했다. 동쪽 모서리에서 북동면 청색 유리가 일부 보인다.",
+    "otherViews": [
+      ["남서면 이중 차양과 명칭", "2026-06", "https://map.kakao.com/?panoid=1211805063&pan=29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["동측 저층부와 후면 일부", "2026-06", "https://map.kakao.com/?panoid=1211803588&pan=284&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["서측 창호와 저층 차양", "2026-06", "https://map.kakao.com/?panoid=1211803295&pan=99&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["벌말로에서 본 정면 전경", "2026-06", "https://map.kakao.com/?panoid=1211808299&pan=50&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["오스카앤컴퍼니 기준층 도면 및 전경 5쪽", "2024-03 발행", "https://oscarncompany.com/wp-content/uploads/2022/10/%EC%98%A4%EC%8A%A4%EC%B9%B4%EC%95%A4%EC%BB%B4%ED%8D%BC%EB%8B%88-2024.03-%EC%9E%84%EB%8C%80%EC%95%88%EB%82%B4%EB%AC%B8_%EC%86%A1%EB%B6%80.pdf#page=5"],
+      ["드로잉 과천스마트케이 A동 외관", "촬영월 미상", "https://drawingoffice.co.kr/building/1849"],
+      ["신성이엔지 과천사옥 전경", "2025-08 게시", "https://biz.newdaily.co.kr/site/data/html/2025/08/08/2025080800111.html"]
+    ],
+    "sources": [
+      {
+        "title": "오스카앤컴퍼니 2024년 3월 임대안내문 5쪽",
+        "url": "https://oscarncompany.com/wp-content/uploads/2022/10/%EC%98%A4%EC%8A%A4%EC%B9%B4%EC%95%A4%EC%BB%B4%ED%8D%BC%EB%8B%88-2024.03-%EC%9E%84%EB%8C%80%EC%95%88%EB%82%B4%EB%AC%B8_%EC%86%A1%EB%B6%80.pdf#page=5",
+        "sha256": "a705963f9634bb99c875076e13b84912870a998575b4f5eee606e316f751656e",
+        "use": "A동 지상 15층, B동 6층과 도로명 주소를 구분했다. 삽입 기준층 평면도에서 긴 방향의 기둥 중심열 11개로 10칸을 구분했다. 외곽 비율 약 2.6 대 1을 지도 본동의 91.68m × 34.67m와 대조했다. 축척 도면으로 간주하지 않았다."
+      },
+      {
+        "title": "뉴데일리경제의 신성이엔지 사옥 전경",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2025/08/08/2025080800111.html",
+        "image": "https://image.newdaily.co.kr/site/data/img/2025/08/08/2025080800111_0.jpg",
+        "sha256": "cd0843017061c98a7fc1790a49d04efe2c1ef4f73d9279d0da8e4ea5a620ceb0",
+        "use": "중층에서 수직 격자의 반복 간격을 비교했다. 사선 촬영 사진에서 가까운 단부로 갈수록 간격이 넓어진다. 긴 벽에 칸당 5개, 총 50개 창 구획으로 근사했다."
+      },
+      {
+        "title": "네이버 위성지도와 카카오 스카이뷰",
+        "naver": "https://map.naver.com/p?c=14135257.443,4496988.800,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495392&urlY=1087434&map_type=TYPE_SKYVIEW&map_level=2",
+        "use": "H 표식이 있는 직사각형 상부와 지도 동북쪽 돌출부를 구분했다. GIS 원점과 건물 외곽 14개 변을 보존한다."
+      }
+    ],
+    "estimatesM": {
+      "lobby": 10.4,
+      "eastPodium": 15.3,
+      "typicalFloor": 4.9
+    },
+    "limits": "77.1m는 건축물대장 높이다. 전면 유리 두 층을 약 10.4m로 두고 상층 한 층 약 4.9m를 더해 동쪽 3층 저층부를 15.3m로 추정했다. 후면의 가려진 창호, 녹색 유리의 색조, 세로 창틀·개폐창·기둥의 수량, 차양과 표식의 크기·깊이는 사진 기반 추정이다. 입점 상호와 상부 로고의 위치는 확정하지 못해 문자로 재현하지 않았다. 6층으로 기재된 별도 인접 도형 B_11273은 높이가 미확인이라 변경하지 않았다."
+  }
+}

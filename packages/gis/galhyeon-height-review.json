@@ -1,0 +1,639 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "status": "unresolved",
+  "scope": "과천시 갈현동 고속국도110호선 제2경인고속도로 갈현고가교, 시설물 715366. J104 P6–P7 시각 추정과 교고 7m의 불일치를 재점검했다.",
+  "decision": {
+    "recordedMaxDeckHeightM": 7,
+    "verifiedJ104DeckElevationM": null,
+    "verifiedP6P7ShaftHeightsM": null,
+    "verifiedVerticalClearanceM": null,
+    "reason": "공개 자료에서 교고 7m를 대체할 준공 실측값 또는 J104를 지나는 교량 종단면을 찾지 못했다. 대장 입력 오류나 누락된 십의 자리를 가정하지 않는다. 지형, 교량, 기존 추정치를 일절 보정하지 않았다."
+  },
+  "inputs": {
+    "galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+    "galhyeon-span-fit.json": "9fe6f293587cb4a68ca379e6dfd332e330a5fd146f696c79b9056a97aa617583",
+    "galhyeon-field-review.json": "b9617b8bb490cea4478116dc061e9cf8bfb3909082c95127d42115384a3473d6",
+    "galhyeon-undercroft-review.json": "2f4f04a4f92da684807316f0c7723f9409645be06c848cb052a65850a89ac220"
+  },
+  "heightDefinitions": {
+    "inventory": "국토교통부·한국건설기술연구원 도로 교량 및 터널 현황조서의 교고는 바닥판 최상면과 지표 또는 수면의 가장 긴 수직거리다. 2023~2026년판의 동일 시설 행과 2026년판 일러두기는 galhyeon-viaduct-sources.json을 따른다.",
+    "notEquivalent": "형하공간은 교량 아래의 통과 여유이며 도로 포장면과 거더 하단 사이의 특정 지점 높이차와 관계된다. 기둥 높이, 교고, 절대 표고, 터널 내부 표시판까지의 5.3m를 서로 바꾸어 쓸 수 없다.",
+    "trialOnly": {
+      "pointOrder": [
+        "P6-R",
+        "P6-L",
+        "P7-R",
+        "P7-L"
+      ],
+      "datumM": 55,
+      "modelCrownElevationM": 64.32,
+      "modelCrownMinusGroundM": [
+        15.6163,
+        15.1405,
+        14.705,
+        14.1312
+      ],
+      "apparentShaftM": [
+        9.5655,
+        8.9566,
+        11.258,
+        10.4707
+      ],
+      "assumedCapToDeckM": 4.86,
+      "lowestSampledGirderToTerrainM": 11.686,
+      "limits": "사진 비례로 추정한 기둥 길이부터 조서 교고보다 길다. 비교용 노면 중심 높이와 네 지표의 차에는 편경사·포장 두께·종단구배 차이가 포함되지 않았다. 추정 모형에서 원인을 특정할 수 없다."
+    }
+  },
+  "earlierInventories": {
+    "url": "https://bti.kict.re.kr/bti/publicMain/main.do",
+    "editions": {
+      "2018": {
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=CF60B800-9F0D-9EB4-5FF4-24E1F6064286.xls&fileOrgName=2018_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90_%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "noticeNo": 31,
+        "filename": "2018_도로_교량_및_터널_현황조서.xls",
+        "sha256": "38b28e8906a6fdcff2a6689843503f1089daad553b0a3643cdbc293afd76ce91",
+        "bytes": 9742848,
+        "excludedNamesakes": [
+          {
+            "sheet": "2018_교량",
+            "row": 24830,
+            "city": "성남시",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 5.7,
+            "lengthM": 55.0
+          }
+        ],
+        "confirmedTargetRecord": false
+      },
+      "2019": {
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=FC1732F5-DCA7-9FA8-CBB8-2D95258ED25F.xls&fileOrgName=2019_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90_%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "noticeNo": 35,
+        "filename": "2019_도로_교량_및_터널_현황조서.xls",
+        "sha256": "727d6a6b7d9b6e5201b63accbf94dfec6e4790eef61a546bcec7cd4ee3208463",
+        "bytes": 9447424,
+        "excludedNamesakes": [
+          {
+            "sheet": "2019_교량",
+            "row": 25371,
+            "city": "성남시 중원구",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 5.7,
+            "lengthM": 55.0
+          },
+          {
+            "sheet": "2019_교량",
+            "row": 25372,
+            "city": "성남시 중원구",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 4.5,
+            "lengthM": 55.0
+          }
+        ],
+        "confirmedTargetRecord": false
+      },
+      "2020": {
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20200601101847861.xls&fileOrgName=2020_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "noticeNo": 45,
+        "filename": "2020_도로_교량_및_터널현황조서.xls",
+        "sha256": "316ff796cc55ada97a489d86c1ab265df7fd278f77bd80b176eab78b4afe53c8",
+        "bytes": 9888256,
+        "excludedNamesakes": [
+          {
+            "sheet": "2020_교량",
+            "row": 26416,
+            "city": "성남시 중원구",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 4.5,
+            "lengthM": 55.0
+          },
+          {
+            "sheet": "2020_교량",
+            "row": 26417,
+            "city": "성남시 중원구",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 5.7,
+            "lengthM": 55.0
+          }
+        ],
+        "confirmedTargetRecord": false
+      },
+      "2021": {
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20210531104705733.xls&fileOrgName=2021_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "noticeNo": 54,
+        "filename": "2021_도로_교량_및_터널현황조서.xls",
+        "sha256": "eb32af705e4838e74d70e6f72198add75efe8afe4db1523c5578f016e0a643c8",
+        "bytes": 14267392,
+        "excludedNamesakes": [
+          {
+            "sheet": "2021_교량",
+            "row": 26692,
+            "city": "과천시",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 5.7,
+            "lengthM": 55.0
+          },
+          {
+            "sheet": "2021_교량",
+            "row": 26693,
+            "city": "과천시",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 4.5,
+            "lengthM": 55.0
+          }
+        ],
+        "confirmedTargetRecord": false
+      },
+      "2022": {
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20220609105456591.xls&fileOrgName=2022_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "noticeNo": 64,
+        "filename": "2022_도로_교량_및_터널현황조서.xls",
+        "sha256": "93e66bb613da1b9137e59f36a533d79eddfc42d1168a9ac0eaa06b1600efbfeb",
+        "bytes": 16943616,
+        "excludedNamesakes": [
+          {
+            "sheet": "2022_교량",
+            "row": 26911,
+            "city": "과천시",
+            "year": "1993",
+            "roadType": "시도",
+            "spanCount": 2.0,
+            "deckHeightM": 4.5,
+            "lengthM": 55.0
+          }
+        ],
+        "confirmedTargetRecord": false
+      }
+    },
+    "method": "각 Excel 교량 시트에서 시설물번호 715366, 갈현고가교, 과천시·고속국도와 관리기관을 대조했다. 2018~2022년판에서 목표 시설로 식별되는 행을 찾지 못했다. 2021·2022년판에 과천시로 표시된 동명 시도교도 준공연도·교장·경간수·노선이 달라 제외했다."
+  },
+  "sameManagerComparison": {
+    "edition": 2026,
+    "asOf": "2025-12-31",
+    "noticeNo": 84,
+    "postedOn": "2026-05-28",
+    "file": "2026_도로_교량_및_터널현황조서.xls",
+    "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20260818161430444.xls&fileOrgName=2026_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+    "sha256": "077ebf5406e273da731f0445ecdb6d7f2c085edbdeb31ea2288ebee692e93405",
+    "sheet": "2025_교량",
+    "excelRow": 210,
+    "manager": "제2경인연결고속도로㈜ 본사",
+    "heightColumn": "K",
+    "facilityColumn": "V",
+    "rows": [
+      {
+        "row": 210,
+        "facilityNo": "715366",
+        "heightM": 7.0
+      },
+      {
+        "row": 1463,
+        "facilityNo": "715372",
+        "heightM": 10.0
+      },
+      {
+        "row": 1464,
+        "facilityNo": "715371",
+        "heightM": 10.0
+      },
+      {
+        "row": 4603,
+        "facilityNo": "715369",
+        "heightM": 10.0
+      },
+      {
+        "row": 4604,
+        "facilityNo": "715370",
+        "heightM": 10.0
+      },
+      {
+        "row": 4931,
+        "facilityNo": "715363",
+        "heightM": 7.0
+      },
+      {
+        "row": 4932,
+        "facilityNo": "715365",
+        "heightM": 7.0
+      },
+      {
+        "row": 4933,
+        "facilityNo": "715364",
+        "heightM": 7.0
+      },
+      {
+        "row": 8365,
+        "facilityNo": "715368",
+        "heightM": 10.0
+      },
+      {
+        "row": 8366,
+        "facilityNo": "715367",
+        "heightM": 10.0
+      },
+      {
+        "row": 8837,
+        "facilityNo": "708928",
+        "heightM": 10.0
+      },
+      {
+        "row": 10352,
+        "facilityNo": "713301",
+        "heightM": 0.0
+      }
+    ],
+    "limit": "같은 업체의 2026년판 본사 관리 교량 12개 행에서 교고가 7m 4건, 10m 7건, 0m 1건으로 나타난다. 숫자의 반복이나 0 기입 사례로 대상 교량의 오류 또는 대체 수치를 추론할 수 없다."
+  },
+  "sources": [
+    {
+      "title": "서울지방국토관리청 제2경인연결 안양~성남 사업현황",
+      "url": "https://www.molit.go.kr/srocm/USR/phc040301_b/m_13080/mng.jsp?ID=8721&TYPE=VIEW",
+      "bytes": 21652,
+      "sha256": "6eaa89678fbd7ad046eab45e3ab3c09596e550439b54d095d42dc39a8a52f82f",
+      "attachment": {
+        "url": "https://www.molit.go.kr/LCMS/DWN.jsp?fold=phc040301_b&fileName=%EC%95%88%EC%96%91%7E%EC%84%B1%EB%82%A8+%EC%82%AC%EC%97%85%ED%98%84%ED%99%A9%28%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EB%93%B1%EB%A1%9D+10-11-18%29.hwp",
+        "bytes": 441344,
+        "sha256": "464ad36550bbbbb65a4ec0c7fd1e81e1a4018f6924700703117cab117b1cbc6a"
+      },
+      "asOf": "2010-11-18",
+      "scope": "첨부 HWP 2. 주요 시설물에서 전체 노선의 교량 26개소·4.68km와 4. 위치도를 확인했다. 착공 이전 계획으로 갈현고가교의 준공 단면이 아니다."
+    },
+    {
+      "title": "제이경인연결고속도로 회사개요",
+      "url": "http://www.ashiway.co.kr/m05/sub02.do",
+      "sha256": "c1993dd9be49f9b0e183c77c52f41269a79609cf081b80de0ec27041ddc806a3",
+      "bytes": 7967,
+      "image": {
+        "url": "http://www.ashiway.co.kr/images/m05s02_info1.png",
+        "bytes": 275781,
+        "sha256": "c02f3b3ec4237bf3eff39b26d9072d425413bddccd3a0fad804fa197ed266b4f"
+      },
+      "scope": "공식 회사개요 이미지의 노선 범위와 사업자를 대조했다. 사업자 사이트에서 교각별 측량 자료를 찾지 못했다."
+    },
+    {
+      "title": "한국교통연구원 민자도로관리지원센터 안양–성남",
+      "url": "https://cephis.koti.re.kr/portal/statistics/detail.do?cprSn=17&routeSn=8",
+      "sha256": "68ea5560954f893d987e5e53a54757ab7ddae2e929ecb415f1ebbb9cfb5262d1",
+      "bytes": 104248,
+      "scope": "운영기관과 공식 홈페이지 확인. 교량 연장은 노선 합계다."
+    },
+    {
+      "title": "포스코이앤씨 제2경인연결도로 민간투자사업 2공구",
+      "url": "https://www.poscoenc.com/ko/business_areas/project.aspx?brpt=91",
+      "sha256": "edde63f8abf5d328ff8a1f54b8e4b493e7e6d630f19e26e6a4eec41960cd112b",
+      "bytes": 430488,
+      "period": "2012-05~2017-09",
+      "photos": [
+        {
+          "url": "https://www.poscoenc.com/Upload/cktest/20210823114216751.JPG",
+          "sha256": "0665bfe58475033a9dc39f2469ed88e768d638fb4730756f7cd425165fd663b4",
+          "bytes": 678497,
+          "exifDateTime": "2017-09-14 13:52:51",
+          "scope": "공구 전경. 넓은 도로와의 교차부와 하부 기둥, 양쪽 접근부의 경사면이 보인다. 복구 전 구조다."
+        },
+        {
+          "url": "https://www.poscoenc.com/Upload/add_biz_performance/20210823114327769.JPG",
+          "sha256": "577f30d0b659e8bb74bca5a0b25c7578c1a075abff6e955c8d2c1a56f024997c",
+          "bytes": 798606,
+          "exifDateTime": "2017-09-24 15:17:09",
+          "scope": "개통 안내 전광판과 옛 방음시설 내부. 하부 지면은 보이지 않는다."
+        },
+        {
+          "url": "https://www.poscoenc.com/Upload/add_biz_performance/20210823114327784.JPG",
+          "sha256": "d99f65150582d3c6bc08515656003c4c88678e5cfca814118fed6ea3f8958fee",
+          "bytes": 402996,
+          "exifDateTime": "2017-09-26 09:35:53",
+          "scope": "안양과천 영업소와 시험 운영 전광판. 교량 높이의 측정점으로 쓸 수 없다."
+        }
+      ],
+      "scope": "과천시 소재 6차로 3.065km 구간 중 교량 1개소 531m, 터널 1개소 2,083m. 페이지에 교명과 교고·하부도로 종단고가 명시되지 않아 531m를 시설물번호 715366의 대장 교장 530m와 바꾸지 않는다."
+    },
+    {
+      "title": "LH청약플러스 과천지식정보타운 단독주택용지 공급공고 BN-0007445",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+      "sha256": "b992bebc2ac65aecc6dd1344f5b113288b05876ba9dcdb4d18356761d6bf0cb3",
+      "bytes": 190637,
+      "date": "2026-05-04",
+      "attachment": {
+        "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66082835",
+        "bytes": 16701196,
+        "sha256": "d394a3401d8d9005614aea43e520509943e98b20358f15deec3dcbbb555ebb79"
+      },
+      "files": [
+        {
+          "path": "03-우수공/GC-04-001 우수유역도_(250909)-모형.pdf",
+          "sha256": "4f960c76ac50186ce25a442fc47de4a552dfd6f1a1c95e068243e586826edac5",
+          "bytes": 4168593
+        },
+        {
+          "path": "03-우수공/GC-04-002 우수계획평면도_(250909)-모형.pdf",
+          "sha256": "3ba40bf208dd02c188dc7429fe9baaaeaa2e026432f29e1ee58cae5a757c06b7",
+          "bytes": 4265314
+        },
+        {
+          "path": "04-오수공/GC-05-002 오수계획평면도_(250909)-모형.pdf",
+          "sha256": "8f593f80470fa3b22ad3d206cbdecd5e4a332844f3251095c3a4d1712006110a",
+          "bytes": 4699523
+        },
+        {
+          "path": "05-상수공/GC-06-001 상수계획평면도_(250909)-모형.pdf",
+          "sha256": "c511f98fc3969702e8e8e513a7f6ebd6b0f534c28682563eb2fc80ff1695df17",
+          "bytes": 3835272
+        }
+      ],
+      "scope": "08.공사관련도면.zip은 우수·오수·상수도 계획 및 유역 관련 A1 PDF 4장이다. 목차·도면명과 추출 가능한 문자에서 갈현고가교의 형하공간, 교면과 교차도로의 종단면 자료를 확인하지 못했다."
+    },
+    {
+      "title": "한국구조물진단유지관리공학회 연구과제 목록",
+      "url": "https://www.ksmi.or.kr/pages/research_project.vm",
+      "sha256": "a2de7302ad323f73017e619d6d6796febea695aca2539661d8af26a9379daa08",
+      "bytes": 114247,
+      "scope": "2023년 1·2번에 화재 후 구조물 철거와 긴급통행 자문, 2024년 20번에 앵커 인발시험 검토가 있다. 목록에는 검토 결과나 교량별 단면이 없다."
+    },
+    {
+      "title": "한국거래소 공시, 갈현고가교 방음시설 복구·소재교체 토목 하도급 정정",
+      "url": "https://kind.krx.co.kr/external/2025/04/08/000670/20250408000437/99120.htm",
+      "sha256": "bbf94d4f25b273e1638062e86c38985898b7c060f07322bbe3f0d9c14949250e",
+      "bytes": 11960,
+      "date": "2025-04-08",
+      "prior": {
+        "url": "https://kind.krx.co.kr/external/2025/03/31/001679/20250331002189/99120.htm",
+        "sha256": "69e8f3aa059d0036b649e645a62ebb2c0d79fa7303a949009a108cd71e0155f8",
+        "bytes": 11141
+      },
+      "scope": "정정 사유로 원도급 준공에 따른 하도급 정산을 밝힌다. 계약기간 2024-08-13~2025-04-08은 계약 정보로만 사용한다. 높이와 준공측량 성과는 첨부되지 않았다."
+    }
+  ],
+  "procurement": {
+    "source": "나라장터 운영사 발주 2024년 방음시설 복구·통신·건설사업관리 공고 추가 첨부물",
+    "records": [
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240441453&bidPbancOrd=000&fileSeq=11&fileType=&prcmBsneSeCd=07",
+        "file": "20240441453-00_1714028063183_01.입찰공고문.hwp",
+        "sha256": "1159899a04f10628bf4fa7724ec52a70703dbaa03c1105f16ade16108130b68a",
+        "bytes": 74752,
+        "where": "입찰공고문 1. 갈현고가교 방음터널 복구공사 531m, 소재 교체 314m. 두 수치는 구간의 길이다."
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240441453&bidPbancOrd=000&fileSeq=13&fileType=&prcmBsneSeCd=07",
+        "file": "20240441453-00_1714028063192_04.산업재해 예방 조치능력평가 자기평가표.hwpx",
+        "sha256": "dd7fca559d72d6550cfe98553a04bd854fd970cb5c9fef77cbbc45115f325002",
+        "bytes": 63887
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=12&fileType=&prcmBsneSeCd=07",
+        "file": "20240503633-00_1714698241055_02.시방서.pdf",
+        "sha256": "7b1766eab83cddce1587182f9cc2ecdc9ff0f5cfe561f612d016c3cd1d091817",
+        "bytes": 915094,
+        "where": "통신 분야 시방서의 높이 수치는 제어기·장비·벽면 설치 조건 등이다. 교고와 형하공간 근거에서 제외했다."
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=14&fileType=&prcmBsneSeCd=07",
+        "file": "20240503633-00_1714698241059_04.산업재해 예방 조치능력평가 자기평가표.hwpx",
+        "sha256": "222daca6a22358467e6318b30eaa9baa71c6ff8d738924a966f640ac25a5d918",
+        "bytes": 63856
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240504454&bidPbancOrd=000&fileSeq=11&fileType=&prcmBsneSeCd=05",
+        "file": "20240504454-00_1714723804788_1.입찰공고문.hwp",
+        "sha256": "71cd1da5c3f90e5409ca727f8dce476e2caba477708fed93b6aff8ccf0531a84",
+        "bytes": 114176
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240504454&bidPbancOrd=000&fileSeq=12&fileType=&prcmBsneSeCd=05",
+        "file": "20240504454-00_1714723804790_2.과업지시서.pdf",
+        "sha256": "02b69ff7cec443991262b827bfe0c063e606c119cf05d0d764015d5dc717011c",
+        "bytes": 367092,
+        "where": "과업지시서 PDF 2·6·17쪽. 복구 길이와 준공도면 검토 및 검토의견서 제출 의무를 명시한다. 준공도면 원본·종단 측점의 표고는 들어 있지 않다."
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240504454&bidPbancOrd=000&fileSeq=13&fileType=&prcmBsneSeCd=05",
+        "file": "20240504454-00_1714723804797_3.내역서.xlsx",
+        "sha256": "29f5a860cf9f0d39b66df20d6096dd5b5704ea7789d6e9a6ce1a92b72107f7b4",
+        "bytes": 610023
+      },
+      {
+        "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=11&fileType=&prcmBsneSeCd=07",
+        "file": "20240503633-00_1714698241049_01.입찰공고문.hwp",
+        "sha256": "7b71ba676d8a313e8233ce0b6987da76a06ffeb092cfd04a53d822ccd542ec92",
+        "bytes": 74752
+      }
+    ],
+    "limit": "공개 공고·시방서·과업지시서·내역과 원본 파일의 종류를 대조했다. 기존 기록의 통신분야 도면과 복구시방서는 중복 수록하지 않았다. 산업재해 자기평가표는 구조 근거로 채택하지 않았다."
+  },
+  "aerialMetadataCheck": {
+    "use": "좌표 변환식의 독립 대조용. 사진을 보정하거나 모형을 맞춘 결과가 아니다.",
+    "source": "https://www.poscoenc.com/Upload/cktest/20210823114216751.JPG",
+    "sha256": "0665bfe58475033a9dc39f2469ed88e768d638fb4730756f7cd425165fd663b4",
+    "cameraModel": "DJI FC550",
+    "lens": "OLYMPUS M.12mm F2.0",
+    "exifImagePixels": [
+      4608,
+      2592
+    ],
+    "jpegPixels": [
+      1500,
+      844
+    ],
+    "principalPx": [
+      750.0,
+      422.0
+    ],
+    "equivalent35mm": 24,
+    "nominalFocalPx": 1000.0,
+    "latitudeLongitude": [
+      37.40454830555555,
+      126.98464333333334
+    ],
+    "crs": "EPSG:5186",
+    "axis": "easting,northing,absolute height (m)",
+    "center": [
+      198640.3532845863,
+      533910.4192260557,
+      314.101
+    ],
+    "xmpAltitudeM": {
+      "absolute": 314.1,
+      "relative": 279.0
+    },
+    "gimbalDegrees": {
+      "yaw": -26.0,
+      "pitch": -21.3,
+      "roll": 0.0
+    },
+    "gridConvergenceDeg": -0.00932823686300253,
+    "gridScale": 1.0000000227714232,
+    "projection": "이미지 왼쪽 위 모서리가 원점이고 오른쪽·아래쪽이 양수다. 진북 기준 짐벌 yaw를 가정하고 격자 수렴각을 뺀다. 수평 화각을 35mm 환산 24mm로 두고 1500×24/36=1000px, 주점은 750·422로 가정한다. 좌표 차분을 카메라 우측·하방·전방으로 회전한 뒤 전방 거리로 나눠 초점거리를 곱하고 주점을 더한다.",
+    "verificationOnly": {
+      "J104_projected_at_model_crown": {
+        "point": [
+          198238.727,
+          534546.68,
+          64.32
+        ],
+        "uv": [
+          645.6489,
+          372.5277
+        ],
+        "deltaPixels": {
+          "objectUp1m": [
+            -0.0482,
+            -1.2064
+          ],
+          "cameraUp10m": [
+            0.4791,
+            12.0029
+          ],
+          "yawPlus1deg": [
+            -16.7799,
+            0.6246
+          ],
+          "pitchPlus1deg": [
+            0.0742,
+            17.4827
+          ],
+          "rollPlus1deg": [
+            -0.8475,
+            1.8287
+          ],
+          "focalPlus5pct": [
+            -5.2176,
+            -2.4736
+          ]
+        }
+      },
+      "mid_span_at_model_crown": {
+        "point": [
+          198238.3296,
+          534548.9075,
+          64.32
+        ],
+        "uv": [
+          646.7007,
+          371.6535
+        ],
+        "deltaPixels": {
+          "objectUp1m": [
+            -0.0475,
+            -1.2037
+          ],
+          "cameraUp10m": [
+            0.4731,
+            11.9762
+          ],
+          "yawPlus1deg": [
+            -16.7816,
+            0.6172
+          ],
+          "pitchPlus1deg": [
+            0.075,
+            17.4839
+          ],
+          "rollPlus1deg": [
+            -0.8629,
+            1.8105
+          ],
+          "focalPlus5pct": [
+            -5.165,
+            -2.5173
+          ]
+        }
+      },
+      "P6-R": {
+        "en": [
+          198207.8142,
+          534559.2141
+        ],
+        "base": 48.7037,
+        "uvGround": [
+          622.0201,
+          381.054
+        ],
+        "uvAtModelCrown": [
+          621.1246,
+          362.8201
+        ],
+        "uvAtGradePlus7m": [
+          621.6203,
+          372.9121
+        ]
+      },
+      "P6-L": {
+        "en": [
+          198214.1889,
+          534573.7821
+        ],
+        "base": 49.1795,
+        "uvGround": [
+          638.1507,
+          376.4531
+        ],
+        "uvAtModelCrown": [
+          637.4008,
+          358.9507
+        ],
+        "uvAtGradePlus7m": [
+          637.8052,
+          368.3902
+        ]
+      },
+      "P7-R": {
+        "en": [
+          198262.4703,
+          534524.033
+        ],
+        "base": 49.615,
+        "uvGround": [
+          657.4046,
+          403.5664
+        ],
+        "uvAtModelCrown": [
+          656.7529,
+          385.3835
+        ],
+        "uvAtGradePlus7m": [
+          657.0955,
+          394.9426
+        ]
+      },
+      "P7-L": {
+        "en": [
+          198268.845,
+          534538.601
+        ],
+        "base": 50.1888,
+        "uvGround": [
+          674.1871,
+          398.2622
+        ],
+        "uvAtModelCrown": [
+          673.6807,
+          380.9716
+        ],
+        "uvAtGradePlus7m": [
+          673.9371,
+          389.726
+        ]
+      }
+    },
+    "cameraFunctionSha256": "9eb919e07f44e232ff029a15b78ee576f2976fc207af953bd731374eaa990fd6",
+    "limits": "EXIF 314.101m는 촬영기 GPS 높이다. 수직기준면·지오이드 보정 여부·이륙지 높이가 불명확하며 DJI 상대고도 279m를 지표고나 교량고로 볼 수 없다. 자북 보정·짐벌 정렬·렌즈 왜곡·크롭·초점·주점도 미검증이다. 피어 위치는 투영 뒤 대조에만 썼다. uvAtGradePlus7m는 오차 민감도용 가상점으로 교고 7m가 각 교각의 노면 높이라는 가정이 아니다. 픽셀 예측치는 실제 영상에서 읽은 표적 좌표가 아니다.",
+    "interpretation": "J104의 가정 높이 64.32m에서 물체 높이 1m 변화는 약 1.21px, 카메라 고도 10m는 약 12px, pitch 1°는 약 17.5px의 수직 이동을 만든다. 이 변화량은 오차 한계나 확률 구간이 아니다. 약 9~10px의 가설 차이를 이 단일 사진만으로 판별하지 않는다.",
+    "focalLengthMm": 12
+  },
+  "needed": "교량 관리기관의 준공 일반도 또는 최신 정밀안전점검 부록에서 P6·P7 측점과 지반고·거더 하단고·바닥판 최상면 표고를 확인하고, 과천대로 J104 도로 종횡단 표고와 같은 수직기준으로 대조해야 한다."
+}

@@ -1,0 +1,224 @@
+{
+  "batch": "20261216-nagil",
+  "date": "2026-12-17",
+  "status": "pending",
+  "approved": false,
+  "applied": false,
+  "blenderChecked": false,
+  "sourceSHA256": {
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/assets/Gwacheon.glb": "6f184e5847198e7278c0681abe246e0699201c7f302f6357379592e9bf1bd55f",
+    "packages/assets/map.json": "010481f4ca08559dd9e948669e4505a1f25956fdf01ad8591be968f615f51ce4",
+    "r1/sources/nagil_may.py": "87368914f6ba2b5929cd2fcbc98feb9e1ec31f148e6d7958f323e5f25bb537cc",
+    "r1/sources/nagil-may-review.json": "f546b93dc947bff704e6efa15b60d5c9ad9545e057b1a5465864ad86780389c9",
+    "r1/sources/GwacheonSigns.ttf": "2715d7b3f0712eec7e8ecec7acbd87b79ae12218892d7cce64c88b43abcfef2d",
+    "r1/queue.json": "63bc475c731e7303bbd8fead5c35edf0811aaef5303bd70a4ff8c482f5c27fbd",
+    "r1/B_12254.blend": "27189cba25895d0531d15af6f8c73165e360bce95d340bae6c9f0b275fdc5c6e",
+    "r1/B_12057.blend": "341e736bed70c16ddc7ec74f491f0ad0b1d762d21fcc3014fe621e16140f5fd3"
+  },
+  "buildings": {
+    "B_12254": {
+      "geometry": {
+        "lotOutsideM2": 0.0,
+        "lotClearanceM": 0.61401,
+        "guardedBasePoints": 8,
+        "centroidEPSG5186": [
+          198558.451,
+          534606.06
+        ],
+        "titleHeightM": 14.85,
+        "estimatedGradeM": 52.0647,
+        "emittedTopM": 14.85,
+        "numericTrianglesWithoutText": 2915,
+        "requestedLetters": [],
+        "profile": "may_two_gables",
+        "unchangedGroups": [
+          "Foundation_Stone"
+        ],
+        "terrainSamples": 263,
+        "relativeGroundRangeM": [
+          -0.499742,
+          -0.399728
+        ],
+        "newProjectionStreetGapM": 1.0578,
+        "intersectingBuildings": [],
+        "sourceSHA256": "31cad2308a0d09f99f35d1c553f3ff2c31495ab10cd44068fa8d1ab53005981a"
+      },
+      "sources": {
+        "checked": "2026-12-17",
+        "usageApprovalReported": "2023-11-09",
+        "repostedAreas432M2": [
+          76.6,
+          109.6,
+          109.6
+        ],
+        "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+        "publicPages": [
+          {
+            "url": "https://heyzip.kr/building/4129010300108370012",
+            "sha256": "fd1b89aeb26c9153c3945293155bca01659dcd1113e0168785247348f5a7be2d",
+            "bytes": 67023
+          },
+          {
+            "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/162",
+            "sha256": "3a7c08f56715fd3cba853bba975d8fc67a17525964ea3695cbc2335a9aa8b709",
+            "bytes": 140777
+          }
+        ],
+        "street": [
+          {
+            "url": "https://map.kakao.com/?panoid=1211808030&pan=48&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "낮은 박공과 실제 창 수",
+            "sha256": "ae0133f3ad60ba2969fdf93b4d5bf0e3d2a9e000d859a79dea7a9ceeebf26112"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808030&pan=28&tilt=-37&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "왼쪽 창의 부분 X자 난간",
+            "sha256": "ad8a8a787f77ef2f2fc96d25910c0fa7ace796e42d49b02811dc3ed85d59600c"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808030&pan=64&tilt=-37&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "두 겹 흰 테두리와 회색 입면",
+            "sha256": "e47d12ee880fca72e08bad840c8d3b865da8c04dfc540c8af2935d13b87e0e9c"
+          },
+          {
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,28,14,80,Float",
+            "month": "2026-04",
+            "scope": "정면 비례와 저층 기둥",
+            "sha256": "05b94868fa0401f9fdab10ef9eb7864184d0c94d00df818c368bc51b420fb8a4"
+          }
+        ]
+      }
+    },
+    "B_12057": {
+      "geometry": {
+        "lotOutsideM2": 0.0,
+        "lotClearanceM": 0.15555,
+        "guardedBasePoints": 9,
+        "centroidEPSG5186": [
+          198544.326,
+          534580.101
+        ],
+        "titleHeightM": 14.33,
+        "estimatedGradeM": 51.1899,
+        "emittedTopM": 13.28014,
+        "numericTrianglesWithoutText": 5337,
+        "requestedLetters": [
+          [
+            "161",
+            "Obsidian"
+          ],
+          [
+            "d.YOFFI",
+            "PearlWhite"
+          ],
+          [
+            "d.YOFFI",
+            "Alu"
+          ],
+          [
+            "d.YOFFI",
+            "Alu"
+          ]
+        ],
+        "profile": "lane161_white_brick",
+        "unchangedGroups": [
+          "Foundation_Stone",
+          "Roof_Zinc"
+        ],
+        "terrainSamples": 488,
+        "relativeGroundRangeM": [
+          -0.359156,
+          -0.046908
+        ],
+        "newProjectionStreetGapM": 1.3048,
+        "intersectingBuildings": [],
+        "sourceSHA256": "31cad2308a0d09f99f35d1c553f3ff2c31495ab10cd44068fa8d1ab53005981a"
+      },
+      "sources": {
+        "checked": "2026-12-17",
+        "usageApprovalReported": "2024-01-17",
+        "repostedAreas432M2": [
+          96.7,
+          143.3,
+          144.5
+        ],
+        "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+        "publicPages": [
+          {
+            "url": "https://heyzip.kr/building/4129010300108410001",
+            "sha256": "396325f2adba30e5e4bb64b45c7f340dbee57dadf783494eb787503297ed96dd",
+            "bytes": 68462
+          },
+          {
+            "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/161",
+            "sha256": "9d9aeef28faad3438aa4b99ab0f9d7b75afb25d96478a6da220264e22cb4e5ca",
+            "bytes": 140340
+          },
+          {
+            "url": "https://daejeon.ferrorium.com/p/hair/2005202216",
+            "sha256": "1a644793fe6a639181f47e6ee6786edd421076f5254674866d6c450f30ac889d",
+            "bytes": 125608
+          }
+        ],
+        "street": [
+          {
+            "url": "https://map.kakao.com/?panoid=1211808030&pan=190&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "161 표찰과 문틀·저층 주차",
+            "sha256": "f793198465629f22ca11039cb04cac5cb7f606574931cdf744fe676da7fa680f"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808030&pan=208&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "상층 박공 안 난간 개구",
+            "sha256": "9a3a5a88fd59b8e883abc650b81330b4f96b4e094f3072dbe8c7dc4a6804536a"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808030&pan=173&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "상층 경사와 옆집 경계",
+            "sha256": "1f2fe15de48d247977e0fa68d96eddc2bd1a128cd736bd2706d9e178a297d463"
+          },
+          {
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,-152,14,80,Float",
+            "month": "2026-04",
+            "scope": "정면 비례와 저층 기둥",
+            "sha256": "ffd3593051fbe8371febc73378351b5eac77f201c41e79caac8ca9f8cfa0dfbd"
+          }
+        ],
+        "shopPhotos": [
+          {
+            "url": "https://m.blog.naver.com/ekdms0137/224358637559",
+            "pageSHA256": "8a37227db6f39e493fbab6d6e143e7f9dd95e27a59a669ddd817e91af521743f",
+            "published": "2026-07-26",
+            "capture": null,
+            "index": 2,
+            "imageSHA256": "caddbc31f7790d4278c9ae65001567373f626d279f2c7d2678a77131faea2493",
+            "bytes": 105044,
+            "read": "정면 문구와 왼쪽 구획"
+          },
+          {
+            "url": "https://m.blog.naver.com/ekdms0137/224358637559",
+            "pageSHA256": "8a37227db6f39e493fbab6d6e143e7f9dd95e27a59a669ddd817e91af521743f",
+            "published": "2026-07-26",
+            "capture": null,
+            "index": 3,
+            "imageSHA256": "3c42352f4ca084ed9659bd00000a5e5a8432222e3d6be3ff98a61c674e8c8dbc",
+            "bytes": 220522,
+            "read": "오른쪽 유리문과 돌출 글자, 상층 일부"
+          }
+        ]
+      }
+    }
+  },
+  "candidateSHA256": {
+    "nagil_may.py": "31cad2308a0d09f99f35d1c553f3ff2c31495ab10cd44068fa8d1ab53005981a",
+    "nagil-may-review.json": "6efc965e9e998a9bc9e349fa2c3ef3b7a2bc3ef53c9b52efd965c61b44e574fd"
+  }
+}

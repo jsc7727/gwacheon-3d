@@ -1,0 +1,12 @@
+{
+  "family": "Noto Sans KR Thin",
+  "version": "Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603",
+  "license": "OFL.txt",
+  "upstream": "https://github.com/google/fonts/tree/main/ofl/notosanskr",
+  "weight": 700,
+  "variableSHA256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+  "staticSource": "NotoSansKR-Bold.ttf",
+  "staticSHA256": "241fe1c6483b03bf2330ba4fe38776f1c16ee6d7e31ee01f4a28b56603455aca",
+  "tool": "fontTools 4.69.1",
+  "note": "기준 글꼴의 굵기 축을 700으로 고정한 제작용 원본. 배포 메시에 쓰인 기존 부분 글꼴은 GwacheonSigns.ttf로 유지한다."
+}

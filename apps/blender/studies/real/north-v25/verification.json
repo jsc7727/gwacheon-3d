@@ -1,0 +1,308 @@
+{
+  "dateKST": "2026-12-16",
+  "version": 25,
+  "public": {
+    "commit": "e1e8c7f7e25a74eddc6e23ba1900ac1c947c6c5f",
+    "archiveSHA256": "0288c0573a5b918ac047001f2fe4da0cb774aec6cfa94aad55c60db63a79ec20",
+    "testedSHA256": "f93261489ca18514b3b8c248af77c9a5daa84b578275c0582ed49b63c066837b",
+    "staticFiles": 476,
+    "staticBytes": 259546016,
+    "maxFileBytes": 13388382,
+    "cityPieces": 14,
+    "decodedBytes": 229355476,
+    "decodedSHA256": "888bd0f5fd8c849493635b7766d2727b7b7769c1fb3c0f61ab70405240b2d3c2",
+    "compression": "zstd",
+    "compressedBytes": 97825361,
+    "catalog": "assets/blend-index-2b1f99efc851ce3f7e26.json",
+    "sharedFrames": 5,
+    "blenderBytes": 148349949,
+    "blenderFiles": 371,
+    "savedBytes": 22854669,
+    "version": 25,
+    "versionId": "appgprj_LOCAL~appgver_LOCAL",
+    "hostedTarHash": "sha256:66e4f4b8c897a113788b03dd487c96d2aeb15b33691aee9805456fb1a1545a5e",
+    "deploymentId": "appgdep_LOCAL",
+    "status": "succeeded",
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site",
+    "visibility": "public",
+    "project": "appgprj_LOCAL",
+    "anonymousFiles": 476,
+    "anonymousBytes": 259564670,
+    "anonymousBlenderFiles": 371
+  },
+  "gis": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750
+    ],
+    "bodies": 435,
+    "unmodifiedNodes": 10691,
+    "unmodifiedTriangles": 6630108,
+    "obstaclesAdded": 1,
+    "walkableCells": 2232618,
+    "checkedRoutes": 870,
+    "referencePairs": 16900,
+    "sha256": {
+      "Gwacheon.glb": "7644ae09d8324040791174025289e448c715f54b458f0c42782f993b37c39bef",
+      "map.json": "acfe9387a2e0bc9ed15c54b3adb6809a9ff78b766a5e951643a5595208c2e7c4",
+      "walk.json": "ee38064186235e54abf1c097a7e05990fadfaf40de5d605ca3b876750b0422aa",
+      "walk-grid.bin": "c8cc32ad25aa997d2fdeb07c3c027ad07ba602b4a23abda532aed8eda81c50f8",
+      "stops.json": "85b0befc7b5ed612d60ac193068722667f03a3a09140a7eca5bcc4ab7eebadad",
+      "daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "Gwacheon-buildings.zip": "0d9221e658468d41d0fdb392ccf850c5389756d6f6990554ec3974b80422e645"
+    }
+  },
+  "blender": {
+    "batch": "20261216-north",
+    "revision": "r3",
+    "manifestSHA256": "2b0ac74fcce43c54cbe541938fb1fe3be2470fbdb98f6ef27984e792584e8f75",
+    "sourceDistrictSHA256": "734e2b8f7453e172484daba380ced1806adea45479e6077e7cca13c56be65b24",
+    "renderCount": 51,
+    "buildings": [
+      {
+        "id": "B_12071",
+        "address": "과천대로12다길 3",
+        "titleHeightM": 17.1,
+        "estimatedGroundM": 62.2397,
+        "coordinates": [
+          198939.228,
+          535154.748
+        ],
+        "register": "1000000000000002185261",
+        "floors": 4,
+        "individualSHA256": "700b9b6737b22e9930f70b3b06db00e8b33e691cbbba1a2d89e334a84bc415fa",
+        "reviewDecisionSHA256": "64542e26a461d07428c69027585df8f627e38a9b18ee0107f4ae17d1a12b4ffb",
+        "renders": {
+          "renders/B_12071/daon-bevel.png": "342418797745be249e8571cb4f9e4f759ab6d5b348f8eaba82379e2e39c747b5",
+          "renders/B_12071/daon-canopy.png": "8c2ec77d99d1a3a84e53f18eeac38160c02f76ae2817af283fad297e5f5d50d8",
+          "renders/B_12071/daon-corner.png": "97e00814162dbae1b44a757a91cae1ac019d9f75fddb63d41810be6ba2760d1c",
+          "renders/B_12071/daon-east-grid.png": "b7d5b45ec5520a61460b9118f50b813f5ff697c2eec8cc9f93eb52ff7189e968",
+          "renders/B_12071/daon-east-upper.png": "436075a78358db19d5cb7eb847288c28956f9a1cf610c56e6278ecd8fceffa3c",
+          "renders/B_12071/daon-east.png": "c4f8fdcb98330141102e0019f374f238bdbecf4e06a3d60e454e0defcfa8d04a",
+          "renders/B_12071/daon-north.png": "0cd786a574bc7c83210721d2f25f7ccb88e804172aad7e785b4b97dc3c93dd97",
+          "renders/B_12071/daon-west-pilot.png": "09e655a62ede9a49d0699a6d6c58f37548aa4f0abbf6778e9c3b4c4157533bdd",
+          "renders/B_12071/daon-west.png": "5cb0a3debf9a4023d454d7fbb64465d2d96f21bdaa9c4c31f1992e2150d4c96e",
+          "renders/B_12071/north12071-rear.png": "53c08e6aacde4343dca21871d8da3f4791aac714a747f8b99fd92e54b257196b",
+          "renders/B_12071/north12071-roof.png": "654a4df36d4c0bffe62fb4fc3ba03617fbc91876e8d3ff7c8d0f1f38513abe17"
+        },
+        "reviewedAt": "2026-12-16T11:30:07.498643+00:00",
+        "reviewNote": "2026년 6월 카카오 1211808518 143°의 북면과 1211888047 292°의 동면을 9~11월 점포 게시물과 대조했다. 3차 사본에서 대형 판재와 동측 상단 난간 3칸, 낮고 긴 3칸 창을 확인했다. 차양의 영문과 앞단의 두 표기, 왼쪽에서 둘째 문, 동면 3·5·2칸과 입체 글자, 서쪽 3 표지를 확인했다. 남측 저층 일부는 B_13131이 가리고 작은 현수막 문자와 옥상 설비는 미확인이다.",
+        "sourceModule": "daondang_details",
+        "limits": "2026년 9·10월 전면 문 사진과 11월 동측 사선 사진은 게시일을 기준으로 하며 촬영일은 미확인이다. 11월 사진의 입체 글자는 조명에서 붉게 보여 표면색은 6월 도로뷰의 밝은 면과 어두운 측면을 참고했다. 방문 사진의 일부 현수막 세부 글씨와 음식 이미지, 임시 화분은 옮기지 않았다. 사진의 경사 차양 치수·인쇄 위치·서체·등기구·유리 분할 및 가려진 상부는 근사다. 전면의 차양은 도로 경계와 거리를 두었으며 동쪽 상부 일부 난간이 평면 도로 영역 위로 돌출한다. 실제 유효폭·점용·영업 여부는 미확인이다. 판재 모듈과 줄눈 폭, 4층 창의 경계와 창턱 높이는 영상 비례에 따른 추정값이다.",
+        "releasedParts": [
+          "assets/B_12071-f04be78f86593df136e6.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "fc53b9594f77ff5c5b31a9877c4c71311d580a5ae857eca9bd1cb7c9e6727c45",
+        "restoredBytes": 782784
+      },
+      {
+        "id": "B_13274",
+        "address": "과천대로12다길 6",
+        "titleHeightM": 16.021,
+        "estimatedGroundM": 64.9436,
+        "coordinates": [
+          198914.59,
+          535138.36
+        ],
+        "register": "1000000000000005452004",
+        "floors": 4,
+        "individualSHA256": "a82d35b50600e85d1cc94348da53c633f0d6f9141933e6438375a7d8bae8cd8d",
+        "reviewDecisionSHA256": "29807a277fffa36e44857518f9c80e6b9bafc8245213065b2f0e7f6f62c06708",
+        "renders": {
+          "renders/B_13274/da6-arch-sill.png": "d0f1181a2f277d436a2764d7cdfde381bfe61bce53087eda832bf2fb763f3bab",
+          "renders/B_13274/da6-bevel.png": "60193cef5428b419fd83d6496316d3a57ddaafb7eb330f93118f028ba64b8753",
+          "renders/B_13274/da6-east-door.png": "6e40f65c69104c334cc993cc19de701f40517eed46e49a0e0d4254986239c322",
+          "renders/B_13274/da6-east.png": "5f4dc01a2ed11bafcc91989c310c5734a8bdc492cacaf1f4fe8281f98445bec8",
+          "renders/B_13274/da6-north-east.png": "d9d385259688397198b662b08fd3e47ba349902afce9e9875855e9ff9d46cd7b",
+          "renders/B_13274/da6-south.png": "bd92d2cce6bf51ab9af95d5aa7c62b15cc15fe2e76e5b090595862c1f8341a4b",
+          "renders/B_13274/north13274-rear.png": "9d309b926f2a91e458b9bf86948f04f5d03f453096e067dc29c3f7357792ed36",
+          "renders/B_13274/north13274-roof.png": "29a86a3fa84306a59bc9981895f8914738099ce1b090d4dc13d3891fb30d3216",
+          "renders/B_13274/north13274-side.png": "f254d84d4979e04d932525a3e14f491b05430598479870e1bdb63ebc6eef1c4f"
+        },
+        "reviewedAt": "2026-12-16T11:31:22.589889+00:00",
+        "reviewNote": "카카오 1211808559 256°와 1211808555 327°, 1211808553 23°를 대조했다. 동쪽의 작은 유리문과 큰 옆 유리, 벽돌 기둥과 지지부, 회색 창대 위 반원창이 r2보다 실물과 가깝다. 1211808561에서 보인 북면 작은 두 창과 검은 배관은 유지했다. 회색 줄눈의 반복과 다락 박공선은 근사이고 지붕 전체 형상·주차부 깊이·통행과 후면 일부는 미확인이다.",
+        "sourceModule": "daondang_details",
+        "limits": "1층 학원과 주거 계단실 용도는 대장 재게시에서 대조했다. 루엘음악학원의 교육청 등록일은 2026-10-22이며 관찰한 거리 사진보다 늦어 간판에 사용하지 않았다. 공개된 입면도나 창호 치수도는 확인되지 않았다. 두 점포창은 건물 한 동의 창 두 구간으로 처리하고 점포 수나 출입구 위치를 확정하지 않았다. 벽돌 톤·줄눈, 난간 폭·방향, 다락창·개폐창, 반원 곡률과 배수관 상세는 추정이다. 북쪽 작은 창의 위치·크기·개폐 여부와 배관 단면 및 위치, 개방부 깊이는 추정이다. 별도 상호와 실제 통행구는 추가하지 않았다. 올리브빛 회색은 기존 공용 재질의 중성 회색 범위로 근사했다. 상부 꼭지와 개구부 폭, 세로 벽돌 수, 사선 창턱의 기준 높이는 실측값이 아니다.",
+        "releasedParts": [
+          "assets/B_13274-66a3f1535cabd3449a41.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-bcbebf31ca1970e74b6e.bin"
+        ],
+        "restoredSHA256": "3babf62fea05a9204a4e37c1ca0a3ceea7d517aec1a281d9611b55f5f8353110",
+        "restoredBytes": 900862
+      },
+      {
+        "id": "B_14034",
+        "address": "과천대로12나길 9",
+        "titleHeightM": 17.45,
+        "estimatedGroundM": 63.9256,
+        "coordinates": [
+          198915.382,
+          535154.691
+        ],
+        "register": "1000000000000007067655",
+        "floors": 4,
+        "individualSHA256": "80cc0296c693889f0a3a93a957ebd0e71c81c0288f3123f7f42ed79353e82a6e",
+        "reviewDecisionSHA256": "07cffb4dda8c97817951e2b00578bef16074ae3eac271fc748736077e961a0e0",
+        "renders": {
+          "renders/B_14034/na9-corner.png": "577bdabe5ec127c370ea12b9094cb10b8b9062324e6a3bc82a78c709c8bf0670",
+          "renders/B_14034/na9-door.png": "f9323d8b40f4a1be5355c8ee465c7cd595274021f4945f685a197a433e635f24",
+          "renders/B_14034/na9-east.png": "c8b5c71c8b1ba57885aa7c0c333d2793c99bbeca8279741e3ddec9dd33c75db0",
+          "renders/B_14034/na9-north.png": "71aa806ebadd14798f63c1a17984246753c394f6781c6474b14947e40ced40bf",
+          "renders/B_14034/na9-southeast.png": "08d33f6dc953130336a8621a3500bb584e3f44e75bf1cc36f23e10c716f2d6ef",
+          "renders/B_14034/north14034-roof.png": "1931f01f4596479aaedd6cdd109bbe5a6960b3dfd5019e2568e35c3803247e73",
+          "renders/B_14034/north14034-side.png": "fe81a6fa44dd988191cb4ebfaa981bbbd9f675381092c5becc7e029e9173a2e7"
+        },
+        "reviewedAt": "2026-12-16T11:32:30.533847+00:00",
+        "reviewNote": "1211808516 228°와 1211808514 204°의 북동 사선과 밝은 상단을 재대조했다. r3의 2·3층 좁은 창과 흰 띠, 4층 가로창과 세로 슬롯·다락 작은 두 칸이 확인된다. r2의 임의 밝은 점무늬가 없어졌고 1211808559 296°에서 본 창과 배관, 하단 유리와 9 표지가 구분된다. 북서면과 경사진 지붕 끝·입점 상호 및 실내는 보류한다.",
+        "sourceModule": "lane12_details",
+        "limits": "카카오 영상에서 보이는 북동 모서리는 사선이나 지도는 직각에 가까운 하나의 꼭짓점이다. 5번 꼭짓점을 보존하고 양 벽 끝에만 외부 사선 창틀과 층별 가로창을 맞췄다. 실제 절취 폭을 재현한 도형은 아니다. 각 유리의 폭·마감·반사, 띠 사이 간격, 지지 고정구·필로티 깊이, 배수관 위치와 다락 치수는 미실측이다. 북면 상층의 창 배치·남면 창 폭과 색의 경계는 사진 비례에 따른 추정이다. 동면 추가 사선 시점에서 밝은 가로선 4~5줄이 구분되나 전부라는 근거가 없어 기존 정면 대조 수를 유지했다. 101호 갈현이룸태권도 인허가일 2026-10-07은 거리 사진보다 늦어 상호를 적용하지 않았다. 회색 판 접합부 폭과 턱, 밝은 마감의 시작 높이, 4층 및 다락창의 폭·높이는 시야에 따른 근사다. 사선 2·3층에 가로창이 한 곳씩 있고 사선 4층에는 창을 넣지 않았다.",
+        "releasedParts": [
+          "assets/B_14034-cdcc51a4a06bef4d3f33.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "520b87dd9d7463a553fece1167c2e6e9e91d00afb6c1471cdb757d05af589adc",
+        "restoredBytes": 318789
+      },
+      {
+        "id": "B_14031",
+        "address": "과천대로12다길 11",
+        "titleHeightM": 17.05,
+        "estimatedGroundM": 67.7426,
+        "coordinates": [
+          198925.162,
+          535109.85
+        ],
+        "register": "1000000000000006469190",
+        "floors": 4,
+        "individualSHA256": "129c11ee40751372a64e0becbfb29616978edfd6af0543b03b0e261bd0a71797",
+        "reviewDecisionSHA256": "02aadc7190a0bea084440a436617681d840ab93e0da836060f28ced650cae9dd",
+        "renders": {
+          "renders/B_14031/da11-east-clear.png": "fd6fc1dd4ca909e7f3fab86abb54f2c3ae8a7274499e3c76ff448730418b04d2",
+          "renders/B_14031/da11-east.png": "ee38072a8f355bcddd4c4baee85235722df8d4deb3f9d228f4f332b9bc1c66e2",
+          "renders/B_14031/da11-entry.png": "1efdc2102a0f2c19a2dc453bba03949dc8d5157f5e52cb5f4c45383a2425f8d9",
+          "renders/B_14031/da11-north.png": "fb0326067b7f7151a8a46f2cf121e0a3120feaad185ee662e54da96dadfefaf9",
+          "renders/B_14031/da11-south.png": "0fe9be5b35c446ed162ddfc580b50ee4b53884d6dd639ed3282036046a5bf749",
+          "renders/B_14031/da11-west.png": "317c1d29105a25338b59431f7631c62f2bc67e072e7e80c9b98476768bda165f",
+          "renders/B_14031/north14031-roof.png": "777fbbbd9da6271e19d8d28d051792b52b2d444b111587718069d3deb2aeb543",
+          "renders/B_14031/north14031-side.png": "96df17fe455f1286435bcc940b20012e017cd2e6e2fd725466dee1164c49da08"
+        },
+        "reviewedAt": "2026-12-16T11:33:46.887933+00:00",
+        "reviewNote": "1211805682 3°·−24°와 1211805679 16°에서 남측 저층 좌2·우5칸, 위층 판석과 차콜 띠, 다락 수평창을 대조했다. r3에서 무작위 반사점이 사라졌고 중앙 세로창 사이의 띠와 좌측 단차가 구분된다. 동쪽 보조 시점은 신호대를 피하고 기존 시점과 시설물은 유지했다. 경사지붕은 입면선만 맞춰 실제 박공 체적·건물 뒤쪽과 기둥 안은 미확정이다.",
+        "sourceModule": "lane12_details",
+        "limits": "기단 표고 67.7426m는 지형 추정값이다. 북면 두 도형을 합치지 않았고 필로티 깊이는 외장 음영으로만 표현했다. 밝은 회색 판재의 실제 규격과 광택, 매립등·보호대 간격, 발코니 깊이와 난간 재질, 방범창 위치·단수, 현관 개폐 방향은 추정이다. 사무소라는 대장 용도를 점포 상호로 사용하지 않고 확인한 숫자만 배치했다. 남면 층별 창틀 폭과 창 사이 거리 및 4층 단차의 돌출 깊이는 사진에서 추정했다. 4층 남면 차콜 띠 틀의 폭과 단차, 판의 무광도와 입자, 줄눈 피치는 추정이다. 신호대는 그대로 두고 구도만 보완했다.",
+        "releasedParts": [
+          "assets/B_14031-d7e262928cf7f5249671.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "19c1ae1d10e18debb0a6bea35083f9e0838be13fab871acc77eec554ac625962",
+        "restoredBytes": 342705
+      },
+      {
+        "id": "B_13531",
+        "address": "과천대로12다길 16",
+        "titleHeightM": 14.86,
+        "estimatedGroundM": 65.9566,
+        "coordinates": [
+          198900.728,
+          535137.829
+        ],
+        "register": "1000000000000005486885",
+        "floors": 4,
+        "individualSHA256": "b2c6bddd5a7ccc0ca7490a1deaa29990d045553baa901b02794b2f937ea2cee8",
+        "reviewDecisionSHA256": "8cbadfaf3a3e4cbf26e4536d9dd9e9223661559a49db492f8d514c13a0db2334",
+        "renders": {
+          "renders/B_13531/north13531-rear.png": "404daaee933646450b992b50d8abf49dc179d30ad6f01da40444a150fd4ea555",
+          "renders/B_13531/north13531-roof.png": "e669acf8c283c1fbc15c244c6497dfc335881e0b41c9ea4cdd385fc9f474f425",
+          "renders/B_13531/north13531-side.png": "d3a16d43689d0b9df5659fc14485ed41ba3c5ab9953587a243f8790e4de068a1",
+          "renders/B_13531/south-entry.png": "c43a55bdaf1113ed63e1fa5e026b2fb5adad01ba8abde32339076e53071bd6d7",
+          "renders/B_13531/south-front.png": "cf6027a80baa0c8852c749cc031353515990e8e0b0b38d163d0c83b7a8585884",
+          "renders/B_13531/south-full-roof.png": "2a058cd2f039d54c88dd8ab113107603d10407c5f195c55f55b229f66c6fbc48",
+          "renders/B_13531/south-north-shop.png": "76f30401e06f4df5cabf9c35ae810040a7597ad65a676520800f370163a2231c",
+          "renders/B_13531/south-west.png": "2fb8f5de96d57b41bb82fc253813af890d94d11f6c71c10d8bf4b2f318f20517"
+        },
+        "reviewedAt": "2026-12-16T11:34:56.882622+00:00",
+        "reviewNote": "미래하우징 DSC06741·06747의 남측 16 표지, 금속 우편함과 기둥 보호대·낮은 난간과 창 분할을 확인했다. 1211808541 71°의 서쪽 작은 창 2열, 다락 수평창과 가는 은색 난간이 r3에 보인다. 북쪽 저층은 DSC06725와 비교했으나 그늘과 방위 추정이 남는다. 승인 범위는 이 입면이다. 대장 14.86m와 기존 본체·평지붕을 유지했다. 사진의 금속 박공·우측 돌출창은 상층 간격과 함께 수정할 별도 대상이다.",
+        "sourceModule": "south_houses",
+        "limits": "기단·기존 본체·대장 높이 14.86m와 지붕·설비를 유지한다. 원근에 따른 사진 비례, 글자와 조명 기구의 폭, 화단측 창 귀속·위치·칸 수·돌출 깊이는 미실측이다. 일조 색은 추정이다. 명칭 자체·우편함 문자·컨테이너 표식은 추가하지 않았다. 화면에 보인 화단의 바닥 경계는 보류하고 통행을 열지 않았다. 서면 창의 위치·폭과 난간 높이, 벽돌 규격, 빗물관 직경 및 고정구는 사진 비례 추정이다. 우측 지붕창과 박공 본체는 이 수정에서 제외했다.",
+        "releasedParts": [
+          "assets/B_13531-a4d0bda54941c26921f7.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "d55cf88fe2aeea3541f205f8f7d6cb1472463f0748c708c7b1de33a41f3b96c3",
+        "restoredBytes": 465467
+      },
+      {
+        "id": "B_13431",
+        "address": "과천대로12다길 19",
+        "titleHeightM": 19.18,
+        "estimatedGroundM": 69.2181,
+        "coordinates": [
+          198870.207,
+          535109.377
+        ],
+        "register": "1000000000000006357036",
+        "floors": 4,
+        "individualSHA256": "f8113843410332bf8ec642d65ecfc3cfd3d58fe2c771daf1199e0093dda14051",
+        "reviewDecisionSHA256": "9bfd23dc838bd04f822705cde6d530b9de076bdabd5781bfac2aa2311ede087b",
+        "renders": {
+          "renders/B_13431/da19-entry.png": "7f75896e2a5941dc5bb59ed43aa7e7497c4f90e30d34ca4e749ff2454e4d83fd",
+          "renders/B_13431/da19-north.png": "34e9213a6b6f574c9d055155d28cf9bc947b9a4a884519dede03ab856ae8c91f",
+          "renders/B_13431/da19-rear.png": "ebee1d68a61acc3c684f4676cc64e15e83cad99c19278c4619ccf5a50d94b1ce",
+          "renders/B_13431/da19-return.png": "9f95104dcf7979d8042fb4d8ed8d23ab13b53a4243807cb2289f1521b907776b",
+          "renders/B_13431/da19-step-east.png": "6348e15f98176ba47746295e4db55f97c3007384f14b12d064c8bf8de15429cf",
+          "renders/B_13431/da19-step-west.png": "cca083647f5f5a613b29b0ab33fdc339d7995a455e50b02dc773c2c69caa4710",
+          "renders/B_13431/north13431-roof.png": "01da552a5670ca75c6b270d9ac2329f7f2a57becee0e4c21966a4e6df5c9fc83",
+          "renders/B_13431/north13431-side.png": "c96a127ae72c70eb6a5d7b38957654c9d0e81594f2ae31be1a170112d291268b"
+        },
+        "reviewedAt": "2026-12-16T11:36:06.279983+00:00",
+        "reviewNote": "1211808543 151°와 1211808547 234°에 맞춰 후퇴면 두 쌍의 창과 검은 가로 띠, 1211808545에서 보인 곡선 루버와 높이가 다른 입구 아치 및 19 표지를 r3 여덟 시점에서 대조했다. 1211805664의 남쪽 U자 창과 갈색 루버도 유지했다. 차도 가까이의 차양·화분 돌출 폭은 축소한 근사이며 깊은 측면·옥상 세부는 미확인이다.",
+        "sourceModule": "south_houses",
+        "limits": "기단·대장 높이·본체·지붕을 유지했다. 정확한 창호·문짝 치수, 줄눈·프레임·재료 색과 돌출 깊이는 사진 비례 추정이다. 도로 수직면을 다듬었으며 건물 내부와 실제 진입 가능 여부는 확인하지 않았다. 북면에 직각인 네 면 24→21·20→17·5→25·4→3과 건물 사이로 이어지는 측벽은 판독하지 않았다. 북쪽 중앙 25→24는 기존 차도와 최소 0.227m 떨어져 있어 금속 차양은 최대 0.212m, 화분은 0.207m 이내의 얕은 입체로 축소했다. 아치 비대칭 폭과 루버 곡률, 난간의 구간·높이와 주차 구간은 추정이다. 화분을 별도 보행 장애물로 추가하지 않았다. 북쪽에서 바라본 좌측은 동쪽, 우측은 서쪽이다. 추가 창과 등·배관의 정확한 치수·위치, 유리 색, 금속 접합부와 판석 줄눈 간격은 추정이다. 위쪽 작은 개구의 용도는 확정하지 않았다. 동쪽 바깥 창의 층별 반복과 가운데 창틀은 지적 외곽 꺾임에 맞춘 가정이다. 배관은 눈에 보이는 범위에서만 나타내고 지면 아래 연결을 만들지 않았다.",
+        "releasedParts": [
+          "assets/B_13431-c56532d34465fb2babd3.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "ef42272193acf6c72b046fe5d7e8c43883412637a87db198c05d9d31452dd59e",
+        "restoredBytes": 338343
+      }
+    ],
+    "held": [],
+    "stageSHA256": "195b3ddea38cb9f3d0a7110ec7241fef62ef93c806d02ec5dd30c8c115c78cd6",
+    "masterSHA256": "b2d2209766f13baa74bd4d48d086cb1cb9ce93e545f480a6480823d5f36fa883",
+    "reopenedScenes": 371
+  },
+  "checks": {
+    "dry.log": "fe03166a39d4a3d84e8824be2330ca4e1c31aabbecaecc45a6139b75d30b4d1a",
+    "view.log": "960d0026973232583227feaeaeaf33315c14e9fcecf203ca9a384454c802968a",
+    "preflight-r3.log": "375b4bce1cbb37ced6d0b54ec68454bbca59625b639d01c27c74d018b09a857c",
+    "individual.log": "74acd2c5d0cb0f4e98ed7e403439c80ce30784c1b3de2d325b96ed296cbb92b2",
+    "rivers.log": "7e683d4b1483e374cd1f2a45f9bb5301b69db58a301e68fc96572c227dd6a3cd",
+    "frontages.log": "c544514264619e7d0d29961db4850959c6ee59f78243c58425105279cd20b9fc",
+    "compare.log": "612418c0ce4914796b53041c7882d6545365a1b675a5f499e29e5da7b80c6b9a",
+    "routes.log": "93ee6b1a4dd9239938099fd50aa5b960ef11fcabcd57ca2103e92e321210f01f",
+    "public.log": "6db7ee57ff33908b9ca741a608561bd6323913fb574f430c67c65f19578b16a1",
+    "map-build.log": "ca9564b2b18ba642b67a629a202d149c511c621346ce38a7fa6f52d62a671a08",
+    "map-check.log": "a115fe7c22f6a0af2badba80e0748518110c1298e5e2f32cc8a1d28bb9180a14",
+    "obstacles-new.log": "62b3916aebccca90570e9afb69b39051b29d31955e53001f0a7493f59f8031fa",
+    "texture.log": "0fbc7b7e10989403acbe5a5b9456f65ba2dbc956fe43e41623616adab4d27b9b",
+    "import.log": "cacd71bbd2ce6aa8bb6a3da07bbdf3e250235e7f3d03accb857c2ce2d5f68b78",
+    "partial.log": "ccef0558e131ccda54952ca8842cb455139a683c082e929b5585cc6591e464cf",
+    "report.log": "4dc4714c7d92871caf93d8da6317942730133561367467200f6b9b733f6c655b",
+    "roads.log": "2b1e22791120c6dde59c5cd92e19582502811d4e47884a469915a0aef93419c2",
+    "contact.log": "1208d7ff14c77497cc7e1f41b8cecf5d543dfbdaea637717b440d13a8a952742",
+    "v24-snapshot.log": "d48e6a8e9325015478481964912b7d710f59325179ca00d824d78766f3cbe8b6",
+    "zip.log": "9784859c64e8bc138c89e7ca271de1a81d94ab90130e6ceca9cda6992640c8b3",
+    "mask.log": "011ac7bc2b69824243d8097c988514c833b73a8d713fb57b711da5e93b448f39",
+    "model.log": "63a5d039e5a7926bfdad47e6f6562617c52b097e71e612b2b1de1c8a2621852b",
+    "invariants.log": "0bb740df85d3f5cc3993adc938f6b2129d56ace6b5f243f8275533d685fa72da",
+    "tested.json": "f93261489ca18514b3b8c248af77c9a5daa84b578275c0582ed49b63c066837b"
+  }
+}

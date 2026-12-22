@@ -1,0 +1,42 @@
+{
+  "PearlWhite": {
+    "triangles": 1144,
+    "pieces": 1,
+    "minOffsetM": -0.0030001349262009924,
+    "maxOffsetM": 0.00900022450160165
+  },
+  "Concrete": {
+    "triangles": 368,
+    "pieces": 2,
+    "minOffsetM": -0.00300014099837842,
+    "maxOffsetM": 0.02700015660981059
+  },
+  "Stone": {
+    "triangles": 1354,
+    "pieces": 17,
+    "minOffsetM": 0.00799984332888748,
+    "maxOffsetM": 0.024000195579347405
+  },
+  "Graphite": {
+    "triangles": 146,
+    "pieces": 1,
+    "minOffsetM": 0.007999855200079509,
+    "maxOffsetM": 0.01800014240720671
+  },
+  "Steel": {
+    "triangles": 406,
+    "pieces": 7,
+    "minOffsetM": 0.016999851242299968,
+    "maxOffsetM": 0.023000154610510748
+  },
+  "Alu": {
+    "triangles": 510,
+    "pieces": 15,
+    "minOffsetM": 0.021999848155454416,
+    "maxOffsetM": 0.027000158970936994
+  },
+  "insideLotM": 4.647644855167307,
+  "ownGapM": 0.24534655309372588,
+  "roadsGapM": 15.283186498556464,
+  "areaM2": 9.077556055459759
+}

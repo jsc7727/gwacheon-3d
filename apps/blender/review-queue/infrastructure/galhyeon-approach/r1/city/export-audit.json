@@ -1,0 +1,5133 @@
+{
+  "geometry": "geometry.json",
+  "geometrySHA256": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+  "glb": "Galhyeon-approach.glb",
+  "sha256": "b453a94d30dbc2c822c07525518e4854dc2117d4375d4785b5354da2c1e2df90",
+  "approachSHA256": "dbba94b26aa46cf8b4a9bc290c334c9b9479d9861cdcca281b25d6960e414e77",
+  "spanId": "A1-A2-approach",
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "verifiedElevation": false,
+  "notNavigable": true,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "unitM": 1.0,
+  "axis": "glTF (x,y,z) → ENU (x,−z,y)",
+  "maxAllowedPositionErrorM": 5e-05,
+  "scope": "별도 사본의 A1·A2 접속부를 각각 25m까지 대조했다. 저장 후 추가 부품의 좌표·면·재질·UV에 대한 수치 검사다.",
+  "methods": [
+    "로컬 정점을 단정밀도로 변환해 일치 여부를 확인하고 각 원본 정점의 월드 좌표 복원 오차를 계산했다.",
+    "면마다 첫 꼭짓점을 순환 정렬하고 방향과 중복 수를 유지해 삼각형 전체를 대조했다. UV와 법선 분할에 따른 정점 수 변화는 허용했다.",
+    "원본·복원 좌표는 원본 정점 순서로 little-endian float64, 원본 면은 uint64다. 대조용 로컬 위치는 정렬된 float32, 면은 그 위치의 순번을 이용한 정렬된 uint64다."
+  ],
+  "limitations": [
+    "기존 교량 및 도시 부품은 이 GLB에 포함하지 않았다. 원본 보존 여부는 사본 제작 기록에서 따로 대조한다.",
+    "종단과 실제 접지, 토공 배치, 지상 보행 가능 여부는 이 검사로 확정하지 않는다."
+  ],
+  "summary": {
+    "objects": 112,
+    "triangles": 125219,
+    "sourceVertices": 229711,
+    "glbVertices": 300784,
+    "maxPositionErrorM": 6.412285052596263e-06,
+    "maxUVError": 9.5367431640625e-07,
+    "glbBoundsENU": [
+      [
+        -449.47174835,
+        -389.22191811,
+        -6.24478579
+      ],
+      [
+        70.27628326,
+        -36.73381424,
+        20.65145779
+      ]
+    ],
+    "objectsByFinish": {
+      "Asphalt": 4,
+      "Slab": 8,
+      "Pale": 6,
+      "Zinc": 16,
+      "Steel": 22,
+      "Ochre": 4,
+      "White": 4,
+      "Blue": 4,
+      "Sky": 4,
+      "Glass": 4,
+      "Roof": 4,
+      "Frame": 12,
+      "A1Grey": 1,
+      "A1Rib": 1,
+      "A1Joint": 1,
+      "A1Grass": 2,
+      "A1Soil": 2,
+      "A1Verge": 3,
+      "A1Tuft": 1,
+      "Tint": 2,
+      "BankJoint": 1,
+      "BankCool": 1,
+      "BankStone": 1,
+      "BankPale": 1,
+      "BankSoil": 1,
+      "BankGrass": 1,
+      "BankMoss": 1
+    }
+  },
+  "byEnd": {
+    "A1": {
+      "lengthM": 25,
+      "sections": 6,
+      "pivotENU": [
+        -410.490962305,
+        -70.632064237,
+        7.416242842
+      ],
+      "objects": 57,
+      "triangles": 57327,
+      "sourceVertices": 113689,
+      "glbVertices": 134894,
+      "maxPositionErrorM": 6.412285052596263e-06,
+      "maxUVError": 9.5367431640625e-07,
+      "glbBoundsENU": [
+        [
+          -449.47174835,
+          -99.34737968,
+          -6.24478579
+        ],
+        [
+          -391.36377907,
+          -36.73381424,
+          15.16013145
+        ]
+      ],
+      "objectsByFinish": {
+        "Asphalt": 2,
+        "Slab": 4,
+        "Pale": 3,
+        "Zinc": 8,
+        "Steel": 11,
+        "Ochre": 2,
+        "White": 2,
+        "Blue": 2,
+        "Sky": 2,
+        "Glass": 2,
+        "Roof": 2,
+        "Frame": 6,
+        "A1Grey": 1,
+        "A1Rib": 1,
+        "A1Joint": 1,
+        "A1Grass": 2,
+        "A1Soil": 2,
+        "A1Verge": 3,
+        "A1Tuft": 1
+      },
+      "parts": [
+        {
+          "node": "GH_AP_0046_A1_Apron_A1Grey",
+          "part": "A1_Apron",
+          "finish": "A1Grey",
+          "sourceVertices": 21,
+          "glbVertices": 24,
+          "distinctLocalPositions": 21,
+          "triangles": 24,
+          "maxPositionErrorM": 4.8044681078902705e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              -414.39652122,
+              -92.70498583,
+              -6.22770177
+            ],
+            [
+              -400.75608959,
+              -77.29218177,
+              2.77224284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -414.39652562,
+              -92.70498657,
+              -6.22770166
+            ],
+            [
+              -400.75609398,
+              -77.29218245,
+              2.77224302
+            ]
+          ],
+          "smallestTriangleM2": 5.2059983985588374e-05,
+          "sourceENUSHA256": "2051addd6022c6c8a801af880f2b1933a18b2c166aa31fa25516c5efb64f0a24",
+          "sourceFacesSHA256": "fdc61f8047b7e8c678f31c5d1bfd5b0e85e0c32ec96359b084f294a4e28be2d3",
+          "restoredENUSHA256": "fa3aaa2cbaca01921d38b8786f76cd16be34c660cd80719c752b85af58db1905",
+          "matchedLocalPositionsSHA256": "603142e87b7705903ad31c26706c6c613e0c766e4ee8f876340c8e209a7230fe",
+          "matchedOrientedTrianglesSHA256": "420505b49a2ad85e50a0f701ebcf17623f30f431c2caf367615a1094090458f5"
+        },
+        {
+          "node": "GH_AP_0004_A1_BarrierCap_Left_Zinc",
+          "part": "A1_BarrierCap_Left",
+          "finish": "Zinc",
+          "sourceVertices": 120,
+          "glbVertices": 140,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 5.048044162986095e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.28264395,
+              -56.46603937,
+              7.98773743
+            ],
+            [
+              -403.61038861,
+              -42.34385732,
+              8.31144284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.28264809,
+              -56.46603966,
+              7.98773766
+            ],
+            [
+              -403.61039305,
+              -42.34385872,
+              8.31144309
+            ]
+          ],
+          "smallestTriangleM2": 0.007999980188144845,
+          "sourceENUSHA256": "7c16323237886e4efe3969614a6d62c181625c233b32e9c40f3e3a1ec3b0b3e6",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "820e64fdb9583e18df35b3e09b4f743db2a7ecaad4013c1c5f227c12906575e9",
+          "matchedLocalPositionsSHA256": "7e6abcee6d35a14dda6e0a12992292337870f0b649bc44957f0ffe59ec40438e",
+          "matchedOrientedTrianglesSHA256": "eb1b04c99cffb1ad751fe52130152ef8945d314a1cdf7d08ce9c4f4707ac747c"
+        },
+        {
+          "node": "GH_AP_0009_A1_BarrierCap_Right_Zinc",
+          "part": "A1_BarrierCap_Right",
+          "finish": "Zinc",
+          "sourceVertices": 120,
+          "glbVertices": 140,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 5.471310611164793e-06,
+          "maxUVError": 1.4901161193847656e-08,
+          "sourceBoundsENU": [
+            [
+              -441.00601353,
+              -85.08998402,
+              8.00040241
+            ],
+            [
+              -417.23262221,
+              -70.23990757,
+              8.31144284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.00601768,
+              -85.08998489,
+              8.00040263
+            ],
+            [
+              -417.23262691,
+              -70.23990816,
+              8.31144309
+            ]
+          ],
+          "smallestTriangleM2": 0.0079999914428015,
+          "sourceENUSHA256": "48e3bae63a77cc560f0a71a2cd68503196d60dd5f8bd54fc96310d14e12eb272",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "e3953f2e47cc5efc4295425ac8abc47574fc848cff0d301c07a22baa8901c521",
+          "matchedLocalPositionsSHA256": "695b6fd57360e992ca86c07ef5132502bdc813c1520236d63926b8c6511062b8",
+          "matchedOrientedTrianglesSHA256": "eb1b04c99cffb1ad751fe52130152ef8945d314a1cdf7d08ce9c4f4707ac747c"
+        },
+        {
+          "node": "GH_AP_0003_A1_Barrier_Left_Pale",
+          "part": "A1_Barrier_Left",
+          "finish": "Pale",
+          "sourceVertices": 240,
+          "glbVertices": 298,
+          "distinctLocalPositions": 36,
+          "triangles": 120,
+          "maxPositionErrorM": 4.8168430199983694e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              -421.54243298,
+              -56.87651658,
+              6.84493743
+            ],
+            [
+              -403.61907072,
+              -42.36018784,
+              8.26144284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.54243755,
+              -56.8765173,
+              6.84493768
+            ],
+            [
+              -403.6190753,
+              -42.36018753,
+              8.26144308
+            ]
+          ],
+          "smallestTriangleM2": 0.0815490072972793,
+          "sourceENUSHA256": "e11a3ffa5b4c8a627d63d2a68824fc2c6e5dbc42f282519e88445d178dfa9c68",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "73acb2149f18ed69584515dcbf1508fa451b6f91c7b9fb522ad973f7d01ff0d3",
+          "matchedLocalPositionsSHA256": "1409679be1b2adb6f2dd5d574b7bff96fbce767a98018fce1f4ad97e14c03d9a",
+          "matchedOrientedTrianglesSHA256": "f0d3fd3373bfaee0b659c9873185325c723563d3fd9a932f6de8b1725919c75d"
+        },
+        {
+          "node": "GH_AP_0008_A1_Barrier_Right_Pale",
+          "part": "A1_Barrier_Right",
+          "finish": "Pale",
+          "sourceVertices": 240,
+          "glbVertices": 306,
+          "distinctLocalPositions": 36,
+          "triangles": 120,
+          "maxPositionErrorM": 5.445303364376221e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              -440.99446735,
+              -85.07174059,
+              6.85760241
+            ],
+            [
+              -417.03727469,
+              -69.87247096,
+              8.26144284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.9944725,
+              -85.0717411,
+              6.85760266
+            ],
+            [
+              -417.03727913,
+              -69.87247157,
+              8.26144308
+            ]
+          ],
+          "smallestTriangleM2": 0.08154917065226311,
+          "sourceENUSHA256": "884c4d3de69a59ae94799ea4c844bfd8a82df2d8ca7c8ae71839a074416da299",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "93791f031f904f8947c63d31f8696a6611475cb8f05609dcaf384f6cc953ac22",
+          "matchedLocalPositionsSHA256": "7e01305b2ef13f41827496d8a915caf36c529ffbea275a8d9ad4c04ba3658a08",
+          "matchedOrientedTrianglesSHA256": "ed0c1568d5ea71e1bb8cef940d0a5feab7d919a5b06ac56fa1fbe4fa93ab26ac"
+        },
+        {
+          "node": "GH_AP_0030_A1_Brace_Left_Frame",
+          "part": "A1_Brace_Left",
+          "finish": "Frame",
+          "sourceVertices": 480,
+          "glbVertices": 574,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.2464280554054485e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -430.30635985,
+              -69.14056129,
+              10.96000353
+            ],
+            [
+              -405.59330716,
+              -42.43600082,
+              13.92465688
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.30636406,
+              -69.14056182,
+              10.96000385
+            ],
+            [
+              -405.59331179,
+              -42.43600082,
+              13.92465734
+            ]
+          ],
+          "smallestTriangleM2": 0.010405947200008854,
+          "sourceENUSHA256": "22cf402bfa20fbd1fdc24d3bb5ced941511e3835f78aa6b581a1d18a09424677",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "60b851677a92e79694ede30c1d9ee098d7aafdbabb65a085126b018edeff4e6e",
+          "matchedLocalPositionsSHA256": "9d3f8f0faab680aac142c98c2d28e4acd67ef3b6841f33b5c423bfc824a3364b",
+          "matchedOrientedTrianglesSHA256": "66f84748e5cdb6f9c1d8f3e0577217331aad6461a58e409f07a66f5e6cc76434"
+        },
+        {
+          "node": "GH_AP_0045_A1_Brace_Right_Frame",
+          "part": "A1_Brace_Right",
+          "finish": "Frame",
+          "sourceVertices": 480,
+          "glbVertices": 572,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.4367996478047265e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -440.97692653,
+              -83.58325954,
+              10.97265858
+            ],
+            [
+              -412.57680002,
+              -57.43498832,
+              13.92482454
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.97693062,
+              -83.58326054,
+              10.97265887
+            ],
+            [
+              -412.5768044,
+              -57.43498898,
+              13.92482471
+            ]
+          ],
+          "smallestTriangleM2": 0.012340204926298719,
+          "sourceENUSHA256": "3550ab9dac131d13bc649bde562ccf74ad4bd8a67f9ccc590d5ab34b04ed1fb4",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "a4f3f01486bd550936dd806ecf15d2a1a18d834aa7914af7f4d504f2e9013e9c",
+          "matchedLocalPositionsSHA256": "ed01b00c96d2c938921c679787ac404d986ebfad27e7f12493cf40484b491075",
+          "matchedOrientedTrianglesSHA256": "3b7e859828ff80e1c5a745e4e04b9c391957d9b3121b8129662f8a17c08917f2"
+        },
+        {
+          "node": "GH_AP_0021_A1_Eave_Left_Zinc",
+          "part": "A1_Eave_Left",
+          "finish": "Zinc",
+          "sourceVertices": 240,
+          "glbVertices": 280,
+          "distinctLocalPositions": 44,
+          "triangles": 120,
+          "maxPositionErrorM": 4.776408746069469e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.27398432,
+              -56.45235679,
+              12.56873743
+            ],
+            [
+              -403.61690019,
+              -42.35610521,
+              12.97044284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.27398872,
+              -56.45235729,
+              12.56873751
+            ],
+            [
+              -403.61690474,
+              -42.3561058,
+              12.97044325
+            ]
+          ],
+          "smallestTriangleM2": 0.018559376898409655,
+          "sourceENUSHA256": "a0bb81334551d6d21fd9d52762c460e053721b80d4ce81473baa1c365c67cafc",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "a352c5be16d26056a2c1b7a2155429ebb64dfe1ca492853348836d2a9364b72d",
+          "matchedLocalPositionsSHA256": "dccac4f95c5f53ef94ee408c5fd141e6f87ec21361322cf92b7e558b5734d531",
+          "matchedOrientedTrianglesSHA256": "2ad67b201215e038a0430d6f85d1904a0fe6403fc300a1a15b4e41ab5a46c6eb"
+        },
+        {
+          "node": "GH_AP_0036_A1_Eave_Right_Zinc",
+          "part": "A1_Eave_Right",
+          "finish": "Zinc",
+          "sourceVertices": 240,
+          "glbVertices": 288,
+          "distinctLocalPositions": 44,
+          "triangles": 120,
+          "maxPositionErrorM": 5.396619439004011e-06,
+          "maxUVError": 2.384185791015625e-07,
+          "sourceBoundsENU": [
+            [
+              -440.99735389,
+              -85.07630144,
+              12.58140241
+            ],
+            [
+              -417.23913379,
+              -70.25215545,
+              12.97044284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.99735832,
+              -85.07630157,
+              12.58140278
+            ],
+            [
+              -417.23913813,
+              -70.25215605,
+              12.97044325
+            ]
+          ],
+          "smallestTriangleM2": 0.0185592166060597,
+          "sourceENUSHA256": "b44ffb5596a0d8bd66341820a6c4eb1f6577a1758a1e55e65d99ecc43d100677",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "88e44435df4228766d91cd05c75c88e48dfe8f5147868f907dfcbf8d7af4f6e2",
+          "matchedLocalPositionsSHA256": "54afb75d581747a7ea547cd531c0ce5e109e0731eaebcfd2ef355c7f50bef626",
+          "matchedOrientedTrianglesSHA256": "2ad67b201215e038a0430d6f85d1904a0fe6403fc300a1a15b4e41ab5a46c6eb"
+        },
+        {
+          "node": "GH_AP_0002_A1_Edge_Left_Slab",
+          "part": "A1_Edge_Left",
+          "finish": "Slab",
+          "sourceVertices": 20,
+          "glbVertices": 20,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 5.048415249856889e-06,
+          "maxUVError": 1.1920928955078125e-07,
+          "sourceBoundsENU": [
+            [
+              -421.09790508,
+              -56.17414446,
+              6.20953743
+            ],
+            [
+              -403.61038861,
+              -42.34385732,
+              7.11824284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.09790993,
+              -56.17414474,
+              6.20953763
+            ],
+            [
+              -403.61039305,
+              -42.34385872,
+              7.11824307
+            ]
+          ],
+          "smallestTriangleM2": 1.341241810809431,
+          "sourceENUSHA256": "1876ec3e482bd4974803dbca88a9b677f7e48ec56c46786fbcfb5dc1e4e0777a",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "411435791dcfde59914010e98e6840c14d6822eb26c1cf6c76d340231766aed3",
+          "matchedLocalPositionsSHA256": "0cad4ddfe6796df70972571863bee070e5d87d3539ae97c780edfea4226c0e36",
+          "matchedOrientedTrianglesSHA256": "64374a0adb0c1573745f726912c8a9b6a2bd4c9fd6d3c8c3b86e557ac1d83c9d"
+        },
+        {
+          "node": "GH_AP_0007_A1_Edge_Right_Slab",
+          "part": "A1_Edge_Right",
+          "finish": "Slab",
+          "sourceVertices": 20,
+          "glbVertices": 20,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 5.269956660747433e-06,
+          "maxUVError": 1.1920928955078125e-07,
+          "sourceBoundsENU": [
+            [
+              -441.00601353,
+              -85.08998402,
+              6.22220241
+            ],
+            [
+              -417.371536,
+              -70.50119582,
+              7.11824284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.00601768,
+              -85.08998489,
+              6.22220266
+            ],
+            [
+              -417.37154055,
+              -70.5011964,
+              7.11824307
+            ]
+          ],
+          "smallestTriangleM2": 1.6399389966230289,
+          "sourceENUSHA256": "69c21ebedf6201ed4189d08729e68bffed37fec95089a9790a849e1c9e041633",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "3eb5a0df7b51903d0820ed62836b8cee1f37822e4e8cc128afc1af2d18912654",
+          "matchedLocalPositionsSHA256": "5b1fb2c4c0918c04df77c30db1243b5669c1fa777ba2ee66e706e4defb697743",
+          "matchedOrientedTrianglesSHA256": "06773299d961fb5476456fa3b1489fcb0eb61d64f16b72a7b4f2666942d3e1e4"
+        },
+        {
+          "node": "GH_AP_0029_A1_Foot_Left_Steel",
+          "part": "A1_Foot_Left",
+          "finish": "Steel",
+          "sourceVertices": 480,
+          "glbVertices": 502,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.045049921701315e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -430.43913969,
+              -69.28825006,
+              8.03597062
+            ],
+            [
+              -405.4736763,
+              -42.29817617,
+              8.69784682
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.43914413,
+              -69.28825068,
+              8.03597087
+            ],
+            [
+              -405.47368097,
+              -42.29817581,
+              8.69784701
+            ]
+          ],
+          "smallestTriangleM2": 0.01168450176181726,
+          "sourceENUSHA256": "0176ab25fec0953b91ab71c364cd0e8efb4901b92870e19a281c8a8f9eb88cdf",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "aeee4b1c45b0e0211951a716d70bd534847fd7d4431bccff02929f90b881f496",
+          "matchedLocalPositionsSHA256": "f6132f5ebdcf6cf072d06fd791847fde10cc2684d1e4a1546fc8496e6a134534",
+          "matchedOrientedTrianglesSHA256": "093e7941e26cf771c920e7dd80e7977803a73e16f8cd55bbdd68e6b3936253ba"
+        },
+        {
+          "node": "GH_AP_0044_A1_Foot_Right_Steel",
+          "part": "A1_Foot_Right",
+          "finish": "Steel",
+          "sourceVertices": 480,
+          "glbVertices": 514,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.413840497800262e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -441.12524524,
+              -83.72959449,
+              8.0486117
+            ],
+            [
+              -412.45219558,
+              -57.30061762,
+              8.69784682
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.12524986,
+              -83.72959518,
+              8.04861194
+            ],
+            [
+              -412.45220006,
+              -57.30061817,
+              8.69784701
+            ]
+          ],
+          "smallestTriangleM2": 0.01168450176181726,
+          "sourceENUSHA256": "057c05e1a6606e670f59fc6643edc9fe876c5cf07726a3416847107837174ec6",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "667116560da5eb3c334ef0e895c64db0b171de3b63cbe00ad9c2a1c0db2f16bb",
+          "matchedLocalPositionsSHA256": "0a198f531546072049afc853fb35fb2db2cb52465434185e01f4ed6990d19266",
+          "matchedOrientedTrianglesSHA256": "82a425ceed7f45337f3ca66ee6234d2efc53f3485da6540b0d33903b6f4b853d"
+        },
+        {
+          "node": "GH_AP_0017_A1_Gasket_Left_Zinc",
+          "part": "A1_Gasket_Left",
+          "finish": "Zinc",
+          "sourceVertices": 1920,
+          "glbVertices": 2296,
+          "distinctLocalPositions": 640,
+          "triangles": 960,
+          "maxPositionErrorM": 5.065392048225748e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.14390397,
+              -56.30898732,
+              8.02248779
+            ],
+            [
+              -403.74427007,
+              -42.49108619,
+              12.34736158
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.1439085,
+              -56.30898762,
+              8.022488
+            ],
+            [
+              -403.74427462,
+              -42.49108696,
+              12.34736204
+            ]
+          ],
+          "smallestTriangleM2": 0.0019798993915149336,
+          "sourceENUSHA256": "8e64a5ffc3240f1b2f3dfa1e2ef74588b540930d0f914e9182d1517b9a808b5e",
+          "sourceFacesSHA256": "abd22ddcc0feaef6813d7291720026e58f6c31150336ea362baf0bae0ed293b6",
+          "restoredENUSHA256": "106e0de6e6a5a0ff75ccdbf63d3562a2065427c2f3ff6659a81e8c9b1a206df3",
+          "matchedLocalPositionsSHA256": "eb56210416a08358e646eaa58330833daa37ed262459933c3417a11abb97ba35",
+          "matchedOrientedTrianglesSHA256": "3db53cf0d431802baccbff655dc94dd7a759958aeb2e4b6039a81ee48e1f3524"
+        },
+        {
+          "node": "GH_AP_0032_A1_Gasket_Right_Zinc",
+          "part": "A1_Gasket_Right",
+          "finish": "Zinc",
+          "sourceVertices": 1920,
+          "glbVertices": 2304,
+          "distinctLocalPositions": 640,
+          "triangles": 960,
+          "maxPositionErrorM": 5.507845494855188e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.84044373,
+              -84.93442986,
+              8.03516968
+            ],
+            [
+              -417.37582798,
+              -70.38662345,
+              12.34743488
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.84044838,
+              -84.93443012,
+              8.0351699
+            ],
+            [
+              -417.37583256,
+              -70.38662404,
+              12.347435
+            ]
+          ],
+          "smallestTriangleM2": 0.001979912308460235,
+          "sourceENUSHA256": "c8ed47dbd879db54dd16a6c16c83c35781bb0592c37a859015ce695072ceeb1b",
+          "sourceFacesSHA256": "abd22ddcc0feaef6813d7291720026e58f6c31150336ea362baf0bae0ed293b6",
+          "restoredENUSHA256": "fd124785942107cf938c23db1ea6dd8f9a904e1cbc01a87890b30035436f4d3e",
+          "matchedLocalPositionsSHA256": "e71acef48071722a280338416361cc9d35145a06e5a53bb891488f5925442f66",
+          "matchedOrientedTrianglesSHA256": "3db53cf0d431802baccbff655dc94dd7a759958aeb2e4b6039a81ee48e1f3524"
+        },
+        {
+          "node": "GH_AP_0023_A1_GlazedRoof_Left_Roof",
+          "part": "A1_GlazedRoof_Left",
+          "finish": "Roof",
+          "sourceVertices": 9600,
+          "glbVertices": 11804,
+          "distinctLocalPositions": 1640,
+          "triangles": 4800,
+          "maxPositionErrorM": 5.487149974317797e-06,
+          "maxUVError": 1.4901161193847656e-08,
+          "sourceBoundsENU": [
+            [
+              -430.19199253,
+              -70.51445902,
+              12.65301497
+            ],
+            [
+              -403.7722956,
+              -42.54152546,
+              15.16009541
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.19199753,
+              -70.5144596,
+              12.65301514
+            ],
+            [
+              -403.77230024,
+              -42.54152679,
+              15.16009569
+            ]
+          ],
+          "smallestTriangleM2": 0.007087556654770366,
+          "sourceENUSHA256": "57f3a76c03a832a30965a73799f1a248227d1a724f30c33efbc35acd96412d9a",
+          "sourceFacesSHA256": "c4ca1f5ebb408e3b3c5ffb531342900d390ba21e3d9cb76f7ff198bd4ce841ff",
+          "restoredENUSHA256": "d42eb37c1dff5fdfa4623a99efe38e85e504a29a3b6536677e343a1a17c95fd9",
+          "matchedLocalPositionsSHA256": "dd2074b60449d84a9bd87035f43f4f3721a44f37fd56d42ec37c52719fedb845",
+          "matchedOrientedTrianglesSHA256": "8e3df6f0223496d420f289b52fe212ba1aa2fed39b51435579bcbc86a92e65a9"
+        },
+        {
+          "node": "GH_AP_0038_A1_GlazedRoof_Right_Roof",
+          "part": "A1_GlazedRoof_Right",
+          "finish": "Roof",
+          "sourceVertices": 9600,
+          "glbVertices": 11630,
+          "distinctLocalPositions": 1640,
+          "triangles": 4800,
+          "maxPositionErrorM": 5.470815751459284e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.80349286,
+              -84.87831008,
+              12.66569723
+            ],
+            [
+              -410.61337601,
+              -57.49292347,
+              15.16013112
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.80349731,
+              -84.8783102,
+              12.66569757
+            ],
+            [
+              -410.6133805,
+              -57.49292374,
+              15.16013145
+            ]
+          ],
+          "smallestTriangleM2": 0.007066709089294822,
+          "sourceENUSHA256": "68ffc216cc37725ebf9a45a80c19731c1b218770f40c5ab6ebe11aa58285dd1d",
+          "sourceFacesSHA256": "c4ca1f5ebb408e3b3c5ffb531342900d390ba21e3d9cb76f7ff198bd4ce841ff",
+          "restoredENUSHA256": "5ccad72627b85655935974f549795f4c49df2cb5a1242c683ba8aed5f9029a13",
+          "matchedLocalPositionsSHA256": "2286bbf0995f621f114a10b119bb553caa94e56184e523071a569458d09d106d",
+          "matchedOrientedTrianglesSHA256": "a533a34139432cd4c16971ed1136993dc815600a75fb37d9e25473458d5d218d"
+        },
+        {
+          "node": "GH_AP_0048_A1_Joints_A1Joint",
+          "part": "A1_Joints",
+          "finish": "A1Joint",
+          "sourceVertices": 67,
+          "glbVertices": 139,
+          "distinctLocalPositions": 67,
+          "triangles": 66,
+          "maxPositionErrorM": 5.037758650443195e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -413.1417701,
+              -92.41600022,
+              -5.80358227
+            ],
+            [
+              -401.12450414,
+              -78.1258044,
+              1.5643447
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -413.14177465,
+              -92.41600037,
+              -5.80358171
+            ],
+            [
+              -401.12450886,
+              -78.1258049,
+              1.56434488
+            ]
+          ],
+          "smallestTriangleM2": 5.484621932295497e-05,
+          "sourceENUSHA256": "b11fb5875f7186d8be1ca127ebfa61f1d6ec91d71309ce3053f54b73a3ff2961",
+          "sourceFacesSHA256": "ee4a22ad0a432145512d7791a94fd68c793f38a227cb0412672cb599b83c8128",
+          "restoredENUSHA256": "dfe7a8e24e5079709dad7de9c325d20a785586dc801196ded41fc30d3e2eb30c",
+          "matchedLocalPositionsSHA256": "8cae74e5c8d2b79cbfa58c32fef7bb5a26ea25e51f3ecdbfbf71ec1d4cba6e27",
+          "matchedOrientedTrianglesSHA256": "321ee67b1be8933543df5c462ab413191facfe625843bfa2f7887e249b80d11e"
+        },
+        {
+          "node": "GH_AP_0012_A1_Lane_Left_Ochre",
+          "part": "A1_Lane_Left",
+          "finish": "Ochre",
+          "sourceVertices": 20,
+          "glbVertices": 30,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.946434724283683e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -429.4920635,
+              -69.33221971,
+              7.13834041
+            ],
+            [
+              -409.80724599,
+              -54.09378514,
+              7.41274284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -429.49206734,
+              -69.33222032,
+              7.13834065
+            ],
+            [
+              -409.8072505,
+              -54.09378624,
+              7.41274308
+            ]
+          ],
+          "smallestTriangleM2": 0.3655307146952411,
+          "sourceENUSHA256": "c42ca4da68b85089378bd726642cb71ac221d1fa5c26cca9301e36d9deafb8e8",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "5334fc2903cd9a76ade21cfdd09ce0e99991e18911efa03879bb4406903d192b",
+          "matchedLocalPositionsSHA256": "2430f4c152f05e7cffda1ab4e00e32d036ba7bb9c387625b0abbd37d3cd346d2",
+          "matchedOrientedTrianglesSHA256": "06773299d961fb5476456fa3b1489fcb0eb61d64f16b72a7b4f2666942d3e1e4"
+        },
+        {
+          "node": "GH_AP_0013_A1_Lane_Left_White",
+          "part": "A1_Lane_Left",
+          "finish": "White",
+          "sourceVertices": 60,
+          "glbVertices": 90,
+          "distinctLocalPositions": 52,
+          "triangles": 30,
+          "maxPositionErrorM": 4.985053485785018e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -426.49093917,
+              -65.35344262,
+              6.92234041
+            ],
+            [
+              -405.11890555,
+              -45.27530664,
+              7.32839773
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -426.49094391,
+              -65.35344315,
+              6.92234066
+            ],
+            [
+              -405.11890984,
+              -45.2753067,
+              7.32839797
+            ]
+          ],
+          "smallestTriangleM2": 0.1734603049771536,
+          "sourceENUSHA256": "13cb93652035f4f1615799f0cf410fba0540da8a5394ee66ff4fd8565c10fc54",
+          "sourceFacesSHA256": "5b58d7c1098c6fa11fc608dada94e31cca1f978aa6a30e372e36aa6eb097a98a",
+          "restoredENUSHA256": "ed77e342fd1df29f5d3c4dccf7ba118a931c26faae949a8071db50d5e60a06d7",
+          "matchedLocalPositionsSHA256": "0128d36d40bc15847ef95741d60b0b01cfebcd6722a60fa45522f750bc2a5cf0",
+          "matchedOrientedTrianglesSHA256": "ca8b62a49fbcfd6877b5268b48633fdc661bb57eb61be9948867f54564009ed9"
+        },
+        {
+          "node": "GH_AP_0014_A1_Lane_Right_Ochre",
+          "part": "A1_Lane_Right",
+          "finish": "Ochre",
+          "sourceVertices": 20,
+          "glbVertices": 28,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 5.250312050346881e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -432.64192843,
+              -72.0687345,
+              7.15296355
+            ],
+            [
+              -411.10956278,
+              -58.54884491,
+              7.41274284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -432.64193344,
+              -72.06873512,
+              7.15296379
+            ],
+            [
+              -411.10956728,
+              -58.54884529,
+              7.41274308
+            ]
+          ],
+          "smallestTriangleM2": 0.37619102640057395,
+          "sourceENUSHA256": "7c788c303ca273f7742daa3b104f32219bf7d3833e8ec9e2ea32ad4d7719fe5c",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "4718f6b02d5c53b01c67895043bcbdbf524ee4e0e5a29f64624babe5abf388c1",
+          "matchedLocalPositionsSHA256": "de5fb268bc054f70af6053b14e7b7b4425fbb4a2b1364e3f749640fa8c6571b1",
+          "matchedOrientedTrianglesSHA256": "06773299d961fb5476456fa3b1489fcb0eb61d64f16b72a7b4f2666942d3e1e4"
+        },
+        {
+          "node": "GH_AP_0015_A1_Lane_Right_White",
+          "part": "A1_Lane_Right",
+          "finish": "White",
+          "sourceVertices": 60,
+          "glbVertices": 90,
+          "distinctLocalPositions": 52,
+          "triangles": 30,
+          "maxPositionErrorM": 5.3709025020123265e-06,
+          "maxUVError": 2.384185791015625e-07,
+          "sourceBoundsENU": [
+            [
+              -438.87686524,
+              -81.92018773,
+              6.93696355
+            ],
+            [
+              -413.7105212,
+              -62.16034462,
+              7.328766
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -438.8768692,
+              -81.92018795,
+              6.93696377
+            ],
+            [
+              -413.71052575,
+              -62.16034508,
+              7.32876623
+            ]
+          ],
+          "smallestTriangleM2": 0.19338669701568129,
+          "sourceENUSHA256": "6c75391b3f903fdb156cfbf8d33b2bbd4040147286667ee5db575ce504be611d",
+          "sourceFacesSHA256": "5b58d7c1098c6fa11fc608dada94e31cca1f978aa6a30e372e36aa6eb097a98a",
+          "restoredENUSHA256": "0ed72b6266c8cbe7381a5e0cc4e5f0dda9e1f47837bd889c903f9a9e67c4091c",
+          "matchedLocalPositionsSHA256": "e39bfcf92f8280fbd7446d3383b181f1d7d87f67124075187661501a87845fbf",
+          "matchedOrientedTrianglesSHA256": "4430d46738a0e1251fefde0581464f3144b8d376dc1a17d5d47b43f6a83b81f5"
+        },
+        {
+          "node": "GH_AP_0052_A1_LeftFace_A1Verge",
+          "part": "A1_LeftFace",
+          "finish": "A1Verge",
+          "sourceVertices": 27,
+          "glbVertices": 27,
+          "distinctLocalPositions": 27,
+          "triangles": 32,
+          "maxPositionErrorM": 4.98397717678499e-06,
+          "maxUVError": 4.470348358154297e-08,
+          "sourceBoundsENU": [
+            [
+              -407.17771131,
+              -73.84721231,
+              -6.13131305
+            ],
+            [
+              -391.74109021,
+              -57.27218335,
+              4.55824284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -407.17771578,
+              -73.84721279,
+              -6.13131285
+            ],
+            [
+              -391.74109459,
+              -57.27218437,
+              4.55824304
+            ]
+          ],
+          "smallestTriangleM2": 0.2963435483353478,
+          "sourceENUSHA256": "6addbcae6aa2ca890b8f4ec1b7da1c3af67ad050b2ab8d05ea9b841701cb56f9",
+          "sourceFacesSHA256": "ef7635b31e2a8dd7984c5b14c913251ea40b89305766601a08ca97eef7010dd2",
+          "restoredENUSHA256": "a737dd8f30146e38da37d2989672d180d9913e0bf9de751dc88d7892b22733d5",
+          "matchedLocalPositionsSHA256": "1790046603f1224b0bc5a0c1795dbbb755242208d3f59759136a35937b563681",
+          "matchedOrientedTrianglesSHA256": "fda6dd49c5afebb5ef0732e274f044ba15597e98463e4328dfd7157910965696"
+        },
+        {
+          "node": "GH_AP_0053_A1_LeftRound_A1Verge",
+          "part": "A1_LeftRound",
+          "finish": "A1Verge",
+          "sourceVertices": 67,
+          "glbVertices": 146,
+          "distinctLocalPositions": 67,
+          "triangles": 95,
+          "maxPositionErrorM": 5.507669404490573e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -402.78890373,
+              -64.61205122,
+              -6.11225952
+            ],
+            [
+              -391.36377422,
+              -51.15703604,
+              4.55824284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -402.788908,
+              -64.61205196,
+              -6.11225939
+            ],
+            [
+              -391.36377907,
+              -51.15703583,
+              4.55824304
+            ]
+          ],
+          "smallestTriangleM2": 0.020139473103910458,
+          "sourceENUSHA256": "9ba12d1b737d0c8749bdcd8b4604df8ac5a2d42b5c439c034a762659203746b5",
+          "sourceFacesSHA256": "73f421c1a2f9f973c70b501c9bea05ce0d90f86a020dc4f37e8b5648a579fbed",
+          "restoredENUSHA256": "f701c1c7fec98f59e2abcfc431528b9462aa7582ec0a1971c3041a460386c397",
+          "matchedLocalPositionsSHA256": "89ee10071ea4aa56d6c52e16f62c5e673ae2d08a1a52e66c3250385182e8a5a7",
+          "matchedOrientedTrianglesSHA256": "d5a1986abf31bc1b739ac49a67c109fa4305f0c3434683c7f32857d3f4553510"
+        },
+        {
+          "node": "GH_AP_0055_A1_LeftSeat_A1Soil",
+          "part": "A1_LeftSeat",
+          "finish": "A1Soil",
+          "sourceVertices": 12,
+          "glbVertices": 16,
+          "distinctLocalPositions": 12,
+          "triangles": 12,
+          "maxPositionErrorM": 4.8156429146171776e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -410.50870244,
+              -65.68243441,
+              4.55824284
+            ],
+            [
+              -404.01081356,
+              -55.10588045,
+              6.66781552
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -410.50870693,
+              -65.68243504,
+              4.55824304
+            ],
+            [
+              -404.010818,
+              -55.10588074,
+              6.66781574
+            ]
+          ],
+          "smallestTriangleM2": 0.3970630372148043,
+          "sourceENUSHA256": "07ad6ac84a6126e3bff3ac5b720e1490d2a9990c1a1e16ce1c2ed5eb5687b2a8",
+          "sourceFacesSHA256": "e7f541d7e21e5937bc588701cd065a1d870a3294764befdde5b2d2730bd5de61",
+          "restoredENUSHA256": "a9704d46e5ec34da2ebacbd75b8fc51b66485a01c666b4dbb6026181cca3c3d6",
+          "matchedLocalPositionsSHA256": "900aebdc25d4f59ddeee00775f64e58a48f1f6b6b4f7dfae01c0fb32a7951788",
+          "matchedOrientedTrianglesSHA256": "ae8cbcabe81df5be900543d75bbc9ed186f63c2d0b40218115f5e0610d52eeb7"
+        },
+        {
+          "node": "GH_AP_0054_A1_LeftVerge_A1Verge",
+          "part": "A1_LeftVerge",
+          "finish": "A1Verge",
+          "sourceVertices": 65,
+          "glbVertices": 117,
+          "distinctLocalPositions": 65,
+          "triangles": 80,
+          "maxPositionErrorM": 5.211147891306458e-06,
+          "maxUVError": 1.1920928955078125e-07,
+          "sourceBoundsENU": [
+            [
+              -421.09790508,
+              -57.27218335,
+              -5.8328704
+            ],
+            [
+              -399.87868412,
+              -36.73381269,
+              6.48324284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.09790993,
+              -57.27218437,
+              -5.83287001
+            ],
+            [
+              -399.87868881,
+              -36.73381424,
+              6.48324305
+            ]
+          ],
+          "smallestTriangleM2": 0.007375785288969529,
+          "sourceENUSHA256": "3dba4f731ff33266daef0d00805a19a49b9c61741824774c2e0abf153f57efc8",
+          "sourceFacesSHA256": "71f88bc72705e3782dd3e08d7479ee72584e0f2b43c70a18cbc683e91c116f32",
+          "restoredENUSHA256": "c4de407fb6a1ac89551734886353d80b7bc53d0e8f05ce62a87d078d8170019d",
+          "matchedLocalPositionsSHA256": "2fc7c613a780df8e69bc3be06e09596c08782d3be2fd0c938c18cbcafc8cdc7f",
+          "matchedOrientedTrianglesSHA256": "b4c5dd554d325a7be35ca4facdcf0835ecf5e05cf85403bb671343fc0b222d74"
+        },
+        {
+          "node": "GH_AP_0018_A1_Louvre_Left_Steel",
+          "part": "A1_Louvre_Left",
+          "finish": "Steel",
+          "sourceVertices": 3840,
+          "glbVertices": 4816,
+          "distinctLocalPositions": 1280,
+          "triangles": 1920,
+          "maxPositionErrorM": 5.049277891105388e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.14361558,
+              -56.30853131,
+              8.10128466
+            ],
+            [
+              -403.78878673,
+              -42.57481702,
+              10.5454397
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.14362049,
+              -56.30853176,
+              8.10128492
+            ],
+            [
+              -403.78879118,
+              -42.57481766,
+              10.54543996
+            ]
+          ],
+          "smallestTriangleM2": 0.00016148523481194162,
+          "sourceENUSHA256": "de1e991af53d3ac57bbfb7fc54954a663c316f3373dad899d6278c8efe4fb186",
+          "sourceFacesSHA256": "69e49e5cb866e6aa751544a0a94da95bf743bc9ebde62654d16ed38cd11941d0",
+          "restoredENUSHA256": "a1ab5175339fc9dc0224d4a414d678172fcb7c4554311ca96fee378665f23e09",
+          "matchedLocalPositionsSHA256": "b5d6f840eeff2cccbf374e76ad209e38147f7c83ca5cfebb04e91464fe96de15",
+          "matchedOrientedTrianglesSHA256": "c834e9d2a51a5b6dde5de8c6217f567c17c35f6f67e8190e73180badef1bea0d"
+        },
+        {
+          "node": "GH_AP_0033_A1_Louvre_Right_Steel",
+          "part": "A1_Louvre_Right",
+          "finish": "Steel",
+          "sourceVertices": 3840,
+          "glbVertices": 5018,
+          "distinctLocalPositions": 1280,
+          "triangles": 1920,
+          "maxPositionErrorM": 5.403305403761519e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.78132289,
+              -84.84094757,
+              8.11396656
+            ],
+            [
+              -417.37604513,
+              -70.38703189,
+              10.545513
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.7813282,
+              -84.8409481,
+              8.11396676
+            ],
+            [
+              -417.37604952,
+              -70.38703248,
+              10.54551315
+            ]
+          ],
+          "smallestTriangleM2": 0.00016149189409532083,
+          "sourceENUSHA256": "aa6aaa0913b9ed0816856975addec3bd64931f8b3154c8892e04e25a90f1cfb8",
+          "sourceFacesSHA256": "69e49e5cb866e6aa751544a0a94da95bf743bc9ebde62654d16ed38cd11941d0",
+          "restoredENUSHA256": "f554a0a10df319aadff6568c321987a9eee40c075b9f14c7ca838a2fb57377de",
+          "matchedLocalPositionsSHA256": "a9feeb597a2e5b650ce95d1d0183ab4e113b939ce68b85ea88ef8e29ebae3c0e",
+          "matchedOrientedTrianglesSHA256": "c834e9d2a51a5b6dde5de8c6217f567c17c35f6f67e8190e73180badef1bea0d"
+        },
+        {
+          "node": "GH_AP_0010_A1_Median_Pale",
+          "part": "A1_Median",
+          "finish": "Pale",
+          "sourceVertices": 120,
+          "glbVertices": 154,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 5.463259654392698e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              -431.98090966,
+              -71.02429802,
+              7.15524041
+            ],
+            [
+              -410.3042969,
+              -55.02870717,
+              8.55624284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -431.98091507,
+              -71.02429861,
+              7.15524065
+            ],
+            [
+              -410.3043014,
+              -55.0287075,
+              8.55624306
+            ]
+          ],
+          "smallestTriangleM2": 0.2533582399060441,
+          "sourceENUSHA256": "2e3b7a46889f53a8aed8459f523430593fe71f8378004a690f2b35a8d2f07d90",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "7252419f92a36933a23957e052a9ae3b1b7d2cca87d56d68ac7b5c6eccaf10d4",
+          "matchedLocalPositionsSHA256": "418c21cc2a2c0814cc1acdd91271c6021efe7add814e1acfcf25558f7bd8db71",
+          "matchedOrientedTrianglesSHA256": "a158bd1d25e25accfe7b7b67a5d64ab00205c18a8a9b4efb043740ef1a82d7a8"
+        },
+        {
+          "node": "GH_AP_0011_A1_MedianTop_Steel",
+          "part": "A1_MedianTop",
+          "finish": "Steel",
+          "sourceVertices": 120,
+          "glbVertices": 136,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 5.028527401547876e-06,
+          "maxUVError": 2.9802322387695312e-08,
+          "sourceBoundsENU": [
+            [
+              -431.86256133,
+              -70.83730285,
+              8.31671314
+            ],
+            [
+              -410.39328855,
+              -55.19609495,
+              8.60624284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -431.86256599,
+              -70.83730343,
+              8.31671339
+            ],
+            [
+              -410.39329304,
+              -55.19609547,
+              8.60624313
+            ]
+          ],
+          "smallestTriangleM2": 0.011364769929747517,
+          "sourceENUSHA256": "7317e663e97a35cb8cd21e8777ea5233b1797061319b40b73767b87daf6767d8",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "6d1cd6e99a422f869c135c07cddce3940a6b9e095c5029f2d9570a9923b4394e",
+          "matchedLocalPositionsSHA256": "91b33342519543b7550072675f25df00f2b9765f76cb01f951ab121e407dc81e",
+          "matchedOrientedTrianglesSHA256": "eb1b04c99cffb1ad751fe52130152ef8945d314a1cdf7d08ce9c4f4707ac747c"
+        },
+        {
+          "node": "GH_AP_0016_A1_Noise_Left_Blue",
+          "part": "A1_Noise_Left",
+          "finish": "Blue",
+          "sourceVertices": 480,
+          "glbVertices": 572,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 4.9443421500570596e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.13525214,
+              -56.29530699,
+              8.04298779
+            ],
+            [
+              -403.7507847,
+              -42.50333948,
+              9.45498658
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.13525677,
+              -56.29530716,
+              8.042988
+            ],
+            [
+              -403.75078917,
+              -42.50333977,
+              9.45498681
+            ]
+          ],
+          "smallestTriangleM2": 0.025485848212571233,
+          "sourceENUSHA256": "7e96b3140b354d926ba3c1d970de39fd9a87fc03de2283a1910113732b0ee300",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "14a7e6aa188b09266b81c76b6cd6d268d39780a7a7212d3eec45381f11e7e960",
+          "matchedLocalPositionsSHA256": "a51fefb2af916d3a60f5d0cf4f89ac3cb33c47e3e9e314d3951f5afd88a8666b",
+          "matchedOrientedTrianglesSHA256": "59b44ecf7fc7b6201f8fcab32b0c092c8fb53945735a8d55d05f58f20ad15454"
+        },
+        {
+          "node": "GH_AP_0020_A1_Noise_Left_Glass",
+          "part": "A1_Noise_Left",
+          "finish": "Glass",
+          "sourceVertices": 960,
+          "glbVertices": 1142,
+          "distinctLocalPositions": 320,
+          "triangles": 480,
+          "maxPositionErrorM": 4.962799802120169e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.121986,
+              -56.27433047,
+              10.34048779
+            ],
+            [
+              -403.7607738,
+              -42.52212786,
+              12.90123658
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.1219902,
+              -56.27433109,
+              10.34048796
+            ],
+            [
+              -403.76077843,
+              -42.52212906,
+              12.90123701
+            ]
+          ],
+          "smallestTriangleM2": 0.012459765389206663,
+          "sourceENUSHA256": "03aa4313d5f5cb96d20ac644525c9b5d98e5769399649c4e54396cbe9b775dce",
+          "sourceFacesSHA256": "33e6e327a63c31758556c1562c2d8c07c48c8e7314b9b671837843e6f4c80ff4",
+          "restoredENUSHA256": "5dd1bc4fd8eebc73935c4b64148f85c7170c7182297cfdb6f75363778425fe94",
+          "matchedLocalPositionsSHA256": "1d6c8a0c7462b385214d8306c631a2c625978776ce31a0547be789b9e432212a",
+          "matchedOrientedTrianglesSHA256": "ddca295badabc0a08cde3463220f8da84c2c4f925564f4aa75463167010987e2"
+        },
+        {
+          "node": "GH_AP_0019_A1_Noise_Left_Sky",
+          "part": "A1_Noise_Left",
+          "finish": "Sky",
+          "sourceVertices": 480,
+          "glbVertices": 572,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 4.9456392496576915e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.13525214,
+              -56.29530699,
+              9.19173779
+            ],
+            [
+              -403.7507847,
+              -42.50333948,
+              10.60373658
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.13525677,
+              -56.29530716,
+              9.19173801
+            ],
+            [
+              -403.75078917,
+              -42.50333977,
+              10.60373688
+            ]
+          ],
+          "smallestTriangleM2": 0.025485850894672393,
+          "sourceENUSHA256": "a3c88eb0197db5085462c6018d08c0f78a2760d26844e424a34ee243a418c389",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "3acbaf6a413f7cae10ffae0c50d265b606c90a955d1ffd317c86df8dc3cab6d0",
+          "matchedLocalPositionsSHA256": "ed3811043a2bd40782a7dd79440cf5480cab7d43bb1e81b584d5d251f220a4e2",
+          "matchedOrientedTrianglesSHA256": "59b44ecf7fc7b6201f8fcab32b0c092c8fb53945735a8d55d05f58f20ad15454"
+        },
+        {
+          "node": "GH_AP_0031_A1_Noise_Right_Blue",
+          "part": "A1_Noise_Right",
+          "finish": "Blue",
+          "sourceVertices": 480,
+          "glbVertices": 574,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.365545341494151e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.8317919,
+              -84.92074952,
+              8.05566968
+            ],
+            [
+              -417.38234261,
+              -70.39887674,
+              9.45505988
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.83179665,
+              -84.92074966,
+              8.0556699
+            ],
+            [
+              -417.38234711,
+              -70.39887732,
+              9.45506001
+            ]
+          ],
+          "smallestTriangleM2": 0.02548578768834903,
+          "sourceENUSHA256": "64be96602d897fdafdf7447b139b0059ef1920ee893066d5680ebb2b8737d145",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "a1afba79f91dc486916895dadd8ba285ca753776e7a4afb45573f1fe81ca1bc1",
+          "matchedLocalPositionsSHA256": "e054afc8b641fa638296895b0e196dc2a6f52b4c6fab10aa06272141f2a787b6",
+          "matchedOrientedTrianglesSHA256": "59b44ecf7fc7b6201f8fcab32b0c092c8fb53945735a8d55d05f58f20ad15454"
+        },
+        {
+          "node": "GH_AP_0035_A1_Noise_Right_Glass",
+          "part": "A1_Noise_Right",
+          "finish": "Glass",
+          "sourceVertices": 960,
+          "glbVertices": 1192,
+          "distinctLocalPositions": 320,
+          "triangles": 480,
+          "maxPositionErrorM": 5.435256390202411e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.81852576,
+              -84.89977301,
+              10.35316968
+            ],
+            [
+              -417.39233172,
+              -70.41766512,
+              12.90130988
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.81853104,
+              -84.8997736,
+              10.35316992
+            ],
+            [
+              -417.39233637,
+              -70.41766571,
+              12.90130997
+            ]
+          ],
+          "smallestTriangleM2": 0.01245954347434768,
+          "sourceENUSHA256": "c6b3e9bc8ddd648e620c8f2852b4ca1c7c671cc5dc14dfa5ca144ffccdd09c78",
+          "sourceFacesSHA256": "33e6e327a63c31758556c1562c2d8c07c48c8e7314b9b671837843e6f4c80ff4",
+          "restoredENUSHA256": "91dff3f17ce6c281d14877f36a01d9f4a888085a92c9d343cd606a905a87847b",
+          "matchedLocalPositionsSHA256": "77382598903dc96d096afe80f7b6c6de598af116b83fae0843c1d3130d6ceff0",
+          "matchedOrientedTrianglesSHA256": "ddca295badabc0a08cde3463220f8da84c2c4f925564f4aa75463167010987e2"
+        },
+        {
+          "node": "GH_AP_0034_A1_Noise_Right_Sky",
+          "part": "A1_Noise_Right",
+          "finish": "Sky",
+          "sourceVertices": 480,
+          "glbVertices": 576,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.369357139664052e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.8317919,
+              -84.92074952,
+              9.20441968
+            ],
+            [
+              -417.38234261,
+              -70.39887674,
+              10.60380988
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.83179665,
+              -84.92074966,
+              9.20441997
+            ],
+            [
+              -417.38234711,
+              -70.39887732,
+              10.60381007
+            ]
+          ],
+          "smallestTriangleM2": 0.02548578768834903,
+          "sourceENUSHA256": "fdb7b269eba679a2462c6095cd27454f89c5f0afaf35bab31cd37e7020df37e0",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "8b312a81d16a9b817dd351e8ab522a237b2656e1dc729fafb75eddf2841bad97",
+          "matchedLocalPositionsSHA256": "42c60bc7d69733b65687f9aba0de1fe973ff1acc832f81f823a52afd83656803",
+          "matchedOrientedTrianglesSHA256": "59b44ecf7fc7b6201f8fcab32b0c092c8fb53945735a8d55d05f58f20ad15454"
+        },
+        {
+          "node": "GH_AP_0000_A1_Pavement_Left_Asphalt",
+          "part": "A1_Pavement_Left",
+          "finish": "Asphalt",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 5.1419748310616106e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -431.23474943,
+              -70.63206424,
+              6.84453743
+            ],
+            [
+              -403.61038861,
+              -42.34385732,
+              7.41624284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -431.23475456,
+              -70.63206482,
+              6.84453768
+            ],
+            [
+              -403.61039305,
+              -42.34385872,
+              7.41624308
+            ]
+          ],
+          "smallestTriangleM2": 2.351982958416784,
+          "sourceENUSHA256": "af9fae7bfcaa1aa927b5e23b5e4e0bb036b4fa0406021f3353bf728e121a059f",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "81d84e9b58da54b69d3fd525df348dae33faf7b4429c3dc1d838000e7aeed536",
+          "matchedLocalPositionsSHA256": "9b826b2341fd8b5909ca037470a19680a3b6d5b66b6290b62c2a6fd4d0dc0524",
+          "matchedOrientedTrianglesSHA256": "a596d41b61e88c25e1c06a53d3aaf60f68030d1f827626313c8636c0c6f4d471"
+        },
+        {
+          "node": "GH_AP_0005_A1_Pavement_Right_Asphalt",
+          "part": "A1_Pavement_Right",
+          "finish": "Asphalt",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 5.2695023639178325e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              -441.00601353,
+              -85.08998402,
+              6.85720241
+            ],
+            [
+              -410.4909623,
+              -56.68105859,
+              7.41624284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.00601768,
+              -85.08998489,
+              6.85720265
+            ],
+            [
+              -410.4909668,
+              -56.68105888,
+              7.41624308
+            ]
+          ],
+          "smallestTriangleM2": 2.3746453726596437,
+          "sourceENUSHA256": "8ee91b7629b4580a1d9ea7dcdc1d819ca52ea8ef52454bc79a8500135df0d997",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "4fbdbed497d80d3b1039c08eff4d307f8b67273a2a8aee4255d2df26b00fe597",
+          "matchedLocalPositionsSHA256": "c7398232be8a25a67677ee0cfbcc956995823f870b592f46b4fb4fdfd2531433",
+          "matchedOrientedTrianglesSHA256": "2d7f56d080a22b68a0d6389a298a82b8931ce0007fe6b0b7068f4210f1f2324f"
+        },
+        {
+          "node": "GH_AP_0027_A1_Post_Left_Frame",
+          "part": "A1_Post_Left",
+          "finish": "Frame",
+          "sourceVertices": 480,
+          "glbVertices": 502,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.461666890866452e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -430.35819274,
+              -69.21600654,
+              8.03690024
+            ],
+            [
+              -405.55208008,
+              -42.36772845,
+              13.19363018
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.35819817,
+              -69.21600711,
+              8.03690046
+            ],
+            [
+              -405.55208445,
+              -42.36772919,
+              13.19363022
+            ]
+          ],
+          "smallestTriangleM2": 0.009887195761780666,
+          "sourceENUSHA256": "82d5b3513bde380a5fe31a2bf4a1ec2be402bb299d2007bd38014d796917bb6b",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "b97c3665598fe574d0471d1ead4362f642411cd54e24f13ae34545a66d4bc6e1",
+          "matchedLocalPositionsSHA256": "55153df89f77d72d493cad0829cdbd5fa3daf8d0ba0e3bb7cf09ed7366c66c11",
+          "matchedOrientedTrianglesSHA256": "ab65c69b2e0c91af27b63860b5e7a702441218e31cb3c29761d2a2418bef270f"
+        },
+        {
+          "node": "GH_AP_0028_A1_Post_Left_Zinc",
+          "part": "A1_Post_Left",
+          "finish": "Zinc",
+          "sourceVertices": 960,
+          "glbVertices": 1056,
+          "distinctLocalPositions": 320,
+          "triangles": 480,
+          "maxPositionErrorM": 5.20295325264525e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -430.38796397,
+              -69.24479997,
+              8.0365958
+            ],
+            [
+              -405.52392703,
+              -42.34033847,
+              13.19389854
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.38796806,
+              -69.24480057,
+              8.03659606
+            ],
+            [
+              -405.5239315,
+              -42.34033966,
+              13.19389868
+            ]
+          ],
+          "smallestTriangleM2": 0.0019256974555762608,
+          "sourceENUSHA256": "e38a90d6dac884f2ac2c5a068ab5115a67420c5510b80659b0461e83509396ea",
+          "sourceFacesSHA256": "33e6e327a63c31758556c1562c2d8c07c48c8e7314b9b671837843e6f4c80ff4",
+          "restoredENUSHA256": "c727b22f0a821619ce50b03f650460429fb94955b41f45774fe5b522edc3a46d",
+          "matchedLocalPositionsSHA256": "db8e4ef462df6ecc16397506de34288257efa3064d578e0618d3169c36b8aab6",
+          "matchedOrientedTrianglesSHA256": "69497ceb511f7f78514dd80465e4cb55fe41dfcd307749f229eae0b1af4b979f"
+        },
+        {
+          "node": "GH_AP_0042_A1_Post_Right_Frame",
+          "part": "A1_Post_Right",
+          "finish": "Frame",
+          "sourceVertices": 480,
+          "glbVertices": 518,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.439376056096077e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -441.0303128,
+              -83.65856945,
+              8.04955389
+            ],
+            [
+              -412.5350755,
+              -57.36706164,
+              13.19363559
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.03031731,
+              -83.65857029,
+              8.04955411
+            ],
+            [
+              -412.53507996,
+              -57.36706257,
+              13.19363594
+            ]
+          ],
+          "smallestTriangleM2": 0.011858092992692285,
+          "sourceENUSHA256": "42357f17a9e8eb33af326d23d5b5c7fa15ae085e68fd01f1fce41edb576cf162",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "21b31604500c007528b8b5aa4caf8035b09af5979f9dd506af30a069285d9d07",
+          "matchedLocalPositionsSHA256": "e41fa552802d4566ced9bcf0a2be032be0edfa4a3f7a0c2a9981c6060e4e1bbe",
+          "matchedOrientedTrianglesSHA256": "82a425ceed7f45337f3ca66ee6234d2efc53f3485da6540b0d33903b6f4b853d"
+        },
+        {
+          "node": "GH_AP_0043_A1_Post_Right_Zinc",
+          "part": "A1_Post_Right",
+          "finish": "Zinc",
+          "sourceVertices": 960,
+          "glbVertices": 1090,
+          "distinctLocalPositions": 320,
+          "triangles": 480,
+          "maxPositionErrorM": 5.472377690585689e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -441.06466306,
+              -83.68696392,
+              8.04924534
+            ],
+            [
+              -412.50545642,
+              -57.34069015,
+              13.19390389
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.06466675,
+              -83.68696404,
+              8.0492456
+            ],
+            [
+              -412.50546098,
+              -57.34069061,
+              13.19390392
+            ]
+          ],
+          "smallestTriangleM2": 0.002309946117597267,
+          "sourceENUSHA256": "dbefd86886f46b7c3f354b27e2783af2513834fbf1956dc2bcab3497f54d86d4",
+          "sourceFacesSHA256": "33e6e327a63c31758556c1562c2d8c07c48c8e7314b9b671837843e6f4c80ff4",
+          "restoredENUSHA256": "7beccd153be155a65c2d5690f31d9080f05945a00675c56272de9cb81af1abce",
+          "matchedLocalPositionsSHA256": "ffe9f8e8cdbeac5733f5b33453adf1c8843f41cd22cb469e0787787e89c15c45",
+          "matchedOrientedTrianglesSHA256": "d7770ecc927865a523617199b807ede2887c525994701ce884459058d101d32f"
+        },
+        {
+          "node": "GH_AP_0025_A1_Purlin_Left_Steel",
+          "part": "A1_Purlin_Left",
+          "finish": "Steel",
+          "sourceVertices": 4800,
+          "glbVertices": 5666,
+          "distinctLocalPositions": 880,
+          "triangles": 2400,
+          "maxPositionErrorM": 5.587610697620522e-06,
+          "maxUVError": 2.9802322387695312e-08,
+          "sourceBoundsENU": [
+            [
+              -430.28297678,
+              -70.5818948,
+              12.90420361
+            ],
+            [
+              -403.98527135,
+              -43.05321958,
+              15.15030095
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.28298187,
+              -70.58189538,
+              12.90420389
+            ],
+            [
+              -403.98527575,
+              -43.05322075,
+              15.15030098
+            ]
+          ],
+          "smallestTriangleM2": 0.0051973976465468944,
+          "sourceENUSHA256": "0b6ea74082cff3c8cc42dd47b8575acf3cc63d375c62de269e93a54d539746af",
+          "sourceFacesSHA256": "372d25b0e56c008d45136bf64eafc57ef347d930a7537b213bcf5322fa2f97bb",
+          "restoredENUSHA256": "8472733d1c5c37adf34e05ca1ea0fb623f5d0df228d4abec7dfeccbe2ec1b2c3",
+          "matchedLocalPositionsSHA256": "93a2e81602c6646e5b85dfc9e467f20726350a6b2acbe7dcba2b1fd667f5b9d9",
+          "matchedOrientedTrianglesSHA256": "27847de9f997de8055b13c05fc9d4138f6936905fe2463a74047390aa9b05bca"
+        },
+        {
+          "node": "GH_AP_0040_A1_Purlin_Right_Steel",
+          "part": "A1_Purlin_Right",
+          "finish": "Steel",
+          "sourceVertices": 4800,
+          "glbVertices": 5678,
+          "distinctLocalPositions": 880,
+          "triangles": 2400,
+          "maxPositionErrorM": 5.488408770728841e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -440.50192896,
+              -84.30225543,
+              12.90424801
+            ],
+            [
+              -410.51483811,
+              -57.43020459,
+              15.15030095
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.50193405,
+              -84.30225563,
+              12.90424824
+            ],
+            [
+              -410.51484261,
+              -57.43020535,
+              15.15030098
+            ]
+          ],
+          "smallestTriangleM2": 0.005182226141017274,
+          "sourceENUSHA256": "8972c8c79e2b2099c47a640ec395e29f73e8796e90e52b75304bd8dd1c29ad3c",
+          "sourceFacesSHA256": "372d25b0e56c008d45136bf64eafc57ef347d930a7537b213bcf5322fa2f97bb",
+          "restoredENUSHA256": "858f4d941c8d85b2c8e8864c12756d9ab126ccf122891a5a7723ee2f1ea5e9b3",
+          "matchedLocalPositionsSHA256": "0f82a98c8eb66775e1f1932475cb56be658cc72453c81b20426101c30a3b6252",
+          "matchedOrientedTrianglesSHA256": "9d5ab95a98ca98f2e6c93e7a0200a48899bc53b4d3fee3e2ffd7598ac8be479a"
+        },
+        {
+          "node": "GH_AP_0024_A1_Rafter_Left_Frame",
+          "part": "A1_Rafter_Left",
+          "finish": "Frame",
+          "sourceVertices": 28800,
+          "glbVertices": 33782,
+          "distinctLocalPositions": 4920,
+          "triangles": 14400,
+          "maxPositionErrorM": 5.544201635008712e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -430.37550117,
+              -69.21584807,
+              12.45643815
+            ],
+            [
+              -405.55241268,
+              -42.40634233,
+              15.13743329
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -430.37550545,
+              -69.21584868,
+              12.45643854
+            ],
+            [
+              -405.55241728,
+              -42.40634346,
+              15.13743353
+            ]
+          ],
+          "smallestTriangleM2": 0.00322134098987045,
+          "sourceENUSHA256": "55de9dc7774a0c14b62e841bff999f85bb8e381bbead83b28e269436bdc25abe",
+          "sourceFacesSHA256": "d84fdb79b6076e29f51ca70859e6e0b1f6b8a6205902acc391d4c44a23d2c7f3",
+          "restoredENUSHA256": "2a6af974f637d429d1189c8ff5a08760cbd3b5df76d69b7761e5a8b8fe03fe82",
+          "matchedLocalPositionsSHA256": "4edff850f3fed3f629d1106e94a2509c2c296cc3b29c553f00aef66393960810",
+          "matchedOrientedTrianglesSHA256": "641a919a940962b4b55badc83728f9394917ac9f89bd3391c6d742604ea38035"
+        },
+        {
+          "node": "GH_AP_0039_A1_Rafter_Right_Frame",
+          "part": "A1_Rafter_Right",
+          "finish": "Frame",
+          "sourceVertices": 28800,
+          "glbVertices": 32188,
+          "distinctLocalPositions": 4920,
+          "triangles": 14400,
+          "maxPositionErrorM": 5.486507231550545e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -441.02567946,
+              -83.61235129,
+              12.46908555
+            ],
+            [
+              -412.51126721,
+              -57.36641366,
+              15.1381568
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.02568436,
+              -83.61235142,
+              12.46908569
+            ],
+            [
+              -412.51127172,
+              -57.36641407,
+              15.13815689
+            ]
+          ],
+          "smallestTriangleM2": 0.003819054328312532,
+          "sourceENUSHA256": "d24178306e6fec68490cc01db562107731dad24443a4ff7596cb2429bf79a3c4",
+          "sourceFacesSHA256": "d84fdb79b6076e29f51ca70859e6e0b1f6b8a6205902acc391d4c44a23d2c7f3",
+          "restoredENUSHA256": "35d37fa2fa4ed6da13024976f5d99a93c7bc07f198335b69facffb61dc304c72",
+          "matchedLocalPositionsSHA256": "65cb8445643430410efcc3829f9a59ed5738b432a3a7be3a1c28589fb0b24a8b",
+          "matchedOrientedTrianglesSHA256": "f6846d4d242e8cfe6eb94e357adff220bdf04ae4bba30f1fc059b5f62d8a685f"
+        },
+        {
+          "node": "GH_AP_0047_A1_Ribs_A1Rib",
+          "part": "A1_Ribs",
+          "finish": "A1Rib",
+          "sourceVertices": 966,
+          "glbVertices": 1514,
+          "distinctLocalPositions": 966,
+          "triangles": 644,
+          "maxPositionErrorM": 4.995359058914397e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              -414.30517494,
+              -92.27339776,
+              -5.76435805
+            ],
+            [
+              -401.220848,
+              -77.43146397,
+              2.76284553
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -414.30517936,
+              -92.27339745,
+              -5.76435804
+            ],
+            [
+              -401.22085285,
+              -77.43146467,
+              2.76284599
+            ]
+          ],
+          "smallestTriangleM2": 0.04705023496234849,
+          "sourceENUSHA256": "2389ad6829a6e58af0886eb2274fbe3b30ff120c8fff41181decb184dee0d090",
+          "sourceFacesSHA256": "218b3059993e5d42ce865e89f9ff749b83297bb0cba7f2aa41f5507e4b8cbad4",
+          "restoredENUSHA256": "a108bc77154865765934d1daeb14fba9ae7825b8e29ae99b17bbe119c746b848",
+          "matchedLocalPositionsSHA256": "b2600dd37410338c2385b17c9bd4ef671d3ed3cd62aac46948375edc188be47c",
+          "matchedOrientedTrianglesSHA256": "3a486d258a09d76e6561a53f31a45a0316201f6c6442d7018bda020b2dca2d21"
+        },
+        {
+          "node": "GH_AP_0049_A1_RightRound_A1Grass",
+          "part": "A1_RightRound",
+          "finish": "A1Grass",
+          "sourceVertices": 65,
+          "glbVertices": 136,
+          "distinctLocalPositions": 65,
+          "triangles": 94,
+          "maxPositionErrorM": 4.975017161560428e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              -419.17621101,
+              -98.40724307,
+              -6.24478643
+            ],
+            [
+              -405.0783367,
+              -86.5142366,
+              2.77224284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -419.17621517,
+              -98.40724373,
+              -6.24478579
+            ],
+            [
+              -405.07834101,
+              -86.5142374,
+              2.77224302
+            ]
+          ],
+          "smallestTriangleM2": 0.013131201143571927,
+          "sourceENUSHA256": "6beca9027b8ab89b5c34dc876103c3f41ac2d3e3167458626509e7b45af2b3ff",
+          "sourceFacesSHA256": "af106622fb74531abde3a78572711de198417af123df7f7e23dd6d1915c286a4",
+          "restoredENUSHA256": "c265641b8b33cef4daf150a1ee25b8b9c102e2cce2335be3e61211a2c58dc2a6",
+          "matchedLocalPositionsSHA256": "0e2e8a022b05d9edcefd8829947c8087e53c718c1bce3e30a6e7eb849a9abc50",
+          "matchedOrientedTrianglesSHA256": "53cf6594c3e4dcce6885a2208fd15dab313dedbee5665fcf664e6b3a36c617f6"
+        },
+        {
+          "node": "GH_AP_0051_A1_RightSeat_A1Soil",
+          "part": "A1_RightSeat",
+          "finish": "A1Soil",
+          "sourceVertices": 9,
+          "glbVertices": 12,
+          "distinctLocalPositions": 9,
+          "triangles": 8,
+          "maxPositionErrorM": 4.7635047341453685e-06,
+          "maxUVError": 2.384185791015625e-07,
+          "sourceBoundsENU": [
+            [
+              -419.58399684,
+              -84.53702127,
+              4.55824284
+            ],
+            [
+              -412.98377623,
+              -73.88535069,
+              6.66781552
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -419.58400154,
+              -84.53702164,
+              4.55824304
+            ],
+            [
+              -412.98378062,
+              -73.88535118,
+              6.66781574
+            ]
+          ],
+          "smallestTriangleM2": 1.576604353238142,
+          "sourceENUSHA256": "82630c5f57d62404b343d8787d0f2f680165bcbb4dee943db654ad36ef92b916",
+          "sourceFacesSHA256": "6efcc9fbd59e94461f136fec194ccda0e70e0f2d585a75df79e2609f69408ce2",
+          "restoredENUSHA256": "4bd21c74507c90fa287214be04a7a625c3a01639ed25a858fdd2f42bc04d9b45",
+          "matchedLocalPositionsSHA256": "5dc6ea8a570f400ed50da51a4aeb9b973cc9272a70251b08a9aef2101882d821",
+          "matchedOrientedTrianglesSHA256": "9f294c5549ae8d9335bf8641ae12059d7400c9a6e872b0afebf7dfe354d5d434"
+        },
+        {
+          "node": "GH_AP_0050_A1_RightVerge_A1Grass",
+          "part": "A1_RightVerge",
+          "finish": "A1Grass",
+          "sourceVertices": 88,
+          "glbVertices": 158,
+          "distinctLocalPositions": 88,
+          "triangles": 121,
+          "maxPositionErrorM": 6.398478575413912e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              -449.47174491,
+              -99.3473799,
+              -6.09098254
+            ],
+            [
+              -414.39652122,
+              -70.50119582,
+              6.48324284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -449.47174835,
+              -99.34737968,
+              -6.09098196
+            ],
+            [
+              -414.39652562,
+              -70.5011964,
+              6.48324305
+            ]
+          ],
+          "smallestTriangleM2": 0.0008462548617448244,
+          "sourceENUSHA256": "0b7a71a581df82b871c9f060e49f96a5a335f568985f9557f242bd1e68a9ac1e",
+          "sourceFacesSHA256": "74bdf2154adbbbb0fb03db6d1553eef77408bd974a23359114918bc603c6c41a",
+          "restoredENUSHA256": "b3a6471bfcf6a05e458159567a8ea50018f4e02d284693f8687fa7eefdcc13c4",
+          "matchedLocalPositionsSHA256": "c175831fe464002f1e24210accf63b6878d6e676fdac3065d9254fcf1d618b70",
+          "matchedOrientedTrianglesSHA256": "205f556d0eba8794b1dc7310c42943641f6871bb71bb586bbfe3df00ee9d75f8"
+        },
+        {
+          "node": "GH_AP_0026_A1_ServiceRail_Left_Steel",
+          "part": "A1_ServiceRail_Left",
+          "finish": "Steel",
+          "sourceVertices": 480,
+          "glbVertices": 568,
+          "distinctLocalPositions": 88,
+          "triangles": 240,
+          "maxPositionErrorM": 5.295467719470602e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -429.10092548,
+              -68.72786042,
+              13.59779241
+            ],
+            [
+              -405.01014474,
+              -44.99514041,
+              14.11000831
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -429.10092926,
+              -68.72786105,
+              13.59779263
+            ],
+            [
+              -405.010149,
+              -44.99514008,
+              14.11000872
+            ]
+          ],
+          "smallestTriangleM2": 0.005622712795025914,
+          "sourceENUSHA256": "9a5fbceb67849e1c4670395791bde2f01173c114161fff5fc3915d3acca988fd",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "b1d609876ef06ab4a88c2eacd5c2b16c3abff6f950a19e09de6835ff8d9d7be1",
+          "matchedLocalPositionsSHA256": "04c979706085eed194d942f743989f694b02bb33034bda3531eada1e5dfa6b87",
+          "matchedOrientedTrianglesSHA256": "3f40b4a759e294ad7dc9010dd1e760d2de4296a19eb7874da92c70daec5e351b"
+        },
+        {
+          "node": "GH_AP_0041_A1_ServiceRail_Right_Steel",
+          "part": "A1_ServiceRail_Right",
+          "finish": "Steel",
+          "sourceVertices": 480,
+          "glbVertices": 580,
+          "distinctLocalPositions": 88,
+          "triangles": 240,
+          "maxPositionErrorM": 5.497003478620819e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -439.12039594,
+              -82.1487232,
+              13.59947749
+            ],
+            [
+              -411.39717944,
+              -59.11244971,
+              14.11000831
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -439.12040138,
+              -82.1487236,
+              13.59947777
+            ],
+            [
+              -411.39718395,
+              -59.1124506,
+              14.11000872
+            ]
+          ],
+          "smallestTriangleM2": 0.00560621170876593,
+          "sourceENUSHA256": "fcd64915a03db2a520b69f97174c46f2caf1d4b83be64cc06fbce715e7489733",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "f5f0ae7536dd836596fbf8c5f400185376c18ee772a1be371586ca4ca3d6dd45",
+          "matchedLocalPositionsSHA256": "24ee3934b00c10438b835f73eadacd377f09bef36997158ae890a5cf3b2ae898",
+          "matchedOrientedTrianglesSHA256": "87726188b79b477a9620234c5afd46f5e6193d8b15bdafc7926426b3a1d124cc"
+        },
+        {
+          "node": "GH_AP_0022_A1_SideRail_Left_Steel",
+          "part": "A1_SideRail_Left",
+          "finish": "Steel",
+          "sourceVertices": 720,
+          "glbVertices": 852,
+          "distinctLocalPositions": 132,
+          "triangles": 360,
+          "maxPositionErrorM": 4.751096107266981e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -421.321035,
+              -56.52669878,
+              10.71973743
+            ],
+            [
+              -403.75082177,
+              -42.60800341,
+              11.39944284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -421.3210392,
+              -56.52669907,
+              10.71973777
+            ],
+            [
+              -403.75082636,
+              -42.60800362,
+              11.39944315
+            ]
+          ],
+          "smallestTriangleM2": 0.0017639000525216885,
+          "sourceENUSHA256": "47275e3dc60007283043ad470b7015e771b65c7c130703136350dcb5d5cca1d2",
+          "sourceFacesSHA256": "bb16441c8359c32de8761883a7445e22dc3f0e856f100102692af47d2eceb14b",
+          "restoredENUSHA256": "af6123b8616a84d7eee5e8f6b537e7c3177349ebb9148a520efcf069195db4e4",
+          "matchedLocalPositionsSHA256": "152a0c63c6d99fa6c2dd9ede42d898f0ce81e5ff2bbfe588230fc2864865573a",
+          "matchedOrientedTrianglesSHA256": "d1937c6a89bb5d2814be0809c146b21b4e3a2ea514ab87679efc7dc1412c61b8"
+        },
+        {
+          "node": "GH_AP_0037_A1_SideRail_Right_Steel",
+          "part": "A1_SideRail_Right",
+          "finish": "Steel",
+          "sourceVertices": 720,
+          "glbVertices": 894,
+          "distinctLocalPositions": 132,
+          "triangles": 360,
+          "maxPositionErrorM": 5.219277436707543e-06,
+          "maxUVError": 2.384185791015625e-07,
+          "sourceBoundsENU": [
+            [
+              -440.81925408,
+              -84.79489651,
+              10.73240241
+            ],
+            [
+              -417.20375419,
+              -70.1856086,
+              11.39944284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -440.81925774,
+              -84.79489708,
+              10.73240256
+            ],
+            [
+              -417.20375872,
+              -70.18560919,
+              11.39944315
+            ]
+          ],
+          "smallestTriangleM2": 0.0017639289452730787,
+          "sourceENUSHA256": "d6f49cfcc5a7935e6f907f80bdf5ed93f90431f46d8f254af5bfc0452ace49a3",
+          "sourceFacesSHA256": "bb16441c8359c32de8761883a7445e22dc3f0e856f100102692af47d2eceb14b",
+          "restoredENUSHA256": "2752a489cd4c183e0cc110540b0d58830d445c691417b8f233b43caba036bbca",
+          "matchedLocalPositionsSHA256": "3f5f7f3f5bfabcb7f4435896088cd20ee802c57f9823b9c891f54df8e4e1fcef",
+          "matchedOrientedTrianglesSHA256": "d1937c6a89bb5d2814be0809c146b21b4e3a2ea514ab87679efc7dc1412c61b8"
+        },
+        {
+          "node": "GH_AP_0001_A1_Subgrade_Left_Slab",
+          "part": "A1_Subgrade_Left",
+          "finish": "Slab",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 5.141098916490217e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              -431.23474943,
+              -70.63206424,
+              6.20953743
+            ],
+            [
+              -403.61038861,
+              -42.34385732,
+              6.78124284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -431.23475456,
+              -70.63206482,
+              6.20953763
+            ],
+            [
+              -403.61039305,
+              -42.34385872,
+              6.78124309
+            ]
+          ],
+          "smallestTriangleM2": 2.3519829583131804,
+          "sourceENUSHA256": "26259f4dde18a936369f214834596cfd59931c6c731b3635865283996018fa35",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "051db6dc208726c4618d3a06044438ed6517577e0fa07ac3133e1b143f5208a6",
+          "matchedLocalPositionsSHA256": "ec4a87d41a40ce1495d0b0e61f510e26cbb8d78ee6c7cd96fd3a50f426d1ccd7",
+          "matchedOrientedTrianglesSHA256": "7f86f6cd95b2750abfab651d2d43250c29b840d19709057352042c0aa38487bd"
+        },
+        {
+          "node": "GH_AP_0006_A1_Subgrade_Right_Slab",
+          "part": "A1_Subgrade_Right",
+          "finish": "Slab",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 5.269956660747433e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              -441.00601353,
+              -85.08998402,
+              6.22220241
+            ],
+            [
+              -410.4909623,
+              -56.68105859,
+              6.78124284
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -441.00601768,
+              -85.08998489,
+              6.22220266
+            ],
+            [
+              -410.4909668,
+              -56.68105888,
+              6.78124309
+            ]
+          ],
+          "smallestTriangleM2": 2.3746453725734655,
+          "sourceENUSHA256": "e093acbbae101ab78bd68e62f7680019d578cf4e0c049d30acf9c00f66c7ce29",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "023a953fea7267bd7953a3f2e4b9f675ec2a0efd11bea736f686e2239115f25a",
+          "matchedLocalPositionsSHA256": "83a7cc3cfe38b57725c2535168d19cae8cac008a022088a0f2c1254b9de32a8f",
+          "matchedOrientedTrianglesSHA256": "ab2f4367c145b0f189b99d2e1fe8154a10733cf3103489a1eb16ce4c10bec051"
+        },
+        {
+          "node": "GH_AP_0056_A1_Tufts_A1Tuft",
+          "part": "A1_Tufts",
+          "finish": "A1Tuft",
+          "sourceVertices": 1542,
+          "glbVertices": 2313,
+          "distinctLocalPositions": 1542,
+          "triangles": 771,
+          "maxPositionErrorM": 6.412285052596263e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              -445.67304411,
+              -94.60296341,
+              -2.40791001
+            ],
+            [
+              -396.98804427,
+              -39.19404551,
+              4.15938145
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              -445.67304993,
+              -94.6029644,
+              -2.40790987
+            ],
+            [
+              -396.98804855,
+              -39.19404602,
+              4.15938163
+            ]
+          ],
+          "smallestTriangleM2": 0.0010864708853795836,
+          "sourceENUSHA256": "ef484c231b35d13e5b742a2413db21cdc2985935764008e7838511f12ab2480f",
+          "sourceFacesSHA256": "4adf5d9e1ddae88302d4c35fdcf9cfe7ac326ab6cb8c90f66f33a6b145285024",
+          "restoredENUSHA256": "d206fe784b8c497c07375a8ddb8e6e1732414db07a15360d5bb0d3a16c102395",
+          "matchedLocalPositionsSHA256": "4343ebe45a3139156bddfd9fce608acd1660eb5792cb90f334fd9991cec9ec6e",
+          "matchedOrientedTrianglesSHA256": "39292344a1649ae1b7c88d65a6d9846e9fc657dd7f68e81685fda1e697babb0f"
+        }
+      ]
+    },
+    "A2": {
+      "lengthM": 25,
+      "sections": 6,
+      "pivotENU": [
+        35.426158098,
+        -362.114841775,
+        12.520783539
+      ],
+      "objects": 55,
+      "triangles": 67892,
+      "sourceVertices": 116022,
+      "glbVertices": 165890,
+      "maxPositionErrorM": 5.252455941993039e-06,
+      "maxUVError": 9.5367431640625e-07,
+      "glbBoundsENU": [
+        [
+          25.19872284,
+          -389.22191811,
+          -6.09442043
+        ],
+        [
+          70.27628326,
+          -333.25265503,
+          20.65145779
+        ]
+      ],
+      "objectsByFinish": {
+        "Asphalt": 2,
+        "Slab": 4,
+        "Pale": 3,
+        "Zinc": 8,
+        "Steel": 11,
+        "Ochre": 2,
+        "White": 2,
+        "Tint": 2,
+        "Blue": 2,
+        "Sky": 2,
+        "Glass": 2,
+        "Roof": 2,
+        "Frame": 6,
+        "BankJoint": 1,
+        "BankCool": 1,
+        "BankStone": 1,
+        "BankPale": 1,
+        "BankSoil": 1,
+        "BankGrass": 1,
+        "BankMoss": 1
+      },
+      "parts": [
+        {
+          "node": "GH_AP_0110_A2_ApronTurf_BankGrass_BankGrass",
+          "part": "A2_ApronTurf_BankGrass",
+          "finish": "BankGrass",
+          "sourceVertices": 1638,
+          "glbVertices": 9191,
+          "distinctLocalPositions": 1638,
+          "triangles": 3268,
+          "maxPositionErrorM": 5.186820226354616e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              26.50283659,
+              -359.3919395,
+              -4.40427479
+            ],
+            [
+              69.64393243,
+              -335.66976198,
+              10.4371331
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              26.50283718,
+              -359.39193535,
+              -4.40427494
+            ],
+            [
+              69.64393234,
+              -335.66975784,
+              10.43713307
+            ]
+          ],
+          "smallestTriangleM2": 0.00039107844318231864,
+          "sourceENUSHA256": "441a3850a85f2c1ae95d8288b5a1e06f45ac9118fa6e7f236eafe88281699d20",
+          "sourceFacesSHA256": "ebcfe03fbaa58858c87fbc47e4008394f87cda01bdc6f55a8350f1f90df1a803",
+          "restoredENUSHA256": "3459e3ae908c4a45571cc7a467c300f0f9fabe5b228735ecc259e8f44ec475b1",
+          "matchedLocalPositionsSHA256": "04f438dad9ca3bf999ae7f636cb32cf80464c592978a45f81d6407ba11038f52",
+          "matchedOrientedTrianglesSHA256": "12fcbf481e44d5183f57f199c735d8233c0d596e78e9725ab93f80a3e749d2ba"
+        },
+        {
+          "node": "GH_AP_0111_A2_ApronTurf_BankMoss_BankMoss",
+          "part": "A2_ApronTurf_BankMoss",
+          "finish": "BankMoss",
+          "sourceVertices": 546,
+          "glbVertices": 2955,
+          "distinctLocalPositions": 546,
+          "triangles": 1088,
+          "maxPositionErrorM": 5.154209931340149e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              28.88941602,
+              -358.02787573,
+              -1.42864671
+            ],
+            [
+              68.45818676,
+              -339.83284526,
+              6.65697879
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              28.88941669,
+              -358.02787161,
+              -1.42864704
+            ],
+            [
+              68.4581871,
+              -339.83284187,
+              6.65697861
+            ]
+          ],
+          "smallestTriangleM2": 0.0005556084087245609,
+          "sourceENUSHA256": "21f8314df7149de83bc5011da6cd061c018c19ca0a53ef931e1acfd517404e78",
+          "sourceFacesSHA256": "ebd033b28e74f8f1f9d9429a9c0dc9e6e0ee2fa3bb559f58595333c05394f21c",
+          "restoredENUSHA256": "d32374da6feaf9f50a5681e84906d8f975bad0d28bdd38ed7adaa8fd9acc1046",
+          "matchedLocalPositionsSHA256": "661085116ae6c16c971ae6b6c10e97d6f33da8b1fa403616b12953b3f42da377",
+          "matchedOrientedTrianglesSHA256": "b33650d958d0f694e0bb6024903f283ef5820a921fa25e3590ab38903673f171"
+        },
+        {
+          "node": "GH_AP_0109_A2_Apron_BankSoil_BankSoil",
+          "part": "A2_Apron_BankSoil",
+          "finish": "BankSoil",
+          "sourceVertices": 2366,
+          "glbVertices": 13534,
+          "distinctLocalPositions": 2366,
+          "triangles": 4728,
+          "maxPositionErrorM": 5.252455941993039e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              25.19872217,
+              -359.89169585,
+              -6.09441992
+            ],
+            [
+              70.27628247,
+              -333.25265855,
+              11.76322374
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              25.19872284,
+              -359.89169168,
+              -6.09442043
+            ],
+            [
+              70.27628326,
+              -333.25265503,
+              11.76322365
+            ]
+          ],
+          "smallestTriangleM2": 0.0003033922573829195,
+          "sourceENUSHA256": "c9c452a09f7968c9bef8666716f7b43222863c73fbaca5aee68d6e83936783e4",
+          "sourceFacesSHA256": "2b29ca87bb9e01790af5eb9193952fdb6be2ec28c55d538f1991a38e11784d69",
+          "restoredENUSHA256": "f81e036e6ee8479ec3fbb2bc4c7fd2039e94caa6c8d857beebd009fc8f52be4b",
+          "matchedLocalPositionsSHA256": "4c5f0d4040094fe45fffba8e6ce88be84ab4a276ca9eb4536d7fcf6d0ce60c31",
+          "matchedOrientedTrianglesSHA256": "c9fec97a7d91736967b59436578acf0dff6d2e7b39e61f92ce4ddbf7114fccea"
+        },
+        {
+          "node": "GH_AP_0061_A2_BarrierCap_Left_Zinc",
+          "part": "A2_BarrierCap_Left",
+          "finish": "Zinc",
+          "sourceVertices": 120,
+          "glbVertices": 140,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 4.669479336265558e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.55844177,
+              -360.15975799,
+              13.36598354
+            ],
+            [
+              66.71904543,
+              -347.25738751,
+              13.59142374
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.55844259,
+              -360.15975392,
+              13.36598343
+            ],
+            [
+              66.71904564,
+              -347.25738335,
+              13.59142363
+            ]
+          ],
+          "smallestTriangleM2": 0.007999993865403858,
+          "sourceENUSHA256": "a1ce0d82e149178320303a0b6b8695c86bd0ea32cc6362741c49e70f37c2b350",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "8025dae1a1d72da6dca44c3eaac934639fde8fe8176170fee26e432235d48646",
+          "matchedLocalPositionsSHA256": "2f22aee408b89280996d0d618e34326fdca6ed82a3ce047b57403d1c2cdc38f8",
+          "matchedOrientedTrianglesSHA256": "138504e4898330eadcd28b94dc210e34c99c420a5643c8f987318580f8995fca"
+        },
+        {
+          "node": "GH_AP_0066_A2_BarrierCap_Right_Zinc",
+          "part": "A2_BarrierCap_Right",
+          "finish": "Zinc",
+          "sourceVertices": 120,
+          "glbVertices": 142,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 4.770720291696357e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              29.167517,
+              -389.18460241,
+              13.36598354
+            ],
+            [
+              47.79613041,
+              -376.67233482,
+              13.6542328
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.16751766,
+              -389.18459892,
+              13.36598343
+            ],
+            [
+              47.79613113,
+              -376.67233086,
+              13.65423274
+            ]
+          ],
+          "smallestTriangleM2": 0.008000020428476851,
+          "sourceENUSHA256": "7d951414db340bffc15fef1d662e1cda3d6d4e288728a4e35ff423e6422479a1",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "6284e878f8ffe93a9dc9297dea294e4e711ce580fba809470f4f815c2bf28d62",
+          "matchedLocalPositionsSHA256": "3b14ba945bb3b9396e5ab03029abe06badc9793bcf0f846778a8c8673018715e",
+          "matchedOrientedTrianglesSHA256": "138504e4898330eadcd28b94dc210e34c99c420a5643c8f987318580f8995fca"
+        },
+        {
+          "node": "GH_AP_0060_A2_Barrier_Left_Pale",
+          "part": "A2_Barrier_Left",
+          "finish": "Pale",
+          "sourceVertices": 240,
+          "glbVertices": 304,
+          "distinctLocalPositions": 36,
+          "triangles": 120,
+          "maxPositionErrorM": 4.682166657753828e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              41.38075164,
+              -360.53672038,
+              12.22318354
+            ],
+            [
+              66.70812264,
+              -347.27613509,
+              13.54142374
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.38075256,
+              -360.53671622,
+              12.22318342
+            ],
+            [
+              66.70812416,
+              -347.27613068,
+              13.54142368
+            ]
+          ],
+          "smallestTriangleM2": 0.0815489725446213,
+          "sourceENUSHA256": "2d4309f648a476b3e8a6412c6a0f2c35a0f0ff482134233c1fc005989cf6d267",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "2b4b4a011f82ce0ffe7d3b18ca2306f327dd839a30d98dcc8e094ca0500d8917",
+          "matchedLocalPositionsSHA256": "d77b63077c1fd47db5d852fb347bfb15489fde673307bd590abd108302c453be",
+          "matchedOrientedTrianglesSHA256": "95d0ddd119907a0587d5e00c9ab10dbcab12eebff83d6526402c5f58c18e47d7"
+        },
+        {
+          "node": "GH_AP_0065_A2_Barrier_Right_Pale",
+          "part": "A2_Barrier_Right",
+          "finish": "Pale",
+          "sourceVertices": 240,
+          "glbVertices": 286,
+          "distinctLocalPositions": 36,
+          "triangles": 120,
+          "maxPositionErrorM": 5.044034192667086e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              29.17541434,
+              -389.16784853,
+              12.22318354
+            ],
+            [
+              48.04189322,
+              -376.25051435,
+              13.6042328
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.17541504,
+              -389.16784477,
+              12.22318342
+            ],
+            [
+              48.04189396,
+              -376.25051022,
+              13.60423267
+            ]
+          ],
+          "smallestTriangleM2": 0.081549035651694,
+          "sourceENUSHA256": "2273af34998638f14d6872059b6003403f32cfb31cef84401d93dadd99120b4b",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "0db7233deb9c31805c211d44e0817492dea95eb1dcae029e6744a93c6d55a183",
+          "matchedLocalPositionsSHA256": "417e2de7e7700eba08c137c417955b94c09eb433039268c4657d744dd5a2f865",
+          "matchedOrientedTrianglesSHA256": "61483d11486a96b0478bffaf68589eedc40af59f3f9704da33aa7d1623bb73c1"
+        },
+        {
+          "node": "GH_AP_0089_A2_Brace_Left_Frame",
+          "part": "A2_Brace_Left",
+          "finish": "Frame",
+          "sourceVertices": 240,
+          "glbVertices": 300,
+          "distinctLocalPositions": 80,
+          "triangles": 120,
+          "maxPositionErrorM": 4.655621687346393e-06,
+          "maxUVError": 2.9802322387695312e-08,
+          "sourceBoundsENU": [
+            [
+              43.1569241,
+              -361.80111067,
+              16.35879389
+            ],
+            [
+              66.69556268,
+              -348.67366599,
+              18.72825716
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              43.15692472,
+              -361.80110654,
+              16.35879374
+            ],
+            [
+              66.69556427,
+              -348.67366219,
+              18.72825718
+            ]
+          ],
+          "smallestTriangleM2": 0.012986868035240214,
+          "sourceENUSHA256": "0349f97693087e486d6d1a1a62cbd81cf6c077f4455282767725c4e7c11a49a9",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "13bf7a93a51495c99b9d919de3fabbadcbcb0c98277addc139dd3ff43686c008",
+          "matchedLocalPositionsSHA256": "9cbbab9587952ccdbabd68c7f1c55be5c782a4d69247aedd1db4792ce12e00dd",
+          "matchedOrientedTrianglesSHA256": "1b689df3aae1784b0eae93eefc2bb98dc095c3ca3986363d32798fa1603d4117"
+        },
+        {
+          "node": "GH_AP_0104_A2_Brace_Right_Frame",
+          "part": "A2_Brace_Right",
+          "finish": "Frame",
+          "sourceVertices": 240,
+          "glbVertices": 288,
+          "distinctLocalPositions": 80,
+          "triangles": 120,
+          "maxPositionErrorM": 5.093333369969728e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              31.13091932,
+              -389.08609548,
+              16.36274584
+            ],
+            [
+              48.70842069,
+              -376.45236634,
+              18.73197068
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              31.13091993,
+              -389.086092,
+              16.36274576
+            ],
+            [
+              48.70842171,
+              -376.45236206,
+              18.73197079
+            ]
+          ],
+          "smallestTriangleM2": 0.010318331048081036,
+          "sourceENUSHA256": "7ac44f2a0279de7abc3adfecb6b68e401374d2f473b2b4b0513717d174faed05",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "9d7cabce7f67af3583ae64e23d6568e3221ad9f2583ad34bac6ba3b347ab5f7e",
+          "matchedLocalPositionsSHA256": "9c01bdaa1543f9c566c9e1bd66c4cce5626463c1ba147d2bd754a668a2a80d05",
+          "matchedOrientedTrianglesSHA256": "ea3b443cbb33592999e44ba082bdf3b70570d9dc2cb8f2db188375cf2659253c"
+        },
+        {
+          "node": "GH_AP_0080_A2_Eave_Left_Zinc",
+          "part": "A2_Eave_Left",
+          "finish": "Zinc",
+          "sourceVertices": 240,
+          "glbVertices": 276,
+          "distinctLocalPositions": 44,
+          "triangles": 120,
+          "maxPositionErrorM": 4.649121054123265e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.56436477,
+              -360.14719258,
+              17.94698354
+            ],
+            [
+              66.71085334,
+              -347.27144819,
+              18.25042374
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.56436539,
+              -360.14718843,
+              17.94698334
+            ],
+            [
+              66.71085358,
+              -347.27144432,
+              18.25042343
+            ]
+          ],
+          "smallestTriangleM2": 0.01855997222531618,
+          "sourceENUSHA256": "d3a9cbe5787420b5416ec82b3fb9731029f0400d003b85c228930c2a43d8dc76",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "5aaf96d50e424038c6a8098a1c1a1d0f878f2ea0350582c6612fa9e1a4a6d7c0",
+          "matchedLocalPositionsSHA256": "f936722048b7ecec6a027f3870319696f4ba3424ddb8813c06c618ae7911536f",
+          "matchedOrientedTrianglesSHA256": "faf1bd66280a8797a48a720de288c211829a2b3f9cdc1b95b05e6e9af6766355"
+        },
+        {
+          "node": "GH_AP_0095_A2_Eave_Right_Zinc",
+          "part": "A2_Eave_Right",
+          "finish": "Zinc",
+          "sourceVertices": 240,
+          "glbVertices": 282,
+          "distinctLocalPositions": 44,
+          "triangles": 120,
+          "maxPositionErrorM": 4.898607210294717e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.17344001,
+              -389.172037,
+              17.94698354
+            ],
+            [
+              47.78793831,
+              -376.6863955,
+              18.3132328
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.17344093,
+              -389.17203331,
+              17.94698334
+            ],
+            [
+              47.78793907,
+              -376.68639183,
+              18.3132329
+            ]
+          ],
+          "smallestTriangleM2": 0.018560041366718103,
+          "sourceENUSHA256": "f41fb8c9334747002937e2b402e690c9f44fd97039123cda57df57a5042a5c1e",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "fc35dc4314aed577295f6e89311b4a0c7deac53631fdd6c19b41edbafb93b1d2",
+          "matchedLocalPositionsSHA256": "bda6d07c98f4a826be632f63b6b31efc46eb59a8883edfc521520d708ff9fa5a",
+          "matchedOrientedTrianglesSHA256": "faf1bd66280a8797a48a720de288c211829a2b3f9cdc1b95b05e6e9af6766355"
+        },
+        {
+          "node": "GH_AP_0059_A2_Edge_Left_Slab",
+          "part": "A2_Edge_Left",
+          "finish": "Slab",
+          "sourceVertices": 20,
+          "glbVertices": 20,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.599348600414043e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              41.68479919,
+              -359.89169585,
+              11.58778354
+            ],
+            [
+              66.71904543,
+              -347.25738751,
+              12.39822374
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.68480015,
+              -359.89169168,
+              11.5877834
+            ],
+            [
+              66.71904564,
+              -347.25738335,
+              12.39822363
+            ]
+          ],
+          "smallestTriangleM2": 1.6805858953035842,
+          "sourceENUSHA256": "9467e3032ecb17e438bd5c7fd06fb2af90f4cd40690155b563e3644165988003",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "f9e71df67422cc4f776506e6d4fdc11ce9b4f9e109a6dfab08f0d71da0ff9560",
+          "matchedLocalPositionsSHA256": "4a1e0ec579972e2846832cfe1627d23634113a4ce9ce3eccff99fd5b554d18ca",
+          "matchedOrientedTrianglesSHA256": "c33598ec81a2ad39d5255c4f28df9dfc658fe489e7a9d0142b5f94ba53daa0c5"
+        },
+        {
+          "node": "GH_AP_0064_A2_Edge_Right_Slab",
+          "part": "A2_Edge_Right",
+          "finish": "Slab",
+          "sourceVertices": 20,
+          "glbVertices": 20,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.503279460939387e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              29.167517,
+              -389.18460241,
+              11.58778354
+            ],
+            [
+              47.62136574,
+              -376.97229604,
+              12.4610328
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.16751766,
+              -389.18459892,
+              11.5877834
+            ],
+            [
+              47.6213665,
+              -376.97229195,
+              12.46103268
+            ]
+          ],
+          "smallestTriangleM2": 1.3236868477302413,
+          "sourceENUSHA256": "d2fcd31c66ef9047df30138fbf98eed535a519a599cf1c520e2b41062e9f3e6e",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "cfdbb2ea429a10381c7af17b8569f8f16262586a291121ef105f1ec50845447f",
+          "matchedLocalPositionsSHA256": "9988ee90d84d8e3f9ab45a15852c82cba21f3a679cc89eb8e359eac26fc334bb",
+          "matchedOrientedTrianglesSHA256": "fd59bb1dc1e783f7a66e65f57eea02ffe29ac171b95c37bafb326f77b1324e1d"
+        },
+        {
+          "node": "GH_AP_0088_A2_Foot_Left_Steel",
+          "part": "A2_Foot_Left",
+          "finish": "Steel",
+          "sourceVertices": 240,
+          "glbVertices": 262,
+          "distinctLocalPositions": 80,
+          "triangles": 120,
+          "maxPositionErrorM": 4.627458797011176e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              43.73096033,
+              -360.19343397,
+              13.4350202
+            ],
+            [
+              66.84152946,
+              -348.52864516,
+              13.70666991
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              43.73096085,
+              -360.19342983,
+              13.43502009
+            ],
+            [
+              66.84152985,
+              -348.52864075,
+              13.70666981
+            ]
+          ],
+          "smallestTriangleM2": 0.011684969489034596,
+          "sourceENUSHA256": "0bc0e8e2aaccdcfc039151e24616514e8cf2264e83830fca781392aaf5752a16",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "bc87b6e8906949251771868849dfc14be357ef70d3223213200230de5af117f2",
+          "matchedLocalPositionsSHA256": "306fea065cc3fb1f28e5fd57769f61116976ff30ca0fc6d757a16276bb78edf7",
+          "matchedOrientedTrianglesSHA256": "fbcc39592f4e43967c456cdd9f596d1fc6846a95fcad253a0389c8c4e12ea60f"
+        },
+        {
+          "node": "GH_AP_0103_A2_Foot_Right_Steel",
+          "part": "A2_Foot_Right",
+          "finish": "Steel",
+          "sourceVertices": 240,
+          "glbVertices": 256,
+          "distinctLocalPositions": 80,
+          "triangles": 120,
+          "maxPositionErrorM": 5.156684426539872e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              31.01535758,
+              -389.22192281,
+              13.43881782
+            ],
+            [
+              47.89198197,
+              -377.9107698,
+              13.76974801
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              31.01535845,
+              -389.22191811,
+              13.43881768
+            ],
+            [
+              47.89198303,
+              -377.91076565,
+              13.76974785
+            ]
+          ],
+          "smallestTriangleM2": 0.011684983741714478,
+          "sourceENUSHA256": "24fc033cfc19e368a0e5e09e6771db33f9a4002f6bf3d5890d06155107283690",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "47acd05bc4cba5d8ac8f840c284246d947004aa04b908382c67b4a45a53c6feb",
+          "matchedLocalPositionsSHA256": "24b2052226789995827d956c5440c678893ccb26318cd1e7826f4ce449c4a465",
+          "matchedOrientedTrianglesSHA256": "fbcc39592f4e43967c456cdd9f596d1fc6846a95fcad253a0389c8c4e12ea60f"
+        },
+        {
+          "node": "GH_AP_0076_A2_Gasket_Left_Zinc",
+          "part": "A2_Gasket_Left",
+          "finish": "Zinc",
+          "sourceVertices": 1920,
+          "glbVertices": 2284,
+          "distinctLocalPositions": 640,
+          "triangles": 960,
+          "maxPositionErrorM": 4.720544846817362e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.70364586,
+              -360.01806501,
+              13.4004201
+            ],
+            [
+              66.55555076,
+              -347.41096326,
+              17.62766684
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.70364666,
+              -360.01806092,
+              13.40042001
+            ],
+            [
+              66.55555153,
+              -347.41095924,
+              17.62766695
+            ]
+          ],
+          "smallestTriangleM2": 0.001979997338821451,
+          "sourceENUSHA256": "c73467dc137847ee578d7f73f0b583c3865e73e6b682598e2f166b22d563e34b",
+          "sourceFacesSHA256": "abd22ddcc0feaef6813d7291720026e58f6c31150336ea362baf0bae0ed293b6",
+          "restoredENUSHA256": "41c57908c305c4f0faafbaa47dd6fae0703e3a18754922534d39e4ad0b4c2563",
+          "matchedLocalPositionsSHA256": "05aba902be5f858996e70c057b134f0124f88c2a2ea8fe01dcf1a83ca30bf69a",
+          "matchedOrientedTrianglesSHA256": "b600e1e120adc471cec142e5a26cc77df9b5bba73f0dfee79d37dd3709fcbb78"
+        },
+        {
+          "node": "GH_AP_0091_A2_Gasket_Right_Zinc",
+          "part": "A2_Gasket_Right",
+          "finish": "Zinc",
+          "sourceVertices": 1920,
+          "glbVertices": 2272,
+          "distinctLocalPositions": 640,
+          "triangles": 960,
+          "maxPositionErrorM": 5.212484174012421e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.2968055,
+              -389.04032347,
+              13.40060694
+            ],
+            [
+              47.65147288,
+              -376.82433255,
+              17.6902855
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.29680634,
+              -389.04031944,
+              13.40060681
+            ],
+            [
+              47.651474,
+              -376.82432842,
+              17.69028521
+            ]
+          ],
+          "smallestTriangleM2": 0.0019800191123878867,
+          "sourceENUSHA256": "ceebb73d1271ab7813ee44af6850d81e1636834dfe1d396d9e1c532dd110bc57",
+          "sourceFacesSHA256": "abd22ddcc0feaef6813d7291720026e58f6c31150336ea362baf0bae0ed293b6",
+          "restoredENUSHA256": "903e51d3c18c0fd0783300a763d0d7f7d49c6c756a4cc2b705cf811ed2ad03c4",
+          "matchedLocalPositionsSHA256": "fcaa76d5cbfa212793194353c5ce57ccbdaea569edbeab112cc7bf76ee4154fa",
+          "matchedOrientedTrianglesSHA256": "b600e1e120adc471cec142e5a26cc77df9b5bba73f0dfee79d37dd3709fcbb78"
+        },
+        {
+          "node": "GH_AP_0082_A2_GlazedRoof_Left_Roof",
+          "part": "A2_GlazedRoof_Left",
+          "finish": "Roof",
+          "sourceVertices": 9600,
+          "glbVertices": 11772,
+          "distinctLocalPositions": 1640,
+          "triangles": 4800,
+          "maxPositionErrorM": 4.848230695179659e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              35.54558248,
+              -375.78928988,
+              18.03094046
+            ],
+            [
+              66.52043679,
+              -347.46849062,
+              20.64918745
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.54558329,
+              -375.78928566,
+              18.03094053
+            ],
+            [
+              66.52043724,
+              -347.46848679,
+              20.64918709
+            ]
+          ],
+          "smallestTriangleM2": 0.0071600395777394205,
+          "sourceENUSHA256": "0d36d1dc68590d5b57c773d42b26852869e02532ffe63ca6c4581bd9376afd35",
+          "sourceFacesSHA256": "c4ca1f5ebb408e3b3c5ffb531342900d390ba21e3d9cb76f7ff198bd4ce841ff",
+          "restoredENUSHA256": "0c669d8716ea07e78cb9366d80dda82c376437a604028b4c28a50b8446cf6e55",
+          "matchedLocalPositionsSHA256": "be84b4586d4feec5ea23e98595c75d19c81fe4e834a232f897080d4456fd00b3",
+          "matchedOrientedTrianglesSHA256": "63f7b56a595da0af93a5fdfed4dc9204de8005c82c28a35400bcf75c45d25289"
+        },
+        {
+          "node": "GH_AP_0097_A2_GlazedRoof_Right_Roof",
+          "part": "A2_GlazedRoof_Right",
+          "finish": "Roof",
+          "sourceVertices": 9600,
+          "glbVertices": 11760,
+          "distinctLocalPositions": 1640,
+          "triangles": 4800,
+          "maxPositionErrorM": 5.1602777379337035e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.32247528,
+              -388.98873246,
+              18.03113136
+            ],
+            [
+              56.2142512,
+              -362.23036383,
+              20.64918745
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.32247591,
+              -388.98872757,
+              18.03113127
+            ],
+            [
+              56.21425247,
+              -362.2303597,
+              20.64918709
+            ]
+          ],
+          "smallestTriangleM2": 0.007054912557724071,
+          "sourceENUSHA256": "956e75650cb3f81e112ffb684141ee841653b542f500469d86ab576ac51e92b0",
+          "sourceFacesSHA256": "c4ca1f5ebb408e3b3c5ffb531342900d390ba21e3d9cb76f7ff198bd4ce841ff",
+          "restoredENUSHA256": "f2a0b322dbb0b1b8b7cfd5828e13daa874a3b9cd8473d345557992d7d619782f",
+          "matchedLocalPositionsSHA256": "6af81281b59794ff7127e6cda2d12cf61cf3ef31a306ebbe9fefe80800fdc2b4",
+          "matchedOrientedTrianglesSHA256": "51020c693bde95b4e0781eea291a0636a589552fb4d69aafd72bdc82d7ad2ccc"
+        },
+        {
+          "node": "GH_AP_0069_A2_Lane_Left_Ochre",
+          "part": "A2_Lane_Left",
+          "finish": "Ochre",
+          "sourceVertices": 20,
+          "glbVertices": 30,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.458751129426971e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              35.9888435,
+              -374.6598044,
+              12.51428354
+            ],
+            [
+              57.17281267,
+              -360.63847014,
+              12.75681324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.98884428,
+              -374.65980053,
+              12.51428342
+            ],
+            [
+              57.17281342,
+              -360.638466,
+              12.75681312
+            ]
+          ],
+          "smallestTriangleM2": 0.3770229871823884,
+          "sourceENUSHA256": "a3f5d2b36c4c69cf3f6d55add60b1563d54787e1351ad678f6506319cc0b21ae",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "f4fefcab7af9aad3eea570e1eb9571837b451570bb112e1c54907fee82eeecd6",
+          "matchedLocalPositionsSHA256": "f2de7a80929db48969ae18abab1b83b44d58d4d7d2310853bc81c02e47af3312",
+          "matchedOrientedTrianglesSHA256": "fd59bb1dc1e783f7a66e65f57eea02ffe29ac171b95c37bafb326f77b1324e1d"
+        },
+        {
+          "node": "GH_AP_0070_A2_Lane_Left_White",
+          "part": "A2_Lane_Left",
+          "finish": "White",
+          "sourceVertices": 60,
+          "glbVertices": 88,
+          "distinctLocalPositions": 52,
+          "triangles": 30,
+          "maxPositionErrorM": 4.646070609536151e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              38.45461921,
+              -370.96233487,
+              12.29828354
+            ],
+            [
+              63.07112005,
+              -350.5147789,
+              12.67307628
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              38.45462012,
+              -370.96233082,
+              12.29828343
+            ],
+            [
+              63.07112122,
+              -350.51477432,
+              12.67307617
+            ]
+          ],
+          "smallestTriangleM2": 0.19476563249700257,
+          "sourceENUSHA256": "e36d6c24baa44e1a0cb09c598f279cebd81ad4c7b914944147b6f872cc2e6d08",
+          "sourceFacesSHA256": "5b58d7c1098c6fa11fc608dada94e31cca1f978aa6a30e372e36aa6eb097a98a",
+          "restoredENUSHA256": "ce231b1bac4abb375924b9e8e677eee5d60a6e7adc51bfd8555773ceae87eea0",
+          "matchedLocalPositionsSHA256": "ddd5734f96ced134dd63cc0a1520321538999cde2a54761b7637e6be819a4a60",
+          "matchedOrientedTrianglesSHA256": "c6c436c260cb7065ee1910432610ccf2c34ecc3fa42e777630556692c98d4eee"
+        },
+        {
+          "node": "GH_AP_0072_A2_Lane_Right_Ochre",
+          "part": "A2_Lane_Right",
+          "finish": "Ochre",
+          "sourceVertices": 20,
+          "glbVertices": 30,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.610450832755857e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              34.80424266,
+              -377.17288699,
+              12.51428354
+            ],
+            [
+              55.53439395,
+              -363.45060659,
+              12.75681324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              34.80424345,
+              -377.17288303,
+              12.51428342
+            ],
+            [
+              55.53439522,
+              -363.45060241,
+              12.75681312
+            ]
+          ],
+          "smallestTriangleM2": 0.36892754525891736,
+          "sourceENUSHA256": "6196d7a6ef8f1eee2ed9506f1e52e529957f72fe295e555c222e112ea7240b64",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "1929c78231e7449f1efc30a7e1f054380cff02ff1e44a2d440e93317517be588",
+          "matchedLocalPositionsSHA256": "860699fbc2a5b4ba50229371f58b09f412a6c4fc74397dda37d373b8e7922258",
+          "matchedOrientedTrianglesSHA256": "fd59bb1dc1e783f7a66e65f57eea02ffe29ac171b95c37bafb326f77b1324e1d"
+        },
+        {
+          "node": "GH_AP_0073_A2_Lane_Right_White",
+          "part": "A2_Lane_Right",
+          "finish": "White",
+          "sourceVertices": 60,
+          "glbVertices": 90,
+          "distinctLocalPositions": 52,
+          "triangles": 30,
+          "maxPositionErrorM": 5.008605369332886e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              30.53967964,
+              -386.21998432,
+              12.29828354
+            ],
+            [
+              52.56108973,
+              -367.48644774,
+              12.67307628
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              30.53968048,
+              -386.21998024,
+              12.29828343
+            ],
+            [
+              52.56109047,
+              -367.48644352,
+              12.67307617
+            ]
+          ],
+          "smallestTriangleM2": 0.17362999550360972,
+          "sourceENUSHA256": "1c5637fb0982b8e6c0ff932fe6363d6e44a12ff329d8b059ea121fe931521b68",
+          "sourceFacesSHA256": "5b58d7c1098c6fa11fc608dada94e31cca1f978aa6a30e372e36aa6eb097a98a",
+          "restoredENUSHA256": "2c8c203f966cb53d05feef9db9ffa88220288436f9344e2004a3d4cb8f49b521",
+          "matchedLocalPositionsSHA256": "1464ce4f309860689ee29cc2e781e8a389088adc12a32ac9d382d974f2171986",
+          "matchedOrientedTrianglesSHA256": "f952a523434dc3703686f09392f80d03cb5421a7eb0d6d044e2812aa1b13b9d8"
+        },
+        {
+          "node": "GH_AP_0077_A2_Louvre_Left_Steel",
+          "part": "A2_Louvre_Left",
+          "finish": "Steel",
+          "sourceVertices": 3840,
+          "glbVertices": 4804,
+          "distinctLocalPositions": 1280,
+          "triangles": 1920,
+          "maxPositionErrorM": 4.623418843011434e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.70384351,
+              -360.01764604,
+              13.47921698
+            ],
+            [
+              66.49960704,
+              -347.50701744,
+              15.82574497
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.70384455,
+              -360.01764202,
+              13.47921687
+            ],
+            [
+              66.49960709,
+              -347.50701332,
+              15.82574487
+            ]
+          ],
+          "smallestTriangleM2": 0.0001614937576295806,
+          "sourceENUSHA256": "216f0fd5194532056eb237db384d6c16ac03e6d787bf3b2ffb50c734b035649b",
+          "sourceFacesSHA256": "69e49e5cb866e6aa751544a0a94da95bf743bc9ebde62654d16ed38cd11941d0",
+          "restoredENUSHA256": "2a83bb762376e54a4644a46c36a09c604d929595e6c162c912e2ed39be6e2b75",
+          "matchedLocalPositionsSHA256": "90a86a5630d444d581db9dc28be72d116ed568aa610394adbb0ac7ba1ac9961c",
+          "matchedOrientedTrianglesSHA256": "8ab6448f44d52dd5c8dbeca1600b5b9194ff5e3e31171728c8c75424e6450f55"
+        },
+        {
+          "node": "GH_AP_0092_A2_Louvre_Right_Steel",
+          "part": "A2_Louvre_Right",
+          "finish": "Steel",
+          "sourceVertices": 3840,
+          "glbVertices": 4810,
+          "distinctLocalPositions": 1280,
+          "triangles": 1920,
+          "maxPositionErrorM": 5.122674999415274e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.33732207,
+              -388.95443654,
+              13.47940381
+            ],
+            [
+              47.65119998,
+              -376.8248011,
+              15.88836362
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.33732271,
+              -388.95443153,
+              13.47940367
+            ],
+            [
+              47.65120125,
+              -376.82479668,
+              15.8883636
+            ]
+          ],
+          "smallestTriangleM2": 0.00016149795360015246,
+          "sourceENUSHA256": "b01974ed65db6c99f14e8190527d8b81361ce932135b9b954364b29c6cbf479d",
+          "sourceFacesSHA256": "69e49e5cb866e6aa751544a0a94da95bf743bc9ebde62654d16ed38cd11941d0",
+          "restoredENUSHA256": "ae9cd7ad9080e57785db44df618a5e57c26d2e489b67e6ec0471bc8c5d0d5843",
+          "matchedLocalPositionsSHA256": "4925ae8c012da82760dffab13d94fe32d3c4b6c69fdc1f8708f8fb7bb11df25a",
+          "matchedOrientedTrianglesSHA256": "8ab6448f44d52dd5c8dbeca1600b5b9194ff5e3e31171728c8c75424e6450f55"
+        },
+        {
+          "node": "GH_AP_0106_A2_LowerFacing_BankCool_BankCool",
+          "part": "A2_LowerFacing_BankCool",
+          "finish": "BankCool",
+          "sourceVertices": 904,
+          "glbVertices": 2890,
+          "distinctLocalPositions": 904,
+          "triangles": 1356,
+          "maxPositionErrorM": 4.8069984309102795e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              32.3027265,
+              -359.24631868,
+              3.08178354
+            ],
+            [
+              38.20533973,
+              -345.28846316,
+              5.88378354
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              32.30272722,
+              -359.24631453,
+              3.08178329
+            ],
+            [
+              38.20534062,
+              -345.28845978,
+              5.88378334
+            ]
+          ],
+          "smallestTriangleM2": 0.0016255204477112512,
+          "sourceENUSHA256": "281567ac0bf7eb96fb11636f030aaf23c9eb2b4869d5b0d06666a99b3c20bfce",
+          "sourceFacesSHA256": "4a3b7f9b18477e10cb9d2808efb6bcfc294f3769131d190332289901b2397444",
+          "restoredENUSHA256": "f33ccffc7c85d09211fc973f12ae93f5cf1f12f12e477749d10afa4bd7bb9662",
+          "matchedLocalPositionsSHA256": "ab6e1ae9d4d342b3777cd95c38a3d1f93e7b4886a74a7df8d61df693e98778a7",
+          "matchedOrientedTrianglesSHA256": "f47b1166707b8cec0103c9e026858f260a0114c5c94c5a2c1b68100c67a3ee14"
+        },
+        {
+          "node": "GH_AP_0105_A2_LowerFacing_BankJoint_BankJoint",
+          "part": "A2_LowerFacing_BankJoint",
+          "finish": "BankJoint",
+          "sourceVertices": 32,
+          "glbVertices": 96,
+          "distinctLocalPositions": 26,
+          "triangles": 48,
+          "maxPositionErrorM": 4.989471878795853e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              32.32088371,
+              -359.37512451,
+              3.08178354
+            ],
+            [
+              38.39774825,
+              -345.29433171,
+              5.88878354
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              32.32088447,
+              -359.3751204,
+              3.08178329
+            ],
+            [
+              38.39774895,
+              -345.29432678,
+              5.88878345
+            ]
+          ],
+          "smallestTriangleM2": 0.280162414317374,
+          "sourceENUSHA256": "a95d4fc68d6cb028a191e5280901c95047914c8039cb81ff5da081b1ca88f956",
+          "sourceFacesSHA256": "644c5c0662b9228cd872d46eaf4adc64a4bf66065b225b6c9d52b35f99cb87ed",
+          "restoredENUSHA256": "f5f6892e4f443a223a35a84168523139a5284629ce6e28fb3eacc665d8043310",
+          "matchedLocalPositionsSHA256": "0790c058513d1ad9cd0f7d0d6059487fa94268a6cf9df18f984c8a62b3c3c50e",
+          "matchedOrientedTrianglesSHA256": "1d07783a5368f3f470a9bc90c287562d888f380f73c1f93698f4df19bf1338d0"
+        },
+        {
+          "node": "GH_AP_0108_A2_LowerFacing_BankPale_BankPale",
+          "part": "A2_LowerFacing_BankPale",
+          "finish": "BankPale",
+          "sourceVertices": 880,
+          "glbVertices": 2820,
+          "distinctLocalPositions": 880,
+          "triangles": 1320,
+          "maxPositionErrorM": 4.790350856133853e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              32.31317426,
+              -359.23335838,
+              3.19178354
+            ],
+            [
+              38.2010868,
+              -345.30753674,
+              5.88378354
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              32.31317496,
+              -359.23335433,
+              3.19178295
+            ],
+            [
+              38.20108771,
+              -345.30753326,
+              5.88378334
+            ]
+          ],
+          "smallestTriangleM2": 0.0033152102342002966,
+          "sourceENUSHA256": "acf1afbc65ab7dab9eebb677fdca9737901f4cf5f4010f32c71ead4fe7441765",
+          "sourceFacesSHA256": "504622674e704b850c2f11a148fbfa5c939840934ad415ba16bead25ff192b9d",
+          "restoredENUSHA256": "369b6e9a032712a96ac6145cd4762e7e9a1f0b89c41909842c0322c6632c3375",
+          "matchedLocalPositionsSHA256": "79d5b9bbc5ec0c341c7997ca942b9c4f1c4d6e63cf31dbe10d0953235ba73802",
+          "matchedOrientedTrianglesSHA256": "e26a0ff7041fb6fe86c3908a29b3e3fee32fc673e84adfeb6dfb1b1e506d3c69"
+        },
+        {
+          "node": "GH_AP_0107_A2_LowerFacing_BankStone_BankStone",
+          "part": "A2_LowerFacing_BankStone",
+          "finish": "BankStone",
+          "sourceVertices": 1256,
+          "glbVertices": 4002,
+          "distinctLocalPositions": 1256,
+          "triangles": 1884,
+          "maxPositionErrorM": 4.7841678738763925e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              32.31317426,
+              -359.23335838,
+              3.19178354
+            ],
+            [
+              38.2010868,
+              -345.30753674,
+              5.88378354
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              32.31317496,
+              -359.23335433,
+              3.19178295
+            ],
+            [
+              38.20108771,
+              -345.30753326,
+              5.88378334
+            ]
+          ],
+          "smallestTriangleM2": 0.0033152102342002966,
+          "sourceENUSHA256": "ab080cac8ed57db8a5a92681452bf8416980112ca9e08353a0a15042c8110c6f",
+          "sourceFacesSHA256": "4d6e550761e6f18f0362c6df6e7f735d618f683d1f8d0a9b719ecb9b3cb92a7d",
+          "restoredENUSHA256": "c1402c8d3e8ed4c307ab4a9a8add955f42d4837109b8af81b10ff9f68a12708f",
+          "matchedLocalPositionsSHA256": "ee91bca875e2254bb95c6fd70d1b6dfcca6495837360b2773f032ee4febe9a4e",
+          "matchedOrientedTrianglesSHA256": "abfe36431e82b348bf227d0daf154fd1966e31a7948e08c1b79d5f6e9b643617"
+        },
+        {
+          "node": "GH_AP_0067_A2_Median_Pale",
+          "part": "A2_Median",
+          "finish": "Pale",
+          "sourceVertices": 120,
+          "glbVertices": 142,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 4.681574021936441e-06,
+          "maxUVError": 5.960464477539063e-08,
+          "sourceBoundsENU": [
+            [
+              35.25636531,
+              -376.21372713,
+              12.52078354
+            ],
+            [
+              56.54748286,
+              -361.71176888,
+              13.90031324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.25636612,
+              -376.21372318,
+              12.52078342
+            ],
+            [
+              56.54748344,
+              -361.71176475,
+              13.90031314
+            ]
+          ],
+          "smallestTriangleM2": 0.2507999831669119,
+          "sourceENUSHA256": "351cdebd8da1a21c07b32cccced6f2a82aaebef56694f284e03e30270ef321c0",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "46524678de10c7a62470039736ef1902de76b03d8651ede26dea47eb3f30037e",
+          "matchedLocalPositionsSHA256": "e94ebb4ffb219942f1c3beeed3297010ed5bc96cf9d223f622c23fc2537424db",
+          "matchedOrientedTrianglesSHA256": "0fb639d57a01adda580cccde67e4f2a0158b1f728df893654db2362b70147ee0"
+        },
+        {
+          "node": "GH_AP_0071_A2_MedianBand_Left_Tint",
+          "part": "A2_MedianBand_Left",
+          "finish": "Tint",
+          "sourceVertices": 20,
+          "glbVertices": 20,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.763406257009275e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              35.53039258,
+              -375.6323894,
+              13.26378354
+            ],
+            [
+              56.47491816,
+              -361.83631693,
+              13.68331324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.53039338,
+              -375.63238525,
+              13.2637834
+            ],
+            [
+              56.47491837,
+              -361.8363128,
+              13.68331313
+            ]
+          ],
+          "smallestTriangleM2": 0.4579400731221112,
+          "sourceENUSHA256": "cf640b015cb01dd4d9991aa83f700a67a19a2e3a4821fdd956e7173902fcebda",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "8a52e2756f3a9ff8b0ef08d37adb75042ba0dab06fc57ee6f982f9814a1b206c",
+          "matchedLocalPositionsSHA256": "fadf2bce70d043a23a1b799ace0ededbfc223ac444f75bae779748682300d8a6",
+          "matchedOrientedTrianglesSHA256": "fd59bb1dc1e783f7a66e65f57eea02ffe29ac171b95c37bafb326f77b1324e1d"
+        },
+        {
+          "node": "GH_AP_0074_A2_MedianBand_Right_Tint",
+          "part": "A2_MedianBand_Right",
+          "finish": "Tint",
+          "sourceVertices": 20,
+          "glbVertices": 22,
+          "distinctLocalPositions": 12,
+          "triangles": 10,
+          "maxPositionErrorM": 4.720587795234944e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              35.30883066,
+              -376.10242403,
+              13.26378354
+            ],
+            [
+              56.16847637,
+              -362.36228512,
+              13.68331324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.30883147,
+              -376.10241985,
+              13.2637834
+            ],
+            [
+              56.16847801,
+              -362.36228098,
+              13.68331313
+            ]
+          ],
+          "smallestTriangleM2": 0.4561898632310932,
+          "sourceENUSHA256": "d5bcd89b8cc76d0e1fce8be275738350ba84c386ce1201f35350575c0d2c49c4",
+          "sourceFacesSHA256": "a5a789dd84e3e128d1a3033de44c58048cd93fa56a0e187f1a2ef34d69d63a18",
+          "restoredENUSHA256": "ce2d1161c9996215b6fc56e7fac601fd843b2f4f07e35c7189fc37407fef2204",
+          "matchedLocalPositionsSHA256": "8c3a2eb76d7a735ed111b9330eed7276399545298fefed94229df8e07be81e54",
+          "matchedOrientedTrianglesSHA256": "06773299d961fb5476456fa3b1489fcb0eb61d64f16b72a7b4f2666942d3e1e4"
+        },
+        {
+          "node": "GH_AP_0068_A2_MedianTop_Steel",
+          "part": "A2_MedianTop",
+          "finish": "Steel",
+          "sourceVertices": 120,
+          "glbVertices": 140,
+          "distinctLocalPositions": 24,
+          "triangles": 60,
+          "maxPositionErrorM": 4.6314545726126754e-06,
+          "maxUVError": 2.9802322387695312e-08,
+          "sourceBoundsENU": [
+            [
+              35.33731304,
+              -376.04199982,
+              13.66078354
+            ],
+            [
+              56.43552425,
+              -361.90393154,
+              13.95031324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.33731385,
+              -376.041996,
+              13.66078341
+            ],
+            [
+              56.43552589,
+              -361.90392742,
+              13.95031309
+            ]
+          ],
+          "smallestTriangleM2": 0.011250008250651209,
+          "sourceENUSHA256": "8bb4664118a038bf7c764bcc0f83abd934f92cd043701f9951cf7af502907a8b",
+          "sourceFacesSHA256": "e4e71be36faa43bdff1dc769f54d2629705eda108ccf959b972c647fbe2b46c5",
+          "restoredENUSHA256": "2893cc287aac1c4fd0d04cb0d72549430eb0f6621593ac65290cedab92aeefc4",
+          "matchedLocalPositionsSHA256": "768bb7bcf3448a954e5bb9ed75e101cfb64a27844f0ae9dca3b306bebad623ac",
+          "matchedOrientedTrianglesSHA256": "138504e4898330eadcd28b94dc210e34c99c420a5643c8f987318580f8995fca"
+        },
+        {
+          "node": "GH_AP_0075_A2_Noise_Left_Blue",
+          "part": "A2_Noise_Left",
+          "finish": "Blue",
+          "sourceVertices": 480,
+          "glbVertices": 570,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 4.714025638434117e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.70957512,
+              -360.00549619,
+              13.4209201
+            ],
+            [
+              66.54736388,
+              -347.42501997,
+              14.73529184
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.70957613,
+              -360.00549197,
+              13.42092001
+            ],
+            [
+              66.54736519,
+              -347.42501545,
+              14.73529172
+            ]
+          ],
+          "smallestTriangleM2": 0.025486938237277757,
+          "sourceENUSHA256": "dcb0769a18a2cbf642ddcf91a373df34db58984458962e110458c4cc35a38c86",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "fb946015c818e806b7d9f35369c8dd703364aa06ae1e3341f0ee5136cbc05128",
+          "matchedLocalPositionsSHA256": "241f691cfe1c113268d30087d11c0ab88915a2af3b913f23c97c5135d62dff5a",
+          "matchedOrientedTrianglesSHA256": "134de2f766f1ccc30934dd424a6a8f7e7507e7f106a0ce00af8bd56a0d62711a"
+        },
+        {
+          "node": "GH_AP_0079_A2_Noise_Left_Glass",
+          "part": "A2_Noise_Left",
+          "finish": "Glass",
+          "sourceVertices": 960,
+          "glbVertices": 1184,
+          "distinctLocalPositions": 320,
+          "triangles": 480,
+          "maxPositionErrorM": 4.7740311920116205e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.71866664,
+              -359.986224,
+              15.7184201
+            ],
+            [
+              66.53481065,
+              -347.44657359,
+              18.18154184
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.71866751,
+              -359.98621988,
+              15.71842003
+            ],
+            [
+              66.53481102,
+              -347.44656944,
+              18.18154192
+            ]
+          ],
+          "smallestTriangleM2": 0.012460054388857797,
+          "sourceENUSHA256": "c5d735cae082fdcd737c87edd1ed21d13e5bbb8b5bd103f7d2c6842b7643d65d",
+          "sourceFacesSHA256": "33e6e327a63c31758556c1562c2d8c07c48c8e7314b9b671837843e6f4c80ff4",
+          "restoredENUSHA256": "d1fb6372f5527ecdff5389208156dbc70ff01d8a1f121479320fbd18e2338fc9",
+          "matchedLocalPositionsSHA256": "d3b85f7d2236ab860be5c1e778547dd6a31368518ba7a22f8d3294fab3e678a4",
+          "matchedOrientedTrianglesSHA256": "a1f679336d78ec70b536b3ea2b49ac3cabafc892885cf1800b9ca882411dfe07"
+        },
+        {
+          "node": "GH_AP_0078_A2_Noise_Left_Sky",
+          "part": "A2_Noise_Left",
+          "finish": "Sky",
+          "sourceVertices": 480,
+          "glbVertices": 574,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 4.715790139066595e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.70957512,
+              -360.00549619,
+              14.5696701
+            ],
+            [
+              66.54736388,
+              -347.42501997,
+              15.88404184
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.70957613,
+              -360.00549197,
+              14.56966996
+            ],
+            [
+              66.54736519,
+              -347.42501545,
+              15.88404179
+            ]
+          ],
+          "smallestTriangleM2": 0.025486938237277757,
+          "sourceENUSHA256": "effaac7de1b5dde75c9e75feb9bd3e5b9d9b7d907f026b0c7061b27fb7b8868d",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "12cc49152a28bc61e4e09a0572604fd8f272d9d9b5908f700b3b6fff38477233",
+          "matchedLocalPositionsSHA256": "5fc1ffa447dc494bc1d4c8431c1fbadc5a6dc5ffe80beb78eabec7bf4361ad8d",
+          "matchedOrientedTrianglesSHA256": "134de2f766f1ccc30934dd424a6a8f7e7507e7f106a0ce00af8bd56a0d62711a"
+        },
+        {
+          "node": "GH_AP_0090_A2_Noise_Right_Blue",
+          "part": "A2_Noise_Right",
+          "finish": "Blue",
+          "sourceVertices": 480,
+          "glbVertices": 560,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.022268994717747e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.30273475,
+              -389.02775465,
+              13.42110694
+            ],
+            [
+              47.64328599,
+              -376.83838926,
+              14.7979105
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.30273533,
+              -389.02775002,
+              13.42110682
+            ],
+            [
+              47.64328671,
+              -376.83838558,
+              14.79791045
+            ]
+          ],
+          "smallestTriangleM2": 0.025486790835602523,
+          "sourceENUSHA256": "f04c661889f1b69397740849a7e607edeefaedda0ff9c70de4c99331801ce835",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "830f9ac89de65b30edd0a63da82f892e9cbd25808efd5f943d6684f81daac59f",
+          "matchedLocalPositionsSHA256": "437a0fea39d25c7209f62624a0da7b4ca7adcc535af345b5f852757ac451198e",
+          "matchedOrientedTrianglesSHA256": "134de2f766f1ccc30934dd424a6a8f7e7507e7f106a0ce00af8bd56a0d62711a"
+        },
+        {
+          "node": "GH_AP_0094_A2_Noise_Right_Glass",
+          "part": "A2_Noise_Right",
+          "finish": "Glass",
+          "sourceVertices": 960,
+          "glbVertices": 1152,
+          "distinctLocalPositions": 320,
+          "triangles": 480,
+          "maxPositionErrorM": 5.094968666392607e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.31182628,
+              -389.00848246,
+              15.71860694
+            ],
+            [
+              47.63073277,
+              -376.85994288,
+              18.2441605
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.31182718,
+              -389.00847816,
+              15.71860671
+            ],
+            [
+              47.63073349,
+              -376.85993862,
+              18.24416018
+            ]
+          ],
+          "smallestTriangleM2": 0.012460314935072343,
+          "sourceENUSHA256": "7f5e63194f01c1fa8bf6911d5012a018f0936494d9f58c169fc7b3e21f10378a",
+          "sourceFacesSHA256": "33e6e327a63c31758556c1562c2d8c07c48c8e7314b9b671837843e6f4c80ff4",
+          "restoredENUSHA256": "d7d7fb14fd7c9395457fe17069f323494a58b45a42a6a19f5c89d05ef03eaf88",
+          "matchedLocalPositionsSHA256": "e513eb8d5f7b05382ac77c4f2dceabaa48568f991d21c42292371081c79db61d",
+          "matchedOrientedTrianglesSHA256": "a1f679336d78ec70b536b3ea2b49ac3cabafc892885cf1800b9ca882411dfe07"
+        },
+        {
+          "node": "GH_AP_0093_A2_Noise_Right_Sky",
+          "part": "A2_Noise_Right",
+          "finish": "Sky",
+          "sourceVertices": 480,
+          "glbVertices": 560,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.024344671733693e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.30273475,
+              -389.02775465,
+              14.56985694
+            ],
+            [
+              47.64328599,
+              -376.83838926,
+              15.9466605
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.30273533,
+              -389.02775002,
+              14.56985688
+            ],
+            [
+              47.64328671,
+              -376.83838558,
+              15.94666028
+            ]
+          ],
+          "smallestTriangleM2": 0.025486780106802217,
+          "sourceENUSHA256": "bd39ee3d4000d71150ea13f70bd8ebef11821ec98881880f0a0168981477d5d5",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "cf30cf16ef43679bb30413d991c8241cac1c236a0dfd967eb79968885883f3f8",
+          "matchedLocalPositionsSHA256": "1ef4207295709c405de80c383da06e2a57f55cbd102d7611d068398c17dae03a",
+          "matchedOrientedTrianglesSHA256": "134de2f766f1ccc30934dd424a6a8f7e7507e7f106a0ce00af8bd56a0d62711a"
+        },
+        {
+          "node": "GH_AP_0057_A2_Pavement_Left_Asphalt",
+          "part": "A2_Pavement_Left",
+          "finish": "Asphalt",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 4.660192035920405e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              35.4261581,
+              -375.85351863,
+              12.22278354
+            ],
+            [
+              66.71904543,
+              -347.25738751,
+              12.76031324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.42615891,
+              -375.85351467,
+              12.22278342
+            ],
+            [
+              66.71904564,
+              -347.25738335,
+              12.76031312
+            ]
+          ],
+          "smallestTriangleM2": 2.374891104735677,
+          "sourceENUSHA256": "83c6b555263c7622a4ff9c6156266745387a1117385f9a389fe4f1df28ca17a1",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "bf563ab8e1bdcbf2c279c294bbc4d954fc8344f1036468e04134093ea4dc1ec6",
+          "matchedLocalPositionsSHA256": "a4b4a5e1f1de48f0cf1f7e6416d3a26905cd003e2428a6e91bd67b0c27367595",
+          "matchedOrientedTrianglesSHA256": "b8b6672cff6337030b90979b4e7365b4d8c673c6ea17c282ae3d2af886cd0333"
+        },
+        {
+          "node": "GH_AP_0062_A2_Pavement_Right_Asphalt",
+          "part": "A2_Pavement_Right",
+          "finish": "Asphalt",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 4.660192035920405e-06,
+          "maxUVError": 2.384185791015625e-07,
+          "sourceBoundsENU": [
+            [
+              29.167517,
+              -389.18460241,
+              12.22278354
+            ],
+            [
+              56.31264284,
+              -362.11484178,
+              12.76031324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.16751766,
+              -389.18459892,
+              12.22278342
+            ],
+            [
+              56.31264305,
+              -362.11483765,
+              12.76031312
+            ]
+          ],
+          "smallestTriangleM2": 2.3516627365755425,
+          "sourceENUSHA256": "23a95a61520f3a9ff6f582f42ff22b52e3dbf85ce48a092cd285a64826496df8",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "4e30f28fb7bb1cda7c3a5ac07bf4c2a318fc0f7b8d6a494b8f880dcff1ffba58",
+          "matchedLocalPositionsSHA256": "83807d5d99c779788a9d34c5ab4ca87915ac78d7db8808528c9de0b1c00dd2ed",
+          "matchedOrientedTrianglesSHA256": "c594d4b0ca026eca3e315d7cc61b0319f428e9592af0cc90805328e6f76cfd86"
+        },
+        {
+          "node": "GH_AP_0086_A2_Post_Left_Frame",
+          "part": "A2_Post_Left",
+          "finish": "Frame",
+          "sourceVertices": 240,
+          "glbVertices": 254,
+          "distinctLocalPositions": 80,
+          "triangles": 120,
+          "maxPositionErrorM": 4.620041716780448e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              43.81994214,
+              -360.12901318,
+              13.43571652
+            ],
+            [
+              66.74662681,
+              -348.59696828,
+              18.17501424
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              43.81994247,
+              -360.12900901,
+              13.43571639
+            ],
+            [
+              66.74662781,
+              -348.59696388,
+              18.17501402
+            ]
+          ],
+          "smallestTriangleM2": 0.012652761094468156,
+          "sourceENUSHA256": "c8014a954bc4f82f4d90072c4d87061ae4ef8aa0f428a582be88e5fe7819a711",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "b627a568f677fe25d3ad7a600833e9e43f272692d28a9138b7815d64c8cc1aeb",
+          "matchedLocalPositionsSHA256": "c18e0153ca4483b49f297c6e96d500c7ae927714d7ca9979a67c8dff404b1fb3",
+          "matchedOrientedTrianglesSHA256": "fbcc39592f4e43967c456cdd9f596d1fc6846a95fcad253a0389c8c4e12ea60f"
+        },
+        {
+          "node": "GH_AP_0087_A2_Post_Left_Zinc",
+          "part": "A2_Post_Left",
+          "finish": "Zinc",
+          "sourceVertices": 480,
+          "glbVertices": 552,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 4.724472416127175e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              43.78852007,
+              -360.15484176,
+              13.43548849
+            ],
+            [
+              66.78079112,
+              -348.56933009,
+              18.17522896
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              43.78852081,
+              -360.15483761,
+              13.43548834
+            ],
+            [
+              66.78079224,
+              -348.5693264,
+              18.17522907
+            ]
+          ],
+          "smallestTriangleM2": 0.0024646703584182005,
+          "sourceENUSHA256": "54b462177557d9e7be01527284ef7a95ed95b21606a75b02d3f0a09759aa1d41",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "9b31eabe84a9d645dd533920884993ce0e059d51816db45d35a79e18d05297d8",
+          "matchedLocalPositionsSHA256": "dcf87aaf20514f80a259ba0b21c4acfc95def1354ab393da15f59850c46fc2b1",
+          "matchedOrientedTrianglesSHA256": "9de01b50ae131a4b86440c89885b929499b5d43dff56ee2e29e3b399a4005a7a"
+        },
+        {
+          "node": "GH_AP_0101_A2_Post_Right_Frame",
+          "part": "A2_Post_Right",
+          "finish": "Frame",
+          "sourceVertices": 240,
+          "glbVertices": 252,
+          "distinctLocalPositions": 80,
+          "triangles": 120,
+          "maxPositionErrorM": 5.126198337387984e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              31.09241656,
+              -389.15558591,
+              13.43965304
+            ],
+            [
+              47.81109425,
+              -377.97786252,
+              18.23795077
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              31.09241724,
+              -389.15558243,
+              13.43965292
+            ],
+            [
+              47.81109524,
+              -377.97785854,
+              18.2379508
+            ]
+          ],
+          "smallestTriangleM2": 0.009893097106952008,
+          "sourceENUSHA256": "e5e303152ebbaf759ffedc539edc6e588b965ffeabf2a117f9035b95dbf3b8a4",
+          "sourceFacesSHA256": "df919f8e48606e1db22f97b9bf03375bb19e284322b8b2179fd035ecfc4cecc0",
+          "restoredENUSHA256": "f514ceec0b227e79774bb76ca48981a7697a034c190f19d7f3c0b18bb49c09e6",
+          "matchedLocalPositionsSHA256": "8d4eafedfc342db8a634c162bda58ccbe27b13a0ed8d0b497da3a8e461ed7cc8",
+          "matchedOrientedTrianglesSHA256": "fbcc39592f4e43967c456cdd9f596d1fc6846a95fcad253a0389c8c4e12ea60f"
+        },
+        {
+          "node": "GH_AP_0102_A2_Post_Right_Zinc",
+          "part": "A2_Post_Right",
+          "finish": "Zinc",
+          "sourceVertices": 480,
+          "glbVertices": 512,
+          "distinctLocalPositions": 160,
+          "triangles": 240,
+          "maxPositionErrorM": 5.114362937803969e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              31.0648994,
+              -389.18204233,
+              13.43937952
+            ],
+            [
+              47.84066941,
+              -377.9506275,
+              18.23821186
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              31.0649004,
+              -389.18203735,
+              13.43937939
+            ],
+            [
+              47.84067059,
+              -377.95062351,
+              18.23821163
+            ]
+          ],
+          "smallestTriangleM2": 0.001926879855281145,
+          "sourceENUSHA256": "57aded90063a3a932a2f8e4c1ab99bf6fe68ddcf6f6b39ff1d365acc90811d53",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "890b5db49752ad2b18dc8d83699b32a60a724a98433d01dbbb76c9a9ba65c092",
+          "matchedLocalPositionsSHA256": "57f89b369c12414da91bf4da5c4c21bd27d94b0457f59f7c6d4c8f2cda4100b2",
+          "matchedOrientedTrianglesSHA256": "9de01b50ae131a4b86440c89885b929499b5d43dff56ee2e29e3b399a4005a7a"
+        },
+        {
+          "node": "GH_AP_0084_A2_Purlin_Left_Steel",
+          "part": "A2_Purlin_Left",
+          "finish": "Steel",
+          "sourceVertices": 4800,
+          "glbVertices": 5836,
+          "distinctLocalPositions": 880,
+          "triangles": 2400,
+          "maxPositionErrorM": 4.878639600091023e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              35.44787578,
+              -375.85351863,
+              18.17765344
+            ],
+            [
+              66.16730719,
+              -348.06688442,
+              20.64231324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.44787659,
+              -375.85351467,
+              18.17765331
+            ],
+            [
+              66.16730881,
+              -348.06688023,
+              20.642313
+            ]
+          ],
+          "smallestTriangleM2": 0.005248029701477785,
+          "sourceENUSHA256": "57730e868a1fb88f70a754c942b70f83d8d44032cdc08c277e825654d5f62f27",
+          "sourceFacesSHA256": "372d25b0e56c008d45136bf64eafc57ef347d930a7537b213bcf5322fa2f97bb",
+          "restoredENUSHA256": "74f7370d453746ac42426f4c2a2439ca37913dee932316d8f38320b3a79b808b",
+          "matchedLocalPositionsSHA256": "fbefc0981eacd10c5b6cae300a9f60b8d011784bac796dfca0e871414fb484ee",
+          "matchedOrientedTrianglesSHA256": "1f1b8e3b060b9e398387d27185c6ef4def06d2d1bc25487355b8f8a9875691a2"
+        },
+        {
+          "node": "GH_AP_0099_A2_Purlin_Right_Steel",
+          "part": "A2_Purlin_Right",
+          "finish": "Steel",
+          "sourceVertices": 4800,
+          "glbVertices": 5778,
+          "distinctLocalPositions": 880,
+          "triangles": 2400,
+          "maxPositionErrorM": 5.155457459322424e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.50851423,
+              -388.45670397,
+              18.1925081
+            ],
+            [
+              56.31264284,
+              -362.16639761,
+              20.64231324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.50851488,
+              -388.45669937,
+              18.19250822
+            ],
+            [
+              56.31264305,
+              -362.16639348,
+              20.642313
+            ]
+          ],
+          "smallestTriangleM2": 0.005173623750175066,
+          "sourceENUSHA256": "1208d0cdcc04453f86e6ca5f68292574035c60a0b12204dbf4095b3a90f2dda4",
+          "sourceFacesSHA256": "372d25b0e56c008d45136bf64eafc57ef347d930a7537b213bcf5322fa2f97bb",
+          "restoredENUSHA256": "44f43d321bd2a619b8cab9d29233116e6074dff43882ebc719404ec1bd26ee60",
+          "matchedLocalPositionsSHA256": "f7e57d34692d7b242279d0861bcadb78c4c59ea851338987b8cf8d469fc70dc6",
+          "matchedOrientedTrianglesSHA256": "6131572b6b97cd6bac3b82f509c686d1b8c338dc48c7f8b7ad61fc536df6d9d3"
+        },
+        {
+          "node": "GH_AP_0083_A2_Rafter_Left_Frame",
+          "part": "A2_Rafter_Left",
+          "finish": "Frame",
+          "sourceVertices": 28800,
+          "glbVertices": 34924,
+          "distinctLocalPositions": 4920,
+          "triangles": 14400,
+          "maxPositionErrorM": 4.8096922356921045e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              37.4272289,
+              -375.91884063,
+              17.8553704
+            ],
+            [
+              66.74479081,
+              -348.64657562,
+              20.65145819
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              37.42722964,
+              -375.91883659,
+              17.85537052
+            ],
+            [
+              66.74479103,
+              -348.64657116,
+              20.65145779
+            ]
+          ],
+          "smallestTriangleM2": 0.003823943391969963,
+          "sourceENUSHA256": "23f3179e07f1ce4be08d2a02a2060f9e19ed600cb067214887fee99ddda3dbd3",
+          "sourceFacesSHA256": "d84fdb79b6076e29f51ca70859e6e0b1f6b8a6205902acc391d4c44a23d2c7f3",
+          "restoredENUSHA256": "94818f13d97ceef7147e2155093e2e3c128d17691458a90ba620fd23d3e2da1b",
+          "matchedLocalPositionsSHA256": "8cc22af010a32b6af90ac88f60510bef4664a820f58f26390054c7b55140759c",
+          "matchedOrientedTrianglesSHA256": "e2afe31a2418fb17f2977cad18dbc6f7204bbe0fe224035232adb86041dd7db3"
+        },
+        {
+          "node": "GH_AP_0098_A2_Rafter_Right_Frame",
+          "part": "A2_Rafter_Right",
+          "finish": "Frame",
+          "sourceVertices": 28800,
+          "glbVertices": 33724,
+          "distinctLocalPositions": 4920,
+          "triangles": 14400,
+          "maxPositionErrorM": 5.20053224972437e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              31.09029368,
+              -389.11346207,
+              17.85923787
+            ],
+            [
+              56.41270924,
+              -363.46241696,
+              20.65145819
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              31.09029436,
+              -389.11345863,
+              17.85923767
+            ],
+            [
+              56.41271019,
+              -363.46241283,
+              20.65145779
+            ]
+          ],
+          "smallestTriangleM2": 0.003194287026757034,
+          "sourceENUSHA256": "47a38728131940a38c3db5f2f3661071ec992564258c33b4f5454503eb7a0ab8",
+          "sourceFacesSHA256": "d84fdb79b6076e29f51ca70859e6e0b1f6b8a6205902acc391d4c44a23d2c7f3",
+          "restoredENUSHA256": "213218545954f801eaad1ab82799e0c0ac701d9dfbfc822bcbc1b4cb1f309d29",
+          "matchedLocalPositionsSHA256": "a5249c81e1a877a03704cb51e8a3edfcb43d5c79671aa2dd5226db64ebbcf83b",
+          "matchedOrientedTrianglesSHA256": "b67bb0573c20d4e700282daebfca4541542c37a5680724e9ea424e2876f9c3cc"
+        },
+        {
+          "node": "GH_AP_0085_A2_ServiceRail_Left_Steel",
+          "part": "A2_ServiceRail_Left",
+          "finish": "Steel",
+          "sourceVertices": 480,
+          "glbVertices": 584,
+          "distinctLocalPositions": 88,
+          "triangles": 240,
+          "maxPositionErrorM": 4.672384976199198e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              36.25046259,
+              -373.79590571,
+              18.58784927
+            ],
+            [
+              64.60913513,
+              -350.27992801,
+              20.2990126
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              36.25046343,
+              -373.7959013,
+              18.58784914
+            ],
+            [
+              64.60913658,
+              -350.27992344,
+              20.29901266
+            ]
+          ],
+          "smallestTriangleM2": 0.005677395546345138,
+          "sourceENUSHA256": "f9d7665e8486af355d942f5d027ae494787da8e52229b609acd3e19821fc309e",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "5037ed0edd26621652cbe30a8007e195f99cfd488f0fe259d804f7cffbd44afc",
+          "matchedLocalPositionsSHA256": "b309c45d83786d2026899ea2ce6b5e5edbf667916535599fa155b7db72a4c020",
+          "matchedOrientedTrianglesSHA256": "b6aa81f680fec563366d35325610c6d663fd8ea04695461a543fdddff3aa6292"
+        },
+        {
+          "node": "GH_AP_0100_A2_ServiceRail_Right_Steel",
+          "part": "A2_ServiceRail_Right",
+          "finish": "Steel",
+          "sourceVertices": 480,
+          "glbVertices": 570,
+          "distinctLocalPositions": 88,
+          "triangles": 240,
+          "maxPositionErrorM": 4.998812509674663e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              30.44074968,
+              -386.46394901,
+              18.60035519
+            ],
+            [
+              55.19413652,
+              -364.07166693,
+              20.30717778
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              30.4407506,
+              -386.46394539,
+              18.60035515
+            ],
+            [
+              55.19413757,
+              -364.07166278,
+              20.30717754
+            ]
+          ],
+          "smallestTriangleM2": 0.005596947770452866,
+          "sourceENUSHA256": "e93d15d8476a0b64f70e086627da40c53c30ed7a90270d7344d942d149503a10",
+          "sourceFacesSHA256": "8bfead4687d97d3efae8654ffb1d52f4d132ae95bf350205e8f8d588d65e11e9",
+          "restoredENUSHA256": "ad224cec55fb4e7971e95363437b24a7272f282b991a8d8e83ce7489bb7b4310",
+          "matchedLocalPositionsSHA256": "6364f19f4a6e94ffce8a101e18a3622d70b0fbacd397dbcffd389a87aaf559cd",
+          "matchedOrientedTrianglesSHA256": "8254b2cc3c2d73506d3092e340b5c62dbc146719e32ea0d87429c6e1edc2d77e"
+        },
+        {
+          "node": "GH_AP_0081_A2_SideRail_Left_Steel",
+          "part": "A2_SideRail_Left",
+          "finish": "Steel",
+          "sourceVertices": 720,
+          "glbVertices": 874,
+          "distinctLocalPositions": 132,
+          "triangles": 360,
+          "maxPositionErrorM": 4.591388085262613e-06,
+          "maxUVError": 0.0,
+          "sourceBoundsENU": [
+            [
+              41.53218312,
+              -360.21546465,
+              16.09798354
+            ],
+            [
+              66.54236928,
+              -347.56062956,
+              16.67942374
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              41.53218412,
+              -360.21546054,
+              16.09798336
+            ],
+            [
+              66.54236984,
+              -347.56062508,
+              16.67942381
+            ]
+          ],
+          "smallestTriangleM2": 0.0017639990478971585,
+          "sourceENUSHA256": "3771f88835fc21c5a6cd1de4bece2026a0a695a5bf1691943096182c5e1e1f9b",
+          "sourceFacesSHA256": "bb16441c8359c32de8761883a7445e22dc3f0e856f100102692af47d2eceb14b",
+          "restoredENUSHA256": "ed874ae80e553d8c288ad5db2660233631605c7154957f4b8fd8099424aabbed",
+          "matchedLocalPositionsSHA256": "1e119c70a8e3aae791cc3e7b595329be6a5565d7b0103e66b44d9deaa8d29e18",
+          "matchedOrientedTrianglesSHA256": "b42e81070c4e2aca844caa51123b1b61a86b3711060764f833bbb6d9323aa684"
+        },
+        {
+          "node": "GH_AP_0096_A2_SideRail_Right_Steel",
+          "part": "A2_SideRail_Right",
+          "finish": "Steel",
+          "sourceVertices": 720,
+          "glbVertices": 862,
+          "distinctLocalPositions": 132,
+          "triangles": 360,
+          "maxPositionErrorM": 4.766010163381004e-06,
+          "maxUVError": 9.5367431640625e-07,
+          "sourceBoundsENU": [
+            [
+              29.29525646,
+              -388.91360834,
+              16.09798354
+            ],
+            [
+              47.83244869,
+              -376.60999913,
+              16.7422328
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.29525709,
+              -388.91360474,
+              16.09798336
+            ],
+            [
+              47.83244991,
+              -376.60999489,
+              16.7422328
+            ]
+          ],
+          "smallestTriangleM2": 0.0017639977330284567,
+          "sourceENUSHA256": "c4badd85ddf64f460b596059a2e6bcd9594a6d93312c00b8116ccb042d63c547",
+          "sourceFacesSHA256": "bb16441c8359c32de8761883a7445e22dc3f0e856f100102692af47d2eceb14b",
+          "restoredENUSHA256": "fc10da7854de09db6b2bbf5c697bec11b36a18597781e19db2c9d96e671b2718",
+          "matchedLocalPositionsSHA256": "9927256279f5560846d973a8e0ad533b0472646463f047a24b3ab3813bd5d73d",
+          "matchedOrientedTrianglesSHA256": "b42e81070c4e2aca844caa51123b1b61a86b3711060764f833bbb6d9323aa684"
+        },
+        {
+          "node": "GH_AP_0058_A2_Subgrade_Left_Slab",
+          "part": "A2_Subgrade_Left",
+          "finish": "Slab",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 4.660703478390192e-06,
+          "maxUVError": 4.76837158203125e-07,
+          "sourceBoundsENU": [
+            [
+              35.4261581,
+              -375.85351863,
+              11.58778354
+            ],
+            [
+              66.71904543,
+              -347.25738751,
+              12.12531324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              35.42615891,
+              -375.85351467,
+              11.5877834
+            ],
+            [
+              66.71904564,
+              -347.25738335,
+              12.12531313
+            ]
+          ],
+          "smallestTriangleM2": 2.374891104649671,
+          "sourceENUSHA256": "e73fa3e6ce8b4c05bac82fb6039b4ae50a55f459e7d1c2394d662dc51fc7226d",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "8d865d84bc29e27b3798aba9a92e2d92c0fd63de31a1ae5a4039599030bc43f9",
+          "matchedLocalPositionsSHA256": "f5e5aed3ddd9172131d3f34560d4d4073db97fa2b8f2d18cb7d267477e3a1710",
+          "matchedOrientedTrianglesSHA256": "d9bd43e2a06604bba51f380f8e03dc75eb057f5e5ae48ef44cd6e7f8ef72feca"
+        },
+        {
+          "node": "GH_AP_0063_A2_Subgrade_Right_Slab",
+          "part": "A2_Subgrade_Right",
+          "finish": "Slab",
+          "sourceVertices": 40,
+          "glbVertices": 60,
+          "distinctLocalPositions": 18,
+          "triangles": 20,
+          "maxPositionErrorM": 4.660703478390192e-06,
+          "maxUVError": 2.384185791015625e-07,
+          "sourceBoundsENU": [
+            [
+              29.167517,
+              -389.18460241,
+              11.58778354
+            ],
+            [
+              56.31264284,
+              -362.11484178,
+              12.12531324
+            ]
+          ],
+          "glbBoundsENU": [
+            [
+              29.16751766,
+              -389.18459892,
+              11.5877834
+            ],
+            [
+              56.31264305,
+              -362.11483765,
+              12.12531313
+            ]
+          ],
+          "smallestTriangleM2": 2.3516627366102845,
+          "sourceENUSHA256": "5f02c933236e30ebcc90d2ce885461afb14c2e75e8809bc686e8c2db667445d4",
+          "sourceFacesSHA256": "ab7a8b3ea8f174bc991a3f2621c4179c16b11b26c5e95960eebe622126d34db7",
+          "restoredENUSHA256": "8bb081ee839355282eaee2650418741fec21b2c910488be8204348fabc718bb9",
+          "matchedLocalPositionsSHA256": "aca378dd55ddc9ec086205c2f5d8833ce90b45a3fa28a0d9bf95061aba12a2c7",
+          "matchedOrientedTrianglesSHA256": "ae5be753515931f9f81f6df12db6626d0b06ff76e5519dc075c252046379b287"
+        }
+      ]
+    }
+  },
+  "materials": {
+    "Asphalt": {
+      "index": 0,
+      "name": "GH_Approach_Asphalt",
+      "linearPBR": [
+        0.25,
+        0.23800000548362732,
+        0.22300000488758087,
+        0.0,
+        0.9100000262260437,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Slab": {
+      "index": 1,
+      "name": "GH_Approach_Slab",
+      "linearPBR": [
+        0.3700000047683716,
+        0.38999998569488525,
+        0.4000000059604645,
+        0.0,
+        0.8500000238418579,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Pale": {
+      "index": 2,
+      "name": "GH_Approach_Pale",
+      "linearPBR": [
+        0.5099999904632568,
+        0.5,
+        0.4699999988079071,
+        0.0,
+        0.8700000047683716,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Zinc": {
+      "index": 3,
+      "name": "GH_Approach_Zinc",
+      "linearPBR": [
+        0.4699999988079071,
+        0.5199999809265137,
+        0.5600000023841858,
+        0.5699999928474426,
+        0.3799999952316284,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Steel": {
+      "index": 4,
+      "name": "GH_Approach_Steel",
+      "linearPBR": [
+        0.18000000715255737,
+        0.23000000417232513,
+        0.27000001072883606,
+        0.5299999713897705,
+        0.4300000071525574,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Ochre": {
+      "index": 5,
+      "name": "GH_Approach_Ochre",
+      "linearPBR": [
+        0.9599999785423279,
+        0.5699999928474426,
+        0.05999999865889549,
+        0.0,
+        0.5899999737739563,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "White": {
+      "index": 6,
+      "name": "GH_Approach_White",
+      "linearPBR": [
+        0.8600000143051147,
+        0.8600000143051147,
+        0.7900000214576721,
+        0.0,
+        0.6800000071525574,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Blue": {
+      "index": 7,
+      "name": "GH_Approach_Blue",
+      "linearPBR": [
+        0.07199999690055847,
+        0.1550000011920929,
+        0.3269999921321869,
+        0.17000000178813934,
+        0.5400000214576721,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Sky": {
+      "index": 8,
+      "name": "GH_Approach_Sky",
+      "linearPBR": [
+        0.3319999873638153,
+        0.46299999952316284,
+        0.625,
+        0.23000000417232513,
+        0.49000000953674316,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Glass": {
+      "index": 9,
+      "name": "GH_Approach_Glass",
+      "linearPBR": [
+        0.4000000059604645,
+        0.6399999856948853,
+        0.6899999976158142,
+        0.07999999821186066,
+        0.2199999988079071,
+        0.25999999046325684
+      ],
+      "alphaMode": "BLEND"
+    },
+    "Roof": {
+      "index": 10,
+      "name": "GH_Approach_Roof",
+      "linearPBR": [
+        0.8650000095367432,
+        0.890999972820282,
+        0.9100000262260437,
+        0.014999999664723873,
+        0.25999999046325684,
+        0.6000000238418579
+      ],
+      "alphaMode": "BLEND"
+    },
+    "Frame": {
+      "index": 11,
+      "name": "GH_Approach_Frame",
+      "linearPBR": [
+        0.06300000101327896,
+        0.07800000160932541,
+        0.09700000286102295,
+        0.47999998927116394,
+        0.4300000071525574,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Grey": {
+      "index": 12,
+      "name": "GH_Approach_A1Grey",
+      "linearPBR": [
+        0.4860000014305115,
+        0.4909999966621399,
+        0.4779999852180481,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Rib": {
+      "index": 13,
+      "name": "GH_Approach_A1Rib",
+      "linearPBR": [
+        0.5740000009536743,
+        0.5820000171661377,
+        0.574999988079071,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Joint": {
+      "index": 14,
+      "name": "GH_Approach_A1Joint",
+      "linearPBR": [
+        0.2290000021457672,
+        0.23800000548362732,
+        0.22499999403953552,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Grass": {
+      "index": 15,
+      "name": "GH_Approach_A1Grass",
+      "linearPBR": [
+        0.14000000059604645,
+        0.21799999475479126,
+        0.07500000298023224,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Soil": {
+      "index": 16,
+      "name": "GH_Approach_A1Soil",
+      "linearPBR": [
+        0.26499998569488525,
+        0.21299999952316284,
+        0.1550000011920929,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Verge": {
+      "index": 17,
+      "name": "GH_Approach_A1Verge",
+      "linearPBR": [
+        0.09300000220537186,
+        0.15299999713897705,
+        0.05400000140070915,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "A1Tuft": {
+      "index": 18,
+      "name": "GH_Approach_A1Tuft",
+      "linearPBR": [
+        0.19599999487400055,
+        0.2879999876022339,
+        0.08299999684095383,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "Tint": {
+      "index": 19,
+      "name": "GH_Approach_Tint",
+      "linearPBR": [
+        0.07599999755620956,
+        0.3100000023841858,
+        0.5299999713897705,
+        0.1599999964237213,
+        0.6000000238418579,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankJoint": {
+      "index": 20,
+      "name": "GH_Approach_BankJoint",
+      "linearPBR": [
+        0.17499999701976776,
+        0.17900000512599945,
+        0.17299999296665192,
+        0.0,
+        0.9100000262260437,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankCool": {
+      "index": 21,
+      "name": "GH_Approach_BankCool",
+      "linearPBR": [
+        0.3790000081062317,
+        0.3880000114440918,
+        0.38199999928474426,
+        0.0,
+        0.9300000071525574,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankStone": {
+      "index": 22,
+      "name": "GH_Approach_BankStone",
+      "linearPBR": [
+        0.41600000858306885,
+        0.40700000524520874,
+        0.3709999918937683,
+        0.0,
+        0.9200000166893005,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankPale": {
+      "index": 23,
+      "name": "GH_Approach_BankPale",
+      "linearPBR": [
+        0.5239999890327454,
+        0.5170000195503235,
+        0.4690000116825104,
+        0.0,
+        0.8799999952316284,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankSoil": {
+      "index": 24,
+      "name": "GH_Approach_BankSoil",
+      "linearPBR": [
+        0.23600000143051147,
+        0.19099999964237213,
+        0.12300000339746475,
+        0.0,
+        0.9700000286102295,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankGrass": {
+      "index": 25,
+      "name": "GH_Approach_BankGrass",
+      "linearPBR": [
+        0.15199999511241913,
+        0.20900000631809235,
+        0.07599999755620956,
+        0.0,
+        0.9800000190734863,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    },
+    "BankMoss": {
+      "index": 26,
+      "name": "GH_Approach_BankMoss",
+      "linearPBR": [
+        0.1120000034570694,
+        0.164000004529953,
+        0.06599999964237213,
+        0.0,
+        0.9800000190734863,
+        1.0
+      ],
+      "alphaMode": "OPAQUE"
+    }
+  },
+  "unusedPaletteEntries": [
+    "Pipe",
+    "Seam"
+  ]
+}

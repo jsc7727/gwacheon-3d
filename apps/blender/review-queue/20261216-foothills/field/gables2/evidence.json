@@ -1,0 +1,376 @@
+{
+  "asOf": "2026-12-17",
+  "batch": "20261216-foothills",
+  "baseRevision": "r1",
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "inputs": {
+    "apps/blender/review-queue/20261216-foothills/r1/queue.json": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce",
+    "apps/blender/review-queue/20261216-foothills/r1/B_13971.blend": "a5c9b5e3e1f4325b641bc81084cd669673ffd409a42340f72d4070964ad4caa5",
+    "apps/blender/review-queue/20261216-foothills/r1/B_417.blend": "30d212044793f6a68d3319bec6a98278439f8ba5e173341061717800e3d4fe0b",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/gail1_gables.py": "21e1651e3cd9e665467198ec667586c966f87bed49563e7153c73781d0226076",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/gail1-gables-review.json": "f56fc5dcd54bb6dd83761922a9cdab618fecb98c1c1f3249a6dd416258c166f2",
+    "apps/blender/review-queue/20261216-foothills/field/gables/gail1-gables-review.json": "c9135e85ea0b4dd113b3acbd4977e230b52aa1e3d4495b196a092ec2601a458b",
+    "apps/blender/review-queue/20261216-foothills/field/gables/sight.json": "f446c9dc787c4f41d44fd1a1235d010b245064fe5baa14f37951338bd9b42e70",
+    "packages/assets/Gwacheon.glb": "d7d320caedbdc67b3cf5d4c70a05928c0c6560de36a5705c43dea77f180f499a",
+    "packages/assets/map.json": "2df42f1cf02c6c9a51d5fe2051e3244cfba6e5e15ae96df544b744affc440f7a",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+  },
+  "records": {
+    "B_13971": {
+      "newViews": [
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "ba67de479c148bb42c3c30363ffc697824b33b3255ebe025dcfb58705a18e9f2",
+          "read": "정면 두 개의 높은 창과 하단 양분 창, 양문·은색 차양·긴 손잡이"
+        },
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-12&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "8f19b61ccd4f046b05a7b264e5bc584d6a76baf34c2502942ebc3f1d8a8a1ba5",
+          "read": "정면 확대. 중앙의 세로 이음과 박공 정점, 농구공 받침·남색 윤곽과 흰 지점명 띠, 왼쪽의 21 표지를 확인"
+        },
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805320&pan=291&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "878385aebb520b5d239a5b6437872f82c6eb46410bd342723cc70e6393f0e550",
+          "read": "남면 흰틀 높은 창 네 곳과 중앙 하단의 좁은 판, 어두운 처마 반복부"
+        },
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805314&pan=264&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "6b60d168d0399351ec75f6a428bd1d58c607f35c641e0a95de08e46250a3161f",
+          "read": "북면의 가로 골과 세로 이음, 검은 처마 끝과 어두운 반복부. 수목 아래쪽과 벽 끝은 미확인"
+        },
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "07f31c08b19676923d607bcb9863b1e18892349c52e231d1571c8789b957291c",
+          "read": "서쪽 후면 시선이 붉은 벽돌 다른 건물에 가려 대조 보류"
+        }
+      ],
+      "oldNumeric": {
+        "trianglesExcludingText": 3746,
+        "oldFrontFacesRemoved": 144,
+        "groundVertices": 221,
+        "baseEmbedM": 0.022,
+        "topM": 8.788,
+        "minimumRoadSeparationM": 8.945,
+        "materials": [
+          "Alu",
+          "Blind",
+          "Blue",
+          "Frame",
+          "Graphite",
+          "Navy",
+          "Obsidian",
+          "Ochre",
+          "Shade",
+          "Smoked",
+          "Steel",
+          "Stone",
+          "Violet",
+          "Zinc"
+        ],
+        "letters": [
+          "링담농구교실",
+          "과천지정타점",
+          "21"
+        ],
+        "limits": "GIS 도형과 지붕 변형식을 대입한 수치 모의 검사다. 앞면 기존 패널 제거 수는 기존 전면 생성 함수만 재현한 값이다. 글꼴 윤곽과 Blender 사본·렌더는 별도 검수 대상이다."
+      },
+      "newNumeric": {
+        "trianglesExcludingText": 7012,
+        "verticesExcludingText": 7918,
+        "facesExcludingText": 3655,
+        "groundVertices": 405,
+        "groundMinM": -0.31938,
+        "groundMaxM": -0.059116,
+        "baseEmbedM": 0.022,
+        "topM": 8.788,
+        "minimumRoadSeparationM": 9.067674,
+        "nearestBuilding": "B_429",
+        "nearestSeparationM": 2.490571,
+        "maxProjectionM": 0.834158,
+        "touchingGroundMaxProjectionM": 0.218168,
+        "materials": [
+          "Alu",
+          "Concrete",
+          "Cover",
+          "Frame",
+          "Graphite",
+          "Navy",
+          "Obsidian",
+          "Ochre",
+          "Pane1",
+          "Pane3",
+          "Shade",
+          "Smoked",
+          "Steel",
+          "Stone",
+          "Violet",
+          "Zinc"
+        ],
+        "letters": [
+          "링담농구교실",
+          "과천지정타점",
+          "21"
+        ],
+        "removedFromCurrentGLBTriangles": {
+          "Facade_Alu": 168,
+          "Facade_Pane0": 30,
+          "Facade_Pane1": 6,
+          "Facade_Pane2": 6,
+          "Facade_Pane3": 6,
+          "Facade_Shade": 12,
+          "Facade_Steel": 12,
+          "Glazing_Smoked": 4,
+          "Glazing_Steel": 4,
+          "Trim_Alu": 168,
+          "Trim_Steel": 144
+        },
+        "minimumTriangleAreaM2": 4.390072e-05,
+        "degenerateTriangleCount": 0,
+        "limits": "r1 본체 좌표와 공용 GLB 지표를 이용한 수치 모의검사다. 접지 집계는 중복 모서리를 포함한다. 교체 삼각형 수는 공용 GLB에서 제거할 삼각형의 수다. Blender 글꼴·실제 렌더와 현장 실측은 별도다."
+      }
+    },
+    "B_417": {
+      "newViews": [
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211802544&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "505acdf62a7fb42a1f8dc7edba4568a1a8bf59a908523f2e44ebb46325755e14",
+          "read": "북서쪽 돌출창·흰 하부, 위아래 작은 창과 중간 흰 가로틀을 둔 긴 창"
+        },
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805320&pan=64&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "0d3518c3be9780ffaa78a266ee008b1f016f8017e757b38c060c4fdfe08e54ca",
+          "read": "남서 사선의 남측 반원 개구와 작은 두 창, 큰 아래창. 아래쪽 수목과 담장 뒤는 미확인"
+        },
+        {
+          "viewed": "2026-12-17",
+          "captured": "2026-06",
+          "provider": "카카오 로드뷰",
+          "url": "https://map.kakao.com/?panoid=1211805317&pan=94&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "viewport": [
+            1280,
+            720
+          ],
+          "sha256": "30be952d694c3796b836134c7012015e884a69edf53f0a0bdaa7fd0ee304627c",
+          "read": "서쪽의 낮은 수평 처마·수직 배관과 세로창 상하단. 전봇대가 돌출창 일부를 가림"
+        }
+      ],
+      "oldNumeric": {
+        "trianglesExcludingText": 1812,
+        "oldFrontFacesRemoved": 234,
+        "groundVertices": 99,
+        "baseEmbedM": 0.022,
+        "topM": 7.177,
+        "minimumRoadSeparationM": 16.143,
+        "materials": [
+          "Alu",
+          "Blind",
+          "Clay",
+          "Concrete",
+          "Earth",
+          "Frame",
+          "Graphite",
+          "Obsidian",
+          "Pane0",
+          "Pane1",
+          "Pane3",
+          "Shade",
+          "Smoked",
+          "Steel",
+          "Stone",
+          "Zinc"
+        ],
+        "letters": [],
+        "limits": "GIS 도형과 지붕 변형식을 대입한 수치 모의 검사다. 앞면 기존 패널 제거 수는 기존 전면 생성 함수만 재현한 값이다. 글꼴 윤곽과 Blender 사본·렌더는 별도 검수 대상이다."
+      },
+      "newNumeric": {
+        "trianglesExcludingText": 18216,
+        "verticesExcludingText": 32812,
+        "facesExcludingText": 9044,
+        "groundVertices": 127,
+        "groundMinM": -0.953094,
+        "groundMaxM": -0.175815,
+        "baseEmbedM": 0.022,
+        "topM": 8.608471,
+        "minimumRoadSeparationM": 13.118956,
+        "nearestBuilding": "B_418",
+        "nearestSeparationM": 4.635168,
+        "maxProjectionM": 1.201,
+        "touchingGroundMaxProjectionM": 0.103,
+        "materials": [
+          "Alu",
+          "Blind",
+          "Clay",
+          "Concrete",
+          "Earth",
+          "Frame",
+          "Graphite",
+          "Obsidian",
+          "Ochre",
+          "Pane0",
+          "Pane1",
+          "Pane3",
+          "Sand",
+          "Shade",
+          "Smoked",
+          "Steel",
+          "Stone",
+          "Zinc"
+        ],
+        "letters": [],
+        "removedFromCurrentGLBTriangles": {
+          "Facade_Pane0": 8,
+          "Facade_Pane3": 14,
+          "Facade_Sand": 2,
+          "Facade_Shade": 8,
+          "Facade_Smoked": 8,
+          "Glazing_Smoked": 4,
+          "Glazing_Steel": 4,
+          "Trim_Alu": 16,
+          "Trim_Earth": 228,
+          "Trim_Frame": 168,
+          "Trim_Graphite": 12,
+          "Trim_PearlWhite": 12,
+          "Trim_Steel": 24,
+          "Trim_Stone": 12
+        },
+        "minimumTriangleAreaM2": 9.35e-05,
+        "degenerateTriangleCount": 0,
+        "limits": "r1 본체 좌표와 공용 GLB 지표를 이용한 수치 모의검사다. 접지 집계는 중복 모서리를 포함한다. 교체 삼각형 수는 공용 GLB에서 제거할 삼각형의 수다. Blender 글꼴·실제 렌더와 현장 실측은 별도다."
+      }
+    }
+  },
+  "hallSignLocalM": {
+    "directedWall": [
+      8,
+      3
+    ],
+    "width": 9.94548,
+    "axes": [
+      "from south to north",
+      "outside",
+      "plinth relative"
+    ],
+    "Sign_Frame": {
+      "링담농구교실": {
+        "centre": [
+          3.332,
+          0.254,
+          3.526
+        ],
+        "alongBounds": [
+          2.007,
+          4.657
+        ],
+        "verticalBounds": [
+          3.201,
+          3.851
+        ],
+        "r1Scale": [
+          0.556,
+          1,
+          0.81
+        ]
+      },
+      "21": {
+        "centre": [
+          4.692,
+          0.212,
+          2.179
+        ],
+        "alongBounds": [
+          4.579,
+          4.805
+        ],
+        "verticalBounds": [
+          2.1025,
+          2.2555
+        ]
+      }
+    },
+    "Sign_Navy": {
+      "과천지정타점": {
+        "centre": [
+          5.704,
+          0.226,
+          3.529
+        ],
+        "alongBounds": [
+          5.178,
+          6.23
+        ],
+        "verticalBounds": [
+          3.441,
+          3.617
+        ]
+      }
+    },
+    "Sign_Ochre": {
+      "centre": [
+        3.099,
+        0.292,
+        3.326
+      ],
+      "radius": 0.129
+    },
+    "Sign_Obsidian": {
+      "depth": 0.296
+    },
+    "change": "신규 문자를 추가하지 않고 원래 글자에 배치·비례와 색상 보정. 농구공 분리 마스크는 원 글자 좌표에서 먼저 계산했다. 글자 범위는 기존 사본의 글리프로 계산한 예측값이다."
+  },
+  "proposalSHA256": {
+    "gail1-gables-review.json": "8ee2af426d24e5e82ea476ff86aecd2b8c7033273872da2d9b68eaad6f742c88",
+    "gail1_gables.py": "c6ef5326afc26aebbbcb8be361de5c7bb2868c3760ab2c12f4e41bd8a4a79eec"
+  }
+}

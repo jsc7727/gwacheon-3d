@@ -1,0 +1,194 @@
+{
+  "checkedOn": "2026-12-17",
+  "queueSHA256": "db24a5f7a984c40837756d17db89ce00be2c5f9971252ee86af5d94ce88ba435",
+  "scope": "네이버가 표시한 촬영월과 최종 시선 방향이다. 카카오 6월 영상과 사진 자료의 개별 URL과 해시는 각 동의 제작 근거표에 보관했다. 게시일과 사진 촬영일은 구분하며 가려진 면은 실물 확인에 포함하지 않는다.",
+  "buildings": [
+    {
+      "id": "B_13192",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UbAcHAmYfDVb33qWP2d34g,-92,25,80,Float",
+        "month": "2026-04",
+        "panorama": "UbAcHAmYfDVb33qWP2d34g",
+        "heading": -92.0,
+        "pitch": 25.0,
+        "angle": 80.0,
+        "sha256": "ee938901bfdf361a56a71e12c660db57cff9ea21990de12432c3002fc8ad1240"
+      },
+      "address": "과천대로12길 140",
+      "result": "approved",
+      "decision": "7ec94608a5573f377969210c2c000d6468359141d5991412bc2b68e4d1817836",
+      "reviewedViews": 11,
+      "comparison": "건축가협회에 실린 설계사 준공 사진과 카카오 1211805799·5790·5804·5796을 11장으로 대조했다. 동쪽 출입구와 과천유스월드 표지, V자 가새, 세로 핀의 방향 전환과 남동·북서 모서리의 발코니 유리띠를 확인했다. 최고층 표지와 서측 저층, 수목 뒤는 보류했다. 북동쪽 계단은 실물의 긴 단차와 추정 지표 약 0.27m가 맞지 않아 기존 두 단을 유지했다. 계단과 옥상 설비는 추가 검토 대상이고 이번 승인은 확인한 입면만이다."
+    },
+    {
+      "id": "B_13611",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=-SPEWU8EC4aV7CeIu5--8g,179,14,80,Float",
+        "month": "2026-04",
+        "panorama": "-SPEWU8EC4aV7CeIu5--8g",
+        "heading": 179.0,
+        "pitch": 14.0,
+        "angle": 80.0,
+        "sha256": "6b93ea7c4042e4cdb61fc9ec5a58cdf5cd3b89f82a655cd50394dfa26c54d82d"
+      },
+      "address": "과천대로12다길 23",
+      "result": "approved",
+      "decision": "c0a182129fa66b21da3c4c3a65232c988ba85e095fa5bd605319b408c67a3e84",
+      "reviewedViews": 8,
+      "comparison": "카카오 1211808541·8545에서 북측 23 표찰과 흑색 보, 출입 계단과 실외기, 서측 세로 선을 확인했다. 앞 건물에 가린 남면 두 구도는 camera-trials에 제외하고 상층과 사선 시점을 다시 잡았다. 1211805661의 세로 좁은 창과 갈색 벽, 하부 통창을 비교했다. 승인 범위는 확인 가능한 외벽이며 실제 옥상 가림판·지붕 경사와 개폐 방식, 필로티 후퇴 깊이는 보류한다."
+    },
+    {
+      "id": "B_472",
+      "naver": {
+        "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uKkapU1vuQKI9M7ad6xYGA,102,7,80,Float",
+        "month": "2026-04",
+        "panorama": "uKkapU1vuQKI9M7ad6xYGA",
+        "heading": 102.0,
+        "pitch": 7.0,
+        "angle": 80.0,
+        "sha256": "d48fcb8cf2969ff8ca0dbc230a72eedb9192cd2e7a1ed89051ae506c6e63f98b"
+      },
+      "address": "가일로 56",
+      "result": "approved",
+      "decision": "94a6f06f36e9784bdb59d0a438b4f758366720225f352b4e584af4f02d331c97",
+      "reviewedViews": 13,
+      "comparison": "방문사진 b6-02·03과 b4-07, 카카오 1211805385와 네이버 4월에서 전시동과 이웃 48·54번을 구분했다. 13개 구도에서 동쪽 아치와 계단 여섯 단, 테라스와 창의 흰 글자, 남쪽 돌출 영문과 원창, 반원통형 지붕을 대조했다. 남쪽은 코너 사진을 함께 기준으로 삼았다. 북측, 서측 상단 작은 글씨와 수목 뒤는 미판독이다. 테라스와 계단은 추정 위치의 보행 장애물로 처리하고 실내 진입은 열지 않는다."
+    },
+    {
+      "id": "B_14192",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zg3S0jktdhb4eccZEeTA6Q,-162,1,80,Float",
+        "month": "2026-04",
+        "panorama": "zg3S0jktdhb4eccZEeTA6Q",
+        "heading": -162.0,
+        "pitch": 1.0,
+        "angle": 80.0,
+        "sha256": "a095f1174be295bfd0cb4cefe4af5ea40453133963692b736d8167fab40edc19"
+      },
+      "address": "가일1로 29",
+      "result": "held",
+      "decision": "d74f6de9d7fffd2db82424e4b7dc84fb3622b942558c33fbc2525b2c58195634",
+      "reviewedViews": 6,
+      "comparison": "카카오 1211805302·5290, 네이버 4월 정면, 11월 공개 사진과 비교했다. 적벽돌, 29 표찰과 문, 동측 개구와 물받이는 구별되지만 본체의 대각선 용마루가 목재 박공 위로 튀어나온다. 뒤편에도 원래 회색 추정 외장이 넓게 남아 있다. 주소 외곽과 대장 4.9m를 보존하며 처마와 용마루를 같은 축으로 다시 구성한 뒤 확인한다."
+    },
+    {
+      "id": "B_423",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zg3S0jktdhb4eccZEeTA6Q,18,3,80,Float",
+        "month": "2026-04",
+        "panorama": "zg3S0jktdhb4eccZEeTA6Q",
+        "heading": 18.0,
+        "pitch": 3.0,
+        "angle": 80.0,
+        "sha256": "7862d7099764b13a8f306a313e916d956ffeb4eccca76043f2093216ee412b5c"
+      },
+      "address": "가일1로 30",
+      "result": "held",
+      "decision": "9b700b7c4f37eb41e34a6adc057fc9da33d023f673b6a32e5d8eb6d327e0c6f3",
+      "reviewedViews": 6,
+      "comparison": "네이버 4월, 카카오 1211805288·5290·5302·5299, 11월 방문 사진과 r2 여섯 구도를 대조했다. 흰 기둥과 격자, 천창·창 분할은 구별되지만 식당 현관의 가로 난간·측면 진입 계단과 서면의 위치 및 방향이 맞지 않는다. 서쪽 간판·받침과 계단을 r1대로 공개하지 않고 현관 위치와 맞물린 충돌선을 함께 재검한다."
+    },
+    {
+      "id": "B_447",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mJ2xUZTV7SXz_ve45TgA-A,18,3,80,Float",
+        "month": "2026-04",
+        "panorama": "mJ2xUZTV7SXz_ve45TgA-A",
+        "heading": 18.0,
+        "pitch": 3.0,
+        "angle": 80.0,
+        "sha256": "5fb158843799294722a4631f9070d52be36babd4965729e38c77939ddeccd825"
+      },
+      "address": "가일로 8",
+      "result": "approved",
+      "decision": "0f1e78b74a19be97562c193179e81bae018ed4bd12aba26bb63ff62ae4f2d52e",
+      "reviewedViews": 8,
+      "comparison": "카카오 1211805544·5547·5553과 네이버 mJ2xUZTV7SXz_ve45TgA-A를 대조했다. 도로에서 보이는 파란 8 표찰의 왼쪽 기둥 위치, 기존 간판 세 부품, 셔터 일부와 양쪽 조명, 경사판·진열대를 확인했다. 이웃 지붕에 가린 구도는 빼고 지붕과 뒤쪽은 높은 시점으로 확인했다. 가려진 후면과 실내는 미확정이며 차량 정비 공간은 외관에 한정한다."
+    },
+    {
+      "id": "B_7726",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=seFjTGar6lOd5nSw41LeWA,-174,14,80,Float",
+        "month": "2026-04",
+        "panorama": "seFjTGar6lOd5nSw41LeWA",
+        "heading": -174.0,
+        "pitch": 14.0,
+        "angle": 80.0,
+        "sha256": "22d71d497bf901aae1753554a605861eb48394c85c9ed34603abe47def068da4"
+      },
+      "address": "가일로 36-1",
+      "result": "approved",
+      "decision": "fb1ef33654cc0c6921aeb68ec437ce9b3f7e4b29e05b8fa4f5e6018fa132c0e8",
+      "reviewedViews": 6,
+      "comparison": "가일로 36-1 네이버 4월 거리뷰, 카카오 1211802469·2473의 적벽돌과 흰 판재, 홈통·창 배열과 표찰을 확인했다. 2465 방향의 동쪽 철제 난간과 실외기 사이의 겹침을 확인해 해소한 입면만 승인한다. 필로티는 닫힌 면이며 서측 끝과 남측 저층 및 실외기 대수는 미확정이다. 배치도상의 용마루 꺾임과 서측 평탄부는 기존 지붕과 같다고 보지 않는다."
+    },
+    {
+      "id": "B_471",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=NaRiydLyG1Undao8CE_YoQ,-22,2,80,Float",
+        "month": "2026-04",
+        "panorama": "NaRiydLyG1Undao8CE_YoQ",
+        "heading": -22.0,
+        "pitch": 2.0,
+        "angle": 80.0,
+        "sha256": "e5f411493d917ec075d5fa67a1f17304944cd2e38db1179691728be9a611191c"
+      },
+      "address": "가일로 48",
+      "result": "approved",
+      "decision": "36b4de4d7d23dffde7d43a5f929c4fab0d0b9a89c5536882a38cec728bee0605",
+      "reviewedViews": 6,
+      "comparison": "네이버 4월·카카오 1211805420과 5411, 교육동 전경 자료에서 양쪽 삼각 유리, 흰 중앙 세로재와 오른쪽 큰 창 세 칸, 하부 석재와 왼쪽 출입문을 확인했다. 수관에 가린 첫 구도를 제외하고 북측에서 한 번 더 촬영했다. 가려진 부분과 뒤쪽·조경 위치는 추정이고 전시동의 영문과 반원통 구조를 이곳에 옮기지 않았다. 확인한 입면에 한해 승인한다."
+    },
+    {
+      "id": "B_12891",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1t5TVBN4y9uSK5XZY6_L6w,-62,14,80,Float",
+        "month": "2026-04",
+        "panorama": "1t5TVBN4y9uSK5XZY6_L6w",
+        "heading": -62.0,
+        "pitch": 14.0,
+        "angle": 80.0,
+        "sha256": "3d7cb0576fbf85bd2758a518d4acb0d0d32bf4d9071aa5ba906fbe18319c00f8"
+      },
+      "address": "과천대로6길 75",
+      "result": "approved",
+      "decision": "c94a5cfa2affb7ec4538566ac52d730265072a63c1816d9f6e19755540dad00f",
+      "reviewedViews": 9,
+      "comparison": "네이버 4월과 카카오 1211808377·8382·8375에서 회색 벽돌 코너, 유리 입구, 상층 창과 75 표찰을 확인했다. 10월 6·21일 등 게시 사진에 있는 흰 SAND.LOG 돌출 간판·보조 두 줄 및 다른 면의 녹색 줄무늬 차양, 한글 샌드로그와 창 글자가 r2 렌더에서 분리된다. 인접 지붕만 보인 두 구도는 제외하고 북측 사선과 근접으로 재검했다. 후면 하부와 난간 위치, 실제 개점일·상호 운영 여부는 미확정이다. 정면 입면 범위만 승인한다."
+    },
+    {
+      "id": "B_13032",
+      "naver": {
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1t5TVBN4y9uSK5XZY6_L6w,118,14,80,Float",
+        "month": "2026-04",
+        "panorama": "1t5TVBN4y9uSK5XZY6_L6w",
+        "heading": 118.0,
+        "pitch": 14.0,
+        "angle": 80.0,
+        "sha256": "17cba0a4cc3a1ece1e45dfe8147b62d9c5cb104b0e73f91d8e680aabad2f6c32"
+      },
+      "address": "과천대로6길 74",
+      "result": "approved",
+      "decision": "85417bbc8f769cb05b6996b3f7f88ebb3be65169a0385ce5aee3a9d46c7f625d",
+      "reviewedViews": 7,
+      "comparison": "네이버 4월과 카카오 1211808377 133°·120°, 8382 70° 및 8375 160°에서 주소 74, 유리문 두 곳, 중앙 두 줄 창과 4층 세로창 세 개, 남서측 벽돌 및 난간, 실외기 두 곳을 대조했다. 인접 지붕과 내부에 걸린 구도는 판정에서 제외했고 낮춘 거리 시점과 후면 근접으로 교체했다. 지붕과 난간 높이·북동쪽 가림과 후면은 추정이며 대장 16.875m를 유지했다. 확인한 입면 범위로 승인한다."
+    },
+    {
+      "id": "B_3113",
+      "naver": {
+        "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=KAhTd7NQT_nHkdNzs8DVKA,-153,2,80,Float",
+        "month": "2026-04",
+        "panorama": "KAhTd7NQT_nHkdNzs8DVKA",
+        "heading": -153.0,
+        "pitch": 2.0,
+        "angle": 80.0,
+        "sha256": "4b232c3a2c9de85f902279a375408aaf5383f9f102a08d83fb00ae0bd00429e8"
+      },
+      "address": "과천대로 157",
+      "result": "held",
+      "decision": "43619934eec27298cf61133413abdaafec54e2a7dac585bed7321ee49ab633dd",
+      "reviewedViews": 8,
+      "comparison": "카카오 1211805556 217°와 네이버 KAhTd7NQT_nHkdNzs8DVKA의 정면, 공개 자료와 r2 여덟 시점을 대조했다. 검은 박공창·간판·지주와 157 표지, 경사판과 타이어를 확인했다. 오른쪽 위에 원본 용마루와 흰 벽이 크게 돌출해 도로에서 보이는 중앙 박공과 맞지 않는다. 기존 기단과 간판을 보존하는 지붕 교정 사본이 필요하다. 차량 진입과 보행 충돌선 변경도 함께 보류한다."
+    }
+  ]
+}

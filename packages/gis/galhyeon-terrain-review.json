@@ -1,0 +1,2129 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "verifiedGroundBelowBridge": null,
+  "verifiedDeckElevation": null,
+  "scope": "갈현고가교 J104와 시 도로구간 1591 주변의 표고 근거 및 모형값 비교다. 실제 교대와 경간별 위치, 상판과 하부 도로의 준공 표고는 확인하지 못했다.",
+  "decision": "기존 지형과 별도 경간 모형의 높이는 추정으로 유지한다. 수치표면모형의 고도를 교면·접속도로·주택 기단으로 이관하지 않는다. 현재 자료로 상부와 하부를 각각 관측한 종단선을 만들 수 없다.",
+  "coordinates": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750,
+      55
+    ],
+    "order": "동·북·상(m)",
+    "basis": "xy는 원점이 더해진 투영좌표, lonLat는 EPSG:4326 경도·위도다. gridM과 layerLevelsM은 모델 Z에 55m를 더한 비교값이다. 55m는 수직 원점으로 측량 기준면 변환이 아니다.",
+    "stations": "북서쪽에서 시작한 1591 도로명 구간의 투영거리다. 교량 설계 측점이 아니다. 좌표와 수치를 반올림해 기록했으며 소수 자릿수는 측량 정밀도를 나타내지 않는다."
+  },
+  "localInputs": {
+    "source/terrain.json": "cb7e761f2f1d71542672d89ad5383fbed7ebfd850f6bedaa0b9c79a6d0fa5b6d",
+    "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "generated/terrain-roads.wkb": "fbbd089d04e634ba66680b66e96ebe86bc39d8351973f29ab11c39b7247ad02e",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "terrain.py": "dc648ba8d48ae4d18fbf54ba036238e7559064b1ca4a86ed577d797974392912",
+    "galhyeon-span-fit.json": "9fe6f293587cb4a68ca379e6dfd332e330a5fd146f696c79b9056a97aa617583",
+    "galhyeon-viewpoints.json": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25",
+    "galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+    "highway-review.json": "8f710ac08c3144a7ff3dcee44cdb98fa37a6917c31adea86ca1577c9993133ef"
+  },
+  "municipalLayers": {
+    "15145144": {
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "shpTypeByLayer": {
+        "TL_SPRD_MANAGE": 3
+      },
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    "15145195": {
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "shpTypeByLayer": {
+        "TL_SPRD_RW": 5
+      },
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    "15144894": {
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "shpTypeByLayer": {
+        "LP_PA_BBND": 5
+      },
+      "url": "https://www.data.go.kr/data/15144894/fileData.do"
+    },
+    "15129912": {
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "shpTypeByLayer": {
+        "RDL_STLT_PS": 1,
+        "RDL_TREE_PS": 1,
+        "RDL_SDHP_AS": 5,
+        "RDL_ETCT_AS": 5,
+        "RDL_ETCT_PS": 1,
+        "RDL_RDSN_PS": 1,
+        "RDL_NSPV_AS": 5,
+        "RDL_PROT_LS": 3,
+        "RDL_SWAR_AS": 5,
+        "RDL_SCLT_PS": 1,
+        "RDL_SWBX_PS": 1,
+        "RDL_SMRW_LS": 3,
+        "RDL_OVPS_AS": 5,
+        "RDL_OCUP_AS": 5,
+        "RDL_OCUP_LS": 3,
+        "RDL_OCUP_PS": 1,
+        "RDL_MDST_AS": 5,
+        "RDL_RDAR_AS": 5,
+        "RDL_PAVE_AS": 5
+      },
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    }
+  },
+  "municipalNote": "SHP 1·3·5는 각각 2차원 점·선·면이다. 4개 ZIP 모두 도형의 Z가 없고 시설물 높이와 제한높이 등의 속성은 지반·교면의 절대 표고가 아니다.",
+  "localGrid": {
+    "sourceResolutionM": 30,
+    "stepM": 10,
+    "controlCount": 8,
+    "controls": [
+      {
+        "id": 20150102,
+        "xy": [
+          198266.046,
+          534706.172
+        ],
+        "observedM": 53.86,
+        "obsYmd": "20090701",
+        "usedForFit": true,
+        "distanceToJ104M": 161.815,
+        "distanceToMapAxisM": 148.2043,
+        "axisStationM": 631.2395,
+        "modelMinusControlM": 0.0024
+      },
+      {
+        "id": 20150103,
+        "xy": [
+          198080.399,
+          534933.974
+        ],
+        "observedM": 50.0,
+        "obsYmd": "20090701",
+        "usedForFit": true,
+        "distanceToJ104M": 418.4073,
+        "distanceToMapAxisM": 229.0653,
+        "axisStationM": 331.0763,
+        "modelMinusControlM": 0.0121
+      },
+      {
+        "id": 20150027,
+        "xy": [
+          198643.258,
+          535002.813
+        ],
+        "observedM": 64.0,
+        "obsYmd": "19981201",
+        "usedForFit": true,
+        "distanceToJ104M": 609.6742,
+        "distanceToMapAxisM": 603.4695,
+        "axisStationM": 782.9575,
+        "modelMinusControlM": 0.0081
+      },
+      {
+        "id": 20150365,
+        "xy": [
+          198375.585,
+          535280.737
+        ],
+        "observedM": 59.502,
+        "obsYmd": "20250211",
+        "usedForFit": true,
+        "distanceToJ104M": 746.7061,
+        "distanceToMapAxisM": 684.1386,
+        "axisStationM": 348.0357,
+        "modelMinusControlM": -0.0799
+      },
+      {
+        "id": 20150364,
+        "xy": [
+          198410.081,
+          535275.569
+        ],
+        "observedM": 59.402,
+        "obsYmd": "20250211",
+        "usedForFit": true,
+        "distanceToJ104M": 748.76,
+        "distanceToMapAxisM": 701.4481,
+        "axisStationM": 378.3188,
+        "modelMinusControlM": 0.1513
+      },
+      {
+        "id": 20150363,
+        "xy": [
+          198161.538,
+          535448.082
+        ],
+        "observedM": 62.854,
+        "obsYmd": "20250211",
+        "usedForFit": true,
+        "distanceToJ104M": 904.7011,
+        "distanceToMapAxisM": 662.5675,
+        "axisStationM": 15.9961,
+        "modelMinusControlM": 0.0279
+      },
+      {
+        "id": 20150115,
+        "xy": [
+          198850.182,
+          535353.076
+        ],
+        "observedM": 54.54,
+        "obsYmd": "20090701",
+        "usedForFit": true,
+        "distanceToJ104M": 1012.0038,
+        "distanceToMapAxisM": 1009.7978,
+        "axisStationM": 762.9825,
+        "modelMinusControlM": 0.02
+      },
+      {
+        "id": 20150064,
+        "xy": [
+          199365.45,
+          535023.918
+        ],
+        "observedM": 62.38,
+        "obsYmd": "20081001",
+        "usedForFit": false,
+        "distanceToJ104M": 1223.6259,
+        "distanceToMapAxisM": 1012.5554,
+        "axisStationM": 1367.9064,
+        "modelMinusControlM": null
+      },
+      {
+        "id": 20150116,
+        "xy": [
+          199247.844,
+          535388.933
+        ],
+        "observedM": 57.65,
+        "obsYmd": "20090701",
+        "usedForFit": true,
+        "distanceToJ104M": 1314.4227,
+        "distanceToMapAxisM": 1256.7239,
+        "axisStationM": 1091.0258,
+        "modelMinusControlM": 0.0167
+      }
+    ],
+    "sourceAttribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "methods": [
+      "원래 Copernicus 1초각 표면을 좌표변환한 10m 간격 위치에서 이중선형 보간하고 cm 단위로 반올림했다. 기하 해상도가 10m로 좋아진 것은 아니다.",
+      "건물·도로 주변은 13칸의 20백분위와 표준편차 5칸의 가우시안, 산지는 5칸의 35백분위와 2칸 가우시안으로 혼합한다. 개발지의 경계를 20m 확장하고 3칸으로 평활한다.",
+      "표고가 있는 과천시 기준점 추출 9개 중 격자 내 8개로 115m 커널의 잔차 보정을 수행한 뒤 건물 주변 15m까지 바닥을 평탄화한다. 같은 기준점에 대한 잔차는 독립 정확도 검증값이 아니다.",
+      "주어진 좌표의 실제 삼각면 높이를 레이어별로 계산한다. Ground, Roads, Highway_Cover의 표시 오프셋은 도로의 물리적 고저차가 아니다."
+    ]
+  },
+  "sampleNote": "archivedDsmM은 원래 표면을 10m 격자로 먼저 보간하고 cm 단위로 반올림한 배열의 삼각 보간이다. copernicusSurfaceM과 skadiSurfaceM은 해당 원본 각도 격자의 네 이웃값으로 직접 이중선형 보간했다. gridM은 지표 보정 후 값이다. 어느 열도 현장 측량값으로 간주하지 않는다.",
+  "trialJ104": {
+    "assumedCrownM": 64.32,
+    "groundRoadModelM": 49.3867,
+    "mapCoverMinusRoadM": 0.065,
+    "crownMinusMappedRoadM": 14.9333,
+    "registerMaxHeightM": 7,
+    "singleViewImpliedCrownM": [
+      63.1293,
+      62.9961,
+      65.733,
+      65.5195
+    ],
+    "note": "조서의 교고는 바닥판 최상면부터 지표 또는 수면까지의 최대 수직거리다. 현재 한 경간의 포장 상단과 모델 도로면의 차이가 이를 크게 초과한다. 사진의 지주 머리·바닥 추정, 상부구조 두께, 촬영점 및 기존 지형을 재대조해야 한다. 임의로 7m를 지형에 더해 교면으로 쓰지 않는다.",
+    "pierSamples": {
+      "P6-R": {
+        "xy": [
+          198207.8142,
+          534559.2141
+        ],
+        "lonLat": [
+          126.9797564,
+          37.41039334
+        ],
+        "distanceFromNWm": 663.4888,
+        "axisOffsetM": 6.5457,
+        "archivedDsmM": 50.6468,
+        "gridM": 48.7037,
+        "layerLevelsM": {
+          "Ground": 48.5537,
+          "Highway_Cover": 48.7387
+        },
+        "copernicusSurfaceM": 50.5955,
+        "skadiSurfaceM": 51.7789
+      },
+      "P6-L": {
+        "xy": [
+          198214.1889,
+          534573.7821
+        ],
+        "lonLat": [
+          126.97982837,
+          37.41052462
+        ],
+        "distanceFromNWm": 660.7947,
+        "axisOffsetM": 9.1261,
+        "archivedDsmM": 51.896,
+        "gridM": 49.1795,
+        "layerLevelsM": {
+          "Ground": 49.0295,
+          "Garden_Walk": 49.1275,
+          "Highway_Cover": 49.2145
+        },
+        "copernicusSurfaceM": 51.9018,
+        "skadiSurfaceM": 51.5361
+      },
+      "P7-R": {
+        "xy": [
+          198262.4703,
+          534524.033
+        ],
+        "lonLat": [
+          126.98037385,
+          37.41007646
+        ],
+        "distanceFromNWm": 728.485,
+        "axisOffsetM": 5.8435,
+        "archivedDsmM": 52.5449,
+        "gridM": 49.615,
+        "layerLevelsM": {
+          "Ground": 49.465,
+          "Highway_Cover": 49.65
+        },
+        "copernicusSurfaceM": 52.5717,
+        "skadiSurfaceM": 52.4035
+      },
+      "P7-L": {
+        "xy": [
+          198268.845,
+          534538.601
+        ],
+        "lonLat": [
+          126.98044582,
+          37.41020773
+        ],
+        "distanceFromNWm": 725.7909,
+        "axisOffsetM": 9.8283,
+        "archivedDsmM": 54.3495,
+        "gridM": 50.1888,
+        "layerLevelsM": {
+          "Ground": 50.0388,
+          "Highway_Cover": 50.2238
+        },
+        "copernicusSurfaceM": 54.3635,
+        "skadiSurfaceM": 52.2425
+      }
+    },
+    "observationGround": {
+      "1211729099": {
+        "xy": [
+          198235.6,
+          534497.6
+        ],
+        "lonLat": [
+          126.98007041,
+          37.40983824
+        ],
+        "distanceFromNWm": 720.5952,
+        "axisOffsetM": 42.7009,
+        "archivedDsmM": 50.7628,
+        "gridM": 48.1516,
+        "layerLevelsM": {
+          "Ground": 48.0016,
+          "Roads": 48.1216
+        },
+        "copernicusSurfaceM": 50.7743,
+        "skadiSurfaceM": 52.5819
+      },
+      "1211729113": {
+        "xy": [
+          198247.2,
+          534546.4
+        ],
+        "lonLat": [
+          126.98020132,
+          37.41027796
+        ],
+        "distanceFromNWm": 703.4262,
+        "axisOffsetM": 4.4289,
+        "archivedDsmM": 53.7572,
+        "gridM": 49.6883,
+        "layerLevelsM": {
+          "Ground": 49.5383,
+          "Roads": 49.6583,
+          "Highway_Cover": 49.7233
+        },
+        "copernicusSurfaceM": 53.8895,
+        "skadiSurfaceM": 53.2749
+      },
+      "1211808450": {
+        "xy": [
+          198249.6,
+          534587.2
+        ],
+        "lonLat": [
+          126.98022833,
+          37.41064558
+        ],
+        "distanceFromNWm": 682.9779,
+        "axisOffsetM": 39.8163,
+        "archivedDsmM": 54.3676,
+        "gridM": 50.8796,
+        "layerLevelsM": {
+          "Ground": 50.7296,
+          "Roads": 50.8496
+        },
+        "copernicusSurfaceM": 54.3775,
+        "skadiSurfaceM": 52.7643
+      },
+      "1211728507": {
+        "xy": [
+          198239.2,
+          534594.0
+        ],
+        "lonLat": [
+          126.98011084,
+          37.41070683
+        ],
+        "distanceFromNWm": 670.5522,
+        "axisOffsetM": 39.771,
+        "archivedDsmM": 54.368,
+        "gridM": 50.5675,
+        "layerLevelsM": {
+          "Ground": 50.4175,
+          "Roads": 50.5375
+        },
+        "copernicusSurfaceM": 54.3769,
+        "skadiSurfaceM": 52.0717
+      }
+    },
+    "cameraNote": "촬영점 수평좌표에 해당하는 모델 지표다. 촬영 장비의 렌즈 높이가 아니다.",
+    "road199Profile": [
+      {
+        "offsetM": -48,
+        "xy": [
+          198228.5541,
+          534499.7791
+        ],
+        "lonLat": [
+          126.97999081,
+          37.40985786
+        ],
+        "distanceFromNWm": 713.513,
+        "axisOffsetM": 44.7588,
+        "archivedDsmM": 51.053,
+        "gridM": 48.0268,
+        "layerLevelsM": {
+          "Ground": 47.8768,
+          "Roads": 47.9968
+        },
+        "copernicusSurfaceM": 51.0993,
+        "skadiSurfaceM": 52.9274
+      },
+      {
+        "offsetM": -40,
+        "xy": [
+          198230.2086,
+          534507.6061
+        ],
+        "lonLat": [
+          126.98000948,
+          37.40992839
+        ],
+        "distanceFromNWm": 710.5873,
+        "axisOffsetM": 37.313,
+        "archivedDsmM": 51.5998,
+        "gridM": 48.2419,
+        "layerLevelsM": {
+          "Ground": 48.0919,
+          "Roads": 48.2119
+        },
+        "copernicusSurfaceM": 51.5975,
+        "skadiSurfaceM": 53.4502
+      },
+      {
+        "offsetM": -32,
+        "xy": [
+          198231.8632,
+          534515.4331
+        ],
+        "lonLat": [
+          126.98002815,
+          37.40999891
+        ],
+        "distanceFromNWm": 707.6615,
+        "axisOffsetM": 29.8672,
+        "archivedDsmM": 51.9179,
+        "gridM": 48.468,
+        "layerLevelsM": {
+          "Ground": 48.318,
+          "Roads": 48.438
+        },
+        "copernicusSurfaceM": 52.0042,
+        "skadiSurfaceM": 53.8908
+      },
+      {
+        "offsetM": -24,
+        "xy": [
+          198233.5177,
+          534523.2602
+        ],
+        "lonLat": [
+          126.98004682,
+          37.41006944
+        ],
+        "distanceFromNWm": 704.7358,
+        "axisOffsetM": 22.4214,
+        "archivedDsmM": 52.2208,
+        "gridM": 48.6981,
+        "layerLevelsM": {
+          "Ground": 48.5481,
+          "Roads": 48.6681,
+          "Highway_Cover": 48.7331
+        },
+        "copernicusSurfaceM": 52.1286,
+        "skadiSurfaceM": 53.8314
+      },
+      {
+        "offsetM": -16,
+        "xy": [
+          198235.1723,
+          534531.0872
+        ],
+        "lonLat": [
+          126.98006549,
+          37.41013997
+        ],
+        "distanceFromNWm": 701.8101,
+        "axisOffsetM": 14.9756,
+        "archivedDsmM": 52.3811,
+        "gridM": 48.9297,
+        "layerLevelsM": {
+          "Ground": 48.7797,
+          "Roads": 48.8997,
+          "Highway_Cover": 48.9647
+        },
+        "copernicusSurfaceM": 52.3601,
+        "skadiSurfaceM": 53.7642
+      },
+      {
+        "offsetM": -8,
+        "xy": [
+          198236.8268,
+          534538.9142
+        ],
+        "lonLat": [
+          126.98008416,
+          37.41021049
+        ],
+        "distanceFromNWm": 698.8843,
+        "axisOffsetM": 7.5298,
+        "archivedDsmM": 52.7351,
+        "gridM": 49.1674,
+        "layerLevelsM": {
+          "Ground": 49.0174,
+          "Roads": 49.1374,
+          "Highway_Cover": 49.2024
+        },
+        "copernicusSurfaceM": 52.7039,
+        "skadiSurfaceM": 53.697
+      },
+      {
+        "offsetM": 0,
+        "xy": [
+          198238.7273,
+          534546.6798
+        ],
+        "lonLat": [
+          126.98010561,
+          37.41028047
+        ],
+        "distanceFromNWm": 696.1978,
+        "axisOffsetM": 0.0,
+        "archivedDsmM": 53.1301,
+        "gridM": 49.4167,
+        "layerLevelsM": {
+          "Ground": 49.2667,
+          "Roads": 49.3867,
+          "Highway_Cover": 49.4517
+        },
+        "copernicusSurfaceM": 53.1703,
+        "skadiSurfaceM": 53.6078
+      },
+      {
+        "offsetM": 8,
+        "xy": [
+          198240.9521,
+          534554.3642
+        ],
+        "lonLat": [
+          126.98013072,
+          37.41034971
+        ],
+        "distanceFromNWm": 693.8267,
+        "axisOffsetM": 7.6406,
+        "archivedDsmM": 53.4911,
+        "gridM": 49.6815,
+        "layerLevelsM": {
+          "Ground": 49.5315,
+          "Roads": 49.6515,
+          "Highway_Cover": 49.7165
+        },
+        "copernicusSurfaceM": 53.4984,
+        "skadiSurfaceM": 53.2552
+      },
+      {
+        "offsetM": 16,
+        "xy": [
+          198243.177,
+          534562.0486
+        ],
+        "lonLat": [
+          126.98015584,
+          37.41041895
+        ],
+        "distanceFromNWm": 691.4557,
+        "axisOffsetM": 15.2811,
+        "archivedDsmM": 53.7651,
+        "gridM": 49.96,
+        "layerLevelsM": {
+          "Ground": 49.81,
+          "Roads": 49.93,
+          "Highway_Cover": 49.995
+        },
+        "copernicusSurfaceM": 53.7817,
+        "skadiSurfaceM": 52.9928
+      },
+      {
+        "offsetM": 24,
+        "xy": [
+          198245.4018,
+          534569.733
+        ],
+        "lonLat": [
+          126.98018095,
+          37.41048819
+        ],
+        "distanceFromNWm": 689.0846,
+        "axisOffsetM": 22.9217,
+        "archivedDsmM": 54.0166,
+        "gridM": 50.2415,
+        "layerLevelsM": {
+          "Ground": 50.0915,
+          "Roads": 50.2115,
+          "Highway_Cover": 50.2765
+        },
+        "copernicusSurfaceM": 54.0201,
+        "skadiSurfaceM": 52.8205
+      },
+      {
+        "offsetM": 32,
+        "xy": [
+          198247.6266,
+          534577.4174
+        ],
+        "lonLat": [
+          126.98020606,
+          37.41055743
+        ],
+        "distanceFromNWm": 686.7136,
+        "axisOffsetM": 30.5622,
+        "archivedDsmM": 54.1938,
+        "gridM": 50.5407,
+        "layerLevelsM": {
+          "Ground": 50.3907,
+          "Roads": 50.5107
+        },
+        "copernicusSurfaceM": 54.2142,
+        "skadiSurfaceM": 52.7401
+      },
+      {
+        "offsetM": 40,
+        "xy": [
+          198249.8515,
+          534585.1018
+        ],
+        "lonLat": [
+          126.98023117,
+          37.41062668
+        ],
+        "distanceFromNWm": 684.3425,
+        "axisOffsetM": 38.2028,
+        "archivedDsmM": 54.3648,
+        "gridM": 50.8342,
+        "layerLevelsM": {
+          "Ground": 50.6842,
+          "Roads": 50.8042
+        },
+        "copernicusSurfaceM": 54.368,
+        "skadiSurfaceM": 52.7893
+      },
+      {
+        "offsetM": 48,
+        "xy": [
+          198252.0763,
+          534592.7862
+        ],
+        "lonLat": [
+          126.98025629,
+          37.41069592
+        ],
+        "distanceFromNWm": 681.9714,
+        "axisOffsetM": 45.8433,
+        "archivedDsmM": 54.4631,
+        "gridM": 51.1473,
+        "layerLevelsM": {
+          "Ground": 50.9973,
+          "Roads": 51.1173
+        },
+        "copernicusSurfaceM": 54.4403,
+        "skadiSurfaceM": 52.8835
+      }
+    ],
+    "road199Note": "J104 직교 투영에서 과천대로 199의 원본 진행 방향을 따라 8m마다 ±48m를 표본화했다."
+  },
+  "crossings": {
+    "J100": {
+      "xy": [
+        197941.2567,
+        534751.9782
+      ],
+      "lonLat": [
+        126.97674497,
+        37.41212963
+      ],
+      "distanceFromNWm": 334.5667,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 52.3156,
+      "gridM": 51.9786,
+      "layerLevelsM": {
+        "Ground": 51.8286,
+        "Highway_Cover": 52.0136
+      },
+      "copernicusSurfaceM": 52.2718,
+      "skadiSurfaceM": 55.2482
+    },
+    "J101": {
+      "xy": [
+        198073.7761,
+        534655.7821
+      ],
+      "lonLat": [
+        126.97824213,
+        37.41126317
+      ],
+      "distanceFromNWm": 498.428,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 48.9265,
+      "gridM": 48.4603,
+      "layerLevelsM": {
+        "Ground": 48.3103,
+        "Roads": 48.4303,
+        "Highway_Cover": 48.4953
+      },
+      "copernicusSurfaceM": 48.9524,
+      "skadiSurfaceM": 50.7272
+    },
+    "J102": {
+      "xy": [
+        198157.9227,
+        534599.9355
+      ],
+      "lonLat": [
+        126.97919275,
+        37.41076015
+      ],
+      "distanceFromNWm": 599.422,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.3938,
+      "gridM": 47.6955,
+      "layerLevelsM": {
+        "Ground": 47.5455,
+        "Roads": 47.6655,
+        "Highway_Cover": 47.7305
+      },
+      "copernicusSurfaceM": 47.2557,
+      "skadiSurfaceM": 47.3821
+    },
+    "J103": {
+      "xy": [
+        198175.9311,
+        534588.0667
+      ],
+      "lonLat": [
+        126.9793962,
+        37.41065325
+      ],
+      "distanceFromNWm": 620.9898,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 49.1018,
+      "gridM": 48.0194,
+      "layerLevelsM": {
+        "Ground": 47.8694,
+        "Highway_Cover": 48.0544
+      },
+      "copernicusSurfaceM": 49.0906,
+      "skadiSurfaceM": 49.0103
+    },
+    "J104": {
+      "xy": [
+        198238.7273,
+        534546.6798
+      ],
+      "lonLat": [
+        126.98010561,
+        37.41028047
+      ],
+      "distanceFromNWm": 696.1978,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 53.1301,
+      "gridM": 49.4167,
+      "layerLevelsM": {
+        "Ground": 49.2667,
+        "Roads": 49.3867,
+        "Highway_Cover": 49.4517
+      },
+      "copernicusSurfaceM": 53.1703,
+      "skadiSurfaceM": 53.6078
+    },
+    "J105": {
+      "xy": [
+        198616.9164,
+        534300.6022
+      ],
+      "lonLat": [
+        126.98437789,
+        37.4080639
+      ],
+      "distanceFromNWm": 1147.4063,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 62.0267,
+      "gridM": 60.3712,
+      "layerLevelsM": {
+        "Ground": 60.2212,
+        "Roads": 60.3412,
+        "Highway_Cover": 60.4062
+      },
+      "copernicusSurfaceM": 62.0235,
+      "skadiSurfaceM": 67.4379
+    }
+  },
+  "axis1591Profile": [
+    {
+      "xy": [
+        197694.6086,
+        534977.7327
+      ],
+      "lonLat": [
+        126.9739582,
+        37.41416314
+      ],
+      "distanceFromNWm": 0.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 88.8846,
+      "gridM": 84.2958,
+      "layerLevelsM": {
+        "Ground": 84.1458,
+        "Highway_Cover": 84.3308
+      },
+      "copernicusSurfaceM": 89.2245,
+      "skadiSurfaceM": 86.2178
+    },
+    {
+      "xy": [
+        197712.7706,
+        534960.553
+      ],
+      "lonLat": [
+        126.97416341,
+        37.41400839
+      ],
+      "distanceFromNWm": 25.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 87.7422,
+      "gridM": 84.2516,
+      "layerLevelsM": {
+        "Ground": 84.1016,
+        "Highway_Cover": 84.2866
+      },
+      "copernicusSurfaceM": 87.9714,
+      "skadiSurfaceM": 86.4051
+    },
+    {
+      "xy": [
+        197730.9326,
+        534943.3733
+      ],
+      "lonLat": [
+        126.97436862,
+        37.41385365
+      ],
+      "distanceFromNWm": 50.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 86.4798,
+      "gridM": 82.9266,
+      "layerLevelsM": {
+        "Ground": 82.7766,
+        "Highway_Cover": 82.9616
+      },
+      "copernicusSurfaceM": 86.6613,
+      "skadiSurfaceM": 84.8114
+    },
+    {
+      "xy": [
+        197749.0945,
+        534926.1936
+      ],
+      "lonLat": [
+        126.97457383,
+        37.4136989
+      ],
+      "distanceFromNWm": 75.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 84.4122,
+      "gridM": 81.6759,
+      "layerLevelsM": {
+        "Ground": 81.5259,
+        "Highway_Cover": 81.7109
+      },
+      "copernicusSurfaceM": 84.4416,
+      "skadiSurfaceM": 83.3618
+    },
+    {
+      "xy": [
+        197767.2565,
+        534909.0139
+      ],
+      "lonLat": [
+        126.97477904,
+        37.41354415
+      ],
+      "distanceFromNWm": 100.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 83.7341,
+      "gridM": 80.7343,
+      "layerLevelsM": {
+        "Ground": 80.5843,
+        "Highway_Cover": 80.7693
+      },
+      "copernicusSurfaceM": 83.8516,
+      "skadiSurfaceM": 83.9671
+    },
+    {
+      "xy": [
+        197785.4185,
+        534891.8342
+      ],
+      "lonLat": [
+        126.97498425,
+        37.4133894
+      ],
+      "distanceFromNWm": 125.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 84.2572,
+      "gridM": 78.9902,
+      "layerLevelsM": {
+        "Ground": 78.8402,
+        "Highway_Cover": 79.0252
+      },
+      "copernicusSurfaceM": 84.6063,
+      "skadiSurfaceM": 84.2722
+    },
+    {
+      "xy": [
+        197803.5805,
+        534874.6545
+      ],
+      "lonLat": [
+        126.97518945,
+        37.41323465
+      ],
+      "distanceFromNWm": 150.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 79.8104,
+      "gridM": 75.0556,
+      "layerLevelsM": {
+        "Ground": 74.9056,
+        "Highway_Cover": 75.0906
+      },
+      "copernicusSurfaceM": 79.8345,
+      "skadiSurfaceM": 81.933
+    },
+    {
+      "xy": [
+        197821.7425,
+        534857.4748
+      ],
+      "lonLat": [
+        126.97539466,
+        37.4130799
+      ],
+      "distanceFromNWm": 175.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 72.7265,
+      "gridM": 69.6602,
+      "layerLevelsM": {
+        "Ground": 69.5102,
+        "Highway_Cover": 69.6952
+      },
+      "copernicusSurfaceM": 72.7215,
+      "skadiSurfaceM": 78.1283
+    },
+    {
+      "xy": [
+        197839.9045,
+        534840.295
+      ],
+      "lonLat": [
+        126.97559987,
+        37.41292515
+      ],
+      "distanceFromNWm": 200.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 65.7371,
+      "gridM": 64.4346,
+      "layerLevelsM": {
+        "Ground": 64.2846,
+        "Highway_Cover": 64.4696
+      },
+      "copernicusSurfaceM": 65.7297,
+      "skadiSurfaceM": 72.104
+    },
+    {
+      "xy": [
+        197858.0665,
+        534823.1153
+      ],
+      "lonLat": [
+        126.97580507,
+        37.4127704
+      ],
+      "distanceFromNWm": 225.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 60.2409,
+      "gridM": 60.3214,
+      "layerLevelsM": {
+        "Ground": 60.1714,
+        "Highway_Cover": 60.3564
+      },
+      "copernicusSurfaceM": 60.2177,
+      "skadiSurfaceM": 66.5308
+    },
+    {
+      "xy": [
+        197876.2284,
+        534805.9356
+      ],
+      "lonLat": [
+        126.97601028,
+        37.41261565
+      ],
+      "distanceFromNWm": 250.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 57.484,
+      "gridM": 57.1719,
+      "layerLevelsM": {
+        "Ground": 57.0219,
+        "Highway_Cover": 57.2069
+      },
+      "copernicusSurfaceM": 57.4195,
+      "skadiSurfaceM": 60.9575
+    },
+    {
+      "xy": [
+        197894.4922,
+        534788.8737
+      ],
+      "lonLat": [
+        126.97621663,
+        37.41246196
+      ],
+      "distanceFromNWm": 275.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 54.292,
+      "gridM": 54.7962,
+      "layerLevelsM": {
+        "Ground": 54.6462,
+        "Highway_Cover": 54.8312
+      },
+      "copernicusSurfaceM": 54.2945,
+      "skadiSurfaceM": 56.3443
+    },
+    {
+      "xy": [
+        197914.1191,
+        534773.3887
+      ],
+      "lonLat": [
+        126.97643837,
+        37.41232248
+      ],
+      "distanceFromNWm": 300.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 52.8369,
+      "gridM": 53.2919,
+      "layerLevelsM": {
+        "Ground": 53.1419,
+        "Highway_Cover": 53.3269
+      },
+      "copernicusSurfaceM": 52.8428,
+      "skadiSurfaceM": 55.9366
+    },
+    {
+      "xy": [
+        197933.7461,
+        534757.9038
+      ],
+      "lonLat": [
+        126.97666012,
+        37.41218301
+      ],
+      "distanceFromNWm": 325.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 52.378,
+      "gridM": 52.3321,
+      "layerLevelsM": {
+        "Ground": 52.1821,
+        "Highway_Cover": 52.3671
+      },
+      "copernicusSurfaceM": 52.3828,
+      "skadiSurfaceM": 54.9178
+    },
+    {
+      "xy": [
+        197953.373,
+        534742.4188
+      ],
+      "lonLat": [
+        126.97688186,
+        37.41204353
+      ],
+      "distanceFromNWm": 350.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 51.3811,
+      "gridM": 51.4251,
+      "layerLevelsM": {
+        "Ground": 51.2751,
+        "Highway_Cover": 51.4601
+      },
+      "copernicusSurfaceM": 51.266,
+      "skadiSurfaceM": 54.5933
+    },
+    {
+      "xy": [
+        197972.9999,
+        534726.9339
+      ],
+      "lonLat": [
+        126.97710361,
+        37.41190405
+      ],
+      "distanceFromNWm": 375.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 50.3731,
+      "gridM": 50.5213,
+      "layerLevelsM": {
+        "Ground": 50.3713,
+        "Highway_Cover": 50.5563
+      },
+      "copernicusSurfaceM": 50.3554,
+      "skadiSurfaceM": 53.5425
+    },
+    {
+      "xy": [
+        197992.6268,
+        534711.4489
+      ],
+      "lonLat": [
+        126.97732535,
+        37.41176457
+      ],
+      "distanceFromNWm": 400.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 49.8769,
+      "gridM": 49.964,
+      "layerLevelsM": {
+        "Ground": 49.814,
+        "Highway_Cover": 49.999
+      },
+      "copernicusSurfaceM": 49.8772,
+      "skadiSurfaceM": 51.8906
+    },
+    {
+      "xy": [
+        198012.9646,
+        534696.9359
+      ],
+      "lonLat": [
+        126.97755512,
+        37.41163385
+      ],
+      "distanceFromNWm": 425.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 49.7988,
+      "gridM": 49.7173,
+      "layerLevelsM": {
+        "Ground": 49.5673,
+        "Highway_Cover": 49.7523
+      },
+      "copernicusSurfaceM": 49.7972,
+      "skadiSurfaceM": 51.7492
+    },
+    {
+      "xy": [
+        198033.6691,
+        534682.9243
+      ],
+      "lonLat": [
+        126.97778902,
+        37.41150764
+      ],
+      "distanceFromNWm": 450.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 50.2445,
+      "gridM": 49.4498,
+      "layerLevelsM": {
+        "Ground": 49.2998,
+        "Highway_Cover": 49.4848
+      },
+      "copernicusSurfaceM": 50.2775,
+      "skadiSurfaceM": 51.3462
+    },
+    {
+      "xy": [
+        198054.3735,
+        534668.9127
+      ],
+      "lonLat": [
+        126.97802293,
+        37.41138144
+      ],
+      "distanceFromNWm": 475.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 49.8758,
+      "gridM": 48.9216,
+      "layerLevelsM": {
+        "Ground": 48.7716,
+        "Highway_Cover": 48.9566
+      },
+      "copernicusSurfaceM": 49.9102,
+      "skadiSurfaceM": 51.7209
+    },
+    {
+      "xy": [
+        198075.078,
+        534654.901
+      ],
+      "lonLat": [
+        126.97825684,
+        37.41125523
+      ],
+      "distanceFromNWm": 500.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 48.8747,
+      "gridM": 48.435,
+      "layerLevelsM": {
+        "Ground": 48.285,
+        "Garden_Walk": 48.383,
+        "Highway_Cover": 48.47
+      },
+      "copernicusSurfaceM": 48.9141,
+      "skadiSurfaceM": 50.6617
+    },
+    {
+      "xy": [
+        198095.7828,
+        534640.8899
+      ],
+      "lonLat": [
+        126.97849075,
+        37.41112903
+      ],
+      "distanceFromNWm": 525.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 49.3939,
+      "gridM": 48.1385,
+      "layerLevelsM": {
+        "Highway_Cover": 48.1735
+      },
+      "copernicusSurfaceM": 49.3999,
+      "skadiSurfaceM": 48.9312
+    },
+    {
+      "xy": [
+        198116.6569,
+        534627.1324
+      ],
+      "lonLat": [
+        126.97872657,
+        37.41100512
+      ],
+      "distanceFromNWm": 550.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 48.6749,
+      "gridM": 47.7633,
+      "layerLevelsM": {
+        "Highway_Cover": 47.7983
+      },
+      "copernicusSurfaceM": 48.6791,
+      "skadiSurfaceM": 47.743
+    },
+    {
+      "xy": [
+        198137.5311,
+        534613.3749
+      ],
+      "lonLat": [
+        126.97896239,
+        37.4108812
+      ],
+      "distanceFromNWm": 575.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.1562,
+      "gridM": 47.5375,
+      "layerLevelsM": {
+        "Ground": 47.3875,
+        "Highway_Cover": 47.5725
+      },
+      "copernicusSurfaceM": 47.1101,
+      "skadiSurfaceM": 47.5631
+    },
+    {
+      "xy": [
+        198158.4053,
+        534599.6174
+      ],
+      "lonLat": [
+        126.97919821,
+        37.41075729
+      ],
+      "distanceFromNWm": 600.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.4171,
+      "gridM": 47.7017,
+      "layerLevelsM": {
+        "Ground": 47.5517,
+        "Roads": 47.6717,
+        "Highway_Cover": 47.7367
+      },
+      "copernicusSurfaceM": 47.3099,
+      "skadiSurfaceM": 47.4184
+    },
+    {
+      "xy": [
+        198179.2795,
+        534585.8599
+      ],
+      "lonLat": [
+        126.97943403,
+        37.41063337
+      ],
+      "distanceFromNWm": 625.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 49.3917,
+      "gridM": 48.0927,
+      "layerLevelsM": {
+        "Ground": 47.9427,
+        "Highway_Cover": 48.1277
+      },
+      "copernicusSurfaceM": 49.3892,
+      "skadiSurfaceM": 49.3752
+    },
+    {
+      "xy": [
+        198200.1536,
+        534572.1024
+      ],
+      "lonLat": [
+        126.97966984,
+        37.41050945
+      ],
+      "distanceFromNWm": 650.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 50.6198,
+      "gridM": 48.6398,
+      "layerLevelsM": {
+        "Ground": 48.4898,
+        "Highway_Cover": 48.6748
+      },
+      "copernicusSurfaceM": 50.6233,
+      "skadiSurfaceM": 50.9461
+    },
+    {
+      "xy": [
+        198221.0278,
+        534558.3449
+      ],
+      "lonLat": [
+        126.97990566,
+        37.41038554
+      ],
+      "distanceFromNWm": 675.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 51.9039,
+      "gridM": 49.1204,
+      "layerLevelsM": {
+        "Ground": 48.9704,
+        "Roads": 49.0904,
+        "Highway_Cover": 49.1554
+      },
+      "copernicusSurfaceM": 51.9057,
+      "skadiSurfaceM": 52.6766
+    },
+    {
+      "xy": [
+        198241.902,
+        534544.5874
+      ],
+      "lonLat": [
+        126.98014148,
+        37.41026162
+      ],
+      "distanceFromNWm": 700.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 53.2721,
+      "gridM": 49.4666,
+      "layerLevelsM": {
+        "Ground": 49.3166,
+        "Roads": 49.4366,
+        "Highway_Cover": 49.5016
+      },
+      "copernicusSurfaceM": 53.3249,
+      "skadiSurfaceM": 53.4907
+    },
+    {
+      "xy": [
+        198262.7762,
+        534530.8299
+      ],
+      "lonLat": [
+        126.98037729,
+        37.4101377
+      ],
+      "distanceFromNWm": 725.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 53.259,
+      "gridM": 49.7957,
+      "layerLevelsM": {
+        "Ground": 49.6457,
+        "Highway_Cover": 49.8307
+      },
+      "copernicusSurfaceM": 53.2712,
+      "skadiSurfaceM": 52.4611
+    },
+    {
+      "xy": [
+        198283.6503,
+        534517.0724
+      ],
+      "lonLat": [
+        126.98061311,
+        37.41001378
+      ],
+      "distanceFromNWm": 750.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 53.053,
+      "gridM": 49.9474,
+      "layerLevelsM": {
+        "Ground": 49.7974,
+        "Highway_Cover": 49.9824
+      },
+      "copernicusSurfaceM": 53.0811,
+      "skadiSurfaceM": 51.2568
+    },
+    {
+      "xy": [
+        198304.5245,
+        534503.3149
+      ],
+      "lonLat": [
+        126.98084892,
+        37.40988986
+      ],
+      "distanceFromNWm": 775.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 51.4132,
+      "gridM": 49.5977,
+      "layerLevelsM": {
+        "Ground": 49.4477,
+        "Highway_Cover": 49.6327
+      },
+      "copernicusSurfaceM": 51.4297,
+      "skadiSurfaceM": 51.207
+    },
+    {
+      "xy": [
+        198325.3987,
+        534489.5574
+      ],
+      "lonLat": [
+        126.98108474,
+        37.40976594
+      ],
+      "distanceFromNWm": 800.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 50.4284,
+      "gridM": 48.771,
+      "layerLevelsM": {
+        "Ground": 48.621,
+        "Highway_Cover": 48.806
+      },
+      "copernicusSurfaceM": 50.5122,
+      "skadiSurfaceM": 50.3148
+    },
+    {
+      "xy": [
+        198346.2729,
+        534475.7999
+      ],
+      "lonLat": [
+        126.98132055,
+        37.40964202
+      ],
+      "distanceFromNWm": 825.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 48.4058,
+      "gridM": 47.8425,
+      "layerLevelsM": {
+        "Ground": 47.6925,
+        "Highway_Cover": 47.8775
+      },
+      "copernicusSurfaceM": 48.443,
+      "skadiSurfaceM": 49.929
+    },
+    {
+      "xy": [
+        198367.147,
+        534462.0424
+      ],
+      "lonLat": [
+        126.98155636,
+        37.4095181
+      ],
+      "distanceFromNWm": 850.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.2998,
+      "gridM": 47.2776,
+      "layerLevelsM": {
+        "Ground": 47.1276,
+        "Highway_Cover": 47.3126
+      },
+      "copernicusSurfaceM": 47.3038,
+      "skadiSurfaceM": 50.0
+    },
+    {
+      "xy": [
+        198388.0212,
+        534448.2849
+      ],
+      "lonLat": [
+        126.98179217,
+        37.40939418
+      ],
+      "distanceFromNWm": 875.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.1899,
+      "gridM": 47.0988,
+      "layerLevelsM": {
+        "Ground": 46.9488,
+        "Highway_Cover": 47.1338
+      },
+      "copernicusSurfaceM": 47.1888,
+      "skadiSurfaceM": 49.449
+    },
+    {
+      "xy": [
+        198408.8954,
+        534434.5274
+      ],
+      "lonLat": [
+        126.98202798,
+        37.40927026
+      ],
+      "distanceFromNWm": 900.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.3465,
+      "gridM": 47.1787,
+      "layerLevelsM": {
+        "Ground": 47.0287,
+        "Highway_Cover": 47.2137
+      },
+      "copernicusSurfaceM": 47.3497,
+      "skadiSurfaceM": 49.0
+    },
+    {
+      "xy": [
+        198429.7696,
+        534420.7699
+      ],
+      "lonLat": [
+        126.98226379,
+        37.40914634
+      ],
+      "distanceFromNWm": 925.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 47.3097,
+      "gridM": 47.4645,
+      "layerLevelsM": {
+        "Ground": 47.3145,
+        "Highway_Cover": 47.4995
+      },
+      "copernicusSurfaceM": 47.3035,
+      "skadiSurfaceM": 49.2228
+    },
+    {
+      "xy": [
+        198450.7419,
+        534407.1635
+      ],
+      "lonLat": [
+        126.98250071,
+        37.40902377
+      ],
+      "distanceFromNWm": 950.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 48.1241,
+      "gridM": 48.1959,
+      "layerLevelsM": {
+        "Highway_Cover": 48.2309
+      },
+      "copernicusSurfaceM": 48.1105,
+      "skadiSurfaceM": 50.5183
+    },
+    {
+      "xy": [
+        198471.7867,
+        534393.6683
+      ],
+      "lonLat": [
+        126.98273844,
+        37.40890222
+      ],
+      "distanceFromNWm": 975.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 50.088,
+      "gridM": 49.6649,
+      "layerLevelsM": {
+        "Ground": 49.5149,
+        "Highway_Cover": 49.6999
+      },
+      "copernicusSurfaceM": 50.049,
+      "skadiSurfaceM": 52.6276
+    },
+    {
+      "xy": [
+        198492.8314,
+        534380.1731
+      ],
+      "lonLat": [
+        126.98297617,
+        37.40878066
+      ],
+      "distanceFromNWm": 1000.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 51.5164,
+      "gridM": 51.3897,
+      "layerLevelsM": {
+        "Ground": 51.2397,
+        "Highway_Cover": 51.4247
+      },
+      "copernicusSurfaceM": 51.511,
+      "skadiSurfaceM": 55.2077
+    },
+    {
+      "xy": [
+        198513.8761,
+        534366.6779
+      ],
+      "lonLat": [
+        126.98321391,
+        37.4086591
+      ],
+      "distanceFromNWm": 1025.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 52.4181,
+      "gridM": 52.8944,
+      "layerLevelsM": {
+        "Ground": 52.7444,
+        "Highway_Cover": 52.9294
+      },
+      "copernicusSurfaceM": 52.3573,
+      "skadiSurfaceM": 57.2246
+    },
+    {
+      "xy": [
+        198534.9208,
+        534353.1828
+      ],
+      "lonLat": [
+        126.98345164,
+        37.40853753
+      ],
+      "distanceFromNWm": 1050.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 53.8547,
+      "gridM": 54.411,
+      "layerLevelsM": {
+        "Ground": 54.261,
+        "Highway_Cover": 54.446
+      },
+      "copernicusSurfaceM": 53.8042,
+      "skadiSurfaceM": 58.578
+    },
+    {
+      "xy": [
+        198555.9655,
+        534339.6876
+      ],
+      "lonLat": [
+        126.98368937,
+        37.40841597
+      ],
+      "distanceFromNWm": 1075.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 55.64,
+      "gridM": 56.1796,
+      "layerLevelsM": {
+        "Ground": 56.0296,
+        "Highway_Cover": 56.2146
+      },
+      "copernicusSurfaceM": 55.63,
+      "skadiSurfaceM": 59.7311
+    },
+    {
+      "xy": [
+        198577.0103,
+        534326.1924
+      ],
+      "lonLat": [
+        126.9839271,
+        37.40829441
+      ],
+      "distanceFromNWm": 1100.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 58.5819,
+      "gridM": 57.9236,
+      "layerLevelsM": {
+        "Ground": 57.7736,
+        "Highway_Cover": 57.9586
+      },
+      "copernicusSurfaceM": 58.2256,
+      "skadiSurfaceM": 61.9346
+    },
+    {
+      "xy": [
+        198598.055,
+        534312.6973
+      ],
+      "lonLat": [
+        126.98416483,
+        37.40817285
+      ],
+      "distanceFromNWm": 1125.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 61.2591,
+      "gridM": 59.0828,
+      "layerLevelsM": {
+        "Ground": 58.9328,
+        "Highway_Cover": 59.1178
+      },
+      "copernicusSurfaceM": 61.1575,
+      "skadiSurfaceM": 65.1433
+    },
+    {
+      "xy": [
+        198619.0997,
+        534299.2021
+      ],
+      "lonLat": [
+        126.98440256,
+        37.40805129
+      ],
+      "distanceFromNWm": 1150.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 62.389,
+      "gridM": 60.5728,
+      "layerLevelsM": {
+        "Ground": 60.4228,
+        "Roads": 60.5428,
+        "Highway_Cover": 60.6078
+      },
+      "copernicusSurfaceM": 62.276,
+      "skadiSurfaceM": 67.7338
+    },
+    {
+      "xy": [
+        198640.1444,
+        534285.7069
+      ],
+      "lonLat": [
+        126.98464028,
+        37.40792972
+      ],
+      "distanceFromNWm": 1175.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 71.8582,
+      "gridM": 64.1407,
+      "layerLevelsM": {
+        "Ground": 63.9907,
+        "Highway_Cover": 64.1757
+      },
+      "copernicusSurfaceM": 71.87,
+      "skadiSurfaceM": 69.9967
+    },
+    {
+      "xy": [
+        198661.2155,
+        534272.2529
+      ],
+      "lonLat": [
+        126.98487831,
+        37.40780853
+      ],
+      "distanceFromNWm": 1200.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 76.6861,
+      "gridM": 69.2877,
+      "layerLevelsM": {
+        "Ground": 69.1377,
+        "Highway_Cover": 69.3227
+      },
+      "copernicusSurfaceM": 76.7063,
+      "skadiSurfaceM": 70.9515
+    },
+    {
+      "xy": [
+        198682.305,
+        534258.8278
+      ],
+      "lonLat": [
+        126.98511654,
+        37.4076876
+      ],
+      "distanceFromNWm": 1225.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 76.6131,
+      "gridM": 71.964,
+      "layerLevelsM": {
+        "Ground": 71.814,
+        "Highway_Cover": 71.999
+      },
+      "copernicusSurfaceM": 76.608,
+      "skadiSurfaceM": 70.7703
+    },
+    {
+      "xy": [
+        198703.3945,
+        534245.4028
+      ],
+      "lonLat": [
+        126.98535477,
+        37.40756667
+      ],
+      "distanceFromNWm": 1250.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 74.7599,
+      "gridM": 71.1992,
+      "layerLevelsM": {
+        "Ground": 71.0492,
+        "Highway_Cover": 71.2342
+      },
+      "copernicusSurfaceM": 74.7491,
+      "skadiSurfaceM": 71.7328
+    },
+    {
+      "xy": [
+        198724.484,
+        534231.9777
+      ],
+      "lonLat": [
+        126.985593,
+        37.40744573
+      ],
+      "distanceFromNWm": 1275.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 72.0615,
+      "gridM": 69.129,
+      "layerLevelsM": {
+        "Ground": 68.979,
+        "Highway_Cover": 69.164
+      },
+      "copernicusSurfaceM": 72.2453,
+      "skadiSurfaceM": 74.9874
+    },
+    {
+      "xy": [
+        198745.5735,
+        534218.5526
+      ],
+      "lonLat": [
+        126.98583123,
+        37.4073248
+      ],
+      "distanceFromNWm": 1300.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 67.8021,
+      "gridM": 67.8339,
+      "layerLevelsM": {
+        "Ground": 67.6839,
+        "Highway_Cover": 67.8689
+      },
+      "copernicusSurfaceM": 67.8039,
+      "skadiSurfaceM": 76.0899
+    },
+    {
+      "xy": [
+        198766.663,
+        534205.1276
+      ],
+      "lonLat": [
+        126.98606946,
+        37.40720386
+      ],
+      "distanceFromNWm": 1325.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 67.072,
+      "gridM": 68.4348,
+      "layerLevelsM": {
+        "Ground": 68.2848,
+        "Highway_Cover": 68.4698
+      },
+      "copernicusSurfaceM": 66.6427,
+      "skadiSurfaceM": 75.7179
+    },
+    {
+      "xy": [
+        198787.7457,
+        534191.6918
+      ],
+      "lonLat": [
+        126.98630761,
+        37.40708283
+      ],
+      "distanceFromNWm": 1350.0,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 71.9935,
+      "gridM": 69.9767,
+      "layerLevelsM": {
+        "Ground": 69.8267,
+        "Highway_Cover": 70.0117
+      },
+      "copernicusSurfaceM": 72.0092,
+      "skadiSurfaceM": 76.4137
+    },
+    {
+      "xy": [
+        198802.8371,
+        534182.0539
+      ],
+      "lonLat": [
+        126.98647808,
+        37.40699601
+      ],
+      "distanceFromNWm": 1367.9064,
+      "axisOffsetM": 0.0,
+      "archivedDsmM": 76.5115,
+      "gridM": 71.1018,
+      "layerLevelsM": {
+        "Ground": 70.9518,
+        "Garden_Walk": 71.0498,
+        "Highway_Cover": 71.1368
+      },
+      "copernicusSurfaceM": 76.4828,
+      "skadiSurfaceM": 77.6422
+    }
+  ],
+  "axis1591Note": "조서상 교장은 530m다. 시점과 종점이 미확인이라 더 긴 지도 선형 전체를 배경 지형 검토용으로 25m마다 표본화했다.",
+  "externalRawChecks": {
+    "checkedSha256": {
+      "15129902.zip": "92f0bf5338faafe8d7bb208f8275fa1af28029653d735a786cb3c5ed005aec24",
+      "15067637.data": "10e46e3c749e91c4aa6a9de41dff1d724b09dd355cd9c90e63c7f4181e62fe3e",
+      "skadi.hgt.gz": "50823f56c5b9574cd61d52ea1122a1377b922eb4ea568aff6da93b4e57dc59c8",
+      "cop.tif": "f530dd28308ecd6c5ceb0405dc1ffb7113bcafdec30d023de50f16dc433a274f",
+      "15129913.zip": "2e89e6d71396a9eea0b16bff03e95c643c6fb2e7a48b352324626c80118f318b"
+    },
+    "verifiedCopernicusGridValues": 28000,
+    "municipalMarks": {
+      "records": 343,
+      "nonzeroBseHgt": 342,
+      "closestId": 20150102,
+      "closestName": "CP42",
+      "nearestAxisDistanceM": 148.2043,
+      "distanceToJ104M": 161.815,
+      "controlsWithin80mOfJ104": 0
+    },
+    "facilitiesByLayer": {
+      "RDL_EVRD_AS": {
+        "count": 2,
+        "closestID": 1,
+        "minJ104M": 3577.2116,
+        "minAxisM": 3551.8278,
+        "within25mOfAxis": 0
+      },
+      "RDL_BRDG_AS": {
+        "count": 140,
+        "closestID": 1155,
+        "minJ104M": 99.6172,
+        "minAxisM": 44.6881,
+        "within25mOfAxis": 0
+      },
+      "RDL_CROS_PS": {
+        "count": 4,
+        "closestID": 1,
+        "minJ104M": 1023.9255,
+        "minAxisM": 1022.2639,
+        "within25mOfAxis": 0
+      },
+      "RDL_TRNL_AS": {
+        "count": 1,
+        "closestID": 1,
+        "minJ104M": 1399.4335,
+        "minAxisM": 796.6401,
+        "within25mOfAxis": 0
+      },
+      "RDL_UGRD_AS": {
+        "count": 12,
+        "closestID": 500203,
+        "minJ104M": 663.9012,
+        "minAxisM": 663.2638,
+        "within25mOfAxis": 0
+      }
+    },
+    "roadsArchive": {
+      "sha256": "92f0bf5338faafe8d7bb208f8275fa1af28029653d735a786cb3c5ed005aec24",
+      "shpTypeByLayer": {
+        "RDL_EVRD_AS": 5,
+        "RDL_BRDG_AS": 5,
+        "RDL_CROS_PS": 1,
+        "RDL_RBLN_LS": 3,
+        "RDL_RSMN_AS": 5,
+        "RDL_CTLR_LS": 3,
+        "RDL_BYCP_LS": 3,
+        "RDL_UGRD_AS": 5,
+        "RDL_TRNL_AS": 5
+      }
+    },
+    "demSheetCatalogue": [
+      {
+        "sheet": "안양040",
+        "source": "",
+        "year": 2001,
+        "grid": "10 m",
+        "heightReference": "",
+        "boundsAsListed": [
+          197390.0,
+          433280.0,
+          199880.0,
+          436330.0
+        ],
+        "matchesOldCentralBeltXY": true
+      },
+      {
+        "sheet": "안양040",
+        "source": "",
+        "year": 2002,
+        "grid": "10 m",
+        "heightReference": "",
+        "boundsAsListed": [
+          197390.0,
+          433280.0,
+          199880.0,
+          436330.0
+        ],
+        "matchesOldCentralBeltXY": true
+      },
+      {
+        "sheet": "안양040",
+        "source": "항공레이저측량",
+        "year": 2006,
+        "grid": "1mX1m",
+        "heightReference": "인천항의 평균해수면",
+        "boundsAsListed": [
+          197686.0,
+          433306.0,
+          200100.0,
+          434908.0
+        ],
+        "matchesOldCentralBeltXY": true
+      },
+      {
+        "sheet": "안양040",
+        "source": "항공레이저측량",
+        "year": 2009,
+        "grid": "1m X 1m",
+        "heightReference": "인천항의 평균해수면",
+        "boundsAsListed": [
+          197738.0,
+          433352.0,
+          200042.0,
+          436230.0
+        ],
+        "matchesOldCentralBeltXY": true
+      }
+    ],
+    "caution": "도엽명과 중부원점 북거리가 10만m 작은 옛 좌표 외곽을 함께 대조했다. 원시 지리좌표계 코드와 측량 변환은 확정하지 않았고 개별 표고를 도엽 기록에서 읽지 않았다.",
+    "rebuild": {
+      "footprints": 366,
+      "controlCount": 8,
+      "vertices": 28000,
+      "gridExact": true
+    }
+  },
+  "publicSources": [
+    {
+      "source": "경기도 과천시 도시기준점",
+      "url": "https://www.data.go.kr/data/15129913/fileData.do",
+      "date": "2026-06-25",
+      "limits": "BSE_HGT 좌표를 확인했다. 기준점 표고는 교량 위쪽 및 아래쪽 차도 표고를 한 쌍으로 측정한 자료가 아니다."
+    },
+    {
+      "source": "경기도 과천시 도로시설물",
+      "url": "https://www.data.go.kr/data/15129902/fileData.do",
+      "limits": "추가 ZIP의 고가도로 및 교량 도형은 1591 선형 인근 25m 이내에 없다. 다른 교량의 속성은 이식하지 않았다."
+    },
+    {
+      "source": "Copernicus GLO-30 DSM",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E126_00_DEM/Copernicus_DSM_COG_10_N37_00_E126_00_DEM.tif",
+      "date": "2022-05-09 원본 목록 기준",
+      "description": "https://documentation.dataspace.copernicus.eu/Data/Others/CCM.html",
+      "verticalReference": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM.html",
+      "limits": "EGM2008 기준의 표면 고도로 수목과 시설물이 포함될 수 있다. 원본 타일의 각도 격자와 로컬 보정값을 구분한다. 개별 지점 촬영일은 확인하지 못했다."
+    },
+    {
+      "source": "Mapzen Terrain Tiles, Skadi N37E126",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N37/N37E126.hgt.gz",
+      "description": "https://registry.opendata.aws/terrain-tiles/",
+      "attribution": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "limits": "1초각 공개 HGT를 별도 비교했다. 시점·기준면·기초 자료의 공통 여부를 개별 셀에서 검증하지 못했다. 두 자료의 차이로 차도와 상판의 높이차를 추정하지 않는다."
+    },
+    {
+      "source": "국토지리정보원 수치표고성과내역",
+      "sheet": "37612040",
+      "url": "https://www.data.go.kr/data/15067637/fileData.do",
+      "date": "2023-11-07",
+      "limits": "배포 CSV는 도엽별 자료 목록이다. 안양040의 1m 수치 격자 기록은 2006·2009년으로 교량 조서의 2017년 준공 전이다. 개별 관측점이나 LAS를 제공하지 않는다."
+    },
+    {
+      "source": "국토지리정보원 정밀도로지도",
+      "url": "https://www.data.go.kr/data/15059912/fileData.do",
+      "date": "2025-04-30",
+      "download": "https://map.ngii.go.kr/ms/map/NlipMap.do?tabGb=total",
+      "pageSha256": "31176e4b305b0253eedc7e0c3e687942e09d12e5f7c2e583808e28689c7338e6",
+      "limits": "도로·시설물의 3차원 자료 후보로 안내에는 별도 대용량 전송 프로그램이 명시돼 있다. 플랫폼 직접 요청은 HTTP 400을 반환해 해당 도로의 파일·촬영일·수직기준·상하부 좌표를 확인하지 못했다."
+    },
+    {
+      "source": "OpenTopography 점군 목록",
+      "url": "https://portal.opentopography.org/API/otCatalog?minx=126.972&miny=37.405&maxx=126.99&maxy=37.42&productFormat=PointCloud&detail=true&outputFormat=json",
+      "responseSha256": "d7cad3eefe722ce0177560ac2befb81838a877f93b8856a9e6143157e19616a2",
+      "limits": "조회창 내 PointCloud 응답의 Datasets 배열이 비어 있었다. 다른 기관의 LAS 자료 유무를 판정하지 않는다."
+    },
+    {
+      "source": "NASA CMR ICESat-2 ATL03 v007",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=ATL03&version=007&bounding_box=126.977,37.407,126.984,37.413&page_size=10",
+      "limits": "관측 궤적의 광역 검색 목록만 조회했다. 검색창과 자료 외곽이 겹쳐도 개별 광자가 교량을 관측했다는 증거는 없어 표고에 반영하지 않았다."
+    }
+  ],
+  "next": [
+    "현장 좌표계와 수직 기준을 명시한 준공 종단면도, 교대 및 교각 일람표, 과천대로 횡단 실측 표고를 먼저 확보한다.",
+    "정밀도로지도에서 상하부의 별도 3차원 도로 링크와 기준 좌표를 확인한다. 방음터널 외피와 상판을 구별하고, 차폐된 하부 노면은 별도의 지상 측량점으로 검증한다."
+  ]
+}

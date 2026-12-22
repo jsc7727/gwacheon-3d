@@ -1,0 +1,776 @@
+{
+  "B_12254": {
+    "view": "162 오월의햇살 정면의 겹친 박공과 크림색·회색 석재, 부분 X자 난간",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808030&pan=48&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300108370012",
+    "sign": "",
+    "note": "크림색 면의 왼쪽은 막힌 벽이다. 2·3층에 반복된 오른쪽 세로창 한 개와 한쪽 좁은 X자 난간만 남기고 r1의 왼쪽 추가 창을 제거했다. 회색 면의 가로창과 4층 창 두 개, 높은 박공 안 작은 난간, 1층 주차부 사이 유리와 우편함을 구분했다.",
+    "limits": "박공이 겹치는 깊이와 처마 단차를 실측하지 못했다. 보이는 앞쪽 테두리의 깊이, 타일 이음, 차고 구조와 우편함 수·위치는 추정이다. 도로에서 읽히지 않은 대장 이름과 상호는 넣지 않았다. 기단·외곽과 기존 충돌선은 유지했다. 실내나 주차 동선을 열지 않는다.",
+    "rearEvidence": "정면 양측의 빈터 너머 흰 상가·이웃 지붕은 이 도형에 적용하지 않았다. 북동쪽 후면, 동쪽 홈과 양측 개구는 기존 표현을 유지하되 상부 창 높이를 새 처마 안으로 제한했다.",
+    "gis": {
+      "address": "과천대로6나길 162",
+      "register": "1000000000000002638562",
+      "pnu": "4129010300108370012",
+      "floors": 4,
+      "height": 14.85,
+      "groundM": 52.0647,
+      "areaM2": 137.329,
+      "registeredLotM2": 220.0,
+      "cadastralLotM2": 219.958849,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        14,
+        10
+      ],
+      "wallChain": [
+        [
+          100.782,
+          -147.566
+        ],
+        [
+          109.798,
+          -152.369
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 원기단 사이의 차이에 맞춰 외장 하단을 내렸다. 실제 현장에서 문턱·경사를 측량하지 않았다.",
+      "relativeRangeM": [
+        -0.499742,
+        -0.399728
+      ],
+      "basis": "가운데 유리문과 좌우 주차부 기둥은 각각 현행 지표를 따른다. 기단 지반 표고 52.0647m는 고정했다."
+    },
+    "otherViews": [
+      [
+        "거리 쪽 입면 48° / -12°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=48&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 쪽 입면 28° / 0°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=28&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,28,14,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300108370012"
+      ],
+      [
+        "네이버 위성지도 위치 대조용",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135762.707,4496524.996,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조용",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496396&urlY=1086515&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "주소와 사용승인일 재게시",
+        "2026-12-17 대조",
+        "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/162"
+      ],
+      [
+        "낮은 박공과 실제 창 수",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=48&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "왼쪽 창의 부분 X자 난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=28&tilt=-37&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "두 겹 흰 테두리와 회색 입면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=64&tilt=-37&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 정면 외장 보완",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,28,14,80,Float"
+      ]
+    ],
+    "webSnapshots": [
+      {
+        "url": "https://heyzip.kr/building/4129010300108370012",
+        "sha256": "a94b2e77dfea15089561e064142ac9ee678122c8f7b83ed3138fac699b45ccd1"
+      }
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "may-front",
+          "Ground",
+          [
+            99.18,
+            -161.44,
+            2.18
+          ],
+          [
+            105.21,
+            -150.11,
+            3.89
+          ],
+          19,
+          [
+            -0.51,
+            -0.87,
+            1.3
+          ]
+        ],
+        [
+          "may-entrance",
+          "Ground",
+          [
+            102,
+            -156.15,
+            -2.04
+          ],
+          [
+            105.21,
+            -150.11,
+            -1.45
+          ],
+          22,
+          [
+            -0.78,
+            -0.67,
+            1.27
+          ]
+        ],
+        [
+          "may-corner",
+          "Ground",
+          [
+            94.32,
+            -152.19,
+            3.12
+          ],
+          [
+            101.01,
+            -147.86,
+            3.56
+          ],
+          23,
+          [
+            -0.89,
+            -0.52,
+            1.27
+          ]
+        ],
+        [
+          "may-rail",
+          "Ground",
+          [
+            101.78,
+            -156.84,
+            5.51
+          ],
+          [
+            105.21,
+            -150.11,
+            5.3
+          ],
+          28,
+          [
+            -0.44,
+            -0.88,
+            1.28
+          ]
+        ],
+        [
+          "may-roof",
+          "Ground",
+          [
+            99.75,
+            -157.62,
+            20.18
+          ],
+          [
+            108.45,
+            -143.94,
+            9.81
+          ],
+          26,
+          [
+            -0.65,
+            -0.59,
+            1.37
+          ]
+        ]
+      ],
+      "check": [
+        "지상 여덟 꼭짓점과 동쪽 홈 보존, 삼각형 박공 뒤 평평한 벽과 옛 설비가 남지 않는지 확인",
+        "왼쪽 작은 박공과 큰 박공, X자 난간과 가로창 높이",
+        "유리문·우편함과 주차부 두 곳의 지표 접지, 실제 실내 연결은 보류",
+        "낮은 박공과 실제 창 수",
+        "왼쪽 창의 부분 X자 난간",
+        "두 겹 흰 테두리와 회색 입면"
+      ]
+    },
+    "roofPhoto": "앞쪽 낮은 크림색 박공 테두리가 뒤 회색 박공의 왼쪽 일부를 가린다. 기존 r1의 두 용마루를 유지하는 방식으로 수평 단면 위치와 처마를 수정했다. 기단 위 왼쪽 10.894→12.681m, 두 박공 사이 11.358m, 오른쪽 14.85→12.073m는 대장 최고점을 제외하고 추정이다. 뒤쪽 연장과 동측 홈 부근의 처리도 추정이다.",
+    "estimatesM": {
+      "eave": 10.894,
+      "leftPeak": 12.681,
+      "rightPeak": 14.85,
+      "crossRailDepth": 0.474,
+      "garageJambDepth": 0.324,
+      "rightEave": 12.073
+    },
+    "roofRevision": {
+      "previous": "Roof_Roof2",
+      "replacement": "Roof_Zinc",
+      "groundRingIds": [
+        14,
+        10,
+        9,
+        11,
+        5,
+        4,
+        3,
+        15
+      ],
+      "observedSplitFraction": 0.487,
+      "removedGenericEquipment": [
+        "Concrete",
+        "Frame",
+        "Shade",
+        "Steel"
+      ],
+      "stationFractions": [
+        0,
+        0.293,
+        0.487,
+        0.676,
+        1
+      ],
+      "heightsM": [
+        10.894,
+        12.681,
+        11.358,
+        14.85,
+        12.073
+      ],
+      "limits": "박공 윤곽의 비례 추정이다. 측면 깊이와 실제 지붕 굴곡은 미확인이다."
+    },
+    "candidateCheck": {
+      "lotOutsideM2": 0.0,
+      "lotClearanceM": 0.61401,
+      "guardedBasePoints": 8,
+      "centroidEPSG5186": [
+        198558.451,
+        534606.06
+      ],
+      "titleHeightM": 14.85,
+      "estimatedGradeM": 52.0647,
+      "emittedTopM": 14.85,
+      "numericTrianglesWithoutText": 2915,
+      "requestedLetters": [],
+      "profile": "may_two_gables",
+      "unchangedGroups": [
+        "Foundation_Stone"
+      ],
+      "terrainSamples": 263,
+      "relativeGroundRangeM": [
+        -0.499742,
+        -0.399728
+      ],
+      "newProjectionStreetGapM": 1.0578,
+      "intersectingBuildings": [],
+      "sourceSHA256": "31cad2308a0d09f99f35d1c553f3ff2c31495ab10cd44068fa8d1ab53005981a"
+    },
+    "referenceUpdate": {
+      "checked": "2026-12-17",
+      "usageApprovalReported": "2023-11-09",
+      "repostedAreas432M2": [
+        76.6,
+        109.6,
+        109.6
+      ],
+      "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+      "publicPages": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108370012",
+          "sha256": "fd1b89aeb26c9153c3945293155bca01659dcd1113e0168785247348f5a7be2d",
+          "bytes": 67023
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/162",
+          "sha256": "3a7c08f56715fd3cba853bba975d8fc67a17525964ea3695cbc2335a9aa8b709",
+          "bytes": 140777
+        }
+      ],
+      "street": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211808030&pan=48&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "낮은 박공과 실제 창 수",
+          "sha256": "ae0133f3ad60ba2969fdf93b4d5bf0e3d2a9e000d859a79dea7a9ceeebf26112"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808030&pan=28&tilt=-37&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "왼쪽 창의 부분 X자 난간",
+          "sha256": "ad8a8a787f77ef2f2fc96d25910c0fa7ace796e42d49b02811dc3ed85d59600c"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808030&pan=64&tilt=-37&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "두 겹 흰 테두리와 회색 입면",
+          "sha256": "e47d12ee880fca72e08bad840c8d3b865da8c04dfc540c8af2935d13b87e0e9c"
+        },
+        {
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,28,14,80,Float",
+          "month": "2026-04",
+          "scope": "정면 비례와 저층 기둥",
+          "sha256": "05b94868fa0401f9fdab10ef9eb7864184d0c94d00df818c368bc51b420fb8a4"
+        }
+      ]
+    }
+  },
+  "B_12057": {
+    "view": "161의 북동측 주차 입면과 남서쪽으로 추정한 d.YOFFI 상가 면",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 · 방문기 2026-07-26 게시",
+    "url": "https://map.kakao.com/?panoid=1211808030&pan=190&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300108410001",
+    "sign": "161 · d.YOFFI",
+    "note": "북동측은 161 표찰을 그대로 두고 갈색 문틀과 금속 차양의 마디, 문 왼쪽 우편함과 꼭대기 오각형 난간 개구를 보강했다. 반대쪽 점포 방문 사진에서 d.YOFFI 정면 글자와 매단 검은 돌출판, 별도 유리 두 구획, 밝은 가로 줄눈과 2층 세로 골 판넬이 보인다. 남서측 9→4에 이 두 층만 적용했다.",
+    "limits": "점포 방위·두 구획의 폭·상부 창 끝·표지 서체와 색·깊이는 추정이다. 방문기 게시일과 촬영일은 다를 수 있다. 3층 이상 후면과 측면은 기존 추정 표현이다. 광고물·고객 사진과 우편 정보는 포함하지 않았다. 기단·외곽과 기존 충돌선은 유지했다. 실내나 주차 동선을 열지 않는다.",
+    "rearEvidence": "2026-07-26 게시 방문기 사진 2·3과 장소 태그의 주소 161을 함께 확인했다. 장소 태그를 EPSG:5186으로 변환한 지점은 건물 중심과 0.0038m 차이다. 이는 건물 연결 근거이며 촬영 위치·방위를 보장하지 않는다. 북동측 주차 입면을 제외하고 양옆에 157·163번지가 있는 배치, 점포 전면 보도와 폭을 비교해 10.470m 남서면으로 추정했다.",
+    "gis": {
+      "address": "과천대로6나길 161",
+      "register": "1000000000000003022179",
+      "pnu": "4129010300108410001",
+      "floors": 4,
+      "height": 14.33,
+      "groundM": 51.1899,
+      "areaM2": 167.525,
+      "registeredLotM2": 251.0,
+      "cadastralLotM2": 250.756951,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        17,
+        15
+      ],
+      "wallChain": [
+        [
+          101.857,
+          -163.636
+        ],
+        [
+          94.209,
+          -159.496
+        ]
+      ],
+      "candidateRearEdgeVertexIds": [
+        9,
+        4
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 원기단 사이의 차이에 맞춰 외장 하단을 내렸다. 실제 현장에서 문턱·경사를 측량하지 않았다.",
+      "relativeRangeM": [
+        -0.359156,
+        -0.046908
+      ],
+      "basis": "남서 점포와 북동측 문틀·개구·기둥 모두 지표 삼각형을 조회했다. 기단 표고 51.1899m는 유지했다."
+    },
+    "otherViews": [
+      [
+        "거리 쪽 입면 190° / -12°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=190&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 쪽 입면 208° / 0°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=208&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,208,14,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300108410001"
+      ],
+      [
+        "네이버 위성지도 위치 대조용",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135744.952,4496492.213,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조용",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496361&urlY=1086450&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "디요피 홍보물과 가격표 · 입점 주소 대조용",
+        "2026-12-16 열람",
+        "https://daejeon.ferrorium.com/p/hair/2005202216"
+      ],
+      [
+        "주소와 사용승인일 재게시",
+        "2026-12-17 대조",
+        "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/161"
+      ],
+      [
+        "161 표찰과 문틀·저층 주차",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=190&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상층 박공 안 난간 개구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=208&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상층 경사와 옆집 경계",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808030&pan=173&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 정면 외장 보완",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,-152,14,80,Float"
+      ],
+      [
+        "점포 방문 사진 2·3의 d.YOFFI 및 두 유리면",
+        "2026-07-26 게시",
+        "https://m.blog.naver.com/ekdms0137/224358637559"
+      ]
+    ],
+    "webSnapshots": [
+      {
+        "url": "https://heyzip.kr/building/4129010300108410001",
+        "sha256": "9a4c7603bb7fd7ba2993949b183b1eac17de9d152850dc7041db82274868b2d2"
+      },
+      {
+        "url": "https://daejeon.ferrorium.com/p/hair/2005202216",
+        "sha256": "26777782e684d25b704e2c3af753bac6dfbec6909798e50127ac69acfb64b0ee"
+      }
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "lane161-front",
+          "Ground",
+          [
+            104.22,
+            -150.13,
+            1.97
+          ],
+          [
+            98.11,
+            -161.43,
+            2.31
+          ],
+          22,
+          [
+            0.65,
+            0.74,
+            1.31
+          ]
+        ],
+        [
+          "lane161-walk",
+          "Ground",
+          [
+            101.37,
+            -155.41,
+            -2.0
+          ],
+          [
+            98.11,
+            -161.43,
+            -2.27
+          ],
+          22,
+          [
+            0.79,
+            0.52,
+            1.29
+          ]
+        ],
+        [
+          "lane161-top",
+          "Ground",
+          [
+            104.12,
+            -152.54,
+            7.64
+          ],
+          [
+            98.25,
+            -161.48,
+            6.1
+          ],
+          26,
+          [
+            0.56,
+            0.88,
+            1.35
+          ]
+        ],
+        [
+          "lane161-corner",
+          "Ground",
+          [
+            93.09,
+            -151.61,
+            3.64
+          ],
+          [
+            94.41,
+            -159.44,
+            1.5
+          ],
+          22,
+          [
+            -0.23,
+            0.87,
+            1.22
+          ]
+        ],
+        [
+          "lane161-store",
+          "Ground",
+          [
+            85.25,
+            -187.16,
+            -1.86
+          ],
+          [
+            90.828,
+            -177.437,
+            -1.02
+          ],
+          25,
+          [
+            -0.55,
+            -0.72,
+            1.42
+          ]
+        ],
+        [
+          "lane161-blade",
+          "Ground",
+          [
+            94.54,
+            -184.06,
+            -1.93
+          ],
+          [
+            94.148,
+            -179.25,
+            -0.84
+          ],
+          25,
+          [
+            0.32,
+            -0.93,
+            1.35
+          ]
+        ]
+      ],
+      "check": [
+        "161 표찰과 검은 처마 및 유리문, 두 주차 개구의 접지",
+        "회갈색 띠와 흰 벽돌, 왼쪽 세로창 두 줄과 큰 창의 환기부",
+        "4층 난간·경사진 두겁의 접합과 기존 용마루·측면 보존",
+        "161 표찰과 문틀·저층 주차",
+        "상층 박공 안 난간 개구",
+        "상층 경사와 옆집 경계",
+        "방문 사진의 점포 방향 재확인. 기존 161 표찰과 후면의 두 글자 그룹·돌출판 가림 및 간섭 대조"
+      ]
+    },
+    "roofPhoto": "원본 아연색 경사면은 현재 도로 쪽에서 단일 경사로 보인다. 실사진에는 정면 박공과 난간이 보이므로 내부의 난간 달린 작은 오각형 개구를 부착했다. 실제 용마루 방향, 우측 후퇴와 지붕 설비는 추정 보류다.",
+    "estimatesM": {
+      "entranceDepth": 0.435,
+      "canopyDepth": 0.742,
+      "slitWidth": 0.396,
+      "railProjection": 0.452
+    },
+    "candidateCheck": {
+      "lotOutsideM2": 0.0,
+      "lotClearanceM": 0.15555,
+      "guardedBasePoints": 9,
+      "centroidEPSG5186": [
+        198544.326,
+        534580.101
+      ],
+      "titleHeightM": 14.33,
+      "estimatedGradeM": 51.1899,
+      "emittedTopM": 13.28014,
+      "numericTrianglesWithoutText": 5337,
+      "requestedLetters": [
+        [
+          "161",
+          "Obsidian"
+        ],
+        [
+          "d.YOFFI",
+          "PearlWhite"
+        ],
+        [
+          "d.YOFFI",
+          "Alu"
+        ],
+        [
+          "d.YOFFI",
+          "Alu"
+        ]
+      ],
+      "profile": "lane161_white_brick",
+      "unchangedGroups": [
+        "Foundation_Stone",
+        "Roof_Zinc"
+      ],
+      "terrainSamples": 488,
+      "relativeGroundRangeM": [
+        -0.359156,
+        -0.046908
+      ],
+      "newProjectionStreetGapM": 1.3048,
+      "intersectingBuildings": [],
+      "sourceSHA256": "31cad2308a0d09f99f35d1c553f3ff2c31495ab10cd44068fa8d1ab53005981a"
+    },
+    "referenceUpdate": {
+      "checked": "2026-12-17",
+      "usageApprovalReported": "2024-01-17",
+      "repostedAreas432M2": [
+        96.7,
+        143.3,
+        144.5
+      ],
+      "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+      "publicPages": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108410001",
+          "sha256": "396325f2adba30e5e4bb64b45c7f340dbee57dadf783494eb787503297ed96dd",
+          "bytes": 68462
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/161",
+          "sha256": "9d9aeef28faad3438aa4b99ab0f9d7b75afb25d96478a6da220264e22cb4e5ca",
+          "bytes": 140340
+        },
+        {
+          "url": "https://daejeon.ferrorium.com/p/hair/2005202216",
+          "sha256": "1a644793fe6a639181f47e6ee6786edd421076f5254674866d6c450f30ac889d",
+          "bytes": 125608
+        }
+      ],
+      "street": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211808030&pan=190&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "161 표찰과 문틀·저층 주차",
+          "sha256": "f793198465629f22ca11039cb04cac5cb7f606574931cdf744fe676da7fa680f"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808030&pan=208&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "상층 박공 안 난간 개구",
+          "sha256": "9a3a5a88fd59b8e883abc650b81330b4f96b4e094f3072dbe8c7dc4a6804536a"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808030&pan=173&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "상층 경사와 옆집 경계",
+          "sha256": "1f2fe15de48d247977e0fa68d96eddc2bd1a128cd736bd2706d9e178a297d463"
+        },
+        {
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mIDNgy_SHW4YzUqmdjOsXA,-152,14,80,Float",
+          "month": "2026-04",
+          "scope": "정면 비례와 저층 기둥",
+          "sha256": "ffd3593051fbe8371febc73378351b5eac77f201c41e79caac8ca9f8cfa0dfbd"
+        }
+      ],
+      "shopPhotos": [
+        {
+          "url": "https://m.blog.naver.com/ekdms0137/224358637559",
+          "pageSHA256": "8a37227db6f39e493fbab6d6e143e7f9dd95e27a59a669ddd817e91af521743f",
+          "published": "2026-07-26",
+          "capture": null,
+          "index": 2,
+          "imageSHA256": "caddbc31f7790d4278c9ae65001567373f626d279f2c7d2678a77131faea2493",
+          "bytes": 105044,
+          "read": "정면 문구와 왼쪽 구획"
+        },
+        {
+          "url": "https://m.blog.naver.com/ekdms0137/224358637559",
+          "pageSHA256": "8a37227db6f39e493fbab6d6e143e7f9dd95e27a59a669ddd817e91af521743f",
+          "published": "2026-07-26",
+          "capture": null,
+          "index": 3,
+          "imageSHA256": "3c42352f4ca084ed9659bd00000a5e5a8432222e3d6be3ff98a61c674e8c8dbc",
+          "bytes": 220522,
+          "read": "오른쪽 유리문과 돌출 글자, 상층 일부"
+        }
+      ]
+    }
+  }
+}

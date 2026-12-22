@@ -1,0 +1,32 @@
+{
+  "trianglesSimulated": 6488,
+  "minAreaM2": 4.891987919108942e-05,
+  "highestNewM": 14.85200023651123,
+  "minGroundOffsetM": -0.012001885938591528,
+  "within20mm": 740,
+  "keep": [
+    "B_13531_Equipment_Concrete",
+    "B_13531_Equipment_Frame",
+    "B_13531_Equipment_Shade",
+    "B_13531_Equipment_Steel",
+    "B_13531_Foundation_Stone",
+    "B_13531_Roof_Roof2"
+  ],
+  "signs": [
+    [
+      "16",
+      "Frame",
+      4.79,
+      1.155,
+      0.39,
+      0.208,
+      0.129
+    ]
+  ],
+  "nearestRoadM": 1.908870545038344,
+  "otherBuildings": {
+    "B_13274": 1.032171045253784,
+    "B_14034": 5.098437728864274,
+    "B_12235": 3.5573169923603247
+  }
+}

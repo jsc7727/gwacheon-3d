@@ -1,0 +1,170 @@
+{
+  "use": "웹 전체 지도 Ground의 약한 색상 보정 전용. 지목과 계획은 실측 피복·포장·수목 분포나 공원 개장 여부를 보증하지 않는다.",
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "extentLocalEN": [
+    -1024,
+    -1024,
+    1024,
+    1024
+  ],
+  "extractionEN": [
+    197600,
+    533950,
+    199300,
+    535500
+  ],
+  "groundLocalEN": [
+    -870.0,
+    -820.0,
+    870.0,
+    770.0
+  ],
+  "pixelMetres": 2,
+  "size": [
+    1024,
+    1024
+  ],
+  "pixelCentre": "0부터 센 열 c, 행 r의 지역 좌표는 동 -1023 + 2c, 북 1023 - 2r. 위쪽이 북쪽이다.",
+  "classValues": {
+    "0": "미분류·범위 밖·보호 영역",
+    "80": "대지",
+    "160": "전·답",
+    "210": "지적 공원 또는 LH 계획 공원·녹지",
+    "255": "임야"
+  },
+  "parcelSuffix": {
+    "대": 80,
+    "전": 160,
+    "답": 160,
+    "공": 210,
+    "임": 255
+  },
+  "sourceParcelCounts": {
+    "공": 28,
+    "과": 8,
+    "구": 78,
+    "답": 400,
+    "대": 516,
+    "도": 950,
+    "목": 13,
+    "묘": 1,
+    "수": 90,
+    "유": 1,
+    "임": 352,
+    "잡": 18,
+    "전": 530,
+    "주": 6,
+    "차": 21,
+    "창": 12,
+    "천": 24,
+    "철": 23,
+    "체": 1,
+    "학": 3
+  },
+  "sources": [
+    {
+      "file": "source/15144894.zip",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "date": "2026-07-27",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do"
+    },
+    {
+      "file": "source/15146680.zip",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    },
+    {
+      "file": "source/15145195.zip",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "file": "source/15145144.zip",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "file": "source/15129912.zip",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "date": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "file": "source/lh-open-space.json",
+      "sha256": "f217dfccc8dcb259a51b59296716554a9724480438839b8f7fc3ccc76ecdd6d3",
+      "plan": [
+        {
+          "title": "LH 과천지식정보타운 단독주택용지 공급공고 BN-0007445 별첨 02 토지이용계획(변경)도 15차",
+          "date": "2026-05-04",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+          "download": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66082821",
+          "sha256": "72a5de728150e8c292aa2ebebfdc4f3ca69a66843f78a3dd136eacd492630a63",
+          "use": "공원·완충녹지·경관녹지·연결녹지·보행자도로 HATCH 경계. 원호를 최대 현고 2mm로 분할한 뒤 검토 범위로 자르고 1cm 단위로 정리했다. 도면의 개별 handle은 대조용이다."
+        },
+        {
+          "title": "국토교통부고시 제2026-135호 과천지식정보타운 공공주택지구 지구계획 변경(15차) 승인",
+          "date": "2026-03-17",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+          "download": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66082839",
+          "sha256": "47033af1bac418a550b61017edcd6c9767cb277d929379c47e91246ab27084c9",
+          "use": "법정 변경 시점과 보행자도로 항목 확인. 도면의 폭 등급은 현장 실측값으로 사용하지 않는다."
+        }
+      ]
+    }
+  ],
+  "generatedSha256": {
+    "map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "river-bridges.wkb": "a43f54f5134707559e1dc5fbe7f7c1c03104fc80f1aebbc08b5bff3aa443aff3",
+    "river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414"
+  },
+  "rules": [
+    "도시 추출 직사각형과 20m 확장 지형에 한정한다. 고시된 지구 경계가 아니다. 지형 바깥은 0이다.",
+    "과천시 LP_PA_BBND 지번 끝 지목과 픽셀 중심의 교차를 사용한다. 분류가 겹치거나 천·구 등 지정 외 지목이면 0이다.",
+    "LH 15차 계획의 공원과 녹지는 분류된 필지에서만 210으로 합친다. 보행자도로는 녹지로 간주하지 않는다.",
+    "건물 435개와 보완 도로·고속도로 덮개를 포함한 도로 합집합, 보도, 하천 구간을 우선 제외한다. 외곽 20m에는 원본 건물·실폭도로·보도면을 적용한다.",
+    "제외 도형에서 2m 화소 반대각선보다 약간 넓은 1.42m 이내를 0으로 둔다. 경계가 좁은 지목은 사라질 수 있다. 높이·충돌·보행·수면에는 쓰지 않는다."
+  ],
+  "checks": {
+    "buildings": 435,
+    "centreHitsAfterExclusion": {
+      "buildings": 0,
+      "roads": 0,
+      "paving": 0,
+      "riverCorridor": 0,
+      "collar": 0
+    },
+    "removedPixelsInOrder": {
+      "buildings": 63602,
+      "roads": 31908,
+      "paving": 44,
+      "riverCorridor": 6283,
+      "collar": 869
+    },
+    "ambiguousParcelPixels": 62,
+    "lhChangedPixelsKept": 45698,
+    "pixelCounts": {
+      "0": 750005,
+      "80": 74620,
+      "160": 80411,
+      "210": 53841,
+      "255": 89699
+    }
+  },
+  "output": {
+    "path": "apps/web/overview-land.png",
+    "format": "PNG grayscale 8-bit",
+    "bytes": 32414,
+    "sha256": "cc3a0a51f8258e8f970d4548ee74a374aa950bb01bc934aba5d8254a0c1d5082",
+    "pixelSha256": "f959c5b9b7d27e9e4821fd480850142cdc32065ad7bea7d3dd074692b7608b75"
+  }
+}

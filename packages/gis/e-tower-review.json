@@ -1,0 +1,252 @@
+{
+  "B_12732": {
+    "url": "https://map.kakao.com/?panoid=1211805210&pan=161&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.pnctech.com/location.pnc",
+    "scope": "visible",
+    "view": "북측 유리 입면·테라스, 서측 로비 간판과 유리 양문, 남서쪽 코너와 남측의 가로 외장·환기구",
+    "date": "카카오 2026-06 · 피앤씨테크 본사 이전 안내 2024-08-28 · KRX 반기보고서 2026-08-14",
+    "sign": "과천 E타워",
+    "note": "과천대로7길 68은 피앤씨테크의 본사 안내 주소다. 교차로에서 남쪽을 향한 로드뷰 오른쪽의 E타워를 왼쪽 디엠과 구분했다. 북측 상부의 세 부분으로 나뉜 사각 띠와 후퇴한 가운데 면, 중상부 창을 두른 흰 테두리, 저층의 어두운 유리 두 층과 흰 가로띠 두 개, 검은 난간과 테라스 식재, 정면 중앙 부근의 어두운 돌출 입구와 서측의 흰 기둥을 참고했다. 서측의 두 긴 유리면 사이에는 지도에 있는 꺾임을 유지했다. 7길 서측의 두 번째 촬영점에서 확인한 과천 E타워 표기를 피앤씨테크 주소 및 반기보고서와 대조하고 유리 양문 오른쪽의 후퇴한 입구와 흰 사각 테두리, 긴 화단을 표현했다. 남서쪽에서 보이는 두 층 높이의 유리 모서리, 수평 줄눈 외벽 사이 좁은 청색 수직창, 중앙 유리 핀과 오른쪽 큰 백색 프레임, 환기 루버와 하부의 좁은 창 다섯 개를 구분했다.",
+    "limits": "대장 기준 15층과 71.1m, 지도 외곽, 기단과 기존 옥상 6개 영역은 그대로 둔다. 북측 상단의 작은 영문 표기는 판독하지 못했다. 입구와 흰 외피·글자 치수, 화단 깊이, 걸쳐 보이는 남쪽 유리띠 및 환기구의 정확한 위치는 추정이다. 피앤씨테크의 본사 이미지는 조감도로 보이며 외관 형식과 방향만 비교했다. 창호 수와 간격, 띠와 테라스 높이, 입구 문짝과 위치, 난간과 식재 밀도는 추정이다. 중간 후퇴부는 지붕을 자르지 않고 외장 깊이만 달리한다. 동측과 가려진 남측의 세부는 미확인이다. 건물 내부나 실제 출입 동선은 확인하지 않았다.",
+    "estimatesM": {
+      "terraceLevel": 10.42,
+      "crownBand": 1.56,
+      "entranceCanopyProjection": 1.78,
+      "terraceProjection": 1.29,
+      "westSignWidth": 3.825,
+      "westSignCentreHeight": 4.321,
+      "westPlanterDepth": 0.569
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "북·서측과 남쪽 코너의 저층 유리·입구를 지표 삼각망에 맞추고 기단 원점과 표고를 유지했다. 모형에서 화단이 실폭도로와 겹치지 않도록 외곽을 출입부 벽에서 1.073m 안쪽으로 조정했다.",
+      "limits": "문턱과 보도 경사, 화단의 실제 경계는 미측량이다. 필로티 내부와 차량 출입구는 확인하지 않았다.",
+      "sampleMaxSpacingM": 0.16,
+      "baseEmbedM": 0.021
+    },
+    "edgeTrace": {
+      "source": "generated/meshes.json",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "northVertexIds": [
+        5,
+        25
+      ],
+      "westVertexIds": [
+        25,
+        23,
+        22
+      ],
+      "stepVertexIds": [
+        22,
+        19
+      ],
+      "returnVertexIds": [
+        19,
+        18
+      ],
+      "northLengthM": 39.328,
+      "westLengthM": 23.783,
+      "stepLengthM": 1.136,
+      "returnLengthM": 8.23,
+      "orientation": "지도 중심점 차이로 디엠 B_12651은 E타워보다 동쪽으로 39.51m, 남쪽으로 12.70m에 있다. 남남동을 바라볼 때 디엠은 왼쪽에 보인다.",
+      "southVertexIds": [
+        18,
+        15,
+        14,
+        10
+      ],
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+    },
+    "referencesSha256": {
+      "https://www.pnctech.com/file/place/20240829015747_49941.jpg": "8b6e40279884b0956ed7a3e4db0e7a62c01646dfac064a1e6663642f96a69dc9",
+      "https://www.pnctech.com/file/news/editor/20240828134346_32125.png": "5a031083b8389ea0cc3a0b314fb1e67ad7ee2add5193c2ac4767810eb587d86d"
+    },
+    "otherViews": [
+      [
+        "교차로에서 북측 띠와 서측 테라스 관찰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805210&pan=161&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "저층 유리와 돌출 입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805210&pan=161&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "피앤씨테크 본사 주소와 외관 조감도",
+        "제작 시점 미확인",
+        "https://www.pnctech.com/location.pnc"
+      ],
+      [
+        "피앤씨테크 본사 이전 공지와 위치 약도",
+        "2024-08-28",
+        "https://www.pnctech.com/newsView.pnc?idx=38"
+      ],
+      [
+        "기존 옥상 6개 구역 판독 자료",
+        "영상 시점 미확인",
+        "https://map.naver.com/p?c=14135034.649,4497343.600,18,0,0,1,dh"
+      ],
+      [
+        "서측 표지와 짧은 입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805191&pan=105&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남서쪽 유리와 남측 가로 외장",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805179&pan=39&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천대로7길 68과 과천E타워 명칭 대조",
+        "2026-08-14",
+        "https://kind.krx.co.kr/external/2026/08/14/003258/20260814011493/11012.htm"
+      ]
+    ],
+    "rearEvidence": "남서쪽에서 남측 18→15와 15→14, 14→10 세 구간의 일부를 관찰했다. 좁은 유리띠 수와 후퇴부 깊이는 추정이며 동측은 미확인이다.",
+    "obstacles": [
+      [
+        [
+          -492.8181,
+          499.4746
+        ],
+        [
+          -493.492,
+          497.3132
+        ],
+        [
+          -494.0352,
+          497.4826
+        ],
+        [
+          -493.3613,
+          499.644
+        ]
+      ]
+    ],
+    "additionalObservations": [
+      {
+        "provider": "Kakao",
+        "date": "2026-06",
+        "panoId": "1211805191",
+        "pan": 105,
+        "tilt": -10,
+        "url": "https://map.kakao.com/?panoid=1211805191&pan=105&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "localCameraEstimate": [
+          -502,
+          504.4
+        ],
+        "crs": "EPSG:5186",
+        "origin": [
+          198450,
+          534750
+        ],
+        "exposedEdgeIds": [
+          19,
+          18
+        ],
+        "limit": "지도 링크 리디렉션 좌표를 환산한 시점 근사치다. 보이는 구간은 건물 외곽선에서 투영한 면과 대조했으며 카메라 실측점이 아니다."
+      },
+      {
+        "provider": "Kakao",
+        "date": "2026-06",
+        "panoId": "1211805179",
+        "pan": 39,
+        "tilt": -18,
+        "url": "https://map.kakao.com/?panoid=1211805179&pan=39&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "localCameraEstimate": [
+          -508.4,
+          465.2
+        ],
+        "crs": "EPSG:5186",
+        "origin": [
+          198450,
+          534750
+        ],
+        "exposedEdgeIds": [
+          18,
+          15,
+          14,
+          10
+        ],
+        "limit": "지도 링크 리디렉션 좌표를 환산한 시점 근사치다. 보이는 구간은 건물 외곽선에서 투영한 면과 대조했으며 카메라 실측점이 아니다."
+      }
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "views": [
+        [
+          "Ground",
+          [
+            -502,
+            504.4,
+            4.25
+          ],
+          [
+            -491.9,
+            500.9,
+            6.07
+          ],
+          23,
+          [
+            -0.87,
+            -0.38,
+            1.26
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -508.4,
+            465.2,
+            6.48
+          ],
+          [
+            -482.2,
+            491.4,
+            17.36
+          ],
+          22,
+          [
+            -0.77,
+            -0.82,
+            1.23
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -502,
+            467.8,
+            40
+          ],
+          [
+            -471,
+            491,
+            36
+          ],
+          23,
+          [
+            -0.7,
+            -0.83,
+            1.3
+          ]
+        ]
+      ],
+      "check": [
+        "입구 표지 위치와 서측 유리 양문 간섭",
+        "서측 돌출 기둥 및 화단과 보행면",
+        "남측 수직창·루버·기단의 5개 창",
+        "동쪽에 남은 미확인 경계",
+        "기존 옥상 6개 영역"
+      ]
+    }
+  }
+}

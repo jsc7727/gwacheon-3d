@@ -1,0 +1,245 @@
+{
+  "reviewedOn": "2026-12-16",
+  "scope": "지구 중앙을 지나는 큰 다리 후보인 제2경인고속도로 갈현고가교의 후속 제작 근거다. 지상 과천대로 및 국도47호선 우회도로와 구별한다. 사용자가 가리킨 교량의 명칭은 미확정이다.",
+  "applied": false,
+  "crs": "EPSG:5186",
+  "axis": [
+    "easting_m",
+    "northing_m"
+  ],
+  "origin": [
+    198450,
+    534750
+  ],
+  "bounds": [
+    197600,
+    533950,
+    199300,
+    535500
+  ],
+  "sourceFiles": {
+    "roadNames": {
+      "title": "경기도 과천시 새주소도로구간",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_MANAGE",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "zipSha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+    },
+    "roadAreas": {
+      "title": "경기도 과천시 새주소실폭도로",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_RW",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do",
+      "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+    },
+    "parcels": {
+      "title": "경기도 과천시 연속지적도",
+      "date": "2026-07-27",
+      "layer": "LP_PA_BBND",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do",
+      "zipSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    "bridges": {
+      "title": "경기도 과천시 공간정보(도로시설물)",
+      "date": "2026-01-14",
+      "layer": "RDL_BRDG_AS",
+      "url": "https://www.data.go.kr/data/15129902/fileData.do",
+      "zipSha256": "92f0bf5338faafe8d7bb208f8275fa1af28029653d735a786cb3c5ed005aec24",
+      "scope": "river-review.json의 surveyedBridgeSnapshot 9개 하천 교량만 대조했다. 이 목록에서 RW_SN 581과 겹친 기록은 없다. 고가교 위치나 교각 수를 이 자료에서 유추할 수 없다."
+    },
+    "streetFacilities": {
+      "layer": "RDL_OVPS_AS",
+      "date": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do",
+      "zipSha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "scope": "과천시 도로부속물 자료의 육교 레이어다. 이 추출창에 해당하는 육교 도형은 0개다. 자동차 고가교 레이어와 구분한다."
+    }
+  },
+  "publicRecords": [
+    {
+      "title": "안양성남고속도로 갈현고가교 방음터널 실시설계 공사시방서",
+      "date": "2024-04",
+      "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240441453&bidPbancOrd=000&fileSeq=12&fileType=&prcmBsneSeCd=07#page=5",
+      "sha256": "6ab73f301560cdcf6cf76ac65b5c0f0bb365a4fd8e06ed3fa8632c17335c07ae",
+      "page": 5,
+      "lot": "갈현동 312-1 일원",
+      "bridgeNoiseTunnelRepair": {
+        "lengthM": 531.554,
+        "widthM": 31.84
+      },
+      "scope": "교량부 방음터널 복구 구간의 설계 길이·폭이다. 교량 전장과 폭, 실제 준공 치수는 확인되지 않았다. 토공부 지붕 교체는 별도 항목이다."
+    },
+    {
+      "title": "과천시 갈현고가교 방음터널 복구 현장 방문",
+      "date": "2025-05-30",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1179&mId=0301140000",
+      "pageSnapshotSha256": "302bf8390eca30e4efeb56d152c3fd403706a4c828078ca1ef0542833250ac0b",
+      "scope": "복구된 방음터널과 제2경인연결고속도로 하부 사업의 위치를 확인했다."
+    },
+    {
+      "title": "과천시 제2경인연결고속도로 하부 체육시설 조성",
+      "asOf": "2026-07-01",
+      "url": "https://www.gccity.go.kr/portal/contents.do?mId=0305011100",
+      "pageSnapshotSha256": "0dc79b229892bcd14b84cdb1d9f517990c6462cf58907c76df7d483c72020c4d",
+      "lot": "갈현동 74-3 일원",
+      "scope": "진행상황에는 2026년 6월 사업 완료로 기재돼 있다. 같은 페이지에 A구역은 2029년 이후 추진으로 적혀 있어 구역별 개방과 시설 위치는 별도 확인한다."
+    },
+    {
+      "title": "과천시 국도47호선 우회도로 안양 방향 임시 개통 안내",
+      "date": "2025-09-16",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1437&mId=0301140000",
+      "pageSnapshotSha256": "2beb7617639edb4b3a11e6b84e180bc8d5be5f6d06778bb203104d5c561c21b7",
+      "scope": "신갈현교차로와 옥탑지하차도, 제비울교차로를 연결하는 별도 노선이다. 갈현고가교와 구분하며 이 공지에서 현행 개통 범위를 단정하지 않는다."
+    }
+  ],
+  "alignment": {
+    "roadName": "제2경인고속도로",
+    "roadNameCode": "1000036",
+    "rdsManNo": 1591,
+    "operation": "20200515",
+    "lineLengthInWindowM": 1367.91,
+    "registeredRoadWidthM": 50.0,
+    "fromNW": [
+      197694.61,
+      534977.73
+    ],
+    "toSE": [
+      198802.84,
+      534182.05
+    ],
+    "rwSn": 581,
+    "areaOperation": "20200515",
+    "polygonM2": 70345.55,
+    "polygonBounds": [
+      197669.62,
+      534157.06,
+      198827.83,
+      535002.72
+    ],
+    "scope": "581은 1591 중심선 전체를 포함한다. 공간 중첩으로 대조했으며 실폭도로 원자료의 RDS_MAN_NO는 0이다. 도로명 구간의 길이와 폭을 교량 치수로 사용하지 않는다."
+  },
+  "lotCheck": [
+    {
+      "pnu": "4129010300100740003",
+      "parcel": "74-3도",
+      "centroidXY": [
+        198322.97,
+        534493.96
+      ],
+      "bounds": [
+        198287.1,
+        534470.05,
+        198365.17,
+        534515.69
+      ],
+      "areaM2": 1877.98,
+      "overlapWith581M2": 1815.64,
+      "line1591InsideM": 46.07
+    },
+    {
+      "pnu": "4129010300103120001",
+      "parcel": "312-1도",
+      "centroidXY": [
+        198224.69,
+        534568.19
+      ],
+      "bounds": [
+        198209.42,
+        534470.15,
+        198249.85,
+        534640.91
+      ],
+      "areaM2": 1426.31,
+      "overlapWith581M2": 565.69,
+      "line1591InsideM": 15.44
+    }
+  ],
+  "lotNote": "설계 위치와 하부 사업 필지 모두 1591과 교차한다. 필지 중심과 경계는 교각 또는 교대 위치를 의미하지 않는다.",
+  "intersections": [
+    {
+      "id": "J100",
+      "otherRoad": "삼현로",
+      "otherRoadId": 247,
+      "xy": [
+        197941.257,
+        534751.978
+      ],
+      "fromNWm": 334.567
+    },
+    {
+      "id": "J101",
+      "otherRoad": "삼현로",
+      "otherRoadId": 361,
+      "xy": [
+        198073.776,
+        534655.782
+      ],
+      "fromNWm": 498.428
+    },
+    {
+      "id": "J102",
+      "otherRoad": "삼현로",
+      "otherRoadId": 343,
+      "xy": [
+        198157.923,
+        534599.935
+      ],
+      "fromNWm": 599.422
+    },
+    {
+      "id": "J103",
+      "otherRoad": "삼현로",
+      "otherRoadId": 246,
+      "xy": [
+        198175.931,
+        534588.067
+      ],
+      "fromNWm": 620.99
+    },
+    {
+      "id": "J104",
+      "otherRoad": "과천대로",
+      "otherRoadId": 199,
+      "xy": [
+        198238.727,
+        534546.68
+      ],
+      "fromNWm": 696.198
+    },
+    {
+      "id": "J105",
+      "otherRoad": "과천대로2길",
+      "otherRoadId": 1634,
+      "xy": [
+        198616.916,
+        534300.602
+      ],
+      "fromNWm": 1147.406
+    }
+  ],
+  "intersectionNote": "signal-review.json의 J100~J105와 대조했다. fromNWm은 북서쪽 첫 좌표부터의 중심선 거리다. 평면 교점을 기준으로 한 값이며 설계 측점·교각·램프·지상 신호교차로를 특정하지 않는다.",
+  "currentGLB": {
+    "status": "평면 표시",
+    "layers": [
+      "Highway_Cover",
+      "Highway_Alu"
+    ],
+    "projectedCoverM2": 70345.7,
+    "overlapRoadsM2": 4570.04,
+    "overlapRoadPavingM2": 406.28,
+    "overlapWaterM2": 77.93,
+    "j104CoverMinusRoadM": 0.065,
+    "scope": "공용 원본 GLB의 평면 투영과 J104 수직 교차값이다. 지형 보간면에 각각 +0.035m와 -0.030m를 준 결과다. 실제 형하공간을 나타내지 않는다."
+  },
+  "pending": [
+    "복구 구간 양 끝의 평면좌표, 교대 및 교각 번호별 위치, 고가와 토공 전환점, 방음벽과 방음터널 경계",
+    "상판 종단과 횡단, 하부 보와 교각 단면, 하부 도로와 하천을 지나는 높이 및 진출입로 유무",
+    "하부 보도·체육시설 경계와 연결 상태, 진입 가능 지점, 최신 영상의 촬영일"
+  ],
+  "next": [
+    "과천대로와 만나는 J104와 과천대로2길의 J105부터 상부·하부 양쪽의 거리뷰·로드뷰를 검토한 뒤 J100~J103을 확인한다. 네이버 위성지도와 카카오 스카이뷰에서 덮개 경계와 지상도로의 관계를 비교한다.",
+    "준공 평면도와 종단도, 교량대장을 확보해 원점과 대조한다. 경간별 교각과 교대, 접속부, 방음터널 구간을 나누고 치수가 확인되지 않은 부분은 추정으로 구분한다.",
+    "Blender 사본에서 새 고가 구조를 별도 레이어로 구성하고 상판과 하부 보행면을 분리한다. 하천과 양안 길을 가리는 기존 평면 덮개·충돌·보행 격자를 함께 재검토한다.",
+    "공용 GLB·FBX를 내보내고 웹과 Unreal의 지상 이동, 교각 충돌, 점프·착지, 경로 안내를 대조한다. 상판이 하부 보행자의 접지면으로 선택되지 않는지 검사한다."
+  ]
+}

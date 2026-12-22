@@ -1,0 +1,4532 @@
+{
+  "asOf": "2026-12-16",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "notNavigable": true,
+  "verifiedElevation": false,
+  "verifiedGround": false,
+  "verifiedGrade": false,
+  "scope": "갈현고가교 양 끝에서 바깥쪽 200m까지 접속부 높이의 가능 범위를 검토했다. 지도와 보행면은 변경하지 않았다.",
+  "decision": "r1 교대 높이를 고정한다. 기존 종단 경사 연장은 상판의 접선 연속성을 확인하기 위한 임시값이다. 광자는 지붕과 주변 반사체를 함께 보므로 도로 높이나 경사에 맞추지 않는다.",
+  "function": {
+    "name": "crown_z(end, distance_m)",
+    "unit": "m relative to 55 m",
+    "validDistanceM": [
+      0,
+      200.0
+    ],
+    "outside": null,
+    "provisionalGrade": 0.009581187884875383,
+    "note": "A1은 바깥으로 갈수록 감소하고 A2는 증가한다. 5m 간격 선형 검토 자료의 길이가 200m여서 그 너머에는 값을 주지 않는다. 폭이 보류된 구간의 높이도 시나리오 비교에만 사용한다."
+  },
+  "inputsSHA256": {
+    "packages/gis/galhyeon-profile.json": "346111809b5a57cfc15b282189365960cb3ce3920295035f79191f08701098e7",
+    "packages/gis/galhyeon-approach-review.json": "dbba94b26aa46cf8b4a9bc290c334c9b9479d9861cdcca281b25d6960e414e77",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/metadata.json": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "packages/gis/terrain.py": "dc648ba8d48ae4d18fbf54ba036238e7559064b1ca4a86ed577d797974392912",
+    "packages/gis/source/terrain.json": "cb7e761f2f1d71542672d89ad5383fbed7ebfd850f6bedaa0b9c79a6d0fa5b6d",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/terrain-roads.wkb": "fbbd089d04e634ba66680b66e96ebe86bc39d8351973f29ab11c39b7247ad02e",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/height-review.json": "66cf92f7c9f26e704825f13db4ef54cc6233321cbd95dcdba0895c43870c3a55",
+    "packages/gis/permit-review.json": "433c150fa9ebaa8f65ea000fbedb3797ad0c5e42603d8938e24c9bbf3b19f14e",
+    "packages/gis/galhyeon-terrain-review.json": "03e6188df1c77fd7757726f9f69b8608b565cab10909d8346cdb9402182eef4e",
+    "packages/gis/galhyeon-height-review.json": "10c55b519fb897e80c5273576d65da13b68583d430ae5e400d03289f06ca4dcd",
+    "packages/gis/galhyeon-north-end-review.json": "f7175d908462e8a0291bc8cd49144e62fef63e1d56258c4f65514fadbf73dc2f",
+    "packages/gis/galhyeon-abutment-review.json": "efacfa40f22ecd4ab57232d0bee4be5e8a76dd40940c1978bb243ce9a6935f59"
+  },
+  "sources": [
+    {
+      "name": "NASA CMR ATL03 v007",
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=ATL03&version=007&bounding_box=126.973,37.405,126.986,37.414&page_size=300",
+      "sha256": "4e6b8a306405b870289c2f1bcbeb4d83e02178483e8630df5070c6ca64a94ad9",
+      "description": "https://nsidc.org/data/atl03/versions/7",
+      "doi": "10.5067/ATLAS/ATL03.007",
+      "caveat": "광역 자료의 목록이다. 지점별 관측 유무는 OpenAltimetry 응답에서 따로 판독했다."
+    },
+    {
+      "name": "NSIDC OpenAltimetry public API",
+      "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/openapi/v3/api-docs",
+      "sha256": "26b3320c7d72bb42c047b6e3874affe742f52c440a862cfffcb7a3ff72cb37dc",
+      "catalogue": "https://nsidc.org/openaltimetry",
+      "queries": [
+        {
+          "date": "2018-12-22",
+          "source": "ATL03_20181222034046_12910102_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2018-12-22&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "1ed032a6034a5afd53a10a7799db20dbde6c767db953136a9144cbafd8d21a0e",
+          "file": "L20181222-1291.json",
+          "beams": 2,
+          "size": 40332,
+          "granuleStartUtc": "2018-12-22T03:40:46.118",
+          "granuleEndUtc": "2018-12-22T03:49:16.754",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2019-02-16",
+          "source": "ATL03_20190216130849_07650206_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-02-16&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "d526527392091621353e885c3f64e947d9954ce7fdb6442a3349cc8b0c51bbb0",
+          "file": "L20190216-765.json",
+          "beams": 3,
+          "size": 1300,
+          "granuleStartUtc": "2019-02-16T13:08:49.298",
+          "granuleEndUtc": "2019-02-16T13:16:57.413",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2019-03-22",
+          "source": "ATL03_20190322232041_12910202_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-03-22&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "89843175fbce2f6b16c6b96d64b5f9edab239d63f744e76f420c5ac78b96750a",
+          "file": "L20190322-1291.json",
+          "beams": 2,
+          "size": 528017,
+          "granuleStartUtc": "2019-03-22T23:20:41.510",
+          "granuleEndUtc": "2019-03-22T23:29:12.051",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2019-06-21",
+          "source": "ATL03_20190621190018_12910302_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-06-21&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "dbadf3801940610196da070f3297b2a8a913513fdfe5b2b618ce069b166a8440",
+          "file": "L20190621-1291.json",
+          "beams": 2,
+          "size": 145142,
+          "granuleStartUtc": "2019-06-21T19:00:17.841",
+          "granuleEndUtc": "2019-06-21T19:08:48.484",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2019-11-16",
+          "source": "ATL03_20191116000808_07650506_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-11-16&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "4e046cd865de7fc40f430ad78938288b5b960a926463542b8fdcbbefa1caabc8",
+          "file": "L20191116-765.json",
+          "beams": 2,
+          "size": 394297,
+          "granuleStartUtc": "2019-11-16T00:08:07.681",
+          "granuleEndUtc": "2019-11-16T00:16:38.255",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2020-03-20",
+          "source": "ATL03_20200320055945_12910602_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-03-20&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20200320-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2020-03-20T05:59:45.072",
+          "granuleEndUtc": "2020-03-20T06:08:15.647",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-06-19",
+          "source": "ATL03_20200619013930_12910702_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-06-19&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20200619-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2020-06-19T01:39:30.191",
+          "granuleEndUtc": "2020-06-19T01:48:00.815",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-09-17",
+          "source": "ATL03_20200917211918_12910802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-09-17&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4ce093477888412eef9f4c5b97e42b9bf390b105e0169e5d10a34e46d819936c",
+          "file": "L20200917-1291.json",
+          "beams": 2,
+          "size": 135616,
+          "granuleStartUtc": "2020-09-17T21:19:17.931",
+          "granuleEndUtc": "2020-09-17T21:27:48.517",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-11-13",
+          "source": "ATL03_20201113064714_07650906_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-11-13&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20201113-765.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2020-11-13T06:47:13.896",
+          "granuleEndUtc": "2020-11-13T06:55:44.061",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2020-12-17",
+          "source": "ATL03_20201217165910_12910902_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-12-17&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "2b11744b2431af45f481d67a708dc448fe02808f1277332c942da1613324b908",
+          "file": "L20201217-1291.json",
+          "beams": 6,
+          "size": 2599,
+          "granuleStartUtc": "2020-12-17T16:59:18.407",
+          "granuleEndUtc": "2020-12-17T17:07:40.983",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2021-03-13",
+          "source": "ATL03_20210313010312_12071006_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2021-03-13&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1207&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20210313-1207.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2021-03-13T01:03:11.676",
+          "granuleEndUtc": "2021-03-13T01:11:42.230",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1207
+        },
+        {
+          "date": "2021-05-13",
+          "source": "ATL03_20210513220700_07651106_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2021-05-13&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "03b0d2b0ad5d2c8a6259fa0e33906a6fc14a2d1f514b97024b7b8110bc6381e2",
+          "file": "L20210513-765.json",
+          "beams": 2,
+          "size": 339296,
+          "granuleStartUtc": "2021-05-13T22:06:59.981",
+          "granuleEndUtc": "2021-05-13T22:15:30.567",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2021-09-16",
+          "source": "ATL03_20210916035849_12911202_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2021-09-16&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "51b1ab62111c96d9451ad310c5cf1d13543c2f4db549c9b65f6e621697d1f452",
+          "file": "L20210916-1291.json",
+          "beams": 2,
+          "size": 1387777,
+          "granuleStartUtc": "2021-09-16T03:58:48.342",
+          "granuleEndUtc": "2021-09-16T04:07:18.919",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2022-03-16",
+          "source": "ATL03_20220316191834_12911402_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-03-16&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20220316-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2022-03-16T19:18:34.672",
+          "granuleEndUtc": "2022-03-16T19:27:05.231",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2022-05-12",
+          "source": "ATL03_20220512044634_07651506_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-05-12&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20220512-765.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2022-05-12T04:46:38.380",
+          "granuleEndUtc": "2022-05-12T04:55:08.772",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2022-08-11",
+          "source": "ATL03_20220811002633_07651606_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-08-11&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "ce0a8ced6fe9023893ecdab2b1fbf767f284e997462d18f55e34d3bdd26e5213",
+          "file": "L20220811-765.json",
+          "beams": 3,
+          "size": 1300,
+          "granuleStartUtc": "2022-08-11T00:26:30.388",
+          "granuleEndUtc": "2022-08-11T00:35:00.572",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2022-09-14",
+          "source": "ATL03_20220914103825_12911602_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-09-14&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "e591a0cb71c3991b1140e41380f060c5bade231c8b66aacbc8b8a2a6e2b2763b",
+          "file": "L20220914-1291.json",
+          "beams": 2,
+          "size": 867,
+          "granuleStartUtc": "2022-09-14T10:38:23.796",
+          "granuleEndUtc": "2022-09-14T10:46:53.828",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2022-12-14",
+          "source": "ATL03_20221214061803_12911702_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-12-14&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "b9f74e55061eb6c55d061d2ca2cc3a3847005cca5e51e7ab2aa9332fe56b4900",
+          "file": "L20221214-1291.json",
+          "beams": 1,
+          "size": 434,
+          "granuleStartUtc": "2022-12-14T06:18:02.405",
+          "granuleEndUtc": "2022-12-14T06:26:32.653",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-03-15",
+          "source": "ATL03_20230315015751_12911802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-03-15&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "db18cfa970ebf46d64731ce2c0ac52e5d0f37f0e62c2ebe1372d18faf856e2ed",
+          "file": "L20230315-1291.json",
+          "beams": 2,
+          "size": 2360301,
+          "granuleStartUtc": "2023-03-15T01:57:52.424",
+          "granuleEndUtc": "2023-03-15T02:06:22.709",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-05-10",
+          "source": "ATL03_20230510112545_07651906_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-05-10&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "a46666f1ddb39a33da7de08fbe961936a5bff3504b0266673e90f4fd3e9f294a",
+          "file": "L20230510-765.json",
+          "beams": 3,
+          "size": 1300,
+          "granuleStartUtc": "2023-05-10T11:25:44.565",
+          "granuleEndUtc": "2023-05-10T11:34:14.718",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 765
+        },
+        {
+          "date": "2023-06-13",
+          "source": "ATL03_20230613213718_12911902_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-06-13&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20230613-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2023-06-13T21:37:17.704",
+          "granuleEndUtc": "2023-06-13T21:45:47.940",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-09-12",
+          "source": "ATL03_20230912171635_12912002_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-09-12&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "af38c15b66bebf6507bf4460fe040dcf59c3fecffbd239e39fe7ebf3367a427b",
+          "file": "L20230912-1291.json",
+          "beams": 6,
+          "size": 2599,
+          "granuleStartUtc": "2023-09-12T17:16:36.559",
+          "granuleEndUtc": "2023-09-12T17:25:06.673",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-12-12",
+          "source": "ATL03_20231212125624_12912102_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-12-12&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "c512c0b6afeb298d87491c30d684e2e7f3abfef14213b5147b5874b062edb550",
+          "file": "L20231212-1291.json",
+          "beams": 4,
+          "size": 1733,
+          "granuleStartUtc": "2023-12-12T12:56:26.640",
+          "granuleEndUtc": "2023-12-12T13:04:56.483",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2024-03-12",
+          "source": "ATL03_20240312083543_12912202_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2024-03-12&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "297608a6d248df1fa6955b5346896f1f5b48a652d8755f00ebc6d74acc338c35",
+          "file": "L20240312-1291.json",
+          "beams": 3,
+          "size": 120964,
+          "granuleStartUtc": "2024-03-12T08:35:42.014",
+          "granuleEndUtc": "2024-03-12T08:44:12.203",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2024-09-09",
+          "source": "ATL03_20240909235500_12912402_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2024-09-09&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "ca23d8647ba469a18dc104ef2b0088bdb554d24383e7a33bc8905cfb436fd8d6",
+          "file": "L20240909-1291.json",
+          "beams": 2,
+          "size": 767619,
+          "granuleStartUtc": "2024-09-09T23:55:01.810",
+          "granuleEndUtc": "2024-09-10T00:03:31.921",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2025-03-10",
+          "source": "ATL03_20250310151419_12912602_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-03-10&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "23faa743545d56aeccda32465ba60100fd46bab65811411bf8edc18fc53d3c7e",
+          "file": "L20250310-1291.json",
+          "beams": 5,
+          "size": 111821,
+          "granuleStartUtc": "2025-03-10T15:14:22.464",
+          "granuleEndUtc": "2025-03-10T15:22:53.221",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2025-06-09",
+          "source": "ATL03_20250609105342_12912702_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-06-09&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20250609-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2025-06-09T10:53:42.460",
+          "granuleEndUtc": "2025-06-09T11:02:13.439",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2025-09-08",
+          "source": "ATL03_20250908063253_12912802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-09-08&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "665ed3ac2de7e02024be6681e0f5471384aefb687d22de2a6122a68cd8b18458",
+          "file": "L20250908-1291.json",
+          "beams": 3,
+          "size": 1300,
+          "granuleStartUtc": "2025-09-08T06:32:51.992",
+          "granuleEndUtc": "2025-09-08T06:41:22.942",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 1291
+        },
+        {
+          "date": "2025-11-03",
+          "source": "ATL03_20251103160055_07652906_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-11-03&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "81a6056b4d8506fb28d2a1b080a2f611745fe460ab87b678e40fd1cb956ed716",
+          "file": "L20251103-765.json",
+          "beams": 5,
+          "size": 2166,
+          "granuleStartUtc": "2025-11-03T16:00:54.971",
+          "granuleEndUtc": "2025-11-03T16:09:25.928",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 765
+        },
+        {
+          "date": "2026-03-08",
+          "source": "ATL03_20260308215240_12913002_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2026-03-08&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "a79888d7f28bc4cfe7107dc4a2ec6c73c74e9486c805d5058a3795329f8ba60b",
+          "file": "L20260308-1291.json",
+          "beams": 4,
+          "size": 53465,
+          "granuleStartUtc": "2026-03-08T21:52:38.921",
+          "granuleEndUtc": "2026-03-08T22:01:09.660",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 1291
+        },
+        {
+          "date": "2026-05-04",
+          "source": "ATL03_20260504072027_07653106_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2026-05-04&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=765&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "L20260504-765.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2026-05-04T07:20:26.315",
+          "granuleEndUtc": "2026-05-04T07:28:57.031",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 765
+        },
+        {
+          "date": "2026-09-01",
+          "source": "ATL03_20260901013643_12073206_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2026-09-01&minx=126.973&miny=37.405&maxx=126.986&maxy=37.414&trackId=1207&sampling=false&outputFormat=json",
+          "sha256": "3306e84b86e257ce9e57a6d915881a3040a8925629a58eb0af1cd601605fbded",
+          "file": "L20260901-1207.json",
+          "beams": 1,
+          "size": 434,
+          "granuleStartUtc": "2026-09-01T01:36:43.011",
+          "granuleEndUtc": "2026-09-01T01:45:13.290",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 1207
+        },
+        {
+          "date": "2018-12-22",
+          "source": "ATL03_20181222034046_12910102_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2018-12-22&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "06f8d1343e6295245bc532c3fce67d9865944cd5ce031110deb533bdd805dd87",
+          "file": "C20181222-1291.json",
+          "beams": 2,
+          "size": 867,
+          "granuleStartUtc": "2018-12-22T03:40:46.118",
+          "granuleEndUtc": "2018-12-22T03:49:16.754",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2019-03-22",
+          "source": "ATL03_20190322232041_12910202_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-03-22&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "d78948f5c9c22e710db1c950227a63415b3f9ee0f129e9a7b2827c620f9003ac",
+          "file": "C20190322-1291.json",
+          "beams": 2,
+          "size": 338197,
+          "granuleStartUtc": "2019-03-22T23:20:41.510",
+          "granuleEndUtc": "2019-03-22T23:29:12.051",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2019-06-21",
+          "source": "ATL03_20190621190018_12910302_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-06-21&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "f5e0bc91640b701f12e946c131fbd7c4a8d630f9b1be654be059af099264d724",
+          "file": "C20190621-1291.json",
+          "beams": 2,
+          "size": 69351,
+          "granuleStartUtc": "2019-06-21T19:00:17.841",
+          "granuleEndUtc": "2019-06-21T19:08:48.484",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-03-20",
+          "source": "ATL03_20200320055945_12910602_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-03-20&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "C20200320-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2020-03-20T05:59:45.072",
+          "granuleEndUtc": "2020-03-20T06:08:15.647",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-06-19",
+          "source": "ATL03_20200619013930_12910702_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-06-19&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "C20200619-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2020-06-19T01:39:30.191",
+          "granuleEndUtc": "2020-06-19T01:48:00.815",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-09-17",
+          "source": "ATL03_20200917211918_12910802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-09-17&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "8811a5ad60737ac32f3f1efb6c0afe6146f77a355d79dcfe9917952e5626c816",
+          "file": "C20200917-1291.json",
+          "beams": 2,
+          "size": 88517,
+          "granuleStartUtc": "2020-09-17T21:19:17.931",
+          "granuleEndUtc": "2020-09-17T21:27:48.517",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2020-12-17",
+          "source": "ATL03_20201217165910_12910902_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-12-17&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "2b11744b2431af45f481d67a708dc448fe02808f1277332c942da1613324b908",
+          "file": "C20201217-1291.json",
+          "beams": 6,
+          "size": 2599,
+          "granuleStartUtc": "2020-12-17T16:59:18.407",
+          "granuleEndUtc": "2020-12-17T17:07:40.983",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2021-09-16",
+          "source": "ATL03_20210916035849_12911202_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2021-09-16&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "333162bd49c44eb9876853b4c03be4cf29386696f4b65113c9814957b4d447b1",
+          "file": "C20210916-1291.json",
+          "beams": 2,
+          "size": 698334,
+          "granuleStartUtc": "2021-09-16T03:58:48.342",
+          "granuleEndUtc": "2021-09-16T04:07:18.919",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2022-03-16",
+          "source": "ATL03_20220316191834_12911402_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-03-16&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "C20220316-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2022-03-16T19:18:34.672",
+          "granuleEndUtc": "2022-03-16T19:27:05.231",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2022-09-14",
+          "source": "ATL03_20220914103825_12911602_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-09-14&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "e591a0cb71c3991b1140e41380f060c5bade231c8b66aacbc8b8a2a6e2b2763b",
+          "file": "C20220914-1291.json",
+          "beams": 2,
+          "size": 867,
+          "granuleStartUtc": "2022-09-14T10:38:23.796",
+          "granuleEndUtc": "2022-09-14T10:46:53.828",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2022-12-14",
+          "source": "ATL03_20221214061803_12911702_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-12-14&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "79c364c050ea801e60053b5d1db6d641ec34c9f97942f12725a50709a020b8ce",
+          "file": "C20221214-1291.json",
+          "beams": 2,
+          "size": 392720,
+          "granuleStartUtc": "2022-12-14T06:18:02.405",
+          "granuleEndUtc": "2022-12-14T06:26:32.653",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-03-15",
+          "source": "ATL03_20230315015751_12911802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-03-15&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "87428a9f3a1846300200b2910b04b97fbb5282fe7691dd771a1e4097b4259c44",
+          "file": "C20230315-1291.json",
+          "beams": 2,
+          "size": 1638559,
+          "granuleStartUtc": "2023-03-15T01:57:52.424",
+          "granuleEndUtc": "2023-03-15T02:06:22.709",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-06-13",
+          "source": "ATL03_20230613213718_12911902_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-06-13&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "C20230613-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2023-06-13T21:37:17.704",
+          "granuleEndUtc": "2023-06-13T21:45:47.940",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-09-12",
+          "source": "ATL03_20230912171635_12912002_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-09-12&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "af38c15b66bebf6507bf4460fe040dcf59c3fecffbd239e39fe7ebf3367a427b",
+          "file": "C20230912-1291.json",
+          "beams": 6,
+          "size": 2599,
+          "granuleStartUtc": "2023-09-12T17:16:36.559",
+          "granuleEndUtc": "2023-09-12T17:25:06.673",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2023-12-12",
+          "source": "ATL03_20231212125624_12912102_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-12-12&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "c512c0b6afeb298d87491c30d684e2e7f3abfef14213b5147b5874b062edb550",
+          "file": "C20231212-1291.json",
+          "beams": 4,
+          "size": 1733,
+          "granuleStartUtc": "2023-12-12T12:56:26.640",
+          "granuleEndUtc": "2023-12-12T13:04:56.483",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2024-03-12",
+          "source": "ATL03_20240312083543_12912202_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2024-03-12&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "37580a9df2762b4f3bf9547f7c1987e221b233e99acd16bffa7fa87b3ae997dc",
+          "file": "C20240312-1291.json",
+          "beams": 3,
+          "size": 1300,
+          "granuleStartUtc": "2024-03-12T08:35:42.014",
+          "granuleEndUtc": "2024-03-12T08:44:12.203",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2024-09-09",
+          "source": "ATL03_20240909235500_12912402_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2024-09-09&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "3b91b7d313073767d9433924a5a064f7206f524e1b36ffda168da7fe90b30901",
+          "file": "C20240909-1291.json",
+          "beams": 2,
+          "size": 327263,
+          "granuleStartUtc": "2024-09-09T23:55:01.810",
+          "granuleEndUtc": "2024-09-10T00:03:31.921",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2025-03-10",
+          "source": "ATL03_20250310151419_12912602_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-03-10&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "95c8a573e5788a7e9419acd492aa2dc4b23d7c63a78d8d74d73b0f8ed0ea4f2e",
+          "file": "C20250310-1291.json",
+          "beams": 5,
+          "size": 60284,
+          "granuleStartUtc": "2025-03-10T15:14:22.464",
+          "granuleEndUtc": "2025-03-10T15:22:53.221",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2025-06-09",
+          "source": "ATL03_20250609105342_12912702_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-06-09&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "file": "C20250609-1291.json",
+          "beams": 0,
+          "size": 2,
+          "granuleStartUtc": "2025-06-09T10:53:42.460",
+          "granuleEndUtc": "2025-06-09T11:02:13.439",
+          "overlapsPublishedGap": false,
+          "beyondGapList": false,
+          "track": 1291
+        },
+        {
+          "date": "2025-09-08",
+          "source": "ATL03_20250908063253_12912802_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-09-08&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "665ed3ac2de7e02024be6681e0f5471384aefb687d22de2a6122a68cd8b18458",
+          "file": "C20250908-1291.json",
+          "beams": 3,
+          "size": 1300,
+          "granuleStartUtc": "2025-09-08T06:32:51.992",
+          "granuleEndUtc": "2025-09-08T06:41:22.942",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 1291
+        },
+        {
+          "date": "2026-03-08",
+          "source": "ATL03_20260308215240_12913002_007_01.h5",
+          "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2026-03-08&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+          "sha256": "f3d8efe0046e08956503f91663c7e0d6b5a02bc2f2cd09a643d96b8d89c3bda5",
+          "file": "C20260308-1291.json",
+          "beams": 4,
+          "size": 19609,
+          "granuleStartUtc": "2026-03-08T21:52:38.921",
+          "granuleEndUtc": "2026-03-08T22:01:09.660",
+          "overlapsPublishedGap": false,
+          "beyondGapList": true,
+          "track": 1291
+        }
+      ],
+      "note": "광역 목록 32건과 1291 궤도 북쪽 21건에서 sampling=false, High 광자만 사용했다. SHA는 응답 JSON 기준이며 NASA 원본 HDF5의 해시가 아니다."
+    },
+    {
+      "name": "NSIDC ICESat-2 release 7 pointing notice",
+      "url": "https://nsidc.org/data/user-resources/data-announcements/user-notice-isolated-portions-icesat-2-release-7-data-contain-errors-photon-geolocation-and-heights",
+      "sha256": "7d86c233fcec84536afda36f8cb2c829ec33028f81a7af9551961c340014f284",
+      "date": "2025-08-25"
+    },
+    {
+      "name": "ICESat-2 Technical References Table v4",
+      "url": "https://zenodo.org/api/records/16944242/files/ICESat-2_TechRefTable_20250825.xlsx/content",
+      "sha256": "e8c79b1e449d4d0b2428642859626b626efa4e94a68a27925bbe579d50a0f238",
+      "doi": "10.5281/zenodo.16944242",
+      "sheet": "Rel007 Pointing Data Gaps",
+      "intervals": 185,
+      "overlapQueryCount": 0,
+      "limits": "각 전체 관측파일의 UTC 구간과 겹침을 검사했다. 공지 발행일 이후 관측은 이 판으로 검증할 수 없다."
+    },
+    {
+      "name": "NGA EGM2008 height via PROJ",
+      "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+      "sha256": "e248423a0c522c129737cf8ba84ba7d999589f178310f0cfbe0cff8e1c19bf2b",
+      "indexSHA256": "494599b92926fc558bdfebda419046aac00843301a5e1dfd03e2211cfbc6f45c",
+      "indexByteRange": [
+        0,
+        262143
+      ],
+      "tileByteRange": [
+        22319529,
+        22480945
+      ],
+      "note": "원본 전체 SHA가 아니라 0부터 센 두 바이트 구간이다. 2.5분 격자의 좌표 해당 블록 164를 읽었다.",
+      "method": "EPSG:4979 WGS84 타원체고에서 격자 지오이드고를 이중선형 보간해 빼면 EPSG:3855 근사값이다. 한국의 국가수직기준으로 변환하지 않았다."
+    },
+    {
+      "name": "University of Bristol FABDEM V1.2",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E120-N40E130_FABDEM_V1-2.zip",
+      "sha256": "c9eab34603f3bc8200ba78c7f4a5224c57b4f2662f7cd4a13e462c02786de04b",
+      "member": "N37E126_FABDEM_V1-2.tif",
+      "catalogue": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/",
+      "date": "2022-12-13",
+      "level": "1 arc-second",
+      "memberCRC32": 4106285712,
+      "note": "SHA와 CRC는 ZIP 내부 한 타일 값이다. Copernicus DSM의 수목·건물 영향 저감 모형이므로 독립 실측과 구별한다. 도로 높이로 이식하지 않았다."
+    },
+    {
+      "name": "LH 과천지식정보타운 공사계획평면도 GC-02-001",
+      "url": "https://www.gcuc.or.kr/File/Download/ad8b23ca3785298f54a4afb29e29e62d",
+      "sha256": "72a856947a95f6dae76c95298f24b971d6166b1fdfaaf232ce92e08bfd055b9a",
+      "page": 2,
+      "date": "2024-06",
+      "note": "지식13·14 주변의 철탑·계획도로·용지 계획고 FH와 GH가 보인다. A1·A2의 동일 측점에서 포장고와 지반고를 읽을 수 없어 기준값에서 제외했다."
+    }
+  ],
+  "previousSources": {
+    "originalTerrain": {
+      "cop.tif": [
+        "2022-05-09",
+        "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E126_00_DEM/Copernicus_DSM_COG_10_N37_00_E126_00_DEM.tif",
+        "f530dd28308ecd6c5ceb0405dc1ffb7113bcafdec30d023de50f16dc433a274f"
+      ],
+      "15129913.zip": [
+        "2026-06-25",
+        "https://www.data.go.kr/data/15129913/fileData.do",
+        "2e89e6d71396a9eea0b16bff03e95c643c6fb2e7a48b352324626c80118f318b"
+      ]
+    },
+    "notice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "municipal": {
+      "15145144": {
+        "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+        "shpTypeByLayer": {
+          "TL_SPRD_MANAGE": 3
+        },
+        "url": "https://www.data.go.kr/data/15145144/fileData.do"
+      },
+      "15145195": {
+        "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+        "shpTypeByLayer": {
+          "TL_SPRD_RW": 5
+        },
+        "url": "https://www.data.go.kr/data/15145195/fileData.do"
+      },
+      "15144894": {
+        "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "shpTypeByLayer": {
+          "LP_PA_BBND": 5
+        },
+        "url": "https://www.data.go.kr/data/15144894/fileData.do"
+      },
+      "15129912": {
+        "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+        "shpTypeByLayer": {
+          "RDL_STLT_PS": 1,
+          "RDL_TREE_PS": 1,
+          "RDL_SDHP_AS": 5,
+          "RDL_ETCT_AS": 5,
+          "RDL_ETCT_PS": 1,
+          "RDL_RDSN_PS": 1,
+          "RDL_NSPV_AS": 5,
+          "RDL_PROT_LS": 3,
+          "RDL_SWAR_AS": 5,
+          "RDL_SCLT_PS": 1,
+          "RDL_SWBX_PS": 1,
+          "RDL_SMRW_LS": 3,
+          "RDL_OVPS_AS": 5,
+          "RDL_OCUP_AS": 5,
+          "RDL_OCUP_LS": 3,
+          "RDL_OCUP_PS": 1,
+          "RDL_MDST_AS": 5,
+          "RDL_RDAR_AS": 5,
+          "RDL_PAVE_AS": 5
+        },
+        "url": "https://www.data.go.kr/data/15129912/fileData.do"
+      }
+    },
+    "note": "SHP 1·3·5는 각각 2차원 점·선·면이다. 4개 ZIP 모두 도형의 Z가 없고 시설물 높이와 제한높이 등의 속성은 지반·교면의 절대 표고가 아니다.",
+    "legacyGrade": "galhyeon-profile.json",
+    "cameraStudy": "galhyeon-approach-review.json"
+  },
+  "method": [
+    "평탄화 전후의 기준은 보관 DSM 10m 재표본, 수목·시가지 필터, 시 기준점 보정, 건물 평탄화 후 도시 격자 순이다. 실제 원천 DSM 해상도는 약 30m다.",
+    "각 5m 단면에 중심과 좌우 16개씩을 놓고 외측으로 2% 낮아지는 기존 모형값과 지형 격자를 대조했다. 넓어진 차도 사이 공간도 포함한 단면 가정이며 포장 확정 범위가 아니다.",
+    "중심에서는 지표·보행·도로 삼각면 높이도 분리했다. Highway 계층은 과거 평면 고속도로 투영이므로 하부 지표에서 제외했다. 지형 격자와 도시 내 실제 드레이프 면의 차이가 남을 수 있다.",
+    "갈현고가교 방음터널 복구 2025년 5월 29일 현장 확인을 시기 구분에 썼다. 2024년 3월 지붕 안·개방 판독과 모든 관측일의 구조가 같다고 가정하지 않는다."
+  ],
+  "cameraEvidence": {
+    "month": "2024-03",
+    "provider": "Kakao Roadview",
+    "detail": "galhyeon-approach-review.json",
+    "views": [
+      {
+        "id": "1180281083",
+        "date": "2024-03",
+        "pan": 307,
+        "tilt": 6,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 24.65201029,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281083&pan=307&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281859",
+        "date": "2024-03",
+        "pan": 304,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 39.244895041,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281859&pan=304&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281096",
+        "date": "2024-03",
+        "pan": 308,
+        "tilt": 7,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 44.297168603,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281096&pan=308&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281845",
+        "date": "2024-03",
+        "pan": 304,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 57.683575561,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281845&pan=304&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281817",
+        "date": "2024-03",
+        "pan": 305,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 97.93668221,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281817&pan=305&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281137",
+        "date": "2024-03",
+        "pan": 310,
+        "tilt": 6,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 99.365183471,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281137&pan=310&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281153",
+        "date": "2024-03",
+        "pan": 310,
+        "tilt": 6,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 119.540681332,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281153&pan=310&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281167",
+        "date": "2024-03",
+        "pan": 312,
+        "tilt": 6,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 139.088117556,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281167&pan=312&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281771",
+        "date": "2024-03",
+        "pan": 307,
+        "tilt": 5,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 157.803496656,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281771&pan=307&tilt=5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281181",
+        "date": "2024-03",
+        "pan": 315,
+        "tilt": 5,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 159.378831525,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180281181&pan=315&tilt=5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281742",
+        "date": "2024-03",
+        "pan": 308,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 196.280678234,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281742&pan=308&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281207",
+        "date": "2024-03",
+        "pan": 319,
+        "tilt": 6,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 200.788043485,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180281207&pan=319&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281714",
+        "date": "2024-03",
+        "pan": 310,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 235.989104234,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281714&pan=310&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281233",
+        "date": "2024-03",
+        "pan": 321,
+        "tilt": 6,
+        "end": "A1",
+        "side": "left",
+        "offsetFromEndM": 240.276438331,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180281233&pan=321&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180281684",
+        "date": "2024-03",
+        "pan": 311,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 275.956688995,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180281684&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280697",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 20.909385134,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180280697&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180282252",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "right",
+        "offsetFromEndM": 48.259007839,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180282252&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280669",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 61.069243115,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180280669&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280638",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 101.229101098,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180280638&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180282293",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "right",
+        "offsetFromEndM": 108.606756179,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180282293&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280623",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 121.201068722,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180280623&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180282306",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "right",
+        "offsetFromEndM": 128.578723803,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1180282306&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280610",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 141.173036346,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180280610&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180282321",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "right",
+        "offsetFromEndM": 148.213975859,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180282321&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280596",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 160.808288402,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180280596&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280569",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 201.344680505,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180280569&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180282356",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "right",
+        "offsetFromEndM": 208.434686669,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180282356&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180280540",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "left",
+        "offsetFromEndM": 241.165613219,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180280540&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1180282385",
+        "date": "2024-03",
+        "pan": 123,
+        "tilt": 6,
+        "end": "A2",
+        "side": "right",
+        "offsetFromEndM": 248.470420427,
+        "roof": "open",
+        "url": "https://map.kakao.com/?panoid=1180282385&pan=123&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1178003341",
+        "date": "2024-03",
+        "pan": 311,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 332.047943105,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1178003341&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "id": "1178003343",
+        "date": "2024-03",
+        "pan": 311,
+        "tilt": 6,
+        "end": "A1",
+        "side": "right",
+        "offsetFromEndM": 291.821199582,
+        "roof": "inside",
+        "url": "https://map.kakao.com/?panoid=1178003343&pan=311&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      }
+    ],
+    "limits": "열린 하늘과 가드레일·방음벽·램프는 확인했으나 지반 접합점과 절대 표고는 판독하지 못했다. A1 요금소 방면 양쪽 터널 종료 지점은 다르다."
+  },
+  "terrain": {
+    "reproduction": {
+      "footprints": 366,
+      "controlCount": 8,
+      "vertices": 28000,
+      "gridExact": true
+    },
+    "marks": [
+      {
+        "id": 20150027,
+        "xy5186": [
+          198643.258,
+          535002.813
+        ],
+        "date": "19981201",
+        "observedM": 64.0,
+        "gridMinusKnownM": 0.00805,
+        "holdOneOutM": 4.18114,
+        "omitWithin60M": [
+          20150027
+        ],
+        "clusterOutM": 4.18114
+      },
+      {
+        "id": 20150102,
+        "xy5186": [
+          198266.046,
+          534706.172
+        ],
+        "date": "20090701",
+        "observedM": 53.86000061,
+        "gridMinusKnownM": 0.00238,
+        "holdOneOutM": 0.20123,
+        "omitWithin60M": [
+          20150102
+        ],
+        "clusterOutM": 0.20123
+      },
+      {
+        "id": 20150103,
+        "xy5186": [
+          198080.399,
+          534933.974
+        ],
+        "date": "20090701",
+        "observedM": 50.0,
+        "gridMinusKnownM": 0.01208,
+        "holdOneOutM": 1.0131,
+        "omitWithin60M": [
+          20150103
+        ],
+        "clusterOutM": 1.0131
+      },
+      {
+        "id": 20150115,
+        "xy5186": [
+          198850.182,
+          535353.076
+        ],
+        "date": "20090701",
+        "observedM": 54.54000092,
+        "gridMinusKnownM": 0.02,
+        "holdOneOutM": 1.68724,
+        "omitWithin60M": [
+          20150115
+        ],
+        "clusterOutM": 1.68724
+      },
+      {
+        "id": 20150116,
+        "xy5186": [
+          199247.844,
+          535388.933
+        ],
+        "date": "20090701",
+        "observedM": 57.65000153,
+        "gridMinusKnownM": 0.01675,
+        "holdOneOutM": 1.41095,
+        "omitWithin60M": [
+          20150116
+        ],
+        "clusterOutM": 1.41095
+      },
+      {
+        "id": 20150363,
+        "xy5186": [
+          198161.538,
+          535448.082
+        ],
+        "date": "20250211",
+        "observedM": 62.854,
+        "gridMinusKnownM": 0.02793,
+        "holdOneOutM": 2.30066,
+        "omitWithin60M": [
+          20150363
+        ],
+        "clusterOutM": 2.30066
+      },
+      {
+        "id": 20150364,
+        "xy5186": [
+          198410.081,
+          535275.569
+        ],
+        "date": "20250211",
+        "observedM": 59.402,
+        "gridMinusKnownM": 0.15134,
+        "holdOneOutM": 0.81244,
+        "omitWithin60M": [
+          20150364,
+          20150365
+        ],
+        "clusterOutM": 1.65508
+      },
+      {
+        "id": 20150365,
+        "xy5186": [
+          198375.585,
+          535280.737
+        ],
+        "date": "20250211",
+        "observedM": 59.502,
+        "gridMinusKnownM": -0.0799,
+        "holdOneOutM": -0.66891,
+        "omitWithin60M": [
+          20150364,
+          20150365
+        ],
+        "clusterOutM": 0.8912
+      }
+    ],
+    "fitRmsM": 0.06221,
+    "holdOneOutRmsM": 1.9296,
+    "clusterOutRmsM": 2.00664,
+    "limits": "기준점은 지형 보정에 사용했다. 한 점 또는 60m 이내 이웃점도 제외하고 건물 평탄화 전 표고 잔차를 별도로 구했다. 접속부의 실측 오차 한계가 아니다.",
+    "junctions": [
+      {
+        "junction": "J100",
+        "end": "A1",
+        "xy5186": [
+          197941.257,
+          534751.978
+        ],
+        "otherRoad": "삼현로",
+        "outwardM": 122.234565872,
+        "toModelAxisM": 1.373397318,
+        "modelCrownM": 61.24509,
+        "gridM": 51.97857,
+        "underlyingLayersM": {
+          "Ground": 51.8286
+        },
+        "crownAboveGridM": 9.26652,
+        "crownAboveLayersM": 9.41649,
+        "limit": "평면 교차점에서의 하부 지형과 가장 가까운 상부 중심축의 고도 차이다. 노면과 구조 하단의 실측 여유가 아니다."
+      },
+      {
+        "junction": "J105",
+        "end": "A2",
+        "xy5186": [
+          198616.916,
+          534300.602
+        ],
+        "otherRoad": "과천대로2길",
+        "outwardM": 157.810988323,
+        "toModelAxisM": 1.26980955,
+        "modelCrownM": 69.0328,
+        "gridM": 60.37114,
+        "underlyingLayersM": {
+          "Ground": 60.2211,
+          "Roads": 60.3411
+        },
+        "crownAboveGridM": 8.66166,
+        "crownAboveLayersM": 8.6917,
+        "limit": "평면 교차점에서의 하부 지형과 가장 가까운 상부 중심축의 고도 차이다. 노면과 구조 하단의 실측 여유가 아니다."
+      }
+    ],
+    "gradeSensitivity": {
+      "note": "교대 고정 후 상부 반사 추세를 그대로 연장할 경우와 기존 가설의 높이차다. 지붕 높이와 실제 종단이 모두 달라질 수 있어 도로 보정에는 쓰지 않았다.",
+      "magnitudeM": {
+        "25": 0.09643,
+        "35": 0.135,
+        "50": 0.19285,
+        "100": 0.3857,
+        "200": 0.7714
+      }
+    },
+    "endpoints": {
+      "A1": {
+        "closestFittedMarkId": 20150102,
+        "distanceM": 228.11719,
+        "crownZ": 7.416242842,
+        "crownAbsM": 62.416242842,
+        "localZAt200M": 5.500005265024924,
+        "slopePct": -0.9581187884875383
+      },
+      "A2": {
+        "closestFittedMarkId": 20150102,
+        "distanceM": 386.56716,
+        "crownZ": 12.520783539,
+        "crownAbsM": 67.520783539,
+        "localZAt200M": 14.437021115975076,
+        "slopePct": 0.9581187884875383
+      }
+    }
+  },
+  "approaches": {
+    "A1": {
+      "stations": [
+        {
+          "distanceM": 0,
+          "centreXY5186": [
+            198039.509,
+            534679.3679
+          ],
+          "crownZ": 7.416242842,
+          "crownM": 62.41624,
+          "archivedDsmM": 50.23808,
+          "filteredM": 49.43826,
+          "controlFitM": 49.32905,
+          "cityGridM": 49.32908,
+          "fabdemM": 49.3153,
+          "geoidM": 23.20656,
+          "maxControlOmissionM": 0.07601,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": -0.90899,
+          "crownAboveGridM": 13.08716,
+          "minRoadGridGapM": 12.7801,
+          "minGapCrossPositionM": -15.85,
+          "underlyingLayersM": {
+            "Ground": 49.1791
+          },
+          "crownAboveUnderlyingM": 13.23714
+        },
+        {
+          "distanceM": 5,
+          "centreXY5186": [
+            198035.3377,
+            534682.1247
+          ],
+          "crownZ": 7.368336902575623,
+          "crownM": 62.36834,
+          "archivedDsmM": 50.23614,
+          "filteredM": 49.52854,
+          "controlFitM": 49.4177,
+          "cityGridM": 49.4177,
+          "fabdemM": 49.35955,
+          "geoidM": 23.20641,
+          "maxControlOmissionM": 0.07971,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": -0.81844,
+          "crownAboveGridM": 12.95064,
+          "minRoadGridGapM": 12.64695,
+          "minGapCrossPositionM": -16.07702,
+          "underlyingLayersM": {
+            "Ground": 49.2677
+          },
+          "crownAboveUnderlyingM": 13.10064
+        },
+        {
+          "distanceM": 10,
+          "centreXY5186": [
+            198031.1632,
+            534684.8768
+          ],
+          "crownZ": 7.320430963151246,
+          "crownM": 62.32043,
+          "archivedDsmM": 50.21231,
+          "filteredM": 49.61047,
+          "controlFitM": 49.4981,
+          "cityGridM": 49.49809,
+          "fabdemM": 49.36381,
+          "geoidM": 23.20626,
+          "maxControlOmissionM": 0.08337,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -0.71422,
+          "crownAboveGridM": 12.82234,
+          "minRoadGridGapM": 12.52669,
+          "minGapCrossPositionM": -16.43029,
+          "underlyingLayersM": {
+            "Ground": 49.3481
+          },
+          "crownAboveUnderlyingM": 12.97233
+        },
+        {
+          "distanceM": 15,
+          "centreXY5186": [
+            198027.0013,
+            534687.6477
+          ],
+          "crownZ": 7.272525023726869,
+          "crownM": 62.27253,
+          "archivedDsmM": 50.11857,
+          "filteredM": 49.67863,
+          "controlFitM": 49.56473,
+          "cityGridM": 49.56473,
+          "fabdemM": 49.32009,
+          "geoidM": 23.20611,
+          "maxControlOmissionM": 0.08683,
+          "levelSitesDeltaM": 0.0,
+          "gridMinusDsmM": -0.55384,
+          "crownAboveGridM": 12.7078,
+          "minRoadGridGapM": 12.42183,
+          "minGapCrossPositionM": -16.8397,
+          "underlyingLayersM": {
+            "Ground": 49.4147
+          },
+          "crownAboveUnderlyingM": 12.85783
+        },
+        {
+          "distanceM": 20,
+          "centreXY5186": [
+            198022.8658,
+            534690.458
+          ],
+          "crownZ": 7.224619084302493,
+          "crownM": 62.22462,
+          "archivedDsmM": 50.01635,
+          "filteredM": 49.73595,
+          "controlFitM": 49.62066,
+          "cityGridM": 49.62064,
+          "fabdemM": 49.29834,
+          "geoidM": 23.20596,
+          "maxControlOmissionM": 0.09009,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -0.39571,
+          "crownAboveGridM": 12.60398,
+          "minRoadGridGapM": 12.31062,
+          "minGapCrossPositionM": 16.5659,
+          "underlyingLayersM": {
+            "Ground": 49.4706
+          },
+          "crownAboveUnderlyingM": 12.75402
+        },
+        {
+          "distanceM": 25,
+          "centreXY5186": [
+            198018.7653,
+            534693.3189
+          ],
+          "crownZ": 7.176713144878115,
+          "crownM": 62.17671,
+          "archivedDsmM": 49.91673,
+          "filteredM": 49.78206,
+          "controlFitM": 49.66479,
+          "cityGridM": 49.66477,
+          "fabdemM": 49.29895,
+          "geoidM": 23.20582,
+          "maxControlOmissionM": 0.09388,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -0.25196,
+          "crownAboveGridM": 12.51194,
+          "minRoadGridGapM": 12.1865,
+          "minGapCrossPositionM": 16.92554,
+          "underlyingLayersM": {
+            "Ground": 49.5148
+          },
+          "crownAboveUnderlyingM": 12.66191
+        },
+        {
+          "distanceM": 30,
+          "centreXY5186": [
+            198014.698,
+            534696.2271
+          ],
+          "crownZ": 7.128807205453739,
+          "crownM": 62.12881,
+          "archivedDsmM": 49.82034,
+          "filteredM": 49.82223,
+          "controlFitM": 49.70296,
+          "cityGridM": 49.70296,
+          "fabdemM": 49.32217,
+          "geoidM": 23.20567,
+          "maxControlOmissionM": 0.0975,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": -0.11738,
+          "crownAboveGridM": 12.42585,
+          "minRoadGridGapM": 12.07572,
+          "minGapCrossPositionM": 17.33121,
+          "underlyingLayersM": {
+            "Ground": 49.553
+          },
+          "crownAboveUnderlyingM": 12.57581
+        },
+        {
+          "distanceM": 35,
+          "centreXY5186": [
+            198010.6494,
+            534699.1612
+          ],
+          "crownZ": 7.080901266029361,
+          "crownM": 62.0809,
+          "archivedDsmM": 49.73414,
+          "filteredM": 49.86002,
+          "controlFitM": 49.73918,
+          "cityGridM": 49.73922,
+          "fabdemM": 49.36793,
+          "geoidM": 23.20553,
+          "maxControlOmissionM": 0.1007,
+          "levelSitesDeltaM": 4e-05,
+          "gridMinusDsmM": 0.00508,
+          "crownAboveGridM": 12.34169,
+          "minRoadGridGapM": 11.96654,
+          "minGapCrossPositionM": 17.74018,
+          "underlyingLayersM": {
+            "Ground": 49.5892
+          },
+          "crownAboveUnderlyingM": 12.4917
+        },
+        {
+          "distanceM": 40,
+          "centreXY5186": [
+            198006.5935,
+            534702.0852
+          ],
+          "crownZ": 7.0329953266049845,
+          "crownM": 62.033,
+          "archivedDsmM": 49.73899,
+          "filteredM": 49.90237,
+          "controlFitM": 49.7795,
+          "cityGridM": 49.77952,
+          "fabdemM": 49.41703,
+          "geoidM": 23.20538,
+          "maxControlOmissionM": 0.10421,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.04053,
+          "crownAboveGridM": 12.25347,
+          "minRoadGridGapM": 11.83433,
+          "minGapCrossPositionM": 18.0878,
+          "underlyingLayersM": {
+            "Ground": 49.6295
+          },
+          "crownAboveUnderlyingM": 12.4035
+        },
+        {
+          "distanceM": 45,
+          "centreXY5186": [
+            198002.5351,
+            534705.0057
+          ],
+          "crownZ": 6.985089387180608,
+          "crownM": 61.98509,
+          "archivedDsmM": 49.77745,
+          "filteredM": 49.9451,
+          "controlFitM": 49.82027,
+          "cityGridM": 49.82029,
+          "fabdemM": 49.45504,
+          "geoidM": 23.20523,
+          "maxControlOmissionM": 0.1076,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.04284,
+          "crownAboveGridM": 12.1648,
+          "minRoadGridGapM": 11.69686,
+          "minGapCrossPositionM": 18.35891,
+          "underlyingLayersM": {
+            "Ground": 49.6703
+          },
+          "crownAboveUnderlyingM": 12.31479
+        },
+        {
+          "distanceM": 50,
+          "centreXY5186": [
+            197998.4781,
+            534707.9281
+          ],
+          "crownZ": 6.93718344775623,
+          "crownM": 61.93718,
+          "archivedDsmM": 49.81744,
+          "filteredM": 49.99743,
+          "controlFitM": 49.87097,
+          "cityGridM": 49.87099,
+          "fabdemM": 49.4965,
+          "geoidM": 23.20509,
+          "maxControlOmissionM": 0.1106,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.05355,
+          "crownAboveGridM": 12.06619,
+          "minRoadGridGapM": 11.53462,
+          "minGapCrossPositionM": 18.54816,
+          "underlyingLayersM": {
+            "Ground": 49.721
+          },
+          "crownAboveUnderlyingM": 12.21618
+        },
+        {
+          "distanceM": 55,
+          "centreXY5186": [
+            197994.4219,
+            534710.8516
+          ],
+          "crownZ": 6.889277508331854,
+          "crownM": 61.88928,
+          "archivedDsmM": 49.86253,
+          "filteredM": 50.06363,
+          "controlFitM": 49.93568,
+          "cityGridM": 49.93571,
+          "fabdemM": 49.54141,
+          "geoidM": 23.20494,
+          "maxControlOmissionM": 0.11332,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.07317,
+          "crownAboveGridM": 11.95357,
+          "minRoadGridGapM": 11.34535,
+          "minGapCrossPositionM": 18.72054,
+          "underlyingLayersM": {
+            "Ground": 49.7857
+          },
+          "crownAboveUnderlyingM": 12.10358
+        },
+        {
+          "distanceM": 60,
+          "centreXY5186": [
+            197990.3669,
+            534713.7769
+          ],
+          "crownZ": 6.841371568907477,
+          "crownM": 61.84137,
+          "archivedDsmM": 49.91044,
+          "filteredM": 50.12841,
+          "controlFitM": 49.99874,
+          "cityGridM": 49.99877,
+          "fabdemM": 49.58978,
+          "geoidM": 23.2048,
+          "maxControlOmissionM": 0.11629,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.08833,
+          "crownAboveGridM": 11.8426,
+          "minRoadGridGapM": 11.13699,
+          "minGapCrossPositionM": 18.90372,
+          "underlyingLayersM": {
+            "Ground": 49.8488
+          },
+          "crownAboveUnderlyingM": 11.99257
+        },
+        {
+          "distanceM": 65,
+          "centreXY5186": [
+            197986.314,
+            534716.705
+          ],
+          "crownZ": 6.7934656294831,
+          "crownM": 61.79347,
+          "archivedDsmM": 50.02909,
+          "filteredM": 50.24111,
+          "controlFitM": 50.10972,
+          "cityGridM": 50.10974,
+          "fabdemM": 49.64162,
+          "geoidM": 23.20465,
+          "maxControlOmissionM": 0.11908,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.08065,
+          "crownAboveGridM": 11.68372,
+          "minRoadGridGapM": 10.8335,
+          "minGapCrossPositionM": 19.10008,
+          "underlyingLayersM": {
+            "Ground": 49.9597
+          },
+          "crownAboveUnderlyingM": 11.83377
+        },
+        {
+          "distanceM": 70,
+          "centreXY5186": [
+            197982.2641,
+            534719.6373
+          ],
+          "crownZ": 6.745559690058723,
+          "crownM": 61.74556,
+          "archivedDsmM": 50.10269,
+          "filteredM": 50.33312,
+          "controlFitM": 50.20085,
+          "cityGridM": 50.20088,
+          "fabdemM": 49.68747,
+          "geoidM": 23.20451,
+          "maxControlOmissionM": 0.121,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.0982,
+          "crownAboveGridM": 11.54468,
+          "minRoadGridGapM": 10.5516,
+          "minGapCrossPositionM": 19.31027,
+          "underlyingLayersM": {
+            "Ground": 50.0509
+          },
+          "crownAboveUnderlyingM": 11.69466
+        },
+        {
+          "distanceM": 75,
+          "centreXY5186": [
+            197978.2181,
+            534722.575
+          ],
+          "crownZ": 6.6976537506343465,
+          "crownM": 61.69765,
+          "archivedDsmM": 50.22078,
+          "filteredM": 50.4644,
+          "controlFitM": 50.33066,
+          "cityGridM": 50.33068,
+          "fabdemM": 49.71039,
+          "geoidM": 23.20436,
+          "maxControlOmissionM": 0.12347,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": 0.10989,
+          "crownAboveGridM": 11.36698,
+          "minRoadGridGapM": 10.11774,
+          "minGapCrossPositionM": 19.53296,
+          "underlyingLayersM": {
+            "Ground": 50.1807
+          },
+          "crownAboveUnderlyingM": 11.51695
+        },
+        {
+          "distanceM": 80,
+          "centreXY5186": [
+            197974.1771,
+            534725.5195
+          ],
+          "crownZ": 6.649747811209969,
+          "crownM": 61.64975,
+          "archivedDsmM": 50.36979,
+          "filteredM": 50.63065,
+          "controlFitM": 50.49551,
+          "cityGridM": 50.4955,
+          "fabdemM": 49.72933,
+          "geoidM": 23.20421,
+          "maxControlOmissionM": 0.12576,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": 0.12571,
+          "crownAboveGridM": 11.15424,
+          "minRoadGridGapM": 9.71787,
+          "minGapCrossPositionM": 19.76526,
+          "underlyingLayersM": {
+            "Ground": 50.3455
+          },
+          "crownAboveUnderlyingM": 11.30425
+        },
+        {
+          "distanceM": 85,
+          "centreXY5186": [
+            197970.1421,
+            534728.4723
+          ],
+          "crownZ": 6.6018418717855925,
+          "crownM": 61.60184,
+          "archivedDsmM": 50.41132,
+          "filteredM": 50.74234,
+          "controlFitM": 50.60666,
+          "cityGridM": 50.60663,
+          "fabdemM": 49.74429,
+          "geoidM": 23.20407,
+          "maxControlOmissionM": 0.12717,
+          "levelSitesDeltaM": -3e-05,
+          "gridMinusDsmM": 0.19531,
+          "crownAboveGridM": 10.99522,
+          "minRoadGridGapM": 9.2427,
+          "minGapCrossPositionM": 20.00252,
+          "underlyingLayersM": {
+            "Ground": 50.4566
+          },
+          "crownAboveUnderlyingM": 11.14524
+        },
+        {
+          "distanceM": 90,
+          "centreXY5186": [
+            197966.1151,
+            534731.4359
+          ],
+          "crownZ": 6.553935932361216,
+          "crownM": 61.55394,
+          "archivedDsmM": 50.46972,
+          "filteredM": 50.96165,
+          "controlFitM": 50.82502,
+          "cityGridM": 50.82499,
+          "fabdemM": 49.75534,
+          "geoidM": 23.20392,
+          "maxControlOmissionM": 0.12887,
+          "levelSitesDeltaM": -3e-05,
+          "gridMinusDsmM": 0.35526,
+          "crownAboveGridM": 10.72895,
+          "minRoadGridGapM": 8.66066,
+          "minGapCrossPositionM": 20.23823,
+          "underlyingLayersM": {
+            "Ground": 50.675
+          },
+          "crownAboveUnderlyingM": 10.87894
+        },
+        {
+          "distanceM": 95,
+          "centreXY5186": [
+            197962.0984,
+            534734.4135
+          ],
+          "crownZ": 6.506029992936838,
+          "crownM": 61.50603,
+          "archivedDsmM": 50.51377,
+          "filteredM": 51.15085,
+          "controlFitM": 51.01331,
+          "cityGridM": 51.01329,
+          "fabdemM": 49.76832,
+          "geoidM": 23.20378,
+          "maxControlOmissionM": 0.13051,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": 0.49952,
+          "crownAboveGridM": 10.49274,
+          "minRoadGridGapM": 8.21826,
+          "minGapCrossPositionM": 20.46503,
+          "underlyingLayersM": {
+            "Ground": 50.8633
+          },
+          "crownAboveUnderlyingM": 10.64273
+        },
+        {
+          "distanceM": 100,
+          "centreXY5186": [
+            197958.0937,
+            534737.4072
+          ],
+          "crownZ": 6.458124053512462,
+          "crownM": 61.45812,
+          "archivedDsmM": 50.84841,
+          "filteredM": 51.36432,
+          "controlFitM": 51.22625,
+          "cityGridM": 51.22623,
+          "fabdemM": 49.81621,
+          "geoidM": 23.20363,
+          "maxControlOmissionM": 0.13172,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.37783,
+          "crownAboveGridM": 10.23189,
+          "minRoadGridGapM": 7.60488,
+          "minGapCrossPositionM": 20.67687,
+          "underlyingLayersM": {
+            "Ground": 51.0762
+          },
+          "crownAboveUnderlyingM": 10.38192
+        },
+        {
+          "distanceM": 105,
+          "centreXY5186": [
+            197954.1004,
+            534740.4162
+          ],
+          "crownZ": 6.410218114088085,
+          "crownM": 61.41022,
+          "archivedDsmM": 51.30279,
+          "filteredM": 51.54666,
+          "controlFitM": 51.40852,
+          "cityGridM": 51.40854,
+          "fabdemM": 49.98659,
+          "geoidM": 23.20349,
+          "maxControlOmissionM": 0.13238,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.10575,
+          "crownAboveGridM": 10.00168,
+          "minRoadGridGapM": 7.07707,
+          "minGapCrossPositionM": 20.87162,
+          "underlyingLayersM": {
+            "Ground": 51.2585
+          },
+          "crownAboveUnderlyingM": 10.15172
+        },
+        {
+          "distanceM": 110,
+          "centreXY5186": [
+            197950.1175,
+            534743.4388
+          ],
+          "crownZ": 6.362312174663708,
+          "crownM": 61.36231,
+          "archivedDsmM": 51.72138,
+          "filteredM": 51.72659,
+          "controlFitM": 51.58813,
+          "cityGridM": 51.58816,
+          "fabdemM": 50.1399,
+          "geoidM": 23.20334,
+          "maxControlOmissionM": 0.13329,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": -0.13322,
+          "crownAboveGridM": 9.77416,
+          "minRoadGridGapM": 6.54083,
+          "minGapCrossPositionM": 21.0565,
+          "underlyingLayersM": {
+            "Ground": 51.4382
+          },
+          "crownAboveUnderlyingM": 9.92411
+        },
+        {
+          "distanceM": 115,
+          "centreXY5186": [
+            197946.1444,
+            534746.4744
+          ],
+          "crownZ": 6.314406235239331,
+          "crownM": 61.31441,
+          "archivedDsmM": 52.19974,
+          "filteredM": 52.015,
+          "controlFitM": 51.87604,
+          "cityGridM": 51.87602,
+          "fabdemM": 50.2761,
+          "geoidM": 23.2032,
+          "maxControlOmissionM": 0.13429,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -0.32373,
+          "crownAboveGridM": 9.43839,
+          "minRoadGridGapM": 6.15657,
+          "minGapCrossPositionM": 21.24323,
+          "underlyingLayersM": {
+            "Ground": 51.726
+          },
+          "crownAboveUnderlyingM": 9.58841
+        },
+        {
+          "distanceM": 120,
+          "centreXY5186": [
+            197942.1817,
+            534749.5234
+          ],
+          "crownZ": 6.266500295814954,
+          "crownM": 61.2665,
+          "archivedDsmM": 52.38836,
+          "filteredM": 52.13672,
+          "controlFitM": 51.99843,
+          "cityGridM": 51.99843,
+          "fabdemM": 50.39514,
+          "geoidM": 23.20306,
+          "maxControlOmissionM": 0.13408,
+          "levelSitesDeltaM": 0.0,
+          "gridMinusDsmM": -0.38994,
+          "crownAboveGridM": 9.26807,
+          "minRoadGridGapM": 5.75591,
+          "minGapCrossPositionM": 21.44153,
+          "underlyingLayersM": {
+            "Ground": 51.8484
+          },
+          "crownAboveUnderlyingM": 9.4181
+        },
+        {
+          "distanceM": 125,
+          "centreXY5186": [
+            197938.23,
+            534752.5869
+          ],
+          "crownZ": 6.218594356390577,
+          "crownM": 61.21859,
+          "archivedDsmM": 52.56534,
+          "filteredM": 52.3441,
+          "controlFitM": 52.20593,
+          "cityGridM": 52.20594,
+          "fabdemM": 50.49695,
+          "geoidM": 23.20291,
+          "maxControlOmissionM": 0.1344,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": -0.35941,
+          "crownAboveGridM": 9.01266,
+          "minRoadGridGapM": 5.32575,
+          "minGapCrossPositionM": 21.6569,
+          "underlyingLayersM": {
+            "Ground": 52.0559
+          },
+          "crownAboveUnderlyingM": 9.16269
+        },
+        {
+          "distanceM": 130,
+          "centreXY5186": [
+            197934.2915,
+            534755.6671
+          ],
+          "crownZ": 6.1706884169662,
+          "crownM": 61.17069,
+          "archivedDsmM": 52.66356,
+          "filteredM": 52.57301,
+          "controlFitM": 52.43495,
+          "cityGridM": 52.43497,
+          "fabdemM": 50.58339,
+          "geoidM": 23.20277,
+          "maxControlOmissionM": 0.13467,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": -0.22859,
+          "crownAboveGridM": 8.73572,
+          "minRoadGridGapM": 5.12945,
+          "minGapCrossPositionM": 21.89141,
+          "underlyingLayersM": {
+            "Ground": 52.285
+          },
+          "crownAboveUnderlyingM": 8.88569
+        },
+        {
+          "distanceM": 135,
+          "centreXY5186": [
+            197930.3693,
+            534758.7681
+          ],
+          "crownZ": 6.122782477541824,
+          "crownM": 61.12278,
+          "archivedDsmM": 52.49241,
+          "filteredM": 52.67755,
+          "controlFitM": 52.54066,
+          "cityGridM": 52.54068,
+          "fabdemM": 50.84749,
+          "geoidM": 23.20263,
+          "maxControlOmissionM": 0.13387,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.04827,
+          "crownAboveGridM": 8.58211,
+          "minRoadGridGapM": 4.87034,
+          "minGapCrossPositionM": 22.14555,
+          "underlyingLayersM": {
+            "Ground": 52.3907
+          },
+          "crownAboveUnderlyingM": 8.73208
+        },
+        {
+          "distanceM": 140,
+          "centreXY5186": [
+            197926.4667,
+            534761.8937
+          ],
+          "crownZ": 6.074876538117446,
+          "crownM": 61.07488,
+          "archivedDsmM": 52.48787,
+          "filteredM": 52.87379,
+          "controlFitM": 52.73744,
+          "cityGridM": 52.73743,
+          "fabdemM": 51.02808,
+          "geoidM": 23.20248,
+          "maxControlOmissionM": 0.13364,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.24956,
+          "crownAboveGridM": 8.33745,
+          "minRoadGridGapM": 4.61746,
+          "minGapCrossPositionM": 22.4194,
+          "underlyingLayersM": {
+            "Ground": 52.5874
+          },
+          "crownAboveUnderlyingM": 8.48748
+        },
+        {
+          "distanceM": 145,
+          "centreXY5186": [
+            197922.5866,
+            534765.0473
+          ],
+          "crownZ": 6.02697059869307,
+          "crownM": 61.02697,
+          "archivedDsmM": 52.59373,
+          "filteredM": 53.06833,
+          "controlFitM": 52.93274,
+          "cityGridM": 52.93273,
+          "fabdemM": 51.25146,
+          "geoidM": 23.20234,
+          "maxControlOmissionM": 0.13317,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": 0.339,
+          "crownAboveGridM": 8.09424,
+          "minRoadGridGapM": 4.44959,
+          "minGapCrossPositionM": 22.71301,
+          "underlyingLayersM": {
+            "Ground": 52.7827
+          },
+          "crownAboveUnderlyingM": 8.24427
+        },
+        {
+          "distanceM": 150,
+          "centreXY5186": [
+            197918.7309,
+            534768.2305
+          ],
+          "crownZ": 5.979064659268692,
+          "crownM": 60.97906,
+          "archivedDsmM": 52.66742,
+          "filteredM": 53.22393,
+          "controlFitM": 53.08955,
+          "cityGridM": 53.08958,
+          "fabdemM": 51.47064,
+          "geoidM": 23.2022,
+          "maxControlOmissionM": 0.13223,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.42215,
+          "crownAboveGridM": 7.88949,
+          "minRoadGridGapM": 4.32549,
+          "minGapCrossPositionM": 23.02593,
+          "underlyingLayersM": {
+            "Ground": 52.9396
+          },
+          "crownAboveUnderlyingM": 8.03946
+        },
+        {
+          "distanceM": 155,
+          "centreXY5186": [
+            197914.9004,
+            534771.4442
+          ],
+          "crownZ": 5.931158719844316,
+          "crownM": 60.93116,
+          "archivedDsmM": 52.7873,
+          "filteredM": 53.40681,
+          "controlFitM": 53.27361,
+          "cityGridM": 53.2736,
+          "fabdemM": 51.67274,
+          "geoidM": 23.20206,
+          "maxControlOmissionM": 0.13128,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.4863,
+          "crownAboveGridM": 7.65756,
+          "minRoadGridGapM": 4.12393,
+          "minGapCrossPositionM": 23.35699,
+          "underlyingLayersM": {
+            "Ground": 53.1236
+          },
+          "crownAboveUnderlyingM": 7.80756
+        },
+        {
+          "distanceM": 160,
+          "centreXY5186": [
+            197911.0952,
+            534774.6876
+          ],
+          "crownZ": 5.883252780419939,
+          "crownM": 60.88325,
+          "archivedDsmM": 53.00836,
+          "filteredM": 53.62794,
+          "controlFitM": 53.49612,
+          "cityGridM": 53.49609,
+          "fabdemM": 51.85771,
+          "geoidM": 23.20192,
+          "maxControlOmissionM": 0.13012,
+          "levelSitesDeltaM": -3e-05,
+          "gridMinusDsmM": 0.48773,
+          "crownAboveGridM": 7.38716,
+          "minRoadGridGapM": 3.87951,
+          "minGapCrossPositionM": 23.70445,
+          "underlyingLayersM": {
+            "Ground": 53.3461
+          },
+          "crownAboveUnderlyingM": 7.53715
+        },
+        {
+          "distanceM": 165,
+          "centreXY5186": [
+            197907.314,
+            534777.9591
+          ],
+          "crownZ": 5.835346840995562,
+          "crownM": 60.83535,
+          "archivedDsmM": 53.28502,
+          "filteredM": 53.86511,
+          "controlFitM": 53.73454,
+          "cityGridM": 53.73453,
+          "fabdemM": 52.11769,
+          "geoidM": 23.20178,
+          "maxControlOmissionM": 0.12906,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.44951,
+          "crownAboveGridM": 7.10081,
+          "minRoadGridGapM": 3.74697,
+          "minGapCrossPositionM": 24.06671,
+          "underlyingLayersM": {
+            "Ground": 53.5845
+          },
+          "crownAboveUnderlyingM": 7.25085
+        },
+        {
+          "distanceM": 170,
+          "centreXY5186": [
+            197903.5553,
+            534781.2563
+          ],
+          "crownZ": 5.787440901571185,
+          "crownM": 60.78744,
+          "archivedDsmM": 53.58533,
+          "filteredM": 54.11278,
+          "controlFitM": 53.98391,
+          "cityGridM": 53.98391,
+          "fabdemM": 52.42311,
+          "geoidM": 23.20164,
+          "maxControlOmissionM": 0.12752,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.39858,
+          "crownAboveGridM": 6.80354,
+          "minRoadGridGapM": 3.41376,
+          "minGapCrossPositionM": 24.44294,
+          "underlyingLayersM": {
+            "Ground": 53.8339
+          },
+          "crownAboveUnderlyingM": 6.95354
+        },
+        {
+          "distanceM": 175,
+          "centreXY5186": [
+            197899.8166,
+            534784.5764
+          ],
+          "crownZ": 5.7395349621468075,
+          "crownM": 60.73953,
+          "archivedDsmM": 53.87963,
+          "filteredM": 54.42241,
+          "controlFitM": 54.29553,
+          "cityGridM": 54.29553,
+          "fabdemM": 52.72525,
+          "geoidM": 23.2015,
+          "maxControlOmissionM": 0.12571,
+          "levelSitesDeltaM": 0.0,
+          "gridMinusDsmM": 0.4159,
+          "crownAboveGridM": 6.444,
+          "minRoadGridGapM": 3.08187,
+          "minGapCrossPositionM": 24.83378,
+          "underlyingLayersM": {
+            "Ground": 54.1455
+          },
+          "crownAboveUnderlyingM": 6.59403
+        },
+        {
+          "distanceM": 180,
+          "centreXY5186": [
+            197896.0958,
+            534787.9164
+          ],
+          "crownZ": 5.691629022722431,
+          "crownM": 60.69163,
+          "archivedDsmM": 54.17053,
+          "filteredM": 54.77271,
+          "controlFitM": 54.64733,
+          "cityGridM": 54.64735,
+          "fabdemM": 53.02434,
+          "geoidM": 23.20136,
+          "maxControlOmissionM": 0.12433,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": 0.47682,
+          "crownAboveGridM": 6.04428,
+          "minRoadGridGapM": 2.78156,
+          "minGapCrossPositionM": 25.24147,
+          "underlyingLayersM": {
+            "Ground": 54.4973
+          },
+          "crownAboveUnderlyingM": 6.19433
+        },
+        {
+          "distanceM": 185,
+          "centreXY5186": [
+            197892.3911,
+            534791.2742
+          ],
+          "crownZ": 5.643723083298054,
+          "crownM": 60.64372,
+          "archivedDsmM": 54.56619,
+          "filteredM": 55.13374,
+          "controlFitM": 55.01048,
+          "cityGridM": 55.01046,
+          "fabdemM": 53.32054,
+          "geoidM": 23.20122,
+          "maxControlOmissionM": 0.12233,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.44428,
+          "crownAboveGridM": 5.63326,
+          "minRoadGridGapM": 2.2945,
+          "minGapCrossPositionM": 25.66877,
+          "underlyingLayersM": {
+            "Ground": 54.8605
+          },
+          "crownAboveUnderlyingM": 5.78322
+        },
+        {
+          "distanceM": 190,
+          "centreXY5186": [
+            197888.7004,
+            534794.6475
+          ],
+          "crownZ": 5.595817143873678,
+          "crownM": 60.59582,
+          "archivedDsmM": 55.2151,
+          "filteredM": 55.5719,
+          "controlFitM": 55.4509,
+          "cityGridM": 55.4509,
+          "fabdemM": 53.60671,
+          "geoidM": 23.20109,
+          "maxControlOmissionM": 0.12019,
+          "levelSitesDeltaM": 0.0,
+          "gridMinusDsmM": 0.2358,
+          "crownAboveGridM": 5.14492,
+          "minRoadGridGapM": 1.82008,
+          "minGapCrossPositionM": 26.11638,
+          "underlyingLayersM": {
+            "Ground": 55.3009
+          },
+          "crownAboveUnderlyingM": 5.29492
+        },
+        {
+          "distanceM": 195,
+          "centreXY5186": [
+            197885.0218,
+            534798.0338
+          ],
+          "crownZ": 5.5479112044493,
+          "crownM": 60.54791,
+          "archivedDsmM": 55.85051,
+          "filteredM": 56.03477,
+          "controlFitM": 55.9159,
+          "cityGridM": 55.91592,
+          "fabdemM": 53.89003,
+          "geoidM": 23.20095,
+          "maxControlOmissionM": 0.11816,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.0654,
+          "crownAboveGridM": 4.63199,
+          "minRoadGridGapM": 1.25284,
+          "minGapCrossPositionM": 26.58102,
+          "underlyingLayersM": {
+            "Ground": 55.7659
+          },
+          "crownAboveUnderlyingM": 4.78201
+        },
+        {
+          "distanceM": 200,
+          "centreXY5186": [
+            197881.3544,
+            534801.4324
+          ],
+          "crownZ": 5.500005265024924,
+          "crownM": 60.50001,
+          "archivedDsmM": 56.51701,
+          "filteredM": 56.50878,
+          "controlFitM": 56.39243,
+          "cityGridM": 56.39247,
+          "fabdemM": 54.35717,
+          "geoidM": 23.20081,
+          "maxControlOmissionM": 0.11573,
+          "levelSitesDeltaM": 4e-05,
+          "gridMinusDsmM": -0.12454,
+          "crownAboveGridM": 4.10754,
+          "minRoadGridGapM": 0.61999,
+          "minGapCrossPositionM": 27.05798,
+          "underlyingLayersM": {
+            "Ground": 56.2425
+          },
+          "crownAboveUnderlyingM": 4.25751
+        }
+      ],
+      "modelOutwardGradePct": -0.95812,
+      "cityOutwardGradePct": 3.53169,
+      "fabOutwardGradePct": 2.52093,
+      "gridMinusDsmM": {
+        "min": -0.90899,
+        "p10": -0.39571,
+        "median": 0.08065,
+        "p90": 0.44951,
+        "max": 0.49952
+      },
+      "levelSitesDeltaM": {
+        "min": -3e-05,
+        "p10": -2e-05,
+        "median": 0.0,
+        "p90": 3e-05,
+        "max": 4e-05
+      },
+      "maxControlOmissionM": 0.13467,
+      "crownAboveGridM": {
+        "min": 4.10754,
+        "p10": 6.04428,
+        "median": 10.23189,
+        "p90": 12.60398,
+        "max": 13.08716
+      },
+      "minCrossGapM": 0.61999,
+      "minCrossGapFirst25M": 12.1865,
+      "minCrossGapFirst35M": 11.96654
+    },
+    "A2": {
+      "stations": [
+        {
+          "distanceM": 0,
+          "centreXY5186": [
+            198485.4262,
+            534387.8852
+          ],
+          "crownZ": 12.520783539,
+          "crownM": 67.52078,
+          "archivedDsmM": 50.99886,
+          "filteredM": 50.61712,
+          "controlFitM": 50.61641,
+          "cityGridM": 50.61645,
+          "fabdemM": 49.25385,
+          "geoidM": 23.22242,
+          "maxControlOmissionM": 0.0007,
+          "levelSitesDeltaM": 4e-05,
+          "gridMinusDsmM": -0.38241,
+          "crownAboveGridM": 16.90433,
+          "minRoadGridGapM": 15.65666,
+          "minGapCrossPositionM": 15.85,
+          "underlyingLayersM": {
+            "Ground": 50.4665
+          },
+          "crownAboveUnderlyingM": 17.05428
+        },
+        {
+          "distanceM": 5,
+          "centreXY5186": [
+            198489.5974,
+            534385.1282
+          ],
+          "crownZ": 12.568689478424377,
+          "crownM": 67.56869,
+          "archivedDsmM": 51.21421,
+          "filteredM": 50.95657,
+          "controlFitM": 50.95595,
+          "cityGridM": 50.95596,
+          "fabdemM": 49.49462,
+          "geoidM": 23.22257,
+          "maxControlOmissionM": 0.00062,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": -0.25825,
+          "crownAboveGridM": 16.61273,
+          "minRoadGridGapM": 15.38636,
+          "minGapCrossPositionM": 15.80313,
+          "underlyingLayersM": {
+            "Ground": 50.806
+          },
+          "crownAboveUnderlyingM": 16.76269
+        },
+        {
+          "distanceM": 10,
+          "centreXY5186": [
+            198493.7679,
+            534382.3701
+          ],
+          "crownZ": 12.616595417848753,
+          "crownM": 67.6166,
+          "archivedDsmM": 51.42733,
+          "filteredM": 51.29975,
+          "controlFitM": 51.29922,
+          "cityGridM": 51.2992,
+          "fabdemM": 49.75477,
+          "geoidM": 23.22272,
+          "maxControlOmissionM": 0.00053,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -0.12813,
+          "crownAboveGridM": 16.3174,
+          "minRoadGridGapM": 15.12165,
+          "minGapCrossPositionM": 15.78683,
+          "underlyingLayersM": {
+            "Ground": 51.1492
+          },
+          "crownAboveUnderlyingM": 16.4674
+        },
+        {
+          "distanceM": 15,
+          "centreXY5186": [
+            198497.9436,
+            534379.62
+          ],
+          "crownZ": 12.664501357273132,
+          "crownM": 67.6645,
+          "archivedDsmM": 51.51666,
+          "filteredM": 51.60309,
+          "controlFitM": 51.60263,
+          "cityGridM": 51.60266,
+          "fabdemM": 50.03457,
+          "geoidM": 23.22287,
+          "maxControlOmissionM": 0.00046,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.086,
+          "crownAboveGridM": 16.06185,
+          "minRoadGridGapM": 14.92028,
+          "minGapCrossPositionM": 15.80419,
+          "underlyingLayersM": {
+            "Ground": 51.4527
+          },
+          "crownAboveUnderlyingM": 16.2118
+        },
+        {
+          "distanceM": 20,
+          "centreXY5186": [
+            198502.1258,
+            534376.8796
+          ],
+          "crownZ": 12.712407296697508,
+          "crownM": 67.71241,
+          "archivedDsmM": 51.71124,
+          "filteredM": 51.92492,
+          "controlFitM": 51.92452,
+          "cityGridM": 51.92453,
+          "fabdemM": 50.29403,
+          "geoidM": 23.22302,
+          "maxControlOmissionM": 0.0004,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": 0.21329,
+          "crownAboveGridM": 15.78788,
+          "minRoadGridGapM": 14.6798,
+          "minGapCrossPositionM": 15.84982,
+          "underlyingLayersM": {
+            "Ground": 51.7745
+          },
+          "crownAboveUnderlyingM": 15.93791
+        },
+        {
+          "distanceM": 25,
+          "centreXY5186": [
+            198506.3126,
+            534374.1465
+          ],
+          "crownZ": 12.760313236121885,
+          "crownM": 67.76031,
+          "archivedDsmM": 51.99368,
+          "filteredM": 52.2365,
+          "controlFitM": 52.23615,
+          "cityGridM": 52.23615,
+          "fabdemM": 50.53056,
+          "geoidM": 23.22316,
+          "maxControlOmissionM": 0.00035,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": 0.24247,
+          "crownAboveGridM": 15.52416,
+          "minRoadGridGapM": 14.51926,
+          "minGapCrossPositionM": 15.91402,
+          "underlyingLayersM": {
+            "Ground": 52.0861
+          },
+          "crownAboveUnderlyingM": 15.67421
+        },
+        {
+          "distanceM": 30,
+          "centreXY5186": [
+            198510.502,
+            534371.4172
+          ],
+          "crownZ": 12.808219175546261,
+          "crownM": 67.80822,
+          "archivedDsmM": 52.1911,
+          "filteredM": 52.50027,
+          "controlFitM": 52.49997,
+          "cityGridM": 52.5,
+          "fabdemM": 50.77529,
+          "geoidM": 23.22331,
+          "maxControlOmissionM": 0.0003,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": 0.3089,
+          "crownAboveGridM": 15.30822,
+          "minRoadGridGapM": 14.30198,
+          "minGapCrossPositionM": 15.98709,
+          "underlyingLayersM": {
+            "Ground": 52.35
+          },
+          "crownAboveUnderlyingM": 15.45822
+        },
+        {
+          "distanceM": 35,
+          "centreXY5186": [
+            198514.6922,
+            534368.689
+          ],
+          "crownZ": 12.856125114970638,
+          "crownM": 67.85613,
+          "archivedDsmM": 52.38755,
+          "filteredM": 52.81018,
+          "controlFitM": 52.80992,
+          "cityGridM": 52.80994,
+          "fabdemM": 51.02819,
+          "geoidM": 23.22346,
+          "maxControlOmissionM": 0.00026,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.42239,
+          "crownAboveGridM": 15.04619,
+          "minRoadGridGapM": 14.06546,
+          "minGapCrossPositionM": 16.06181,
+          "underlyingLayersM": {
+            "Ground": 52.6599
+          },
+          "crownAboveUnderlyingM": 15.19623
+        },
+        {
+          "distanceM": 40,
+          "centreXY5186": [
+            198518.8811,
+            534365.9591
+          ],
+          "crownZ": 12.904031054395015,
+          "crownM": 67.90403,
+          "archivedDsmM": 52.5507,
+          "filteredM": 53.09656,
+          "controlFitM": 53.09634,
+          "cityGridM": 53.09634,
+          "fabdemM": 51.28919,
+          "geoidM": 23.22361,
+          "maxControlOmissionM": 0.00022,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": 0.54563,
+          "crownAboveGridM": 14.80769,
+          "minRoadGridGapM": 13.93701,
+          "minGapCrossPositionM": 16.13245,
+          "underlyingLayersM": {
+            "Ground": 52.9463
+          },
+          "crownAboveUnderlyingM": 14.95773
+        },
+        {
+          "distanceM": 45,
+          "centreXY5186": [
+            198523.0703,
+            534363.2295
+          ],
+          "crownZ": 12.951936993819393,
+          "crownM": 67.95194,
+          "archivedDsmM": 52.80278,
+          "filteredM": 53.42564,
+          "controlFitM": 53.42544,
+          "cityGridM": 53.42542,
+          "fabdemM": 51.55835,
+          "geoidM": 23.22376,
+          "maxControlOmissionM": 0.00019,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": 0.62264,
+          "crownAboveGridM": 14.52651,
+          "minRoadGridGapM": 13.74084,
+          "minGapCrossPositionM": 16.19992,
+          "underlyingLayersM": {
+            "Ground": 53.2754
+          },
+          "crownAboveUnderlyingM": 14.67654
+        },
+        {
+          "distanceM": 50,
+          "centreXY5186": [
+            198527.2598,
+            534360.5003
+          ],
+          "crownZ": 12.99984293324377,
+          "crownM": 67.99984,
+          "archivedDsmM": 52.99475,
+          "filteredM": 53.69925,
+          "controlFitM": 53.69908,
+          "cityGridM": 53.69909,
+          "fabdemM": 51.92853,
+          "geoidM": 23.22391,
+          "maxControlOmissionM": 0.00017,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": 0.70434,
+          "crownAboveGridM": 14.30075,
+          "minRoadGridGapM": 13.53614,
+          "minGapCrossPositionM": 16.26072,
+          "underlyingLayersM": {
+            "Ground": 53.5491
+          },
+          "crownAboveUnderlyingM": 14.45074
+        },
+        {
+          "distanceM": 55,
+          "centreXY5186": [
+            198531.4485,
+            534357.77
+          ],
+          "crownZ": 13.047748872668146,
+          "crownM": 68.04775,
+          "archivedDsmM": 53.37221,
+          "filteredM": 54.0231,
+          "controlFitM": 54.02295,
+          "cityGridM": 54.02297,
+          "fabdemM": 52.41465,
+          "geoidM": 23.22406,
+          "maxControlOmissionM": 0.00014,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": 0.65076,
+          "crownAboveGridM": 14.02478,
+          "minRoadGridGapM": 13.19587,
+          "minGapCrossPositionM": -19.16383,
+          "underlyingLayersM": {
+            "Ground": 53.873
+          },
+          "crownAboveUnderlyingM": 14.17475
+        },
+        {
+          "distanceM": 60,
+          "centreXY5186": [
+            198535.6359,
+            534355.0377
+          ],
+          "crownZ": 13.095654812092523,
+          "crownM": 68.09565,
+          "archivedDsmM": 53.84526,
+          "filteredM": 54.40436,
+          "controlFitM": 54.40424,
+          "cityGridM": 54.40423,
+          "fabdemM": 52.83812,
+          "geoidM": 23.22421,
+          "maxControlOmissionM": 0.00012,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.55898,
+          "crownAboveGridM": 13.69142,
+          "minRoadGridGapM": 12.75493,
+          "minGapCrossPositionM": -19.22271,
+          "underlyingLayersM": {
+            "Ground": 54.2542
+          },
+          "crownAboveUnderlyingM": 13.84145
+        },
+        {
+          "distanceM": 65,
+          "centreXY5186": [
+            198539.8223,
+            534352.3038
+          ],
+          "crownZ": 13.1435607515169,
+          "crownM": 68.14356,
+          "archivedDsmM": 54.116,
+          "filteredM": 54.68608,
+          "controlFitM": 54.68597,
+          "cityGridM": 54.68598,
+          "fabdemM": 53.19888,
+          "geoidM": 23.22436,
+          "maxControlOmissionM": 0.0001,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": 0.56998,
+          "crownAboveGridM": 13.45758,
+          "minRoadGridGapM": 12.32986,
+          "minGapCrossPositionM": -19.27784,
+          "underlyingLayersM": {
+            "Ground": 54.536
+          },
+          "crownAboveUnderlyingM": 13.60756
+        },
+        {
+          "distanceM": 70,
+          "centreXY5186": [
+            198544.0077,
+            534349.5685
+          ],
+          "crownZ": 13.191466690941276,
+          "crownM": 68.19147,
+          "archivedDsmM": 54.44241,
+          "filteredM": 55.07316,
+          "controlFitM": 55.07307,
+          "cityGridM": 55.07307,
+          "fabdemM": 53.49689,
+          "geoidM": 23.22451,
+          "maxControlOmissionM": 9e-05,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": 0.63065,
+          "crownAboveGridM": 13.1184,
+          "minRoadGridGapM": 11.84562,
+          "minGapCrossPositionM": -19.31937,
+          "underlyingLayersM": {
+            "Ground": 54.9231
+          },
+          "crownAboveUnderlyingM": 13.26837
+        },
+        {
+          "distanceM": 75,
+          "centreXY5186": [
+            198548.1916,
+            534346.8306
+          ],
+          "crownZ": 13.239372630365654,
+          "crownM": 68.23937,
+          "archivedDsmM": 54.72405,
+          "filteredM": 55.46536,
+          "controlFitM": 55.46528,
+          "cityGridM": 55.46526,
+          "fabdemM": 53.73216,
+          "geoidM": 23.22466,
+          "maxControlOmissionM": 7e-05,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": 0.74121,
+          "crownAboveGridM": 12.77411,
+          "minRoadGridGapM": 11.40399,
+          "minGapCrossPositionM": -19.34844,
+          "underlyingLayersM": {
+            "Ground": 55.3153
+          },
+          "crownAboveUnderlyingM": 12.92407
+        },
+        {
+          "distanceM": 80,
+          "centreXY5186": [
+            198552.3727,
+            534344.0888
+          ],
+          "crownZ": 13.28727856979003,
+          "crownM": 68.28728,
+          "archivedDsmM": 55.21594,
+          "filteredM": 55.85571,
+          "controlFitM": 55.85565,
+          "cityGridM": 55.85565,
+          "fabdemM": 53.93421,
+          "geoidM": 23.22481,
+          "maxControlOmissionM": 6e-05,
+          "levelSitesDeltaM": 0.0,
+          "gridMinusDsmM": 0.63971,
+          "crownAboveGridM": 12.43163,
+          "minRoadGridGapM": 10.94875,
+          "minGapCrossPositionM": -19.36381,
+          "underlyingLayersM": {
+            "Ground": 55.7056
+          },
+          "crownAboveUnderlyingM": 12.58168
+        },
+        {
+          "distanceM": 85,
+          "centreXY5186": [
+            198556.5509,
+            534341.3424
+          ],
+          "crownZ": 13.335184509214407,
+          "crownM": 68.33518,
+          "archivedDsmM": 55.79906,
+          "filteredM": 56.2225,
+          "controlFitM": 56.22245,
+          "cityGridM": 56.22245,
+          "fabdemM": 54.18239,
+          "geoidM": 23.22496,
+          "maxControlOmissionM": 5e-05,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": 0.42339,
+          "crownAboveGridM": 12.11274,
+          "minRoadGridGapM": 10.49672,
+          "minGapCrossPositionM": -19.36505,
+          "underlyingLayersM": {
+            "Ground": 56.0724
+          },
+          "crownAboveUnderlyingM": 12.26278
+        },
+        {
+          "distanceM": 90,
+          "centreXY5186": [
+            198560.7273,
+            534338.5932
+          ],
+          "crownZ": 13.383090448638784,
+          "crownM": 68.38309,
+          "archivedDsmM": 56.31942,
+          "filteredM": 56.58231,
+          "controlFitM": 56.58226,
+          "cityGridM": 56.58225,
+          "fabdemM": 54.48062,
+          "geoidM": 23.22511,
+          "maxControlOmissionM": 5e-05,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": 0.26283,
+          "crownAboveGridM": 11.80084,
+          "minRoadGridGapM": 10.11661,
+          "minGapCrossPositionM": -19.35473,
+          "underlyingLayersM": {
+            "Ground": 56.4323
+          },
+          "crownAboveUnderlyingM": 11.95079
+        },
+        {
+          "distanceM": 95,
+          "centreXY5186": [
+            198564.9045,
+            534335.8453
+          ],
+          "crownZ": 13.43099638806316,
+          "crownM": 68.431,
+          "archivedDsmM": 56.84323,
+          "filteredM": 57.014,
+          "controlFitM": 57.01396,
+          "cityGridM": 57.01396,
+          "fabdemM": 54.82875,
+          "geoidM": 23.22525,
+          "maxControlOmissionM": 4e-05,
+          "levelSitesDeltaM": -0.0,
+          "gridMinusDsmM": 0.17073,
+          "crownAboveGridM": 11.41704,
+          "minRoadGridGapM": 9.7591,
+          "minGapCrossPositionM": -19.33787,
+          "underlyingLayersM": {
+            "Ground": 56.864
+          },
+          "crownAboveUnderlyingM": 11.567
+        },
+        {
+          "distanceM": 100,
+          "centreXY5186": [
+            198569.0859,
+            534333.1038
+          ],
+          "crownZ": 13.478902327487539,
+          "crownM": 68.4789,
+          "archivedDsmM": 57.12272,
+          "filteredM": 57.32103,
+          "controlFitM": 57.321,
+          "cityGridM": 57.32101,
+          "fabdemM": 55.22652,
+          "geoidM": 23.2254,
+          "maxControlOmissionM": 3e-05,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": 0.19829,
+          "crownAboveGridM": 11.15789,
+          "minRoadGridGapM": 9.40241,
+          "minGapCrossPositionM": -19.32059,
+          "underlyingLayersM": {
+            "Ground": 57.171
+          },
+          "crownAboveUnderlyingM": 11.3079
+        },
+        {
+          "distanceM": 105,
+          "centreXY5186": [
+            198573.2748,
+            534330.3737
+          ],
+          "crownZ": 13.526808266911916,
+          "crownM": 68.52681,
+          "archivedDsmM": 57.8109,
+          "filteredM": 57.63976,
+          "controlFitM": 57.63973,
+          "cityGridM": 57.63974,
+          "fabdemM": 55.66213,
+          "geoidM": 23.22555,
+          "maxControlOmissionM": 3e-05,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": -0.17116,
+          "crownAboveGridM": 10.88707,
+          "minRoadGridGapM": 9.2014,
+          "minGapCrossPositionM": -19.30862,
+          "underlyingLayersM": {
+            "Ground": 57.4897
+          },
+          "crownAboveUnderlyingM": 11.03711
+        },
+        {
+          "distanceM": 110,
+          "centreXY5186": [
+            198577.4721,
+            534327.6567
+          ],
+          "crownZ": 13.574714206336292,
+          "crownM": 68.57471,
+          "archivedDsmM": 58.76958,
+          "filteredM": 57.98141,
+          "controlFitM": 57.98139,
+          "cityGridM": 57.98135,
+          "fabdemM": 56.68298,
+          "geoidM": 23.2257,
+          "maxControlOmissionM": 2e-05,
+          "levelSitesDeltaM": -4e-05,
+          "gridMinusDsmM": -0.78823,
+          "crownAboveGridM": 10.59336,
+          "minRoadGridGapM": 8.98668,
+          "minGapCrossPositionM": -19.30519,
+          "underlyingLayersM": {
+            "Ground": 57.8314
+          },
+          "crownAboveUnderlyingM": 10.74331
+        },
+        {
+          "distanceM": 115,
+          "centreXY5186": [
+            198581.6744,
+            534324.9473
+          ],
+          "crownZ": 13.622620145760669,
+          "crownM": 68.62262,
+          "archivedDsmM": 59.52305,
+          "filteredM": 58.23277,
+          "controlFitM": 58.23275,
+          "cityGridM": 58.23276,
+          "fabdemM": 57.59506,
+          "geoidM": 23.22585,
+          "maxControlOmissionM": 2e-05,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": -1.29029,
+          "crownAboveGridM": 10.38986,
+          "minRoadGridGapM": 8.85086,
+          "minGapCrossPositionM": -19.3067,
+          "underlyingLayersM": {
+            "Ground": 58.0828
+          },
+          "crownAboveUnderlyingM": 10.53982
+        },
+        {
+          "distanceM": 120,
+          "centreXY5186": [
+            198585.876,
+            534322.2368
+          ],
+          "crownZ": 13.670526085185045,
+          "crownM": 68.67053,
+          "archivedDsmM": 60.34204,
+          "filteredM": 58.47624,
+          "controlFitM": 58.47622,
+          "cityGridM": 58.47622,
+          "fabdemM": 58.31742,
+          "geoidM": 23.226,
+          "maxControlOmissionM": 2e-05,
+          "levelSitesDeltaM": 0.0,
+          "gridMinusDsmM": -1.86582,
+          "crownAboveGridM": 10.1943,
+          "minRoadGridGapM": 8.7612,
+          "minGapCrossPositionM": -19.30825,
+          "underlyingLayersM": {
+            "Ground": 58.3262
+          },
+          "crownAboveUnderlyingM": 10.34433
+        },
+        {
+          "distanceM": 125,
+          "centreXY5186": [
+            198590.0746,
+            534319.5218
+          ],
+          "crownZ": 13.718432024609424,
+          "crownM": 68.71843,
+          "archivedDsmM": 60.88783,
+          "filteredM": 58.69858,
+          "controlFitM": 58.69857,
+          "cityGridM": 58.69855,
+          "fabdemM": 58.84909,
+          "geoidM": 23.22615,
+          "maxControlOmissionM": 1e-05,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -2.18928,
+          "crownAboveGridM": 10.01988,
+          "minRoadGridGapM": 8.67729,
+          "minGapCrossPositionM": -19.31167,
+          "underlyingLayersM": {
+            "Ground": 58.5486
+          },
+          "crownAboveUnderlyingM": 10.16983
+        },
+        {
+          "distanceM": 130,
+          "centreXY5186": [
+            198594.2696,
+            534316.8011
+          ],
+          "crownZ": 13.7663379640338,
+          "crownM": 68.76634,
+          "archivedDsmM": 61.42767,
+          "filteredM": 58.91276,
+          "controlFitM": 58.91275,
+          "cityGridM": 58.91273,
+          "fabdemM": 59.18949,
+          "geoidM": 23.2263,
+          "maxControlOmissionM": 1e-05,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": -2.51493,
+          "crownAboveGridM": 9.8536,
+          "minRoadGridGapM": 8.69857,
+          "minGapCrossPositionM": -19.31889,
+          "underlyingLayersM": {
+            "Ground": 58.7627
+          },
+          "crownAboveUnderlyingM": 10.00364
+        },
+        {
+          "distanceM": 135,
+          "centreXY5186": [
+            198598.4609,
+            534314.0748
+          ],
+          "crownZ": 13.814243903458177,
+          "crownM": 68.81424,
+          "archivedDsmM": 61.65431,
+          "filteredM": 59.12888,
+          "controlFitM": 59.12887,
+          "cityGridM": 59.12885,
+          "fabdemM": 59.35635,
+          "geoidM": 23.22645,
+          "maxControlOmissionM": 1e-05,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -2.52546,
+          "crownAboveGridM": 9.68539,
+          "minRoadGridGapM": 8.60442,
+          "minGapCrossPositionM": -19.32712,
+          "underlyingLayersM": {
+            "Ground": 58.9788
+          },
+          "crownAboveUnderlyingM": 9.83544
+        },
+        {
+          "distanceM": 140,
+          "centreXY5186": [
+            198602.65,
+            534311.3451
+          ],
+          "crownZ": 13.862149842882554,
+          "crownM": 68.86215,
+          "archivedDsmM": 61.85813,
+          "filteredM": 59.32951,
+          "controlFitM": 59.32951,
+          "cityGridM": 59.3295,
+          "fabdemM": 59.60554,
+          "geoidM": 23.2266,
+          "maxControlOmissionM": 1e-05,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": -2.52863,
+          "crownAboveGridM": 9.53265,
+          "minRoadGridGapM": 8.5677,
+          "minGapCrossPositionM": -19.32932,
+          "underlyingLayersM": {
+            "Ground": 59.1795
+          },
+          "crownAboveUnderlyingM": 9.68265
+        },
+        {
+          "distanceM": 145,
+          "centreXY5186": [
+            198606.8409,
+            534308.618
+          ],
+          "crownZ": 13.91005578230693,
+          "crownM": 68.91006,
+          "archivedDsmM": 62.08049,
+          "filteredM": 59.57581,
+          "controlFitM": 59.5758,
+          "cityGridM": 59.57582,
+          "fabdemM": 59.62894,
+          "geoidM": 23.22675,
+          "maxControlOmissionM": 1e-05,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": -2.50467,
+          "crownAboveGridM": 9.33424,
+          "minRoadGridGapM": 8.47996,
+          "minGapCrossPositionM": -19.32111,
+          "underlyingLayersM": {
+            "Ground": 59.4258,
+            "Garden_Walk": 59.5238
+          },
+          "crownAboveUnderlyingM": 9.38626
+        },
+        {
+          "distanceM": 150,
+          "centreXY5186": [
+            198611.038,
+            534305.9006
+          ],
+          "crownZ": 13.957961721731307,
+          "crownM": 68.95796,
+          "archivedDsmM": 62.25656,
+          "filteredM": 59.85754,
+          "controlFitM": 59.85753,
+          "cityGridM": 59.85757,
+          "fabdemM": 59.42967,
+          "geoidM": 23.2269,
+          "maxControlOmissionM": 1e-05,
+          "levelSitesDeltaM": 4e-05,
+          "gridMinusDsmM": -2.39899,
+          "crownAboveGridM": 9.10039,
+          "minRoadGridGapM": 8.31164,
+          "minGapCrossPositionM": -19.30362,
+          "underlyingLayersM": {
+            "Ground": 59.7076,
+            "Roads": 59.8276
+          },
+          "crownAboveUnderlyingM": 9.13036
+        },
+        {
+          "distanceM": 155,
+          "centreXY5186": [
+            198615.2407,
+            534303.1919
+          ],
+          "crownZ": 14.005867661155683,
+          "crownM": 69.00587,
+          "archivedDsmM": 62.42248,
+          "filteredM": 60.18229,
+          "controlFitM": 60.18228,
+          "cityGridM": 60.18231,
+          "fabdemM": 59.00796,
+          "geoidM": 23.22705,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": 3e-05,
+          "gridMinusDsmM": -2.24016,
+          "crownAboveGridM": 8.82355,
+          "minRoadGridGapM": 8.02401,
+          "minGapCrossPositionM": -19.27921,
+          "underlyingLayersM": {
+            "Ground": 60.0323,
+            "Roads": 60.1523
+          },
+          "crownAboveUnderlyingM": 8.85357
+        },
+        {
+          "distanceM": 160,
+          "centreXY5186": [
+            198619.4439,
+            534300.4839
+          ],
+          "crownZ": 14.053773600580062,
+          "crownM": 69.05377,
+          "archivedDsmM": 62.48656,
+          "filteredM": 60.58405,
+          "controlFitM": 60.58405,
+          "cityGridM": 60.58406,
+          "fabdemM": 58.36079,
+          "geoidM": 23.2272,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": 1e-05,
+          "gridMinusDsmM": -1.9025,
+          "crownAboveGridM": 8.46971,
+          "minRoadGridGapM": 7.69612,
+          "minGapCrossPositionM": -19.25543,
+          "underlyingLayersM": {
+            "Ground": 60.4341,
+            "Roads": 60.5541
+          },
+          "crownAboveUnderlyingM": 8.49967
+        },
+        {
+          "distanceM": 165,
+          "centreXY5186": [
+            198623.641,
+            534297.7664
+          ],
+          "crownZ": 14.101679540004438,
+          "crownM": 69.10168,
+          "archivedDsmM": 64.15195,
+          "filteredM": 61.08915,
+          "controlFitM": 61.08915,
+          "cityGridM": 61.08918,
+          "fabdemM": 59.15222,
+          "geoidM": 23.22735,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": 2e-05,
+          "gridMinusDsmM": -3.06277,
+          "crownAboveGridM": 8.0125,
+          "minRoadGridGapM": 7.2907,
+          "minGapCrossPositionM": -19.24332,
+          "underlyingLayersM": {
+            "Ground": 60.9392,
+            "Roads": 61.0592
+          },
+          "crownAboveUnderlyingM": 8.04248
+        },
+        {
+          "distanceM": 170,
+          "centreXY5186": [
+            198627.8281,
+            534295.0337
+          ],
+          "crownZ": 14.149585479428815,
+          "crownM": 69.14959,
+          "archivedDsmM": 66.05625,
+          "filteredM": 61.66799,
+          "controlFitM": 61.66799,
+          "cityGridM": 61.66803,
+          "fabdemM": 62.13975,
+          "geoidM": 23.2275,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": 4e-05,
+          "gridMinusDsmM": -4.38822,
+          "crownAboveGridM": 7.48156,
+          "minRoadGridGapM": 6.66031,
+          "minGapCrossPositionM": -19.25024,
+          "underlyingLayersM": {
+            "Ground": 61.518,
+            "Garden_Walk": 61.616
+          },
+          "crownAboveUnderlyingM": 7.53359
+        },
+        {
+          "distanceM": 175,
+          "centreXY5186": [
+            198632.0079,
+            534292.2897
+          ],
+          "crownZ": 14.197491418853192,
+          "crownM": 69.19749,
+          "archivedDsmM": 68.0432,
+          "filteredM": 62.35204,
+          "controlFitM": 62.35204,
+          "cityGridM": 62.35208,
+          "fabdemM": 64.98086,
+          "geoidM": 23.22765,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": 5e-05,
+          "gridMinusDsmM": -5.69111,
+          "crownAboveGridM": 6.84541,
+          "minRoadGridGapM": 5.99376,
+          "minGapCrossPositionM": -19.27598,
+          "underlyingLayersM": {
+            "Ground": 62.2021
+          },
+          "crownAboveUnderlyingM": 6.99539
+        },
+        {
+          "distanceM": 180,
+          "centreXY5186": [
+            198636.188,
+            534289.5463
+          ],
+          "crownZ": 14.245397358277568,
+          "crownM": 69.2454,
+          "archivedDsmM": 69.9725,
+          "filteredM": 63.22336,
+          "controlFitM": 63.22335,
+          "cityGridM": 63.22334,
+          "fabdemM": 67.67812,
+          "geoidM": 23.2278,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": -1e-05,
+          "gridMinusDsmM": -6.74916,
+          "crownAboveGridM": 6.02206,
+          "minRoadGridGapM": 5.27353,
+          "minGapCrossPositionM": -19.3102,
+          "underlyingLayersM": {
+            "Ground": 63.0733
+          },
+          "crownAboveUnderlyingM": 6.1721
+        },
+        {
+          "distanceM": 185,
+          "centreXY5186": [
+            198640.3771,
+            534286.8166
+          ],
+          "crownZ": 14.293303297701947,
+          "crownM": 69.2933,
+          "archivedDsmM": 71.82578,
+          "filteredM": 64.11448,
+          "controlFitM": 64.11448,
+          "cityGridM": 64.11444,
+          "fabdemM": 70.23517,
+          "geoidM": 23.22795,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": -3e-05,
+          "gridMinusDsmM": -7.71133,
+          "crownAboveGridM": 5.17886,
+          "minRoadGridGapM": 4.38789,
+          "minGapCrossPositionM": -18.12589,
+          "underlyingLayersM": {
+            "Ground": 63.9644
+          },
+          "crownAboveUnderlyingM": 5.3289
+        },
+        {
+          "distanceM": 190,
+          "centreXY5186": [
+            198644.5805,
+            534284.1089
+          ],
+          "crownZ": 14.341209237126323,
+          "crownM": 69.34121,
+          "archivedDsmM": 73.36405,
+          "filteredM": 65.10275,
+          "controlFitM": 65.10275,
+          "cityGridM": 65.10272,
+          "fabdemM": 72.6549,
+          "geoidM": 23.2281,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -8.26132,
+          "crownAboveGridM": 4.23849,
+          "minRoadGridGapM": 3.45363,
+          "minGapCrossPositionM": -19.33221,
+          "underlyingLayersM": {
+            "Ground": 64.9527
+          },
+          "crownAboveUnderlyingM": 4.38851
+        },
+        {
+          "distanceM": 195,
+          "centreXY5186": [
+            198648.7957,
+            534281.4197
+          ],
+          "crownZ": 14.3891151765507,
+          "crownM": 69.38912,
+          "archivedDsmM": 74.6984,
+          "filteredM": 66.21312,
+          "controlFitM": 66.21312,
+          "cityGridM": 66.2131,
+          "fabdemM": 74.31229,
+          "geoidM": 23.22825,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -8.48529,
+          "crownAboveGridM": 3.17601,
+          "minRoadGridGapM": 2.49131,
+          "minGapCrossPositionM": -19.30061,
+          "underlyingLayersM": {
+            "Ground": 66.0631
+          },
+          "crownAboveUnderlyingM": 3.32602
+        },
+        {
+          "distanceM": 200,
+          "centreXY5186": [
+            198653.0123,
+            534278.7326
+          ],
+          "crownZ": 14.437021115975076,
+          "crownM": 69.43702,
+          "archivedDsmM": 75.44987,
+          "filteredM": 67.27949,
+          "controlFitM": 67.27949,
+          "cityGridM": 67.27948,
+          "fabdemM": 74.72183,
+          "geoidM": 23.2284,
+          "maxControlOmissionM": 0.0,
+          "levelSitesDeltaM": -2e-05,
+          "gridMinusDsmM": -8.17039,
+          "crownAboveGridM": 2.15755,
+          "minRoadGridGapM": 1.46743,
+          "minGapCrossPositionM": -13.23563,
+          "underlyingLayersM": {
+            "Ground": 67.1295
+          },
+          "crownAboveUnderlyingM": 2.30752
+        }
+      ],
+      "modelOutwardGradePct": 0.95812,
+      "cityOutwardGradePct": 8.33151,
+      "fabOutwardGradePct": 12.73399,
+      "gridMinusDsmM": {
+        "min": -8.48529,
+        "p10": -6.74916,
+        "median": -0.25825,
+        "p90": 0.63065,
+        "max": 0.74121
+      },
+      "levelSitesDeltaM": {
+        "min": -4e-05,
+        "p10": -2e-05,
+        "median": 0.0,
+        "p90": 3e-05,
+        "max": 5e-05
+      },
+      "maxControlOmissionM": 0.0007,
+      "crownAboveGridM": {
+        "min": 2.15755,
+        "p10": 6.02206,
+        "median": 11.15789,
+        "p90": 15.78788,
+        "max": 16.90433
+      },
+      "minCrossGapM": 1.46743,
+      "minCrossGapFirst25M": 14.51926,
+      "minCrossGapFirst35M": 14.06546
+    }
+  },
+  "laser": {
+    "groups": [
+      {
+        "date": "2019-03-22",
+        "track": 1291,
+        "beam": "gt2l",
+        "sector": "A1",
+        "phase": "beforeFire",
+        "highCount": 173,
+        "stationFromA1M": {
+          "min": -112.17519,
+          "p10": -111.11409,
+          "median": -105.89423,
+          "p90": -90.66833,
+          "max": -88.81903
+        },
+        "egm2008M": {
+          "min": 70.19656,
+          "p10": 70.37086,
+          "median": 72.09945,
+          "p90": 72.40195,
+          "max": 72.5703
+        },
+        "medianExample": {
+          "xy5186": [
+            197957.0511,
+            534745.7838
+          ],
+          "wgs84LatLon": [
+            37.41207385406074,
+            126.97692339997451
+          ],
+          "ellipsoidalM": 95.30299,
+          "geoidM": 23.20354,
+          "egm2008M": 72.09945
+        },
+        "photonMinusGridM": {
+          "min": 18.78494,
+          "p10": 19.07894,
+          "median": 20.96994,
+          "p90": 21.24346,
+          "max": 21.43764
+        },
+        "photonMinusModelCrownM": {
+          "min": 8.68994,
+          "p10": 8.90775,
+          "median": 10.71235,
+          "p90": 10.92202,
+          "max": 11.03183
+        },
+        "panelMatchCount": 0,
+        "modelPanelM": null,
+        "photonMinusPanelM": null,
+        "nearestMarkDistanceM": 141.11038,
+        "nearestMarkId": 20150103,
+        "within35MOnSameBeam": []
+      },
+      {
+        "date": "2019-03-22",
+        "track": 1291,
+        "beam": "gt2r",
+        "sector": "bridge",
+        "phase": "beforeFire",
+        "highCount": 2,
+        "stationFromA1M": {
+          "min": 14.97743,
+          "p10": 15.1563,
+          "median": 15.87178,
+          "p90": 16.58727,
+          "max": 16.76614
+        },
+        "egm2008M": {
+          "min": 44.40863,
+          "p10": 44.71424,
+          "median": 45.9367,
+          "p90": 47.15915,
+          "max": 47.46477
+        },
+        "medianExample": {
+          "xy5186": [
+            198053.085,
+            534669.5068
+          ],
+          "wgs84LatLon": [
+            37.41138678945819,
+            126.97800837407203
+          ],
+          "ellipsoidalM": 67.61568,
+          "geoidM": 23.20705,
+          "egm2008M": 44.40863
+        },
+        "photonMinusGridM": {
+          "min": -4.5462,
+          "p10": -4.2445,
+          "median": -3.03768,
+          "p90": -1.83086,
+          "max": -1.52915
+        },
+        "photonMinusModelCrownM": {
+          "min": -18.16825,
+          "p10": -17.86092,
+          "median": -16.63161,
+          "p90": -15.40231,
+          "max": -15.09498
+        },
+        "panelMatchCount": 2,
+        "modelPanelM": {
+          "min": 68.73684,
+          "p10": 68.77249,
+          "median": 68.91513,
+          "p90": 69.05776,
+          "max": 69.09342
+        },
+        "photonMinusPanelM": {
+          "min": -24.3282,
+          "p10": -24.05825,
+          "median": -22.97843,
+          "p90": -21.89861,
+          "max": -21.62865
+        },
+        "nearestMarkDistanceM": 62.23838,
+        "nearestMarkId": 20150103,
+        "within35MOnSameBeam": []
+      },
+      {
+        "date": "2019-06-21",
+        "track": 1291,
+        "beam": "gt2l",
+        "sector": "bridge",
+        "phase": "beforeFire",
+        "highCount": 68,
+        "stationFromA1M": {
+          "min": 211.45928,
+          "p10": 213.22321,
+          "median": 220.50037,
+          "p90": 229.08467,
+          "max": 231.3013
+        },
+        "egm2008M": {
+          "min": 67.31681,
+          "p10": 74.43271,
+          "median": 76.09386,
+          "p90": 76.44543,
+          "max": 76.51242
+        },
+        "medianExample": {
+          "xy5186": [
+            198225.2168,
+            534550.3731
+          ],
+          "wgs84LatLon": [
+            37.41031371774726,
+            126.97995299638069
+          ],
+          "ellipsoidalM": 99.3116,
+          "geoidM": 23.21321,
+          "egm2008M": 76.09839
+        },
+        "photonMinusGridM": {
+          "min": 17.82833,
+          "p10": 25.18426,
+          "median": 26.85705,
+          "p90": 27.23647,
+          "max": 27.2888
+        },
+        "photonMinusModelCrownM": {
+          "min": 2.87049,
+          "p10": 9.91662,
+          "median": 11.52502,
+          "p90": 11.902,
+          "max": 11.99056
+        },
+        "panelMatchCount": 60,
+        "modelPanelM": {
+          "min": 70.51226,
+          "p10": 70.77092,
+          "median": 71.86288,
+          "p90": 72.25084,
+          "max": 72.32053
+        },
+        "photonMinusPanelM": {
+          "min": -4.41085,
+          "p10": 2.76095,
+          "median": 3.79619,
+          "p90": 5.6099,
+          "max": 5.95462
+        },
+        "nearestMarkDistanceM": 22.05401,
+        "nearestMarkId": 20150363,
+        "within35MOnSameBeam": [
+          20150363
+        ]
+      },
+      {
+        "date": "2019-06-21",
+        "track": 1291,
+        "beam": "gt2r",
+        "sector": "bridge",
+        "phase": "beforeFire",
+        "highCount": 4,
+        "stationFromA1M": {
+          "min": 325.40114,
+          "p10": 325.53489,
+          "median": 326.29254,
+          "p90": 328.60948,
+          "max": 329.4115
+        },
+        "egm2008M": {
+          "min": 49.48034,
+          "p10": 49.5319,
+          "median": 49.66284,
+          "p90": 49.67663,
+          "max": 49.67798
+        },
+        "medianExample": {
+          "xy5186": [
+            198318.0903,
+            534508.4345
+          ],
+          "wgs84LatLon": [
+            37.40993601548466,
+            126.98100214143467
+          ],
+          "ellipsoidalM": 72.88986,
+          "geoidM": 23.21637,
+          "egm2008M": 49.67349
+        },
+        "photonMinusGridM": {
+          "min": -0.14009,
+          "p10": -0.09602,
+          "median": 0.0537,
+          "p90": 0.20633,
+          "max": 0.25164
+        },
+        "photonMinusModelCrownM": {
+          "min": -16.0579,
+          "p10": -16.00886,
+          "median": -15.8881,
+          "p90": -15.87584,
+          "max": -15.87329
+        },
+        "panelMatchCount": 4,
+        "modelPanelM": {
+          "min": 72.8199,
+          "p10": 72.85962,
+          "median": 73.05469,
+          "p90": 73.24198,
+          "max": 73.27837
+        },
+        "photonMinusPanelM": {
+          "min": -23.60039,
+          "p10": -23.56536,
+          "median": -23.47778,
+          "p90": -23.25898,
+          "max": -23.1677
+        },
+        "nearestMarkDistanceM": 33.00748,
+        "nearestMarkId": 20150102,
+        "within35MOnSameBeam": [
+          20150102
+        ]
+      },
+      {
+        "date": "2020-09-17",
+        "track": 1291,
+        "beam": "gt1r",
+        "sector": "A1",
+        "phase": "beforeFire",
+        "highCount": 23,
+        "stationFromA1M": {
+          "min": -133.67955,
+          "p10": -130.33457,
+          "median": -122.38397,
+          "p90": -116.86749,
+          "max": -111.30083
+        },
+        "egm2008M": {
+          "min": 69.90482,
+          "p10": 70.28415,
+          "median": 71.90131,
+          "p90": 72.53038,
+          "max": 72.75567
+        },
+        "medianExample": {
+          "xy5186": [
+            197939.3698,
+            534768.0222
+          ],
+          "wgs84LatLon": [
+            37.41227418709843,
+            126.97672361496456
+          ],
+          "ellipsoidalM": 95.10414,
+          "geoidM": 23.20283,
+          "egm2008M": 71.90131
+        },
+        "photonMinusGridM": {
+          "min": 17.77139,
+          "p10": 17.84621,
+          "median": 20.09004,
+          "p90": 20.73083,
+          "max": 21.01336
+        },
+        "photonMinusModelCrownM": {
+          "min": 8.64254,
+          "p10": 9.00268,
+          "median": 10.76586,
+          "p90": 11.27809,
+          "max": 11.55882
+        },
+        "panelMatchCount": 0,
+        "modelPanelM": null,
+        "photonMinusPanelM": null,
+        "nearestMarkDistanceM": 156.24179,
+        "nearestMarkId": 20150103,
+        "within35MOnSameBeam": []
+      },
+      {
+        "date": "2024-09-09",
+        "track": 1291,
+        "beam": "gt3l",
+        "sector": "A2",
+        "phase": "restorationWindow",
+        "highCount": 187,
+        "stationFromA1M": {
+          "min": 615.43921,
+          "p10": 620.35058,
+          "median": 627.50766,
+          "p90": 633.72755,
+          "max": 635.95202
+        },
+        "egm2008M": {
+          "min": 81.35834,
+          "p10": 81.64616,
+          "median": 82.09678,
+          "p90": 82.37641,
+          "max": 82.61145
+        },
+        "medianExample": {
+          "xy5186": [
+            198564.716,
+            534322.1953
+          ],
+          "wgs84LatLon": [
+            37.40825837814715,
+            126.98378824086166
+          ],
+          "ellipsoidalM": 105.32213,
+          "geoidM": 23.22535,
+          "egm2008M": 82.09678
+        },
+        "photonMinusGridM": {
+          "min": 24.45806,
+          "p10": 24.76552,
+          "median": 25.2277,
+          "p90": 25.48227,
+          "max": 25.71604
+        },
+        "photonMinusModelCrownM": {
+          "min": 12.96896,
+          "p10": 13.21522,
+          "median": 13.66906,
+          "p90": 13.9346,
+          "max": 14.16553
+        },
+        "panelMatchCount": 0,
+        "modelPanelM": null,
+        "photonMinusPanelM": null,
+        "nearestMarkDistanceM": 103.24914,
+        "nearestMarkId": 20150364,
+        "within35MOnSameBeam": []
+      },
+      {
+        "date": "2025-03-10",
+        "track": 1291,
+        "beam": "gt2l",
+        "sector": "bridge",
+        "phase": "restorationWindow",
+        "highCount": 38,
+        "stationFromA1M": {
+          "min": 244.2126,
+          "p10": 246.26301,
+          "median": 252.28394,
+          "p90": 260.61959,
+          "max": 263.85143
+        },
+        "egm2008M": {
+          "min": 74.22345,
+          "p10": 74.89896,
+          "median": 76.64254,
+          "p90": 76.95948,
+          "max": 77.02983
+        },
+        "medianExample": {
+          "xy5186": [
+            198251.8374,
+            534542.7873
+          ],
+          "wgs84LatLon": [
+            37.41024541800535,
+            126.98025370669274
+          ],
+          "ellipsoidalM": 99.84847,
+          "geoidM": 23.21408,
+          "egm2008M": 76.63439
+        },
+        "photonMinusGridM": {
+          "min": 24.15364,
+          "p10": 25.43096,
+          "median": 26.84422,
+          "p90": 27.32432,
+          "max": 27.48873
+        },
+        "photonMinusModelCrownM": {
+          "min": 9.46731,
+          "p10": 9.96098,
+          "median": 11.81331,
+          "p90": 12.09753,
+          "max": 12.20901
+        },
+        "panelMatchCount": 37,
+        "modelPanelM": {
+          "min": 70.7379,
+          "p10": 70.97374,
+          "median": 72.22179,
+          "p90": 72.57453,
+          "max": 72.63908
+        },
+        "photonMinusPanelM": {
+          "min": 1.80262,
+          "p10": 2.94748,
+          "median": 4.35129,
+          "p90": 5.69788,
+          "max": 6.25178
+        },
+        "nearestMarkDistanceM": 12.10674,
+        "nearestMarkId": 20150363,
+        "within35MOnSameBeam": [
+          20150102,
+          20150363
+        ]
+      },
+      {
+        "date": "2025-03-10",
+        "track": 1291,
+        "beam": "gt2r",
+        "sector": "bridge",
+        "phase": "restorationWindow",
+        "highCount": 119,
+        "stationFromA1M": {
+          "min": 378.92526,
+          "p10": 381.00677,
+          "median": 389.36096,
+          "p90": 397.24253,
+          "max": 399.12647
+        },
+        "egm2008M": {
+          "min": 47.57669,
+          "p10": 76.06664,
+          "median": 78.55406,
+          "p90": 78.99031,
+          "max": 79.17931
+        },
+        "medianExample": {
+          "xy5186": [
+            198365.4385,
+            534461.5838
+          ],
+          "wgs84LatLon": [
+            37.40951396603828,
+            126.98153706263905
+          ],
+          "ellipsoidalM": 101.77224,
+          "geoidM": 23.21818,
+          "egm2008M": 78.55406
+        },
+        "photonMinusGridM": {
+          "min": 0.56669,
+          "p10": 28.35086,
+          "median": 31.03951,
+          "p90": 31.77714,
+          "max": 32.10889
+        },
+        "photonMinusModelCrownM": {
+          "min": -18.65952,
+          "p10": 9.97428,
+          "median": 12.39403,
+          "p90": 12.82665,
+          "max": 13.02837
+        },
+        "panelMatchCount": 100,
+        "modelPanelM": {
+          "min": 72.24979,
+          "p10": 72.50551,
+          "median": 73.43277,
+          "p90": 73.81211,
+          "max": 73.92976
+        },
+        "photonMinusPanelM": {
+          "min": -25.61677,
+          "p10": 2.27563,
+          "median": 5.07036,
+          "p90": 6.16683,
+          "max": 6.75821
+        },
+        "nearestMarkDistanceM": 78.00636,
+        "nearestMarkId": 20150102,
+        "within35MOnSameBeam": []
+      }
+    ],
+    "controls": [
+      {
+        "date": "2019-06-21",
+        "track": 1291,
+        "beam": "gt2l",
+        "mark": 20150363,
+        "markDate": "20250211",
+        "markXY5186": [
+          198161.538,
+          535448.082
+        ],
+        "markM": 62.854,
+        "nearestM": 22.05401,
+        "nearestPhoton": {
+          "xy5186": [
+            198139.583,
+            535445.9944
+          ],
+          "wgs84LatLon": [
+            37.41838326874794,
+            126.9789834684802
+          ],
+          "ellipsoidalM": 86.5578,
+          "geoidM": 23.20317,
+          "egm2008M": 63.35463
+        },
+        "nearestPhotonMinusMarkM": 0.50063,
+        "nWithin35M": 58,
+        "photonMinusMarkM": {
+          "min": -0.67889,
+          "p10": 0.33708,
+          "median": 2.42801,
+          "p90": 10.8699,
+          "max": 13.06373
+        },
+        "photonMinusGridM": {
+          "min": 0.28874,
+          "p10": 0.94725,
+          "median": 3.30819,
+          "p90": 11.45517,
+          "max": 12.85282
+        },
+        "spreadP90P10M": 10.53282
+      },
+      {
+        "date": "2019-06-21",
+        "track": 1291,
+        "beam": "gt2r",
+        "mark": 20150102,
+        "markDate": "20090701",
+        "markXY5186": [
+          198266.046,
+          534706.172
+        ],
+        "markM": 53.86000061,
+        "nearestM": 33.00748,
+        "nearestPhoton": {
+          "xy5186": [
+            198298.3966,
+            534712.7243
+          ],
+          "wgs84LatLon": [
+            37.41177667073693,
+            126.98077922261268
+          ],
+          "ellipsoidalM": 77.95644,
+          "geoidM": 23.21425,
+          "egm2008M": 54.74219
+        },
+        "nearestPhotonMinusMarkM": 0.88219,
+        "nWithin35M": 6,
+        "photonMinusMarkM": {
+          "min": 0.69826,
+          "p10": 0.71887,
+          "median": 0.85267,
+          "p90": 0.96785,
+          "max": 1.00782
+        },
+        "photonMinusGridM": {
+          "min": -1.42479,
+          "p10": -1.37749,
+          "median": -1.22948,
+          "p90": -1.19024,
+          "max": -1.19011
+        },
+        "spreadP90P10M": 0.24898
+      },
+      {
+        "date": "2022-12-14",
+        "track": 1291,
+        "beam": "gt1r",
+        "mark": 20150064,
+        "markDate": "20081001",
+        "markXY5186": [
+          199365.45,
+          535023.918
+        ],
+        "markM": 62.38000107,
+        "nearestM": 28.06953,
+        "nearestPhoton": {
+          "xy5186": [
+            199393.4301,
+            535026.1573
+          ],
+          "wgs84LatLon": [
+            37.4146021270534,
+            126.9931481191897
+          ],
+          "ellipsoidalM": 86.01345,
+          "geoidM": 23.24539,
+          "egm2008M": 62.76806
+        },
+        "nearestPhotonMinusMarkM": 0.38806,
+        "nWithin35M": 155,
+        "photonMinusMarkM": {
+          "min": -3.75953,
+          "p10": -3.40183,
+          "median": 0.21686,
+          "p90": 0.77406,
+          "max": 1.41726
+        },
+        "photonMinusGridM": {
+          "min": -5.46962,
+          "p10": -5.13142,
+          "median": -1.58835,
+          "p90": -1.26823,
+          "max": -0.60537
+        },
+        "spreadP90P10M": 4.1759
+      },
+      {
+        "date": "2025-03-10",
+        "track": 1291,
+        "beam": "gt2l",
+        "mark": 20150102,
+        "markDate": "20090701",
+        "markXY5186": [
+          198266.046,
+          534706.172
+        ],
+        "markM": 53.86000061,
+        "nearestM": 28.0937,
+        "nearestPhoton": {
+          "xy5186": [
+            198237.9734,
+            534705.0829
+          ],
+          "wgs84LatLon": [
+            37.41170770770012,
+            126.98009671962122
+          ],
+          "ellipsoidalM": 76.22038,
+          "geoidM": 23.21245,
+          "egm2008M": 53.00792
+        },
+        "nearestPhotonMinusMarkM": -0.85208,
+        "nWithin35M": 15,
+        "photonMinusMarkM": {
+          "min": -3.85992,
+          "p10": -2.0922,
+          "median": -1.11005,
+          "p90": -0.37603,
+          "max": 0.52207
+        },
+        "photonMinusGridM": {
+          "min": -2.44677,
+          "p10": -0.4626,
+          "median": 0.5118,
+          "p90": 1.14323,
+          "max": 2.16709
+        },
+        "spreadP90P10M": 1.71618
+      },
+      {
+        "date": "2025-03-10",
+        "track": 1291,
+        "beam": "gt2l",
+        "mark": 20150363,
+        "markDate": "20250211",
+        "markXY5186": [
+          198161.538,
+          535448.082
+        ],
+        "markM": 62.854,
+        "nearestM": 12.10674,
+        "nearestPhoton": {
+          "xy5186": [
+            198172.7477,
+            535452.6553
+          ],
+          "wgs84LatLon": [
+            37.41844335111471,
+            126.97935810285692
+          ],
+          "ellipsoidalM": 87.16637,
+          "geoidM": 23.2041,
+          "egm2008M": 63.96228
+        },
+        "nearestPhotonMinusMarkM": 1.10828,
+        "nWithin35M": 10,
+        "photonMinusMarkM": {
+          "min": -0.72139,
+          "p10": 0.40833,
+          "median": 1.00453,
+          "p90": 3.01144,
+          "max": 3.66654
+        },
+        "photonMinusGridM": {
+          "min": -0.57227,
+          "p10": 0.0236,
+          "median": 0.49857,
+          "p90": 1.83737,
+          "max": 2.82451
+        },
+        "spreadP90P10M": 2.60311
+      }
+    ],
+    "approachBySide": [
+      {
+        "date": "2019-03-22",
+        "beam": "gt2l",
+        "track": 1291,
+        "end": "A1",
+        "side": "Left",
+        "roofAsOfMarch2024": "insideRange",
+        "count": 154,
+        "egm2008M": {
+          "min": 69.17531,
+          "p10": 71.72764,
+          "median": 72.10746,
+          "p90": 72.29696,
+          "max": 72.51555
+        },
+        "outwardM": {
+          "min": 104.91734,
+          "p10": 106.03886,
+          "median": 110.7293,
+          "p90": 117.87973,
+          "max": 123.44577
+        }
+      },
+      {
+        "date": "2019-03-22",
+        "beam": "gt2l",
+        "track": 1291,
+        "end": "A1",
+        "side": "Right",
+        "roofAsOfMarch2024": "insideRange",
+        "count": 70,
+        "egm2008M": {
+          "min": 70.19656,
+          "p10": 70.26966,
+          "median": 72.29908,
+          "p90": 72.47251,
+          "max": 72.5703
+        },
+        "outwardM": {
+          "min": 82.74299,
+          "p10": 84.95755,
+          "median": 89.97833,
+          "p90": 93.13223,
+          "max": 95.38982
+        }
+      },
+      {
+        "date": "2020-09-17",
+        "beam": "gt1r",
+        "track": 1291,
+        "end": "A1",
+        "side": "Left",
+        "roofAsOfMarch2024": "held",
+        "count": 9,
+        "egm2008M": {
+          "min": 71.28512,
+          "p10": 71.56029,
+          "median": 72.37755,
+          "p90": 72.55127,
+          "max": 72.68018
+        },
+        "outwardM": {
+          "min": 139.19588,
+          "p10": 139.59118,
+          "median": 140.82081,
+          "p90": 144.80435,
+          "max": 144.80491
+        }
+      },
+      {
+        "date": "2020-09-17",
+        "beam": "gt1r",
+        "track": 1291,
+        "end": "A1",
+        "side": "Left",
+        "roofAsOfMarch2024": "insideRange",
+        "count": 16,
+        "egm2008M": {
+          "min": 70.4025,
+          "p10": 71.8355,
+          "median": 72.35084,
+          "p90": 72.51655,
+          "max": 72.75567
+        },
+        "outwardM": {
+          "min": 127.26857,
+          "p10": 127.51263,
+          "median": 132.20693,
+          "p90": 136.231,
+          "max": 137.21922
+        }
+      },
+      {
+        "date": "2020-09-17",
+        "beam": "gt1r",
+        "track": 1291,
+        "end": "A1",
+        "side": "Right",
+        "roofAsOfMarch2024": "insideRange",
+        "count": 7,
+        "egm2008M": {
+          "min": 70.09603,
+          "p10": 70.15844,
+          "median": 71.35835,
+          "p90": 72.53015,
+          "max": 72.63274
+        },
+        "outwardM": {
+          "min": 103.72096,
+          "p10": 104.83421,
+          "median": 108.93705,
+          "p90": 112.83126,
+          "max": 115.12692
+        }
+      },
+      {
+        "date": "2024-09-09",
+        "beam": "gt3l",
+        "track": 1291,
+        "end": "A2",
+        "side": "Left",
+        "roofAsOfMarch2024": "insideRange",
+        "count": 78,
+        "egm2008M": {
+          "min": 81.30256,
+          "p10": 81.50767,
+          "median": 82.00722,
+          "p90": 82.23167,
+          "max": 82.40997
+        },
+        "outwardM": {
+          "min": 79.11564,
+          "p10": 83.56588,
+          "median": 89.37297,
+          "p90": 91.61045,
+          "max": 92.50478
+        }
+      },
+      {
+        "date": "2024-09-09",
+        "beam": "gt3l",
+        "track": 1291,
+        "end": "A2",
+        "side": "Right",
+        "roofAsOfMarch2024": "insideRange",
+        "count": 114,
+        "egm2008M": {
+          "min": 81.44854,
+          "p10": 81.74219,
+          "median": 82.16375,
+          "p90": 82.39853,
+          "max": 82.61145
+        },
+        "outwardM": {
+          "min": 93.39922,
+          "p10": 94.29367,
+          "median": 97.63914,
+          "p90": 102.74015,
+          "max": 107.13449
+        }
+      }
+    ],
+    "fit": {
+      "groupCount": 6,
+      "observedUpperReturnTrendPct": 1.34382,
+      "leaveOneGroupOutPct": {
+        "min": 1.28222,
+        "p10": 1.31343,
+        "median": 1.34714,
+        "p90": 1.36095,
+        "max": 1.36332
+      },
+      "modelGradePct": 0.95812
+    },
+    "limits": [
+      "기준점 주변 35m의 반사점과 높이차는 수평 위치가 다른 근방 대조값이다. 35m 범위도 같은 지표의 보장은 없고 하위 10% 역시 지상으로 분류하지 않았다.",
+      "동일 일자·트랙·빔의 중복 위경도 및 타원체고는 하나만 세었다. 횡단 표본은 중심선 양쪽 13m 이내로 제한했다. High는 신호 신뢰도이고 차도·지붕·수관 분류가 아니다.",
+      "빔별 20점 이상인 집단의 관측 높이 중앙값과 수평 누계거리 중앙값을 한 쌍으로 선형회귀했다. 상부 반사 높이의 추세이며 설계 종단경사로 사용하지 않는다.",
+      "접속부 좌우는 차로 후보 영역별로 따로 집계했다. 2024년 3월 로드뷰를 기준으로 가장 가까운 5m 단면의 지붕 구분을 따랐다. 중앙분리 여백과 폭 보류 구간의 경계에는 오차가 있다.",
+      "교량 안쪽은 r1 GLB의 Opal 지붕 삼각면과 같은 XY에서만 비교했다. 접근로와 프레임 틈은 해당 값이 없다. 2022년 12월 이전 구조와 복구 중·이후 구조는 다를 수 있다."
+    ],
+    "countsInApproachStripsByRoof": {
+      "insideRange": 439,
+      "openRange": 0,
+      "held": 9
+    },
+    "countsIn13mAxisBandByDate": {
+      "beforeFire": 270,
+      "restorationWindow": 344,
+      "afterRestoration": 0
+    }
+  },
+  "limitations": [
+    "과천시 도시기준점과 위성 지오이드 표고의 수직 기준 일치는 검증하지 못했다. 같은 빔의 근접 광자도 동일 좌표의 지상점이 아니다.",
+    "방음터널의 표면 반사와 실제 노면 사이 높이는 별도다. 차양판·방음벽·차량·수관 등 실제 반사 대상을 판정하지 못했다.",
+    "노면이 보이는 개방 구간에서 고신뢰 광자 및 최신 측량점을 추가 확보해 종단 곡선과 접속도로를 검증해야 한다."
+  ]
+}

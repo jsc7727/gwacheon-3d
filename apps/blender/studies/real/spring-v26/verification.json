@@ -1,0 +1,142 @@
+{
+  "dateKST": "2026-12-16",
+  "verifiedKST": "2026-12-17",
+  "version": 26,
+  "public": {
+    "id": "appgprj_LOCAL~appgver_LOCAL",
+    "commit": "d7d4dff06075d950885d18af11d23dddb6cbafc3",
+    "hostedTarHash": "sha256:12cd376b8dcc7e58c77d5c3f2403e9451015179d8fdf16c364fd8e469b1edf95",
+    "deploymentId": "appgdep_LOCAL",
+    "version": 26,
+    "project": "appgprj_LOCAL",
+    "archivedFiles": 477,
+    "visibility": "public",
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site",
+    "status": "succeeded",
+    "staticBytes": 259540179,
+    "staticFiles": 476,
+    "anonymousRequests": 477,
+    "anonymousBytes": 259573182,
+    "anonymousBlenderFiles": 371,
+    "catalog": "assets/blend-index-a372ef83c640a3d5e625.json",
+    "sharedFrames": 5,
+    "decodedSHA256": "c0f8b66bf88fde7c775a800c5276aa03a33e0a660cdde53e20e8c7505cb96396",
+    "decodedBytes": 229357240,
+    "cityPieces": 14,
+    "compressedBytes": 97815711
+  },
+  "gis": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750
+    ],
+    "bodies": 435,
+    "unmodifiedNodes": 10890,
+    "unmodifiedTriangles": 6721584,
+    "walkableCells": 2232618,
+    "checkedRoutes": 870,
+    "referencePairs": 16900,
+    "sha256": {
+      "Gwacheon.glb": "d7d320caedbdc67b3cf5d4c70a05928c0c6560de36a5705c43dea77f180f499a",
+      "map.json": "2df42f1cf02c6c9a51d5fe2051e3244cfba6e5e15ae96df544b744affc440f7a",
+      "walk.json": "ee38064186235e54abf1c097a7e05990fadfaf40de5d605ca3b876750b0422aa",
+      "walk-grid.bin": "c8cc32ad25aa997d2fdeb07c3c027ad07ba602b4a23abda532aed8eda81c50f8",
+      "stops.json": "85b0befc7b5ed612d60ac193068722667f03a3a09140a7eca5bcc4ab7eebadad",
+      "daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "Gwacheon-buildings.zip": "8e52631036f4ece3676d2a5d520f5ac532d6ca346ba33d9f28a671be1643de76"
+    }
+  },
+  "recheck": {
+    "tag": "20261216-gail-cafe",
+    "parent": "20261216-gail",
+    "revision": "r4",
+    "decision": {
+      "id": "B_8805",
+      "result": "approved",
+      "note": "공개판 v24의 보행 시점 및 r3 원본, 사진 9건과 2026년 6월 카카오 1211803729·5526을 기준으로 r4의 새 렌더 9장을 비교했다. 양문에 벽돌 줄눈이 사라지고 열네 널의 갈색과 긴 검은 손잡이, 오른쪽 두 회색 마름모가 구분된다. 문·벽의 좌표, 두 문의 충돌선, 코너 간판, 측면 곡창과 지붕은 유지됐다. 승인 범위는 문과 마름모의 재질 변경에 한정한다. 정확한 목재 수종과 반사율·출입 가능 여부는 미확인이다.",
+      "sha256": "6c03eb34aa2f5cfe1cebdf963c97acbc693f37e4b9773abf723fb595ce0c9d5e",
+      "districtSHA256": "0e29d62104282562b0826e4e89492c3744f899d259dfc31310abf484e3a1791f",
+      "manifestSHA256": "83ea0c764920155005714da0537a79084bf5a35a2ca6e16aceaac4ca6da89e3c",
+      "recheckSHA256": "d7939122169ed3e1321ab97d3c92941b31108ddc7339f2a63dfa6852cfa03bf7",
+      "cameraSHA256": "9fc63fc318d8d7f3f7cafa61e2785b20ce62ce2a2ae000bf3ce8d913d2753433",
+      "renders": {
+        "renders/B_8805/gail8805-rear.png": "ebbe99dd3a993ec24c64ff9fb78ca92635236375b01fb815237859000a604301",
+        "renders/B_8805/gail8805-roof.png": "1f54b43f266e3b5c23f7c53555a0ca1ff3c9a642386f4051f848bb8da8722358",
+        "renders/B_8805/leaves.png": "b44a2d97909f4546d608ccb595dc80daa73568c139a501e0a5b72fb163ea921e",
+        "renders/B_8805/spring-a-corner.png": "e401fb44c32240bc02087092a4ee3f323696136e35f041262796c89c21d2616b",
+        "renders/B_8805/spring-a-garden-turn.png": "a8743df44bd7ec447ec8af37f01bb667cecac6fab329c5ddf27b18e9f2899043",
+        "renders/B_8805/spring-a-overall.png": "9eb3f0ab79af584f7045cc1dbd492da98dbef63b36348257d85e25a5aff20dad",
+        "renders/B_8805/spring-a-portal.png": "8639aeadabe0a5438c183835ad0271dc4a59cddafae6f3ba47b4d4de59d62578",
+        "renders/B_8805/spring-a-tower.png": "4a324f28e2ed80631bfaf6490758bdcf20ba33486b531a8fc92649eccc635a9a",
+        "renders/B_8805/tiles.png": "8d09b55e7c892247a60e761f7eaefdad3a2afe60fe2f5d029412777cbd1cdb10"
+      },
+      "recorded": "2026-12-16T11:47:29.456728+00:00"
+    },
+    "materials": {
+      "id": "B_8805",
+      "referenceSHA256": "dd92deec5b135ff2d969e6fae34c074014b588a11a4db01dbffcf5dab6a0e302",
+      "trialSHA256": "bcd4d42093c4b2ac19139eccbe09cf54cb6d99421e483268002b9bfdc88fd504",
+      "candidateSHA256": "6c03eb34aa2f5cfe1cebdf963c97acbc693f37e4b9773abf723fb595ce0c9d5e",
+      "candidateProvenance": "queue-and-sources",
+      "unchangedMeshes": 27,
+      "vertices": 24895,
+      "edges": 32561,
+      "corners": 44853,
+      "faces": 12015,
+      "transfers": [
+        {
+          "before": "Clay",
+          "after": "Bark",
+          "faces": 60,
+          "corners": 240,
+          "uvChanged": true
+        },
+        {
+          "before": "Steel",
+          "after": "Cover",
+          "faces": 12,
+          "corners": 57,
+          "uvChanged": false
+        },
+        {
+          "before": "Zinc",
+          "after": "Graphite",
+          "faces": 17,
+          "corners": 59,
+          "uvChanged": false
+        }
+      ],
+      "obstacles": 2
+    },
+    "glbMaterialTriangles": 178,
+    "restored": {
+      "length": 581667,
+      "sha256": "e7f31c8abc5fe8134d6a786cbdc2c791d780bb7a8f5095dadd3c77de01450bab",
+      "crc32": 817009181
+    },
+    "priorMasterSHA256": "b2d2209766f13baa74bd4d48d086cb1cb9ce93e545f480a6480823d5f36fa883",
+    "masterSHA256": "f49f9d16b09a72ffe09d371439a7ba7fd23ca1f99ed5dfbbebf43a4e5d8de1a0",
+    "stageSHA256": "6ba9c2ceeff85f5e731929b02a0a66486d51c488a3062ac23c469bacd9cf55e9",
+    "renderCount": 9
+  },
+  "checks": {
+    "alone.jpg": "8a1fa5c009facb503a67203e4d52c0ec569c79219cc547d5ea63e52945a5d24a",
+    "below.jpg": "a492ed0034d547d101c6e3130b15214342dc247a15e94925a8c3caec91e9ef85",
+    "bridge.jpg": "22a4dfc78cc76b2a0db7ab6095392cc8041d1a28e5c708a5262b6bff098ca8bf",
+    "cafe.jpg": "2756ee168d95a4f6e09664b2865eaf3ad8a98210edc86a5f88fd3bc624ebbffd",
+    "check.log": "84e5dbd9eed1fcd4cc30af2bac7a4e89c4793efbd7c2581541258ba13a7e4dd8",
+    "compare.log": "9e9a8780ec9e07e21172d0973334d1bc0d9ce666a80d9f5861d874051016c37a",
+    "individual.log": "74acd2c5d0cb0f4e98ed7e403439c80ce30784c1b3de2d325b96ed296cbb92b2",
+    "jump.jpg": "31ae278f4c0656e766b3c8766403fff5a309ed63d42360ec0ad58b7b12b9263b",
+    "land.jpg": "bf3f0126f1fb6d4bddbfb28814d03e457f3c29aca417839a75aa422677bcbdb2",
+    "mask.log": "263deba975d615f502da6dd7ebb1fd2e167d3ccedcc1ce3417d7e8e8c3427884",
+    "model.log": "fbc33cd676ce603ba051fe083071302dea8a46ce82c66e2dec0ba89df8b78111",
+    "off.jpg": "1e0aaf40981327baa5c0fa3fe0f87bbf6e913982de58e56af2fabe1abb8dfb01",
+    "public.log": "aa4e2947552b6aee3d097c0a95218ec1c76f809ffc47ad447fe03db6c84e6234",
+    "recheck.log": "f6145be71ca6de5313169109fcfaa1d71f305c0330ff7cfe22e3eb3d466ba79b",
+    "routes.log": "8e6a16026e7f45a22c5999e53afd4d02f72968ebd14064c8377a76332049a43a",
+    "tested.json": "e765396b465c577ab3df38814f56fe81be47e7a5a24c542e4ce01c61b8cec52e",
+    "zip.log": "929316604e8e2f28533ea4bfe459955e191843f86b9921fbd55d395158034479"
+  }
+}

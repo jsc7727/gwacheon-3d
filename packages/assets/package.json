@@ -1,0 +1,19 @@
+{
+  "name": "@gc/assets",
+  "private": true,
+  "exports": {
+    "./*": "./*"
+  },
+  "scripts": {
+    "check": "node check.mjs",
+    "build": "node pack.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "fflate": "^0.8.4",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "meshoptimizer": "^1.3.0"
+  }
+}

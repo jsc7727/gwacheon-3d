@@ -1,0 +1,1438 @@
+{
+  "source": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "inputs": {
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/inspection.json": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71",
+    "packages/gis/markings.py": "ec827e2017d635c0a1a2ed4c4deb74b1b76bad1c1bee5916d508e86ad2ff70b1",
+    "packages/gis/contact_audit.py": "f9ec6b03fb12f0992f58bc1c4969c6ee1ed6a4bcb55adaf1206de080cced8fe8"
+  },
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "realTime": false,
+  "summary": {
+    "paths": 148,
+    "roadIDs": 30,
+    "roadNames": 27,
+    "minRightM": 1.5097,
+    "maxHeadingStepDeg": 7.1031,
+    "heightSamples": 106340,
+    "routePairChecks": 10878,
+    "metres": 37546.64,
+    "busEligible": 18,
+    "widthPaths": 15,
+    "vehicleM": [
+      4.6,
+      1.86
+    ],
+    "busM": [
+      10.5,
+      2.45
+    ],
+    "paddingM": 0.16,
+    "redVehicleHeads": 12,
+    "maxVerticalErrorM": 0.0177,
+    "bytes": 224273
+  },
+  "runtime": {
+    "coordinates": "지역 미터 동, 북, 지면 표고(절대 표고에서 55m 차감)",
+    "direction": "기록 순서대로 한쪽 방향으로만 진행",
+    "notes": "경로 간 차량 이동면의 독립성만 검사했다. 같은 경로 안에서는 재생기가 차간 거리를 유지한다. 전체 길이는 복수 차로와 양방향을 각각 합한 값이다."
+  },
+  "controls": [
+    "새주소 도로명 중심선의 방향과 도로별 추정 차선 위치를 사용했다. 두 진행 방향 모두 우측이다.",
+    "내보낸 GLB Roads와 RoadWidths 지상 차도면 안에 전 차체가 드는 구간만 남겼다. 도로별 공시 폭으로 보완한 면에 걸치면 width=true이다. 고가도로 위와 회전·입체교차 연결은 제외했다.",
+    "시 차도면은 현행 도형과 시점 차이가 있어 중심 경로의 겹친 길이만 비교했다. 모델 지상 도로에는 실폭도로와 GIS 도로 보완 자료가 포함된다.",
+    "보도·연석·차선·중앙분리대·건물·하천 구역·가로 시설·갈현고가교 교각 및 다른 경로의 차체 이동 구역을 제외했다. 정적 적색등을 향하는 35m 이내 접근부도 제외했다.",
+    "차량 위치는 직선 보간하며 길이와 폭, 차체 회전 여유를 연속 이동 영역에 반영했다. 각 선분에서 높이 13지점을 대조했다.",
+    "차량·버스는 시각화 예시다. 개통·실제 통행, 신호 연동, 차선 수, 운행 노선 및 교통량을 확인한 자료가 아니다."
+  ],
+  "blockedMeshes": [
+    "Width_Curb",
+    "Width_Dash",
+    "Width_Stripe",
+    "Road_Paving",
+    "Road_Concrete",
+    "Road_Curb",
+    "Road_Stripe",
+    "Road_Dash",
+    "Highway_Cover",
+    "Highway_Alu",
+    "Water"
+  ],
+  "output": "apps/web/overview-car-paths.json",
+  "sha256": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+  "routes": [
+    {
+      "id": "R199-1",
+      "offsetM": -10.375,
+      "gradeMax": 0.06434,
+      "maxVerticalErrorM": 0.0127,
+      "checkSamples": 2704,
+      "cityCarriagewayOverlapM": 1004.88,
+      "sweptM2": 2226.32
+    },
+    {
+      "id": "R199-2",
+      "offsetM": -6.925,
+      "gradeMax": 0.06201,
+      "maxVerticalErrorM": 0.0072,
+      "checkSamples": 2470,
+      "cityCarriagewayOverlapM": 1001.76,
+      "sweptM2": 2218.54
+    },
+    {
+      "id": "R199-3",
+      "offsetM": -3.475,
+      "gradeMax": 0.06052,
+      "maxVerticalErrorM": 0.0056,
+      "checkSamples": 2561,
+      "cityCarriagewayOverlapM": 1001.63,
+      "sweptM2": 2218.94
+    },
+    {
+      "id": "R199-4",
+      "offsetM": 6.925,
+      "gradeMax": 0.06002,
+      "maxVerticalErrorM": 0.0069,
+      "checkSamples": 2496,
+      "cityCarriagewayOverlapM": 995.67,
+      "sweptM2": 2206.42
+    },
+    {
+      "id": "R199-5",
+      "offsetM": -13.825,
+      "gradeMax": 0.07669,
+      "maxVerticalErrorM": 0.0139,
+      "checkSamples": 2028,
+      "cityCarriagewayOverlapM": 785.64,
+      "sweptM2": 1741.11
+    },
+    {
+      "id": "R199-6",
+      "offsetM": -13.825,
+      "gradeMax": 0.02584,
+      "maxVerticalErrorM": 0.0035,
+      "checkSamples": 1352,
+      "cityCarriagewayOverlapM": 578.76,
+      "sweptM2": 1273.92
+    },
+    {
+      "id": "R199-7",
+      "offsetM": -10.375,
+      "gradeMax": 0.027,
+      "maxVerticalErrorM": 0.0043,
+      "checkSamples": 1326,
+      "cityCarriagewayOverlapM": 575.96,
+      "sweptM2": 1267.85
+    },
+    {
+      "id": "R199-8",
+      "offsetM": -6.925,
+      "gradeMax": 0.027,
+      "maxVerticalErrorM": 0.0052,
+      "checkSamples": 1339,
+      "cityCarriagewayOverlapM": 575.89,
+      "sweptM2": 1267.59
+    },
+    {
+      "id": "R199-9",
+      "offsetM": 3.475,
+      "gradeMax": 0.02851,
+      "maxVerticalErrorM": 0.0053,
+      "checkSamples": 1378,
+      "cityCarriagewayOverlapM": 569.93,
+      "sweptM2": 1254.67
+    },
+    {
+      "id": "R199-10",
+      "offsetM": 6.925,
+      "gradeMax": 0.02901,
+      "maxVerticalErrorM": 0.0063,
+      "checkSamples": 1352,
+      "cityCarriagewayOverlapM": 569.85,
+      "sweptM2": 1254.5
+    },
+    {
+      "id": "R199-11",
+      "offsetM": 3.475,
+      "gradeMax": 0.03934,
+      "maxVerticalErrorM": 0.0047,
+      "checkSamples": 1352,
+      "cityCarriagewayOverlapM": 563.92,
+      "sweptM2": 1243.67
+    },
+    {
+      "id": "R199-12",
+      "offsetM": 10.375,
+      "gradeMax": 0.03018,
+      "maxVerticalErrorM": 0.0133,
+      "checkSamples": 1456,
+      "cityCarriagewayOverlapM": 563.77,
+      "sweptM2": 1241.44
+    },
+    {
+      "id": "R199-13",
+      "offsetM": 13.825,
+      "gradeMax": 0.03067,
+      "maxVerticalErrorM": 0.0123,
+      "checkSamples": 1495,
+      "cityCarriagewayOverlapM": 554.97,
+      "sweptM2": 1222.11
+    },
+    {
+      "id": "R199-14",
+      "offsetM": 6.925,
+      "gradeMax": 0.02651,
+      "maxVerticalErrorM": 0.0039,
+      "checkSamples": 975,
+      "cityCarriagewayOverlapM": 332.06,
+      "sweptM2": 1228.87
+    },
+    {
+      "id": "R199-15",
+      "offsetM": 10.375,
+      "gradeMax": 0.02768,
+      "maxVerticalErrorM": 0.0044,
+      "checkSamples": 988,
+      "cityCarriagewayOverlapM": 320.44,
+      "sweptM2": 948.31
+    },
+    {
+      "id": "R199-16",
+      "offsetM": 3.475,
+      "gradeMax": 0.05984,
+      "maxVerticalErrorM": 0.006,
+      "checkSamples": 1040,
+      "cityCarriagewayOverlapM": 401.9,
+      "sweptM2": 903.76
+    },
+    {
+      "id": "R1664-17",
+      "offsetM": -1.905,
+      "gradeMax": 0.06605,
+      "maxVerticalErrorM": 0.0157,
+      "checkSamples": 1118,
+      "cityCarriagewayOverlapM": 127.57,
+      "sweptM2": 1151.06
+    },
+    {
+      "id": "R1664-18",
+      "offsetM": -5.355,
+      "gradeMax": 0.05841,
+      "maxVerticalErrorM": 0.0119,
+      "checkSamples": 1105,
+      "cityCarriagewayOverlapM": 58.87,
+      "sweptM2": 1142.46
+    },
+    {
+      "id": "R199-19",
+      "offsetM": -6.925,
+      "gradeMax": 0.02517,
+      "maxVerticalErrorM": 0.004,
+      "checkSamples": 819,
+      "cityCarriagewayOverlapM": 365.93,
+      "sweptM2": 1049.63
+    },
+    {
+      "id": "R199-20",
+      "offsetM": -10.375,
+      "gradeMax": 0.02567,
+      "maxVerticalErrorM": 0.0037,
+      "checkSamples": 819,
+      "cityCarriagewayOverlapM": 362.97,
+      "sweptM2": 1041.34
+    },
+    {
+      "id": "R1664-21",
+      "offsetM": 1.905,
+      "gradeMax": 0.02636,
+      "maxVerticalErrorM": 0.0053,
+      "checkSamples": 858,
+      "cityCarriagewayOverlapM": 28.82,
+      "sweptM2": 985.63
+    },
+    {
+      "id": "R1664-22",
+      "offsetM": 5.355,
+      "gradeMax": 0.02719,
+      "maxVerticalErrorM": 0.0053,
+      "checkSamples": 845,
+      "cityCarriagewayOverlapM": 32.24,
+      "sweptM2": 977.33
+    },
+    {
+      "id": "R1664-23",
+      "offsetM": 8.805,
+      "gradeMax": 0.02869,
+      "maxVerticalErrorM": 0.0049,
+      "checkSamples": 819,
+      "cityCarriagewayOverlapM": 52.54,
+      "sweptM2": 977.1
+    },
+    {
+      "id": "R1664-24",
+      "offsetM": -8.805,
+      "gradeMax": 0.06272,
+      "maxVerticalErrorM": 0.0073,
+      "checkSamples": 949,
+      "cityCarriagewayOverlapM": 15.17,
+      "sweptM2": 719.04
+    },
+    {
+      "id": "R199-25",
+      "offsetM": -13.825,
+      "gradeMax": 0.02568,
+      "maxVerticalErrorM": 0.0035,
+      "checkSamples": 715,
+      "cityCarriagewayOverlapM": 317.87,
+      "sweptM2": 705.63
+    },
+    {
+      "id": "R199-26",
+      "offsetM": -3.475,
+      "gradeMax": 0.01167,
+      "maxVerticalErrorM": 0.0041,
+      "checkSamples": 728,
+      "cityCarriagewayOverlapM": 311.9,
+      "sweptM2": 691.18
+    },
+    {
+      "id": "R1656-27",
+      "offsetM": -5.355,
+      "gradeMax": 0.0837,
+      "maxVerticalErrorM": 0.0121,
+      "checkSamples": 884,
+      "cityCarriagewayOverlapM": 4.62,
+      "sweptM2": 664.79
+    },
+    {
+      "id": "R1664-28",
+      "offsetM": -5.355,
+      "gradeMax": 0.02736,
+      "maxVerticalErrorM": 0.0055,
+      "checkSamples": 780,
+      "cityCarriagewayOverlapM": 25.7,
+      "sweptM2": 860.89
+    },
+    {
+      "id": "R1664-29",
+      "offsetM": -1.905,
+      "gradeMax": 0.02735,
+      "maxVerticalErrorM": 0.0049,
+      "checkSamples": 806,
+      "cityCarriagewayOverlapM": 26.98,
+      "sweptM2": 861.06
+    },
+    {
+      "id": "R1636-30",
+      "offsetM": 1.905,
+      "gradeMax": 0.05251,
+      "maxVerticalErrorM": 0.0148,
+      "checkSamples": 897,
+      "cityCarriagewayOverlapM": 37.68,
+      "sweptM2": 853.33
+    },
+    {
+      "id": "R1665-31",
+      "offsetM": 5.355,
+      "gradeMax": 0.08024,
+      "maxVerticalErrorM": 0.0084,
+      "checkSamples": 728,
+      "cityCarriagewayOverlapM": 51.71,
+      "sweptM2": 656.72
+    },
+    {
+      "id": "R1636-32",
+      "offsetM": -1.905,
+      "gradeMax": 0.05206,
+      "maxVerticalErrorM": 0.0125,
+      "checkSamples": 884,
+      "cityCarriagewayOverlapM": 43.47,
+      "sweptM2": 844.1
+    },
+    {
+      "id": "R1656-33",
+      "offsetM": 5.355,
+      "gradeMax": 0.08407,
+      "maxVerticalErrorM": 0.0151,
+      "checkSamples": 949,
+      "cityCarriagewayOverlapM": 17.43,
+      "sweptM2": 638.62
+    },
+    {
+      "id": "R1665-34",
+      "offsetM": 1.905,
+      "gradeMax": 0.07677,
+      "maxVerticalErrorM": 0.0056,
+      "checkSamples": 741,
+      "cityCarriagewayOverlapM": 54.47,
+      "sweptM2": 638.83
+    },
+    {
+      "id": "R199-35",
+      "offsetM": 3.475,
+      "gradeMax": 0.02617,
+      "maxVerticalErrorM": 0.0035,
+      "checkSamples": 650,
+      "cityCarriagewayOverlapM": 284.96,
+      "sweptM2": 633.73
+    },
+    {
+      "id": "R1656-36",
+      "offsetM": 1.905,
+      "gradeMax": 0.08468,
+      "maxVerticalErrorM": 0.0142,
+      "checkSamples": 910,
+      "cityCarriagewayOverlapM": 13.45,
+      "sweptM2": 632.24
+    },
+    {
+      "id": "R1665-37",
+      "offsetM": -1.905,
+      "gradeMax": 0.08378,
+      "maxVerticalErrorM": 0.0066,
+      "checkSamples": 702,
+      "cityCarriagewayOverlapM": 54.09,
+      "sweptM2": 632.38
+    },
+    {
+      "id": "R1656-38",
+      "offsetM": -1.905,
+      "gradeMax": 0.07038,
+      "maxVerticalErrorM": 0.0157,
+      "checkSamples": 871,
+      "cityCarriagewayOverlapM": 13.26,
+      "sweptM2": 618.9
+    },
+    {
+      "id": "R1656-39",
+      "offsetM": -1.905,
+      "gradeMax": 0.08139,
+      "maxVerticalErrorM": 0.0146,
+      "checkSamples": 936,
+      "cityCarriagewayOverlapM": 4.44,
+      "sweptM2": 618.91
+    },
+    {
+      "id": "R1634-40",
+      "offsetM": 5.355,
+      "gradeMax": 0.0641,
+      "maxVerticalErrorM": 0.0157,
+      "checkSamples": 1040,
+      "cityCarriagewayOverlapM": 11.6,
+      "sweptM2": 629.09
+    },
+    {
+      "id": "R1634-41",
+      "offsetM": 1.905,
+      "gradeMax": 0.0607,
+      "maxVerticalErrorM": 0.0151,
+      "checkSamples": 1092,
+      "cityCarriagewayOverlapM": 11.07,
+      "sweptM2": 613.67
+    },
+    {
+      "id": "R1634-42",
+      "offsetM": -1.905,
+      "gradeMax": 0.04402,
+      "maxVerticalErrorM": 0.0153,
+      "checkSamples": 910,
+      "cityCarriagewayOverlapM": 11.77,
+      "sweptM2": 606.66
+    },
+    {
+      "id": "R1637-43",
+      "offsetM": -1.905,
+      "gradeMax": 0.06578,
+      "maxVerticalErrorM": 0.013,
+      "checkSamples": 793,
+      "cityCarriagewayOverlapM": 10.31,
+      "sweptM2": 777.17
+    },
+    {
+      "id": "R1637-44",
+      "offsetM": -5.355,
+      "gradeMax": 0.0628,
+      "maxVerticalErrorM": 0.0111,
+      "checkSamples": 780,
+      "cityCarriagewayOverlapM": 10.13,
+      "sweptM2": 598.55
+    },
+    {
+      "id": "R1664-45",
+      "offsetM": 1.905,
+      "gradeMax": 0.04988,
+      "maxVerticalErrorM": 0.0049,
+      "checkSamples": 429,
+      "cityCarriagewayOverlapM": 87.01,
+      "sweptM2": 357.06
+    },
+    {
+      "id": "R1664-46",
+      "offsetM": 5.355,
+      "gradeMax": 0.05038,
+      "maxVerticalErrorM": 0.0046,
+      "checkSamples": 416,
+      "cityCarriagewayOverlapM": 44.09,
+      "sweptM2": 350.53
+    },
+    {
+      "id": "R1667-47",
+      "offsetM": 5.355,
+      "gradeMax": 0.07949,
+      "maxVerticalErrorM": 0.0052,
+      "checkSamples": 598,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 552.68
+    },
+    {
+      "id": "R1656-48",
+      "offsetM": 1.905,
+      "gradeMax": 0.05236,
+      "maxVerticalErrorM": 0.0159,
+      "checkSamples": 1040,
+      "cityCarriagewayOverlapM": 2.02,
+      "sweptM2": 527.7
+    },
+    {
+      "id": "R199-49",
+      "offsetM": -3.475,
+      "gradeMax": 0.02717,
+      "maxVerticalErrorM": 0.0036,
+      "checkSamples": 533,
+      "cityCarriagewayOverlapM": 233.93,
+      "sweptM2": 521.29
+    },
+    {
+      "id": "R1635-50",
+      "offsetM": -5.355,
+      "gradeMax": 0.04917,
+      "maxVerticalErrorM": 0.0065,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 25.14,
+      "sweptM2": 670.52
+    },
+    {
+      "id": "R1665-51",
+      "offsetM": -5.355,
+      "gradeMax": 0.08083,
+      "maxVerticalErrorM": 0.0059,
+      "checkSamples": 572,
+      "cityCarriagewayOverlapM": 53.21,
+      "sweptM2": 513.48
+    },
+    {
+      "id": "R1635-52",
+      "offsetM": -1.905,
+      "gradeMax": 0.05885,
+      "maxVerticalErrorM": 0.0142,
+      "checkSamples": 702,
+      "cityCarriagewayOverlapM": 25.23,
+      "sweptM2": 669.0
+    },
+    {
+      "id": "R1635-53",
+      "offsetM": 1.905,
+      "gradeMax": 0.07769,
+      "maxVerticalErrorM": 0.016,
+      "checkSamples": 819,
+      "cityCarriagewayOverlapM": 10.01,
+      "sweptM2": 662.53
+    },
+    {
+      "id": "R1634-54",
+      "offsetM": -5.355,
+      "gradeMax": 0.04404,
+      "maxVerticalErrorM": 0.0114,
+      "checkSamples": 676,
+      "cityCarriagewayOverlapM": 10.33,
+      "sweptM2": 494.59
+    },
+    {
+      "id": "R1637-55",
+      "offsetM": 5.355,
+      "gradeMax": 0.08944,
+      "maxVerticalErrorM": 0.0069,
+      "checkSamples": 598,
+      "cityCarriagewayOverlapM": 10.85,
+      "sweptM2": 644.54
+    },
+    {
+      "id": "R1637-56",
+      "offsetM": 1.905,
+      "gradeMax": 0.05943,
+      "maxVerticalErrorM": 0.0113,
+      "checkSamples": 572,
+      "cityCarriagewayOverlapM": 10.54,
+      "sweptM2": 644.34
+    },
+    {
+      "id": "R1664-57",
+      "offsetM": 8.805,
+      "gradeMax": 0.04805,
+      "maxVerticalErrorM": 0.0039,
+      "checkSamples": 312,
+      "cityCarriagewayOverlapM": 29.59,
+      "sweptM2": 259.05
+    },
+    {
+      "id": "R199-58",
+      "offsetM": -13.825,
+      "gradeMax": 0.08736,
+      "maxVerticalErrorM": 0.015,
+      "checkSamples": 858,
+      "cityCarriagewayOverlapM": 215.88,
+      "sweptM2": 491.19
+    },
+    {
+      "id": "R1631-59",
+      "offsetM": -5.355,
+      "gradeMax": 0.06751,
+      "maxVerticalErrorM": 0.0082,
+      "checkSamples": 585,
+      "cityCarriagewayOverlapM": 4.21,
+      "sweptM2": 480.63
+    },
+    {
+      "id": "R1631-60",
+      "offsetM": -8.805,
+      "gradeMax": 0.06267,
+      "maxVerticalErrorM": 0.0098,
+      "checkSamples": 533,
+      "cityCarriagewayOverlapM": 4.24,
+      "sweptM2": 480.63
+    },
+    {
+      "id": "R1631-61",
+      "offsetM": 1.905,
+      "gradeMax": 0.06885,
+      "maxVerticalErrorM": 0.0061,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 4.2,
+      "sweptM2": 480.62
+    },
+    {
+      "id": "R1631-62",
+      "offsetM": 5.355,
+      "gradeMax": 0.07319,
+      "maxVerticalErrorM": 0.0088,
+      "checkSamples": 533,
+      "cityCarriagewayOverlapM": 4.21,
+      "sweptM2": 480.61
+    },
+    {
+      "id": "R1631-63",
+      "offsetM": -1.905,
+      "gradeMax": 0.06885,
+      "maxVerticalErrorM": 0.0087,
+      "checkSamples": 533,
+      "cityCarriagewayOverlapM": 4.2,
+      "sweptM2": 480.6
+    },
+    {
+      "id": "R1631-64",
+      "offsetM": 8.805,
+      "gradeMax": 0.07019,
+      "maxVerticalErrorM": 0.0079,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 4.26,
+      "sweptM2": 474.09
+    },
+    {
+      "id": "R1636-65",
+      "offsetM": 1.905,
+      "gradeMax": 0.04134,
+      "maxVerticalErrorM": 0.0065,
+      "checkSamples": 585,
+      "cityCarriagewayOverlapM": 2.92,
+      "sweptM2": 462.26
+    },
+    {
+      "id": "R1636-66",
+      "offsetM": 5.355,
+      "gradeMax": 0.04035,
+      "maxVerticalErrorM": 0.0069,
+      "checkSamples": 611,
+      "cityCarriagewayOverlapM": 2.72,
+      "sweptM2": 455.46
+    },
+    {
+      "id": "R1667-67",
+      "offsetM": 1.905,
+      "gradeMax": 0.08684,
+      "maxVerticalErrorM": 0.0144,
+      "checkSamples": 598,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 422.17
+    },
+    {
+      "id": "R199-68",
+      "offsetM": 10.375,
+      "gradeMax": 0.06137,
+      "maxVerticalErrorM": 0.0128,
+      "checkSamples": 481,
+      "cityCarriagewayOverlapM": 176.89,
+      "sweptM2": 406.62
+    },
+    {
+      "id": "R1667-69",
+      "offsetM": -5.355,
+      "gradeMax": 0.08066,
+      "maxVerticalErrorM": 0.0153,
+      "checkSamples": 468,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 396.03
+    },
+    {
+      "id": "R1667-70",
+      "offsetM": -1.905,
+      "gradeMax": 0.08083,
+      "maxVerticalErrorM": 0.0114,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 396.05
+    },
+    {
+      "id": "R1634-71",
+      "offsetM": -5.355,
+      "gradeMax": 0.03137,
+      "maxVerticalErrorM": 0.0058,
+      "checkSamples": 416,
+      "cityCarriagewayOverlapM": 10.36,
+      "sweptM2": 383.26
+    },
+    {
+      "id": "R200-72",
+      "offsetM": 5.355,
+      "gradeMax": 0.02419,
+      "maxVerticalErrorM": 0.0083,
+      "checkSamples": 442,
+      "cityCarriagewayOverlapM": 167.81,
+      "sweptM2": 379.56
+    },
+    {
+      "id": "R200-73",
+      "offsetM": 1.905,
+      "gradeMax": 0.03276,
+      "maxVerticalErrorM": 0.0094,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 164.56,
+      "sweptM2": 372.59
+    },
+    {
+      "id": "R200-74",
+      "offsetM": -1.905,
+      "gradeMax": 0.03448,
+      "maxVerticalErrorM": 0.0107,
+      "checkSamples": 494,
+      "cityCarriagewayOverlapM": 164.29,
+      "sweptM2": 372.02
+    },
+    {
+      "id": "R199-75",
+      "offsetM": 13.825,
+      "gradeMax": 0.047,
+      "maxVerticalErrorM": 0.0054,
+      "checkSamples": 442,
+      "cityCarriagewayOverlapM": 167.96,
+      "sweptM2": 387.27
+    },
+    {
+      "id": "R200-76",
+      "offsetM": -5.355,
+      "gradeMax": 0.04701,
+      "maxVerticalErrorM": 0.0131,
+      "checkSamples": 572,
+      "cityCarriagewayOverlapM": 167.93,
+      "sweptM2": 379.97
+    },
+    {
+      "id": "R1634-77",
+      "offsetM": -1.905,
+      "gradeMax": 0.03035,
+      "maxVerticalErrorM": 0.0062,
+      "checkSamples": 455,
+      "cityCarriagewayOverlapM": 10.02,
+      "sweptM2": 370.52
+    },
+    {
+      "id": "R200-78",
+      "offsetM": -8.805,
+      "gradeMax": 0.04809,
+      "maxVerticalErrorM": 0.0129,
+      "checkSamples": 507,
+      "cityCarriagewayOverlapM": 164.68,
+      "sweptM2": 372.71
+    },
+    {
+      "id": "R1634-79",
+      "offsetM": 1.905,
+      "gradeMax": 0.02902,
+      "maxVerticalErrorM": 0.0076,
+      "checkSamples": 416,
+      "cityCarriagewayOverlapM": 9.9,
+      "sweptM2": 363.93
+    },
+    {
+      "id": "R1664-80",
+      "offsetM": -8.805,
+      "gradeMax": 0.02619,
+      "maxVerticalErrorM": 0.0044,
+      "checkSamples": 364,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 363.63
+    },
+    {
+      "id": "R1636-81",
+      "offsetM": 5.355,
+      "gradeMax": 0.05703,
+      "maxVerticalErrorM": 0.0098,
+      "checkSamples": 429,
+      "cityCarriagewayOverlapM": 23.07,
+      "sweptM2": 344.27
+    },
+    {
+      "id": "R1634-82",
+      "offsetM": 5.355,
+      "gradeMax": 0.02869,
+      "maxVerticalErrorM": 0.0057,
+      "checkSamples": 403,
+      "cityCarriagewayOverlapM": 2.18,
+      "sweptM2": 337.57
+    },
+    {
+      "id": "R199-83",
+      "offsetM": -3.475,
+      "gradeMax": 0.0255,
+      "maxVerticalErrorM": 0.0034,
+      "checkSamples": 338,
+      "cityCarriagewayOverlapM": 155.95,
+      "sweptM2": 350.83
+    },
+    {
+      "id": "R199-84",
+      "offsetM": 13.825,
+      "gradeMax": 0.01367,
+      "maxVerticalErrorM": 0.0048,
+      "checkSamples": 338,
+      "cityCarriagewayOverlapM": 149.99,
+      "sweptM2": 337.91
+    },
+    {
+      "id": "R1664-85",
+      "offsetM": -8.805,
+      "gradeMax": 0.02902,
+      "maxVerticalErrorM": 0.0049,
+      "checkSamples": 429,
+      "cityCarriagewayOverlapM": 25.33,
+      "sweptM2": 291.9
+    },
+    {
+      "id": "R1664-86",
+      "offsetM": 5.355,
+      "gradeMax": 0.0342,
+      "maxVerticalErrorM": 0.007,
+      "checkSamples": 286,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 246.03
+    },
+    {
+      "id": "R1634-87",
+      "offsetM": -1.905,
+      "gradeMax": 0.08335,
+      "maxVerticalErrorM": 0.0072,
+      "checkSamples": 351,
+      "cityCarriagewayOverlapM": 8.92,
+      "sweptM2": 285.5
+    },
+    {
+      "id": "R1664-88",
+      "offsetM": 1.905,
+      "gradeMax": 0.0347,
+      "maxVerticalErrorM": 0.0053,
+      "checkSamples": 312,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 239.56
+    },
+    {
+      "id": "R1634-89",
+      "offsetM": -5.355,
+      "gradeMax": 0.08325,
+      "maxVerticalErrorM": 0.0109,
+      "checkSamples": 351,
+      "cityCarriagewayOverlapM": 8.76,
+      "sweptM2": 285.33
+    },
+    {
+      "id": "R1664-90",
+      "offsetM": 8.805,
+      "gradeMax": 0.0357,
+      "maxVerticalErrorM": 0.0156,
+      "checkSamples": 351,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 239.57
+    },
+    {
+      "id": "R1634-91",
+      "offsetM": 1.905,
+      "gradeMax": 0.08021,
+      "maxVerticalErrorM": 0.0053,
+      "checkSamples": 351,
+      "cityCarriagewayOverlapM": 9.07,
+      "sweptM2": 265.85
+    },
+    {
+      "id": "R1634-92",
+      "offsetM": 5.355,
+      "gradeMax": 0.08142,
+      "maxVerticalErrorM": 0.0096,
+      "checkSamples": 325,
+      "cityCarriagewayOverlapM": 9.32,
+      "sweptM2": 265.69
+    },
+    {
+      "id": "R1665-93",
+      "offsetM": 5.355,
+      "gradeMax": 0.08271,
+      "maxVerticalErrorM": 0.015,
+      "checkSamples": 468,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 263.25
+    },
+    {
+      "id": "R199-94",
+      "offsetM": -3.475,
+      "gradeMax": 0.009,
+      "maxVerticalErrorM": 0.0033,
+      "checkSamples": 234,
+      "cityCarriagewayOverlapM": 107.97,
+      "sweptM2": 246.21
+    },
+    {
+      "id": "R1656-95",
+      "offsetM": 1.905,
+      "gradeMax": 0.05336,
+      "maxVerticalErrorM": 0.0147,
+      "checkSamples": 377,
+      "cityCarriagewayOverlapM": 61.85,
+      "sweptM2": 250.42
+    },
+    {
+      "id": "R1659-96",
+      "offsetM": -1.725,
+      "gradeMax": 0.03337,
+      "maxVerticalErrorM": 0.0154,
+      "checkSamples": 1469,
+      "cityCarriagewayOverlapM": 20.18,
+      "sweptM2": 1033.13
+    },
+    {
+      "id": "R381-97",
+      "offsetM": 1.725,
+      "gradeMax": 0.01169,
+      "maxVerticalErrorM": 0.0017,
+      "checkSamples": 702,
+      "cityCarriagewayOverlapM": 215.57,
+      "sweptM2": 489.47
+    },
+    {
+      "id": "R381-98",
+      "offsetM": 1.725,
+      "gradeMax": 0.0531,
+      "maxVerticalErrorM": 0.012,
+      "checkSamples": 598,
+      "cityCarriagewayOverlapM": 179.63,
+      "sweptM2": 412.37
+    },
+    {
+      "id": "R381-99",
+      "offsetM": -1.725,
+      "gradeMax": 0.03941,
+      "maxVerticalErrorM": 0.0126,
+      "checkSamples": 637,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 412.3
+    },
+    {
+      "id": "R381-100",
+      "offsetM": -1.725,
+      "gradeMax": 0.01169,
+      "maxVerticalErrorM": 0.0015,
+      "checkSamples": 663,
+      "cityCarriagewayOverlapM": 99.74,
+      "sweptM2": 476.55
+    },
+    {
+      "id": "R1657-101",
+      "offsetM": -1.725,
+      "gradeMax": 0.05944,
+      "maxVerticalErrorM": 0.0157,
+      "checkSamples": 1001,
+      "cityCarriagewayOverlapM": 19.88,
+      "sweptM2": 856.96
+    },
+    {
+      "id": "R1657-102",
+      "offsetM": 1.725,
+      "gradeMax": 0.08554,
+      "maxVerticalErrorM": 0.0154,
+      "checkSamples": 1170,
+      "cityCarriagewayOverlapM": 14.52,
+      "sweptM2": 849.71
+    },
+    {
+      "id": "R188-103",
+      "offsetM": 1.725,
+      "gradeMax": 0.08408,
+      "maxVerticalErrorM": 0.0149,
+      "checkSamples": 1339,
+      "cityCarriagewayOverlapM": 309.8,
+      "sweptM2": 823.91
+    },
+    {
+      "id": "R1659-104",
+      "offsetM": 1.725,
+      "gradeMax": 0.0297,
+      "maxVerticalErrorM": 0.0144,
+      "checkSamples": 858,
+      "cityCarriagewayOverlapM": 3.86,
+      "sweptM2": 671.03
+    },
+    {
+      "id": "R1666-105",
+      "offsetM": -1.725,
+      "gradeMax": 0.04404,
+      "maxVerticalErrorM": 0.0076,
+      "checkSamples": 689,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 572.63
+    },
+    {
+      "id": "R1651-106",
+      "offsetM": -1.725,
+      "gradeMax": 0.07941,
+      "maxVerticalErrorM": 0.015,
+      "checkSamples": 793,
+      "cityCarriagewayOverlapM": 20.68,
+      "sweptM2": 566.61
+    },
+    {
+      "id": "R1666-107",
+      "offsetM": 1.725,
+      "gradeMax": 0.04537,
+      "maxVerticalErrorM": 0.0107,
+      "checkSamples": 741,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 566.16
+    },
+    {
+      "id": "R1651-108",
+      "offsetM": -1.725,
+      "gradeMax": 0.04085,
+      "maxVerticalErrorM": 0.0101,
+      "checkSamples": 468,
+      "cityCarriagewayOverlapM": 18.56,
+      "sweptM2": 376.81
+    },
+    {
+      "id": "R1651-109",
+      "offsetM": 1.725,
+      "gradeMax": 0.02601,
+      "maxVerticalErrorM": 0.0158,
+      "checkSamples": 520,
+      "cityCarriagewayOverlapM": 11.58,
+      "sweptM2": 370.55
+    },
+    {
+      "id": "R1654-110",
+      "offsetM": 1.725,
+      "gradeMax": 0.0427,
+      "maxVerticalErrorM": 0.0132,
+      "checkSamples": 767,
+      "cityCarriagewayOverlapM": 14.95,
+      "sweptM2": 448.96
+    },
+    {
+      "id": "R1654-111",
+      "offsetM": -1.725,
+      "gradeMax": 0.03868,
+      "maxVerticalErrorM": 0.014,
+      "checkSamples": 728,
+      "cityCarriagewayOverlapM": 15.07,
+      "sweptM2": 448.95
+    },
+    {
+      "id": "R1666-112",
+      "offsetM": 1.725,
+      "gradeMax": 0.08008,
+      "maxVerticalErrorM": 0.0115,
+      "checkSamples": 624,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 481.43
+    },
+    {
+      "id": "R1666-113",
+      "offsetM": -1.725,
+      "gradeMax": 0.06406,
+      "maxVerticalErrorM": 0.0127,
+      "checkSamples": 572,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 461.76
+    },
+    {
+      "id": "R1632-114",
+      "offsetM": 1.725,
+      "gradeMax": 0.01222,
+      "maxVerticalErrorM": 0.0017,
+      "checkSamples": 429,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 434.21
+    },
+    {
+      "id": "R1632-115",
+      "offsetM": -1.725,
+      "gradeMax": 0.01289,
+      "maxVerticalErrorM": 0.0036,
+      "checkSamples": 416,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 427.64
+    },
+    {
+      "id": "R58-116",
+      "offsetM": -1.725,
+      "gradeMax": 0.06845,
+      "maxVerticalErrorM": 0.0122,
+      "checkSamples": 676,
+      "cityCarriagewayOverlapM": 164.65,
+      "sweptM2": 393.67
+    },
+    {
+      "id": "R1661-117",
+      "offsetM": 1.725,
+      "gradeMax": 0.01103,
+      "maxVerticalErrorM": 0.0072,
+      "checkSamples": 559,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 416.96
+    },
+    {
+      "id": "R1661-118",
+      "offsetM": -1.725,
+      "gradeMax": 0.01538,
+      "maxVerticalErrorM": 0.0076,
+      "checkSamples": 494,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 410.23
+    },
+    {
+      "id": "R1651-119",
+      "offsetM": -1.725,
+      "gradeMax": 0.03068,
+      "maxVerticalErrorM": 0.0158,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 9.06,
+      "sweptM2": 377.0
+    },
+    {
+      "id": "R1660-120",
+      "offsetM": 1.725,
+      "gradeMax": 0.07575,
+      "maxVerticalErrorM": 0.0152,
+      "checkSamples": 598,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 383.75
+    },
+    {
+      "id": "R1660-121",
+      "offsetM": 1.725,
+      "gradeMax": 0.07943,
+      "maxVerticalErrorM": 0.0151,
+      "checkSamples": 468,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 272.3
+    },
+    {
+      "id": "R1660-122",
+      "offsetM": -1.725,
+      "gradeMax": 0.07545,
+      "maxVerticalErrorM": 0.0136,
+      "checkSamples": 611,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 370.15
+    },
+    {
+      "id": "R1658-123",
+      "offsetM": 1.725,
+      "gradeMax": 0.0217,
+      "maxVerticalErrorM": 0.0099,
+      "checkSamples": 572,
+      "cityCarriagewayOverlapM": 2.94,
+      "sweptM2": 388.48
+    },
+    {
+      "id": "R1660-124",
+      "offsetM": -1.725,
+      "gradeMax": 0.08277,
+      "maxVerticalErrorM": 0.0158,
+      "checkSamples": 481,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 265.49
+    },
+    {
+      "id": "R1658-125",
+      "offsetM": -1.725,
+      "gradeMax": 0.02769,
+      "maxVerticalErrorM": 0.0155,
+      "checkSamples": 559,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 357.33
+    },
+    {
+      "id": "R1668-126",
+      "offsetM": 1.725,
+      "gradeMax": 0.06189,
+      "maxVerticalErrorM": 0.016,
+      "checkSamples": 559,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 364.32
+    },
+    {
+      "id": "R1668-127",
+      "offsetM": -1.725,
+      "gradeMax": 0.06151,
+      "maxVerticalErrorM": 0.0147,
+      "checkSamples": 533,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 357.88
+    },
+    {
+      "id": "R1651-128",
+      "offsetM": 1.725,
+      "gradeMax": 0.07047,
+      "maxVerticalErrorM": 0.0158,
+      "checkSamples": 429,
+      "cityCarriagewayOverlapM": 18.87,
+      "sweptM2": 343.75
+    },
+    {
+      "id": "R343-129",
+      "offsetM": 1.725,
+      "gradeMax": 0.02334,
+      "maxVerticalErrorM": 0.0015,
+      "checkSamples": 481,
+      "cityCarriagewayOverlapM": 70.53,
+      "sweptM2": 290.66
+    },
+    {
+      "id": "R343-130",
+      "offsetM": -1.725,
+      "gradeMax": 0.02373,
+      "maxVerticalErrorM": 0.0015,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 69.21,
+      "sweptM2": 318.94
+    },
+    {
+      "id": "R345-131",
+      "offsetM": 1.725,
+      "gradeMax": 0.01869,
+      "maxVerticalErrorM": 0.0015,
+      "checkSamples": 546,
+      "cityCarriagewayOverlapM": 26.24,
+      "sweptM2": 327.16
+    },
+    {
+      "id": "R345-132",
+      "offsetM": -1.725,
+      "gradeMax": 0.01837,
+      "maxVerticalErrorM": 0.0008,
+      "checkSamples": 585,
+      "cityCarriagewayOverlapM": 140.72,
+      "sweptM2": 326.8
+    },
+    {
+      "id": "R188-133",
+      "offsetM": -1.725,
+      "gradeMax": 0.08334,
+      "maxVerticalErrorM": 0.0127,
+      "checkSamples": 364,
+      "cityCarriagewayOverlapM": 128.99,
+      "sweptM2": 292.42
+    },
+    {
+      "id": "R1658-134",
+      "offsetM": 1.725,
+      "gradeMax": 0.04871,
+      "maxVerticalErrorM": 0.0177,
+      "checkSamples": 650,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 285.47
+    },
+    {
+      "id": "R1658-135",
+      "offsetM": -1.725,
+      "gradeMax": 0.01334,
+      "maxVerticalErrorM": 0.0081,
+      "checkSamples": 468,
+      "cityCarriagewayOverlapM": 2.64,
+      "sweptM2": 307.08
+    },
+    {
+      "id": "R188-136",
+      "offsetM": 1.725,
+      "gradeMax": 0.06641,
+      "maxVerticalErrorM": 0.0095,
+      "checkSamples": 351,
+      "cityCarriagewayOverlapM": 122.87,
+      "sweptM2": 278.87
+    },
+    {
+      "id": "R1675-137",
+      "offsetM": 1.725,
+      "gradeMax": 0.06402,
+      "maxVerticalErrorM": 0.014,
+      "checkSamples": 390,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 252.95
+    },
+    {
+      "id": "R1652-138",
+      "offsetM": -1.725,
+      "gradeMax": 0.05214,
+      "maxVerticalErrorM": 0.0112,
+      "checkSamples": 429,
+      "cityCarriagewayOverlapM": 3.17,
+      "sweptM2": 258.87
+    },
+    {
+      "id": "R58-139",
+      "offsetM": 1.725,
+      "gradeMax": 0.07039,
+      "maxVerticalErrorM": 0.0145,
+      "checkSamples": 455,
+      "cityCarriagewayOverlapM": 113.92,
+      "sweptM2": 275.33
+    },
+    {
+      "id": "R1658-140",
+      "offsetM": -1.725,
+      "gradeMax": 0.04738,
+      "maxVerticalErrorM": 0.0093,
+      "checkSamples": 338,
+      "cityCarriagewayOverlapM": 3.36,
+      "sweptM2": 259.2
+    },
+    {
+      "id": "R1658-141",
+      "offsetM": 1.725,
+      "gradeMax": 0.04738,
+      "maxVerticalErrorM": 0.0153,
+      "checkSamples": 299,
+      "cityCarriagewayOverlapM": 3.39,
+      "sweptM2": 259.17
+    },
+    {
+      "id": "R1659-142",
+      "offsetM": 1.725,
+      "gradeMax": 0.07073,
+      "maxVerticalErrorM": 0.0148,
+      "checkSamples": 585,
+      "cityCarriagewayOverlapM": 8.1,
+      "sweptM2": 266.51
+    },
+    {
+      "id": "R30-143",
+      "offsetM": 1.725,
+      "gradeMax": 0.0327,
+      "maxVerticalErrorM": 0.0156,
+      "checkSamples": 481,
+      "cityCarriagewayOverlapM": 113.84,
+      "sweptM2": 290.14
+    },
+    {
+      "id": "R1659-144",
+      "offsetM": 1.725,
+      "gradeMax": 0.07874,
+      "maxVerticalErrorM": 0.0139,
+      "checkSamples": 403,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 260.99
+    },
+    {
+      "id": "R1658-145",
+      "offsetM": 1.725,
+      "gradeMax": 0.0307,
+      "maxVerticalErrorM": 0.0038,
+      "checkSamples": 260,
+      "cityCarriagewayOverlapM": 10.52,
+      "sweptM2": 246.12
+    },
+    {
+      "id": "R1633-146",
+      "offsetM": 1.725,
+      "gradeMax": 0.00803,
+      "maxVerticalErrorM": 0.0025,
+      "checkSamples": 247,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 245.78
+    },
+    {
+      "id": "R1658-147",
+      "offsetM": -1.725,
+      "gradeMax": 0.03052,
+      "maxVerticalErrorM": 0.0051,
+      "checkSamples": 273,
+      "cityCarriagewayOverlapM": 10.24,
+      "sweptM2": 239.56
+    },
+    {
+      "id": "R1633-148",
+      "offsetM": -1.725,
+      "gradeMax": 0.00768,
+      "maxVerticalErrorM": 0.002,
+      "checkSamples": 247,
+      "cityCarriagewayOverlapM": 0.0,
+      "sweptM2": 239.41
+    }
+  ]
+}

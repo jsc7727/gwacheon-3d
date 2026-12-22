@@ -1,0 +1,256 @@
+{
+  "use": "웹 전체 지도에서 차도·보도 포장색과 경계 대비를 보정하는 용도다. 통행 자격, 차량·보행 경로, 단차, 도로 폭 또는 현재 신호를 정하지 않는다.",
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "boundsEN": [
+    197600,
+    533950,
+    199300,
+    535500
+  ],
+  "extentLocalEN": [
+    -1024,
+    -1024,
+    1024,
+    1024
+  ],
+  "size": [
+    2048,
+    2048
+  ],
+  "metresPerPixel": 1,
+  "pixelCentre": "0부터 센 열 c, 행 r의 지역 좌표는 동 c−1023.5, 북 1023.5−r. 위쪽이 북쪽이다.",
+  "channels": {
+    "R": "과천시 RDL_RDAR_AS(AD004)와 GLB Roads·RoadWidths가 겹치는 내부의 경계 거리. 1~255에 8/255m를 곱하며 8m에서 포화한다.",
+    "G": "과천시 RDL_SWAR_AS(AE002)와 GLB Road_Paving이 겹치는 내부의 경계 거리. 1~255에 4/255m를 곱하며 4m에서 포화한다.",
+    "B": "시 등록 TRL_PDCR_AS(AE120) 중 공유 모델과 일치하는 횡단보도 영역은 255. 흰 줄 도색 자체의 모양은 기존 GLB가 표현한다."
+  },
+  "rules": [
+    "RGB는 선형 수치다. 각 채널의 0은 자료 없음·범위 밖·해당 없음·제외 구역이다. 근거가 없는 구간을 채우지 않는다.",
+    "차도와 보도가 겹치면 보도를 우선한다. 중앙분리대를 제외한다. 1mm 정밀도로 결합한 폴리곤 내부에서 외곽선·구멍까지의 최단 거리를 잰다.",
+    "건물 435개와 하천 구역, 고속도로 평면 덮개, 갈현고가교 추정 상판과 진입부의 투영을 제외한다. 입체교차의 지상부는 기존 지도를 유지한다.",
+    "픽셀 모서리 침범을 피하려고 보호 경계에서 0.71m 이내를 비웠다. 좁은 보도·모서리와 실선은 1m 단위에서 생략될 수 있다.",
+    "계획 녹지·보행로와 일반 조경 포장은 실제 보도에 넣지 않는다. 시 등록 차도면 중 날짜가 비어 있거나 개발 전인 자료가 있어 현황과 다를 수 있다.",
+    "GLB에 반영된 등록 횡단면 19개 중 100092는 고속도로 덮개와 겹쳐 색상 보정에서 제외한다. 추정한 보완 횡단면은 B에 넣지 않았다. 원본 고가교 상태와 건물·지형·보행·도로 레이어는 변경하지 않는다."
+  ],
+  "eightGilReview": {
+    "roadId": 1664,
+    "fullWidthId": 661,
+    "heldCrossings": [
+      {
+        "id": 100311,
+        "areaM2": 43.6,
+        "bars": 9,
+        "boundsLocal": [
+          231,
+          -57,
+          241,
+          -50
+        ],
+        "nearestStreetEdgeM": 5.28,
+        "nearestMappedSidewalkM": 313.725
+      },
+      {
+        "id": 100080,
+        "areaM2": 36.74,
+        "bars": 7,
+        "boundsLocal": [
+          266,
+          -77,
+          273,
+          -68
+        ],
+        "nearestStreetEdgeM": 10.907,
+        "nearestMappedSidewalkM": 352.848
+      },
+      {
+        "id": 100095,
+        "areaM2": 29.51,
+        "bars": 6,
+        "boundsLocal": [
+          340,
+          -97,
+          349,
+          -88
+        ],
+        "nearestStreetEdgeM": 4.297,
+        "nearestMappedSidewalkM": 424.121
+      }
+    ],
+    "heldStopBarsFor100080": [
+      {
+        "boundsLocal": [
+          260,
+          -81,
+          265,
+          -71
+        ],
+        "areaM2": 4.41
+      },
+      {
+        "boundsLocal": [
+          274,
+          -75,
+          279,
+          -64
+        ],
+        "areaM2": 4.5
+      }
+    ],
+    "retainedTrees": [
+      {
+        "id": 105547,
+        "localEN": [
+          255.5,
+          -77.03
+        ],
+        "toAxisM": 8.898,
+        "insideRoadM": 6.102,
+        "outsideCarriagewayM": 0.979
+      },
+      {
+        "id": 105613,
+        "localEN": [
+          248.16,
+          -77.02
+        ],
+        "toAxisM": 11.429,
+        "insideRoadM": 3.571,
+        "outsideCarriagewayM": 0.574
+      }
+    ],
+    "retainedEstimatedYellowJ27": 4,
+    "limits": "등록일이 없는 흰 횡단면 3개는 지상 도로 안에서 양단이 끊겨 조감도에 한해 해당 줄무늬와 100080의 추정 정지선만 보류한다. 철거 여부는 미확인이다. J27의 노란 횡단면 색은 2026년 6월 카카오 1211808571에서 대조한 기록이 있으나 위치는 추정이다. 가로수 두 점은 실폭도로 안이지만 등록 차도면 밖이다. 원위치의 포장 색만 부드럽게 바꾸며 보도·녹지·현행 차선을 확정하지 않는다."
+  },
+  "sources": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "inputSha256": {
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/geometry.json": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+    "packages/gis/fixture-review.json": "713daf7b498fa4e2f3f8ed9375817aa938af1fb3d1ad7e0345ca984eff5bef9a",
+    "packages/gis/signal-review.json": "c14d8978992973199abcd014282318fba6a7750e81ab79b54380f0d2c7cd8c8a"
+  },
+  "counts": {
+    "roadFeatures": 223,
+    "pavingFeatures": 40,
+    "registeredCrossings": 22,
+    "glbCrossingIds": [
+      100080,
+      100085,
+      100086,
+      100092,
+      100093,
+      100095,
+      100096,
+      100308,
+      100309,
+      100310,
+      100311,
+      100418,
+      100419,
+      100420,
+      100421,
+      100422,
+      100423,
+      100424,
+      100425
+    ],
+    "includedCrossingIds": [
+      100085,
+      100086,
+      100093,
+      100096,
+      100308,
+      100309,
+      100310,
+      100418,
+      100419,
+      100420,
+      100421,
+      100422,
+      100423,
+      100424,
+      100425
+    ],
+    "excludedAtOverpass": [
+      100092
+    ],
+    "absentFromGlb": [
+      100079,
+      100081,
+      100312
+    ],
+    "supplementaryCrossingsIgnored": 30
+  },
+  "areaM2": {
+    "roadGLB": 356291.7,
+    "carriagewayOnRoad": 155022.26,
+    "pavingOnSidewalk": 17570.12,
+    "carriageway": 141071.58,
+    "sidewalk": 17085.87,
+    "crossings": 1011.98,
+    "bridgeProjection": 18598.4
+  },
+  "checks": {
+    "verifiedTerrainLayers": 17,
+    "sameFloat32Vertices": true,
+    "centreHitsAfterExclusion": {
+      "buildings": 0,
+      "riverCorridor": 0,
+      "expresswayCover": 0,
+      "bridgeAndApproaches": 0
+    },
+    "roadSidewalkOverlapPixels": 0,
+    "channelPixels": {
+      "R": 140651,
+      "G": 17023,
+      "B": 1015
+    }
+  },
+  "output": {
+    "path": "apps/web/overview-streets.png",
+    "format": "PNG linear RGB 8-bit",
+    "bytes": 206357,
+    "sha256": "63512a653d28822e5f7b9a42038825e7f36fbff55c98285e1d767fd57fa496a5",
+    "pixelSha256": "047bce281d7bba2ad64f3a00f086a2dca4995a9be47d4d21035c867e6705f71c"
+  }
+}

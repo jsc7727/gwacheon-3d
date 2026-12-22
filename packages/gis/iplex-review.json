@@ -1,0 +1,44 @@
+{
+  "B_13171": {
+    "view": "과천대로·과천대로5길 교차로의 남동쪽 주차 표지, 동·남측 상가, 북·서측 외장",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211729125&pan=331&tilt=-23&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/ghc/hospitalInfo/list.do?mId=0702000000",
+    "sign": "I·PLEX · P · RISE 라이즈 어학원 · 샤브올데이 · Always 365 Fresh · 진심드림내과의원 · 건강검진 · 위대장내시경 · 초음파 · 만성질환 · 치과 · 임대",
+    "note": "과천대로5길 6의 절단된 남동 모서리를 기준으로 동측 상가 출입구와 남측 저층 유리, 검은 간판 띠, 4~7층의 접힌 흰 핀과 색상 줄무늬, 검은 환기구, 8~10층의 청색 연속 유리와 최상단 주차 표지를 반영했다. 2026년 6월 거리 영상과 10월에 공개된 디자인시기 사진에서 P 표지와 양쪽 건물명, 상층 학원과 저층 상가의 위치를 대조했다. 북측 막힌 판재와 서측 유색 줄무늬와 상단 흰 사각 장식은 별도 시점에서 확인했다.",
+    "limits": "10층과 높이 43.835m는 건축물대장 값이다. 층별 경계 높이, 핀 간격과 배색, 통풍구 수량과 위치, 간판 크기와 문 개수, 서측 흰 테두리 안쪽 음영과 분할, 북측 단부와 서측 저층부 세부 구성은 추정이다. 치과 상호는 과천시 보건소 목록과 영상의 작은 글자를 일치시키기 어려워 치과 두 글자만 표현했다. 한의원과 판독 불가 상호는 보류했다. 임대 표시는 영상 시점의 모습이며 현재 점유 현황을 뜻하지 않는다. 실내 주차 동선과 층별 이용 범위는 확인하지 않았다. 옥상은 기존 항공 관찰 6구역을 보존했다.",
+    "estimatesM": {
+      "retailTop": 13.7,
+      "parkingScreenTop": 28.9,
+      "upperGlazingTop": 39.67,
+      "parkingFinProjection": 0.225
+    },
+    "groundFit": {
+      "sources": ["generated/terrain.json", "generated/gardens.json"],
+      "basis": "원래 기단과 대장 높이를 보존했다. 상가 유리와 문설주 하단을 보행면에 접지하고 앞마당과 포장면의 높이가 급변하는 구간은 유리 하단을 추가로 분할했다.",
+      "limits": "지형 삼각망 위 시각 보정으로 문턱과 보행면 표고는 현장 실측값과 다를 수 있다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.018,
+      "thresholdAbovePavingM": 0.019
+    },
+    "otherViews": [
+      ["남동 절단면의 붉은 P와 동·남측 외장", "2026-06", "https://map.kakao.com/?panoid=1211729125&pan=331&tilt=-23&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["동측 과천대로 쪽 검은 입구와 학원, 환기구·상부 유리", "2026-06", "https://map.kakao.com/?panoid=1211729140&pan=286&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["남측 과천대로5길 상가의 유리문과 2~3층 간판", "2026-06", "https://map.kakao.com/?panoid=1211803794&pan=33&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["북측 회색 판재와 서측 주차층 색상, 상단 마감", "2026-06", "https://map.kakao.com/?panoid=1211803997&pan=146&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"],
+      ["현대경제신문의 두 번째 사진, 디자인시기 제공 아이플렉스 전경", "2026-10-29 게재, 촬영일 미확인", "https://www.finomy.com/news/articleView.html?idxno=264868"],
+      ["과천시 보건소 의료기관 목록, 과천대로5길 6의 303호와 306~308호", "2026-12-16 대조", "https://www.gccity.go.kr/ghc/hospitalInfo/list.do?mId=0702000000"],
+      ["샤브올데이 과천주차타워점 2층 201·202호 인허가 주소", "2025-11-14 인허가", "https://db114.kr/place/food/view/F22_3970000_3970000-101-2025-00086"],
+      ["라이즈어학원 과천점 10층 주소", "2026-12-16 대조", "https://platformdodam.com/children-play-facilities/3907"]
+    ],
+    "photoSource": {
+      "credit": "디자인시기",
+      "published": "2026-10-29",
+      "article": "https://www.finomy.com/news/articleView.html?idxno=264868",
+      "photoId": 259116,
+      "url": "https://cdn.finomy.com/news/photo/202610/264868_259116_214.jpg",
+      "sha256": "80fd2c8d00d6854765c484c49fc3362ff7b950628de5c93dde4111c58b68e3fc"
+    }
+  }
+}

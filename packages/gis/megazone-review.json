@@ -1,0 +1,122 @@
+{
+  "B_12412": {
+    "url": "https://career.megazone.com/newmegazone",
+    "scope": "visible",
+    "date": "2026-06 로드뷰 · 회사 사진 촬영월 미상",
+    "view": "남측 간판과 유리 외장·서측 출입구·중앙 통로·중정과 옥상 정원",
+    "sign": "MEGAZONE 산학연센터 · AC",
+    "note": "과천대로7길 74의 지상 6층 건물이다. 회사가 공개한 준공 후 사진에서 남측의 흰 MEGAZONE 글자와 검은 바탕의 산학연센터, 남서 모서리에서 높이가 엇갈리는 은색 세로 차양, AC 출입구의 회전문·유리 차양·계단을 확인했다. 서측에서 중정으로 이어지는 통로를 열고, 중정 쪽으로 물러난 최상층과 길쭉한 옥상 잔디를 구분했다. 남측의 긴 태양광 배열 뒤로 짧은 배열 두 곳을 각각 옥탑 위에 올렸다.",
+    "limits": "건축물대장 높이 36.62m와 지상 6층을 유지했다. 사전협의 자료의 계획 높이 47.5m는 적용하지 않았다. 상층 후퇴 위치와 높이, 통로 폭·천장고, AC 정문의 정확한 위치, 창호 반복 수와 색, 간판 폭·문자체, 옥탑 높이와 출입문·환기구·사다리 및 지붕 구역은 사진 기반 추정이다. 동쪽은 수목에 가리고 북면 전체는 확인하지 못해 인접한 모서리의 유리와 수평 띠를 이어 표현했다. 통로는 외관에서만 열리며 보행 충돌은 지도상 건물 외곽을 따른다.",
+    "estimatesM": {
+      "terrace": 31.15,
+      "soffit": 7.22,
+      "passageWidth": 13.3,
+      "courtyardSetback": 11.36,
+      "raisedArrays": 2.6
+    },
+    "otherViews": [
+      [
+        "메가존 남서측 전경과 남측 상단 간판",
+        "촬영월 미상",
+        "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/7e924180-062b-11f0-a6d9-1dbc1e57e772.jpg"
+      ],
+      [
+        "메가존 AC 출입구",
+        "촬영월 미상",
+        "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/fde019f0-062e-11f0-8396-5be700eef200.JPG"
+      ],
+      [
+        "서측 관통 통로와 석재 기둥",
+        "촬영월 미상",
+        "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/09f0ecf0-062b-11f0-8396-5be700eef200.png"
+      ],
+      [
+        "중정 유리벽과 후퇴한 최상층",
+        "촬영월 미상",
+        "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/1d5119a0-062b-11f0-a6d9-1dbc1e57e772.png"
+      ],
+      [
+        "잔디와 양쪽 보행 데크",
+        "촬영월 미상",
+        "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/42fad6f0-0a1d-11f0-b150-cb7581ab7290.png"
+      ],
+      [
+        "남측 저층 유리와 계단",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803445&pan=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 외벽과 저층부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805240&pan=154&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기업 소개서 28쪽 사전협의안",
+        "2024-03",
+        "https://imgnew.megazone.com/2024/03/MegazoneCloud_introduction_EN_2024.pdf#page=28"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "메가존클라우드 회사 소개서 28쪽",
+        "url": "https://imgnew.megazone.com/2024/03/MegazoneCloud_introduction_EN_2024.pdf#page=28",
+        "sha256": "54111753f656f15d713d018513815893cfbc7012cbd48ec98f8198aae9bd9553",
+        "published": "2024-03",
+        "use": "사전협의 조감도상의 중정과 연결부, 지상 6층 계획을 비교했다. 준공도나 실측 자료로 사용하지 않았다."
+      },
+      {
+        "title": "메가존 남서측 항공 사진",
+        "url": "https://career.megazone.com/newmegazone",
+        "image": "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/7e924180-062b-11f0-a6d9-1dbc1e57e772.jpg",
+        "sha256": "765eb83d882bcd0dcf14006c544cc283cd5b5571ca5f2bc82e9ff60ec1a79cc0",
+        "use": "남측 상단의 영문·한글 간판, 짙은 청록 유리와 흰색 세로 차양의 위치, 남쪽 긴 태양광 배열과 그 안쪽 옥탑 위의 짧은 두 배열을 확인했다."
+      },
+      {
+        "title": "메가존 AC 정문",
+        "url": "https://career.megazone.com/newmegazone",
+        "image": "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/fde019f0-062e-11f0-8396-5be700eef200.JPG",
+        "sha256": "f3ea94b63331fbd655ebcee23c7a064a35a36ae537707ea9822c0eec275db1c0",
+        "use": "왼쪽 AC 표지와 양개문, 오른쪽 회전문, 상부 유리 차양과 하단 네 단의 계단 부분을 비교했다."
+      },
+      {
+        "title": "메가존 중앙 연결부",
+        "url": "https://career.megazone.com/newmegazone",
+        "image": "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/09f0ecf0-062b-11f0-8396-5be700eef200.png",
+        "sha256": "26e12b683d7aa0bf9e75591694bf7d404f2d7210a40fc1c2f3cede5e7de354d3",
+        "use": "중정을 향한 관통 통로와 매립등 4열, 저층 흰 기둥, 반복 개폐창과 수평 줄눈을 확인했다."
+      },
+      {
+        "title": "메가존 중정",
+        "url": "https://career.megazone.com/newmegazone",
+        "image": "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/1d5119a0-062b-11f0-a6d9-1dbc1e57e772.png",
+        "sha256": "7af795de824b167a9c0320d5fcd43bd8adb5d1cce7a7c4d195dbdd338099314f",
+        "use": "저층 통유리, 중간층 두 줄 띠와 교차 배치된 개폐창, 유리 난간, 최상층 유리벽의 후퇴를 확인했다."
+      },
+      {
+        "title": "메가존 옥상 정원",
+        "url": "https://career.megazone.com/newmegazone",
+        "image": "https://image.ninehire.com/homepage/f3b6f7b0-94a2-11ec-990c-a70e6ab23542/image/42fad6f0-0a1d-11f0-b150-cb7581ab7290.png",
+        "sha256": "92301abc34d9d328a779afb777d4950c33cca49dfa9069523b9b6ddef15d4363",
+        "use": "긴 사각 잔디와 좌우 데크, 화단과 벤치가 있는 구성을 확인했다."
+      },
+      {
+        "title": "카카오맵 남측 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211803445&pan=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "published": "2026-06",
+        "use": "밝은 석재 기단, 오목한 어두운 유리와 돌출 차양, 하단 계단의 관계를 비교했다."
+      },
+      {
+        "title": "카카오맵 서측 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805240&pan=154&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "published": "2026-06",
+        "use": "기존 측면 관찰의 푸른 유리와 짙은 줄눈, 저층 흰 기둥을 새 입면에 반영했다."
+      },
+      {
+        "title": "카카오 스카이뷰·네이버 위성지도",
+        "kakao": "https://map.kakao.com/?urlX=495051&urlY=1088367&map_type=TYPE_SKYVIEW&map_level=2",
+        "naver": "https://map.naver.com/p?c=14135086.073,4497460.246,18,0,0,1,dh",
+        "use": "지도와 기존 지붕 관찰을 대조해 서측 정원과 북동쪽 설비 배치, 남측 장변 패널 위치를 구분했다."
+      }
+    ]
+  }
+}

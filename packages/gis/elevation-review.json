@@ -1,0 +1,552 @@
+{
+  "B_11933": {
+    "style": "ortus",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "101동 석재 기단과 작은 창, 서쪽 끝 벽의 회색 가로 띠와 동 번호를 확인했다.",
+    "url": "https://map.kakao.com/?panoid=1211728197&pan=189&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "101"
+  },
+  "B_11934": {
+    "style": "ortus",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "102동 북측의 밝은 격자, 세로로 이어진 회색 코어, 막힌 측벽의 번호를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729409&pan=185&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "102"
+  },
+  "B_11935": {
+    "style": "ortus",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "102동에서 보이는 짙은 기단과 후면의 작은 창을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729409&pan=185&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_11934"
+  },
+  "B_11936": {
+    "style": "ortus",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "102동에서 보이는 짙은 기단과 후면의 작은 창을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729409&pan=185&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_11934"
+  },
+  "B_12463": {
+    "style": "rio",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "307동 북쪽에 보이는 세로 샤프트와 작은 창, 오른쪽 흰 벽에 동 번호를 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211805710&pan=181&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "307"
+  },
+  "B_12458": {
+    "style": "rio",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "302동 끝 벽은 큰 창 없이 가는 세로 홈과 302 표기가 있다.",
+    "url": "https://map.kakao.com/?panoid=1211805725&pan=181&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "302"
+  },
+  "B_12457": {
+    "style": "rio",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "301동 북면의 짙은 저층부와 좁은 세로창을 참고했다. 하부는 나무와 부속동에 가렸다.",
+    "url": "https://map.kakao.com/?panoid=1211805732&pan=180&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12459": {
+    "style": "rio",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "307동의 코어와 창호 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211805710&pan=181&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12463"
+  },
+  "B_12460": {
+    "style": "rio",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "307동의 코어와 창호 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211805710&pan=181&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12463"
+  },
+  "B_12461": {
+    "style": "rio",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "307동의 코어와 창호 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211805710&pan=181&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12463"
+  },
+  "B_12462": {
+    "style": "rio",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "307동의 코어와 창호 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211805710&pan=181&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12463"
+  },
+  "B_10818": {
+    "style": "lav",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "도로 방향의 어두운 코어, 하단부와 상단부를 구분하는 짙은 가로 띠와 끝 벽을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211728342&pan=158&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10819": {
+    "style": "lav",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "복도 쪽 작은 창과 띠, 높게 이어지는 진회색 수직선을 확인했다.",
+    "url": "https://map.kakao.com/?panoid=1211729299&pan=150&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10814": {
+    "style": "lav",
+    "scope": "complex",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "404동의 작은 창과 회색 수평 띠를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211728342&pan=158&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10818"
+  },
+  "B_10820": {
+    "style": "lav",
+    "scope": "complex",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "404동의 작은 창과 회색 수평 띠를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211728342&pan=158&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10818"
+  },
+  "B_10817": {
+    "style": "skyterrace",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "후면의 흰 상자형 돌출부와 그 사이 어두운 테라스 및 난간을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211728376&pan=160&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10821": {
+    "style": "skyterrace",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "후면 여러 층에 걸친 테라스 단차와 엇갈린 높이의 난간, 작은 정사각 창이 보인다.",
+    "url": "https://map.kakao.com/?panoid=1211728400&pan=154&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10822": {
+    "style": "skyterrace",
+    "scope": "complex",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "406동의 단차와 난간을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211728400&pan=154&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10821"
+  },
+  "B_11960": {
+    "style": "grande",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "서쪽 판상동의 회색 끝 벽에 반복되는 가로 띠와 좁은 창을 반영했다. 거리 사진의 706 표기와 원본 동 속성이 상충한다.",
+    "url": "https://map.kakao.com/?panoid=1211808571&pan=163&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "unitConflict": true
+  },
+  "B_11959": {
+    "style": "grande",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "동쪽 판상동은 진한 세로 홈과 회색 가로 띠가 보인다. 거리 사진의 707 표기와 원본 동 속성이 상충한다.",
+    "url": "https://map.kakao.com/?panoid=1211804238&pan=168&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "unitConflict": true
+  },
+  "B_11956": {
+    "style": "grande",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "관리 출입구 옆의 흰색 끝 벽과 하부 회색 석재를 반영했다. 701로 보이는 표기와 원본 동 속성이 상충한다.",
+    "url": "https://map.kakao.com/?panoid=1211804263&pan=162&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "unitConflict": true
+  },
+  "B_11954": {
+    "style": "grande",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "단지 도로변 두 동의 흰 벽과 진한 수직선, 하부 기단을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808571&pan=163&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_11960"
+  },
+  "B_11955": {
+    "style": "grande",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "단지 도로변 두 동의 흰 벽과 진한 수직선, 하부 기단을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808571&pan=163&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_11960"
+  },
+  "B_11957": {
+    "style": "grande",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "단지 도로변 두 동의 흰 벽과 진한 수직선, 하부 기단을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808571&pan=163&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_11960"
+  },
+  "B_11958": {
+    "style": "grande",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "단지 도로변 두 동의 흰 벽과 진한 수직선, 하부 기단을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808571&pan=163&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_11960"
+  },
+  "B_12675": {
+    "style": "lin",
+    "scope": "visible",
+    "view": "서측",
+    "date": "2026-06",
+    "note": "804동의 좁고 검은 계단실과 교대로 이어지는 백색 세로 프레임, 동 표기를 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211729090&pan=148&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "804"
+  },
+  "B_12676": {
+    "style": "lin",
+    "scope": "visible",
+    "view": "서측",
+    "date": "2026-06",
+    "note": "805동 서측 도로에 면한 외벽의 짙은 수직 띠와 작은 창, 동 표기를 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211729055&pan=147&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "805"
+  },
+  "B_12672": {
+    "style": "lin",
+    "scope": "complex",
+    "view": "서측",
+    "date": "2026-06",
+    "note": "서쪽 도로변 804동의 회색 패널과 어두운 코어를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729090&pan=148&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12675"
+  },
+  "B_12673": {
+    "style": "lin",
+    "scope": "complex",
+    "view": "서측",
+    "date": "2026-06",
+    "note": "서쪽 도로변 804동의 회색 패널과 어두운 코어를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729090&pan=148&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12675"
+  },
+  "B_12674": {
+    "style": "lin",
+    "scope": "complex",
+    "view": "서측",
+    "date": "2026-06",
+    "note": "서쪽 도로변 804동의 회색 패널과 어두운 코어를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729090&pan=148&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12675"
+  },
+  "B_10872": {
+    "style": "jade",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "복리시설 뒤 타워의 연한 주황색과 회색 띠, 흰색 계단실의 작은 창을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211808715&pan=192&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10877": {
+    "style": "jade",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "입구 옆 두 동의 주황색·연갈색 세로 띠와 저층 회색 석재, 작은 격자창을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10878": {
+    "style": "jade",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "입구 옆 두 동의 주황색·연갈색 세로 띠와 저층 회색 석재, 작은 격자창을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_10873": {
+    "style": "jade",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "901동과 907동의 연갈색 수직 띠를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10877"
+  },
+  "B_10874": {
+    "style": "jade",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "901동과 907동의 연갈색 수직 띠를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10877"
+  },
+  "B_10875": {
+    "style": "jade",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "901동과 907동의 연갈색 수직 띠를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10877"
+  },
+  "B_10876": {
+    "style": "jade",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "901동과 907동의 연갈색 수직 띠를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_10877"
+  },
+  "B_12361": {
+    "style": "fore",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "1001동에서 짙은 사각 격자, 주황색 세로선과 하부의 긴 환기창을 확인했다.",
+    "url": "https://map.kakao.com/?panoid=1211808785&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12366": {
+    "style": "fore",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "어울림센터 위로 보이는 1006동 상층 회색 격자와 가로 분할 창을 반영했다. 하층은 가려졌다.",
+    "url": "https://map.kakao.com/?panoid=1211808766&pan=207&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12362": {
+    "style": "fore",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "포레드림 입구 타워의 회색 격자와 주황색 수직선을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808785&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12361"
+  },
+  "B_12363": {
+    "style": "fore",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "포레드림 입구 타워의 회색 격자와 주황색 수직선을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808785&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12361"
+  },
+  "B_12364": {
+    "style": "fore",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "포레드림 입구 타워의 회색 격자와 주황색 수직선을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808785&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12361"
+  },
+  "B_12365": {
+    "style": "fore",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "포레드림 입구 타워의 회색 격자와 주황색 수직선을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808785&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12361"
+  },
+  "B_12396": {
+    "style": "pentaEast",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "E동의 상층 돌출 유리 블록, 짙은 하단 틈과 매 층 수평 리본 유리를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12398": {
+    "style": "pentaWest",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "서쪽 주거동의 큰 흰색 격자와 어두운 측벽, 연갈색 저층부를 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12399": {
+    "style": "pentaWest",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "서쪽 101동과 같은 방향으로 배치된 타워에 해당 격자와 측벽 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12398"
+  },
+  "B_12400": {
+    "style": "pentaWest",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "서쪽 101동과 같은 방향으로 배치된 타워에 해당 격자와 측벽 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12398"
+  },
+  "B_12401": {
+    "style": "pentaWest",
+    "scope": "complex",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "서쪽 101동과 같은 방향으로 배치된 타워에 해당 격자와 측벽 배색을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "example": "B_12398"
+  },
+  "B_12307": {
+    "style": "rfhic",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "동쪽 타워의 접힌 창틀과 로고, 서쪽 3층 상가동과 옥상정원, 사이의 연결부를 참고했다. 상가동과 연결부 높이는 추정이다.",
+    "url": "https://map.kakao.com/?panoid=1211805753&pan=182&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "RFHIC · GS25",
+    "designSource": "https://www.nowarch.com/works/view?cate_id=2&idx=199&return_url=%2Fworks%2Flist%2F2"
+  },
+  "B_10879": {
+    "style": "jadeRetail",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "근린생활시설에 제이드자이 문자와 ON:u, CU의 보라·연두색 띠와 차양을 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211808699&pan=173&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "제이드자이 · ON:u · CU"
+  },
+  "B_12095": {
+    "style": "community",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "과천행복어울림센터의 백색 줄눈과 긴 수직 루버, 외벽에 붙은 시설명을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211808766&pan=207&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "과천행복어울림센터 · 과천시노인복지관 갈현분관 · 갈현동 다함께돌봄센터 · 갈현생활문화센터"
+  },
+  "B_12651": {
+    "style": "theM",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "THE M과 CU, 등촌샤브칼국수 상호, 밝은 저층판과 위층의 푸른 유리 벽을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211803450&pan=170&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "THE M · CU · 등촌샤브칼국수",
+    "addressSource": "https://db114.kr/place/food/view/F22_3970000_3970000-101-2025-00042"
+  },
+  "B_12851": {
+    "style": "dx",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "흰 돌출 격자와 저층 상가 유리, 검은 바탕의 거북재한의원 표기를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211802847&pan=178&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "거북재한의원",
+    "addressSource": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDU4MTI3MSM1MSMkMSMkMCMkMTMkNDgxOTYxIzExIyQxIyQzIyQxMyQyNjEyMjIjNjEjJDEjJDQjJDgz"
+  },
+  "B_12551": {
+    "style": "creation",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "진회색 상가 프레임, 밝은 상층부의 좁은 세로창과 PASCUCCI 표기를 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211802817&pan=179&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "PASCUCCI"
+  },
+  "B_12151": {
+    "style": "ksign",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "동측 정문과 다른 북쪽 면의 이중 높이 유리 로비와 옆 주차 진입부를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211803413&pan=198&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_11211": {
+    "style": "pearl",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "북서쪽 모서리를 감싸는 여러 층 높이의 물결형 수직 차양과 돌출 유리 로비를 관찰했다.",
+    "url": "https://map.kakao.com/?panoid=1211808668&pan=187&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "PEARL ABYSS"
+  },
+  "B_12092": {
+    "style": "groundV",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "북측의 촘촘한 백색 세로선과 층 사이 가로 패널, 돌출 저층부의 골드빛 하부를 관찰했다.",
+    "url": "https://map.kakao.com/?panoid=1211808656&pan=168&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12091": {
+    "style": "kotiti",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "흰색 차양이 층 경계에서 비틀리며 안쪽 청록색이 드러난다. 검정 가로 난간과 하부 기둥도 보인다.",
+    "url": "https://map.kakao.com/?panoid=1211802621&pan=185&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_13171": {
+    "style": "iplex",
+    "scope": "visible",
+    "view": "북·서측",
+    "date": "2026-06",
+    "note": "북쪽의 긴 막힌 판재 벽과 도로 쪽 주황·파랑·노랑 수직선, 얇은 가로 띠와 출입구를 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211803997&pan=146&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12412": {
+    "style": "mega",
+    "scope": "visible",
+    "view": "서측",
+    "date": "2026-06",
+    "note": "서측 도로에서 푸른 유리, 짙은 가로 줄눈과 저층 흰 기둥을 확인했다.",
+    "url": "https://map.kakao.com/?panoid=1211805240&pan=154&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_11551": {
+    "style": "dtech",
+    "scope": "visible",
+    "view": "북동측",
+    "date": "2026-06",
+    "note": "녹지 쪽 유리와 흰 기단, 중층에서 세로선이 끊기며 가로 유리로 바뀌는 구간을 반영했다.",
+    "url": "https://map.kakao.com/?panoid=1211808273&pan=195&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_11853": {
+    "style": "sangsang",
+    "scope": "visible",
+    "view": "북측",
+    "date": "2026-06",
+    "note": "저층에 연속된 밝은 가로 띠, 얇은 수직 프레임, 중간 높이의 돌출 테라스가 보인다.",
+    "url": "https://map.kakao.com/?panoid=1211802669&pan=165&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  },
+  "B_12732": {
+    "style": "etower",
+    "scope": "visible",
+    "view": "북서측",
+    "date": "2026-06",
+    "note": "교차로 쪽 짙은 유리 중간을 감싸는 두꺼운 가로 띠와 저층 테라스를 참고했다.",
+    "url": "https://map.kakao.com/?panoid=1211805210&pan=161&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+  }
+}

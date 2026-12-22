@@ -1,0 +1,459 @@
+{
+  "B_447": {
+    "view": "가일로 8 애니카랜드 과천점의 남측 정비실 세 구간·간판, 동쪽 저층 회색 벽과 차양, 서쪽 타이어 진열",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805547&pan=8&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300100130049",
+    "sign": "애니카랜드",
+    "note": "남쪽 3→11 벽의 14.595m 안에서 왼쪽 약 1/4과 가운데·오른쪽 각각 약 3/8의 개구, 은회색 수평 판재와 검은 팔에 달린 노란 구형등 두 곳을 구분했다. 왼쪽 정비실 안쪽 서벽에 흰 하부와 위쪽 유리 네 칸, 바깥쪽에 노란 타이어 발판 두 줄을 맞췄다. 서쪽과 가운데 안쪽은 노란 띠와 바둑판 무늬를, 오른쪽은 약 1/6 내려온 셔터와 하단 고무선을 적용했다. 기존 애니카랜드·anycar 문자와 간판 받침은 그대로 두고 삼성화재와 푸른 바탕의 8 표찰만 분리했다. 서쪽 타이어 진열, 동쪽 11→9 저층 회색 외벽과 차양도 대조했다. 2026년 6월 남서·남측에서 정면을 보며 8 표찰을 왼쪽 돌출 기둥에 맞췄다. 간판 오른쪽 청록 곡선은 별도 Trim에 두었다. 중앙 칸의 푸른 세로재 둘, 바둑판 무늬가 있는 노란 띠, 작은 판, 노란 발판 끝의 어두운 경사판을 분리했다.",
+    "limits": "대장 2층·6.35m와 지도 외곽선·기단을 유지했다. 이 주소의 공개 입면도·시공 상세도는 확보하지 못했다. 화면상의 개구 비율과 셔터 내림 정도, 조명 위치, 창호 폭과 색, 진열대 위치·수량, 발판 크기와 높이, 문자 크기와 주소판 위치는 추정이다. 본체를 자르지 않고 개구와 옆벽을 얕은 입면으로 표현했다. 내부 시설 배치나 차량·보행 통과는 구현하지 않았다. 정비업체 공개 면적 130㎡와 대장 재게시 1층 130.3㎡·2층 41㎡는 새주소 외곽선 면적과 구분했다. 기둥에 붙은 작은 판의 문자와 내부 구조, 경사판 재질, 도로 옆 적재물은 확정하지 않았다.",
+    "roofPhoto": "대장은 경량철골구조, 기타지붕(샌드위치 판넬 경사지붕)이다. 기존 남측 처마 약 5.017m와 기단 기준 최고점 6.35m를 유지했다. 동쪽 낮은 차양은 입면에만 보강했고 지붕 경사·설비와 뒷면은 위성 링크만으로 확정하지 않았다.",
+    "rearEvidence": "남서·남동 추가 시점에서 정비실과 양옆을 대조했다. 북쪽 도로뷰 후보는 남서쪽 1211805544로 되돌아왔고 동쪽 멀리 1211801593은 B_11051 가림이 예상된다. 북측 요철과 동쪽 상부·서측 벽의 미판독 창은 기존 추정 상태다.",
+    "estimatesM": {
+      "bayDividers": [
+        3.649,
+        9.122
+      ],
+      "openingHead": 2.858,
+      "shutterLowerEdge": 2.18,
+      "lightRadius": 0.124,
+      "runwayWidth": 0.464,
+      "runwayReach": 1.805,
+      "tyreDiameter": 0.632,
+      "eastAwningProjection": 0.751
+    },
+    "groundFit": {
+      "basis": "기단의 추정 지반 표고 62.0231m를 유지했다. 남측 벽 밖 0.222m 지표는 기단보다 왼쪽 약 0.274m, 가운데 0.416m, 오른쪽 0.718m 낮다. 삼각면 높이를 바탕으로 기둥 하부와 입구 음영, 발판 바닥과 진열대 다리를 맞췄다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "limits": "도로·마당의 모델상 경사에 맞춘 값이며 실제 조성고와 타이어 발판 설치 치수는 미측량이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 정비소 전면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=mJ2xUZTV7SXz_ve45TgA-A,18,3,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805547&pan=8&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 남서쪽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805544&pan=39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 남동쪽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805553&pan=316&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "지번·층별 대장 재게시",
+        "2026-12-16 대조",
+        "https://heyzip.kr/building/4129010300100130049"
+      ],
+      [
+        "과천시 자동차정비업체 표준데이터 재게시",
+        "2024-06-27 기준",
+        "https://fcmt.purpleo.co.kr/view/8637"
+      ],
+      [
+        "네이버 위성 비교 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135776.472,4497291.426,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 비교 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496424&urlY=1088032&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ],
+    "lot": {
+      "pnu": "4129010300100130049",
+      "parcel": "갈현동 13-49",
+      "register": "11081100172565",
+      "main": 8,
+      "roadCode": "412903195002",
+      "registryAreaM2": 310.0,
+      "gisParcelAreaM2": 310.925493,
+      "footprintM2": 124.943,
+      "footprintWithinParcelPct": 99.99045,
+      "note": "지도 북측 8번 꼭짓점 부근 약 0.012㎡가 지적선 밖에 있어 도형을 자르지 않고 원 좌표를 유지했다. 추가 돌출부는 모두 필지 안에 있다."
+    },
+    "sourceSHA256": {
+      "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    },
+    "inputsSHA256": {
+      "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+      "generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+      "street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+      "observed-details.json": "df50a1fcfe1610e3c020b42dddb4629b3305beb733790e8095a50686a25c48a5"
+    },
+    "publicRecords": [
+      {
+        "url": "https://heyzip.kr/building/4129010300100130049",
+        "sha256": "99ca611b45c92bfb1978de5cadc08cc2925c802336761a70456fd412a3bd29e8",
+        "bytes": 70799
+      },
+      {
+        "url": "https://fcmt.purpleo.co.kr/view/8637",
+        "sha256": "dee344c8cdd0448438927683a69b6a8cdc163950810eaac6d0f93a86cd859954",
+        "bytes": 350137
+      }
+    ],
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "height": 6.35,
+      "floors": 2,
+      "groundM": 62.0231
+    },
+    "preservedMeshes": [
+      "B_447_Sign_Navy",
+      "B_447_Detail_Frame",
+      "B_447_Detail_Aqua"
+    ],
+    "obstacles": [
+      [
+        [
+          111.930768,
+          459.656306
+        ],
+        [
+          111.658879,
+          457.878982
+        ],
+        [
+          112.135336,
+          457.806095
+        ],
+        [
+          112.407226,
+          459.583419
+        ]
+      ],
+      [
+        [
+          113.56476,
+          459.406343
+        ],
+        [
+          113.29287,
+          457.629019
+        ],
+        [
+          113.769327,
+          457.556132
+        ],
+        [
+          114.041217,
+          459.333456
+        ]
+      ],
+      [
+        [
+          107.985383,
+          460.231533
+        ],
+        [
+          107.88936,
+          459.603836
+        ],
+        [
+          110.88847,
+          459.145041
+        ],
+        [
+          110.984493,
+          459.772738
+        ]
+      ],
+      [
+        [
+          111.204825,
+          459.771405
+        ],
+        [
+          111.03153,
+          458.638583
+        ],
+        [
+          111.248011,
+          458.605467
+        ],
+        [
+          111.421307,
+          459.738288
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "왼쪽 정비구의 서쪽 발판",
+      "왼쪽 정비구의 동쪽 발판",
+      "서쪽 타이어 진열대",
+      "서쪽 창호가 있는 돌출 옆벽"
+    ],
+    "obstacleBasis": "거리에서 보이는 돌출부의 추정 외곽이다. 네 곳 모두 기존 필지 안에 있고 차도면과 가장 가까운 지점은 약 3.616m다. 사본이 이관될 때만 공용 충돌 영역에 반영한다.",
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "기존 한글과 anycar·백판·상부 띠 원본 유지, 삼성화재 및 8 표찰의 깊이와 방향",
+        "서쪽 네 칸 창과 진열 타이어·발판 두 줄의 경사 접지, 외부 돌출부와 보행 영역",
+        "오른쪽 일부 셔터와 가운데 구형등·체커보드, 동면 차양 및 기존 지붕과의 간섭",
+        "8과 파란 판이 남측 왼쪽에 한 번만 보이는지, 새 청록 곡선과 기존 간판 글자가 안 겹치는지, 중앙 노란 띠·양쪽 푸른 세로재 및 경사판 접지"
+      ],
+      "views": [
+        [
+          "garage-front",
+          "Ground",
+          [
+            116,
+            443,
+            7.967
+          ],
+          [
+            118.403,
+            458.583,
+            9.438
+          ],
+          30,
+          [
+            -0.22,
+            -0.92,
+            1.38
+          ]
+        ],
+        [
+          "garage-ramps",
+          "Ground",
+          [
+            107.6,
+            448.8,
+            8.377
+          ],
+          [
+            114.465,
+            458.963,
+            8.647
+          ],
+          34,
+          [
+            -0.81,
+            -0.57,
+            1.18
+          ]
+        ],
+        [
+          "garage-window",
+          "Ground",
+          [
+            123,
+            450,
+            7.903
+          ],
+          [
+            111.338,
+            459.222,
+            8.217
+          ],
+          47,
+          [
+            0.79,
+            -0.53,
+            1.19
+          ]
+        ],
+        [
+          "garage-sign",
+          "Ground",
+          [
+            117,
+            449,
+            8.079
+          ],
+          [
+            119.784,
+            457.926,
+            10.74
+          ],
+          26,
+          [
+            -0.16,
+            -0.91,
+            1.28
+          ]
+        ],
+        [
+          "garage-shutter",
+          "Ground",
+          [
+            125,
+            450,
+            7.841
+          ],
+          [
+            122.743,
+            457.737,
+            9.463
+          ],
+          34,
+          [
+            0.38,
+            -0.88,
+            1.29
+          ]
+        ],
+        [
+          "garage-east",
+          "Ground",
+          [
+            128,
+            450,
+            7.773
+          ],
+          [
+            126.148,
+            460.939,
+            8.181
+          ],
+          33,
+          [
+            0.89,
+            -0.57,
+            1.41
+          ]
+        ]
+      ]
+    },
+    "fieldReview": {
+      "status": "candidate",
+      "reviewedOn": "2026-12-17",
+      "source": "20261216-avenue/r1",
+      "moduleSHA256": "0b50b0244f0190390f334199ee6431dbc817659f8cfe91ff0e1adc76c29e5f38",
+      "reviewSHA256": "37db6a4e82ef989d14164dcfaa0d77110fd443248449172385db97dfa282d10e",
+      "views": [
+        {
+          "id": "av4-0",
+          "captureMonth": "2026-06",
+          "panoId": "1211805544",
+          "panDeg": 39.0,
+          "tiltDeg": -5.0,
+          "zoom": 0,
+          "url": "https://map.kakao.com/?panoid=1211805544&pan=39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "e0dacdc162fc8714c0c1f26f61ff0dd478127d0d332b7abcf855bc0a894716a2",
+          "observed": "남서 사선. 파란 주소판은 돌출한 왼쪽 기둥, 발판 윗부분 노랑과 앞쪽 어두운 부분 구분"
+        },
+        {
+          "id": "av4-1",
+          "captureMonth": "2026-06",
+          "panoId": "1211805547",
+          "panDeg": 8.0,
+          "tiltDeg": -3.0,
+          "zoom": 0,
+          "url": "https://map.kakao.com/?panoid=1211805547&pan=8&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "851329b3ae910f37cf56add66cbee60ce30f704436fcb246db3b1d120189decc",
+          "observed": "남면. 왼쪽 기둥의 주소판, 간판 오른쪽 청록 곡선, 중앙 정비구 푸른 기둥·노란 띠·격자와 작은 직사각 판"
+        },
+        {
+          "id": "av4-2",
+          "captureMonth": "2026-06",
+          "panoId": "1211805553",
+          "panDeg": 316.0,
+          "tiltDeg": -4.0,
+          "zoom": 0,
+          "url": "https://map.kakao.com/?panoid=1211805553&pan=316&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "c77c1fd116c0964aa4abd723a2b9c3f52f379a53f504b013a08fccd8fb284ad3",
+          "observed": "남동 사선. 동쪽 저층 회색 벽과 차양, 높은 정면 간판 구별. 낮은 구역은 정류장에 가림"
+        }
+      ],
+      "layers": [
+        "Facade",
+        "Glazing",
+        "Detail",
+        "Trim",
+        "Sign"
+      ],
+      "keep": [
+        "B_447_Sign_Navy",
+        "B_447_Detail_Frame",
+        "B_447_Detail_Aqua"
+      ],
+      "unchanged": "GIS 외곽·대장·기단·원점·기존 간판 keep·기존 지붕·설비와 r1 장애물 유지",
+      "newGlyphs": [],
+      "approved": false,
+      "applied": false,
+      "addressPlate": {
+        "oldAddress": "가일로 8",
+        "newAddress": "가일로 8",
+        "basis": "1211805544 39° 및 1211805547 8°에서 파란 판은 왼쪽 돌출 창호 기둥이다. 주소·상호 변경 없이 r1에서만 추가한 푸른 바탕과 흰 숫자를 우측에서 좌측으로 한 번만 이동했다. 기존 애니카랜드·anycar·백판·청록 띠 keep은 제자리다.",
+        "units": "m. 숫자 기준점은 ENU 원점의 동·북 및 기단 상대 높이, wall은 3→11 벽의 거리·바깥 깊이·기단 상대 높이. delta는 새 ENU에서 이전 ENU를 뺀 값이다. z는 모형 지표를 따른다.",
+        "before": {
+          "text": "8",
+          "material": "PearlWhite",
+          "size": [
+            0.122,
+            0.128
+          ],
+          "wall": [
+            14.467833949038274,
+            0.536,
+            0.9248158814035459
+          ],
+          "enu": [
+            125.42240765297308,
+            457.06836842816966,
+            0.9248158814035459
+          ]
+        },
+        "after": {
+          "text": "8",
+          "material": "PearlWhite",
+          "size": [
+            0.122,
+            0.128
+          ],
+          "wall": [
+            0.081,
+            1.188,
+            1.3588358347871936
+          ],
+          "enu": [
+            111.10242168310549,
+            458.5994128102813,
+            1.3588358347871936
+          ]
+        },
+        "delta": [
+          -14.319985969867588,
+          1.531044382111645,
+          0.43401995338364774
+        ]
+      }
+    }
+  }
+}

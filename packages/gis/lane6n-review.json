@@ -1,0 +1,213 @@
+{
+  "B_12872": {
+    "view": "과천대로6나길 176 남남서측 석재·상가·필로티·박공",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808018&pan=23&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://map.kakao.com/?panoid=1211808018&pan=23&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "전주밥상 · 176",
+    "note": "남남서면 왼쪽 주차 공간 두 칸과 네모 기둥, 우측 짙은 출입문과 낮은 볼라드 세 개, 상부 띄운 검정 글자를 대조했다. 2·3층은 크림색 석재, 우측 짙은 마감과 후퇴창, 4층은 유리 난간과 넓은 창이 보인다. 영상의 오른쪽 기둥 176 번호와 같은 면에 전주밥상이 보인다.",
+    "limits": "영상의 상호는 2026년 6월 외벽 글자에 한정한다. 인허가 재게시에는 전주밥상 한식뷔페가 172번지로 표기되어 있어 동일 업소 여부와 영업 현황은 보류했다. 간판을 172번지에 복제하지 않았다. 필로티 개구와 창 깊이는 입면 표현이며 건물 내부로 통행할 수 없다. 측면·뒤쪽 창 구성과 자재·기둥·볼라드 치수는 추정이다.",
+    "roofPhoto": "대장 지붕 세부의 원문 겅사지붕과 GIS의 pitched=false를 유지했다. 로드뷰의 정면 박공과 오각 다락창을 근거로 지붕을 보완했다. 용마루의 후방 연장과 오른쪽 돌출부 경사, 처마 높이는 추정이다.",
+    "estimatesM": {
+      "eave": 12.93,
+      "firstLevel": 3.741,
+      "bollardHeight": 0.516
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "새주소건물 원본의 지상 외곽선과 대장 높이를 고정하고, 점포 유리 하단·출입문 문턱과 주차 기둥 하부, 낮은 볼라드를 기존 지형 삼각면에 맞췄다.",
+      "limits": "지형은 보간 표면이다. 개별 문턱 높이·대지 포장 경사·실내 레벨과 통행 가능 여부는 실측하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.019
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 정면 재료와 개구부",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UYxPa-6iJf6xHQhlBhvjmg,28,14,90,0,0,Float"
+      ],
+      [
+        "과천시 연속지적도 갈현동 838-6",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "카카오 상층 오른쪽 짙은 석재와 유리난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808018&pan=23&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 맞배지붕과 정면 다락창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808018&pan=23&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "음식점 인허가 재게시의 172번지와 영상 내 176번지 불일치",
+        "2026-12-16 대조",
+        "https://dining.ayo.pe.kr/restaurant/0356fdecdb3226af84df8adf50b3210c"
+      ]
+    ],
+    "obstacles": [
+      [
+        [
+          46.367,
+          -119.9134
+        ],
+        [
+          46.2459,
+          -120.14
+        ],
+        [
+          46.4735,
+          -120.2616
+        ],
+        [
+          46.5946,
+          -120.0349
+        ]
+      ],
+      [
+        [
+          48.483,
+          -121.0438
+        ],
+        [
+          48.3619,
+          -121.2705
+        ],
+        [
+          48.5894,
+          -121.3921
+        ],
+        [
+          48.7105,
+          -121.1654
+        ]
+      ],
+      [
+        [
+          50.3502,
+          -122.0414
+        ],
+        [
+          50.2291,
+          -122.2681
+        ],
+        [
+          50.4566,
+          -122.3897
+        ],
+        [
+          50.5777,
+          -122.163
+        ]
+      ]
+    ],
+    "obstacleBasis": "전면 낮은 볼라드 세 개의 외곽을 추정했다. EPSG:5186 동쪽 198450m, 북쪽 534750m를 뺀 도시 좌표다.",
+    "signAddressConflict": {
+      "observedNumber": "176",
+      "directoryNumber": "172",
+      "businessMatch": "unconfirmed"
+    }
+  },
+  "B_14196": {
+    "view": "과천대로6나길 178 남남서측 진녹색 상가와 서측 모서리 발코니",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808014&pan=47&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://blog.naver.com/vv00731/224246381236",
+    "sign": "sound ON the pub · Since 2015",
+    "note": "과천대로6나길 178의 진녹색 간판, 상호 중 주황색 ON과 오른쪽 작은 Since 2015, 상부 조명 다섯 개, 벽등, 두 폭의 녹색 차양, 검정 창틀·아래쪽 테두리, 오른쪽 유리문의 원반 무늬, 짧은 나무 데크와 가는 난간을 대조했다. 상층은 흰 판재, 서쪽 모서리의 2·3층 개방형 발코니와 검은 난간, 오른쪽 작은 가로창, 4층 가로창 두 개를 반영했다.",
+    "limits": "왼쪽 발코니와 옆벽의 깊이는 입면 표현이다. 북동측 후면과 동측 창과 배수관, 기둥 위치와 창살 수, 철물 형상, 데크 단차와 난간 깊이는 추정이다. 이동식 입간판, 내부 장식과 홍보 문구는 생략했다. 간판의 작은 글자는 방문 당시 표기이며 개업일을 검증한 자료가 아니다.",
+    "roofPhoto": "대장에는 경사지붕으로 기재되어 있고 거리 영상에서 정면의 짧은 처마가 보인다. 지붕 전면부의 선에 맞춰 추정한 경사를 표현했다. 항공사진으로 용마루 방향·처마 표고·지붕 장비를 확인하지 못했다.",
+    "estimatesM": {
+      "eave": 13.49,
+      "firstLevel": 3.457,
+      "deckDepth": 0.674,
+      "awningDepth": 0.933
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "새주소건물 원본의 지상 외곽선과 대장 높이를 고정하고, 점포 유리 하단·출입문 문턱과 데크와 낮은 난간 하부를 기존 지형 삼각면에 맞췄다.",
+      "limits": "지형은 보간 표면이다. 개별 문턱 높이·대지 포장 경사·실내 레벨과 통행 가능 여부는 실측하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.019
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 정면 재료와 개구부",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=_-ohK61FJ6r1aEqLtaYbHg,28,14,90,0,0,Float"
+      ],
+      [
+        "과천시 연속지적도 갈현동 838-7",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "야간 출입구·난간·데크",
+        "2026-04-09 게시",
+        "https://blog.naver.com/vv00731/224246381236"
+      ],
+      [
+        "출입문 원형 장식과 외부 조명",
+        "2026-03-26 게시",
+        "https://blog.naver.com/amiroro/224229984197"
+      ],
+      [
+        "차양·전면 간판 글자와 창 분할",
+        "2026-03-13 게시",
+        "https://blog.naver.com/kimseeun85/224214898838"
+      ]
+    ],
+    "obstacles": [
+      [
+        [
+          29.9344,
+          -110.3133
+        ],
+        [
+          29.6173,
+          -110.9081
+        ],
+        [
+          34.038,
+          -113.2655
+        ],
+        [
+          34.3551,
+          -112.6708
+        ]
+      ]
+    ],
+    "obstacleBasis": "점포 앞 데크와 낮은 난간을 한 영역으로 묶고 오른쪽 출입문은 제외했다. EPSG:5186 동쪽 198450m, 북쪽 534750m를 뺀 도시 좌표다.",
+    "references": [
+      {
+        "url": "https://blog.naver.com/vv00731/224246381236",
+        "fileOrdinal": 1,
+        "sha256": "f3a4add7b696b20588437228323449fba220992f4b4179638ac8808de237b5bb"
+      },
+      {
+        "url": "https://blog.naver.com/amiroro/224229984197",
+        "fileOrdinal": 1,
+        "sha256": "713cc7ca100b7a6d01f8275e367ab935b2671e60cfe96fdd0e8f1182ba78ab73"
+      },
+      {
+        "url": "https://blog.naver.com/kimseeun85/224214898838",
+        "fileOrdinal": 1,
+        "sha256": "5d412deecf9e2b993ebe61dc2700db0c8af59c441c6b9f3d38b29502e71627d4"
+      }
+    ]
+  }
+}

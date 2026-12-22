@@ -1,0 +1,351 @@
+{
+  "B_11954": {
+    "view": "남동 판상동의 남서측 네 주호와 북측 코어",
+    "scope": "complex",
+    "unitConflict": true,
+    "planUnit": "702동",
+    "planFloors": 19,
+    "date": "2020-12 LH 배치도 · 2025-06 공개 사진",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+    "sign": "",
+    "note": "LH 배치도에서 남동쪽에 배치된 장방형 주동으로, 84A형과 55A형의 넓은 거실창, 난간과 실외기실을 참고했다. 서쪽 끝의 낮은 부분은 대조 전까지 색 띠로만 구분했다. 지도 701동과 LH 배치도상 702동은 서로 다르다.",
+    "limits": "분양 배치도 서단 일부는 17층으로 보이나 상부 단차는 확인하지 못했다. LH 배치도는 최고 19층, 지도와 연계한 대장은 20층이다. 지도 위치와 대장 높이 59.25m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "roofNote": "남동측 판상동의 두 돌출부와 짧은 패널 구역이 보인다."
+  },
+  "B_11955": {
+    "view": "중앙 동측 타워·남서 및 남동향 창",
+    "scope": "complex",
+    "unitConflict": true,
+    "planUnit": "703동",
+    "planFloors": 20,
+    "date": "2020-12 LH 배치도 · 2025-06 공개 사진",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+    "sign": "",
+    "note": "LH 55B형의 꺾인 배치와 거실창, 측면으로 돌아가는 발코니와 환기 루버를 참고했다. 북측 코어의 밝은 벽과 진한 세로 띠는 인근 동 입면을 참고했다. 지도 702동과 LH 배치도상 703동은 서로 다르다.",
+    "limits": "도로에서 먼 동 번호는 판독을 보류했다. LH 배치도는 최고 20층, 지도와 연계한 대장은 19층이다. 지도 위치와 대장 높이 53.85m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "roofNote": "흰 사각 테두리 안에 패널 두 묶음과 북동 방향 옥탑이 있다."
+  },
+  "B_11956": {
+    "view": "동쪽 주동의 북서쪽 끝 벽·남서측 하부",
+    "scope": "visible",
+    "unitConflict": true,
+    "planUnit": "701동",
+    "planFloors": 20,
+    "date": "2026-06 로드뷰",
+    "url": "https://map.kakao.com/?panoid=1211804263&pan=165&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "701",
+    "note": "공개 실물 사진과 거리 영상의 701 표기를 교차 확인했다. 석재 하부의 세로 이음선 세 줄, 흰 벽의 검은 숫자, 상부가 열린 듯한 출입부의 석재 문틀, 짙은 실외기 루버와 검은 세로 난간을 표현했다. 지도 703동과 LH 배치도상 701동은 서로 다르다.",
+    "limits": "출입부 안쪽과 건물 반대편의 창은 실측하지 않았다. 지도 위치와 대장 높이 57.25m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ],
+      [
+        "카카오 · 관리 출입구와 끝 벽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804263&pan=165&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 · 북측 진입부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804260&pan=204&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "fieldUnit": "701동",
+    "roofNote": "짧은 대각선 패널 한 줄과 안쪽 돌출부가 보인다."
+  },
+  "B_11957": {
+    "view": "단지 서쪽 코너 주동·수평 환기구",
+    "scope": "visible",
+    "unitConflict": true,
+    "planUnit": "705동",
+    "planFloors": 16,
+    "date": "2026-06 로드뷰",
+    "url": "https://map.kakao.com/?panoid=1211808590&pan=118&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "",
+    "note": "거리 사진에서 하부 약 세 층의 회색 석재, 밝은 수직·수평선, 모서리가 접히는 난간과 긴 환기구 형태를 참고했다. 84B형과 55B형 구분은 배치도에서 대조했다. 지도 704동과 LH 배치도상 705동은 서로 다르다.",
+    "limits": "도로에서 동 번호가 분명히 보이지 않아 건물에는 표기하지 않았다. LH 배치도는 최고 16층, 지도와 연계한 대장은 20층이다. 지도 위치와 대장 높이 59.25m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ],
+      [
+        "카카오 · 서쪽 주동",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808590&pan=118&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "roofNote": "흰 사각 테두리 안에 패널 두 묶음과 북동 방향 옥탑이 있다."
+  },
+  "B_11958": {
+    "view": "중앙 서측 타워·남서향 거실창",
+    "scope": "complex",
+    "unitConflict": true,
+    "planUnit": "704동",
+    "planFloors": 20,
+    "date": "2020-12 LH 배치도 · 2025-06 공개 사진",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+    "sign": "",
+    "note": "북쪽 주동 뒤의 꺾인 55B형 배치와 이웃 세대의 회색 띠, 실외기 루버, 큰 유리창과 난간의 비례를 참고했다. 지도 705동과 LH 배치도상 704동은 서로 다르다.",
+    "limits": "다른 주동과 겹치므로 해당 도형으로 확정할 수 없는 외벽은 공통 추정이다. LH 배치도는 최고 20층, 지도와 연계한 대장은 16층이다. 지도 위치와 대장 높이 45.25m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "roofNote": "흰 사각 테두리 안에 패널 두 묶음과 북동 방향 옥탑이 있다."
+  },
+  "B_11959": {
+    "view": "북측 도로변 동쪽 판상동과 북서측 끝 벽",
+    "scope": "visible",
+    "unitConflict": true,
+    "planUnit": "707동",
+    "planFloors": 20,
+    "date": "2026-06 로드뷰",
+    "url": "https://map.kakao.com/?panoid=1211804238&pan=168&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "707",
+    "note": "카카오 로드뷰와 네이버 거리뷰에서 확인한 707 표시를 흰 끝 벽과 회색 줄무늬 면에 나누어 표현했다. 진한 세로 코어와 세 층 간격 흰 가로줄, 돌출된 계단실과 세로 유리창을 반영했다. 지도 706동과 LH 배치도상 707동은 서로 다르다.",
+    "limits": "남동측 두 주호와 남서측 거실창은 단지 평면과 인접면을 참고했다. 지도 위치와 대장 높이 57.45m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ],
+      [
+        "카카오 · 북동측",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804238&pan=168&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 · 707",
+        "2026-04",
+        "https://map.naver.com/p?c=19.00,0,0,1,adh&p=HyHYlnxKpnVDzW3g08h4JQ,-154,22,80,Float"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "fieldUnit": "707동",
+    "roofNote": "긴 남서쪽 가장자리에 떨어진 패널 네 묶음이 보인다."
+  },
+  "B_11960": {
+    "view": "북측 도로변 서쪽 판상동과 계단실",
+    "scope": "visible",
+    "unitConflict": true,
+    "planUnit": "706동",
+    "planFloors": 20,
+    "date": "2026-06 로드뷰",
+    "url": "https://map.kakao.com/?panoid=1211808578&pan=118&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "706",
+    "note": "북서측에 보이는 706 번호와 진회색 수직 홈, 세 층 간격 가로 띠를 확인했다. 면마다 열리는 작은 환기창, 계단실의 반사유리와 돌출창을 구분했다. 지도 707동과 LH 배치도상 706동은 서로 다르다.",
+    "limits": "채광부 깊이와 뒤쪽 환기구의 실제 개수는 미확인이다. 지도 위치와 대장 높이 57.45m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ],
+      [
+        "카카오 · 북서측",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808578&pan=118&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 · 706",
+        "2026-04",
+        "https://map.naver.com/p?c=19.00,0,0,1,adh&p=9mUuHf-wv1lMVS3LoYR1qg,-164,23,80,Float"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ],
+    "fieldUnit": "706동",
+    "roofNote": "긴 남서쪽 가장자리에 떨어진 패널 네 묶음이 보인다."
+  },
+  "B_13031": {
+    "view": "하천 쪽 테라스동 전면과 상부 녹지",
+    "scope": "complex",
+    "unitConflict": false,
+    "planUnit": "테라스동",
+    "planFloors": 2,
+    "date": "2020-12 LH 배치도 · 2025-06 공개 사진",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+    "sign": "",
+    "note": "LH 단지배치도와 동호배치도에서 2개 층의 8세대와 중앙 게스트하우스 구간을 확인했다. 조감도에 보이는 하천 쪽 긴 흰 외벽과 유리창, 발코니 난간 및 상부 녹지를 반영했다.",
+    "limits": "지도 도형의 길이 약 70.22m, 깊이 약 3.03m 범위 안에서 분할했다. 세대별 실내 깊이·출입구와 지붕 설비는 확인하지 못했다. 지도 위치와 대장 높이 7.65m를 유지했다. 창틀, 색, 난간과 설비 치수는 추정이다.",
+    "otherViews": [
+      [
+        "LH S-7BL 배치도·단위 평면",
+        "2020-12",
+        "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39"
+      ],
+      [
+        "단지 내 입면 사진",
+        "2025-06-02 게시",
+        "https://fl400.tistory.com/3742"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "LH청약플러스 과천지식정보타운 신혼희망타운 S-7BL 팸플릿",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+        "published": "2020-12",
+        "use": "단지조감도 10쪽, 55A·55B 평면 22·26쪽과 단지 및 동호 배치 30~31쪽의 건물 위치·창과 발코니 구성을 대조했다."
+      },
+      {
+        "title": "부의 사다리 과천 그랑레브데시앙 공개 사진",
+        "url": "https://fl400.tistory.com/3742",
+        "published": "2025-06-02",
+        "use": "701 표기와 흰 끝 벽, 하부 석재, 단지 색 블록·금속 난간·실외기실과 도로 쪽 모습의 공통 근거다. 개별 동의 직접 판독 범위는 별도로 기록했다."
+      }
+    ]
+  }
+}

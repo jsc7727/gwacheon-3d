@@ -1,0 +1,191 @@
+[
+  {
+    "date": "2018-12-22",
+    "source": "ATL03_20181222034046_12910102_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2018-12-22&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "06f8d1343e6295245bc532c3fce67d9865944cd5ce031110deb533bdd805dd87",
+    "file": "C20181222-1291.json",
+    "beams": 2,
+    "size": 867
+  },
+  {
+    "date": "2019-03-22",
+    "source": "ATL03_20190322232041_12910202_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-03-22&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "d78948f5c9c22e710db1c950227a63415b3f9ee0f129e9a7b2827c620f9003ac",
+    "file": "C20190322-1291.json",
+    "beams": 2,
+    "size": 338197
+  },
+  {
+    "date": "2019-06-21",
+    "source": "ATL03_20190621190018_12910302_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2019-06-21&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "f5e0bc91640b701f12e946c131fbd7c4a8d630f9b1be654be059af099264d724",
+    "file": "C20190621-1291.json",
+    "beams": 2,
+    "size": 69351
+  },
+  {
+    "date": "2020-03-20",
+    "source": "ATL03_20200320055945_12910602_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-03-20&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "file": "C20200320-1291.json",
+    "beams": 0,
+    "size": 2
+  },
+  {
+    "date": "2020-06-19",
+    "source": "ATL03_20200619013930_12910702_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-06-19&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "file": "C20200619-1291.json",
+    "beams": 0,
+    "size": 2
+  },
+  {
+    "date": "2020-09-17",
+    "source": "ATL03_20200917211918_12910802_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-09-17&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "8811a5ad60737ac32f3f1efb6c0afe6146f77a355d79dcfe9917952e5626c816",
+    "file": "C20200917-1291.json",
+    "beams": 2,
+    "size": 88517
+  },
+  {
+    "date": "2020-12-17",
+    "source": "ATL03_20201217165910_12910902_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2020-12-17&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "2b11744b2431af45f481d67a708dc448fe02808f1277332c942da1613324b908",
+    "file": "C20201217-1291.json",
+    "beams": 6,
+    "size": 2599
+  },
+  {
+    "date": "2021-09-16",
+    "source": "ATL03_20210916035849_12911202_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2021-09-16&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "333162bd49c44eb9876853b4c03be4cf29386696f4b65113c9814957b4d447b1",
+    "file": "C20210916-1291.json",
+    "beams": 2,
+    "size": 698334
+  },
+  {
+    "date": "2022-03-16",
+    "source": "ATL03_20220316191834_12911402_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-03-16&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "file": "C20220316-1291.json",
+    "beams": 0,
+    "size": 2
+  },
+  {
+    "date": "2022-09-14",
+    "source": "ATL03_20220914103825_12911602_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-09-14&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "e591a0cb71c3991b1140e41380f060c5bade231c8b66aacbc8b8a2a6e2b2763b",
+    "file": "C20220914-1291.json",
+    "beams": 2,
+    "size": 867
+  },
+  {
+    "date": "2022-12-14",
+    "source": "ATL03_20221214061803_12911702_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2022-12-14&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "79c364c050ea801e60053b5d1db6d641ec34c9f97942f12725a50709a020b8ce",
+    "file": "C20221214-1291.json",
+    "beams": 2,
+    "size": 392720
+  },
+  {
+    "date": "2023-03-15",
+    "source": "ATL03_20230315015751_12911802_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-03-15&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "87428a9f3a1846300200b2910b04b97fbb5282fe7691dd771a1e4097b4259c44",
+    "file": "C20230315-1291.json",
+    "beams": 2,
+    "size": 1638559
+  },
+  {
+    "date": "2023-06-13",
+    "source": "ATL03_20230613213718_12911902_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-06-13&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "file": "C20230613-1291.json",
+    "beams": 0,
+    "size": 2
+  },
+  {
+    "date": "2023-09-12",
+    "source": "ATL03_20230912171635_12912002_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-09-12&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "af38c15b66bebf6507bf4460fe040dcf59c3fecffbd239e39fe7ebf3367a427b",
+    "file": "C20230912-1291.json",
+    "beams": 6,
+    "size": 2599
+  },
+  {
+    "date": "2023-12-12",
+    "source": "ATL03_20231212125624_12912102_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2023-12-12&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "c512c0b6afeb298d87491c30d684e2e7f3abfef14213b5147b5874b062edb550",
+    "file": "C20231212-1291.json",
+    "beams": 4,
+    "size": 1733
+  },
+  {
+    "date": "2024-03-12",
+    "source": "ATL03_20240312083543_12912202_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2024-03-12&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "37580a9df2762b4f3bf9547f7c1987e221b233e99acd16bffa7fa87b3ae997dc",
+    "file": "C20240312-1291.json",
+    "beams": 3,
+    "size": 1300
+  },
+  {
+    "date": "2024-09-09",
+    "source": "ATL03_20240909235500_12912402_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2024-09-09&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "3b91b7d313073767d9433924a5a064f7206f524e1b36ffda168da7fe90b30901",
+    "file": "C20240909-1291.json",
+    "beams": 2,
+    "size": 327263
+  },
+  {
+    "date": "2025-03-10",
+    "source": "ATL03_20250310151419_12912602_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-03-10&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "95c8a573e5788a7e9419acd492aa2dc4b23d7c63a78d8d74d73b0f8ed0ea4f2e",
+    "file": "C20250310-1291.json",
+    "beams": 5,
+    "size": 60284
+  },
+  {
+    "date": "2025-06-09",
+    "source": "ATL03_20250609105342_12912702_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-06-09&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "file": "C20250609-1291.json",
+    "beams": 0,
+    "size": 2
+  },
+  {
+    "date": "2025-09-08",
+    "source": "ATL03_20250908063253_12912802_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2025-09-08&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "665ed3ac2de7e02024be6681e0f5471384aefb687d22de2a6122a68cd8b18458",
+    "file": "C20250908-1291.json",
+    "beams": 3,
+    "size": 1300
+  },
+  {
+    "date": "2026-03-08",
+    "source": "ATL03_20260308215240_12913002_007_01.h5",
+    "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/api/icesat2/atl03?date=2026-03-08&minx=126.973&miny=37.413&maxx=126.994&maxy=37.419&trackId=1291&sampling=false&outputFormat=json",
+    "sha256": "f3d8efe0046e08956503f91663c7e0d6b5a02bc2f2cd09a643d96b8d89c3bda5",
+    "file": "C20260308-1291.json",
+    "beams": 4,
+    "size": 19609
+  }
+]

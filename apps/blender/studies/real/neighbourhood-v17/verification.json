@@ -1,0 +1,252 @@
+{
+  "dateKST": "2026-12-16",
+  "version": 17,
+  "public": {
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site/",
+    "commit": "09e6ae9177da87d4b8be2589e21de081c0b8d7fa",
+    "staticFiles": 433,
+    "staticBytes": 261882805,
+    "maxFileBytes": 14180509,
+    "testedSHA256": "838e4839befc2ea74100a4d1113dbf878afce34d226eed18029c530125325e31",
+    "archiveSHA256": "697d7973ebc6a31a65418aad7d003ba3c2d6681e4d74dcba26f3d3b97124cadd",
+    "cityPieces": 13,
+    "decodedBytes": 208214816,
+    "decodedSHA256": "155793319019a4a0e123038cbffc6cde9b2445094bb6c57d3eb455fe872bfc14",
+    "gzipBytes": 99526282,
+    "anonymousFiles": 432,
+    "anonymousBytes": 261885996,
+    "anonymousBlenderFiles": 371,
+    "versionId": "appgprj_LOCAL~appgver_LOCAL",
+    "deploymentId": "appgdep_LOCAL",
+    "status": "succeeded",
+    "visibility": "public"
+  },
+  "gis": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750
+    ],
+    "bodies": 435,
+    "unmodifiedNodes": 10035,
+    "unmodifiedTriangles": 5985089,
+    "obstaclesAdded": 1,
+    "walkableCells": 2232809,
+    "checkedRoutes": 870,
+    "referencePairs": 16900,
+    "sha256": {
+      "Gwacheon.glb": "3f5677012e2646d2a2c64d91bfe6b2cb169aa6357f9c0a6170bda8e3790c869b",
+      "map.json": "f6a89247b33e1a1671b1cfbadba8ca011f32f14718a2269d1aaca31f3cdd6571",
+      "walk.json": "a45a38f70ccb9c57b3d30154489962ec6634bfa08c472de77ff3482df63a8c73",
+      "walk-grid.bin": "502c06a75288a1bd3c2e1f876550793993a769ee089ed6c799d87d82240fc201",
+      "stops.json": "ff6ed0481aee373d5af8d7afb76d6688c831936b5ac7da26035458ff1c2a6ba4",
+      "daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "Gwacheon-buildings.zip": "5f5f17e6571e5dca4217d040f6cc4c21c0300a8ee6c51b80b0178a7965257423"
+    }
+  },
+  "blender": {
+    "batch": "20261216-neighbourhood",
+    "revision": "r2",
+    "manifestSHA256": "c81487608d4b322a582ff8940e68aad0a807fbdfb6e7a6be5c19440f5c637be4",
+    "sourceDistrictSHA256": "7fcdd2330a2e1d95cdd0e69752f53e87f87f2acd6b5a6fec8fb0d15432da629b",
+    "renderCount": 33,
+    "buildings": [
+      {
+        "id": "B_10191",
+        "address": "가일로 15-9",
+        "titleHeightM": 10.35,
+        "estimatedGroundM": 61.158,
+        "coordinates": [
+          198452.914,
+          535159.567
+        ],
+        "register": "11081100193754",
+        "floors": 3,
+        "individualSHA256": "862da305ef748b7ac254838216cd2e4f7252a881984c37f2b41a1e5a64a9c57d",
+        "reviewDecisionSHA256": "d6e5e97fabda045b7673cc65dfb44bd369df61608eb193be2d7b5d97454e9c50",
+        "renders": {
+          "renders/B_10191/gail159-north.png": "7aa6ea5a830683acaefc75af7d4ea5256a6f099ecd7d12f0a4295b81c5114dca",
+          "renders/B_10191/gail159-shop.png": "375f0ddb3825d22e8f2f80a4e141dff53c9d6d48e7dbbe1a7165ab46559c13e2",
+          "renders/B_10191/item-above.png": "505bd80b3b6f9d8109311f0ec909c9832837ad49086571346dc1e259d8fd1576",
+          "renders/B_10191/item-corner.png": "794d8c2f02fd33e9781b18f630554afdaf64c23a289d0fb4f9001dea3625c4bb",
+          "renders/B_10191/item-rear.png": "8c0ef022b8af7c2fb0b0ae01f9cf612633e9cca2ea80a2d8760b9ae03511da18"
+        },
+        "reviewedAt": "2026-12-16T05:47:44.232388+00:00",
+        "reviewNote": "가일로 15-9의 카카오 161°와 네이버 149°에서 확인한 ITEMSHOP 검은 간판과 1층 상가, 좌측 흰 차양과 계단실 세로 유리, 난간, 연속 반사창, 주차 가드와 지면 접합을 비교했다. 모서리 시점은 이웃 벽에 일부 가렸다. 실제 3층은 좁은 창이 왼쪽에 더 치우치며 계단실 위 지붕과 후퇴면의 단차, 뒷면과 작은 글자는 확인 범위에서 제외한다.",
+        "sourceModule": "gail_houses",
+        "limits": "지상 3층, 대장 높이 10.35m를 유지한다. 사진에 보이지 않은 옥상 설비와 옥상면은 기존 추정 모형을 유지했다. 출입문 위치와 창 크기 및 상세 치수는 실측하지 않았다. 탑과 3층 후퇴는 기존 지붕과 도형 외곽을 유지한 채 계단실의 수직틀, 난간과 전면 프레임의 깊이 차로만 표현한다. 가드 위치와 높이는 추정이다. 간판 오른쪽 작은 알파벳은 판독을 보류했고 현행 영업 여부는 확인하지 않았다.",
+        "releasedFile": "assets/B_10191-B6HjWbwo.blend",
+        "releasedFileSHA256": "79f0ab8a6bfe6ca1dd57372dc3fd8d5e7b5a088ee59484c238f7d1d98247cb9d",
+        "releasedBytes": 529860
+      },
+      {
+        "id": "B_11931",
+        "address": "찬우물로 24-6",
+        "titleHeightM": 13.72,
+        "estimatedGroundM": 60.2698,
+        "coordinates": [
+          198688.899,
+          535332.241
+        ],
+        "register": "1000000000000001918017",
+        "floors": 3,
+        "individualSHA256": "6967d957117a70be422a92b5b2c4497e08d8967d6aca0740c5b4b83b12cd4708",
+        "reviewDecisionSHA256": "d28e7a44a7e3da63982690e15208e95afaa7104d8042085f2849c9c6c1a23170",
+        "renders": {
+          "renders/B_11931/intree-east.png": "bbaf66f6822eb5994ab59ad25575157ec7e616ff7f6764967fd53672de7da58f",
+          "renders/B_11931/intree-roofline.png": "3ee51d6e07284e529967bfe1400deca78ebd4f5006e812d93566bf39ace270f3",
+          "renders/B_11931/intree-west.png": "b85cdd78a2b3a65ca83944212ac7be4105a508b4a991e2b1b2f24afcf9c28359",
+          "renders/B_11931/review-11931-low.png": "6e1d908a6ed1fc9d2b2a21a0b7091e9da96264d65180ae3c4ab59fef80d7ae12",
+          "renders/B_11931/review-11931-rear.png": "667f45dfc30e3ab3e01638e56ce3b50362208fabd2bb88cf4fc102eac5cde36a",
+          "renders/B_11931/review-11931-roof.png": "e8d8c31f250318a16c1a6b2a2b1cb9c4d1dd01301a2e39ef0298198358c1b208",
+          "renders/B_11931/review-11931-side.png": "89d2cf396426f7dd3d8dc135b1109c281ecd8e8ae8aa3ce1cc07188915bd85ca"
+        },
+        "reviewedAt": "2026-12-16T05:50:45.581832+00:00",
+        "reviewNote": "찬우물로 24-6을 카카오 동측 291°(−20°·−42°), 서측 107°(2026.6)와 네이버 281°(2026.4)에서 대조했다. 동측 테라스 난간과 돌출 처마·매립등, 유리 격자, 오른쪽 문, 반대쪽 INTREE 금속 표지와 24-6 번호를 확인했다. 석재와 벽돌은 촬영본보다 어둡고 가로 줄눈은 근거리에서만 읽힌다. 짧은 박공형 가장자리와 옆창은 추정, 실제 지붕과 상단 작은 상호는 미확인.",
+        "sourceModule": "chanumul",
+        "limits": "벽돌 열 간격, 검은 격자 수, 돌출 깊이, 개별 층 높이와 조명 수, 남북 측면 창은 추정이다. 박공처럼 보이는 전면 가장자리만 재현하고 기존 대장 높이와 평지붕, 기단을 유지했다. 차량 공간과 테라스는 입면 깊이 차이로 표현했다. 통과 가능한 필로티나 실내를 구현하지 않았다. 상호는 촬영 시점의 글자이며 현재 사용 여부는 미확인이다.",
+        "releasedFile": "assets/B_11931-BPN7zIC9.blend",
+        "releasedFileSHA256": "8270448f3eb64788285e8f8f7374f22ebeab62610f8b4d8b4cfc953a61631d74",
+        "releasedBytes": 474560
+      },
+      {
+        "id": "B_7564",
+        "address": "찬우물로 30",
+        "titleHeightM": 12.48,
+        "estimatedGroundM": 61.0387,
+        "coordinates": [
+          198630.156,
+          535268.785
+        ],
+        "register": "11081100186012",
+        "floors": 3,
+        "individualSHA256": "6b4348a8f305e3adda9c6dfa78305ce908b1ac8f56395a71b58d4c0fcaecb1dd",
+        "reviewDecisionSHA256": "88bd7a1df12d2486ba15ea65afc74dc046c099cfe3baba59b516556a4272e116",
+        "renders": {
+          "renders/B_7564/chanumul-glass.png": "8014f9e088fcb9c58b5ba088758c9830d64f8a0fdb41b9285e6b7a5fab6b7e38",
+          "renders/B_7564/chanumul-showroom.png": "6f658e7fc4992938a2ce85987afad2f5061094a08f567889a3a8f1a5794a6675",
+          "renders/B_7564/review-7564-rear.png": "d1efec4c29e5827aef9f68251e4d35e9067cd1cdc487edfd53c674034c60048a",
+          "renders/B_7564/review-7564-roof.png": "42ed24fcc03d61e05e30b2d6f0af17a66d5fbab4fa40d4f709cc440ca1513902",
+          "renders/B_7564/review-7564-side.png": "e7b72db538183589575abaccefbe87d7a0917867a4c627cae6288125f3a86b6b"
+        },
+        "reviewedAt": "2026-12-16T05:51:49.075102+00:00",
+        "reviewNote": "네이버 310°와 카카오 312°·285°에서 찬우물로 쪽 혼합 벽돌과 긴 창의 반복, 흰 상층·녹색 두겁과 두 층 유리 모서리, 유리 차양, DUNN-EDWARDS PAINTS 표기를 비교했다. 창 비율과 흰 인방을 단순화했으며 간판의 주황색 두께는 사진보다 옅다. 옆면과 후면의 창, 기존 지붕의 경사·옥탑 위치는 추정이다. 대지 경계가 확인되지 않는 벤치는 보류했다.",
+        "sourceModule": "chanumul",
+        "limits": "창 비율, 글자 폭·서체·두께, 개별 벽돌과 측면 창 위치는 추정이다. 지붕 경사와 용마루 위치는 기존 근사값이고 대장 옥탑 19㎡의 위치는 확인하지 못했다. 사진 속 노란 벤치는 가정한 위치가 지도 도로와 겹쳐 보류했다. 회사 연혁에 사진 촬영일이 표시되지 않아 현재 외관 판단에는 6월 거리 영상을 우선했다.",
+        "releasedFile": "assets/B_7564-DrOBUmOi.blend",
+        "releasedFileSHA256": "c2e3dabd03bb27cea9aa21619cf8c7245c8785f5a01b999374be6102f712a5ac",
+        "releasedBytes": 519561
+      },
+      {
+        "id": "B_13511",
+        "address": "과천대로7바길 12",
+        "titleHeightM": 17.29,
+        "estimatedGroundM": 59.5612,
+        "coordinates": [
+          198398.434,
+          535100.299
+        ],
+        "register": "1000000000000005637650",
+        "floors": 4,
+        "individualSHA256": "bf60c4e3da6f4dca334a19a3b799bc24b729dfa78932e6589b1fc996c552b2ed",
+        "reviewDecisionSHA256": "a5ccfd9428973a134eacca2856202694e94b918e46f8f1da4af94cce68b655ff",
+        "renders": {
+          "renders/B_13511/B_13511-1.png": "588b7cb30bd16181bbc0734ed4e09e0acbfa0eab0eb102f6e8d6c04162d96942",
+          "renders/B_13511/B_13511-2.png": "0764256aa66e578984efcb92f146ee948158d99bc1cddf60335edc3d772c088a",
+          "renders/B_13511/review-13511-rear.png": "6f191afac3168bc2ce0d5ea5534fc92e4bf7a0975e8b71dca8f112e593b94911",
+          "renders/B_13511/review-13511-roof.png": "98539fe332438416692e705f6424a24728e3f3ed82308106a5aa5cdfafa30dc3",
+          "renders/B_13511/review-13511-side.png": "7c7ee2b28b8055494ea8f67b7346a8fa6c16ab3d6f3c0d7c96d354f0deeb893d"
+        },
+        "reviewedAt": "2026-12-16T05:55:40.386687+00:00",
+        "reviewNote": "7바길 12 카카오 133°·110°(2026.6)와 네이버 110°(2026.4)에서 보이는 모따기 창과 기둥, 흰색 외장 줄눈, 2·3층의 꺾여 이어지는 검은 창과 위층의 띠창, 작은 측창 위치를 대조했다. 원본 기단과 옥상은 유지했다. 어두운 저층 유리의 고창 구분이 약하며 측면 일부는 수목 가림, 후면 배열·창 폭은 추정이다. 임대 광고는 제외했다.",
+        "sourceModule": "lane7b",
+        "limits": "임대 안내 문구와 상호는 생략했다. 북서 모서리에서 판독한 4칸·3칸 창의 정확한 간격과 문짝 위치, 환기창 크기·재질 및 층별 높이는 추정이다. 기존 옥상과 기단을 유지했으며 동측과 남측 후면의 창 위치와 분할은 추정이다.",
+        "releasedFile": "assets/B_13511-B2xF03Hl.blend",
+        "releasedFileSHA256": "b7421ef1d43d8a0b108b497fcfcebdc03eb53409afb14e3cd0a1995952404ae7",
+        "releasedBytes": 241766
+      },
+      {
+        "id": "B_14131",
+        "address": "과천대로7다길 16",
+        "titleHeightM": 17.68,
+        "estimatedGroundM": 56.0125,
+        "coordinates": [
+          198206.606,
+          535108.024
+        ],
+        "register": "1000000000000006620248",
+        "floors": 4,
+        "individualSHA256": "70edfee4ecd7fa7cc8b690c80f1b830b3a1343b9345bbc0ecafde15efdaf8730",
+        "reviewDecisionSHA256": "52b5a5719764923bac4bcf32ab1ead0e1e6d3011b3a2e1527f91d1993397f3f8",
+        "renders": {
+          "renders/B_14131/lane7d-16-shop.png": "5bc62c319a4a03e3c16561ec62003a80afbba6f2f40495fc30a7b4583bd3b4e5",
+          "renders/B_14131/lane7d-16.png": "f91fc6bb41685f438fd3dfc63c40c62c1c8b5172475004179aaa413262da0dfc",
+          "renders/B_14131/review-14131-rear.png": "9331c0b84a139198845d5c7f35b14bfa0ffdac4d8b37f66060c5b9ebc5a2fe9a",
+          "renders/B_14131/review-14131-roof.png": "a203fbd10d4f589385b1918eed91fcf0038412e22c1f7a25b48ba533601c4661",
+          "renders/B_14131/review-14131-side.png": "3198e6bc149846ae33691d2a60ccfdabd9aa85b4decd519fb6062ecc4d8ac8b3"
+        },
+        "reviewedAt": "2026-12-16T05:57:10.341855+00:00",
+        "reviewNote": "7다길 16의 남남서측을 카카오 27°·네이버 16°와 비교했다. 기둥 양편의 검은 유리와 위쪽 고창, 2·3층 양쪽 넓은 창과 가운데 낮은 두 창, 짙은 난간, 흰색 석판의 줄눈을 확인했다. 4층의 작은 구멍 두 곳은 실제보다 높다. 촬영 각도에서 보이는 상부 돌출 두 곳의 평면과 높이, 측면과 후면의 창은 실측하지 않아 기단과 경사지붕을 유지했다.",
+        "sourceModule": "lane7d",
+        "limits": "현장 사진은 2026년 9월 10일 손의손 과천점 인허가보다 이르다. 당시 임대 안내문과 이후 상호·현행 영업 여부는 반영하지 않았다. 상부 돌출부 두 곳은 평면 위치와 치수를 확인하지 못해 원래 지붕을 유지했다. 외곽선과 기단·대장 높이는 유지했다. 문 위치, 유리 두께, 층 경계, 줄눈, 정확한 색상과 경사지붕의 용마루는 추정이다.",
+        "releasedFile": "assets/B_14131-B8s5w2lV.blend",
+        "releasedFileSHA256": "2d7d08a8c7c9eadf326253c5d2b23b0a25e877dd483db117bf99e0ab56cfcc3c",
+        "releasedBytes": 223882
+      },
+      {
+        "id": "B_13172",
+        "address": "과천대로12길 51",
+        "titleHeightM": 18.19,
+        "estimatedGroundM": 69.7084,
+        "coordinates": [
+          198884.063,
+          535109.709
+        ],
+        "register": "1000000000000005597140",
+        "floors": 4,
+        "individualSHA256": "25383e6a6d8ca2ba780dff64f5e38895e4ab9feac0eb29abfb631d28dda02936",
+        "reviewDecisionSHA256": "bcfe894151f1ade40e76d87c7a894b0560bb341958c695f2c2176c3c8cafa7a1",
+        "renders": {
+          "renders/B_13172/12-street.png": "a81a60321c49644de5cc715a89b78af2557167624027ff12de406b6a5306c654",
+          "renders/B_13172/B_13172-1.png": "e5bc3f50d77a077b3634c14b7443e3abab1c1c800e0da4ff9e35f3fe2ea8aeaf",
+          "renders/B_13172/review-13172-low.png": "4ec588a3759c5838f4d81a406962fc509eb21fd3aec22818ea19848df822e8ed",
+          "renders/B_13172/review-13172-rear.png": "671ce462ee61cd412ee0df86a93afcab544743f484fcc3c8502b9bb9344e30fb",
+          "renders/B_13172/review-13172-roof.png": "ed472fa7cc05bd44d00fb61a1e578dbeaf4e3f98dec46b68a4de83a43233b8ae",
+          "renders/B_13172/review-13172-side.png": "2c2e1e7544f7ab00fa07fb3235e4b754568c5fbaf8045ec1046fa425487da709"
+        },
+        "reviewedAt": "2026-12-16T06:00:08.449360+00:00",
+        "reviewNote": "12길 51 카카오 357°와 네이버 정남측에서 보이는 저층을 재대조했다. 보정한 보행 높이와 전경에서 짧은 왼쪽과 긴 오른쪽 유리, 흰 조적 기둥과 문 두 곳의 하단 접합을 확인했다. 2·3층의 좁은 창과 넓은 창, 4층 난간과 오른쪽 상부 창을 비교했다. 회갈색 조적의 색과 간격, 위쪽 지붕선·후면의 구획은 근사값이다. 차량·나무가 가리는 곳과 보행로 실제 경사는 미확인이다.",
+        "sourceModule": "brick_pair",
+        "limits": "기둥과 출입문 폭, 창의 분할·개폐 방식, 난간 길이, 벽돌의 치수와 색, 다락부 높이는 거리 영상에서 본 특징을 참고한 추정이다. 임대 안내는 상호로 표시하지 않았다. 북쪽 후면과 양측 개구부, 옥상 설비는 추가 판독하지 않았다. 대장 4층과 18.19m, 기존 지붕 및 기단을 유지한다.",
+        "releasedFile": "assets/B_13172-CzdqyTFm.blend",
+        "releasedFileSHA256": "7e435bf3daf7a981d3c62a893afb280b2bfdf8f49cac8dcc93b26b6525ea91d8",
+        "releasedBytes": 375211
+      }
+    ],
+    "held": [
+      "B_13173",
+      "B_13851",
+      "B_3844",
+      "B_13291",
+      "B_13052",
+      "B_11937"
+    ],
+    "stageSHA256": "b75ff12a59255cbe1b9dc02d516a09bc53af4fcbfb0618aad7fc043f4fedc56e",
+    "masterSHA256": "d59055489a1b8a2be07a19ac562447543326c98381d7d67ec819d6a5a8cf6597",
+    "reopenedScenes": 371
+  },
+  "checks": {
+    "individual.log": "74acd2c5d0cb0f4e98ed7e403439c80ce30784c1b3de2d325b96ed296cbb92b2",
+    "rivers.log": "7e683d4b1483e374cd1f2a45f9bb5301b69db58a301e68fc96572c227dd6a3cd",
+    "frontages.log": "c544514264619e7d0d29961db4850959c6ee59f78243c58425105279cd20b9fc",
+    "compare.log": "1f083945ee46236fcb395d5be9afa59c299722cd6276987a9dcb26944ad0e8fc",
+    "routes.log": "d4f4310243804d5e74885e2ceedee73e8c90dd973b806890143deb4b8a236356",
+    "public.log": "1153bdd5e3033e26f40df32ba0882e70e2330d6f745675bfe07353df5ac03bff",
+    "map-build.log": "93fbd76d53d86d32c38c1eb667c6384aee02e36b9e9cf46ab21e8b8024de32e3",
+    "map-check.log": "718e373d75e1957d2df6f76593e0046d04df0d6936ab063400c65d7802b13bdd",
+    "obstacles-new.log": "47053010503c2dd8d25f1339ca5883508059c02722508cc0f1e54d8df94b81e9",
+    "roads.log": "7ce956a1c2e2cf5fca74c89b74938602f666315752866ce48ddc94ddb1bb4ca3",
+    "contact.log": "4ab8b804895eb3d4f8df22d0bbf18b4953a3c9d7f77cc51062d906d12dfc4074",
+    "tested.json": "838e4839befc2ea74100a4d1113dbf878afce34d226eed18029c530125325e31"
+  }
+}

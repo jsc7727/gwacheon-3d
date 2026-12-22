@@ -1,0 +1,201 @@
+{
+  "B_431": {
+    "url": "https://map.kakao.com/?urlX=495126&urlY=1088610&map_type=TYPE_SKYVIEW&map_level=2",
+    "scope": "aerial",
+    "view": "가일1로 35 동쪽 큰 도형의 지붕과 옛 거리뷰",
+    "date": "항공사진 촬영월 미상 · 거리뷰 2017-01~2026-06",
+    "sign": "",
+    "addressSource": "https://www.data.go.kr/data/15146680/fileData.do",
+    "note": "항공사진에서 큰 집의 남북 용마루와 서쪽 경사면의 작은 가로 돌출창 두 곳, 북서쪽 사각 돌출부를 구분했다. 북쪽으로 튀어나온 폭 6.10m의 지도 외곽에 낮은 맞배를 배치했다. 동쪽 높은 박공의 좁은 세로창 두 장과 그 아래 가로창, 흰 가로 외장과 테두리는 같은 주소의 옛 거리뷰를 참고했다.",
+    "limits": "가일1로 35의 주소건물 도형 2개에 표제부 110811087 하나가 연결된다. 두 도형의 지상 3층, 최고 10.5m는 기존 공통 대장값이며 동별 높이를 따로 확인한 것은 아니다. 2017년과 2020년 사진이 현재 동쪽 큰 도형과 같은 건물인지 확인되지 않았다. 2021년에는 일부가 가려졌고 2026년 4월 네이버와 6월 카카오 사진에서는 수목 때문에 두 동의 현행 벽면을 구분할 수 없어서 식별 보류를 유지했다. 서쪽 경사면의 작은 사각 돌출부는 용도를 특정하지 않았다. 정확한 물매와 처마 높이, 지붕 재료, 창과 출입문 위치·크기 및 가려진 벽면은 추정이다.",
+    "otherViews": [
+      [
+        "카카오 스카이뷰 지붕 윤곽",
+        "촬영월 미상",
+        "https://map.kakao.com/?urlX=495126&urlY=1088610&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "네이버 위성지도 용마루 방향",
+        "촬영월 미상",
+        "https://map.naver.com/p?c=14135123.864,4497583.004,18,0,0,1,dh"
+      ],
+      [
+        "같은 주소의 옛 가로 외장과 박공",
+        "2017-01",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IrbNJhvoMat2lRcP6JWmGw,-156,4,63,Float"
+      ],
+      [
+        "같은 주소의 박공과 창 배치 재대조",
+        "2020-11",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=h00wVeFYqNiqurDmPivIJQ,-156,4,63,Float"
+      ],
+      [
+        "일부 가려진 옛 거리뷰",
+        "2021-10",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1r8x_W66UoVyMJgVLqbdLw,-156,4,63,Float"
+      ],
+      [
+        "네이버 거리뷰 수목 가림으로 식별 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zo5Xr1RAZ8E_fc7fi0r0Sw,190,4,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 수목 가림으로 식별 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805279&pan=198&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "겹쳐 보이는 흰 박공과 수목",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=1eTjFhH_1e5g2NSBvQpfbw,176,8,90,0,0,Float"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "과천시 새주소건물 도형",
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "published": "2026-08-06",
+        "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "use": "가일1로 35, 갈현동 468번지의 건물군 61 중 주소건물 관리번호 431을 사용했다. 건물관리번호 4129010300104680000001019, 지도 면적 144.68㎡, 기단 11개 변을 유지했다."
+      },
+      {
+        "title": "국토교통부 건축HUB 표제부",
+        "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+        "published": "2026-10",
+        "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+        "use": "기존 공통 표제부 110811087은 일반목구조 단독주택이고 지붕은 기타지붕으로 기록됐다. 항공사진의 어두운 색만으로 기와와 슁글을 구분하지 않았다."
+      },
+      {
+        "title": "카카오 스카이뷰와 네이버 위성지도",
+        "kakao": "https://map.kakao.com/?urlX=495126&urlY=1088610&map_type=TYPE_SKYVIEW&map_level=2",
+        "naver": "https://map.naver.com/p?c=14135123.864,4497583.004,18,0,0,1,dh",
+        "use": "짙은 회색 지붕의 남북 용마루, 서측 돌출창 두 곳과 북서 사각부, 북측의 작은 박공을 대조했다."
+      },
+      {
+        "title": "네이버 거리뷰 가일1로 35 과거 시점",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IrbNJhvoMat2lRcP6JWmGw,-156,4,63,Float",
+        "published": "2017-01",
+        "use": "남남서쪽을 본 옛 사진에 흰색 가로 외장, 테두리가 밝은 높은 동쪽 박공과 왼쪽의 세로창 두 장, 아래 가로창이 보인다. 서쪽에는 더 낮은 입구 맞배가 보인다."
+      },
+      {
+        "title": "네이버 거리뷰 같은 주소 재확인",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=h00wVeFYqNiqurDmPivIJQ,-156,4,63,Float",
+        "published": "2020-11",
+        "use": "과거 두 시점의 박공 외관을 참고했다. 현행 두 도형의 개별 창 위치로 단정하지 않았다."
+      },
+      {
+        "title": "네이버 거리뷰 부분 가림",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1r8x_W66UoVyMJgVLqbdLw,-156,4,63,Float",
+        "published": "2021-10",
+        "use": "가림이 있어 두 건물 개별 입면의 연속성을 확인하지 못했다."
+      },
+      {
+        "title": "현행 거리뷰 대조",
+        "naver": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zo5Xr1RAZ8E_fc7fi0r0Sw,190,4,90,0,0,Float",
+        "kakao": "https://map.kakao.com/?panoid=1211805279&pan=198&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "네이버 2026년 4월, 카카오 2026년 6월 수목 가림. street-review.json의 식별 보류와 apply=false를 유지했다."
+      }
+    ],
+    "estimatesM": {
+      "northGablePeak": 7.94,
+      "westDormerSpan": 1.59,
+      "northwestProjectionWidth": 0.662
+    }
+  },
+  "B_432": {
+    "url": "https://map.kakao.com/?urlX=495102&urlY=1088604&map_type=TYPE_SKYVIEW&map_level=2",
+    "scope": "aerial",
+    "view": "가일1로 35 서쪽 작은 도형의 지붕과 옛 거리뷰",
+    "date": "항공사진 촬영월 미상 · 거리뷰 2017-01~2026-06",
+    "sign": "",
+    "addressSource": "https://www.data.go.kr/data/15146680/fileData.do",
+    "note": "항공사진에서 작은 집의 동서 방향 용마루와 남북으로 한 곳씩 나온 작은 맞배, 밝은 지붕 가장자리를 확인했다. 주 지붕과 작은 맞배가 만나는 골을 만들었다. 외벽은 같은 주소에서 옛 거리뷰에 보이던 흰색 가로 외장을 참고했다.",
+    "limits": "가일1로 35의 주소건물 도형 2개에 표제부 110811087 하나가 연결된다. 두 도형의 지상 3층, 최고 10.5m는 기존 공통 대장값이며 동별 높이를 따로 확인한 것은 아니다. 2017년과 2020년 사진이 현재 서쪽 작은 도형과 같은 건물인지 확인되지 않았다. 2021년에는 일부가 가려졌고 2026년 4월 네이버와 6월 카카오 사진에서는 수목 때문에 두 동의 현행 벽면을 구분할 수 없어서 식별 보류를 유지했다. 정확한 물매와 처마 높이, 지붕 재료, 창과 출입문 위치·크기 및 가려진 벽면은 추정이다.",
+    "otherViews": [
+      [
+        "카카오 스카이뷰 지붕 윤곽",
+        "촬영월 미상",
+        "https://map.kakao.com/?urlX=495102&urlY=1088604&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "네이버 위성지도 용마루 방향",
+        "촬영월 미상",
+        "https://map.naver.com/p?c=14135111.307,4497580.168,18,0,0,1,dh"
+      ],
+      [
+        "같은 주소의 옛 가로 외장과 박공",
+        "2017-01",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IrbNJhvoMat2lRcP6JWmGw,-156,4,63,Float"
+      ],
+      [
+        "같은 주소의 박공과 창 배치 재대조",
+        "2020-11",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=h00wVeFYqNiqurDmPivIJQ,-156,4,63,Float"
+      ],
+      [
+        "일부 가려진 옛 거리뷰",
+        "2021-10",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1r8x_W66UoVyMJgVLqbdLw,-156,4,63,Float"
+      ],
+      [
+        "네이버 거리뷰 수목 가림으로 식별 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zo5Xr1RAZ8E_fc7fi0r0Sw,207,4,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 수목 가림으로 식별 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805279&pan=214&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "과천시 새주소건물 도형",
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "published": "2026-08-06",
+        "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "use": "가일1로 35, 갈현동 468번지의 건물군 61 중 주소건물 관리번호 432을 사용했다. 건물관리번호 4129010300104680000001020, 지도 면적 75.563㎡, 기단 4개 변을 유지했다."
+      },
+      {
+        "title": "국토교통부 건축HUB 표제부",
+        "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+        "published": "2026-10",
+        "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+        "use": "기존 공통 표제부 110811087은 일반목구조 단독주택이고 지붕은 기타지붕으로 기록됐다. 항공사진의 어두운 색만으로 기와와 슁글을 구분하지 않았다."
+      },
+      {
+        "title": "카카오 스카이뷰와 네이버 위성지도",
+        "kakao": "https://map.kakao.com/?urlX=495102&urlY=1088604&map_type=TYPE_SKYVIEW&map_level=2",
+        "naver": "https://map.naver.com/p?c=14135111.307,4497580.168,18,0,0,1,dh",
+        "use": "동서 방향의 긴 용마루와 남북의 짧은 박공, 밝은 가장자리를 대조했다."
+      },
+      {
+        "title": "네이버 거리뷰 가일1로 35 과거 시점",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IrbNJhvoMat2lRcP6JWmGw,-156,4,63,Float",
+        "published": "2017-01",
+        "use": "남남서쪽을 본 옛 사진에 흰색 가로 외장, 테두리가 밝은 높은 동쪽 박공과 왼쪽의 세로창 두 장, 아래 가로창이 보인다. 서쪽에는 더 낮은 입구 맞배가 보인다."
+      },
+      {
+        "title": "네이버 거리뷰 같은 주소 재확인",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=h00wVeFYqNiqurDmPivIJQ,-156,4,63,Float",
+        "published": "2020-11",
+        "use": "과거 두 시점의 박공 외관을 참고했다. 현행 두 도형의 개별 창 위치로 단정하지 않았다."
+      },
+      {
+        "title": "네이버 거리뷰 부분 가림",
+        "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1r8x_W66UoVyMJgVLqbdLw,-156,4,63,Float",
+        "published": "2021-10",
+        "use": "가림이 있어 두 건물 개별 입면의 연속성을 확인하지 못했다."
+      },
+      {
+        "title": "현행 거리뷰 대조",
+        "naver": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zo5Xr1RAZ8E_fc7fi0r0Sw,207,4,90,0,0,Float",
+        "kakao": "https://map.kakao.com/?panoid=1211805279&pan=214&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "use": "네이버 2026년 4월, 카카오 2026년 6월 수목 가림. street-review.json의 식별 보류와 apply=false를 유지했다."
+      }
+    ],
+    "estimatesM": {
+      "crossGablesPeak": 9.23
+    }
+  }
+}

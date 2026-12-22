@@ -1,0 +1,2540 @@
+{
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "verifiedElevation": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "geometrySHA256": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+  "r1SHA256": {
+    "Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "city/Galhyeon-city.blend": "e6a59239067c50bbfcf686a4d74b37149596bb31555974ef3fa4fe1ad5b8044d",
+    "Galhyeon-A1-A2.blend": "1c6fea66b1ecc3d60b3ce7ecbec05c158165ac6fca74bb8a6aeeef3d4247b6ca",
+    "metadata.json": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+    "city/context.json": "060003b918c3a8bd0fe4d988a9a6e563b82360029282dfb57fb4ade259e6fee2"
+  },
+  "inputSHA256": {
+    "gis/galhyeon-approach-review.json": "dbba94b26aa46cf8b4a9bc290c334c9b9479d9861cdcca281b25d6960e414e77",
+    "gis/galhyeon_grade.py": "56b417b14de07039f149ec81731e6b8199ac9c52d86ffc42d6fd6f707c9a6c51",
+    "gis/galhyeon-west-bank-review.json": "a8637afebaa8fd0d294ac06446f2de17bc8c8e67fa88bbd3857bd3d27cb54b9c",
+    "gis/galhyeon-east-bank-review.json": "2038db80b11731fabf8c461d6dbe96f0a6b8212f1f08308ebcb4f0fb9b6e5d17",
+    "gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "gis/fixture-review.json": "713daf7b498fa4e2f3f8ed9375817aa938af1fb3d1ad7e0345ca984eff5bef9a",
+    "gis/source/15129912.zip": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+    "gis/source/15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+    "assets/Gwacheon.glb": "266513a0f410e1be9128fd2dc6459105f4dc26de820d77092e50ef8918a4346b"
+  },
+  "geometry": {
+    "parts": 112,
+    "triangles": 125219,
+    "inventory": {
+      "A1_Pavement_Left": {
+        "name": "A1_Pavement_Left",
+        "material": "Asphalt",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.351998329,
+        "zRangeM": [
+          6.844537432,
+          7.416242842
+        ]
+      },
+      "A1_Subgrade_Left": {
+        "name": "A1_Subgrade_Left",
+        "material": "Slab",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.351998329,
+        "zRangeM": [
+          6.209537432,
+          6.781242842
+        ]
+      },
+      "A1_Edge_Left": {
+        "name": "A1_Edge_Left",
+        "material": "Slab",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 1.341237903,
+        "zRangeM": [
+          6.209537432,
+          7.118242842
+        ]
+      },
+      "A1_Barrier_Left": {
+        "name": "A1_Barrier_Left",
+        "material": "Pale",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.081551977,
+        "zRangeM": [
+          6.844937432,
+          8.261442842
+        ]
+      },
+      "A1_BarrierCap_Left": {
+        "name": "A1_BarrierCap_Left",
+        "material": "Zinc",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.008000229,
+        "zRangeM": [
+          7.987737432,
+          8.311442842
+        ]
+      },
+      "A1_Pavement_Right": {
+        "name": "A1_Pavement_Right",
+        "material": "Asphalt",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.374631882,
+        "zRangeM": [
+          6.85720241,
+          7.416242842
+        ]
+      },
+      "A1_Subgrade_Right": {
+        "name": "A1_Subgrade_Right",
+        "material": "Slab",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.374631882,
+        "zRangeM": [
+          6.22220241,
+          6.781242842
+        ]
+      },
+      "A1_Edge_Right": {
+        "name": "A1_Edge_Right",
+        "material": "Slab",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 1.639939785,
+        "zRangeM": [
+          6.22220241,
+          7.118242842
+        ]
+      },
+      "A1_Barrier_Right": {
+        "name": "A1_Barrier_Right",
+        "material": "Pale",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.081547856,
+        "zRangeM": [
+          6.85760241,
+          8.261442842
+        ]
+      },
+      "A1_BarrierCap_Right": {
+        "name": "A1_BarrierCap_Right",
+        "material": "Zinc",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.007999866,
+        "zRangeM": [
+          8.00040241,
+          8.311442842
+        ]
+      },
+      "A1_Median": {
+        "name": "A1_Median",
+        "material": "Pale",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.253357142,
+        "zRangeM": [
+          7.155240414,
+          8.556242842
+        ]
+      },
+      "A1_MedianTop": {
+        "name": "A1_MedianTop",
+        "material": "Steel",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.011364737,
+        "zRangeM": [
+          8.316713145,
+          8.606242842
+        ]
+      },
+      "A1_Lane_Left": {
+        "name": "A1_Lane_Left",
+        "material": "Ochre",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 0.36553371,
+        "zRangeM": [
+          7.138340414,
+          7.412742842
+        ]
+      },
+      "A1_Lane_Left@White": {
+        "name": "A1_Lane_Left",
+        "material": "White",
+        "triangles": 30,
+        "vertices": 60,
+        "minAreaM2": 0.173449561,
+        "zRangeM": [
+          6.922340414,
+          7.32839773
+        ]
+      },
+      "A1_Lane_Right": {
+        "name": "A1_Lane_Right",
+        "material": "Ochre",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 0.376234472,
+        "zRangeM": [
+          7.152963547,
+          7.412742842
+        ]
+      },
+      "A1_Lane_Right@White": {
+        "name": "A1_Lane_Right",
+        "material": "White",
+        "triangles": 30,
+        "vertices": 60,
+        "minAreaM2": 0.193399236,
+        "zRangeM": [
+          6.936963547,
+          7.328765995
+        ]
+      },
+      "A1_Noise_Left": {
+        "name": "A1_Noise_Left",
+        "material": "Blue",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025483085,
+        "zRangeM": [
+          8.042987788,
+          9.454986577
+        ]
+      },
+      "A1_Gasket_Left": {
+        "name": "A1_Gasket_Left",
+        "material": "Zinc",
+        "triangles": 960,
+        "vertices": 1920,
+        "minAreaM2": 0.001979749,
+        "zRangeM": [
+          8.022487788,
+          12.347361577
+        ]
+      },
+      "A1_Louvre_Left": {
+        "name": "A1_Louvre_Left",
+        "material": "Steel",
+        "triangles": 1920,
+        "vertices": 3840,
+        "minAreaM2": 0.000161428,
+        "zRangeM": [
+          8.101284663,
+          10.545439702
+        ]
+      },
+      "A1_Noise_Left@Sky": {
+        "name": "A1_Noise_Left",
+        "material": "Sky",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025483085,
+        "zRangeM": [
+          9.191737788,
+          10.603736577
+        ]
+      },
+      "A1_Noise_Left@Glass": {
+        "name": "A1_Noise_Left",
+        "material": "Glass",
+        "triangles": 480,
+        "vertices": 960,
+        "minAreaM2": 0.012456924,
+        "zRangeM": [
+          10.340487788,
+          12.901236577
+        ]
+      },
+      "A1_Eave_Left": {
+        "name": "A1_Eave_Left",
+        "material": "Zinc",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.018559795,
+        "zRangeM": [
+          12.568737432,
+          12.970442842
+        ]
+      },
+      "A1_SideRail_Left": {
+        "name": "A1_SideRail_Left",
+        "material": "Steel",
+        "triangles": 360,
+        "vertices": 720,
+        "minAreaM2": 0.001763681,
+        "zRangeM": [
+          10.719737432,
+          11.399442842
+        ]
+      },
+      "A1_GlazedRoof_Left": {
+        "name": "A1_GlazedRoof_Left",
+        "material": "Roof",
+        "triangles": 4800,
+        "vertices": 9600,
+        "minAreaM2": 0.007087353,
+        "zRangeM": [
+          12.653014969,
+          15.16009541
+        ]
+      },
+      "A1_Rafter_Left": {
+        "name": "A1_Rafter_Left",
+        "material": "Frame",
+        "triangles": 14400,
+        "vertices": 28800,
+        "minAreaM2": 0.003221427,
+        "zRangeM": [
+          12.456438149,
+          15.137433289
+        ]
+      },
+      "A1_Purlin_Left": {
+        "name": "A1_Purlin_Left",
+        "material": "Steel",
+        "triangles": 2400,
+        "vertices": 4800,
+        "minAreaM2": 0.005196598,
+        "zRangeM": [
+          12.90420361,
+          15.150300953
+        ]
+      },
+      "A1_ServiceRail_Left": {
+        "name": "A1_ServiceRail_Left",
+        "material": "Steel",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.00562264,
+        "zRangeM": [
+          13.597792414,
+          14.110008314
+        ]
+      },
+      "A1_Post_Left": {
+        "name": "A1_Post_Left",
+        "material": "Frame",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.009886574,
+        "zRangeM": [
+          8.036900237,
+          13.193630176
+        ]
+      },
+      "A1_Post_Left@Zinc": {
+        "name": "A1_Post_Left",
+        "material": "Zinc",
+        "triangles": 480,
+        "vertices": 960,
+        "minAreaM2": 0.001925455,
+        "zRangeM": [
+          8.036595803,
+          13.193898538
+        ]
+      },
+      "A1_Foot_Left": {
+        "name": "A1_Foot_Left",
+        "material": "Steel",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.011684403,
+        "zRangeM": [
+          8.035970625,
+          8.697846815
+        ]
+      },
+      "A1_Brace_Left": {
+        "name": "A1_Brace_Left",
+        "material": "Frame",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.010406342,
+        "zRangeM": [
+          10.960003527,
+          13.924656881
+        ]
+      },
+      "A1_Noise_Right": {
+        "name": "A1_Noise_Right",
+        "material": "Blue",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025483504,
+        "zRangeM": [
+          8.055669681,
+          9.455059876
+        ]
+      },
+      "A1_Gasket_Right": {
+        "name": "A1_Gasket_Right",
+        "material": "Zinc",
+        "triangles": 960,
+        "vertices": 1920,
+        "minAreaM2": 0.001979928,
+        "zRangeM": [
+          8.035169681,
+          12.347434876
+        ]
+      },
+      "A1_Louvre_Right": {
+        "name": "A1_Louvre_Right",
+        "material": "Steel",
+        "triangles": 1920,
+        "vertices": 3840,
+        "minAreaM2": 0.000161428,
+        "zRangeM": [
+          8.113966556,
+          10.545513001
+        ]
+      },
+      "A1_Noise_Right@Sky": {
+        "name": "A1_Noise_Right",
+        "material": "Sky",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025483504,
+        "zRangeM": [
+          9.204419681,
+          10.603809876
+        ]
+      },
+      "A1_Noise_Right@Glass": {
+        "name": "A1_Noise_Right",
+        "material": "Glass",
+        "triangles": 480,
+        "vertices": 960,
+        "minAreaM2": 0.012455557,
+        "zRangeM": [
+          10.353169681,
+          12.901309876
+        ]
+      },
+      "A1_Eave_Right": {
+        "name": "A1_Eave_Right",
+        "material": "Zinc",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.018559549,
+        "zRangeM": [
+          12.58140241,
+          12.970442842
+        ]
+      },
+      "A1_SideRail_Right": {
+        "name": "A1_SideRail_Right",
+        "material": "Steel",
+        "triangles": 360,
+        "vertices": 720,
+        "minAreaM2": 0.001763693,
+        "zRangeM": [
+          10.73240241,
+          11.399442842
+        ]
+      },
+      "A1_GlazedRoof_Right": {
+        "name": "A1_GlazedRoof_Right",
+        "material": "Roof",
+        "triangles": 4800,
+        "vertices": 9600,
+        "minAreaM2": 0.00706647,
+        "zRangeM": [
+          12.665697231,
+          15.160131121
+        ]
+      },
+      "A1_Rafter_Right": {
+        "name": "A1_Rafter_Right",
+        "material": "Frame",
+        "triangles": 14400,
+        "vertices": 28800,
+        "minAreaM2": 0.003819084,
+        "zRangeM": [
+          12.469085549,
+          15.138156796
+        ]
+      },
+      "A1_Purlin_Right": {
+        "name": "A1_Purlin_Right",
+        "material": "Steel",
+        "triangles": 2400,
+        "vertices": 4800,
+        "minAreaM2": 0.005181815,
+        "zRangeM": [
+          12.904248006,
+          15.150300953
+        ]
+      },
+      "A1_ServiceRail_Right": {
+        "name": "A1_ServiceRail_Right",
+        "material": "Steel",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.005605944,
+        "zRangeM": [
+          13.599477486,
+          14.110008314
+        ]
+      },
+      "A1_Post_Right": {
+        "name": "A1_Post_Right",
+        "material": "Frame",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.011859046,
+        "zRangeM": [
+          8.049553889,
+          13.19363559
+        ]
+      },
+      "A1_Post_Right@Zinc": {
+        "name": "A1_Post_Right",
+        "material": "Zinc",
+        "triangles": 480,
+        "vertices": 960,
+        "minAreaM2": 0.002309531,
+        "zRangeM": [
+          8.049245336,
+          13.193903889
+        ]
+      },
+      "A1_Foot_Right": {
+        "name": "A1_Foot_Right",
+        "material": "Steel",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.011684403,
+        "zRangeM": [
+          8.0486117,
+          8.697846815
+        ]
+      },
+      "A1_Brace_Right": {
+        "name": "A1_Brace_Right",
+        "material": "Frame",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.01233869,
+        "zRangeM": [
+          10.972658576,
+          13.924824541
+        ]
+      },
+      "A1_Apron": {
+        "name": "A1_Apron",
+        "material": "A1Grey",
+        "triangles": 24,
+        "vertices": 21,
+        "minAreaM2": 5.2091e-05,
+        "zRangeM": [
+          -6.227701771,
+          2.772242842
+        ]
+      },
+      "A1_Ribs": {
+        "name": "A1_Ribs",
+        "material": "A1Rib",
+        "triangles": 644,
+        "vertices": 966,
+        "minAreaM2": 0.047048062,
+        "zRangeM": [
+          -5.764358055,
+          2.762845533
+        ]
+      },
+      "A1_Joints": {
+        "name": "A1_Joints",
+        "material": "A1Joint",
+        "triangles": 66,
+        "vertices": 67,
+        "minAreaM2": 5.4336e-05,
+        "zRangeM": [
+          -5.80358227,
+          1.5643447
+        ]
+      },
+      "A1_RightRound": {
+        "name": "A1_RightRound",
+        "material": "A1Grass",
+        "triangles": 94,
+        "vertices": 65,
+        "minAreaM2": 0.013131468,
+        "zRangeM": [
+          -6.244786435,
+          2.772242842
+        ]
+      },
+      "A1_RightVerge": {
+        "name": "A1_RightVerge",
+        "material": "A1Grass",
+        "triangles": 121,
+        "vertices": 88,
+        "minAreaM2": 0.000843924,
+        "zRangeM": [
+          -6.090982537,
+          6.483242842
+        ]
+      },
+      "A1_RightSeat": {
+        "name": "A1_RightSeat",
+        "material": "A1Soil",
+        "triangles": 8,
+        "vertices": 9,
+        "minAreaM2": 1.576587081,
+        "zRangeM": [
+          4.558242842,
+          6.667815516
+        ]
+      },
+      "A1_LeftFace": {
+        "name": "A1_LeftFace",
+        "material": "A1Verge",
+        "triangles": 32,
+        "vertices": 27,
+        "minAreaM2": 0.296345294,
+        "zRangeM": [
+          -6.131313046,
+          4.558242842
+        ]
+      },
+      "A1_LeftRound": {
+        "name": "A1_LeftRound",
+        "material": "A1Verge",
+        "triangles": 95,
+        "vertices": 67,
+        "minAreaM2": 0.020139374,
+        "zRangeM": [
+          -6.112259516,
+          4.558242842
+        ]
+      },
+      "A1_LeftVerge": {
+        "name": "A1_LeftVerge",
+        "material": "A1Verge",
+        "triangles": 80,
+        "vertices": 65,
+        "minAreaM2": 0.007375089,
+        "zRangeM": [
+          -5.8328704,
+          6.483242842
+        ]
+      },
+      "A1_LeftSeat": {
+        "name": "A1_LeftSeat",
+        "material": "A1Soil",
+        "triangles": 12,
+        "vertices": 12,
+        "minAreaM2": 0.39707464,
+        "zRangeM": [
+          4.558242842,
+          6.667815516
+        ]
+      },
+      "A1_Tufts": {
+        "name": "A1_Tufts",
+        "material": "A1Tuft",
+        "triangles": 771,
+        "vertices": 1542,
+        "minAreaM2": 0.001085995,
+        "zRangeM": [
+          -2.407910009,
+          4.159381446
+        ]
+      },
+      "A2_Pavement_Left": {
+        "name": "A2_Pavement_Left",
+        "material": "Asphalt",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.37488246,
+        "zRangeM": [
+          12.222783539,
+          12.760313236
+        ]
+      },
+      "A2_Subgrade_Left": {
+        "name": "A2_Subgrade_Left",
+        "material": "Slab",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.37488246,
+        "zRangeM": [
+          11.587783539,
+          12.125313236
+        ]
+      },
+      "A2_Edge_Left": {
+        "name": "A2_Edge_Left",
+        "material": "Slab",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 1.680584431,
+        "zRangeM": [
+          11.587783539,
+          12.398223745
+        ]
+      },
+      "A2_Barrier_Left": {
+        "name": "A2_Barrier_Left",
+        "material": "Pale",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.081547029,
+        "zRangeM": [
+          12.223183539,
+          13.541423745
+        ]
+      },
+      "A2_BarrierCap_Left": {
+        "name": "A2_BarrierCap_Left",
+        "material": "Zinc",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.008000145,
+        "zRangeM": [
+          13.365983539,
+          13.591423745
+        ]
+      },
+      "A2_Pavement_Right": {
+        "name": "A2_Pavement_Right",
+        "material": "Asphalt",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.35168457,
+        "zRangeM": [
+          12.222783539,
+          12.760313236
+        ]
+      },
+      "A2_Subgrade_Right": {
+        "name": "A2_Subgrade_Right",
+        "material": "Slab",
+        "triangles": 20,
+        "vertices": 40,
+        "minAreaM2": 2.35168457,
+        "zRangeM": [
+          11.587783539,
+          12.125313236
+        ]
+      },
+      "A2_Edge_Right": {
+        "name": "A2_Edge_Right",
+        "material": "Slab",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 1.323682666,
+        "zRangeM": [
+          11.587783539,
+          12.461032798
+        ]
+      },
+      "A2_Barrier_Right": {
+        "name": "A2_Barrier_Right",
+        "material": "Pale",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.081547223,
+        "zRangeM": [
+          12.223183539,
+          13.604232798
+        ]
+      },
+      "A2_BarrierCap_Right": {
+        "name": "A2_BarrierCap_Right",
+        "material": "Zinc",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.008000145,
+        "zRangeM": [
+          13.365983539,
+          13.654232798
+        ]
+      },
+      "A2_Median": {
+        "name": "A2_Median",
+        "material": "Pale",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.250802189,
+        "zRangeM": [
+          12.520783539,
+          13.900313236
+        ]
+      },
+      "A2_MedianTop": {
+        "name": "A2_MedianTop",
+        "material": "Steel",
+        "triangles": 60,
+        "vertices": 120,
+        "minAreaM2": 0.011249836,
+        "zRangeM": [
+          13.660783539,
+          13.950313236
+        ]
+      },
+      "A2_Lane_Left": {
+        "name": "A2_Lane_Left",
+        "material": "Ochre",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 0.377023935,
+        "zRangeM": [
+          12.514283539,
+          12.756813236
+        ]
+      },
+      "A2_Lane_Left@White": {
+        "name": "A2_Lane_Left",
+        "material": "White",
+        "triangles": 30,
+        "vertices": 60,
+        "minAreaM2": 0.194763333,
+        "zRangeM": [
+          12.298283539,
+          12.673076281
+        ]
+      },
+      "A2_MedianBand_Left": {
+        "name": "A2_MedianBand_Left",
+        "material": "Tint",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 0.457947016,
+        "zRangeM": [
+          13.263783539,
+          13.683313236
+        ]
+      },
+      "A2_Lane_Right": {
+        "name": "A2_Lane_Right",
+        "material": "Ochre",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 0.368972808,
+        "zRangeM": [
+          12.514283539,
+          12.756813236
+        ]
+      },
+      "A2_Lane_Right@White": {
+        "name": "A2_Lane_Right",
+        "material": "White",
+        "triangles": 30,
+        "vertices": 60,
+        "minAreaM2": 0.17362605,
+        "zRangeM": [
+          12.298283539,
+          12.673076281
+        ]
+      },
+      "A2_MedianBand_Right": {
+        "name": "A2_MedianBand_Right",
+        "material": "Tint",
+        "triangles": 10,
+        "vertices": 20,
+        "minAreaM2": 0.456187487,
+        "zRangeM": [
+          13.263783539,
+          13.683313236
+        ]
+      },
+      "A2_Noise_Left": {
+        "name": "A2_Noise_Left",
+        "material": "Blue",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025484039,
+        "zRangeM": [
+          13.420920102,
+          14.735291842
+        ]
+      },
+      "A2_Gasket_Left": {
+        "name": "A2_Gasket_Left",
+        "material": "Zinc",
+        "triangles": 960,
+        "vertices": 1920,
+        "minAreaM2": 0.001979933,
+        "zRangeM": [
+          13.400420102,
+          17.627666842
+        ]
+      },
+      "A2_Louvre_Left": {
+        "name": "A2_Louvre_Left",
+        "material": "Steel",
+        "triangles": 1920,
+        "vertices": 3840,
+        "minAreaM2": 0.000161448,
+        "zRangeM": [
+          13.479216977,
+          15.825744967
+        ]
+      },
+      "A2_Noise_Left@Sky": {
+        "name": "A2_Noise_Left",
+        "material": "Sky",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025484039,
+        "zRangeM": [
+          14.569670102,
+          15.884041842
+        ]
+      },
+      "A2_Noise_Left@Glass": {
+        "name": "A2_Noise_Left",
+        "material": "Glass",
+        "triangles": 480,
+        "vertices": 960,
+        "minAreaM2": 0.012457167,
+        "zRangeM": [
+          15.718420102,
+          18.181541842
+        ]
+      },
+      "A2_Eave_Left": {
+        "name": "A2_Eave_Left",
+        "material": "Zinc",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.018559361,
+        "zRangeM": [
+          17.946983539,
+          18.250423745
+        ]
+      },
+      "A2_SideRail_Left": {
+        "name": "A2_SideRail_Left",
+        "material": "Steel",
+        "triangles": 360,
+        "vertices": 720,
+        "minAreaM2": 0.001763667,
+        "zRangeM": [
+          16.097983539,
+          16.679423745
+        ]
+      },
+      "A2_GlazedRoof_Left": {
+        "name": "A2_GlazedRoof_Left",
+        "material": "Roof",
+        "triangles": 4800,
+        "vertices": 9600,
+        "minAreaM2": 0.007159549,
+        "zRangeM": [
+          18.030940462,
+          20.649187447
+        ]
+      },
+      "A2_Rafter_Left": {
+        "name": "A2_Rafter_Left",
+        "material": "Frame",
+        "triangles": 14400,
+        "vertices": 28800,
+        "minAreaM2": 0.0038238,
+        "zRangeM": [
+          17.855370398,
+          20.651458188
+        ]
+      },
+      "A2_Purlin_Left": {
+        "name": "A2_Purlin_Left",
+        "material": "Steel",
+        "triangles": 2400,
+        "vertices": 4800,
+        "minAreaM2": 0.005247623,
+        "zRangeM": [
+          18.177653441,
+          20.642313236
+        ]
+      },
+      "A2_ServiceRail_Left": {
+        "name": "A2_ServiceRail_Left",
+        "material": "Steel",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.005676988,
+        "zRangeM": [
+          18.587849275,
+          20.299012602
+        ]
+      },
+      "A2_Post_Left": {
+        "name": "A2_Post_Left",
+        "material": "Frame",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.012651877,
+        "zRangeM": [
+          13.435716519,
+          18.175014236
+        ]
+      },
+      "A2_Post_Left@Zinc": {
+        "name": "A2_Post_Left",
+        "material": "Zinc",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.002465013,
+        "zRangeM": [
+          13.435488486,
+          18.17522896
+        ]
+      },
+      "A2_Foot_Left": {
+        "name": "A2_Foot_Left",
+        "material": "Steel",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.011684476,
+        "zRangeM": [
+          13.435020205,
+          13.706669912
+        ]
+      },
+      "A2_Brace_Left": {
+        "name": "A2_Brace_Left",
+        "material": "Frame",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.012985941,
+        "zRangeM": [
+          16.358793887,
+          18.728257163
+        ]
+      },
+      "A2_Noise_Right": {
+        "name": "A2_Noise_Right",
+        "material": "Blue",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025486022,
+        "zRangeM": [
+          13.421106937,
+          14.797910497
+        ]
+      },
+      "A2_Gasket_Right": {
+        "name": "A2_Gasket_Right",
+        "material": "Zinc",
+        "triangles": 960,
+        "vertices": 1920,
+        "minAreaM2": 0.001980006,
+        "zRangeM": [
+          13.400606937,
+          17.690285497
+        ]
+      },
+      "A2_Louvre_Right": {
+        "name": "A2_Louvre_Right",
+        "material": "Steel",
+        "triangles": 1920,
+        "vertices": 3840,
+        "minAreaM2": 0.00016139,
+        "zRangeM": [
+          13.479403812,
+          15.888363622
+        ]
+      },
+      "A2_Noise_Right@Sky": {
+        "name": "A2_Noise_Right",
+        "material": "Sky",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.025486022,
+        "zRangeM": [
+          14.569856937,
+          15.946660497
+        ]
+      },
+      "A2_Noise_Right@Glass": {
+        "name": "A2_Noise_Right",
+        "material": "Glass",
+        "triangles": 480,
+        "vertices": 960,
+        "minAreaM2": 0.01245983,
+        "zRangeM": [
+          15.718606937,
+          18.244160497
+        ]
+      },
+      "A2_Eave_Right": {
+        "name": "A2_Eave_Right",
+        "material": "Zinc",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.018559361,
+        "zRangeM": [
+          17.946983539,
+          18.313232798
+        ]
+      },
+      "A2_SideRail_Right": {
+        "name": "A2_SideRail_Right",
+        "material": "Steel",
+        "triangles": 360,
+        "vertices": 720,
+        "minAreaM2": 0.001763724,
+        "zRangeM": [
+          16.097983539,
+          16.742232798
+        ]
+      },
+      "A2_GlazedRoof_Right": {
+        "name": "A2_GlazedRoof_Right",
+        "material": "Roof",
+        "triangles": 4800,
+        "vertices": 9600,
+        "minAreaM2": 0.007054474,
+        "zRangeM": [
+          18.031131358,
+          20.649187447
+        ]
+      },
+      "A2_Rafter_Right": {
+        "name": "A2_Rafter_Right",
+        "material": "Frame",
+        "triangles": 14400,
+        "vertices": 28800,
+        "minAreaM2": 0.003194115,
+        "zRangeM": [
+          17.859237873,
+          20.651458188
+        ]
+      },
+      "A2_Purlin_Right": {
+        "name": "A2_Purlin_Right",
+        "material": "Steel",
+        "triangles": 2400,
+        "vertices": 4800,
+        "minAreaM2": 0.005172795,
+        "zRangeM": [
+          18.192508103,
+          20.642313236
+        ]
+      },
+      "A2_ServiceRail_Right": {
+        "name": "A2_ServiceRail_Right",
+        "material": "Steel",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.005596519,
+        "zRangeM": [
+          18.600355189,
+          20.307177779
+        ]
+      },
+      "A2_Post_Right": {
+        "name": "A2_Post_Right",
+        "material": "Frame",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.009890536,
+        "zRangeM": [
+          13.439653042,
+          18.237950774
+        ]
+      },
+      "A2_Post_Right@Zinc": {
+        "name": "A2_Post_Right",
+        "material": "Zinc",
+        "triangles": 240,
+        "vertices": 480,
+        "minAreaM2": 0.001924863,
+        "zRangeM": [
+          13.439379519,
+          18.238211856
+        ]
+      },
+      "A2_Foot_Right": {
+        "name": "A2_Foot_Right",
+        "material": "Steel",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.011684595,
+        "zRangeM": [
+          13.43881782,
+          13.769748007
+        ]
+      },
+      "A2_Brace_Right": {
+        "name": "A2_Brace_Right",
+        "material": "Frame",
+        "triangles": 120,
+        "vertices": 240,
+        "minAreaM2": 0.010317128,
+        "zRangeM": [
+          16.362745844,
+          18.731970678
+        ]
+      },
+      "A2_LowerFacing_BankJoint": {
+        "name": "A2_LowerFacing_BankJoint",
+        "material": "BankJoint",
+        "triangles": 48,
+        "vertices": 32,
+        "minAreaM2": 0.280161321,
+        "zRangeM": [
+          3.081783539,
+          5.888783539
+        ]
+      },
+      "A2_LowerFacing_BankCool": {
+        "name": "A2_LowerFacing_BankCool",
+        "material": "BankCool",
+        "triangles": 1356,
+        "vertices": 904,
+        "minAreaM2": 0.00162576,
+        "zRangeM": [
+          3.081783539,
+          5.883783539
+        ]
+      },
+      "A2_LowerFacing_BankStone": {
+        "name": "A2_LowerFacing_BankStone",
+        "material": "BankStone",
+        "triangles": 1884,
+        "vertices": 1256,
+        "minAreaM2": 0.003314204,
+        "zRangeM": [
+          3.191783539,
+          5.883783539
+        ]
+      },
+      "A2_LowerFacing_BankPale": {
+        "name": "A2_LowerFacing_BankPale",
+        "material": "BankPale",
+        "triangles": 1320,
+        "vertices": 880,
+        "minAreaM2": 0.003314204,
+        "zRangeM": [
+          3.191783539,
+          5.883783539
+        ]
+      },
+      "A2_Apron_BankSoil": {
+        "name": "A2_Apron_BankSoil",
+        "material": "BankSoil",
+        "triangles": 4728,
+        "vertices": 2366,
+        "minAreaM2": 0.000303687,
+        "zRangeM": [
+          -6.094419916,
+          11.763223745
+        ]
+      },
+      "A2_ApronTurf_BankGrass": {
+        "name": "A2_ApronTurf_BankGrass",
+        "material": "BankGrass",
+        "triangles": 3268,
+        "vertices": 1638,
+        "minAreaM2": 0.000391179,
+        "zRangeM": [
+          -4.404274794,
+          10.437133102
+        ]
+      },
+      "A2_ApronTurf_BankMoss": {
+        "name": "A2_ApronTurf_BankMoss",
+        "material": "BankMoss",
+        "triangles": 1088,
+        "vertices": 546,
+        "minAreaM2": 0.000555379,
+        "zRangeM": [
+          -1.428646711,
+          6.656978785
+        ]
+      }
+    }
+  },
+  "duplicates": {
+    "sameDirection": 0,
+    "oppositePairs": 2070,
+    "internalPairs": 2000,
+    "acrossParts": 70,
+    "groups": [
+      {
+        "first": "A1_BarrierCap_Left",
+        "second": "A1_BarrierCap_Left",
+        "pairs": 8
+      },
+      {
+        "first": "A1_BarrierCap_Right",
+        "second": "A1_BarrierCap_Right",
+        "pairs": 8
+      },
+      {
+        "first": "A1_Barrier_Left",
+        "second": "A1_Barrier_Left",
+        "pairs": 16
+      },
+      {
+        "first": "A1_Barrier_Right",
+        "second": "A1_Barrier_Right",
+        "pairs": 16
+      },
+      {
+        "first": "A1_Eave_Left",
+        "second": "A1_Eave_Left",
+        "pairs": 18
+      },
+      {
+        "first": "A1_Eave_Right",
+        "second": "A1_Eave_Right",
+        "pairs": 18
+      },
+      {
+        "first": "A1_Median",
+        "second": "A1_Median",
+        "pairs": 8
+      },
+      {
+        "first": "A1_MedianTop",
+        "second": "A1_MedianTop",
+        "pairs": 8
+      },
+      {
+        "first": "A1_Purlin_Left",
+        "second": "A1_Purlin_Left",
+        "pairs": 360
+      },
+      {
+        "first": "A1_Purlin_Right",
+        "second": "A1_Purlin_Right",
+        "pairs": 360
+      },
+      {
+        "first": "A1_ServiceRail_Left",
+        "second": "A1_ServiceRail_Left",
+        "pairs": 36
+      },
+      {
+        "first": "A1_ServiceRail_Right",
+        "second": "A1_ServiceRail_Right",
+        "pairs": 36
+      },
+      {
+        "first": "A1_SideRail_Left",
+        "second": "A1_SideRail_Left",
+        "pairs": 54
+      },
+      {
+        "first": "A1_SideRail_Right",
+        "second": "A1_SideRail_Right",
+        "pairs": 54
+      },
+      {
+        "first": "A2_BarrierCap_Left",
+        "second": "A2_BarrierCap_Left",
+        "pairs": 8
+      },
+      {
+        "first": "A2_BarrierCap_Right",
+        "second": "A2_BarrierCap_Right",
+        "pairs": 8
+      },
+      {
+        "first": "A2_Barrier_Left",
+        "second": "A2_Barrier_Left",
+        "pairs": 16
+      },
+      {
+        "first": "A2_Barrier_Right",
+        "second": "A2_Barrier_Right",
+        "pairs": 16
+      },
+      {
+        "first": "A2_Eave_Left",
+        "second": "A2_Eave_Left",
+        "pairs": 18
+      },
+      {
+        "first": "A2_Eave_Right",
+        "second": "A2_Eave_Right",
+        "pairs": 18
+      },
+      {
+        "first": "A2_GlazedRoof_Left",
+        "second": "A2_GlazedRoof_Right",
+        "pairs": 14
+      },
+      {
+        "first": "A2_Median",
+        "second": "A2_Median",
+        "pairs": 8
+      },
+      {
+        "first": "A2_MedianTop",
+        "second": "A2_MedianTop",
+        "pairs": 8
+      },
+      {
+        "first": "A2_Purlin_Left",
+        "second": "A2_Purlin_Left",
+        "pairs": 360
+      },
+      {
+        "first": "A2_Purlin_Left",
+        "second": "A2_Purlin_Right",
+        "pairs": 14
+      },
+      {
+        "first": "A2_Purlin_Right",
+        "second": "A2_Purlin_Right",
+        "pairs": 360
+      },
+      {
+        "first": "A2_Rafter_Left",
+        "second": "A2_Rafter_Right",
+        "pairs": 42
+      },
+      {
+        "first": "A2_ServiceRail_Left",
+        "second": "A2_ServiceRail_Left",
+        "pairs": 36
+      },
+      {
+        "first": "A2_ServiceRail_Right",
+        "second": "A2_ServiceRail_Right",
+        "pairs": 36
+      },
+      {
+        "first": "A2_SideRail_Left",
+        "second": "A2_SideRail_Left",
+        "pairs": 54
+      },
+      {
+        "first": "A2_SideRail_Right",
+        "second": "A2_SideRail_Right",
+        "pairs": 54
+      }
+    ]
+  },
+  "solidEdges": {
+    "groups": 72,
+    "uniqueEdges": 133776,
+    "unbalancedEdges": 0
+  },
+  "lanes": {
+    "A1": {
+      "Left": {
+        "Ochre": {
+          "areaM2": 3.691417594,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.006,
+            0.006414852
+          ]
+        },
+        "White": {
+          "areaM2": 7.035437745,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.006,
+            0.007704375
+          ]
+        }
+      },
+      "Right": {
+        "Ochre": {
+          "areaM2": 3.797905462,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.005720892,
+            0.006
+          ]
+        },
+        "White": {
+          "areaM2": 8.092994829,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.004425702,
+            0.006
+          ]
+        }
+      }
+    },
+    "A2": {
+      "Left": {
+        "Ochre": {
+          "areaM2": 3.790745278,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.006,
+            0.006184858
+          ]
+        },
+        "White": {
+          "areaM2": 8.100519159,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.006,
+            0.007631017
+          ]
+        }
+      },
+      "Right": {
+        "Ochre": {
+          "areaM2": 3.709212221,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.00581462,
+            0.006
+          ]
+        },
+        "White": {
+          "areaM2": 7.049394989,
+          "missingM2": 0.0,
+          "extraM2": 0.0,
+          "overlapM2": 0.0,
+          "beyondPavementM2": 0.0,
+          "offsetRangeM": [
+            0.00424125,
+            0.006
+          ]
+        }
+      }
+    }
+  },
+  "frames": {
+    "A1": {
+      "Left": {
+        "existingFrame": "Anyang_Frame_0",
+        "existingOverhangM": 0.133601924,
+        "Post": {
+          "stationsM": [
+            2.5,
+            5.00368316,
+            7.5,
+            10.001883016,
+            12.5,
+            14.999999757,
+            17.5,
+            19.999812369,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.182881945,
+          "lastOverhangM": 0.076308653
+        },
+        "Rafter": {
+          "stationsM": [
+            2.5,
+            5.005685563,
+            7.5,
+            10.002906544,
+            12.5,
+            14.99999838,
+            17.5,
+            19.999701468,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.142655035,
+          "lastOverhangM": 0.118407453
+        }
+      },
+      "Right": {
+        "existingFrame": "Seongnam_Frame_0",
+        "existingOverhangM": 0.133638296,
+        "Post": {
+          "stationsM": [
+            2.5,
+            4.999978583,
+            7.5,
+            9.999996205,
+            12.5,
+            15.000315907,
+            17.5,
+            20.002260974,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.265990555,
+          "lastOverhangM": 0.084137121
+        },
+        "Rafter": {
+          "stationsM": [
+            2.5,
+            4.999958154,
+            7.5,
+            9.999989842,
+            12.5,
+            15.000488173,
+            17.5,
+            20.003494209,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.224036819,
+          "lastOverhangM": 0.130527815
+        }
+      }
+    },
+    "A2": {
+      "Left": {
+        "existingFrame": "Anyang_Frame_16",
+        "existingOverhangM": 0.13272209,
+        "Post": {
+          "stationsM": [
+            2.5,
+            4.997483926,
+            7.5,
+            9.999143931,
+            12.5,
+            15.001021084,
+            17.5,
+            20.003466922,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.410708161,
+          "lastOverhangM": 0.082271245
+        },
+        "Rafter": {
+          "stationsM": [
+            2.5,
+            4.999997752,
+            7.5,
+            9.999986417,
+            12.5,
+            15.001579312,
+            17.5,
+            20.005361306,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.207384049,
+          "lastOverhangM": 0.127649259
+        }
+      },
+      "Right": {
+        "existingFrame": "Seongnam_Frame_16",
+        "existingOverhangM": 0.132729021,
+        "Post": {
+          "stationsM": [
+            2.5,
+            5.003300328,
+            7.5,
+            10.001113303,
+            12.5,
+            14.998786418,
+            17.5,
+            19.996690863,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.087279778,
+          "lastOverhangM": 0.072645504
+        },
+        "Rafter": {
+          "stationsM": [
+            2.5,
+            5.005092652,
+            7.5,
+            10.001717609,
+            12.5,
+            14.99999105,
+            17.5,
+            19.999998018,
+            22.5,
+            25.0
+          ],
+          "nominalPitchM": 2.5,
+          "firstClearanceM": 2.049112223,
+          "lastOverhangM": 0.119499971
+        }
+      }
+    }
+  },
+  "pavement": {
+    "A1": {
+      "Left": {
+        "areaM2": 392.280656397,
+        "planDifferenceM2": 0.0,
+        "overlapM2": 0,
+        "maxThicknessErrorM": 0.0,
+        "maxInteriorThicknessErrorM": 0.0,
+        "r1Samples": 69,
+        "r1MaxContactErrorM": 4.575e-06,
+        "stationSamples": 414,
+        "maxStationErrorM": 0.0,
+        "interiorSamples": 1275,
+        "maxInteriorErrorM": 0.001978725
+      },
+      "Right": {
+        "areaM2": 428.810569359,
+        "planDifferenceM2": 0.0,
+        "overlapM2": 0,
+        "maxThicknessErrorM": 0.0,
+        "maxInteriorThicknessErrorM": 0.0,
+        "r1Samples": 69,
+        "r1MaxContactErrorM": 4.634e-06,
+        "stationSamples": 414,
+        "maxStationErrorM": 0.0,
+        "interiorSamples": 1275,
+        "maxInteriorErrorM": 0.001701552
+      }
+    },
+    "A2": {
+      "Left": {
+        "areaM2": 462.203164326,
+        "planDifferenceM2": 0.0,
+        "overlapM2": 0,
+        "maxThicknessErrorM": 0.0,
+        "maxInteriorThicknessErrorM": 0.0,
+        "r1Samples": 69,
+        "r1MaxContactErrorM": 5.147e-06,
+        "stationSamples": 414,
+        "maxStationErrorM": 0.0,
+        "interiorSamples": 1275,
+        "maxInteriorErrorM": 0.00189515
+      },
+      "Right": {
+        "areaM2": 372.968219952,
+        "planDifferenceM2": 0.0,
+        "overlapM2": 0.0,
+        "maxThicknessErrorM": 0.0,
+        "maxInteriorThicknessErrorM": 0.0,
+        "r1Samples": 69,
+        "r1MaxContactErrorM": 5.455e-06,
+        "stationSamples": 414,
+        "maxStationErrorM": 0.0,
+        "interiorSamples": 1275,
+        "maxInteriorErrorM": 0.001994677
+      }
+    }
+  },
+  "banks": {
+    "parts": {
+      "A1_Apron": {
+        "minVertexGapM": 0.0,
+        "maxVertexGapM": 8.746584265,
+        "targetToeM": 0.0,
+        "role": "toe",
+        "edgeLengthM": 10.224778617,
+        "edgeSamples": 28,
+        "maxErrorM": 0.0
+      },
+      "A1_Ribs": {
+        "minVertexGapM": 0.388698038,
+        "maxVertexGapM": 8.736800111,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A1_Joints": {
+        "minVertexGapM": 0.349941112,
+        "maxVertexGapM": 7.570144825,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A1_RightRound": {
+        "minVertexGapM": 0.0,
+        "maxVertexGapM": 8.746584265,
+        "targetToeM": 0.0,
+        "role": "toe",
+        "edgeLengthM": 16.801387057,
+        "edgeSamples": 196,
+        "maxErrorM": 0.0
+      },
+      "A1_RightVerge": {
+        "minVertexGapM": 0.0,
+        "maxVertexGapM": 12.389586367,
+        "targetToeM": 0.0,
+        "role": "toe",
+        "edgeLengthM": 36.29915194,
+        "edgeSamples": 224,
+        "maxErrorM": 0.0
+      },
+      "A1_RightSeat": {
+        "minVertexGapM": 10.395815769,
+        "maxVertexGapM": 12.455065581,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A1_LeftFace": {
+        "minVertexGapM": 0.0,
+        "maxVertexGapM": 10.397347658,
+        "targetToeM": 0.0,
+        "role": "toe",
+        "edgeLengthM": 10.216511342,
+        "edgeSamples": 56,
+        "maxErrorM": 0.0
+      },
+      "A1_LeftRound": {
+        "minVertexGapM": 0.0,
+        "maxVertexGapM": 10.393354207,
+        "targetToeM": 0.0,
+        "role": "toe",
+        "edgeLengthM": 16.790450329,
+        "edgeSamples": 210,
+        "maxErrorM": 0.0
+      },
+      "A1_LeftVerge": {
+        "minVertexGapM": 0.0,
+        "maxVertexGapM": 12.295099552,
+        "targetToeM": 0.0,
+        "role": "toe",
+        "edgeLengthM": 23.147172249,
+        "edgeSamples": 210,
+        "maxErrorM": 0.0
+      },
+      "A1_LeftSeat": {
+        "minVertexGapM": 10.365713873,
+        "maxVertexGapM": 12.432398474,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A1_Tufts": {
+        "minVertexGapM": 3.532137085,
+        "maxVertexGapM": 10.011105033,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A2_LowerFacing_BankJoint": {
+        "minVertexGapM": 7.926133861,
+        "maxVertexGapM": 11.126366576,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A2_LowerFacing_BankCool": {
+        "minVertexGapM": 7.941292725,
+        "maxVertexGapM": 11.120000377,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A2_LowerFacing_BankStone": {
+        "minVertexGapM": 8.244094025,
+        "maxVertexGapM": 11.113823649,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A2_LowerFacing_BankPale": {
+        "minVertexGapM": 8.235702657,
+        "maxVertexGapM": 11.079946037,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A2_Apron_BankSoil": {
+        "minVertexGapM": -0.043,
+        "maxVertexGapM": 16.693469639,
+        "targetToeM": -0.016,
+        "role": "toe",
+        "edgeLengthM": 68.100649134,
+        "edgeSamples": 1260,
+        "maxErrorM": 0.0
+      },
+      "A2_ApronTurf_BankGrass": {
+        "minVertexGapM": 1.352587916,
+        "maxVertexGapM": 15.243394488,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      },
+      "A2_ApronTurf_BankMoss": {
+        "minVertexGapM": 4.070420825,
+        "maxVertexGapM": 11.019538345,
+        "targetToeM": null,
+        "role": "surfaceDetailOrSeat"
+      }
+    },
+    "interfaces": {
+      "A1": {
+        "r1Vertices": 2,
+        "maxR1GapM": 4.717e-06,
+        "Left": {
+          "stations": 6,
+          "maxSoffitGapM": 0.0
+        },
+        "Right": {
+          "stations": 6,
+          "maxSoffitGapM": 0.0
+        }
+      },
+      "A2": {
+        "r1Vertices": 16,
+        "maxR1GapM": 4.577e-06,
+        "Left": {
+          "stations": 6,
+          "maxSoffitGapM": 8e-09
+        },
+        "Right": {
+          "status": "held",
+          "reason": "교대 이후 25m 단면에서 끝낸다. 그 너머 도로와 종단 연결, 차도 건너 사면 및 우측과 교대 내부를 보류한다."
+        }
+      }
+    }
+  },
+  "counts": {
+    "buildings": 435,
+    "signals": 62,
+    "mappedTrees": 773,
+    "mappedLamps": 181,
+    "gardenTrees": 135,
+    "Canopy_Leaf0": 1442,
+    "Canopy_Leaf1": 1483,
+    "Canopy_Leaf2": 743,
+    "Canopy_Leaf3": 725,
+    "Canopy_Leaf4": 772,
+    "Lamps_Lamp": 181,
+    "Trees_Bark": 773
+  },
+  "comparison": {
+    "A1": {
+      "areaM2": 1894.602035849,
+      "outsideHighwayM2": 196.549095569,
+      "hits": [],
+      "layers": {
+        "Roads": {
+          "overlapM2": 0.0,
+          "gapM": 22.854818436,
+          "intersects": false
+        },
+        "RoadWidths": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Water": {
+          "overlapM2": 0.0,
+          "gapM": 477.262116275,
+          "intersects": false
+        },
+        "Road_Curb": {
+          "overlapM2": 0.0,
+          "gapM": 22.855359269,
+          "intersects": false
+        },
+        "Width_Curb": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Paving": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Cross": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Cross": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Yellow": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Frame": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Frame": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Stripe": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Stripe": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Dash": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Dash": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Concrete": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Garden_Plaza": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Garden_Lawn": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Garden_Walk": {
+          "overlapM2": 0.0,
+          "gapM": 20.685717048,
+          "intersects": false
+        },
+        "River_Stone": {
+          "overlapM2": 0.0,
+          "gapM": 476.221189724,
+          "intersects": false
+        },
+        "River_Curb": {
+          "overlapM2": 0.0,
+          "gapM": 474.568951679,
+          "intersects": false
+        },
+        "River_Sand": {
+          "overlapM2": 0.0,
+          "gapM": 472.774688022,
+          "intersects": false
+        },
+        "River_Lawn": {
+          "overlapM2": 0.0,
+          "gapM": 469.716473365,
+          "intersects": false
+        },
+        "River_Concrete": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Earth": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Clay": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Sand": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Aqua": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Frame": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Green": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Riprap": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Riverbed": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Curb": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Plaza": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Concrete": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Walk": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Stone": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Paving": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Park": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Lawn": {
+          "overlapM2": 0.0,
+          "gapM": 20.894911222,
+          "intersects": false
+        },
+        "buildings": {
+          "overlapM2": 0.0,
+          "gapM": 54.257123319,
+          "intersects": false
+        },
+        "RDL_RDAR_AS": {
+          "overlapM2": 0.0,
+          "gapM": 22.933659807,
+          "intersects": false
+        },
+        "RDL_SWAR_AS": {
+          "overlapM2": 0.0,
+          "gapM": 184.365154092,
+          "intersects": false
+        },
+        "RDL_MDST_AS": {
+          "overlapM2": 0.0,
+          "gapM": 731.606065873,
+          "intersects": false
+        },
+        "RDL_SMRW_LS": {
+          "overlapM2": 0.0,
+          "gapM": 102.089579929,
+          "intersects": false
+        },
+        "RDL_PROT_LS": {
+          "overlapM2": 0.0,
+          "gapM": 503.898217663,
+          "intersects": false
+        },
+        "otherRoads": {
+          "overlapM2": 0.0,
+          "gapM": 22.854971465,
+          "intersects": false
+        },
+        "signals": {
+          "overlapM2": 0.0,
+          "gapM": 239.709668484,
+          "intersects": false
+        },
+        "mappedTrees": {
+          "overlapM2": 0.0,
+          "gapM": 174.840729054,
+          "intersects": false
+        },
+        "mappedLamps": {
+          "overlapM2": 0.0,
+          "gapM": 130.775874747,
+          "intersects": false
+        },
+        "gardenTrees": {
+          "overlapM2": 0.0,
+          "gapM": 536.434867282,
+          "intersects": false
+        },
+        "Canopy_Leaf0": {
+          "overlapM2": 0.0,
+          "gapM": 539.338179277,
+          "intersects": false
+        },
+        "Canopy_Leaf1": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Canopy_Leaf2": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Canopy_Leaf3": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Canopy_Leaf4": {
+          "overlapM2": 0.0,
+          "gapM": 547.819268505,
+          "intersects": false
+        },
+        "Lamps_Lamp": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Trees_Bark": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        }
+      },
+      "pavementOnlyM2": 821.091225755,
+      "pavementOutside581M2": 0.0
+    },
+    "A2": {
+      "areaM2": 1435.377385974,
+      "outsideHighwayM2": 219.626082157,
+      "hits": [],
+      "layers": {
+        "Roads": {
+          "overlapM2": 0.0,
+          "gapM": 472.25865233,
+          "intersects": false
+        },
+        "RoadWidths": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Water": {
+          "overlapM2": 0.0,
+          "gapM": 19.863384933,
+          "intersects": false
+        },
+        "Road_Curb": {
+          "overlapM2": 0.0,
+          "gapM": 472.259182251,
+          "intersects": false
+        },
+        "Width_Curb": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Paving": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Cross": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Cross": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Yellow": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Frame": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Frame": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Stripe": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Stripe": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Dash": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Width_Dash": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Road_Concrete": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Garden_Plaza": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Garden_Lawn": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Garden_Walk": {
+          "overlapM2": 0.0,
+          "gapM": 470.825844215,
+          "intersects": false
+        },
+        "River_Stone": {
+          "overlapM2": 0.0,
+          "gapM": 18.707173779,
+          "intersects": false
+        },
+        "River_Curb": {
+          "overlapM2": 0.0,
+          "gapM": 16.133984721,
+          "intersects": false
+        },
+        "River_Sand": {
+          "overlapM2": 0.0,
+          "gapM": 13.297687269,
+          "intersects": false
+        },
+        "River_Lawn": {
+          "overlapM2": 0.0,
+          "gapM": 8.447158415,
+          "intersects": false
+        },
+        "River_Concrete": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Earth": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Clay": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Sand": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Aqua": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Frame": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Green": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Riprap": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Riverbed": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Curb": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Plaza": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Concrete": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Walk": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Stone": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Paving": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Park": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "GardenSurface_Lawn": {
+          "overlapM2": 0.0,
+          "gapM": 3.518238196,
+          "intersects": false
+        },
+        "buildings": {
+          "overlapM2": 0.0,
+          "gapM": 32.852725063,
+          "intersects": false
+        },
+        "RDL_RDAR_AS": {
+          "overlapM2": 0.0,
+          "gapM": 0.78,
+          "intersects": false
+        },
+        "RDL_SWAR_AS": {
+          "overlapM2": 0.0,
+          "gapM": 238.712043198,
+          "intersects": false
+        },
+        "RDL_MDST_AS": {
+          "overlapM2": 0.0,
+          "gapM": 753.105816613,
+          "intersects": false
+        },
+        "RDL_SMRW_LS": {
+          "overlapM2": 0.0,
+          "gapM": 73.724487087,
+          "intersects": false
+        },
+        "RDL_PROT_LS": {
+          "overlapM2": 0.0,
+          "gapM": 637.288546306,
+          "intersects": false
+        },
+        "otherRoads": {
+          "overlapM2": 0.0,
+          "gapM": 2.311508491,
+          "intersects": false
+        },
+        "signals": {
+          "overlapM2": 0.0,
+          "gapM": 142.247553486,
+          "intersects": false
+        },
+        "mappedTrees": {
+          "overlapM2": 0.0,
+          "gapM": 183.15272625,
+          "intersects": false
+        },
+        "mappedLamps": {
+          "overlapM2": 0.0,
+          "gapM": 169.593741483,
+          "intersects": false
+        },
+        "gardenTrees": {
+          "overlapM2": 0.0,
+          "gapM": 352.335815017,
+          "intersects": false
+        },
+        "Canopy_Leaf0": {
+          "overlapM2": 0.0,
+          "gapM": 21.684484508,
+          "intersects": false
+        },
+        "Canopy_Leaf1": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Canopy_Leaf2": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Canopy_Leaf3": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Canopy_Leaf4": {
+          "overlapM2": 0.0,
+          "gapM": 20.140206191,
+          "intersects": false
+        },
+        "Lamps_Lamp": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        },
+        "Trees_Bark": {
+          "overlapM2": 0.0,
+          "gapM": null,
+          "intersects": false
+        }
+      },
+      "pavementOnlyM2": 835.171384278,
+      "pavementOutside581M2": 0.0
+    }
+  },
+  "limits": [
+    "두 단부의 25m 평면과 모형 표면 대조다. 준공 측량 또는 실제 도로 안전·공중 통행 여부를 검증하지 않는다.",
+    "정점 3개를 0.000001m 단위로 정렬해 같은 방향의 겹친 면과 반대 방향의 접합면을 구분했다. 임의의 부분 교차나 내부 체적 중복을 전수 검사한 것은 아니다.",
+    "골조와 기둥 위치는 모델 단면을 역산한 값이다. 25m 끝 단면에는 부재의 반두께만큼 돌출이 있다. 차선 폭 0.15m 및 점선·실선 패턴은 모형 기준이다.",
+    "단면 사이 높이는 5m 구간별 선형 보간과 삼각형의 표면을 비교했다. 모서리와 이음 오차 허용량은 수치 대조용이다.",
+    "581은 기존 고속도로의 지도 도형이다. 포장 경계와 사면 전체의 투영을 별도로 집계하며 581 밖의 사면을 현행 도로 또는 인허가 영역으로 해석하지 않는다.",
+    "사면의 하단과 교대 접촉, 상부 도로 하단을 구분한다. A2 오른쪽 비탈은 미제작으로 보류한다. 부조와 장식·상부 받침은 지표 접촉 대상에서 제외한다.",
+    "공간 간섭은 평면 투영으로 검사한다. 수목은 현행 GLB의 수관·기둥 외곽과 원본 수목 위치를 대조했다. 도시 편집 사본의 보존 여부는 별도 비교가 필요하다."
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "asOf": "2026-12-16",
+  "label": "A1",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "verifiedElevation": false,
+  "notNavigable": true,
+  "scope": "갈현고가교 북서측 A1 교대 아래 비탈과 접속도로의 첫 25m에 대한 추가 관찰 모형. 원도시·도로·지형·수목·하천을 변경하지 않는다.",
+  "sources": {
+    "packages/gis/galhyeon-north-end-review.json": "f7175d908462e8a0291bc8cd49144e62fef63e1d56258c4f65514fadbf73dc2f",
+    "packages/gis/galhyeon-approach-review.json": "dbba94b26aa46cf8b4a9bc290c334c9b9479d9861cdcca281b25d6960e414e77",
+    "packages/gis/galhyeon-profile.json": "346111809b5a57cfc15b282189365960cb3ce3920295035f79191f08701098e7",
+    "packages/gis/galhyeon_grade.py": "56b417b14de07039f149ec81731e6b8199ac9c52d86ffc42d6fd6f707c9a6c51",
+    "packages/gis/galhyeon_west_bank.py": "cc10689b8aa1be5efc9f90ee87236a3dc79ecdee1896ef27be2b5ac328b78789",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/assets/Gwacheon.glb": "266513a0f410e1be9128fd2dc6459105f4dc26de820d77092e50ef8918a4346b",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/metadata.json": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/inspection.json": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71"
+  },
+  "municipal": {
+    "15144894": {
+      "date": "2026-07-27",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do"
+    },
+    "15145144": {
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    "15145195": {
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    "15129912": {
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    }
+  },
+  "views": [
+    {
+      "panoId": "1208328186",
+      "month": "2026-04",
+      "pan": 307,
+      "tilt": 0,
+      "observation": "보와 비탈 바깥 모서리 및 작은 표지. 컨테이너로 하부 가림.",
+      "url": "https://map.kakao.com/?panoid=1208328186&pan=307&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    {
+      "panoId": "1208328186",
+      "month": "2026-04",
+      "pan": 317,
+      "tilt": -4,
+      "observation": "모서리 (572,302), 작은 표지 (597,318) 주변에서 빗살 모양 보강재가 보임.",
+      "url": "https://map.kakao.com/?panoid=1208328186&pan=317&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    {
+      "panoId": "1208328186",
+      "month": "2026-04",
+      "pan": 301,
+      "tilt": -4,
+      "observation": "녹지 비탈과 어두운 세로 경계. 벽의 깊이·높이는 판독 불가.",
+      "url": "https://map.kakao.com/?panoid=1208328186&pan=301&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    {
+      "panoId": "1208328185",
+      "month": "2026-04",
+      "pan": 323,
+      "tilt": 0,
+      "observation": "거더 끝과 흰색 표지 추정. 배수관 자재에 사면 아래쪽 가림.",
+      "url": "https://map.kakao.com/?panoid=1208328185&pan=323&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    {
+      "panoId": "1208328185",
+      "month": "2026-04",
+      "pan": 332,
+      "tilt": -5,
+      "observation": "회색 보강재와 가로 줄눈 확인.",
+      "url": "https://map.kakao.com/?panoid=1208328185&pan=332&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    {
+      "panoId": "1211803848",
+      "month": "2026-06",
+      "pan": 260,
+      "tilt": 0,
+      "observation": "반대쪽 수풀과 흙 사면. 좁은 회색 길 위치·폭은 실측되지 않아 바깥을 남김.",
+      "url": "https://map.kakao.com/?panoid=1211803848&pan=260&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    {
+      "panoId": "1180281096",
+      "month": "2024-03",
+      "pan": 308,
+      "tilt": 7,
+      "observation": "복구 이전 양방향 가림터널의 연속성 참고. 현행 상부 설비나 접지 근거로 사용하지 않음.",
+      "url": "https://map.kakao.com/?panoid=1180281096&pan=308&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    }
+  ],
+  "opticalComparison": {
+    "cameras": [
+      "1208328186",
+      "1208328185"
+    ],
+    "pans": [
+      307,
+      323
+    ],
+    "lens": {
+      "size": [
+        1280,
+        720
+      ],
+      "zoom": 0,
+      "focalPx": 362.15,
+      "tiltPositiveDown": true
+    },
+    "points": {
+      "outerCorner": {
+        "pixelPairs": [
+          [
+            632,
+            278
+          ],
+          [
+            650,
+            267
+          ]
+        ],
+        "xy": [
+          -411.1364402071407,
+          -89.57804222196063
+        ],
+        "frameXY": [
+          16.13788558023308,
+          7.635768462163728
+        ],
+        "stressRangeM": [
+          [
+            15.708412927076044,
+            5.556892778197305
+          ],
+          [
+            16.512580157009566,
+            9.454714340419471
+          ]
+        ],
+        "inferredCameraHeightAssumedM": 2.5,
+        "independentLocalZ": [
+          2.47394942038503,
+          3.691925730580728
+        ]
+      },
+      "smallMark": {
+        "pixelPairs": [
+          [
+            662,
+            297
+          ],
+          [
+            701,
+            288
+          ]
+        ],
+        "xy": [
+          -405.4318712359682,
+          -91.24152170176194
+        ],
+        "frameXY": [
+          14.366673114441376,
+          13.5614399940712
+        ],
+        "stressRangeM": [
+          [
+            13.909997861330323,
+            12.178777042975586
+          ],
+          [
+            14.77378934021637,
+            14.797027091542798
+          ]
+        ],
+        "inferredCameraHeightAssumedM": 2.5,
+        "independentLocalZ": [
+          -0.03944886584963303,
+          0.9512800570882742
+        ]
+      }
+    },
+    "limits": "동일 지점 가정과 가로 ±4px 민감도를 함께 기록했다. 두 시점의 높이 차가 커서 모서리·표지 광선의 교점을 콘크리트 끝이나 지면으로 사용하지 않았다."
+  },
+  "sections": [
+    {
+      "distanceM": 0,
+      "stationM": -237.830881758,
+      "centre": [
+        -410.490962305,
+        -70.632064237
+      ],
+      "crownZ": 7.416242842,
+      "left": {
+        "crest": [
+          -403.6103886084,
+          -56.17414445624999,
+          6.483242842
+        ],
+        "slope": 1.55,
+        "availableM": 8.853064648425265,
+        "estimatedRunM": 7.931736202231062,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -417.37153600159996,
+          -85.08998401775,
+          6.483242842
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 24.0,
+        "estimatedRunM": 15.630168670699105,
+        "fits": true
+      },
+      "included": true
+    },
+    {
+      "distanceM": 5,
+      "stationM": -242.830881758,
+      "centre": [
+        -414.662315117,
+        -67.875293569
+      ],
+      "crownZ": 7.368336902575623,
+      "left": {
+        "crest": [
+          -407.54106101786164,
+          -53.314625102071204,
+          6.430796537295624
+        ],
+        "slope": 1.55,
+        "availableM": 8.691319799099869,
+        "estimatedRunM": 7.848630753191937,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -421.71298746979426,
+          -82.29164512292076,
+          6.433983459175623
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 24.0,
+        "estimatedRunM": 15.440460216229278,
+        "fits": true
+      },
+      "included": true
+    },
+    {
+      "distanceM": 10,
+      "stationM": -247.830881758,
+      "centre": [
+        -418.836781582,
+        -65.123227513
+      ],
+      "crownZ": 7.320430963151246,
+      "left": {
+        "crest": [
+          -411.04662103194636,
+          -50.57701947937889,
+          6.375825143671246
+        ],
+        "slope": 1.55,
+        "availableM": 8.383094300547219,
+        "estimatedRunM": 7.77636478985071,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -426.45063204288834,
+          -79.34021983675909,
+          6.383262284531246
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 24.000000000000004,
+        "estimatedRunM": 15.242503538170432,
+        "fits": true
+      },
+      "included": true
+    },
+    {
+      "distanceM": 15,
+      "stationM": -252.830881758,
+      "centre": [
+        -422.998700188,
+        -62.352251956
+      ],
+      "crownZ": 7.272525023726869,
+      "left": {
+        "crest": [
+          -414.31424629484013,
+          -47.89969970265491,
+          6.319730991606869
+        ],
+        "slope": 1.5580625189516326,
+        "availableM": 7.989806826591305,
+        "estimatedRunM": 7.669806826591306,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -431.39162115615324,
+          -76.31963900678153,
+          6.33103700468687
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 23.99999999999998,
+        "estimatedRunM": 15.037069229851678,
+        "fits": true
+      },
+      "included": true
+    },
+    {
+      "distanceM": 20,
+      "stationM": -257.830881758,
+      "centre": [
+        -427.134158478,
+        -59.541970065
+      ],
+      "crownZ": 7.224619084302493,
+      "left": {
+        "crest": [
+          -417.5736119948449,
+          -45.19837552983559,
+          6.263900725182493
+        ],
+        "slope": 1.633628947082142,
+        "availableM": 7.577274063294453,
+        "estimatedRunM": 7.257274063294454,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -436.3230519317943,
+          -73.32797718920315,
+          6.277301174902493
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 24.00000000000001,
+        "estimatedRunM": 14.850822743218599,
+        "fits": true
+      },
+      "included": true
+    },
+    {
+      "distanceM": 25,
+      "stationM": -262.830881758,
+      "centre": [
+        -431.234749434,
+        -56.681058591
+      ],
+      "crownZ": 7.176713144878115,
+      "left": {
+        "crest": [
+          -421.09790508245504,
+          -42.343857321002496,
+          6.209537431918116
+        ],
+        "slope": 1.7113797776032593,
+        "availableM": 7.190627633874172,
+        "estimatedRunM": 6.8706276338741725,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -441.0060135283687,
+          -70.50119581762253,
+          6.222202409598116
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 23.999999999999996,
+        "estimatedRunM": 14.664125988372186,
+        "fits": true
+      },
+      "included": true
+    },
+    {
+      "distanceM": 30,
+      "stationM": -267.830881758,
+      "centre": [
+        -435.301972807,
+        -53.772881825
+      ],
+      "crownZ": 7.128807205453739,
+      "left": {
+        "crest": [
+          -424.9039721071628,
+          -39.366670379913145,
+          6.157472238473739
+        ],
+        "slope": 1.784082337625618,
+        "availableM": 6.859781486683063,
+        "estimatedRunM": 6.539781486683062,
+        "fits": true
+      },
+      "right": {
+        "crest": [
+          -445.4450745052944,
+          -67.8259360604104,
+          6.166183002293739
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 23.999999999999993,
+        "estimatedRunM": 14.460260010710945,
+        "fits": true
+      },
+      "included": false
+    },
+    {
+      "distanceM": 35,
+      "stationM": -272.830881758,
+      "centre": [
+        -439.350594339,
+        -50.838833806
+      ],
+      "crownZ": 7.080901266029361,
+      "left": {
+        "crest": [
+          -428.827543154579,
+          -36.32635257221638,
+          6.106378341729362
+        ],
+        "slope": 1.8614266326535294,
+        "availableM": 6.541182656294736,
+        "estimatedRunM": 6.2211826562947365,
+        "fits": false
+      },
+      "right": {
+        "crest": [
+          -449.7644794895434,
+          -65.20076269614772,
+          6.110097655169361
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 24.000000000000004,
+        "estimatedRunM": 14.275740663592906,
+        "fits": true
+      },
+      "included": false
+    },
+    {
+      "distanceM": 40,
+      "stationM": -277.830881758,
+      "centre": [
+        -443.406468467,
+        -47.914812166
+      ],
+      "crownZ": 7.0329953266049845,
+      "left": {
+        "crest": [
+          -432.78428356419647,
+          -33.14144261764396,
+          6.053081457604985
+        ],
+        "slope": 1.980918530614811,
+        "availableM": 6.120156301776349,
+        "estimatedRunM": 5.800156301776349,
+        "fits": false
+      },
+      "right": {
+        "crest": [
+          -453.96566766283263,
+          -62.600580986835226,
+          6.055239334964985
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 7.616149691868457,
+        "estimatedRunM": 14.046732541263303,
+        "fits": false
+      },
+      "included": false
+    },
+    {
+      "distanceM": 45,
+      "stationM": -282.830881758,
+      "centre": [
+        -447.464885433,
+        -44.99430481
+      ],
+      "crownZ": 6.985089387180608,
+      "left": {
+        "crest": [
+          -436.626714859295,
+          -29.9429771727337,
+          5.9981401157006085
+        ],
+        "slope": 2.1482089592065448,
+        "availableM": 5.624718727716326,
+        "estimatedRunM": 5.304718727716327,
+        "fits": false
+      },
+      "right": {
+        "crest": [
+          -458.1928749675483,
+          -59.89262037678035,
+          6.001911192740608
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 7.489723689688487,
+        "estimatedRunM": 13.768687759732813,
+        "fits": false
+      },
+      "included": false
+    },
+    {
+      "distanceM": 50,
+      "stationM": -287.830881758,
+      "centre": [
+        -451.521908992,
+        -42.071875843
+      ],
+      "crownZ": 6.93718344775623,
+      "left": {
+        "crest": [
+          -440.4377252005337,
+          -26.688770395260377,
+          5.941974237016231
+        ],
+        "slope": 2.3145230254529663,
+        "availableM": 5.202122079583661,
+        "estimatedRunM": 4.88212207958366,
+        "fits": false
+      },
+      "right": {
+        "crest": [
+          -462.365063881967,
+          -57.12047104826491,
+          5.95022025505623
+        ],
+        "slope": 0.8044843049327355,
+        "availableM": 7.336404969505954,
+        "estimatedRunM": 13.49822297166985,
+        "fits": false
+      },
+      "included": false
+    }
+  ],
+  "paletteLinearRGB": {
+    "A1Grey": [
+      0.486,
+      0.491,
+      0.478
+    ],
+    "A1Rib": [
+      0.574,
+      0.582,
+      0.575
+    ],
+    "A1Joint": [
+      0.229,
+      0.238,
+      0.225
+    ],
+    "A1Grass": [
+      0.14,
+      0.218,
+      0.075
+    ],
+    "A1Verge": [
+      0.093,
+      0.153,
+      0.054
+    ],
+    "A1Tuft": [
+      0.196,
+      0.288,
+      0.083
+    ],
+    "A1Soil": [
+      0.265,
+      0.213,
+      0.155
+    ]
+  },
+  "meshSHA256": "f747319c29be27bdbfa4f52e385aa475977687364519acf7db03136de1c61e82",
+  "inspection": {
+    "parts": {
+      "A1_Apron": {
+        "material": "A1Grey",
+        "vertices": 21,
+        "triangles": 24,
+        "areaXYM2": 112.65178701472254,
+        "minFloat32TriangleM2": 5.209080336499028e-05,
+        "minGapM": -8.08242361927114e-14,
+        "maxGapM": 8.74658426524941,
+        "toeVertices": 5
+      },
+      "A1_Ribs": {
+        "material": "A1Rib",
+        "vertices": 966,
+        "triangles": 644,
+        "areaXYM2": 22.758637985894666,
+        "minFloat32TriangleM2": 0.04704806208610535,
+        "minGapM": 0.388698038180082,
+        "maxGapM": 8.736800111382582
+      },
+      "A1_Joints": {
+        "material": "A1Joint",
+        "vertices": 67,
+        "triangles": 66,
+        "areaXYM2": 2.1230999986849444,
+        "minFloat32TriangleM2": 5.4336163884727284e-05,
+        "minGapM": 0.3499411124686347,
+        "maxGapM": 7.570144825460393
+      },
+      "A1_RightRound": {
+        "material": "A1Grass",
+        "vertices": 65,
+        "triangles": 94,
+        "areaXYM2": 97.50908965509015,
+        "minFloat32TriangleM2": 0.013131467625498772,
+        "minGapM": -4.440892098500626e-14,
+        "maxGapM": 8.746584265249467,
+        "toeVertices": 29
+      },
+      "A1_RightVerge": {
+        "material": "A1Grass",
+        "vertices": 88,
+        "triangles": 121,
+        "areaXYM2": 483.35832154529174,
+        "minFloat32TriangleM2": 0.0008439244702458382,
+        "minGapM": -4.440892098500626e-14,
+        "maxGapM": 12.389586366828588,
+        "toeVertices": 33
+      },
+      "A1_RightSeat": {
+        "material": "A1Soil",
+        "vertices": 9,
+        "triangles": 8,
+        "areaXYM2": 26.51398620140718,
+        "minFloat32TriangleM2": 1.5765870809555054,
+        "minGapM": 10.395815768757611,
+        "maxGapM": 12.45506558109387,
+        "toeVertices": 0
+      },
+      "A1_LeftFace": {
+        "material": "A1Verge",
+        "vertices": 27,
+        "triangles": 32,
+        "areaXYM2": 134.20041829674506,
+        "minFloat32TriangleM2": 0.2963452935218811,
+        "minGapM": -5.861977570020827e-14,
+        "maxGapM": 10.39734765845418,
+        "toeVertices": 9
+      },
+      "A1_LeftRound": {
+        "material": "A1Verge",
+        "vertices": 67,
+        "triangles": 95,
+        "areaXYM2": 70.1102327961992,
+        "minFloat32TriangleM2": 0.02013937383890152,
+        "minGapM": -5.950795411990839e-14,
+        "maxGapM": 10.393354207090194,
+        "toeVertices": 31
+      },
+      "A1_LeftVerge": {
+        "material": "A1Verge",
+        "vertices": 65,
+        "triangles": 80,
+        "areaXYM2": 171.83925304878895,
+        "minFloat32TriangleM2": 0.007375088520348072,
+        "minGapM": -1.1812772982011666e-13,
+        "maxGapM": 12.295099551965489,
+        "toeVertices": 31
+      },
+      "A1_LeftSeat": {
+        "material": "A1Soil",
+        "vertices": 12,
+        "triangles": 12,
+        "areaXYM2": 25.240605018459387,
+        "minFloat32TriangleM2": 0.3970746397972107,
+        "minGapM": 10.365713873033549,
+        "maxGapM": 12.43239847434362,
+        "toeVertices": 0
+      },
+      "A1_Tufts": {
+        "material": "A1Tuft",
+        "vertices": 1542,
+        "triangles": 771,
+        "areaXYM2": 1.9263396381853404,
+        "minFloat32TriangleM2": 0.0010859948815777898,
+        "minGapM": 3.5321370854524337,
+        "maxGapM": 10.011105033469793
+      }
+    },
+    "totalTriangles": 1947,
+    "treeAndPoleChecks": {
+      "Canopy_Leaf0": {
+        "total": 1442,
+        "nearby": 0
+      },
+      "Canopy_Leaf1": {
+        "total": 1483,
+        "nearby": 0
+      },
+      "Canopy_Leaf2": {
+        "total": 743,
+        "nearby": 0
+      },
+      "Canopy_Leaf3": {
+        "total": 725,
+        "nearby": 0
+      },
+      "Canopy_Leaf4": {
+        "total": 772,
+        "nearby": 0
+      },
+      "Lamps_Lamp": {
+        "total": 181,
+        "nearby": 0
+      },
+      "Trees_Bark": {
+        "total": 773,
+        "nearby": 0
+      }
+    },
+    "areaXYM2": 1121.4236935767037,
+    "groundContactSamples": 138,
+    "roadEdgeSamples": 12,
+    "maxRoadSoffitGapM": 2.0872192862952943e-13,
+    "existingA1": {
+      "glbSHA256": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+      "oldEdgeMaxErrorM": 4.717159808157638e-06,
+      "slopePlaneResidualM": 5.3290705182007514e-14,
+      "existingPlantOffsets": {
+        "A1_Right_Turf": {
+          "samples": 32,
+          "minRelativeM": -0.009003142188099389,
+          "maxRelativeM": 0.046997402806128186
+        },
+        "A1_Right_Grass": {
+          "samples": 756,
+          "minRelativeM": -0.01100335066675602,
+          "maxRelativeM": 0.18624294024369598
+        },
+        "A1_Right_Shrub": {
+          "samples": 224,
+          "minRelativeM": -0.005907076064466679,
+          "maxRelativeM": 0.32799757944312685
+        }
+      },
+      "limits": "원래 Turf는 회색 면에, 잎·관목의 하단은 그 녹지층의 기준 경사면에 걸치는지 확인했다. 기존 풀과 콘크리트는 수정하지 않는다."
+    },
+    "protected": {
+      "Roads": {
+        "gapM": 22.854818435500707,
+        "overlapM2": 0.0
+      },
+      "Road_Curb": {
+        "gapM": 22.855359269234658,
+        "overlapM2": 0.0
+      },
+      "Garden_Walk": {
+        "gapM": 20.685717048489135,
+        "overlapM2": 0.0
+      },
+      "GardenSurface_Lawn": {
+        "gapM": 20.894911222325923,
+        "overlapM2": 0.0
+      },
+      "buildings": {
+        "gapM": 54.25712331937084,
+        "overlapM2": 0.0
+      },
+      "RDL_RDAR_AS": {
+        "gapM": 22.933659806820412,
+        "overlapM2": 0.0
+      },
+      "RDL_SWAR_AS": {
+        "gapM": 184.36515409208621,
+        "overlapM2": 0.0
+      },
+      "RDL_MDST_AS": {
+        "gapM": 731.6060658734818,
+        "overlapM2": 0.0
+      },
+      "otherWidths": {
+        "gapM": 22.854971464639423,
+        "overlapM2": 0.0
+      }
+    },
+    "parcelOverlays": [
+      {
+        "pnu": "4129010300105690001",
+        "lot": "569-1도",
+        "areaM2": 808.5931716271937,
+        "outsideMappedHighwayM2": 196.54909556932483
+      },
+      {
+        "pnu": "4129010300105670001",
+        "lot": "567-1답",
+        "areaM2": 151.19284893293582,
+        "outsideMappedHighwayM2": 0.0
+      },
+      {
+        "pnu": "4129010300105650002",
+        "lot": "565-2답",
+        "areaM2": 151.85727085158345,
+        "outsideMappedHighwayM2": 0.0
+      },
+      {
+        "pnu": "4129010300105660001",
+        "lot": "566-1답",
+        "areaM2": 9.780402164990837,
+        "outsideMappedHighwayM2": 0.0
+      }
+    ]
+  },
+  "method": [
+    "교대 좌표와 경사는 Galhyeon-A1-A2 r1의 실제 상부 모형에 맞췄다. 오른쪽 피복 높이차 1.794m와 수평 길이 2.230m는 기존 모형 추정값이다. 지표와의 교선을 따라 마감과 녹지를 자른다.",
+    "접속도로 양단은 단면별 횡경사 2%와 0.95m 중앙 평탄부를 적용하고 중심부터 측정한 도로면 아래 0.635m에서 시작한다. 지지턱 뒤 좁은 경사면은 교대 바로 아래와 도로 밑면의 비교용 추정이다.",
+    "원 지표 TIN의 삼각형 경계마다 새 면을 분할하고 두 평면의 표고 차가 0이 되는 지점에서 교차 보간한다. 평면 고속도로 피복은 중복 지도 도형이므로 지표로 간주하지 않았다.",
+    "실폭도로 581과 접하는 도로 필지 569-1도 및 570-1도를 검토 한계로 사용했다. 반대쪽은 실폭도로 안쪽으로 제한했다. 답 지목과 겹치는 구간은 기존 도로 581 내부의 후보로만 기록했다.",
+    "현재 도시의 지상 차도·보행면·하천·건물 및 기존 수관·줄기·가로등을 보호한다. 신규 사면의 짧은 풀은 보이는 초록빛을 표현한 추정이며 개별 기존 식재를 대체하지 않는다."
+  ],
+  "limits": [
+    "실제 비탈 하단은 컨테이너와 자재 등에 가려 있다. 지표 교선과 높이, 녹지 경사, 줄눈·보강재의 폭과 반복 수 및 색상은 모형용 추정이다. 카카오 영상 표시월과 촬영점 간 기울기 차이를 보정하지 않았다.",
+    "수직 폐쇄벽, 보이지 않는 중앙 채움, 뒷벽·기초·배수로·공사장 내부·별도 통행로는 생성하지 않았다. 열려 있는 끝단은 모형 범위의 한계다.",
+    "25m 밖은 양쪽 경계의 연속성을 확정할 수 없다. 30~50m 수치는 대조용으로만 남긴다. 좌측 비탈에 필요한 경사가 1.8을 넘거나 우측 경사가 도로 한계에서 잘리는 구간은 보류한다. 경사 1.8은 시각 모형의 외삽 중단값이다.",
+    "지적 경계는 높이 또는 시공 허가 근거가 아니다. 준공 단면·기초 측량·현장 안전이나 공중 통행 가능성을 인증하지 않는다."
+  ]
+}

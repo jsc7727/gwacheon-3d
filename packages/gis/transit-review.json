@@ -1,0 +1,159 @@
+{
+  "source": {
+    "StationInfo": {
+      "url": "https://www.gbis.go.kr/service/adm/banner/download.action?cmd=download&fName=GGD_StationInfo_M.xlsx",
+      "sha256": "37f49e6381a58d8a238a500ffaf22dc8a9b83908e491cc76eed3d41ea64c6a10",
+      "bytes": 3661918,
+      "createdKST": "2026-12-21T06:00:02+09:00",
+      "sheets": [
+        "Sheet0",
+        "좌표계안내"
+      ],
+      "rows": 43349
+    },
+    "RouteInfo": {
+      "url": "https://www.gbis.go.kr/service/adm/banner/download.action?cmd=download&fName=GGD_RouteInfo_M.xlsx",
+      "sha256": "8094130047c1fe1551424d908edd36c0dd87548fe5023b4254ac68a599572329",
+      "bytes": 306237,
+      "createdKST": "2026-12-21T06:00:00+09:00",
+      "sheets": [
+        "Sheet0"
+      ],
+      "rows": 3709
+    },
+    "RouteStationInfo": {
+      "url": "https://www.gbis.go.kr/service/adm/banner/download.action?cmd=download&fName=GGD_RouteStationInfo_M.xlsx",
+      "sha256": "605592f1f3323c22d14379b72604863e384ad5141f6499d17b75fc069df91832",
+      "bytes": 7653104,
+      "createdKST": "2026-12-21T06:00:28+09:00",
+      "sheets": [
+        "Sheet0",
+        "Sheet1",
+        "Sheet2",
+        "Sheet3"
+      ],
+      "rows": 198277
+    }
+  },
+  "municipal": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "sha256": "ea79159f1f63636c5348023386d9a02d8ab8755cf6ed2264d2c482904a8570a2",
+  "inputHashes": {
+    "apps/web/overview-buses.json": "cb1462da81fd7591c9f35083460e463f407b7d1c1b0c9d4170e1a7b17201e670",
+    "packages/gis/overview-buses.json": "fb111041c946d1d7ad4bef810f50b0e7127416480b775b017d173600df825e9b",
+    "apps/web/overview-car-paths.json": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+    "apps/web/overview-person-paths.json": "5bcf23c4a380abaf133341b8c9e7972cfc8b72a0bf73b2ffe2e8beffaeaa29b7",
+    "apps/web/traffic-signals.json": "be70240f69650178b15b065222ee4200a4743fac7cf636fcc206fd3a40a5435a",
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/walk-grid.bin": "039cd93fb68607d693c28d9e7b9754754f751e5ebe8c02685d13bb343e2d872d",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/inspection.json": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414"
+  },
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "metres": 448.39613286491556,
+  "stops": [
+    {
+      "id": "220000092",
+      "ars": "21082",
+      "name": "과천린파밀리에",
+      "seq": 1,
+      "at": 0.0,
+      "wait": [
+        -236.5,
+        -425.5,
+        -10.24523826944948
+      ],
+      "door": [
+        -238.59873052948205,
+        -425.0822636746747,
+        -10.26294737685611
+      ]
+    },
+    {
+      "id": "220000028",
+      "ars": "21002",
+      "name": "과천지식정보타운",
+      "seq": 2,
+      "at": 448.39613286491556,
+      "wait": [
+        -110.5,
+        1.5,
+        5.537931325230936
+      ],
+      "door": [
+        -112.566877626459,
+        2.506607054666102,
+        5.053671579160122
+      ]
+    }
+  ],
+  "signal": {
+    "junction": "J07",
+    "phase": 0,
+    "at": 333.6992,
+    "simulated": true
+  },
+  "minBodyGapM": {
+    "paving": 0.68823,
+    "median": 493.60623,
+    "build": 4.88287,
+    "curb": 0.00303,
+    "river": 50.43767,
+    "piers": 8.36677,
+    "signals": 3.48779,
+    "poles": 0.89149,
+    "build2": 4.32358,
+    "stripe": 12.6082,
+    "dash": 2.73321
+  },
+  "vehiclePaths": 148,
+  "minVehicleGapM": 0.004245109940546382,
+  "minPedestrianGapM": 4.1672110404124805,
+  "maxGrade": 0.10801828783370661,
+  "maximumHeightErrorM": 0.014278023534622708,
+  "heightSamples": 2509,
+  "notes": [
+    "GBIS 6번 220000012의 과천린파밀리에→과천지식정보타운 순번 1·2만 쓴 아침 장면 예시다. 시간표, 배차, 실제 차선·운행기록과 무관하다.",
+    "보도 근처 기존 모델의 국소 경사 최대 약 10.8%는 실제 도로 종단이나 일반 차량 경로의 9% 조건으로 보증하지 않는다. 지점은 동·북·위 지역 m다. 실제 정류소 등록점은 이동하지 않고 보도 위 1m 격자 대기 위치를 따로 두었다. 차문과 대기 지점을 잇는 통행로는 설정하지 않는다.",
+    "과천대로 199의 진행 방향을 따라 측방 여유를 보간했다. 버스 차체와 회전 여유분까지 과천시 RDL_RDAR_AS 및 GLB Roads 안에 있는지 확인했다. J07은 기존 모의 정지선을 참조했다.",
+    "고가교 평면 덮개는 사용하지 않고 실제 지상 포장과 교각의 평면 이격을 검사했다. 저녁 60→61은 기존 R199-58 이동 영역과 겹쳐 차량 경로에서 제외했다."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@gc/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node search-check.mjs && node verify-dist.mjs",
+    "check": "pnpm run check:common && node walk/zelkova-check.mjs",
+    "check:map": "pnpm run check:common && pnpm run check:viaduct && pnpm run check:overview && node walk/zelkova-check.mjs --map-only && pnpm run check:city && pnpm run check:day && pnpm run check:life && pnpm run check:junctions && pnpm run check:preload && pnpm run check:cloth",
+    "check:cloth": "node walk/outfits/physics/weather-check.mjs && node walk/outfits/expression-check.mjs && node citizens/social-check.mjs && node citizens/head-check.mjs && node walk/outfits/physics/solver-check.mjs && node walk/outfits/physics/body-check.mjs && node walk/outfits/physics/bags-check.mjs && node walk/outfits/physics/motion-check.mjs",
+    "check:preload": "node walk/flight-clearance-check.mjs && node smooth-zoom-check.mjs && node walk/surface-preload-check.mjs && node walk/tree-preload-check.mjs && node walk/daylight-preload-check.mjs",
+    "check:junctions": "node turns/player-check.mjs && node turns/optics-check.mjs && node turns/ambient-check.mjs && node transit/return-check.mjs && node citizens/return-paths-check.mjs && node turns/replay-check.mjs",
+    "check:viaduct": "node viaduct-model-check.mjs && node viaduct-forest-check.mjs && node viaduct-motion-check.mjs && node bridge-panels-check.mjs && node bridge-model-check.mjs",
+    "check:overview": "node overview-sky-check.mjs && node climate-check.mjs && node season-foliage-check.mjs && node season-ground-check.mjs && node night-windows-check.mjs && node night-streets-check.mjs && node overview-base-check.mjs && node overview-forest-check.mjs && node overview-crowns-check.mjs && node overview-roofs-check.mjs && node overview-gardens-check.mjs && node overview-streets-check.mjs && node overview-actors-check.mjs && node overview-motion-check.mjs",
+    "check:common": "node mesh-check.mjs && node packed-json-check.mjs && node city-stream-check.mjs && node blend-check.mjs && node labels-check.mjs && node map-keys-check.mjs && node street-zoom-check.mjs && node inspection-check.mjs && node walk/check.mjs && node walk/rapier-check.mjs && node walk/trees-check.mjs && node walk/road-spans-check.mjs && node walk/route-check.mjs",
+    "preview": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "test:worker": "node test-worker.mjs",
+    "check:city": "node bus-picking-check.mjs && node traffic-vehicles-check.mjs && node traffic-cycle-check.mjs && node signal-lights-check.mjs && node street-flight-check.mjs && node walk/climate-check.mjs && node walk/city-finishes-check.mjs && node walk/tree-season-check.mjs && node walk/landing-check.mjs && node walk/street-paving-check.mjs && node walk/street-facades-check.mjs && node vehicles/vehicle-detail-check.mjs && node walk/outfit-check.mjs && pnpm run check:citizens",
+    "check:citizens": "node citizens/gait-check.mjs && node citizens/hair-check.mjs && node citizens/profiles-check.mjs && node citizens/crowd-check.mjs",
+    "check:day": "node day-pattern-check.mjs && node traffic-demand-check.mjs && node lane-changes-check.mjs && node citizens/routine-check.mjs && node citizens/crossings-check.mjs && node street-furniture-check.mjs && node walk/camera-check.mjs && node walk/nature-check.mjs && node walk/pole-avoidance-check.mjs",
+    "check:life": "node weather/weather-check.mjs && node walk/tree-instances-check.mjs && node citizens/identity-check.mjs && node citizens/itinerary-check.mjs && node citizens/day-player-check.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier2d-compat": "^0.21.0",
+    "@gc/assets": "workspace:*",
+    "fflate": "^0.8.4",
+    "fzstd": "0.1.1",
+    "lucide": "^0.577.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8",
+    "wrangler": "^4.173.1"
+  }
+}

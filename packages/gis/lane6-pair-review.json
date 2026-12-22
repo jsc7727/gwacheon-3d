@@ -1,0 +1,877 @@
+{
+  "B_12891": {
+    "view": "과천대로6길 75 JYP빌딩 남서쪽 샌드로그 간판과 양개문, 동남쪽 줄무늬 차양, 북동 후퇴부 75",
+    "note": "회색 벽돌과 2·3층 검은 난간을 유지했다. 9→8 돌출 석재벽에 흰 간판의 녹색 SAND.LOG와 우측 두 줄 SANDWICH·COFFEE, 폭이 다른 양개문과 고정창, 흰 샌드로그 글자를 배치했다. 36→35에는 흰색과 녹색 줄 차양과 한글 글자, 외여닫이 형태의 단일 문과 높인 쇼윈도, 흰 영문 SANDLOG와 SANDWICH / SALAD / COFFEE를 구분했다. 후퇴부 유리 출입구 우측에 건물번호 75를 두었다.",
+    "limits": "6월 거리 영상에는 점포 간판과 차양이 없다. 10월 게시 사진에서 읽은 상호와 유리창 글자를 구분해 옮겼다. 촬영일과 실제 개점일은 미확인이다. 글꼴·색·치수·차양 펼침 각도와 줄 수는 추정이다. 남서쪽 접근로 난간은 끝점과 지적 경계 및 주차면 간섭을 확인할 때까지 보류했다. 임시 안내문·이동식 물품·실내·가린 옥상과 북서면은 추가하지 않았다. 필로티와 문의 실제 통과 가능성은 미확인이다.",
+    "roofPhoto": "네이버·카카오 도로 시점에서 오른쪽 짙은 박공 가장자리와 남쪽 난간이 보인다. 대장의 평슬래브와 경사슬래브 표기 및 기존 용마루를 유지한다. 옥상 내부와 설비 배치는 미확인이다.",
+    "rearEvidence": "남서쪽 주차 입면과 돌출벽은 1211808382에서 보이는 범위만 반영했다. 북서쪽 뒤와 이웃 건물에 가린 나머지 면은 기존 묘사를 유지했다.",
+    "estimatesM": {
+      "stoneGableProjection": 0.261,
+      "glassHeight": 9.55,
+      "railProjection": 0.314,
+      "lowerWindowBase": 3.297,
+      "brickCourse": 0.101,
+      "storeSignWidth": 3.1,
+      "storeSignHeight": 0.61,
+      "storeSignProjection": 0.689,
+      "awningProjection": 1.193,
+      "awningValanceBottom": 2.36
+    },
+    "scope": "visible",
+    "date": "카카오 2026-06 · 네이버 2026-04 · 매장 사진 게시 2026-10",
+    "url": "https://map.kakao.com/?panoid=1211808377&pan=280&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "SAND.LOG · SANDWICH · COFFEE · 샌드로그 · SANDLOG · SANDWICH / SALAD / COFFEE · 75",
+    "addressSource": "https://heyzip.kr/building/4129010300108400004",
+    "addressPageSHA256": "09ed11f8e1f2b6896306e9f0cc90e42a9204db8e3b80895dba533e55cd6c8e9f",
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "register": "1000000000000004756647",
+      "lot": "갈현동 840-4",
+      "pnu": "4129010300108400004",
+      "centroid": [
+        198499.136,
+        534573.462
+      ],
+      "registeredLotM2": 265,
+      "cadastralLotM2": 264.75583,
+      "insideLotRatio": 1.0,
+      "areaM2": 179.08,
+      "height": 14.9,
+      "floors": 4,
+      "groundM": 51.0651,
+      "completionYearFromAddressPage": 2024,
+      "sourceEdges": [
+        [
+          36,
+          35
+        ],
+        [
+          35,
+          39
+        ],
+        [
+          39,
+          30,
+          29
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          37,
+          36
+        ]
+      ],
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "필로티 또는 주차 음영과 입구 문짝, 기둥 및 외벽 하단을 각각 지표 삼각망 높이에 맞췄다. 기단과 본체의 기준 표고는 유지했다.",
+      "limits": "현재 지도 모형의 Roads 지표가 대지 안 건물 앞까지 이어지므로 외벽 마감이 일부 도로 표면에 접한다. 지적도 내부만 사용하고 실제 차로 폭이나 포장 경계를 실측값으로 확정하지 않았다. 도로 앞 독립 구조물은 추가하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "sight": {
+      "eyeLocal": [
+        60.14,
+        -182.29
+      ],
+      "heading": 280,
+      "limits": "도로명 기준 조사 좌표다. 렌더용 카메라와 파노라마의 실측 촬영점을 구분한다."
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1t5TVBN4y9uSK5XZY6_L6w,298,14,90,0,0,Float"
+      ],
+      [
+        "동남측 전면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808377&pan=280&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남서쪽 돌출부와 주차장",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808382&pan=348&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동쪽 후퇴 박공",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808375&pan=247&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "대장 재게시 주소와 규모",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300108400004"
+      ],
+      [
+        "새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135688.131,4496483.819,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496248&urlY=1086434&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "102호 영업장 주소 보조 대조, 상호 판독은 아래 게시 사진 별도 참조",
+        "2026-12-16 조회",
+        "https://dining.ayo.pe.kr/restaurant/d4e593a84e0102ef0ee16a83f21033e5"
+      ],
+      [
+        "남서면 정면 간판과 양개문, 한글 표기",
+        "2026-10-06 게시, 촬영일 미확인",
+        "https://m.blog.naver.com/wozmzip/224431122130"
+      ],
+      [
+        "동남쪽 차양과 쇼윈도, 단일 문과 흰 글자",
+        "2026-10-11 게시, 촬영일 미확인",
+        "https://m.blog.naver.com/hyeppy1030/224438404847"
+      ],
+      [
+        "남서 돌출부와 오른쪽 벽돌면 연결 및 양개문 손잡이",
+        "2026-10-21 게시, 촬영일 미확인",
+        "https://m.blog.naver.com/kh508112/224448570915"
+      ],
+      [
+        "단일 문과 벽돌 아래 통유리, 오른쪽 후퇴면 75",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808377&pan=280&tilt=-2&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상단 배수관과 창 3열",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808377&pan=295&tilt=-38&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "왼쪽 4층 가로창과 중앙 2·3층 난간, 검정 배수관",
+        "오른쪽 후퇴면의 어두운 박공과 긴 유리 연결부",
+        "남서쪽 주차 음영과 세 층 난간창, 1층 통유리 접지",
+        "남서 9→8 단독 흰 간판과 우측 두 줄, 양개문과 흰 글자",
+        "동남 36→35의 차양·쇼윈도·출입문, 북동 후퇴벽 75와 분리"
+      ],
+      "views": [
+        [
+          "jyp-doors",
+          "Ground",
+          [
+            60.14,
+            -182.29,
+            -2.847
+          ],
+          [
+            55.637,
+            -179.527,
+            -2.4049
+          ],
+          16,
+          [
+            0.74,
+            -0.27,
+            1.43
+          ]
+        ],
+        [
+          "jyp-balcony",
+          "Ground",
+          [
+            66.4,
+            -170,
+            4.51
+          ],
+          [
+            55.173,
+            -177.416,
+            2.9881
+          ],
+          26,
+          [
+            0.94,
+            0.27,
+            1.35
+          ]
+        ],
+        [
+          "jyp-stone",
+          "Ground",
+          [
+            52.8,
+            -196.4,
+            -3.2074
+          ],
+          [
+            47.283,
+            -184.806,
+            1.2571
+          ],
+          21,
+          [
+            0.31,
+            -0.88,
+            1.31
+          ]
+        ],
+        [
+          "jyp-return",
+          "Ground",
+          [
+            60.95,
+            -175.361,
+            -2.656
+          ],
+          [
+            55.829,
+            -174.007,
+            2.2951
+          ],
+          15,
+          [
+            0.81,
+            0.46,
+            1.23
+          ]
+        ],
+        [
+          "sand-entry",
+          "Ground",
+          [
+            44.869,
+            -189.356,
+            -2.911
+          ],
+          [
+            47.447,
+            -184.805,
+            -2.007
+          ],
+          27,
+          [
+            -0.47,
+            -0.88,
+            1.33
+          ]
+        ],
+        [
+          "sand-awning",
+          "Ground",
+          [
+            60.932,
+            -182.482,
+            -2.854
+          ],
+          [
+            55.836,
+            -179.326,
+            -2.156
+          ],
+          25,
+          [
+            0.88,
+            -0.47,
+            1.33
+          ]
+        ]
+      ]
+    },
+    "numericDraftR1": {
+      "triangles": 17424,
+      "vertices": 27158,
+      "minimumTriangleAreaM2": 9.35e-05,
+      "highestRelativeM": 14.886,
+      "groundSamples": 195,
+      "groundEmbedM": 0.022,
+      "lotClearanceM": 0.7039,
+      "materials": [
+        "Alu",
+        "Building",
+        "Concrete",
+        "DarkBrick",
+        "Graphite",
+        "Obsidian",
+        "Pane0",
+        "Pane1",
+        "Pane3",
+        "Shade",
+        "Smoked",
+        "Steel",
+        "Stone",
+        "Zinc"
+      ],
+      "limits": "기존 공통 GLB의 지붕 정점과 GIS 삼각망을 대입했다. 새 정점의 지적도 포함 및 저층 표본의 높이를 확인했다. Blender 시각 검수와 실측은 별도다."
+    },
+    "fieldObservations": [
+      {
+        "url": "https://map.kakao.com/?panoid=1211808377&pan=280&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808377,
+        "pan": 280,
+        "tilt": -14,
+        "zoom": 0,
+        "captureSHA256": "9de4453bf7bfcb12aded53758cfe8830c4fa02a61d87d0d31f28f5bc683126ec",
+        "observation": "동남 정면의 벽돌·난간 및 후퇴 입구"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808377&pan=280&tilt=-2&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808377,
+        "pan": 280,
+        "tilt": -2,
+        "zoom": 1,
+        "captureSHA256": "14d8d24f96a939a9bd6d1015ffb8f8dfc013cae90647d74b80f667daead53600",
+        "observation": "단일 문과 벽돌 아래 통유리, 오른쪽 후퇴면 75"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808382&pan=348&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808382,
+        "pan": 348,
+        "tilt": -9,
+        "zoom": 0,
+        "captureSHA256": "08a200838e45348701d594bfc4900dadc8da7467eefb4b9347c3bb11b5bd47ea",
+        "observation": "남서 돌출 입구, 주차 음영과 인접 창"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808375&pan=247&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808375,
+        "pan": 247,
+        "tilt": -12,
+        "zoom": 0,
+        "captureSHA256": "9e95b07aeb60bf84ce92a87dc465992f8e4bd477a6e238caac2ec67b355571ef",
+        "observation": "후퇴 유리와 박공 및 측벽"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808377&pan=295&tilt=-38&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808377,
+        "pan": 295,
+        "tilt": -38,
+        "zoom": 1,
+        "captureSHA256": "0a33b7b82b3cb7b27bd44e58e5f1df0daf6ec34095f83c061d0de0c63b94f097",
+        "observation": "상단 배수관과 창 3열"
+      }
+    ],
+    "storePhotos": [
+      {
+        "url": "https://m.blog.naver.com/wozmzip/224431122130",
+        "htmlSHA256": "111cf676fa0167425e0ef32ec76a26a9cedf9c3c2112f44d9f43484af7a4e8b3",
+        "published": "2026-10-06",
+        "captureDate": null,
+        "observation": "남서면 정면 간판과 양개문, 한글 표기",
+        "images": [
+          {
+            "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MzBfMjgz/MDAxNzkwNzM4OTEwMjA4.b0KjpzdBlehdQ88WRNwemqcA-pGNFyxkghzRpdKdr6cg.tYVD09DrOWfMQr9j5eqiS0LKBnjOez7NVbnNff3bYAYg.JPEG/IMG%EF%BC%BF2227.JPG?type=w800",
+            "sha256": "a910ef3bb491a741c38def6f610c8dc64b9ecccb53b28a115ae04aff87107349"
+          }
+        ]
+      },
+      {
+        "url": "https://m.blog.naver.com/hyeppy1030/224438404847",
+        "htmlSHA256": "51a82cd914a7010bf72c4c84f73e46dcfa4bf9c850bba6c83b368091836ceee6",
+        "published": "2026-10-11",
+        "captureDate": null,
+        "observation": "동남쪽 차양과 쇼윈도, 단일 문과 흰 글자",
+        "images": [
+          {
+            "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTFfMTQ0/MDAxNzkxNzI1NzQ1NzIz.RsbsCyjTRbWSLEaJigAn6vU4UyWtapaAER-R8qs4APwg.yiamVaHHS7gb-3sj2SQp_sqYueobD1J-pGHOb-M0eQAg.JPEG/IMG%EF%BC%BF1379.jpg?type=w800",
+            "sha256": "3c300b88247a60dcbe9c12d253ffd1351e2b747101baaf9cb70e95e271f79f0f"
+          }
+        ]
+      },
+      {
+        "url": "https://m.blog.naver.com/kh508112/224448570915",
+        "htmlSHA256": "eb67a4dcd06a9e3638f400fd1a886cdd365c24cf3d9d07b07e2a32d0a7349ace",
+        "published": "2026-10-21",
+        "captureDate": null,
+        "observation": "남서 돌출부와 오른쪽 벽돌면 연결 및 양개문 손잡이",
+        "images": [
+          {
+            "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTFfMjQ1/MDAxNzg2NDU1ODIxMTgz.pQJBkH7ReHPolvv9MJ2pJOpdoL8m4TOhd376n6HwgB4g.Q4RaEIbvacT3Z48kv3HVsIyuM_HL_yOhxDOUDAsmvMMg.JPEG/output%EF%BC%BF4245580215.jpg?type=w800",
+            "sha256": "fc40674b9a8120d922cee7f1446fe9d091b9550e36964a26c3f3d2660e15ea4c"
+          },
+          {
+            "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTFfMjgg/MDAxNzg2NDU1ODIxNjI3.GMYc37Bsgd7UvEj2oaGeVlf3ID57kByS378bummWl3wg.P3kSrEkf3d04plttskmMlJZSnzZkvwYYmNrUtSd5kPkg.JPEG/IMG%EF%BC%BF6727.JPG?type=w400",
+            "sha256": "4bbd893d1ef75fc9a1ecb0f32cee34b87bd36545a40f25f1f926128e9ad4bd44"
+          }
+        ]
+      }
+    ],
+    "numericDraft": {
+      "triangles": 19052,
+      "vertices": 29004,
+      "minimumTriangleAreaM2": 5.4e-05,
+      "highestRelativeM": 14.886,
+      "groundSamples": 352,
+      "groundEmbedM": 0.022,
+      "lotClearanceM": 0.2539,
+      "materials": [
+        "Alu",
+        "Building",
+        "Concrete",
+        "DarkBrick",
+        "Frame",
+        "Graphite",
+        "Green",
+        "Light",
+        "Obsidian",
+        "Pane0",
+        "Pane1",
+        "Pane3",
+        "Shade",
+        "Smoked",
+        "Steel",
+        "Stone",
+        "Zinc"
+      ],
+      "labelSlots": [
+        "샌드로그",
+        "SANDLOG",
+        "SANDWICH / SALAD / COFFEE",
+        "샌드로그",
+        "75",
+        "샌드로그",
+        "SAND.LOG",
+        "SANDWICH",
+        "COFFEE"
+      ],
+      "limits": "현재 공용 GLB의 원본과 지면에 새 부품을 수치 대입했다. 문자 위치는 배치 한계만 확인했고 글자 메시와 기존 부품은 수량에서 제외했다. Blender 검수는 별도다.",
+      "awningMinClearanceM": 2.7787
+    }
+  },
+  "B_13032": {
+    "view": "과천대로6길 74 북서측 석판 정면과 남서측 테라스, 북동측 박공과 실외기",
+    "note": "흰 사각 판석과 저층의 가로 한 줄 회색 띠를 두고 2·3층은 두 세로창, 4층은 세 세로창과 좌우 2분할 창을 구분했다. 1층 왼쪽 74번 주소판과 검정 유리문, 연속 유리창, 오른쪽 기둥 옆 유리문 및 필로티 음영을 배치했다. 남서측은 가로 줄눈과 하단 유리 및 주차부, 북동측은 박공 아래 고창·1층 유리와 두 실외기를 대조했다.",
+    "limits": "판석 크기와 배기관·창호·차양 깊이 및 필로티의 주차 영역은 추정치다. 6월 영상에 붙은 임대 전단, 전화번호, 실내와 식재는 반영하지 않았다. 상업 상호는 미확인이다. 기존 본체에서 추정한 능선과 사진 속 난간 높이를 일치시킨 것으로 보지 않는다. 필로티와 문 안쪽은 통과하는 보행망으로 만들지 않았다.",
+    "roofPhoto": "북동쪽의 박공 윤곽과 남서쪽 4층 테라스 난간을 거리 영상에서 대조했다. 지붕 형식은 대장 경사지붕으로 확인했으며 기존 능선 안쪽에 마감선만 추가했다. 설비의 위치와 경사각은 미측량이다.",
+    "rearEvidence": "양쪽 사선 시점에서 확인한 북동·남서면을 보강했다. 남동측 후면과 테라스 내부는 확인할 수 없어 기존 추정을 유지했다.",
+    "estimatesM": {
+      "centralPipeRadius": 0.047,
+      "flueRadius": 0.088,
+      "groundDoorTransom": 1.971,
+      "pilotisHead": 2.93,
+      "terraceGuardDepths": [
+        0.258,
+        0.384
+      ],
+      "acCaseWidth": 0.968,
+      "acOverallProjection": 0.442,
+      "secondDoorTransom": 2.045
+    },
+    "scope": "visible",
+    "date": "카카오 2026-06 · 네이버 2026-04",
+    "url": "https://map.kakao.com/?panoid=1211808377&pan=133&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "74",
+    "addressSource": "https://heyzip.kr/building/4129010300108410010",
+    "addressPageSHA256": "fbd7ea0bcc9702f76b6c68f5559aff8c1fc1aa35956ae2ec9e49f7cbd8230d14",
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "register": "1000000000000005157677",
+      "lot": "갈현동 841-10",
+      "pnu": "4129010300108410010",
+      "centroid": [
+        198522.12,
+        534561.777
+      ],
+      "registeredLotM2": 250.9,
+      "cadastralLotM2": 250.90645,
+      "insideLotRatio": 1.0,
+      "areaM2": 156.953,
+      "height": 16.875,
+      "floors": 4,
+      "groundM": 50.592,
+      "completionYearFromAddressPage": 2025,
+      "sourceEdges": [
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "필로티 또는 주차 음영과 입구 문짝, 기둥 및 외벽 하단을 각각 지표 삼각망 높이에 맞췄다. 기단과 본체의 기준 표고는 유지했다.",
+      "limits": "현재 지도 모형의 Roads 지표가 대지 안 건물 앞까지 이어지므로 외벽 마감이 일부 도로 표면에 접한다. 지적도 내부만 사용하고 실제 차로 폭이나 포장 경계를 실측값으로 확정하지 않았다. 도로 앞 독립 구조물은 추가하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "sight": {
+      "eyeLocal": [
+        60.27,
+        -182.03
+      ],
+      "heading": 133,
+      "limits": "도로명 기준 조사 좌표다. 렌더용 카메라와 파노라마의 실측 촬영점을 구분한다."
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1t5TVBN4y9uSK5XZY6_L6w,118,14,90,0,0,Float"
+      ],
+      [
+        "북서측 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808377&pan=133&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남서측 테라스",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808382&pan=70&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동쪽 박공과 실외기",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808375&pan=160&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "대장 재게시 주소와 규모",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300108410010"
+      ],
+      [
+        "새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135717.034,4496469.069,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496305&urlY=1086404&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "왼쪽 74번과 1층 문 두 곳, 임대 전단은 제외",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808377&pan=133&tilt=-2&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "4층 소창 3개와 2·3층 소창 2개",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808377&pan=120&tilt=-38&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [
+      [
+        [
+          78.595413,
+          -184.697086
+        ],
+        [
+          77.723006,
+          -184.233352
+        ],
+        [
+          77.909344,
+          -183.882799
+        ],
+        [
+          78.781752,
+          -184.346533
+        ]
+      ],
+      [
+        [
+          77.488127,
+          -184.1085
+        ],
+        [
+          76.615719,
+          -183.644766
+        ],
+        [
+          76.802058,
+          -183.294214
+        ],
+        [
+          77.674465,
+          -183.757948
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "북동측 벽 실외기 1",
+      "북동측 벽 실외기 2"
+    ],
+    "obstacleBasis": "실외기 하단 지지대를 포함한 추정 범위다. 원점 기준 동·북 좌표이며 현행 공통 GLB의 도로면과 각각 6.485m, 5.231m 떨어져 있다.",
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "1층 왼쪽 74와 두 유리문, 넓은 고정창과 오른쪽 주차 음영의 분리",
+        "2·3층 중앙 두 세로창과 4층 세로창 세 곳, 우측으로 치우친 배수관",
+        "남서부 가로 줄눈과 주차부, 북동측 박공의 창과 실외기 두 대"
+      ],
+      "views": [
+        [
+          "lane74-doors",
+          "Ground",
+          [
+            60.27,
+            -182.03,
+            -2.8456
+          ],
+          [
+            66.433,
+            -185.116,
+            -2.685
+          ],
+          17,
+          [
+            -1,
+            0.56,
+            1.39
+          ]
+        ],
+        [
+          "lane74-high",
+          "Ground",
+          [
+            56.39,
+            -178.41,
+            5.91
+          ],
+          [
+            66.198,
+            -185.375,
+            4.261
+          ],
+          27,
+          [
+            -0.91,
+            0.36,
+            1.24
+          ]
+        ],
+        [
+          "lane74-terrace",
+          "Ground",
+          [
+            65.7,
+            -201.3,
+            2.82
+          ],
+          [
+            69.435,
+            -193.663,
+            3.073
+          ],
+          17,
+          [
+            -0.58,
+            -0.79,
+            1.26
+          ]
+        ],
+        [
+          "lane74-north",
+          "Ground",
+          [
+            70.77,
+            -170.89,
+            -2.3918
+          ],
+          [
+            74.912,
+            -182.969,
+            0.467
+          ],
+          21,
+          [
+            0.33,
+            0.94,
+            1.39
+          ]
+        ],
+        [
+          "lane74-fans",
+          "Ground",
+          [
+            77.789,
+            -180.673,
+            -2.7808
+          ],
+          [
+            77.627,
+            -184.138,
+            -3.876
+          ],
+          24,
+          [
+            0.28,
+            0.8,
+            1.39
+          ]
+        ]
+      ]
+    },
+    "numericDraftR1": {
+      "triangles": 14386,
+      "vertices": 12976,
+      "minimumTriangleAreaM2": 5.85e-05,
+      "highestRelativeM": 16.861,
+      "groundSamples": 275,
+      "groundEmbedM": 0.022,
+      "lotClearanceM": 0.3236,
+      "materials": [
+        "Alu",
+        "Concrete",
+        "Frame",
+        "Graphite",
+        "Obsidian",
+        "Pane0",
+        "Pane1",
+        "Pane3",
+        "PearlWhite",
+        "Shade",
+        "Smoked",
+        "Steel",
+        "Stone",
+        "Zinc"
+      ],
+      "limits": "기존 공통 GLB의 지붕 정점과 GIS 삼각망을 대입했다. 새 정점의 지적도 포함 및 저층 표본의 높이를 확인했다. Blender 시각 검수와 실측은 별도다."
+    },
+    "fieldObservations": [
+      {
+        "url": "https://map.kakao.com/?panoid=1211808377&pan=133&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808377,
+        "pan": 133,
+        "tilt": -14,
+        "zoom": 0,
+        "captureSHA256": "9a3db1e91a2fcd8d4f1fe4bc401f5dfa3f988f4066b66c43f0e7dc1f81206757",
+        "observation": "북서측 유리창·주차부와 작은 세로창"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808377&pan=133&tilt=-2&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808377,
+        "pan": 133,
+        "tilt": -2,
+        "zoom": 1,
+        "captureSHA256": "8376aa1f6676c14a374a5ca4fc026647a3240888f30f48af09d015bc27301bd4",
+        "observation": "왼쪽 74번과 1층 문 두 곳, 임대 전단은 제외"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808382&pan=70&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808382,
+        "pan": 70,
+        "tilt": -10,
+        "zoom": 0,
+        "captureSHA256": "ec0e195a91b230ebeefc28c0412848cf606bc5d2a6ea72d6951b31a775668c68",
+        "observation": "남서부 줄눈과 4층 난간, 아래 주차 음영"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808375&pan=160&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808375,
+        "pan": 160,
+        "tilt": -13,
+        "zoom": 0,
+        "captureSHA256": "9fd0528823047cfef2636cd03aeb291503695ab9d4260a2d3ebc7eb56207967d",
+        "observation": "북동 박공과 고창, 저층 유리와 실외기"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211808377&pan=120&tilt=-38&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "panoid": 1211808377,
+        "pan": 120,
+        "tilt": -38,
+        "zoom": 1,
+        "captureSHA256": "73ed8d89344474ebab4367c3dbecbabc571789b6a665212c888e007f9b156662",
+        "observation": "4층 소창 3개와 2·3층 소창 2개"
+      }
+    ],
+    "numericDraft": {
+      "triangles": 16058,
+      "vertices": 15022,
+      "minimumTriangleAreaM2": 5.85e-05,
+      "highestRelativeM": 16.861,
+      "groundSamples": 461,
+      "groundEmbedM": 0.022,
+      "lotClearanceM": 0.1499,
+      "materials": [
+        "Alu",
+        "Building",
+        "Concrete",
+        "Frame",
+        "Graphite",
+        "Obsidian",
+        "Pane0",
+        "Pane1",
+        "Pane3",
+        "PearlWhite",
+        "Shade",
+        "Smoked",
+        "Steel",
+        "Zinc"
+      ],
+      "labelSlots": [
+        "74"
+      ],
+      "limits": "현재 공용 GLB의 원본과 지면에 새 부품을 수치 대입했다. 문자 위치는 배치 한계만 확인했고 글자 메시와 기존 부품은 수량에서 제외했다. Blender 검수는 별도다."
+    }
+  }
+}

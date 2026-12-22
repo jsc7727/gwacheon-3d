@@ -1,0 +1,200 @@
+{
+  "B_3114": {
+    "url": "https://blog.naver.com/bluesky00001/224471625883",
+    "addressSource": "https://dining.ayo.pe.kr/restaurant/34fba6122b2972a9a28d72d9e06c4445",
+    "sign": "만보성",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 · 방문 사진 2026-09~12 게시",
+    "view": "과천대로 쪽 남동측 155 표지·상부 홍색 간판·왼쪽 유리문·오른쪽 난간과 입구 간판",
+    "note": "근접 사진의 155번 표지와 검은 석판 줄눈, 벽등·측면 세로 간판을 과천대로 맞은편 카카오 영상과 대조했다. 사진상 현관 왼쪽의 밝은 두 칸 문, 적색 띠와 그 위의 가로창, 오른쪽의 간판과 그 앞의 낮은 석재 벽·이중 금속 난간, 천장 등과 진입 단을 보강했다. 기존 하단 문자는 보존하고 흰색 앞면을 덧댔다. 4월의 다른 상호는 혼합하지 않았다.",
+    "limits": "사진은 게시일 기준이며 촬영일·현재 영업 상태는 미확인이다. 현관 후퇴와 낮은 계단은 기존 외곽선·기단을 보존하도록 바깥쪽에 입체로 표현했다. 건물 폭 중 현관이 차지하는 비율, 천장·창틀·조명 수, 간판 치수·세로 표지 위치, 계단·난간 높이와 벽 재질은 추정이다. 난간 안쪽과 내부 계단·지하 동선은 모델링하지 않았다. 후면과 나머지 상층의 창은 기존 추정을 유지했다. 옥상은 기존 항공 판독 1구역을 보존했다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "좌측 유리문의 하단은 계단참에 맞춘다. 석재 계단과 기둥 받침 아래는 도로·포장·기존 지형의 삼각형을 따라 분할해 지면에 맞물린다.",
+      "limits": "계단 높이와 개수 및 외부 경사는 실측되지 않았다. 계단 앞에서 멈추도록 고정 장애물로 구분한다.",
+      "sampleMaxSpacingM": 0.16,
+      "baseEmbedM": 0.022
+    },
+    "estimatesM": {
+      "landingDepth": 1.59,
+      "riser": 0.158,
+      "tread": 0.345,
+      "landingLift": 0.316,
+      "soffit": 2.97,
+      "railHeight": 1.37
+    },
+    "mappedEdge": {
+      "endpoints": [
+        [
+          116.13,
+          391.285
+        ],
+        [
+          123.567,
+          402.991
+        ]
+      ],
+      "lengthM": 13.868648,
+      "frame": "EPSG:5186 ENU · origin 198450 534750"
+    },
+    "obstacles": [
+      [
+        [
+          116.1706,
+          391.3303
+        ],
+        [
+          123.5433,
+          402.935
+        ],
+        [
+          124.8769,
+          402.0877
+        ],
+        [
+          124.395,
+          401.3292
+        ],
+        [
+          124.9774,
+          400.9592
+        ],
+        [
+          118.6122,
+          390.9402
+        ],
+        [
+          118.0298,
+          391.3102
+        ],
+        [
+          117.5042,
+          390.483
+        ]
+      ]
+    ],
+    "otherViews": [
+      [
+        "야간 입구 계단과 1층 정면 표지·벽등",
+        "2026-12-04 게시",
+        "https://blog.naver.com/110430ejbh/224504284829"
+      ],
+      [
+        "출입문과 금속 난간, 적색 바탕 돌출 문자",
+        "2026-11-27 게시",
+        "https://blog.naver.com/togethersbhy/224488132942"
+      ],
+      [
+        "회색 전면 석재·창호 여닫이 구획·벽등",
+        "2026-09-24 게시",
+        "https://blog.naver.com/zogi210/224421870185"
+      ],
+      [
+        "과천대로 맞은편에서 본 전면 상호",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729315&pan=314&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "교체 전 상호와 옆면의 창",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=AF472ArqMGX7zoWTaExxQg,313,2,90,0,0,Float"
+      ],
+      [
+        "기존 북동 옥탑 영상",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135768.299,4497217.536,18,0,0,1,dh"
+      ],
+      [
+        "지붕의 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496407&urlY=1087886&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://blog.naver.com/bluesky00001/224471625883",
+        "published": "2026-11-10",
+        "imageURL": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDlfMjE4/MDAxNzk0MjM1MzEwNjEw.ZuPowBdB5TtFTZD9xzsEa3Hj6dyJxoaSg9gf2lutFyAg.eOdUBfTMWDBjeGeHZxoFm9nLVZg47gm-8w9dEFj3TFkg.JPEG/900_20260913_132948.jpg?type=w800",
+        "sha256": "821654119827d8f8ffd3c568dad2e3c343e425ac01b1bbf30190797b4c174263",
+        "bytes": 87555,
+        "view": "155 위치 표지·돌출 간판·유리문과 난간·상층 양옆 창"
+      },
+      {
+        "url": "https://blog.naver.com/110430ejbh/224504284829",
+        "published": "2026-12-04",
+        "imageURL": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDRfMTk0/MDAxNzk2Mzc1NzgzNDY3.sQoUkC97CfO3PSjqwHZOoahYQNEQuW0p8nOpTGKIT2og.2UFKPcmYnVlom_Rs57JHPd6cvTYne68J_-W5fgJ6o-Ag.JPEG/SE-1f835e33-8da9-43f9-8e44-ce369731141e.jpg?type=w800",
+        "sha256": "2226f166f943905e000a4a55623edbd5fca400bfd5eaef5b0bb0a62213568df7",
+        "bytes": 101975,
+        "view": "야간 입구 계단과 1층 정면 표지·벽등"
+      },
+      {
+        "url": "https://blog.naver.com/togethersbhy/224488132942",
+        "published": "2026-11-27",
+        "imageURL": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTVfODgg/MDAxNzk0NzUwMzQxNTQ5.7o-baR0_lOLRwUTmQbewQyDpuzUlSnd1yQ6UAGdsC7gg.bw0P99IJoOE-oh1Mgyw_wqNLySqqmdx6yCJUIPCgKFcg.JPEG/SE-62d0e159-e817-48fa-b618-b87f28ed2b41.jpg?type=w800",
+        "sha256": "2bf0d51d5ffe7da769e109b8d38a710d4052eaf07692c42cb484fcc62df77331",
+        "bytes": 91219,
+        "view": "출입문과 금속 난간, 적색 바탕 돌출 문자"
+      },
+      {
+        "url": "https://blog.naver.com/zogi210/224421870185",
+        "published": "2026-09-24",
+        "imageURL": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjRfMjI3/MDAxNzkwMjM1ODAzMjk2.4idwgNuuuoT_JCK9fT1PU_xPfw_AZEZFnQgcNhJFkAQg.zgVvjY3lJxZnTsdY8gYd0-MMHo4KB88A63rYRl5Qyv8g.JPEG/20260920_124403.jpg?type=w800",
+        "sha256": "88f75b98879e397b79b4b8d37fde50573ac7b77b4eb4e785a23b96b75c421ae5",
+        "bytes": 92981,
+        "view": "회색 전면 석재·창호 여닫이 구획·벽등"
+      }
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "views": [
+        [
+          "B_3114",
+          [
+            25,
+            -18,
+            3
+          ],
+          [
+            7,
+            -7,
+            2
+          ],
+          26,
+          [
+            0.77,
+            -0.54,
+            1.3
+          ]
+        ],
+        [
+          "Ground",
+          [
+            125.66,
+            393.63,
+            7.9
+          ],
+          [
+            119.77,
+            397.01,
+            8.2
+          ],
+          22,
+          [
+            0.76,
+            -0.51,
+            1.4
+          ]
+        ]
+      ],
+      "check": [
+        "상부 간판과 옥탑·기단의 기존 좌표 유지",
+        "왼쪽 유리문과 계단참, 우측 난간·돌출 문자 앞면",
+        "보행 충돌과 지표 단차",
+        "발광 문자와 155 판독성"
+      ]
+    }
+  }
+}

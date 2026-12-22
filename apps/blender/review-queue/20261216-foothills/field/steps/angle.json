@@ -1,0 +1,692 @@
+[
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 0,
+    "localXY": [
+      -2.418,
+      485.664
+    ],
+    "angle": 52,
+    "link": "https://map.kakao.com/link/roadview/37.41648872,126.98246328",
+    "redirect": "https://map.kakao.com/?panoid=1211805504&pan=141.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496109.0&urlY=1088097.0",
+    "pano": "1211805504",
+    "point": [
+      -6.4,
+      488.8
+    ],
+    "shift": 5.069,
+    "range": 15.786,
+    "pan": 70,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": -9,
+    "localXY": [
+      3.165,
+      478.606
+    ],
+    "angle": 19,
+    "link": "https://map.kakao.com/link/roadview/37.41642514,126.98252636",
+    "redirect": "https://map.kakao.com/?panoid=1211805507&pan=142.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496124.0&urlY=1088077.0",
+    "pano": "1211805507",
+    "point": [
+      -0.4,
+      480.8
+    ],
+    "shift": 4.186,
+    "range": 16.015,
+    "pan": 34,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 9,
+    "localXY": [
+      -7.96,
+      492.756
+    ],
+    "angle": 85,
+    "link": "https://map.kakao.com/link/roadview/37.41655261,126.98240066",
+    "redirect": "https://map.kakao.com/?panoid=1211805504&pan=141.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496109.0&urlY=1088097.0",
+    "pano": "1211805504",
+    "point": [
+      -6.4,
+      488.8
+    ],
+    "shift": 4.252,
+    "range": 15.786,
+    "pan": 70,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": -18,
+    "localXY": [
+      8.853,
+      471.632
+    ],
+    "angle": 359,
+    "link": "https://map.kakao.com/link/roadview/37.41636231,126.98259063",
+    "redirect": "https://map.kakao.com/?panoid=1211805510&pan=141.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496140.0&urlY=1088058.0",
+    "pano": "1211805510",
+    "point": [
+      6.0,
+      473.2
+    ],
+    "shift": 3.255,
+    "range": 21.088,
+    "pan": 7,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 18,
+    "localXY": [
+      -13.621,
+      499.752
+    ],
+    "angle": 104,
+    "link": "https://map.kakao.com/link/roadview/37.41661564,126.98233669",
+    "redirect": "https://map.kakao.com/?panoid=1211805500&pan=141.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496093.0&urlY=1088117.0",
+    "pano": "1211805500",
+    "point": [
+      -12.8,
+      496.8
+    ],
+    "shift": 3.064,
+    "range": 21.419,
+    "pan": 97,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": -28,
+    "localXY": [
+      15.578,
+      464.239
+    ],
+    "angle": 347,
+    "link": "https://map.kakao.com/link/roadview/37.41629571,126.98266661",
+    "redirect": "https://map.kakao.com/?panoid=1211805513&pan=138.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496155.0&urlY=1088038.0",
+    "pano": "1211805513",
+    "point": [
+      12.0,
+      465.2
+    ],
+    "shift": 3.705,
+    "range": 29.161,
+    "pan": 353,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 28,
+    "localXY": [
+      -20.008,
+      507.446
+    ],
+    "angle": 115,
+    "link": "https://map.kakao.com/link/roadview/37.41668495,126.98226453",
+    "redirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+    "pano": "1211805497",
+    "point": [
+      -19.2,
+      504.4
+    ],
+    "shift": 3.151,
+    "range": 29.494,
+    "pan": 110,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": 0,
+    "localXY": [
+      25.761,
+      507.849
+    ],
+    "angle": 232,
+    "link": "https://map.kakao.com/link/roadview/37.41668866,126.98278155",
+    "redirect": "https://map.kakao.com/?panoid=1211802012&pan=323.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496191.0&urlY=1088143.0",
+    "pano": "1211802012",
+    "point": [
+      26.4,
+      507.2
+    ],
+    "shift": 0.911,
+    "range": 22.192,
+    "pan": 234,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": -9,
+    "localXY": [
+      31.348,
+      500.793
+    ],
+    "angle": 254,
+    "link": "https://map.kakao.com/link/roadview/37.41662509,126.98284468",
+    "redirect": "https://map.kakao.com/?panoid=1211802007&pan=323.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496206.0&urlY=1088123.0",
+    "pano": "1211802007",
+    "point": [
+      32.4,
+      499.2
+    ],
+    "shift": 1.909,
+    "range": 24.474,
+    "pan": 258,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": 9,
+    "localXY": [
+      20.174,
+      514.905
+    ],
+    "angle": 209,
+    "link": "https://map.kakao.com/link/roadview/37.41675222,126.98271842",
+    "redirect": "https://map.kakao.com/?panoid=1211802016&pan=328.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496177.0&urlY=1088163.0",
+    "pano": "1211802016",
+    "point": [
+      20.8,
+      515.2
+    ],
+    "shift": 0.692,
+    "range": 24.408,
+    "pan": 210,
+    "blocked": [
+      "B_896"
+    ]
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": -18,
+    "localXY": [
+      36.671,
+      493.537
+    ],
+    "angle": 271,
+    "link": "https://map.kakao.com/link/roadview/37.41655972,126.98290482",
+    "redirect": "https://map.kakao.com/?panoid=1211802003&pan=325.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496220.0&urlY=1088102.0",
+    "pano": "1211802003",
+    "point": [
+      38.0,
+      490.8
+    ],
+    "shift": 3.043,
+    "range": 29.735,
+    "pan": 276,
+    "blocked": []
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": 18,
+    "localXY": [
+      15.127,
+      522.351
+    ],
+    "angle": 193,
+    "link": "https://map.kakao.com/link/roadview/37.41681931,126.98266139",
+    "redirect": "https://map.kakao.com/?panoid=1211802020&pan=323.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496162.0&urlY=1088184.0",
+    "pano": "1211802020",
+    "point": [
+      14.8,
+      523.6
+    ],
+    "shift": 1.291,
+    "range": 30.131,
+    "pan": 192,
+    "blocked": [
+      "B_896"
+    ]
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": -28,
+    "localXY": [
+      41.924,
+      485.03
+    ],
+    "angle": 285,
+    "link": "https://map.kakao.com/link/roadview/37.41648308,126.98296418",
+    "redirect": "https://map.kakao.com/?panoid=1211801999&pan=328.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496234.0&urlY=1088082.0",
+    "pano": "1211801999",
+    "point": [
+      43.6,
+      482.8
+    ],
+    "shift": 2.79,
+    "range": 36.932,
+    "pan": 288,
+    "blocked": [
+      "B_460"
+    ]
+  },
+  {
+    "id": "B_459",
+    "name": "가일로",
+    "road": 60,
+    "offsetM": 28,
+    "localXY": [
+      10.149,
+      531.012
+    ],
+    "angle": 183,
+    "link": "https://map.kakao.com/link/roadview/37.41689733,126.98260514",
+    "redirect": "https://map.kakao.com/?panoid=1211802024&pan=331.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496149.0&urlY=1088205.0",
+    "pano": "1211802024",
+    "point": [
+      9.6,
+      532.0
+    ],
+    "shift": 1.13,
+    "range": 37.872,
+    "pan": 182,
+    "blocked": [
+      "B_896"
+    ]
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 0,
+    "localXY": [
+      -13.89,
+      500.084
+    ],
+    "angle": 231,
+    "link": "https://map.kakao.com/link/roadview/37.41661863,126.98233365",
+    "redirect": "https://map.kakao.com/?panoid=1211805500&pan=141.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496093.0&urlY=1088117.0",
+    "pano": "1211805500",
+    "point": [
+      -12.8,
+      496.8
+    ],
+    "shift": 3.46,
+    "range": 23.344,
+    "pan": 239,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": -9,
+    "localXY": [
+      -8.229,
+      493.087
+    ],
+    "angle": 251,
+    "link": "https://map.kakao.com/link/roadview/37.41655559,126.98239762",
+    "redirect": "https://map.kakao.com/?panoid=1211805504&pan=141.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496109.0&urlY=1088097.0",
+    "pano": "1211805504",
+    "point": [
+      -6.4,
+      488.8
+    ],
+    "shift": 4.661,
+    "range": 26.714,
+    "pan": 261,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 9,
+    "localXY": [
+      -19.635,
+      507.011
+    ],
+    "angle": 211,
+    "link": "https://map.kakao.com/link/roadview/37.41668103,126.98226874",
+    "redirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+    "pano": "1211805497",
+    "point": [
+      -19.2,
+      504.4
+    ],
+    "shift": 2.647,
+    "range": 23.881,
+    "pan": 215,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": -18,
+    "localXY": [
+      -2.681,
+      486.001
+    ],
+    "angle": 268,
+    "link": "https://map.kakao.com/link/roadview/37.41649176,126.98246030",
+    "redirect": "https://map.kakao.com/?panoid=1211805504&pan=141.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496109.0&urlY=1088097.0",
+    "pano": "1211805504",
+    "point": [
+      -6.4,
+      488.8
+    ],
+    "shift": 4.655,
+    "range": 26.714,
+    "pan": 261,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 18,
+    "localXY": [
+      -25.5,
+      513.837
+    ],
+    "angle": 194,
+    "link": "https://map.kakao.com/link/roadview/37.41674253,126.98220247",
+    "redirect": "https://map.kakao.com/?panoid=1211805494&pan=130.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496060.0&urlY=1088154.0",
+    "pano": "1211805494",
+    "point": [
+      -26.0,
+      511.6
+    ],
+    "shift": 2.292,
+    "range": 27.674,
+    "pan": 194,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": -28,
+    "localXY": [
+      3.527,
+      478.162
+    ],
+    "angle": 280,
+    "link": "https://map.kakao.com/link/roadview/37.41642114,126.98253045",
+    "redirect": "https://map.kakao.com/?panoid=1211805507&pan=142.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496124.0&urlY=1088077.0",
+    "pano": "1211805507",
+    "point": [
+      -0.4,
+      480.8
+    ],
+    "shift": 4.731,
+    "range": 32.653,
+    "pan": 277,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "가일로",
+    "road": 30,
+    "offsetM": 28,
+    "localXY": [
+      -33.789,
+      519.215
+    ],
+    "angle": 178,
+    "link": "https://map.kakao.com/link/roadview/37.41679097,126.98210882",
+    "redirect": "https://map.kakao.com/?panoid=1211805491&pan=114.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496039.0&urlY=1088168.0",
+    "pano": "1211805491",
+    "point": [
+      -34.4,
+      517.2
+    ],
+    "shift": 2.106,
+    "range": 32.463,
+    "pan": 177,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "김영철길",
+    "road": 61,
+    "offsetM": 0,
+    "localXY": [
+      -42.365,
+      521.027
+    ],
+    "angle": 165,
+    "link": "https://map.kakao.com/link/roadview/37.41680728,126.98201194",
+    "redirect": "https://map.kakao.com/?panoid=1211805488&pan=103.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496015.0&urlY=1088175.0",
+    "pano": "1211805488",
+    "point": [
+      -44.0,
+      520.0
+    ],
+    "shift": 1.931,
+    "range": 36.958,
+    "pan": 162,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "김영철길",
+    "road": 61,
+    "offsetM": 9,
+    "localXY": [
+      -41.47,
+      529.982
+    ],
+    "angle": 169,
+    "link": "https://map.kakao.com/link/roadview/37.41688797,126.98202203",
+    "redirect": "https://map.kakao.com/?panoid=1211802049&pan=2.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496023.0&urlY=1088196.0",
+    "pano": "1211802049",
+    "point": [
+      -40.8,
+      528.4
+    ],
+    "shift": 1.718,
+    "range": 44.349,
+    "pan": 170,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "김영철길",
+    "road": 61,
+    "offsetM": 18,
+    "localXY": [
+      -40.576,
+      538.938
+    ],
+    "angle": 172,
+    "link": "https://map.kakao.com/link/roadview/37.41696866,126.98203211",
+    "redirect": "https://map.kakao.com/?panoid=1211802053&pan=1.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496025.0&urlY=1088221.0",
+    "pano": "1211802053",
+    "point": [
+      -40.0,
+      538.4
+    ],
+    "shift": 0.788,
+    "range": 54.104,
+    "pan": 172,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": 0,
+    "localXY": [
+      -70.979,
+      489.597
+    ],
+    "angle": 97,
+    "link": "https://map.kakao.com/link/roadview/37.41652404,126.98168877",
+    "redirect": "https://map.kakao.com/?panoid=1211803130&pan=159.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495946.0&urlY=1088105.0",
+    "pano": "1211803130",
+    "point": [
+      -71.6,
+      492.0
+    ],
+    "shift": 2.482,
+    "range": 39.457,
+    "pan": 101,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": -9,
+    "localXY": [
+      -72.106,
+      480.668
+    ],
+    "angle": 84,
+    "link": "https://map.kakao.com/link/roadview/37.41644359,126.98167606",
+    "redirect": "https://map.kakao.com/?panoid=1211803133&pan=189.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495945.0&urlY=1088080.0",
+    "pano": "1211803133",
+    "point": [
+      -72.0,
+      482.0
+    ],
+    "shift": 1.336,
+    "range": 39.289,
+    "pan": 86,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": 9,
+    "localXY": [
+      -72.957,
+      496.499
+    ],
+    "angle": 106,
+    "link": "https://map.kakao.com/link/roadview/37.41658622,126.98166642",
+    "redirect": "https://map.kakao.com/?panoid=1211803130&pan=159.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495946.0&urlY=1088105.0",
+    "pano": "1211803130",
+    "point": [
+      -71.6,
+      492.0
+    ],
+    "shift": 4.699,
+    "range": 39.457,
+    "pan": 101,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": -18,
+    "localXY": [
+      -73.234,
+      471.739
+    ],
+    "angle": 72,
+    "link": "https://map.kakao.com/link/roadview/37.41636313,126.98166334",
+    "redirect": "https://map.kakao.com/?panoid=1211803137&pan=194.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495940.0&urlY=1088056.0",
+    "pano": "1211803137",
+    "point": [
+      -74.0,
+      472.4
+    ],
+    "shift": 1.012,
+    "range": 43.009,
+    "pan": 73,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": 18,
+    "localXY": [
+      -81.585,
+      499.06
+    ],
+    "angle": 106,
+    "link": "https://map.kakao.com/link/roadview/37.41660928,126.98156894",
+    "redirect": "https://map.kakao.com/?panoid=1211803126&pan=110.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495927.0&urlY=1088121.0",
+    "pano": "1211803126",
+    "point": [
+      -79.2,
+      498.4
+    ],
+    "shift": 2.475,
+    "range": 48.349,
+    "pan": 106,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": -28,
+    "localXY": [
+      -76.144,
+      462.216
+    ],
+    "angle": 62,
+    "link": "https://map.kakao.com/link/roadview/37.41627732,126.98163049",
+    "redirect": "https://map.kakao.com/?panoid=1211803141&pan=195.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495933.0&urlY=1088032.0",
+    "pano": "1211803141",
+    "point": [
+      -76.8,
+      462.8
+    ],
+    "shift": 0.878,
+    "range": 49.174,
+    "pan": 63,
+    "blocked": []
+  },
+  {
+    "id": "B_3969",
+    "name": "과천대로7마길",
+    "road": 1661,
+    "offsetM": 28,
+    "localXY": [
+      -91.171,
+      501.906
+    ],
+    "angle": 106,
+    "link": "https://map.kakao.com/link/roadview/37.41663491,126.98146065",
+    "redirect": "https://map.kakao.com/?panoid=1211803122&pan=108.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495904.0&urlY=1088129.0",
+    "pano": "1211803122",
+    "point": [
+      -88.4,
+      501.6
+    ],
+    "shift": 2.788,
+    "range": 58.08,
+    "pan": 107,
+    "blocked": []
+  }
+]

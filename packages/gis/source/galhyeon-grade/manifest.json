@@ -1,0 +1,90 @@
+{
+  "asOf": "2026-12-16",
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "reportSHA256": "ef23f27f79b5e9768b637d65116e03aea94e4f5661ed6e5caafb2cbd670457d9",
+  "archive": {
+    "name": "public.zip",
+    "sha256": "7d7b1b39f36d4d6e979e5a5a9267d0643c5314a15cf8344fa601be42e87f75dd",
+    "size": 4095688,
+    "members": 57
+  },
+  "queryLists": {
+    "responses.json": {
+      "sha256": "13a42ee5a394ea35c0d4d4c6ed25dcb7f93e16ff29d59f777e13a0afd32b3c40",
+      "count": 32
+    },
+    "extra.json": {
+      "sha256": "5a64088fd78a5dae3a5c754ec73446bbb0897ce8bf78fbff6932b3719cb6ae0a",
+      "count": 21
+    }
+  },
+  "shared": {
+    "cmr.json": {
+      "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=ATL03&version=007&bounding_box=126.973,37.405,126.986,37.414&page_size=300",
+      "sha256": "4e6b8a306405b870289c2f1bcbeb4d83e02178483e8630df5070c6ca64a94ad9",
+      "size": 723687
+    },
+    "schema.json": {
+      "url": "https://openaltimetry.earthdatacloud.nasa.gov/data/openapi/v3/api-docs",
+      "sha256": "26b3320c7d72bb42c047b6e3874affe742f52c440a862cfffcb7a3ff72cb37dc",
+      "size": 11978
+    },
+    "egm.bin": {
+      "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+      "sha256": "494599b92926fc558bdfebda419046aac00843301a5e1dfd03e2211cfbc6f45c",
+      "size": 262144,
+      "range": [
+        0,
+        262143
+      ]
+    },
+    "egm-data.bin": {
+      "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+      "sha256": "e248423a0c522c129737cf8ba84ba7d999589f178310f0cfbe0cff8e1c19bf2b",
+      "size": 161417,
+      "range": [
+        22319529,
+        22480945
+      ]
+    }
+  },
+  "sparseSize": 80585622,
+  "external": {
+    "notice.html": {
+      "url": "https://nsidc.org/data/user-resources/data-announcements/user-notice-isolated-portions-icesat-2-release-7-data-contain-errors-photon-geolocation-and-heights",
+      "sha256": "7d86c233fcec84536afda36f8cb2c829ec33028f81a7af9551961c340014f284",
+      "size": 70253,
+      "reason": "공지 페이지에 세션 관련 코드가 포함돼 링크만 남긴다."
+    },
+    "gaps.xlsx": {
+      "url": "https://zenodo.org/api/records/16944242/files/ICESat-2_TechRefTable_20250825.xlsx/content",
+      "sha256": "e8c79b1e449d4d0b2428642859626b626efa4e94a68a27925bbe579d50a0f238",
+      "size": 4493258,
+      "reason": "개인·기관 메타데이터가 포함될 수 있어 원본은 분리한다. 출처와 이용조건을 확인한 사본으로 재계산한다.",
+      "doi": "https://doi.org/10.5281/zenodo.16944242",
+      "license": "CC BY 4.0",
+      "sheet": "Rel007 Pointing Data Gaps"
+    },
+    "fab.tif": {
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E120-N40E130_FABDEM_V1-2.zip",
+      "sha256": "c9eab34603f3bc8200ba78c7f4a5224c57b4f2662f7cd4a13e462c02786de04b",
+      "size": 14408799,
+      "reason": "비상업적 이용 등 별도 조건을 확인해야 하는 전 지구 타일이다. 직접 재배포하지 않는다.",
+      "member": "N37E126_FABDEM_V1-2.tif",
+      "range": [
+        356342028,
+        370750826
+      ],
+      "memberCRC32": 4106285712,
+      "note": "현재 ZIP 안에 압축 없이 저장된 타일의 바이트 범위다. 원본이 바뀌면 파일 해시 검증에 실패한다."
+    },
+    "gcuc.pdf": {
+      "url": "https://www.gcuc.or.kr/File/Download/ad8b23ca3785298f54a4afb29e29e62d",
+      "sha256": "72a856947a95f6dae76c95298f24b971d6166b1fdfaaf232ce92e08bfd055b9a",
+      "size": 1495218,
+      "reason": "LH 설계도면으로 재배포 권한을 확인하지 않았다."
+    }
+  }
+}

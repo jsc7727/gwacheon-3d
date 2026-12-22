@@ -1,0 +1,294 @@
+{
+  "dateKST": "2026-12-16",
+  "version": 18,
+  "public": {
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site/",
+    "commit": "e609058e7fd5c72e71660999da21a48d49cef3dd",
+    "staticFiles": 434,
+    "staticBytes": 259382171,
+    "maxFileBytes": 13353199,
+    "testedSHA256": "8dfbcb2457fc1bce5089e3e3bccc7fc52521552d786dc53c53bd7872b4a79926",
+    "archiveSHA256": "da5dd82275056bf00368ddefbd2c1271613e10e28e9bdaa34479bb8aa904053d",
+    "cityPieces": 13,
+    "decodedBytes": 214913424,
+    "decodedSHA256": "243dc8e963498ea24ca0ca1971e8a5a48adde62b7c662c4a4bd7f5987a51fe77",
+    "compression": "zstd",
+    "compressedBytes": 92161077,
+    "anonymousFiles": 433,
+    "anonymousBytes": 259385362,
+    "anonymousBlenderFiles": 371,
+    "versionId": "appgprj_LOCAL~appgver_LOCAL",
+    "deploymentId": "appgdep_LOCAL",
+    "status": "succeeded",
+    "visibility": "public"
+  },
+  "gis": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750
+    ],
+    "bodies": 435,
+    "unmodifiedNodes": 9922,
+    "unmodifiedTriangles": 5680739,
+    "obstaclesAdded": 56,
+    "walkableCells": 2232620,
+    "checkedRoutes": 870,
+    "referencePairs": 16900,
+    "sha256": {
+      "Gwacheon.glb": "1711c04a5523a8f12abc75f9246b5ab36b6b844870f95c0c88fe75cf314e009a",
+      "map.json": "91119ef44b48d82c27dcd202ad0651fc44d37e143efc6d991b382a1def05449e",
+      "walk.json": "eb1041f72134e0e2ca1f9476d349148fd8aa506566efb4d24b18e721090ec20a",
+      "walk-grid.bin": "23b7213ea54ad2cba128086b3b08bbcf09761ae08bfcf40f50820b265f84b59a",
+      "stops.json": "4be4910c7b04a38d076beeb6b89de3f0df37bfe4f20aad513f1b0402af6a29e0",
+      "daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "Gwacheon-buildings.zip": "42f169f8fc1023a471255e33c06fa9e3881c2b35f00b5fba947328785fe23441"
+    }
+  },
+  "blender": {
+    "batch": "20261216-offices",
+    "revision": "r2",
+    "manifestSHA256": "89d50c0a5fa2bb84c8eca07596120d0cad43aa30ecb03ad5bbe19177cb5a1039",
+    "sourceDistrictSHA256": "ba4d9344964839d26a742ec63c94fbff42a770e8abcbbff9c205d60c447cc346",
+    "renderCount": 54,
+    "buildings": [
+      {
+        "id": "B_11551",
+        "address": "과천대로7길 33",
+        "titleHeightM": 68.89,
+        "estimatedGroundM": 51.4166,
+        "coordinates": [
+          197970.167,
+          534934.73
+        ],
+        "register": "1000000000000000737680",
+        "floors": 15,
+        "individualSHA256": "f0811d2f0be608ea3d1571a92e46c9f2028e1aa28b37e23bced689f8ffa9f7a6",
+        "reviewDecisionSHA256": "ff99eaea8153a4f50a1c08141a1a7473fc7bd4359e9fb400f0d79fd92fc78d48",
+        "renders": {
+          "renders/B_11551/dtech-a-lobby.png": "bf553a4e2b7fa95ee6e2f385d6b5ee74d9265ba236111da67c8b8cb5c2fbf2f5",
+          "renders/B_11551/dtech-a-retail.png": "e4980f9c800c598f0f34ff9d965a3e3c79867598b60d67103ce7fed8bb51eb4c",
+          "renders/B_11551/dtech-a-sign.png": "5c2bdf19b460024a47ba7e1b08e7427d6591c8ceb2a0e02d4e7daa22f3b75faa",
+          "renders/B_11551/dtech-a-whole.png": "e5aa3d42b53e8dcf992068a36555650b3a471ab8cded6f2ac3b636ae220b46f7",
+          "renders/B_11551/review-11551-rear.png": "32ddfad6843417778628f0ad195f8b09b1afb94474cd6a9795b9d9209ba39a02",
+          "renders/B_11551/review-11551-roof.png": "d9970877e87be765c611caae8fa4ffd17a00547bbca6296dc9d0856dea0bfc22",
+          "renders/B_11551/review-11551-side.png": "cfcb4211290e588e99332ee7b7a80a1b4a214749699b18c4ddbc0d173102d8d0"
+        },
+        "reviewedAt": "2026-12-16T06:39:17.212086+00:00",
+        "reviewNote": "디테크타워 북동 저층과 중정 로비, 상부 D TECH TOWER 표지에 한정했다. DL이앤씨 준공 사진과 2024년 게시한 중정·상가 사진, 카카오 1211808273(2026.6)에서 층간 흰 띠, 유리문 테두리, 저층 핀, 상가 간판 위치를 대조했다. 카카오 스카이뷰와 지붕도 비교했다. 상층 핀이 가로 띠와 만나는 범위, 로비 앞 조경·보행단차와 수목에 가린 입구는 추가 보완이 필요하다. 뒷면과 옥상 설비 치수는 확정하지 않았다.",
+        "sourceModule": "dtech_fronts",
+        "limits": "거리와 사진을 대조한 상가 개구부 및 글자의 정확한 폭·절대 좌표, 현재 영업 여부는 확인하지 않았다. 문 폭과 로비 중심, 손잡이·창틀 두께, 유리 색은 사진을 바탕으로 추정했다. 실내와 진입 경로를 확정하지 않았다.",
+        "releasedFile": "assets/B_11551-C_apHLLh.blend",
+        "releasedFileSHA256": "1e8f7b51059a6b21bec7673c9b7d9e4bd0c81110402cf067be9cfeba97ad3757",
+        "releasedBytes": 2052432
+      },
+      {
+        "id": "B_11552",
+        "address": "과천대로7길 33",
+        "titleHeightM": 68.89,
+        "estimatedGroundM": 49.7819,
+        "coordinates": [
+          198017.826,
+          534821.8
+        ],
+        "register": "1000000000000000737680",
+        "floors": 15,
+        "individualSHA256": "3c977abf1ec4e9ea58f11b48598920d54639b5e654e32d9776720d284717a34d",
+        "reviewDecisionSHA256": "91637a6f456a859fcdf347582a337a2ac238aff3e9f16a00484230793ab46b2b",
+        "renders": {
+          "renders/B_11552/dtech-b-lobby.png": "742ec37bc5eece38de476e83eebabe9d28c1b010c5e8242f0393c7af806bb42e",
+          "renders/B_11552/dtech-b-shop.png": "2eed3d06f91ca0de2c5fc6f63da96a8fb0c9d506f86d2717824354acdac78cda",
+          "renders/B_11552/dtech-b-whole.png": "89387d3b911f67c5fc05b7daf953979ed7019975e328dbba082e98d5829a660c",
+          "renders/B_11552/review-11552-rear.png": "d644db8d720bcc7db3e469a846b86b69dc2eae768f38e97d9fafbb88ce1de232",
+          "renders/B_11552/review-11552-roof.png": "e4e7a0e5edac3a19da074effbd46c2e17a177e38674472d6d1608855e7b1a93b",
+          "renders/B_11552/review-11552-side.png": "1f0749db0ca6dc12c3168ac6b1dcc9730b23029b2a139addd1e06a5e287f9a5d"
+        },
+        "reviewedAt": "2026-12-16T06:40:22.810231+00:00",
+        "reviewNote": "디테크타워 남쪽 동의 중정 로비와 수변 저층부를 DL이앤씨 준공 사진 및 2024년 공개 사진과 대조했다. 어두운 로비 프레임과 양문, 흰 수평띠와 기둥 사이 연속 유리, 꺾이는 지상 외곽과 위층 난간을 확인했다. 항공상 보이는 옥상 시설은 기존 구역을 유지했다. 유리의 반사색과 상층 반대편 창 간격, 중정 조경 및 연결통로는 세부 대조가 남았다. 수변 점포 상호는 보류했다.",
+        "sourceModule": "dtech_fronts",
+        "limits": "수변 건물의 개별 상호는 판독 보류했다. 조명 위치와 개수는 둥근 기단과 처마 사진을 참고한 추정이다. 문 폭과 로비 중심, 손잡이·창틀 두께, 유리 색은 사진을 바탕으로 추정했다. 실내와 진입 경로를 확정하지 않았다.",
+        "releasedFile": "assets/B_11552-BcnntE1P.blend",
+        "releasedFileSHA256": "ece9cecb6faa2cb4d9d36879e128dc508e2d51cdc8bb118f44a91206ee90b44a",
+        "releasedBytes": 1864570
+      },
+      {
+        "id": "B_12091",
+        "address": "과천대로7나길 48",
+        "titleHeightM": 31.0,
+        "estimatedGroundM": 59.5362,
+        "coordinates": [
+          197909.976,
+          535368.774
+        ],
+        "register": "1000000000000002290309",
+        "floors": 6,
+        "individualSHA256": "33b082279e0a5222f7c9f1ce8e9d8058ba0efeb4026187bf00d74d28606d5dee",
+        "reviewDecisionSHA256": "dbb3a5f97b5c5a1c2c3b5e57518ecc00894f1097d55a43e5f0663e1113eb902a",
+        "renders": {
+          "renders/B_12091/aurora-bend.png": "fbf25d3623eef01343365ebac176caf5fbc71aeb9cb332712c5fa6c27d2b8f86",
+          "renders/B_12091/aurora-gate.png": "500c2deafaafb74fb7f781b9a1bda6c519e012436473448b0487b2a6ed3a0f8f",
+          "renders/B_12091/aurora-north-close.png": "744f4d0eb52b6494950b66734bb20688ca0506c4059f8c50f749d56e019e78a7",
+          "renders/B_12091/aurora-portico.png": "8e7ec213f421ca86ae62aa1ba14248346a6a11eeeb7a26b13e2740b8205021f1",
+          "renders/B_12091/aurora-west-glass.png": "d749e6f971f1926d524aa81a89ad42ec87d9501e1f99b94aefb02c66faf27e41",
+          "renders/B_12091/aurora-west-passage.png": "fdd7c1c1b9ec8b6df9fb0db4d9a904e047430e6a3e4042cd036267a69b6a77b1",
+          "renders/B_12091/review-12091-rear.png": "edb04aa29a93e40a9fe2c4bb865f43149c8eb07836178db73c29e311a64ed372",
+          "renders/B_12091/review-12091-roof.png": "38accfdb590d9906c18c7edc4f71243af98c81f8dfca8998f367df632ef0d24c",
+          "renders/B_12091/review-12091-side.png": "681b44d6755d9c450d2317792aedece8e2f404ed0ab0ff44fe5a60559531f530"
+        },
+        "reviewedAt": "2026-12-16T06:45:07.023087+00:00",
+        "reviewNote": "KOTITI의 공개 사진과 2026년 6월 북측·동쪽·서쪽·남측 카카오 4개 촬영점을 대조했다. 흰 루버가 짙은 유리 위에서 방향을 바꾸는 구간, 남측 원기둥과 북측 사각 기둥, GATE 2 표기와 서측 출입문 유리 구획을 확인했다. 담과 나무 뒤 위치와 통로 용도, 내부 통행 가능성은 확정하지 않았다. 중정 평면과 태양광 위치는 스카이뷰에서 비교했으나 실제 단차와 개별 설비 높이는 추정이다.",
+        "sourceModule": "aurora_front",
+        "limits": "주출입구와 AURORA SQUARE 표지의 정확한 위치, 차량과 보행자의 통과 여부는 단정하지 않는다. GATE 2는 관찰한 글자이고 차도 연결은 생략했다. 모형은 기존 건물 외곽선 앞에 깊이 차가 있는 마감과 기둥을 추가했다. 필로티 안쪽 통로는 뚫지 않았다. 기존 지하 정원 대체면의 높이와 옥상 9개 구역을 유지했다. 기둥 단면·수량과 간격, 핀 비틀림과 색, 조명, 계단 높이, 난간 높이와 위치는 추정이다. 야간 점등을 낮 표면에 적용하지 않았다. 서측 루버의 가로·세로 치수와 날개 수, 통로 폭, 출입부의 유리문 분할과 손잡이는 추정이다. 서쪽에는 표기를 추가하지 않았다.",
+        "releasedFile": "assets/B_12091-J14wsmgS.blend",
+        "releasedFileSHA256": "dd505aea546121bbb0935c7f91a8a6eda51de687dcae9f9fcfbf2a388b214797",
+        "releasedBytes": 3513225
+      },
+      {
+        "id": "B_12873",
+        "address": "과천대로7나길 34",
+        "titleHeightM": 32.43,
+        "estimatedGroundM": 59.9253,
+        "coordinates": [
+          198103.798,
+          535336.065
+        ],
+        "register": "1000000000000004460135,1000000000000004460158",
+        "floors": null,
+        "individualSHA256": "c402a7c28e27b1b243e8ed0bde781cc520f51e894536a2c023d9c9bb44bda943",
+        "reviewDecisionSHA256": "c66f22272da0ea3d8778616ce78dbf4097d4152e729673f515b6d2d9e26cf365",
+        "renders": {
+          "renders/B_12873/gabia-arcade.png": "42e6d787768d169ed87e14e8de5ef299a770acb3209d223ffe9966952002333a",
+          "renders/B_12873/gabia-full.png": "4b92843419d6a0f6defde893ecb94c41bae89b59f429033cb640be062236bc58",
+          "renders/B_12873/gabia-lobby.png": "38e77ed29f110fbe3b9d5f45fd773f12ff49d145e749a6eaceb09466eb3f2a17",
+          "renders/B_12873/gabia-retail-side.png": "02c4bc5f639120524cfb7350b89f62f5fa7c7e9ccee50a4f2b75f4675ed63e2a",
+          "renders/B_12873/gabia-retail.png": "50fd6c1eeac12ec7df62f43159d4e919b211c60fa1ba94f56e83fa6a3a59d09e",
+          "renders/B_12873/gabia-service.png": "3230c7dafd12d3a424347a3f3e3c0077d96207ebf342242efd28e39ba51f7584",
+          "renders/B_12873/review-12873-rear.png": "10db842787858b692fa58042ae2bf0d87d143410a11d8b1e8badde73294daef5",
+          "renders/B_12873/review-12873-roof.png": "7e8c42ad6eace4175ca9449bae4f70caa2d481fd4be13d8501b1d5f0bbbcf8e7",
+          "renders/B_12873/review-12873-side.png": "8069fc5d777c96e962638914130d23f50074a1e1869a56f3de89d8d866882d25"
+        },
+        "reviewedAt": "2026-12-16T06:50:05.940901+00:00",
+        "reviewNote": "해안건축의 남측 전경과 로비 사진, 카카오 3408·3413·5362(2026.6), 스카이뷰를 대조했다. 가비아의 기둥과 밝은 유리문 틀, 상층 수직 핀 및 gabia, 1층 COMMA·상부 SOLDAM·주차 방향 표기와 서비스면 셔터·실외기 세 대를 확인했다. 수목 뒤의 계단과 조경, 필로티 후퇴 깊이·중정 내부 및 후면 출입구는 추정이다. 상호는 촬영 시점에 한정하고 세부 로고는 단순화했다.",
+        "sourceModule": "gabia_front",
+        "limits": "주소 도형 하나에 연결된 A동 6층과 B동 4층의 대장 높이는 각각 32.43m다. 층수를 합하지 않았다. 저층의 실내 후퇴 깊이, 정확한 기둥 수·간격, 자동문 종류·너비, 통로·계단·화단·간판과 실외기 위치는 추정이다. 기존 외곽선과 지붕 및 중정을 보존해 필로티의 깊이는 제한적이다. 내부 관통로·출입·차량 통행 가능 여부는 검증되지 않았다. 상호는 2026년 6월 관찰 기준이며 영업 여부를 나타내지 않는다.",
+        "releasedFile": "assets/B_12873-qj4lMqGM.blend",
+        "releasedFileSHA256": "c337b7fa521c54963f8dda948329308a5fa46d8c79c7c82a79002dfbdcb28f83",
+        "releasedBytes": 3805339
+      },
+      {
+        "id": "B_12651",
+        "address": "과천대로7나길 37",
+        "titleHeightM": 74.9,
+        "estimatedGroundM": 57.2093,
+        "coordinates": [
+          198019.104,
+          535241.718
+        ],
+        "register": "1000000000000003711242",
+        "floors": 15,
+        "individualSHA256": "c283e07b2fef2d33bce2d769ab14afa7305fd363501ca32a6d3c81a9170541e1",
+        "reviewDecisionSHA256": "6a650d450d9c910442faa8d93c04adcaeda5895b9e81c13fea804e1b74acf514",
+        "renders": {
+          "renders/B_12651/B_12651-1.png": "47698fc9befab0234857dcd477a119b2d54e60b3077ed3d8e2f3d74b92a2b760",
+          "renders/B_12651/B_12651-2.png": "2e666e8962353cfa1a18a53849adce93ac3ce1fe234c169c3722e5f8adf9a02a",
+          "renders/B_12651/B_12651-3.png": "13a67fa2d923385c44481903abbad461b71e47efd3385c6bb28152ca6f3f2a3c",
+          "renders/B_12651/review-12651-rear.png": "2c1f310c3253bad7f3837642bb16b455802cee87c787f542990ade13a0f142fe",
+          "renders/B_12651/review-12651-roof.png": "4193e0e087b78645d6ea6710cd09111019215f19a8548edee7b6903b78a5fdd5",
+          "renders/B_12651/review-12651-side.png": "fa3b55d93fd1f6fea1e1b943fc116e866e7f8639c6897fb4f20eb1860072dbee"
+        },
+        "reviewedAt": "2026-12-16T06:51:16.404096+00:00",
+        "reviewNote": "카카오 1211803450 정면 170°와 서단 205°(2026.6), 운영사 공개 사진에서 북측 저층의 흰 사각 현관과 수직창 7칸·4칸, THE M, CU 띠와 등촌샤브칼국수 글자를 확인했다. 왼쪽 진입부와 차도 사이 공간과 현관 하단을 비교했다. 옆 고층의 그림자로 렌더가 어둡다. 상부·측면·옥상은 기존 형상을 유지했으며 뒤창, 작은 광고와 실제 통행은 확인 범위에서 제외한다.",
+        "sourceModule": "the_m_front",
+        "limits": "2024년 임대 안내의 실제 전경 사진과 2026년 거리 영상을 나눠 보았다. 촬영일이 명시되지 않은 사진의 글자와 현재 입점 상호를 섞지 않았다. 점포 사이 벽·출입부 위치, 창 너비, 재질·조명과 바닥의 접합은 추정이다. 왼쪽 통로는 용도와 내부를 확인하지 못해 어두운 입면으로만 처리했다. 가려진 식재와 영업 상태는 미확인이다. 동서측과 남쪽 후면은 기존 추정이다.",
+        "releasedFile": "assets/B_12651-tIhvir7D.blend",
+        "releasedFileSHA256": "7eff1b0f1a09ad7c49f77ac9c5fafae2d8f67f2f9b8768a116451c1f197d5916",
+        "releasedBytes": 477595
+      },
+      {
+        "id": "B_12851",
+        "address": "과천대로7나길 9",
+        "titleHeightM": 67.34,
+        "estimatedGroundM": 53.8547,
+        "coordinates": [
+          198056.844,
+          535088.943
+        ],
+        "register": "1000000000000004158064",
+        "floors": 15,
+        "individualSHA256": "f086f1aa5f878079c32b89686c1eff4018ce78d08ae72201e54749c0651b98ed",
+        "reviewDecisionSHA256": "3216d8dbf10cf7d5d00ce61c777c6bdab8be4cbbbfc65fefbbbe380d4ee6e93c",
+        "renders": {
+          "renders/B_12851/dx-arcade.png": "5fdcfb1b7c9ac27e61a4fd839dbb7fb016903aa62e16349f135640659ec41a29",
+          "renders/B_12851/dx-entrance.png": "73eb50757258d2b059cd6dda085771f2b28f3f54ef42dcdfea54e50be2d51100",
+          "renders/B_12851/dx-retail.png": "88cf95b9d4190a50e3be606b8762cdfc285a9bc440f8ce42ffe044ef2860509e",
+          "renders/B_12851/dx-southeast.png": "fa77adb2fdbd34dc533c2baef012c6f9f39ce2632ef1c915a3404d687feab0e8",
+          "renders/B_12851/dx-west-fins.png": "75acfc1604913ae4f47d37cec818884eb9f4f868cabc1b0fd02b5250401ac7de",
+          "renders/B_12851/review-12851-rear.png": "4b4551b9e429d7dad784cf4b751fcbe5e2471684b1e36954b1162bf47ee5a76c",
+          "renders/B_12851/review-12851-roof.png": "1c6e711fef2be668faef2e8f609a9f8ab240e5c5405a21972a9e69b784846e27",
+          "renders/B_12851/review-12851-side.png": "dcaa214336ba83ab43055fb242e89ab0ca1b37465ca88b006e408e11ddfca4c7"
+        },
+        "reviewedAt": "2026-12-16T06:53:17.896537+00:00",
+        "reviewNote": "디지털데일리 공개 사진과 북측 175°·동측 247°·남동측 313°와 323°(카카오 2026.6)를 대조했다. DXTOWER 표찰, 두 지주와 차양, 북측의 거북재한의원·공통 상가창, 2~4층 흰 석판 격자와 상부 짙은 청색 유리띠를 비교했다. 나무·이웃 동이 가리는 면과 현관의 하단 계단, 간판 바로 뒤 조명·서단 유리핀과 옥상 기계실 높이는 추정이다. 다른 상호는 보류했다.",
+        "sourceModule": "dx_front",
+        "limits": "동측 위치는 사진 구도와 가려진 저층부를 대조한 해석으로 확정하지 않았다. 출입문 간격, 캐노피와 기둥의 깊이, 금속 마감, 앞 계단 단수와 높이, 유리 반사색 및 북측 2층 기둥 수 등은 추정이다. 나뭇잎에 가려진 세부 구조와 동측 오른쪽 계단의 내부 동선은 재현하지 않았다. 기존 북·동측 모델과 옥상 다섯 관찰 구역을 보존했다. 남측 18칸 분할·층고·돌출 깊이와 서쪽 핀 6개의 수량·높이는 사진과 동측 비례에서 추정했다. 남동쪽에서 상부 표지가 보이지만 지붕 모서리의 정확한 설치면과 위치는 확정하지 않아 별도 글자를 추가하지 않았다. 옆 건물 JW 주차장 표지는 제외했다. 현재 입점 상태는 미확인이다.",
+        "releasedFile": "assets/B_12851-D-6IR6xo.blend",
+        "releasedFileSHA256": "355da3f518f18cd9b2a878b035ec9b93aa18147a811a0ccbd589ddee03adaa76",
+        "releasedBytes": 739519
+      },
+      {
+        "id": "B_12307",
+        "address": "과천대로12길 110",
+        "titleHeightM": 60.95,
+        "estimatedGroundM": 59.8612,
+        "coordinates": [
+          199159.212,
+          535053.836
+        ],
+        "register": "1000000000000002924726",
+        "floors": 12,
+        "individualSHA256": "e0426cc5bac24abb3d38b0d8e967a748a2615c740de119bd637c34949cd66121",
+        "reviewDecisionSHA256": "92dca8ce1a48edea108c96a4befa266fc07cdd2d6e9d9beb471d590c59261fda",
+        "renders": {
+          "renders/B_12307/B_12307-1.png": "b86cf28ea2d7046665da12e6a6e9cc8146eb89a3c1248048034bee5257595370",
+          "renders/B_12307/B_12307-2.png": "9779f0c3dd3448b3279e1b56355836ca0ba66efa83771b13225d66e0fa5094be",
+          "renders/B_12307/B_12307-3.png": "e3fd90984e9533bf5391c4a06fe9a73bf953de64ff56d7c7f6669f4fbca10df8",
+          "renders/B_12307/review-12307-rear.png": "f0979ef0699852056b8d3558151b347666a44280e89456f5615d82b7e1ac2889",
+          "renders/B_12307/review-12307-roof.png": "e87d57c2a622a9ffa6a715f44d0aa3a15f9814b45515e070ea3051989295144e",
+          "renders/B_12307/review-12307-side.png": "99936265d62cc2ff9c6015f00e6990e022c45bf276702e8dfdc0f0c7c60c7bf6",
+          "renders/B_12307/rfhic-colonnade.png": "ca1e220f1cac83bc109742c86df3200164c4498f82caf62a4a680c000247b8a8",
+          "renders/B_12307/rfhic-drive-daylight.png": "9b612e3153c89b5bee25dade7892ba50ed34b9f1ed24e8e2fe9da729a5d46b51",
+          "renders/B_12307/rfhic-garage.png": "6a828d403e4c4c4a9f0682b31829c6e98de7e9d49e4f9773682d993cbc0cc970"
+        },
+        "reviewedAt": "2026-12-16T06:56:51.126528+00:00",
+        "reviewNote": "카카오 1211805753의 182°·201° 및 5796의 304°(2026.6), 설계사 사진과 주소 자료를 대조했다. 본관 유리 하부와 수직 핀, 별관 GS25 위치와 제과점, 연결부·주차 표지 P와 IN을 확인했다. 깊은 그늘의 표시를 확인할 때만 별도 노출을 사용했다. 진입로는 외관만 표현했으며 현재 지표가 잔디로 이어진 부분과 출입 가능성은 보행 검증에서 제외한다. 남측은 이웃 동에 가린 구간이 있고, 별관 높이·옥상실 위치는 추정이다.",
+        "sourceModule": "rfhic_front",
+        "limits": "본관 출입문과 지하 진입구의 정확한 위치·경사 및 간판 치수·천장 간격·상가 경계는 추정이다. 항공 자료와 창 개수로 별관 높이를 실측하지 않았다. 출입구와 주차 방향은 외관 표현에만 사용하고 내부 통행은 열지 않았다. 본관 60.95m, 기존 별관 추정 높이 12.4m, 연결부와 걸음 경로, 기단·옥상 여덟 구역은 유지한다. 촬영일 이후 점포 존속 여부는 미확인이다. GS25 위치와 0.22m 돌출 보정은 모형의 간섭을 해소하기 위한 추정값이다. 현장 실측 치수가 아니다.",
+        "releasedFile": "assets/B_12307-B61wN54g.blend",
+        "releasedFileSHA256": "edf71fac46cb0cc69d20de2d836a56c7fd488c6eff0b3bc5d595e01071633e86",
+        "releasedBytes": 2322605
+      }
+    ],
+    "held": [],
+    "stageSHA256": "3cf141d22ddff0eab2f527069082ec17bc48b3e5658438ee3ea4ae27d0fcd2c9",
+    "masterSHA256": "e702ca0e3de9eb5635358fca32b9bdc46d84a6dae0c3f47c27bb1324f6a91ff8",
+    "reopenedScenes": 371
+  },
+  "checks": {
+    "individual.log": "74acd2c5d0cb0f4e98ed7e403439c80ce30784c1b3de2d325b96ed296cbb92b2",
+    "rivers.log": "7e683d4b1483e374cd1f2a45f9bb5301b69db58a301e68fc96572c227dd6a3cd",
+    "frontages.log": "c544514264619e7d0d29961db4850959c6ee59f78243c58425105279cd20b9fc",
+    "compare.log": "63a977fa933bc4375544f963e0d58f71a82bfdf4f45b75872b3b9f28188ad980",
+    "routes.log": "586a297af3e3a7512a5d001867d35a683f24345ec2e3a1bb01b74dc60220ed8b",
+    "public.log": "67bd67514b05ca760ab049aa4efc7105a9f8cf8452d0dd93c3cd2230194a1791",
+    "map-build.log": "e336e1fe590b86b26a3917c840325f3b218203c1a8f891d4f1d170e9744162ed",
+    "map-check.log": "7a02779a637c6fce947d6346fe17b8a047c79a06715b5705e44159017efc1b45",
+    "obstacles-new.log": "3e854d967f2618b4e6465501d0ffaea3d5edfed4cb00933b2c310e2720be2fbc",
+    "final-comparison.log": "63a977fa933bc4375544f963e0d58f71a82bfdf4f45b75872b3b9f28188ad980",
+    "regression.log": "46eabc62dd0b268c21a0802d242f8b2f4df6c08cfdaba0a4fed922638e66dc5d",
+    "roads.log": "52bcbd23aa5e127474cef4c50c97757c569a3ec8774bfd4f06427e6e148efaae",
+    "contact.log": "65dad91fe3d7ba438c24d19ed74d5eb8682b061f20f257223f7cf58c940b6c10",
+    "tested.json": "8dfbcb2457fc1bce5089e3e3bccc7fc52521552d786dc53c53bd7872b4a79926",
+    "compression.log": "74e86b50547a5fc4c805b4d5b4efa6695df9fc75c3bb8b031a0b3d249daedeeb",
+    "walk-first.log": "041f7f13e5dc84670d1283a822bd04e6f6266a44b86d622071c2e5b2ca50e4fb"
+  }
+}

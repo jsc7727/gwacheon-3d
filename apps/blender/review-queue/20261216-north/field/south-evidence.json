@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "approved": false,
+  "files": {
+    "4129010300108200007.html": "93a7ea741fe53dbedf332b6b5a7f39b99825123bc012928c67586ea2eda1d38c",
+    "4129010300108210007.html": "6e2794cba3d15e8e0b7c6a890a7cfe121c91c6c239b588f88b728d6a3c4de1c7",
+    "1514854.html": "87e1c067f685d02475151744b6af49f21ecc335db50d74ccbe5d4b2d2d193d3b",
+    "5299099.html": "59c3d15e3be80f423da52f8cdf47e5cd810343399bddc7308e826b613be15c4d"
+  },
+  "web": {
+    "TheSouth": "https://miraehousing.co.kr/index/view/5299099",
+    "lot16": "https://heyzip.kr/building/4129010300108200007",
+    "lot19": "https://heyzip.kr/building/4129010300108210007",
+    "address19": "https://tenant.zaritalk.com/real-residence-review/residence/building/1514854"
+  },
+  "gallery": [
+    {
+      "title": "DSC06741-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/wySd3ZNQFifCI2oV5g4DW3MdHJqTYTvvz4fG5ajIp1GhNA9uiz7QQBJZH9eMb1in6mBAEIRM8Tp5WHEVUB1cyIpKyYQaWKnxXgjv7P-1IPOFZ6N5c5H7EQ=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 2806369,
+      "sha256": "01fa0b67c030a9c8ad92f44916a0c31f4e6c40d810046691edbe29062ca4d796",
+      "observed": "남쪽 16 표찰과 전면 가로 벽돌, 2·3층 가는 분할창과 십자, 4층 2·3·3열 창, 박공과 돌출창",
+      "dateOriginal": "2025:03:17 18:30:41"
+    },
+    {
+      "title": "DSC06747-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/rhxqZ1cGH_DISTUP4IBBnzlI0X8v5OgRwNakmPlmlrFKycIj2NrBHIEZ9VBiJiohE-CXzrksdVjgdKLzMeZNNH7r-qnEaSDo_E8CYvW006m3T6pE8xAdoA=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 2381430,
+      "sha256": "c6dde113d59bd1864a5b90b495cb450beaf57a00d5a1d8b506a42a45d980f87b",
+      "observed": "금속 우편함, 하부 난간과 상단 등, 기둥 사선 보호대, 주차 천장과 필로티",
+      "dateOriginal": "2025:03:17 18:42:08"
+    },
+    {
+      "title": "DSC06725-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/n07zT6ANJRtIN2W2ZMNPLQmItlSV_hKIQDeRG7qCFUhrNmUbtdix-xKYZesI0nZzTfojER5orZ1SlAUADAS2gf0Q6ogTqTaFHkFtuqPQ9bcKkDJCEqqbcw=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 2347258,
+      "sha256": "e444e88ce3f24b963878a37bd38ba689b9aa0f8e84601666f01e8b961b24fdbe",
+      "observed": "화단을 향한 저층 접이식 긴 유리문과 캐노피, 벽등·하부등. 어두운 옆 건물이 왼쪽이므로 북면으로 추정.",
+      "dateOriginal": "2025:03:17 18:13:44"
+    },
+    {
+      "title": "DSC06639-Pano-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/_JtpbGrZpL1bCHz7At7qxu7izugpND3QF_HYo73gLutL7RGmTqUof9UTkTdGrH0krOjxhaobtg0fVG8YYA481mY32yAaMlj3vQB9sd-G_Yzkj-J5lgjHwSk=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 1525383,
+      "sha256": "d04227263acac6dbf4a68f8b0f1583d98e8156839c01212a4275363447c88dfb",
+      "observed": "실내 복층 사진. 외벽 치수에 적용하지 않음.",
+      "dateOriginal": "2025:03:17 17:41:15"
+    },
+    {
+      "title": "DSC06644-Pano-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/kT18_vKvtg9ZoQoc7m05FS-7Q_uNM0jfGb7U1IUTQt7NVUV4VBaj_Rw5qcMQfcFaYSg0ZZ8IvpSEsUMZCmuRxUcGFxENQQD41lemU66W6LqpfryJvCDs1g=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 1502200,
+      "sha256": "d1329fb17e198d82d93f8fcc9cab0e560d1528e2ea7b6e67386f6cc4f93ee40e",
+      "observed": "실내 복층 사진. 외벽 치수에 적용하지 않음.",
+      "dateOriginal": "2025:03:17 17:43:10"
+    },
+    {
+      "title": "DSC06642-Pano-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/n0UKtnznz1TmY6z5uPxmUkfk8g0OPVwHSTSQgjv8InRN70upqGPU0LkOkk7OrC_9Mk_cO9u0Q7ugVtQ-9smrI78c7gJ4mBrjDjXnNLiA5t6FoUx7sYOxUl0=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 1308321,
+      "sha256": "4460314fc5a323015ba7e72e3e10092ea6e9f82bb998fd4886fafaed42051da0",
+      "observed": "실내 복층 사진. 외벽 치수에 적용하지 않음.",
+      "dateOriginal": "2025:03:17 17:42:34"
+    },
+    {
+      "title": "DSC06657-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/wkki63zmTliavZqkvA0ANckidYHxiC5_fpVU5IPuYc7IMma6S8ZQP3z3dnyiC5W5LHjVKIy73nWdoEuQGrRVnNqDHYN5jguATHTePhM9qizyNJIL3diNqQ=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 843240,
+      "sha256": "99e28bec8def9fcbdc524571bc3f10c5976f94a8a821cac38d801f8be8d434b9",
+      "observed": "다락 내부의 삼각 천장만 확인",
+      "dateOriginal": "2025:03:17 17:48:40"
+    },
+    {
+      "title": "DSC06660-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/-Lghb0GhHIL9Fi_pc06J0uNb7xkgyPciJEmUUtfTebO8uKgaBg26qQijkZcrHvvDXbfMdcDideY9F1fjB6HZ7t6qUqqxRDnmcQMeVGcDiWFKVm05L0fnUg=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 1173069,
+      "sha256": "3f65bb32502ba7e85f3c3b5d03c8262edbbcbe0e0eb59a452e2354d5cf2bb5b8",
+      "observed": "다락 내부와 2칸 돌출창. 외벽 전체 깊이는 미확인.",
+      "dateOriginal": "2025:03:17 17:49:16"
+    }
+  ],
+  "plan": "screenings.json",
+  "method": "EPSG:5186, 도시 원점 198450/534750, 카카오 공식 링크의 회신 위치를 재조회했다. 벽 양 끝을 뺀 21개 시선의 차폐를 판정하고 카메라 지상 2.45m 가정과 지붕 65cm 아래를 별도 시험했다. 수목·차량·사진 판독은 제외한다. 19호 특정 외관의 공식 사진은 미확보이며 16호 자료와 구별한다.",
+  "sourceHashes": {
+    "south-houses-review.json": "d66cd950743c1362fbfc9ec731a972f3d00dd181c52229d045ee9e5b513bf91f",
+    "../../apps/blender/south_houses.py": "d83fc8232389a4bae5d22fbf96e0073370dacdcca32aa49761ef6bf5f5be1e73",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "../assets/map.json": "abc7847fedf40214aae61880b9bb4d5163fcf20b181de9ee5f4ff269bcf93089",
+    "source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+  }
+}

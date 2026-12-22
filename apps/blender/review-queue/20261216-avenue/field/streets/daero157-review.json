@@ -1,0 +1,781 @@
+{
+  "B_3113": {
+    "view": "과천대로 157 티스테이션 과천청사점 북동쪽 정비칸·박공과 북서쪽 가림막, 남동쪽 긴 광고판 일부",
+    "scope": "visible",
+    "date": "2026-04 네이버 · 2026-06 카카오 · 2026-07~08 공개 방문 사진",
+    "url": "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://service.mycle.co.kr/v2/place/7x9n8",
+    "sign": "T Station · 티스테이션 수입차 특화점 · 수입·국산차 타이어/경정비 서비스 제공 · 과천청사점 · 157 · 과천대로",
+    "note": "기존 T Station과 티스테이션 수입차 특화점 문구, 검은 간판대와 주황 차양을 유지했다. 대로 건너편의 긴 광고와 가일로 쪽 실제 작업장을 구분했다. 북동향 정비동은 너비 약 6.782m인 간판 벽과 왼쪽 약 3.240m의 물러난 면이 이어진다. 5분할 유리와 골강판·원형 T, 차양 하부의 보와 주황·검정 띠, 왼쪽 리프트 틀과 오른쪽 금속 발판 두 줄·타이어·157번 표찰을 표현했다. 가일로 8의 애니카랜드와 중앙로 422의 과천점은 다른 시설이다. 집품 재게시 자료의 1층 계단실·창고·화장실 27.89㎡는 정비 공간 전체 면적으로 해석하지 않았다. 북동면 박공의 넓은 판재와 겹친 외곽선, 돌출 문자 뒤 세로 줄, 차양 가운데 밝은 덮개와 양단 지지대를 분리했다. 남동면 광고는 한 개의 두드러진 은색 휠과 왼쪽 어두운 군집, 아래 밝은 띠의 주황색 구간을 반영했다.",
+    "limits": "확인한 간판은 2026년 6월 거리 영상과 7·8월 방문 사진을 따랐다. 일부 작은 표지·운영시간·전화번호·차량·제조사 로고와 광고 사진은 복제하지 않았다. 광고 속 차량과 타이어 표현은 단순한 윤곽이다. 하부 개방부는 실제 건물 도형의 닫힌 본체를 보존한 얕은 외장과 음영이며 실내 공간과 정비 동선을 열지 않았다. 보이는 발판·천장 보·리프트 프레임·가림막은 외관용 추정이다. 적재 수량과 위치는 바뀔 수 있다. 이 주소로 확인되는 치수 있는 준공도·입면도는 찾지 못했다. 남동쪽 타이어 군집의 경계, 주황 구간 폭, 북동쪽 겹처마 수와 차양 오른쪽 지지대의 정확한 형상은 추정이다. 광고 글자나 브랜드 표장을 추가하지 않았다.",
+    "rearEvidence": "북서쪽 전면부의 큰 가로창과 뒤쪽 작은 창, 측면 가림막을 표현했다. 남동쪽은 대로 건너에서 구분되는 광고판의 위치와 타이어 도안·하부 띠만 표현했다. 글자와 가려진 저층은 보류했다. 남서쪽 후면과 인접 건물 뒤에 가려진 설비·창 위치는 기존 추정 표현을 유지했다.",
+    "roofPhoto": "대장 일반철골구조와 기타지붕(철골경사슬라브), 원래 경사지붕과 용마루를 유지했다. 거리와 공개 사진에 보이는 중앙 박공은 도로 쪽의 외장 테두리와 창으로 표현했다. 도형과 영상상 전면 돌출 크기·경사 차이는 미확인이다. 공중 설비를 추가하지 않았다.",
+    "otherViews": [
+      [
+        "북동쪽 박공과 5분할창·검은 광고판",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "정비칸과 오른쪽 바닥 발판·157번 명판",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동측 흰 판재와 정비시설",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=KAhTd7NQT_nHkdNzs8DVKA,207,2,90,0,0,Float"
+      ],
+      [
+        "대로 건너 남동쪽 긴 광고판과 가려진 낮은 지붕",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729322&pan=313&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "맞은편 장변의 판독 한계 대조",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=PvGGdLc-CVBTi5rZzw23pg,313,14,90,0,0,Float"
+      ],
+      [
+        "마이클 과천청사점 주소 및 정비칸 사진. 다른 시점의 광고는 제외",
+        "사진 촬영월 미확인",
+        "https://service.mycle.co.kr/v2/place/7x9n8"
+      ],
+      [
+        "재게시된 층별개요와 필지. 배치도 치수 미확인",
+        "2026-12-16 열람",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-14-4/jxsc3n"
+      ],
+      [
+        "새주소건물 도형과 건물 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도 갈현동 14-4 일대",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성지도 위치 참조. 용마루 추정",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135796.866,4497240.148,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참조. 설비 판독 보류",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496464&urlY=1087931&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "북동 정면의 회색 골강판, 박공 아래 5분할 유리, 검은 광고판과 주황 차양. 사진상 건물 오른쪽에 타이어 적재와 경사 가림막이 보인다.",
+        "2026. 8. 11. 게시",
+        "https://blog.naver.com/fmfaith/224375629871"
+      ],
+      [
+        "오른쪽 정비칸의 평행한 금속 진입판 두 개와 안쪽 은색 문, 천장 보와 원형 조명.",
+        "2026. 8. 24. 게시",
+        "https://blog.naver.com/shr6148/224388539105"
+      ],
+      [
+        "수입·국산차 타이어/경정비 서비스 제공 문구, 강판 차양 전면에 반복된 검정·주황색과 양쪽의 진입 형태.",
+        "2026. 7. 21. 게시",
+        "https://blog.naver.com/motortrendy/224352626213"
+      ],
+      [
+        "오른쪽 상부 측면 큰 창의 반사, 금속 물받이와 하단 삼각 가림막 안쪽 타이어.",
+        "2026. 8. 10. 게시",
+        "https://blog.naver.com/vintagy/224374013271"
+      ],
+      [
+        "왼쪽 기둥에 달린 판의 위쪽 주황 띠와 밝고 어두운 영역. 작은 영업시간은 옮기지 않았다.",
+        "2026. 8. 14. 게시",
+        "https://blog.naver.com/rjajsdjfrnf/224378706262"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://blog.naver.com/fmfaith/224375629871",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTFfODMg/MDAxNzg2NDUwMDM5NDg4.QANnfvQDEZomE_UENT5uq4Ukh8mpHIX2zcxsj9aH5uIg.DRbzfRQM-bFp-1tDkoeoDaoj-pR9GfEuNIRTg1YLsZkg.JPEG/IMG_8200.JPG?type=w800",
+        "posted": "2026. 8. 11.",
+        "ordinal": 2,
+        "sha256": "6e31235c6b7fd59c77e8ef959ac9ee061244ce73ebdc7de45a8ebc1b80847c37",
+        "bytes": 110101,
+        "observed": "북동 정면의 회색 골강판, 박공 아래 5분할 유리, 검은 광고판과 주황 차양. 사진상 건물 오른쪽에 타이어 적재와 경사 가림막이 보인다."
+      },
+      {
+        "url": "https://blog.naver.com/fmfaith/224375629871",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTFfMjg4/MDAxNzg2NDUwMDQ0NzM2.Gge-pYtzUERwSKW310FFbP0VVYX7YCe4o4ZV4ZD5udQg.yaspyLs6-Kq52nxLoAgdro60OB3dXsVt9o5qS7mmVE0g.JPEG/IMG_8254.JPG?type=w800",
+        "posted": "2026. 8. 11.",
+        "ordinal": 3,
+        "sha256": "9f968f9c0cee0cc9dbae74055e6fbec284c2646987e264893ccf58badda56a5a",
+        "bytes": 122599,
+        "observed": "차양 하부 반복 지지대와 중앙 매입 등·옆면으로 꺾이는 흰 빗물관, 오른쪽 기둥 아래 명판."
+      },
+      {
+        "url": "https://blog.naver.com/fmfaith/224375629871",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTFfMjEz/MDAxNzg2NDUwMDQ0OTg3.jBr7IRumIKsyj6vuzFOsfUsLpsOJuJoiiomgyryraVMg.OUAbVNHbvgQEaNfJOMNqRHcyQ8inMBo7bZoFtJwru6sg.JPEG/IMG_8256.JPG?type=w800",
+        "posted": "2026. 8. 11.",
+        "ordinal": 4,
+        "sha256": "fd3ea0a86ca5a32d0e8fcfea6cbbd8f0ca134fd51171d14af374d90d959d15e1",
+        "bytes": 71075,
+        "observed": "오른쪽 검은색 도로명 표찰의 157과 과천대로. 작은 행의 주소 표시는 모델에서 생략했다."
+      },
+      {
+        "url": "https://blog.naver.com/shr6148/224388539105",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjQ4/MDAxNzg3NDg5MzE5OTgz.pZdhRF_ZKwE_y_Js7Oh7OCR770_n6i8MWaV6mMx3xpMg.q3E8z39QFlDNorxX17eC8V1u-ubDtd3R1RfKFl2FNEAg.JPEG/IMG%EF%BC%BF2596.jpg?type=w400",
+        "posted": "2026. 8. 24.",
+        "ordinal": 2,
+        "sha256": "2f05deaa04078d458873c20abcc192f0177fa1d3c44153d9d660d7f9ef62b452",
+        "bytes": 60740,
+        "observed": "오른쪽 정비칸의 평행한 금속 진입판 두 개와 안쪽 은색 문, 천장 보와 원형 조명."
+      },
+      {
+        "url": "https://blog.naver.com/shr6148/224388539105",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfNSAg/MDAxNzg3NTQ2NjA0NjAy.7rIWEg7BCzSj54sx5B3egzt5VeNSL7BAeN4cGrRjyzIg.I161GIgmwr8hpgYgK0HJ_5p8SE1pyAkuM8VRT2S3Qeog.JPEG/SE-21DBDE13-AFEE-4DC6-AE29-F23ED0075185.jpg?type=w400",
+        "posted": "2026. 8. 24.",
+        "ordinal": 3,
+        "sha256": "09747a04b93876c09e05585e9d25f2947a624d412f31bc88e30592aa57a3b0c0",
+        "bytes": 60705,
+        "observed": "왼쪽 기둥의 위쪽 밝은색·아래쪽 회색 판과 검은색 리프트 문틀."
+      },
+      {
+        "url": "https://blog.naver.com/motortrendy/224352626213",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjFfMTAx/MDAxNzg0NTYwNDE4MjA0.RaCijCFMKzZ2xEVcfxz254GooDjyOgGgd_7Eq7kuatAg.wWFWnyGY3sg5j-6qTWKDx1mHVL7tQgUIxXZOQsZubesg.JPEG/%EA%B3%BC%EC%B2%9C_%ED%8B%B0%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B3%BC%EC%B2%9C%EC%B2%AD%EC%82%AC%EC%A0%90_%EB%A7%A8%ED%88%AC%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C004.jpg?type=w800",
+        "posted": "2026. 7. 21.",
+        "ordinal": 2,
+        "sha256": "2f0c8a670dcd5079612c63fe8d5932299039ed6de99ca77d5bdb7355ea68524a",
+        "bytes": 114825,
+        "observed": "수입·국산차 타이어/경정비 서비스 제공 문구, 강판 차양 전면에 반복된 검정·주황색과 양쪽의 진입 형태."
+      },
+      {
+        "url": "https://blog.naver.com/vintagy/224374013271",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTBfMTMx/MDAxNzg2MzQyMTk1MTYx.L_yXmLFYVFkJXW7jmlXzLjEtHctgE6iejURI1wspkmMg.ul5sJ9_7oKM4kle8hyHJdYjlRE3-1uvB9nku-6tTI5Mg.JPEG/SE-841bb974-9480-11f1-b20a-899033555bac.jpg?type=w800",
+        "posted": "2026. 8. 10.",
+        "ordinal": 2,
+        "sha256": "2518dd27ec3d1566dbabd3827c399594a143893a8e0d45fda805287c58e96265",
+        "bytes": 88106,
+        "observed": "오른쪽 상부 측면 큰 창의 반사, 금속 물받이와 하단 삼각 가림막 안쪽 타이어."
+      },
+      {
+        "url": "https://blog.naver.com/vintagy/224374013271",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTBfMTk3/MDAxNzg2MzQxNzY5OTEy.4-07b7_Jez9Nd5f64d3IkiqUSpt1Et14cLpXybQRxOEg.rUlkXkMTsMhQ76m0QhmCy78Ti3xd97W_kMS6EXL9z4Qg.JPEG/900_20260810_112514.jpg?type=w800",
+        "posted": "2026. 8. 10.",
+        "ordinal": 3,
+        "sha256": "d87374672bbacac8c63fa7e51ddf0a9d25cd1653c49b45a781baf1becc429095",
+        "bytes": 61603,
+        "observed": "박공 아래 유리창의 꺾임과 세로살, 광고판 오른쪽 끝 원형 표식과 차양 하부."
+      },
+      {
+        "url": "https://blog.naver.com/rjajsdjfrnf/224378706262",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTRfMTk2/MDAxNzg2NjkzNTQzOTQ4.3R65ibyhxEOWnyX7CLNRsXnFwtMegPMLVnT09zMF-usg.JWsvJRbYd2WnHwfu_RZODVPFOJ3C98WzdZBxsrgmB9og.JPEG/SE-02cd5524-97b2-11f1-820b-e5d2e5d0ff22.jpg?type=w400",
+        "posted": "2026. 8. 14.",
+        "ordinal": 3,
+        "sha256": "dc705bb44c65d6514e89f0586da78ccbb01bcbb9fc61f8393c1f51ea667e27b8",
+        "bytes": 46317,
+        "observed": "왼쪽 기둥에 달린 판의 위쪽 주황 띠와 밝고 어두운 영역. 작은 영업시간은 옮기지 않았다."
+      },
+      {
+        "url": "https://service.mycle.co.kr/v2/place/7x9n8",
+        "image": "https://macarong-media-v2-public.s3.ap-northeast-2.amazonaws.com/public/8df8b9d9e51d4f76a7c58aab438d11f953807637000faa031c63bc79b541200f.jpg",
+        "posted": "게시·촬영월 미확인",
+        "ordinal": 1,
+        "sha256": "838b887a94aa42d1836c0cfcb6a73d585bcce29c12301530b479208438c242af",
+        "bytes": 206158,
+        "observed": "같은 매장의 다른 시점 사진. 교육과정 및 전문매장 문구가 여름 사진과 달라 해당 문구와 전화번호는 채택하지 않았다. 박공창과 개방부 형태만 대조했다."
+      }
+    ],
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "표고 기준 55m와 기존 기단 60.7485m를 유지했다. 북동측 간판 벽에서 바깥으로 0.23m 떨어진 지점의 지면은 기단보다 약 0.25~0.38m 낮다. 낮은 판재·기둥과 좌우 발판 폭을 나눠 지표의 높이를 조회했다.",
+      "limits": "측량 지반고와 실제 작업장 바닥고가 아닌 지형 삼각망을 사용한 모형 추정이다. 금속 발판은 17mm, 일반 벽체 하단은 22mm를 지표 안으로 내렸다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "mockAudit": {
+        "surface": "frontage_grade 삼각망에서 벽·기둥 하단 표본 수치 검사. 문자·진입판·타이어 제외",
+        "samples": 3312,
+        "embedRangeM": [
+          0.02148,
+          0.0222
+        ],
+        "blenderChecked": false,
+        "scope": "r1 당시 기록. 현재 후보 수치 검사는 별도 numeric.json 참고."
+      }
+    },
+    "estimatesM": {
+      "garageHeader": 3.926,
+      "signCaseTop": 7.16,
+      "frontGablePeak": 10.783,
+      "clerestorySill": 8.212,
+      "awningDepth": 1.305,
+      "runwayWidth": 0.488,
+      "runwayLength": 1.712,
+      "tyreDiameter": 0.62,
+      "tyreStackPitch": 0.208
+    },
+    "obstacles": [
+      [
+        [
+          139.78827,
+          431.12567
+        ],
+        [
+          139.36351,
+          431.4043
+        ],
+        [
+          140.31514,
+          432.85503
+        ],
+        [
+          140.73991,
+          432.5764
+        ]
+      ],
+      [
+        [
+          138.4521,
+          432.00216
+        ],
+        [
+          138.02733,
+          432.28079
+        ],
+        [
+          138.97896,
+          433.73152
+        ],
+        [
+          139.40373,
+          433.45289
+        ]
+      ],
+      [
+        [
+          140.83519,
+          430.88023
+        ],
+        [
+          140.92081,
+          430.96732
+        ],
+        [
+          141.03324,
+          431.01501
+        ],
+        [
+          141.15536,
+          431.01605
+        ],
+        [
+          141.26858,
+          430.97027
+        ],
+        [
+          141.35567,
+          430.88465
+        ],
+        [
+          141.40336,
+          430.77222
+        ],
+        [
+          141.4044,
+          430.6501
+        ],
+        [
+          141.35862,
+          430.53688
+        ],
+        [
+          141.273,
+          430.44979
+        ],
+        [
+          141.16057,
+          430.4021
+        ],
+        [
+          141.03845,
+          430.40106
+        ],
+        [
+          140.92522,
+          430.44684
+        ],
+        [
+          140.83814,
+          430.53246
+        ],
+        [
+          140.79045,
+          430.64489
+        ],
+        [
+          140.78941,
+          430.76701
+        ]
+      ],
+      [
+        [
+          140.2996,
+          431.21601
+        ],
+        [
+          140.38522,
+          431.3031
+        ],
+        [
+          140.49765,
+          431.35079
+        ],
+        [
+          140.61978,
+          431.35182
+        ],
+        [
+          140.733,
+          431.30605
+        ],
+        [
+          140.82009,
+          431.22043
+        ],
+        [
+          140.86778,
+          431.108
+        ],
+        [
+          140.86881,
+          430.98588
+        ],
+        [
+          140.82304,
+          430.87265
+        ],
+        [
+          140.73742,
+          430.78557
+        ],
+        [
+          140.62499,
+          430.73787
+        ],
+        [
+          140.50287,
+          430.73684
+        ],
+        [
+          140.38964,
+          430.78261
+        ],
+        [
+          140.30256,
+          430.86823
+        ],
+        [
+          140.25486,
+          430.98066
+        ],
+        [
+          140.25383,
+          431.10279
+        ]
+      ],
+      [
+        [
+          136.80098,
+          433.34476
+        ],
+        [
+          136.8866,
+          433.43185
+        ],
+        [
+          136.99903,
+          433.47954
+        ],
+        [
+          137.12115,
+          433.48058
+        ],
+        [
+          137.23437,
+          433.4348
+        ],
+        [
+          137.32146,
+          433.34918
+        ],
+        [
+          137.36915,
+          433.23675
+        ],
+        [
+          137.37019,
+          433.11463
+        ],
+        [
+          137.32441,
+          433.00141
+        ],
+        [
+          137.23879,
+          432.91432
+        ],
+        [
+          137.12636,
+          432.86663
+        ],
+        [
+          137.00424,
+          432.86559
+        ],
+        [
+          136.89102,
+          432.91137
+        ],
+        [
+          136.80393,
+          432.99699
+        ],
+        [
+          136.75624,
+          433.10942
+        ],
+        [
+          136.7552,
+          433.23154
+        ]
+      ],
+      [
+        [
+          136.33864,
+          432.82044
+        ],
+        [
+          136.42426,
+          432.90753
+        ],
+        [
+          136.53669,
+          432.95522
+        ],
+        [
+          136.65881,
+          432.95626
+        ],
+        [
+          136.77204,
+          432.91048
+        ],
+        [
+          136.85912,
+          432.82486
+        ],
+        [
+          136.90682,
+          432.71243
+        ],
+        [
+          136.90785,
+          432.59031
+        ],
+        [
+          136.86208,
+          432.47709
+        ],
+        [
+          136.77646,
+          432.39
+        ],
+        [
+          136.66403,
+          432.34231
+        ],
+        [
+          136.5419,
+          432.34127
+        ],
+        [
+          136.42868,
+          432.38705
+        ],
+        [
+          136.3416,
+          432.47267
+        ],
+        [
+          136.2939,
+          432.5851
+        ],
+        [
+          136.29287,
+          432.70722
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "금속 진입판 왼쪽",
+      "금속 진입판 오른쪽",
+      "타이어 적재 1",
+      "타이어 적재 2",
+      "타이어 적재 3",
+      "타이어 적재 4"
+    ],
+    "obstacleBasis": "진입부 양쪽 금속 발판과 네 무더기의 타이어만 평면 충돌 후보로 두었다. 현재 공용 보행 시작·도착 지점에서 가장 가까운 장애물까지 약 2.025m다. 지번 경계 해석이나 대지 출입 권한을 나타내지 않는다.",
+    "lot": {
+      "municipalNumber": "3113",
+      "buildingCode": "4129010300100140004002645",
+      "originalLot": "갈현동 14-4",
+      "register": "11081100191920",
+      "unit": "",
+      "heightM": 11.08,
+      "groundM": 60.7485,
+      "footprintM2": 185.165,
+      "centroidEPSG5186": [
+        198585.713,
+        535172.377
+      ],
+      "floors": 2,
+      "currentParcelOverlapPercent": [
+        [
+          "14-4",
+          81.214
+        ],
+        [
+          "14-6",
+          12.013
+        ],
+        [
+          "14-12",
+          6.47
+        ],
+        [
+          "14-9",
+          0.302
+        ]
+      ],
+      "limits": "새주소 원도형과 현 지적도 14-4의 교집합은 도형 면적의 약 81.2%다. 대장 대지 면적은 269㎡, 지적 도형은 약 268.62㎡다. 기존 관리번호·등록 주소·원점·외곽을 유지하고 현 지적도에 맞춰 이동하지 않았다.",
+      "sha256": {
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "tstation-overview",
+          "Ground",
+          [
+            147.63,
+            443.41,
+            7.084
+          ],
+          [
+            141.693,
+            430.28,
+            10.472
+          ],
+          23,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "tstation-workshop",
+          "Ground",
+          [
+            143.3,
+            437.48,
+            7.088
+          ],
+          [
+            140.57,
+            431.41,
+            7.232
+          ],
+          20,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "tstation-157",
+          "Ground",
+          [
+            141.1,
+            437.61,
+            7.154
+          ],
+          [
+            137.728,
+            432.84,
+            7.025
+          ],
+          33,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "tstation-west",
+          "Ground",
+          [
+            131.635,
+            435.736,
+            7.457
+          ],
+          [
+            134.969,
+            430.93,
+            10.787
+          ],
+          20,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "tstation-gable",
+          "Ground",
+          [
+            145.28,
+            438.421,
+            9.476
+          ],
+          [
+            141.796,
+            430.63,
+            13.313
+          ],
+          28,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "tstation-daero",
+          "Ground",
+          [
+            164.734,
+            399.831,
+            6.598
+          ],
+          [
+            140.714,
+            418.98,
+            11.457
+          ],
+          46,
+          [
+            0.63,
+            -0.82,
+            1.118
+          ]
+        ],
+        [
+          "tstation-roof",
+          "Ground",
+          [
+            152.775,
+            442.228,
+            29.89
+          ],
+          [
+            135.713,
+            422.377,
+            15.586
+          ],
+          33,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ]
+      ],
+      "check": [
+        "기단과 본체, 지붕과 원래 간판 네 메시 보존 및 겹침 확인",
+        "다섯 유리창과 박공의 접합, 주황색 차양 하부의 보, 명판 157·과천대로의 가독성",
+        "왼쪽 물러난 면과 우측 삼각 가림막, 정비칸의 금속 진입판 두 줄과 적재 타이어 접지·차도 이격·보행 충돌",
+        "남동쪽 광고와 북동쪽 매장 구분, 미확인 후면 및 기계설비 생략",
+        "기존 네 간판 부품과 추가 마감의 간섭, 겹친 박공 외곽과 5분할 창, 북동측 차양과 남동측 큰 은색 휠·밝은 띠 분리"
+      ]
+    },
+    "fieldReview": {
+      "status": "candidate",
+      "reviewedOn": "2026-12-17",
+      "source": "20261216-avenue/r1",
+      "moduleSHA256": "de866af3142d5a681e78686ee4e0e9256e405ef2965c5793a79d823e85e7f328",
+      "reviewSHA256": "69e29bdbc0f0b83cd410424858dfe6f4367a4a220d841c3f5770393e84f02f38",
+      "views": [
+        {
+          "id": "av4-3",
+          "captureMonth": "2026-06",
+          "panoId": "1211805556",
+          "panDeg": 217.0,
+          "tiltDeg": -7.0,
+          "zoom": 0,
+          "url": "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "f779dfde9c09ea3a486a7a5a16d91a2986671c58b04a00f57446b3c3291c1886",
+          "observed": "북동쪽 정면. 큰 판재, 겹쳐진 박공선, 창 다섯 칸, 검정 간판과 허리띠 가운데 밝은 덮개"
+        },
+        {
+          "id": "av4-4",
+          "captureMonth": "2026-06",
+          "panoId": "1211805556",
+          "panDeg": 217.0,
+          "tiltDeg": 8.0,
+          "zoom": 0,
+          "url": "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "09342b77b9bb3b04baeb95acbf8813df5296556b9673a9fe701fe8d5a7382fb7",
+          "observed": "북동쪽 하부. 차양 양단과 왼쪽 사선 지지대, 타이어와 오른쪽 경사판 두 줄. 운영 시간은 보류"
+        },
+        {
+          "id": "av4-5",
+          "captureMonth": "2026-06",
+          "panoId": "1211729322",
+          "panDeg": 313.0,
+          "tiltDeg": -4.0,
+          "zoom": 0,
+          "url": "https://map.kakao.com/?panoid=1211729322&pan=313&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "956ae4f8cf41b89768219fe4c74bf775bce516ed0cb815d8803054ecb9283318",
+          "observed": "남동쪽 먼 시점. 검은 광고에서 두드러진 큰 은색 휠과 왼쪽 어두운 군집, 아래 밝은 띠와 주황 구간. 문자·수량은 미확인"
+        }
+      ],
+      "layers": [
+        "Facade",
+        "Glazing",
+        "Detail",
+        "Trim"
+      ],
+      "keep": [
+        "B_3113_Sign_Alu",
+        "B_3113_Sign_Brass",
+        "B_3113_Detail_Obsidian",
+        "B_3113_Detail_Ochre"
+      ],
+      "unchanged": "GIS 외곽·대장·기단·원점·기존 간판 keep·기존 지붕·설비와 r1 장애물 유지",
+      "newGlyphs": [],
+      "approved": false,
+      "applied": false
+    }
+  }
+}

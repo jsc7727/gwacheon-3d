@@ -1,0 +1,419 @@
+{
+  "B_8005": {
+    "view": "가일1로 26-12 메이플빌리지 제1동 북서단 정면과 뒤로 물리는 세 벽",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211802568&pan=126&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "",
+    "note": "카카오 1211802568의 126° / -11°와 네이버 IM7XwAJW-6ySfuBsqNaDRQ의 126° / 9°에서 적갈색 혼합 벽돌 하부, 살구색에 가까운 미색 벽돌 상부, 녹색의 좁고 긴 문과 흰 차양, 진갈색 세로판문 옆 붉은 배관을 구분했다. 수평 검은 난간과 오른쪽으로 상승하는 계단 난간을 분리했다. 위쪽의 작은 박공, 두 가로살이 든 검은 세로창, 가는 배수관, 목재 차양 아래 사각등과 문은 지도상 꺾이는 벽을 따라 표현했다.",
+    "limits": "대장 3층 10.83m와 기존 기단, 본체, 옥상은 유지했다. 공개 준공 입면도는 찾지 못했다. 계단의 단수·실제 진행 방향과 꺾인 벽마다 반복하는 개구의 폭·수, 안쪽 모듈의 배치는 보이는 반복 형태를 바탕으로 한 추정이다. 계단은 벽면의 얕은 부조다. 통행·문턱 좌표와 안내문, 보안 표시는 반영하지 않았다. 지적도는 404-7 전, 대장 대지면적 266㎡로 지목과 면적 차이를 건물 외곽에 적용하지 않았다. 지상3층과 지하 1층(소매점·주차장), 2017 준공 재게시. 토지대장 재게시 270㎡, 대장 대지 266㎡, 지적도 투영면적은 별도. 도로명이나 대장 지번은 해당 건물의 문자 간판 판독 근거로 쓰지 않았다.",
+    "roofPhoto": "원 대장의 철근콘크리트 지붕과 기존 옥상 형상은 유지했다. 살구색 기와가 보이는 처마와 작은 박공 전면만 대장 높이 아래에 추가했다. 기와의 정확한 단면, 지붕 안쪽 경사와 설비는 판독하지 않았다.",
+    "rearEvidence": "남동측 후면, 반복 구조 사이의 안쪽 출입부와 설비는 직접 확인되지 않았다. 기존 추정 입면을 유지한다. 가려진 26-8 및 뒤 건물로 외장이나 간판을 옮기지 않았다.",
+    "estimatesM": {
+      "retainingTop": 2.48,
+      "verticalWindow": [
+        5.016,
+        9.238
+      ],
+      "awningHeight": 4.617,
+      "guardHeight": 0.961,
+      "stairProfile": [
+        2.482,
+        4.214
+      ],
+      "gableFaceTop": 10.786
+    },
+    "groundFit": {
+      "basis": "기단 추정 표고 65.8758m 고정. 북서쪽 벽에서 0.21m 바깥 지표는 기단보다 좌·중·우 약 0.877·0.910·1.043m 낮다. 문과 혼합 벽돌 밑단을 지표에 맞췄다. 계단은 벽 부조로만 표현했다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "limits": "현장 실측 대지 조성고가 아니다. 꺾이는 벽 끝에서 상부 포장과 하부 기층 전환을 9mm 이내 끝 구간에 나누어 표현했다. 순차 검수 때 재확인한다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 북서측 126° / 9°",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IM7XwAJW-6ySfuBsqNaDRQ,126,9,90,0,0,Float"
+      ],
+      [
+        "과천시 새주소건물 외벽 좌표",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도 대조",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성 위치 비교용 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135291.736,4497644.689,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 비교용 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495460&urlY=1088732&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "도로명과 건물관리번호 재게시 대조",
+        "2026-12-16 확인",
+        "https://findby.co.kr/details/13840-412903195001-st-652b1eef8c641f9e3893e2de"
+      ],
+      [
+        "지번 및 층별 용도 재게시 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300104040007"
+      ]
+    ],
+    "lot": {
+      "pnu": "4129010300104040007",
+      "parcel": "갈현동 404-7 전",
+      "register": "11081100187072",
+      "main": 26,
+      "sub": 12,
+      "roadCode": "412903195001",
+      "registryAreaM2": 266,
+      "gisParcelAreaM2": 264.831248,
+      "footprintM2": 140.538,
+      "footprintWithinParcelPct": 100.0
+    },
+    "sourceSHA256": {
+      "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    },
+    "wallVertexPairs": [
+      [
+        46,
+        45
+      ],
+      [
+        3,
+        37
+      ],
+      [
+        9,
+        51
+      ],
+      [
+        15,
+        27
+      ]
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "북서단의 녹색 문과 흰 차양, 오른쪽 세로판문·붉은 배관, 얕은 계단 부조의 수평·경사 난간",
+        "후퇴하는 세 벽의 하부 접점과 기와 처마·세로창 두 가로살, 기존 평지붕과 박공 표현 사이 관계",
+        "후면·이웃 동 간섭과 지도·기단 보존, 출입문 높이와 접지, 창과 차양 간섭"
+      ],
+      "views": [
+        [
+          "maple-west",
+          "Ground",
+          [
+            -288.08,
+            749.34,
+            13.64
+          ],
+          [
+            -275.78,
+            743.05,
+            15.24
+          ],
+          22,
+          [
+            -0.91,
+            0.41,
+            1.25
+          ]
+        ],
+        [
+          "maple-door",
+          "Ground",
+          [
+            -282.84,
+            745.3,
+            11.91
+          ],
+          [
+            -276.09,
+            742.56,
+            11.89
+          ],
+          22,
+          [
+            -0.94,
+            0.18,
+            1.12
+          ]
+        ],
+        [
+          "maple-bays",
+          "Ground",
+          [
+            -278.91,
+            757.87,
+            17.06
+          ],
+          [
+            -265.2,
+            746.3,
+            16.61
+          ],
+          25,
+          [
+            -0.78,
+            0.7,
+            1.13
+          ]
+        ]
+      ]
+    },
+    "addressSource": "https://findby.co.kr/details/13840-412903195001-st-652b1eef8c641f9e3893e2de",
+    "addressCheck": {
+      "date": "2026-12-16",
+      "BD_MGT_SN": "4129010300104040007000001",
+      "links": [
+        {
+          "url": "https://heyzip.kr/building/4129010300104040007",
+          "sha256": "f68c6d9e5880f68513ac84dd92b22b46c4b2893ba232a2498218683667d78df9",
+          "size": 68239
+        },
+        {
+          "url": "https://findby.co.kr/details/13840-412903195001-st-652b1eef8c641f9e3893e2de",
+          "sha256": "9f15be30f1b7c9d104651443974d68ca1ee4b39ffaeb37b33ad3773b2b9ff9d0",
+          "size": 81147
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B0%80%EC%9D%BC1%EB%A1%9C/26-12",
+          "sha256": "f98ceb3171c8b307da203c49e3edd9f576e27d352d016e6cd55b7eccce4125b3",
+          "size": 127318
+        }
+      ],
+      "note": "지상3층과 지하 1층(소매점·주차장), 2017 준공 재게시. 토지대장 재게시 270㎡, 대장 대지 266㎡, 지적도 투영면적은 별도."
+    }
+  },
+  "B_3531": {
+    "view": "가일1로 26-8 북측 높이가 다른 두 박공과 가운데 후퇴면",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=HHqi6qszPIE9ez6fDeyl6w,167,8,90,0,0,Float",
+    "sign": "",
+    "note": "4월 네이버 HHqi6qszPIE9ez6fDeyl6w의 167° / 8°에서 지붕과 창 위치를 주로 읽었다. 6월 카카오 1211802564의 171° / -10°에서는 담장과 수목으로 아래쪽이 많이 가린다. 왼쪽 낮은 박공은 1층 오른쪽과 2층 중앙 창 하나씩, 오른쪽 높은 박공은 작은 다락창 두 개와 그 아래 작은 창 및 넓은 가로창을 표현했다. 적갈색 벽돌, 어두운 처마, 긴 검은 배수관, 1층 목재 띠·검은 난간, 아래쪽 회색 셔터와 작은 창을 분리했다.",
+    "limits": "대장 3층 10.44m·본체·기단·기존 경사지붕을 유지했다. 공개 준공 도면은 찾지 못했다. 지적도 400-1 대와 새주소건물 투영은 약 99.18%가 겹친다. 외곽을 지적도에서 다시 그리지 않았다. 차고층과 생활층의 관계, 창 및 차고 실측폭, 셔터 골 수와 난간 깊이는 추정이다. 가운데 후퇴부 및 뒤쪽 창은 이전 추정이 포함된다. 담장 뒤 차고 진입로와 실내 연결은 만들지 않았다. 2009 준공 재게시, 1층 주차 58.9㎡ 및 계단실·창고 52.4㎡, 2·3층 주택. 토지·대장 대지 383㎡. 동명 A는 현장 표찰로 간주하지 않음. 도로명이나 대장 지번은 해당 건물의 문자 간판 판독 근거로 쓰지 않았다.",
+    "roofPhoto": "기존 경사지붕의 9.58m와 10.44m 두 용마루 단면 아래에 서로 다른 길이의 어두운 처마와 밑판을 추가했다. 이 높이 차이는 기존 추정 모델 값으로, 대장 높이는 10.44m 한 건이다. 다락창을 추가 층으로 계산하지 않았다.",
+    "rearEvidence": "카카오 1211802544의 34° / -9°에서 남서측 높은 창 일부와 돌출 처마만 보이고 나머지는 수목과 담장이 가린다. 서측 1211802554 및 VSRG9yHhiqYQs_VAaD-zTw도 가림이 많다. 창을 특정 측벽에 배정하지 않고 북측 세 면만 갱신했다.",
+    "estimatesM": {
+      "garageTop": 2.492,
+      "balconyLevel": 2.837,
+      "balconyProjection": 1.337,
+      "guardHeight": 1.015,
+      "atticWindow": [
+        8.544,
+        9.278
+      ],
+      "existingRidgeLevels": [
+        9.58,
+        10.44
+      ]
+    },
+    "groundFit": {
+      "basis": "기단 추정 표고 64.3395m 고정. 벽에서 0.21m 나간 지표가 왼쪽 박공은 좌·우 약 0.057·0.284m, 오른쪽 박공은 약 0.339·0.543m 낮다. 차고 셔터 문설주와 하부 마감을 보행면에 맞췄다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "limits": "현장 실측 대지 조성고가 아니다. 꺾이는 벽 끝에서 상부 포장과 하부 기층 전환을 9mm 이내 끝 구간에 나누어 표현했다. 순차 검수 때 재확인한다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "otherViews": [
+      [
+        "카카오 북측 171° / -10°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802564&pan=171&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 남서쪽 담장 너머 34° / -9°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802544&pan=34&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 서쪽 담장 너머 가림",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=VSRG9yHhiqYQs_VAaD-zTw,106,10,90,0,0,Float"
+      ],
+      [
+        "카카오 서쪽 담장 너머 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802554&pan=106&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 새주소건물 외벽 좌표",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도 대조",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성 위치 비교용 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135274.228,4497617.572,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 비교용 링크",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495425&urlY=1088678&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "도로명과 건물관리번호 재게시 대조",
+        "2026-12-16 확인",
+        "https://findby.co.kr/details/13840-412903195001-st-652b1f928c641f9e38941d9b"
+      ],
+      [
+        "지번 및 층별 용도 재게시 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300104000001"
+      ]
+    ],
+    "lot": {
+      "pnu": "4129010300104000001",
+      "parcel": "갈현동 400-1 대",
+      "register": "11081100177789",
+      "main": 26,
+      "sub": 8,
+      "roadCode": "412903195001",
+      "registryAreaM2": 383,
+      "gisParcelAreaM2": 380.782151,
+      "footprintM2": 182.772,
+      "footprintWithinParcelPct": 99.179914
+    },
+    "sourceSHA256": {
+      "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    },
+    "wallVertexPairs": [
+      [
+        28,
+        27
+      ],
+      [
+        29,
+        23
+      ],
+      [
+        22,
+        21
+      ]
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "북측 양쪽 박공의 크기 관계와 기존 지붕 보존, 다락창 두 곳과 처마·배수관 간섭",
+        "서쪽 차고 셔터·작은 창 접지와 발코니의 기존 난간 중복 제거, 돌출 폭과 시야",
+        "녹음과 담장으로 가려진 면의 유지 여부 및 가운데 후퇴부 접지"
+      ],
+      "views": [
+        [
+          "gables-north",
+          "Ground",
+          [
+            -283.82,
+            741.15,
+            13.04
+          ],
+          [
+            -279.89,
+            727.36,
+            14.05
+          ],
+          23,
+          [
+            -0.31,
+            0.92,
+            1.32
+          ]
+        ],
+        [
+          "gables-garage",
+          "Ground",
+          [
+            -284.56,
+            735.41,
+            10.73
+          ],
+          [
+            -284.29,
+            727.53,
+            11.67
+          ],
+          26,
+          [
+            -0.42,
+            0.91,
+            1.15
+          ]
+        ],
+        [
+          "gables-ridges",
+          "Ground",
+          [
+            -286.1,
+            739.14,
+            18.88
+          ],
+          [
+            -280.02,
+            727.31,
+            16.97
+          ],
+          24,
+          [
+            -0.42,
+            0.86,
+            1.26
+          ]
+        ]
+      ]
+    },
+    "addressSource": "https://findby.co.kr/details/13840-412903195001-st-652b1f928c641f9e38941d9b",
+    "addressCheck": {
+      "date": "2026-12-16",
+      "BD_MGT_SN": "4129010300104000001000001",
+      "links": [
+        {
+          "url": "https://heyzip.kr/building/4129010300104000001",
+          "sha256": "15bdd8d939dcc7f9f1d2f6bb921eef39fe53c0df0651412e857ba46f387e0aa3",
+          "size": 67660
+        },
+        {
+          "url": "https://findby.co.kr/details/13840-412903195001-st-652b1f928c641f9e38941d9b",
+          "sha256": "46e6ddeb67ba07c4a8d1e4f8f7d2d503f1b4eed65e072f44df76583c9534f7f2",
+          "size": 81044
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B0%80%EC%9D%BC1%EB%A1%9C/26-8",
+          "sha256": "9de32cceda5427fdabd63cdf211d767ee143bdd2533bbb95eff2ac3180544e91",
+          "size": 124744
+        }
+      ],
+      "note": "2009 준공 재게시, 1층 주차 58.9㎡ 및 계단실·창고 52.4㎡, 2·3층 주택. 토지·대장 대지 383㎡. 동명 A는 현장 표찰로 간주하지 않음."
+    }
+  }
+}

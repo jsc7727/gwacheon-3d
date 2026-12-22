@@ -1,0 +1,919 @@
+{
+  "B_14192": {
+    "url": "https://blog.naver.com/gwacheon_city/224498050966",
+    "addressSource": "https://heyzip.kr/building/4129010300104160001",
+    "scope": "visible",
+    "date": "2026-04 네이버 · 2026-06 카카오 · 2026-11-30 현장 촬영",
+    "view": "가일1로 29 북쪽 3→5→9 정면과 양단 박공 9→8·4→3, 동쪽 개구와 차양·북동 모서리 홈통",
+    "sign": "29",
+    "note": "갈현동 416-1, 가일1로 29의 공개 매물 사진 세 장이 지번·문패·도로에 면한 긴 벽과 일치한다. 네이버와 카카오의 4·6월 관찰에 11월 촬영 사진을 우선해 보완했다. 긴 붉은 벽돌과 밝은 줄눈, 왼쪽 창 아래 흰 세로판, 낮은 가운데 창, 흰문 옆의 좁은 유리와 녹색 매트, 가는 차양과 계량기를 표현했다. 우측으로 돌아가는 서면은 작은창 두 개와 어두운 차양, 목재색 수직 판재를 구분했다. 6월 카카오 1211805302와 1211805308에서 동면 4→3의 중앙보다 약간 북쪽에 짙은 틀의 큰 개구 하나와 검은 차양, 우측 밝은 원반을 확인했다. 북동 모서리 선홈통과 동서 양쪽의 목재색 삼각면을 추가 대조했다.",
+    "limits": "원본의 기단·대장 높이·지붕을 유지했다. 실물의 박공과 기존 사선 용마루가 다르므로 지붕 방향·경사는 보류한다. 입면과 차양, 물받이 크기·색·개구 하단은 사진 비례 추정이다. 동쪽에 문턱·계단·통행을 추가하지 않았다. 동쪽 4→3은 밭 울타리에 가린 개구 하단·용도·단차를 판독하지 못했다. 남쪽 8→4는 부분 가림과 식별 자료 부족으로 기존 추정 입면을 유지했다.",
+    "rearEvidence": "동쪽 4→3은 밭 울타리에 가린 개구 하단·용도·단차를 판독하지 못했다. 남쪽 8→4는 부분 가림과 식별 자료 부족으로 기존 추정 입면을 유지했다.",
+    "roofPhoto": "6월 동측 1211805302·1211805308과 11월 30일 서측 매물 사진에 모두 짧은 벽의 중앙에 솟은 갈색 박공이 있다. 북측 긴 처마와 평행한 용마루가 유력하다. 원본 Roof_Zinc의 사선 용마루·본체와 그 위 이음은 유지했다. 양단 삼각면은 기존 사선 지붕 아래에 맞춰 정점을 낮춘 외피다. 지붕 본체의 방향과 처마고는 별도 검토 대상이다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zg3S0jktdhb4eccZEeTA6Q,198,1,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805296&pan=187&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "지번과 층별개요 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300104160001"
+      ],
+      [
+        "네이버 위성 위치 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135206.781,4497603.899,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참고",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495291&urlY=1088651&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "과천 합동보람공인중개사, 갈현동 416-1 현장 사진",
+        "2026-11-30 촬영·게시",
+        "https://blog.naver.com/gwacheon_city/224498050966"
+      ],
+      [
+        "동측 큰 개구와 목재색 박공·북동 홈통",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805302&pan=232&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 박공 일부와 차량·기둥 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805290&pan=119&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "밭 너머 동측 개구와 박공",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805308&pan=262&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 개구 우측 밝은 원반과 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805308&pan=335&tilt=-4&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 창과 계량기",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805288&pan=51&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 29번 출입문과 수평 처마",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMzBfMjM5/MDAxNzk2MDA3MTI1NzM4.gUIslb93U_yPsDRuQvLjDzVc_7paOTWqTULpcHxiEG4g.cekHR6qVl08Fkbf0JhAN2c81CMjcrRMDLZwdtffD2ncg.JPEG/KakaoTalk_20261130_112704573.jpg?type=w800",
+        "page": "https://blog.naver.com/gwacheon_city/224498050966",
+        "published": "2026-11-30",
+        "shotOn": "2026-11-30",
+        "ordinal": 1,
+        "sha256": "9789e0e8ca0d97b3901b04ad552718942cbea086ae41238cd1b05fed236fc504",
+        "bytes": 92419,
+        "observed": "비스듬한 북쪽 외관, 두 창과 흰문·금속 지붕 이음선"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMzBfMjA0/MDAxNzk2MDA3MTI1OTU5.dh5cz-ndcbrVvMNsp7YAByLxmDo_8gwSa06TBLbDhIIg.OUoZkZYCIklMQWt7njYHQ3dvA3h29rtjHZHwBBb5ZkYg.JPEG/KakaoTalk_20261130_112704573_01.jpg?type=w800",
+        "page": "https://blog.naver.com/gwacheon_city/224498050966",
+        "published": "2026-11-30",
+        "shotOn": "2026-11-30",
+        "ordinal": 2,
+        "sha256": "c6dcc3f93911f795ef669f357b97067843dda275a8f009ebe0cc03271b1e17c0",
+        "bytes": 107642,
+        "observed": "긴 적벽돌과 좌측 창 앞 흰 판살, 낮은 중간창·주소 29·우측 흰문·녹색 매트"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMzBfNDUg/MDAxNzk2MDA3MTI1NTc4.CMcM6O2YV-FmfVLgf8cXrI_D17_UeEktezRV9GWxMaEg.Bk1_3YJwbeNY7bt6L7pQJtMvKIBt--JGEke_hsuOpQ0g.JPEG/KakaoTalk_20261130_112704573_02.jpg?type=w800",
+        "page": "https://blog.naver.com/gwacheon_city/224498050966",
+        "published": "2026-11-30",
+        "shotOn": "2026-11-30",
+        "ordinal": 3,
+        "sha256": "550b486fabc3bdf611658ab6bbe865294138a7809223f353920f5a2a1b61813d",
+        "bytes": 154764,
+        "observed": "서쪽의 작은창 두 개와 금속 차양, 목재색 박공과 계량기"
+      }
+    ],
+    "obstacles": [],
+    "obstacleKinds": [],
+    "gis": {
+      "register": "1000000000000006678546",
+      "height": 4.9,
+      "floors": 1,
+      "groundM": 62.7298,
+      "pnu": "4129010300104160001",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "vertices": [
+        9,
+        8,
+        4,
+        3,
+        5
+      ],
+      "parcelFootprintCoverage": 1.0
+    },
+    "estimatesM": {
+      "awningProjection": 0.598,
+      "entranceWidth": 1.06,
+      "brickCourse": 0.114,
+      "westGablePeak": 4.284,
+      "eastGablePeak": 4.284,
+      "eastOpeningWidth": 1.38,
+      "eastOpeningSill": 0.258,
+      "eastOpeningTop": 2.842,
+      "eastBrowProjection": 0.526,
+      "northPipeWidth": 0.112
+    },
+    "addressEvidence": {
+      "url": "https://heyzip.kr/building/4129010300104160001",
+      "sha256": "865e8523fc81c24a5d270d9fe9873ad9bbd0d6acac5efb94e0aadacb13176374",
+      "bytes": 66499,
+      "reviewedOn": "2026-12-16",
+      "note": "기존 경량철골 1층 4.9m. 대장 재게시 면적 84.7㎡와 지도 평면 85.515㎡는 다르다. 10.024m 북측 벽은 지붕 처리 후의 번호 대신 외곽 좌표로 복원했다."
+    },
+    "groundFit": {
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "samples": 1206,
+      "signedGapRangeM": [
+        -0.012302,
+        -0.011895
+      ],
+      "minRoadClearanceM": 9.77181,
+      "basis": "frontage_grade 지표 삼각망에서 제작한 외벽 하단을 기존 GLB 보행면과 모서리별 9점 대조했다. 음수는 지표 안쪽이다. 계단은 지표에서 수평 디딤판까지 높이만 조절했다.",
+      "limits": "r1 판정 전 사전 검사값. 이 입면 후보의 추가 부품은 별도 검사하며 Blender 검수와 현장 측량 전이다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail1-red-entry",
+          "Ground",
+          [
+            -327.31,
+            724.9,
+            9.6323
+          ],
+          [
+            -331.73,
+            714.82,
+            9.63
+          ],
+          28,
+          [
+            0.31,
+            0.84,
+            1.25
+          ]
+        ],
+        [
+          "gail1-red-sign",
+          "Ground",
+          [
+            -331.79,
+            721.66,
+            9.3964
+          ],
+          [
+            -333.95,
+            715.45,
+            9.4
+          ],
+          34,
+          [
+            0.19,
+            0.94,
+            1.23
+          ]
+        ],
+        [
+          "gail1-red-west",
+          "Ground",
+          [
+            -346.72,
+            714.15,
+            9.2346
+          ],
+          [
+            -338.33,
+            712.48,
+            9.97
+          ],
+          24,
+          [
+            -0.91,
+            0.39,
+            1.29
+          ]
+        ],
+        [
+          "gail1-red-east",
+          "Ground",
+          [
+            -316.96,
+            708.55,
+            10.347
+          ],
+          [
+            -328.57,
+            709.39,
+            9.88
+          ],
+          29,
+          [
+            0.97,
+            -0.13,
+            1.27
+          ]
+        ],
+        [
+          "gail1-red-ridge",
+          "Ground",
+          [
+            -346.19,
+            723.42,
+            26.6147
+          ],
+          [
+            -333.48,
+            710.51,
+            12.75
+          ],
+          29,
+          [
+            -0.61,
+            0.79,
+            1.21
+          ]
+        ]
+      ],
+      "check": [
+        "29 판독과 흰 출입문·옆유리, 창 앞 흰 판살의 개수 및 높이",
+        "서쪽 짧은 창 두 개와 계량기·덮개, 모서리 기단 접지",
+        "실제 동서 용마루와 기존 사선 용마루의 차이, 금속 이음의 들뜸·겹침",
+        "동측 단일 개구와 흑색 차양, 북동쪽 물받이의 접지 및 양단 목재색 박공과 사선 본체 경계 확인"
+      ]
+    },
+    "fieldViews": [
+      {
+        "url": "https://map.kakao.com/?panoid=1211805302&pan=232&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "3def7c9767bd9d301b38510f23b8c9edb27187c76df77a9ab657677a8e2dd967",
+        "bytes": 339912,
+        "observed": "동측 큰 개구와 목재색 박공·북동 홈통"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805290&pan=119&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "0d4bd931b454e131f28dba295f594d86e7d5ec4aa2ab517d53d44cf863433e93",
+        "bytes": 460914,
+        "observed": "서측 박공 일부와 차량·기둥 가림"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805308&pan=262&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "72df0ed3d8f41dfa550c3a073d75c2a87883817cbcaaa19d21e6f9b6c9255d68",
+        "bytes": 362010,
+        "observed": "밭 너머 동측 개구와 박공"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805308&pan=335&tilt=-4&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "2a9e7fa2f4c672f538469295ae4b7fe6f18c3cd8887e59e975bd8a9df4209ae5",
+        "bytes": 390081,
+        "observed": "동측 개구 우측 밝은 원반과 차양"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805288&pan=51&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "79de60950c4791ffa49cd938e33f60ca6788ce6ea742c95b3523000d3f5acb99",
+        "bytes": 322250,
+        "observed": "서측 창과 계량기"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "07f31c08b19676923d607bcb9863b1e18892349c52e231d1571c8789b957291c",
+        "bytes": 260107,
+        "observed": "북측 29번 출입문과 수평 처마"
+      }
+    ]
+  },
+  "B_423": {
+    "url": "https://blog.naver.com/bbok-s/224455218657",
+    "addressSource": "https://heyzip.kr/building/4129010300104090000",
+    "scope": "visible",
+    "date": "2026-04 네이버 · 2026-06 카카오 · 2026-08-18·10-27·11-04·11-16 방문기 게시",
+    "view": "가일1로 30 남측 8→5→4→3→15→14 상층과 두 천창, 번호 30 현관과 계단, 서측 9→8 상층 창. 식당 현관의 방향은 보류",
+    "sign": "30 · 숲속의 옹달샘",
+    "note": "지도 명칭 숲속의하얀집과 실제 점포 간판을 구분했다. 4월 네이버는 나무 사이 흰 난간과 창, 6월 카카오 추가 판독은 넓은 왼쪽 상층 지붕과 기둥 네 개·창 세 칸, 우측 낮은 갈색 지붕과 계단 일부다. 거리뷰 글씨는 보류하고 8·10월 방문 사진에서 30 표지의 둥근 기둥·격자 박공과 숲속의 옹달샘 판자가 달린 사각 기둥 현관을 별도로 확인했다. 흰 줄무늬 기둥과 주두, 마름모 격자, 어두운 창과 벽등, 짧은 외부 계단을 제작했다. 1211805288·1211805290의 서측 2층에서 큰 유리창 사이에 좁은 세로창이 보인다. 남동쪽 1층은 큰 유리 두 칸과 세 기둥을 구분했다. 11월 방문기에서 남측 주소 현관의 계단 양쪽 흰 격자, 기둥 윗부분 세로 홈, 처마에서 매단 등과 낮은 지붕의 천창 두 개를 재확인했다.",
+    "limits": "기단·본체·기존 슬래브·장비와 대장 높이를 보존한다. 창·천창·층 경계, 기둥과 기와·격자·조명의 크기는 추정이다. 서쪽 식당 간판·받침과 계단·장애물은 r1 비교를 위해 유지했다. 위치 대조 전에는 서쪽 현관을 승인하거나 안내 경로로 쓰지 않는다. 1211805290·1211805288에서 서측 9→8의 1층 유리 구조와 밝은 덮개가 보이나 식당 현판·각기둥과의 연결은 불명확하다. 11월 식당 현관 사진에는 앞을 막은 가로 난간, 옆에서 오르는 단과 상부 격자가 보인다. 기존 서쪽 정면 진입 계단과 방향이 달라 위치 재확인이 필요하다. 동측 14→13과 뒤쪽 13→9는 기존 추정 창을 유지했다.",
+    "rearEvidence": "1211805290·1211805288에서 서측 9→8의 1층 유리 구조와 밝은 덮개가 보이나 식당 현판·각기둥과의 연결은 불명확하다. 11월 식당 현관 사진에는 앞을 막은 가로 난간, 옆에서 오르는 단과 상부 격자가 보인다. 기존 서쪽 정면 진입 계단과 방향이 달라 위치 재확인이 필요하다. 동측 14→13과 뒤쪽 13→9는 기존 추정 창을 유지했다.",
+    "roofPhoto": "카카오 스카이뷰 상 긴 동서 방향 지붕과 남쪽으로 나온 짧은 박공이 있다. 동쪽 뒤의 높은 부분과 북동쪽 청록색 사각 덮개의 형상은 보류했다. 오른쪽 갈색 경사면의 천창 두 개는 방문 사진에서 확인했으며 항공사진에서는 불명확하다. 기존 슬래브와 지붕·장비는 그대로 두고 지붕 앞부분의 경사와 박공, 기와 줄눈만 덧댔다. 실제 전체 지붕 높이와 단 차이는 미확인이다. 1211805302·1211805299와 11월 방문 사진의 경사 처마, 두 천창의 두꺼운 테두리, 박공 현관의 돌출부를 비교했다. 천창 좌우의 금속 마감과 남측 현관 상단의 경사 덮개는 외피상 추정으로 추가했다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zg3S0jktdhb4eccZEeTA6Q,18,3,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805296&pan=25&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "지번과 층별개요 대조",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300104090000"
+      ],
+      [
+        "네이버 위성 위치 링크",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135219.916,4497643.038,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참고",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495317&urlY=1088729&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "식당 후기의 현관과 입구 간판, 외장 대조",
+        "2026-10-27 게시·촬영일 미확인",
+        "https://blog.naver.com/bbok-s/224455218657"
+      ],
+      [
+        "다른 방문자의 외벽과 지붕 사진",
+        "2026-08-18 게시·촬영일 미확인",
+        "https://blog.naver.com/dms4159/224381789224"
+      ],
+      [
+        "가일1로 30의 음식점 주소 재확인",
+        "2026-12-16 확인",
+        "https://www.diningcode.com/profile.php?rid=qKpqzPusB8XW"
+      ],
+      [
+        "서면 2층 창과 하단 유리 구조, 서측 날개",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805290&pan=40&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "우측 낮은 지붕과 창, 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805299&pan=356&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남동 마당과 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805305&pan=340&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남측 계단, 1층 큰 창 두 칸과 세 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805302&pan=353&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로 안내판과 건물 사이 이격, 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805308&pan=335&tilt=-4&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서면의 두 큰 창과 세로창, 남측 상층",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805288&pan=51&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남측 두 날개, 우측 단층의 두 창과 3개 기둥, 천창 2개, 주소 현관과 계단 난간",
+        "2026-11-04 게시·촬영일 미확인",
+        "https://m.blog.naver.com/oishimsg/224465210215"
+      ],
+      [
+        "식당 현판, 두 각기둥 사이 전면 가로 난간과 뒤쪽 유리문. 사진만으로 향하는 면 확정 불가",
+        "2026-11-04 게시·촬영일 미확인",
+        "https://m.blog.naver.com/padakbubu/224464029053"
+      ],
+      [
+        "현판의 반대면에 매단 두 줄과 목재색 바탕 확인. 위치는 미확정",
+        "2026-11-16 게시·촬영일 미확인",
+        "https://m.blog.naver.com/su_yomi/224478192680"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjdfMjgx/MDAxNzkzMDY5MDQ3MTY2.dOO_e9gEUXl9rr0LxDGiWVrbEABAvQaUlYJyuA7quQUg.G2y8AizBUMkIuIEZmb5Kc20K5Xp0dvDbWgGxMIyabHsg.JPEG/625456EF-35D0-4DD0-9B38-87091F4727E7.jpg?type=w800",
+        "page": "https://blog.naver.com/bbok-s/224455218657",
+        "published": "2026-10-27",
+        "shotOn": null,
+        "ordinal": 2,
+        "sha256": "95d67aa7701bacbe8ccd270e5657002a406ffaeb41058b63ee6405f33ef4c12b",
+        "bytes": 297093,
+        "observed": "도로변 노란 안내판은 별도 시설물로 구분하여 미배치"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjdfMTIx/MDAxNzkzMDY5MDY3NTA1.kSP4n3WEUSa_ljcQXIN4tWHG0FOD6Lgp8I90bMNzbHMg.X9ID7FM3vdlxcN1NIo2DjA0_-q6GiojzIknwk2iXu2Eg.JPEG/F72AECBB-B12E-4F95-A1F1-4FE4C41C814E.jpg?type=w800",
+        "page": "https://blog.naver.com/bbok-s/224455218657",
+        "published": "2026-10-27",
+        "shotOn": null,
+        "ordinal": 3,
+        "sha256": "23eb057ef32fff51617a4ebadc1aa6aaf36c597dcd9e3f064d5985292f35d5c9",
+        "bytes": 336088,
+        "observed": "수목 너머의 2층 흰 기둥과 격자 난간, 짙은 유리"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjdfMjY4/MDAxNzkzMDY5MDg1NzIx.JTpqnLczBMwzAVlbnOsIPuJ3FoI9XgavSRE3z1FllHUg.LW4Y8xHkzC0QxhHnFeisq0R_wlaYthXL-dtewBrP8sEg.JPEG/3E72761E-C05E-4934-A520-A6C613ABEF12.jpg?type=w800",
+        "page": "https://blog.naver.com/bbok-s/224455218657",
+        "published": "2026-10-27",
+        "shotOn": null,
+        "ordinal": 4,
+        "sha256": "c99752d1aff2d3040b935ca2649db35f72b36f09b075afb1dec77cf1df4006bc",
+        "bytes": 318554,
+        "observed": "주소 30이 달린 둥근 기둥, 석재 계단, 흰 마름모 격자와 갈색 경사면의 천창 두 개"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjdfNDIg/MDAxNzkzMDY5MTA2ODU0.1aWQETBC3VoxokqDcLvMJIqeLjdbjE4gjPF1fvfRxP4g.xvONvdaPK7b4OEfRXomp8FvOD2KGXk4PyZYBOY8HnMUg.JPEG/124B6FF3-FB6D-4770-925D-15C674B76624.jpg?type=w800",
+        "page": "https://blog.naver.com/bbok-s/224455218657",
+        "published": "2026-10-27",
+        "shotOn": null,
+        "ordinal": 5,
+        "sha256": "8e72f646be77484bca70d604e407da8f32d33f50f21bfc38164f6340af727ca5",
+        "bytes": 291416,
+        "observed": "기둥 뒤 유리와 벽등, 식당 목판"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjdfMjYx/MDAxNzkzMDY5MTI2OTQ2.n6FExhVvriL0Yf62Oy7N6PdhTjh7Y5Emv3Vu7OalOP4g.UNaClbqeGXZKVGerK98Si7GG1LzERSU4vFfr5y-K5AUg.JPEG/510C6320-0646-4A05-A22E-67FC2F503255.jpg?type=w800",
+        "page": "https://blog.naver.com/bbok-s/224455218657",
+        "published": "2026-10-27",
+        "shotOn": null,
+        "ordinal": 6,
+        "sha256": "74c6e45c728cb7b4516ade4cd9da29d530205f13a8bb0c9df7c5b70df30dcf17",
+        "bytes": 297343,
+        "observed": "숲속의 옹달샘 글자와 현수봉, 각기둥·유리문·계단"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MThfMjM5/MDAxNzg3MDA2NzY4MTQw.HBvQkFGS4WyvQkh8d7uRazFiXk3DQZOO9S52ePC6iLQg.Gc4mxRxjdmOHuKuFsyIjgk9ptQ1xwwD8xpxI7E1Ma10g.JPEG/IMG%EF%BC%BF1201.jpg?type=w400",
+        "page": "https://blog.naver.com/dms4159/224381789224",
+        "published": "2026-08-18",
+        "shotOn": null,
+        "ordinal": 2,
+        "sha256": "f62d7fd316c880907e91bfb442acc04fb9909a7411f69c4f504baa354cb05dca",
+        "bytes": 41075,
+        "observed": "어두운 기와 위 천창 두 개와 3개 기둥 사이의 창 두 군"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MThfMTg3/MDAxNzg3MDA2NzY4MDQ5.gwqjB7wh35HNJZLoM_4WQ2PFO1zM0WaeEc_WwrfBRZYg.1I90pRrChC6IokpTqS3CgG0KkcbqVsyUNlplsNIuT7Qg.JPEG/IMG%EF%BC%BF1203.jpg?type=w400",
+        "page": "https://blog.naver.com/dms4159/224381789224",
+        "published": "2026-08-18",
+        "shotOn": null,
+        "ordinal": 3,
+        "sha256": "4b51f093e51b459a39b06ccd8fe05c4a705f882db36756277acd299a9af65af1",
+        "bytes": 42151,
+        "observed": "입구의 상호와 사각 기둥, 상부 및 주변 삼각형 격자"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfNDgg/MDAxNzkzNzk3Nzk2MDg5.qfpfhe0qYMaGRgQ90cD_UxIi89tcxviOnHOyLLazQoQg.0hUqh2YKsRo2j4Ffu5odq2mTKEjdDu56envkdn5uRfog.JPEG/20261026_115518.jpg?type=w400",
+        "page": "https://m.blog.naver.com/oishimsg/224465210215",
+        "pageSHA256": "c94007dde730a577eedfad2e2c9428a41c77fbfe0b132a200123e7ffe9b008b8",
+        "published": "2026-11-04",
+        "shotOn": null,
+        "ordinal": 3,
+        "sha256": "e1c25e31718b8122af4ec86455342abf8975fa0e34caf0309dfaad8939578342",
+        "bytes": 51177,
+        "observed": "남측 두 날개, 우측 단층의 두 창과 3개 기둥, 천창 2개, 주소 현관과 계단 난간"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNDQg/MDAxNzkzNzEzNzU2MzQy._5JWYN36SuLdWNyau9-wi9vpLR-R430nTAFZCBvYjyQg.ulnBDU7XmVwlaD0JmwX2SECr2fwUMhyyAxlTOg5I3hQg.JPEG/IMG_8700.JPG?type=w800",
+        "page": "https://m.blog.naver.com/padakbubu/224464029053",
+        "pageSHA256": "44fc6f67b3dcadaacbbbd4f648bf5452c9545e4fbd46888fdc95542d6ed9b7fa",
+        "published": "2026-11-04",
+        "shotOn": null,
+        "ordinal": 1,
+        "sha256": "b0e790d12f5cda006518e9da354b52bd83fcc7cd1e1d7c1354c06b7ada8b3188",
+        "bytes": 148657,
+        "observed": "식당 현판, 두 각기둥 사이 전면 가로 난간과 뒤쪽 유리문. 사진만으로 향하는 면 확정 불가"
+      },
+      {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTVfMzUg/MDAxNzk0NzQxMDE1NTQ4.-E8SToiLuXOPLMgSfZ2ItRrmqbggo-nFR4q2tdWP0Dgg.vQtr1irNnCoGxsLL18IvvKHrtcK3Yo6--vv0jmuj4i8g.JPEG/SE-e539e1e1-3ca5-4b72-a835-e628e629e937.jpg?type=w800",
+        "page": "https://m.blog.naver.com/su_yomi/224478192680",
+        "pageSHA256": "7627cc5d125b169c73a4a3e9069c93648ae1cecbde6794753e26fb3ddd191ddb",
+        "published": "2026-11-16",
+        "shotOn": null,
+        "ordinal": 1,
+        "sha256": "57847dddd7778e7a28a6f7c742345e03c8947f343ba57060a939975f87a0b407",
+        "bytes": 189854,
+        "observed": "현판의 반대면에 매단 두 줄과 목재색 바탕 확인. 위치는 미확정"
+      }
+    ],
+    "obstacles": [
+      [
+        [
+          -332.98341,
+          737.80601
+        ],
+        [
+          -324.62144,
+          736.96628
+        ],
+        [
+          -324.69938,
+          736.19018
+        ],
+        [
+          -333.06134,
+          737.02991
+        ]
+      ],
+      [
+        [
+          -320.69645,
+          736.23033
+        ],
+        [
+          -314.56677,
+          735.55081
+        ],
+        [
+          -314.65271,
+          734.77556
+        ],
+        [
+          -320.78239,
+          735.45508
+        ]
+      ],
+      [
+        [
+          -324.50437,
+          734.66755
+        ],
+        [
+          -321.65697,
+          734.20952
+        ],
+        [
+          -321.79515,
+          733.35056
+        ],
+        [
+          -324.64254,
+          733.80859
+        ]
+      ],
+      [
+        [
+          -324.16172,
+          733.73125
+        ],
+        [
+          -322.27596,
+          733.4279
+        ],
+        [
+          -322.51944,
+          731.91436
+        ],
+        [
+          -324.40519,
+          732.21771
+        ]
+      ],
+      [
+        [
+          -332.23922,
+          744.31731
+        ],
+        [
+          -332.62141,
+          741.45875
+        ],
+        [
+          -333.48374,
+          741.57404
+        ],
+        [
+          -333.10155,
+          744.4326
+        ]
+      ],
+      [
+        [
+          -333.16609,
+          743.9499
+        ],
+        [
+          -333.4192,
+          742.05675
+        ],
+        [
+          -334.93868,
+          742.2599
+        ],
+        [
+          -334.68556,
+          744.15306
+        ]
+      ],
+      [
+        [
+          -331.83499,
+          747.33319
+        ],
+        [
+          -332.22036,
+          744.45083
+        ],
+        [
+          -332.82696,
+          744.53194
+        ],
+        [
+          -332.44159,
+          747.41429
+        ]
+      ],
+      [
+        [
+          -332.63158,
+          741.3752
+        ],
+        [
+          -333.05472,
+          738.21036
+        ],
+        [
+          -333.66132,
+          738.29147
+        ],
+        [
+          -333.23818,
+          741.45631
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "terrace",
+      "terrace",
+      "porch",
+      "steps",
+      "porch",
+      "steps",
+      "terrace",
+      "terrace"
+    ],
+    "gis": {
+      "register": "110811073",
+      "height": 7.4,
+      "floors": 2,
+      "groundM": 63.5881,
+      "pnu": "4129010300104090000",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "vertices": [
+        14,
+        13,
+        9,
+        8,
+        5,
+        4,
+        3,
+        15
+      ],
+      "parcelFootprintCoverage": 1.0
+    },
+    "estimatesM": {
+      "stairRun": 1.5,
+      "landingZ": 0.594,
+      "stepCount": 6,
+      "terraceDepth": 0.788,
+      "pedimentPeak": 4.951,
+      "roofLightWidth": 1.046,
+      "westUpperOpeningWidths": [
+        2.689,
+        0.698,
+        3.09
+      ],
+      "stairLatticePitch": 0.142,
+      "numberedPorchCoverDepth": 1.051
+    },
+    "addressEvidence": {
+      "url": "https://heyzip.kr/building/4129010300104090000",
+      "sha256": "f1c2ec0ac4e8d8e23bc3a16108200098695b048de77422ecf7cf48d99115c0d0",
+      "bytes": 69035,
+      "reviewedOn": "2026-12-16",
+      "note": "기존 대장 2층 7.4m. 재게시 층별 자료에 A동 1층 129.6㎡와 2층 두 항목, 비동 부속 1층 64.0㎡가 구분된다. 면적 합계만으로 지도 194.814㎡ 도형의 경계를 나누지 않았다."
+    },
+    "groundFit": {
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "samples": 2880,
+      "signedGapRangeM": [
+        -0.01222,
+        -0.011831
+      ],
+      "minRoadClearanceM": 4.89581,
+      "basis": "frontage_grade 지표 삼각망에서 제작한 외벽 하단을 기존 GLB 보행면과 모서리별 9점 대조했다. 음수는 지표 안쪽이다. 계단은 지표에서 수평 디딤판까지 높이만 조절했다.",
+      "limits": "r1 판정 전 사전 검사값. 이 입면 후보의 추가 부품은 별도 검사하며 Blender 검수와 현장 측량 전이다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail1-white-front",
+          "Ground",
+          [
+            -325.67,
+            718.2,
+            9.3449
+          ],
+          [
+            -322.93,
+            733.53,
+            11.27
+          ],
+          22,
+          [
+            0.16,
+            -0.86,
+            1.19
+          ]
+        ],
+        [
+          "gail1-white-steps",
+          "Ground",
+          [
+            -320.57,
+            726.36,
+            9.7341
+          ],
+          [
+            -323.22,
+            733.42,
+            10.91
+          ],
+          24,
+          [
+            0.55,
+            -0.72,
+            1.25
+          ]
+        ],
+        [
+          "gail1-white-sign",
+          "Ground",
+          [
+            -340.27,
+            740.33,
+            10.0094
+          ],
+          [
+            -333.31,
+            742.17,
+            11.41
+          ],
+          29,
+          [
+            -0.9,
+            -0.27,
+            1.28
+          ]
+        ],
+        [
+          "gail1-white-dormer",
+          "Ground",
+          [
+            -313.83,
+            727.13,
+            13.5877
+          ],
+          [
+            -317.61,
+            735.46,
+            13.58
+          ],
+          29,
+          [
+            0.48,
+            -0.83,
+            1.27
+          ]
+        ],
+        [
+          "gail1-white-ridge",
+          "Ground",
+          [
+            -308.8,
+            721.87,
+            26.6358
+          ],
+          [
+            -323.24,
+            741.41,
+            16.19
+          ],
+          28,
+          [
+            0.63,
+            -0.71,
+            1.28
+          ]
+        ]
+      ],
+      "check": [
+        "주소 30이 붙은 둥근 기둥과 별도 각기둥 현관, 숲속의 옹달샘 현판이 향하는 면 재확인",
+        "상층 네 기둥과 세 창, 흰 마름모 격자와 기둥 장식",
+        "낮은 경사면 천창 두 군과 주동 지붕 경계",
+        "마당·수목과 외부 계단, 데크 및 우측 창가 조명 간섭",
+        "서면 2층 세 창을 확인한 뒤 서면 1층 유리 구조와 식당의 별도 현판·난간·측면 진입 계단 위치를 재대조할 것. 위치·충돌 재검 전까지 서면 식당 현관 보류"
+      ]
+    },
+    "fieldViews": [
+      {
+        "url": "https://map.kakao.com/?panoid=1211805290&pan=40&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "8ed721e8e4e715174da861e678a23862ab30cc0f2e62996d4eb985e7811441d3",
+        "bytes": 340257,
+        "observed": "서면 2층 창과 하단 유리 구조, 서측 날개"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805299&pan=356&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "989f149a464e680cda377e2c3d13ba2dd091341df981d17a08e8e574a6481a84",
+        "bytes": 448383,
+        "observed": "우측 낮은 지붕과 창, 수목 가림"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805305&pan=340&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "8bd9aeed1d009d27ca5889c7f63cf1706b4c5eb9336316f56dd5928ed790c85a",
+        "bytes": 441855,
+        "observed": "남동 마당과 수목 가림"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805302&pan=353&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "70a761e2bd0e6606fa989b2794a1f703926e98f371c44d9fc28b618d56f78a0b",
+        "bytes": 417441,
+        "observed": "남측 계단, 1층 큰 창 두 칸과 세 기둥"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805308&pan=335&tilt=-4&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "2a9e7fa2f4c672f538469295ae4b7fe6f18c3cd8887e59e975bd8a9df4209ae5",
+        "bytes": 390081,
+        "observed": "도로 안내판과 건물 사이 이격, 수목 가림"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805288&pan=51&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "month": "2026-06",
+        "captureSHA256": "79de60950c4791ffa49cd938e33f60ca6788ce6ea742c95b3523000d3f5acb99",
+        "bytes": 322250,
+        "observed": "서면의 두 큰 창과 세로창, 남측 상층"
+      }
+    ]
+  }
+}

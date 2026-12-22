@@ -1,0 +1,521 @@
+{
+  "dateKST": "2026-12-16",
+  "version": 13,
+  "public": {
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site/",
+    "commit": "79a2730b6b9eef4aa312acd02470a66274aa8e4b",
+    "staticFiles": 431,
+    "maxFileBytes": 14215695,
+    "cityPieces": 12,
+    "decodedBytes": 197882152,
+    "decodedSHA256": "997498ce12902680caecc6230e9834087ff7455d673f5f844364dc2f71dd1793",
+    "gzipBytes": 93904892,
+    "anonymousFiles": 430,
+    "anonymousBytes": 253533706,
+    "anonymousBlenderFiles": 371,
+    "logSHA256": "32f517adf9e645a3195602fc9d915a19c7cfe9244559cc869c0b4f52f8197ab5"
+  },
+  "gis": {
+    "records": 435,
+    "unchangedNodes": 9703,
+    "unchangedTriangles": 5152785,
+    "addedBankMeshes": 6,
+    "connectedUpdatedBuildings": 5,
+    "excludedLobbyObstacles": 23,
+    "logSHA256": "8650986c1369eeb1a4a5255c2c32c5417f0634528eabffd807d621e0a418c746"
+  },
+  "blender": {
+    "batch": "20261216-south",
+    "revision": "r5",
+    "manifestSHA256": "550ecebbe1ae8db3a206b16993db68f082580b8ebd023f5a2eb3bae72919c33a",
+    "sourceDistrictSHA256": "5de0083ac52c21569b60e1d1f4e0d560e2c48a984d2c757eed42bd0f22abbaac",
+    "renderCount": 25,
+    "buildings": [
+      {
+        "id": "B_11211",
+        "name": "펄어비스 홈 원",
+        "address": "과천대로2길 48",
+        "titleHeightM": 78.4,
+        "estimatedGroundM": 58.0765,
+        "glassEdges": 231,
+        "samplePoints": 2079,
+        "sillMinusModelSurfaceMm": [
+          -30.0,
+          -19.7
+        ],
+        "individualSHA256": "ca0f951f32063f2c27a329ecb7985161ca60ccc453b2d52d854ad988390d5e32",
+        "reviewDecisionSHA256": "9cbc014abeef8dcb3e99bd58032bd1b0a73bbf498b880a9342df9a1386c8128f",
+        "renders": [
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11211/homeone-doors.png",
+            "sha256": "ae70cd23dfa15510ffbd7a725cc448153694559038390f0a607d713b2f808464",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11211/homeone-entry.png",
+            "sha256": "f2ea7f91850eebc1facf099ea8c5f8e4dbbd7f64efe6d04e2c2ebe8557ca7643",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11211/homeone-fin.png",
+            "sha256": "cf3177f8b8658b8e28aaf85571548bc159e96f234c2d5229385b2abe0e5ff103",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11211/homeone-plaza.png",
+            "sha256": "365888a8c7a175b2aa03794bd4d95554c607f515364b1364d78968c4b296ae4a",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11211/homeone-rear.png",
+            "sha256": "de9fe374da93e8f3bb7133c2a0d76a15286719cc6c41325c8e00a2b6535852e7",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11211/homeone-roof.png",
+            "sha256": "23b75d64068aa60a43ab7788b176d9911eb1ff77cdeaec34a5d4b1092cdf66f7",
+            "width": 901,
+            "height": 613
+          }
+        ]
+      },
+      {
+        "id": "B_11671",
+        "name": "과천 테라스 원",
+        "address": "과천대로2길 6",
+        "titleHeightM": 28.1,
+        "estimatedGroundM": 48.0311,
+        "glassEdges": 392,
+        "samplePoints": 3528,
+        "sillMinusModelSurfaceMm": [
+          -23.9,
+          -20.2
+        ],
+        "individualSHA256": "86dd5c6fb0bccd6c796ba9f591f681b681d57878b8c1c1859d145a4d960b5a6c",
+        "reviewDecisionSHA256": "7736f3216848958306b15ef5ee5fb96c41badbc2037913b92e51e9493cfc2436",
+        "renders": [
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11671/south-roofs.png",
+            "sha256": "c89f4b42e8c80c9bf718d958f63db6f0c483643337710bc9d02b8edc7618aaea",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11671/terrace-door.png",
+            "sha256": "e266674a20b104f4929ac20d88269da823f8e0785d9c31c2b253a12e07c27fe7",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11671/terrace-rear.png",
+            "sha256": "52eda5105348e6695de8bf4614ef98935369173d98903f60312d55f9b5ae1f88",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11671/terrace-shops.png",
+            "sha256": "9fb1213039f14619ee00984966e37304e61bc9ff2c8ac393c8decab49c6e530c",
+            "width": 901,
+            "height": 613
+          }
+        ]
+      },
+      {
+        "id": "B_11831",
+        "name": "M타워 과천",
+        "address": "과천대로2길 12",
+        "titleHeightM": 27.25,
+        "estimatedGroundM": 50.0292,
+        "glassEdges": 458,
+        "samplePoints": 4122,
+        "sillMinusModelSurfaceMm": [
+          -25.2,
+          -18.6
+        ],
+        "individualSHA256": "13c9e70993873bedc5608aea482e80da056ae5551f20653305e7ef712ce31bf6",
+        "reviewDecisionSHA256": "095f134156e6335e4ef5fc83940126ecf70d5beca1e1373c560e000d70e581f3",
+        "renders": [
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11831/m-curtain.png",
+            "sha256": "a4e0c283166ac895e4be4ad2a5740189ef3345f884d10a9744ece33fb637ce50",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11831/m-storefront.png",
+            "sha256": "67a05d4c6967003b6e49210f248d4e6bfd23dd8e124e20fadc6e7f388d92023b",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11831/mtower-rear.png",
+            "sha256": "4dc6eaece013658320cf56f5a2cd1967755a73a0f6af99ced66aba9f6fc2a90b",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_11831/south-roofs.png",
+            "sha256": "90e21903fb2ebdbe4089a9c6e2732c16366b23b7fd567a36fc94479bb86acc84",
+            "width": 901,
+            "height": 613
+          }
+        ]
+      },
+      {
+        "id": "B_13131",
+        "name": "H7팰리스",
+        "address": "과천대로12다길 7",
+        "titleHeightM": 18.205,
+        "estimatedGroundM": 64.5133,
+        "glassEdges": 244,
+        "samplePoints": 2196,
+        "sillMinusModelSurfaceMm": [
+          -15.3,
+          -6.4
+        ],
+        "individualSHA256": "737d869e739df8e7da06b9e4f83f43792dbfc0651b1599e27902bd9683fa4cb9",
+        "reviewDecisionSHA256": "f1ca5600b46250793b0b8b955b0c979df1fce44facd693062d4deb0ba0e7443b",
+        "renders": [
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_13131/B_13131-4.png",
+            "sha256": "ee6b398e83dc2099650b3af4805a665775e0cb0687b0d9665debaef8d47496ee",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_13131/B_13131-5.png",
+            "sha256": "db5f93db41960f5c897711693704944eadab32a56b283491527aae45962ee1bf",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_13131/h7-cu.png",
+            "sha256": "f1c2667abd39a10d0308d2997d9c5f49a9f2194ed8d109035545f9718ab43c6a",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_13131/h7-solar.png",
+            "sha256": "4aed5a689f2eda4972e4fa01a48a31cbef3bd6559fe554e89440d8d8791c6fc4",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_13131/h7-west.png",
+            "sha256": "759214679fed059d76a0e29895beb1363bc39e3308a434641ab39dfca8734ded",
+            "width": 901,
+            "height": 613
+          }
+        ]
+      },
+      {
+        "id": "B_12235",
+        "name": "EG빌딩",
+        "address": "과천대로12나길 11",
+        "titleHeightM": 16.3,
+        "estimatedGroundM": 64.6204,
+        "glassEdges": 48,
+        "samplePoints": 432,
+        "sillMinusModelSurfaceMm": [
+          -13.7,
+          -12.0
+        ],
+        "individualSHA256": "c21d2892f20e65b904dcb6223b3c48c14377a75ea85a812a72d5890cc510eb58",
+        "reviewDecisionSHA256": "484fd40ea994bfbf6f233ca6d7156bb1e7723ad3784dd79c424e79724308807a",
+        "renders": [
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_12235/eg-front.png",
+            "sha256": "08a08afc09b3dc38d04d55de1b28f93188e08f9caa45b3cf5e07c71e21ba5621",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_12235/eg-rear-oblique.png",
+            "sha256": "c2ecb907675d3e224a483034cd49c4ec9b628c5051345805c209934fac18cbc3",
+            "width": 901,
+            "height": 613
+          },
+          {
+            "file": "../../../review-queue/20261216-south/r5/renders/B_12235/eg-ridge.png",
+            "sha256": "85f177178583785d3cbe57c0235ca731f60c4be2914e0a528c66741a2ca415b8",
+            "width": 901,
+            "height": 613
+          }
+        ]
+      }
+    ],
+    "waterwayRenders": [
+      {
+        "file": "../../../review-queue/20261216-south/r5/renders/banks/galhyeon-august.png",
+        "sha256": "1bf20ed8f623b6ac67cb7870edc5a432aab99def8e0608eba7dbec0c2840dedc",
+        "width": 954,
+        "height": 649
+      },
+      {
+        "file": "../../../review-queue/20261216-south/r5/renders/banks/jebiul-august.png",
+        "sha256": "1cf74614079edb0223eb986cf06977b41cb33973d9bc159ff1ed5211bd0486f1",
+        "width": 954,
+        "height": 649
+      },
+      {
+        "file": "../../../review-queue/20261216-south/r5/renders/banks/galhyeon-bridge.png",
+        "sha256": "3d12874f6e9f01a968b3a0e9d33a9c4e23e8e1d1071096d4a67155ea156b8e6b",
+        "width": 954,
+        "height": 649
+      }
+    ]
+  },
+  "riverVegetation": {
+    "reportSHA256": "d91fcda8f0609621ead866a3ef8cbf24490aa9e5de1e775225f7f2fe498f0f28",
+    "triangles": 346853,
+    "anchors": {
+      "crowns": 11965,
+      "crownsOffGrade": 0,
+      "blades": 95648,
+      "rootVertices": 191296,
+      "rootDepthM": 0.015,
+      "rootToleranceM": 0.001,
+      "rootsOffGrade": 0,
+      "bladesOffGrade": 0,
+      "maxRootErrorM": 3.8072105101746856e-05,
+      "worstRootENU": null
+    },
+    "excludedAreaM2": {
+      "water": 0.0,
+      "path": 0.0,
+      "deck": 0.0,
+      "roadsAndCurbs": 0.0
+    },
+    "outsideSeamToleranceM2": 0.0,
+    "seamToleranceM": 0.0001,
+    "seamOverlapM2": 5.07008956658485e-05,
+    "seamFaces": 37
+  },
+  "unreal": {
+    "renderer": "Metal",
+    "sizeCm": [
+      174000.0234375,
+      159000.03125,
+      13717.076171875
+    ],
+    "materialSlots": 71,
+    "textures": 30,
+    "basis": {
+      "level": 0,
+      "vertices": 14818977,
+      "triangles": 5475844,
+      "recomputeTangents": false,
+      "recomputeNormals": false,
+      "useMikkTSpace": false,
+      "fullPrecisionUVs": false,
+      "available": true,
+      "invalidVertices": 0,
+      "zeroNormals": 0,
+      "zeroTangents": 0,
+      "zeroBinormals": 0,
+      "minNormalLength": 0.9933125972747803,
+      "minTangentLength": 0.9934062361717224,
+      "minBinormalLength": 0.9884326457977295,
+      "coincidentTangentNormal": 0,
+      "examples": []
+    },
+    "trees": {
+      "count": 6073,
+      "streetCount": 773,
+      "forestCount": 5165,
+      "gardenCount": 135,
+      "maxOffsetCm": 0,
+      "maxAngleRad": 1.9808861870067354e-05,
+      "maxScaleError": 6.661338147750939e-16,
+      "sha256": "ed1a6821896932f72d30c90e31045997d2a49b63a2318133b35273a7c7e8c3e4"
+    },
+    "zenStorage507Count": 10,
+    "savedMesh": true,
+    "savedCityValidated": true,
+    "finalMapCheck": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "filesSHA256": {
+      "basis.json": "6d790ea998033f1bd1b50e249ba397debcbea752856e8838aba7777f50c00717",
+      "import.json": "ba4a900ca4166f22ff365d251100c1b58ba272e7fb7040589da482d843de19c1",
+      "trees.json": "fbd55daf861696f43840ed84301067458a12274082d2ed355eefa1f407aea7a3",
+      "editor.log": "6729209e4f673fdb56705c0692694995d61820c3bd527c68074bfe132d6e3ea3"
+    },
+    "runs": [
+      {
+        "start": "B_11211",
+        "goal": "B_11671",
+        "movedM": 3.235,
+        "jumpPeakM": 1.136,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 315.241,
+        "pathPoints": 14,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "7faaa6a372980acf5241fbd2cb5dcca8d51e4e6da5beeeb72774dacf8fc1326f",
+        "image": {
+          "file": "ue-B_11211.png",
+          "sha256": "2eeda97cb7338ef60e81803ece7f4cf9ba222e30a0ab45f550fd9dbc4b23b976",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "B_11671",
+        "goal": "B_11831",
+        "movedM": 3.156,
+        "jumpPeakM": 1.089,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 45.532,
+        "pathPoints": 3,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "5872b7aa37dfb0760d46c2d73d8cd98c1ac9a88b21a684c5f060c6850d6db867",
+        "image": {
+          "file": "ue-B_11671.png",
+          "sha256": "a8568150dff75f0a72062c314214dfca3bb32416836f76f939c62a738021d545",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "B_11831",
+        "goal": "B_11211",
+        "movedM": 3.221,
+        "jumpPeakM": 1.018,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 271.795,
+        "pathPoints": 11,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "7664f12ed89872e00a31181da0d799389e011db66f6c170714ef9050ecf44496",
+        "image": {
+          "file": "ue-B_11831.png",
+          "sha256": "754c20527c9787a0ab0639cecd87a357dfcc1bf3930268a155f2a08b5b9a2d63",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "B_13131",
+        "goal": "B_12235",
+        "movedM": 3.24,
+        "jumpPeakM": 1.235,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 86.26,
+        "pathPoints": 6,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "bd5444f918b67c42dfa86fefc298e0a8628d51c717a0734343ba3d17077d323a",
+        "image": {
+          "file": "ue-B_13131.png",
+          "sha256": "8e8fa50a294c51d5ab0b4093ca2d4a34df8cec0a7c5754ae5f901beca9fc43b1",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "B_12235",
+        "goal": "B_13131",
+        "movedM": 3.207,
+        "jumpPeakM": 1.057,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 85.749,
+        "pathPoints": 7,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "e55cb20f1e9371abace49d805807909d19b5f75eca6b4d7fddeeabcf463f2ea1",
+        "image": {
+          "file": "ue-B_12235.png",
+          "sha256": "28fb533709a4da574bfe7d0ebbc91bcf9243a741cf8a0886d022a0ed76631517",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "galhyeon",
+        "goal": "B_12873",
+        "movedM": 3.23,
+        "jumpPeakM": 1.17,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 1294.567,
+        "pathPoints": 74,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "1ac23cbbfef9c021357b1d5b84d81fbb18f73ca3a79e1a22268456360a8e8c5c",
+        "image": {
+          "file": "ue-galhyeon.png",
+          "sha256": "b9e0c36a273ccd65fd627911255b73b1219172bc78492627bb6cda54b85ed82a",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "jebiul",
+        "goal": "B_13192",
+        "movedM": 3.272,
+        "jumpPeakM": 1.174,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 825.215,
+        "pathPoints": 38,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "dfa2f5df742c7a4eec4d65486f6eed59b7350fa45877bbbd44016ff47b8b020b",
+        "image": {
+          "file": "ue-jebiul.png",
+          "sha256": "11af4f4019a829d83eb86ef6982412f1dc063bea4b3729353fffe1b882141231",
+          "width": 1280,
+          "height": 800
+        }
+      },
+      {
+        "start": "J27",
+        "goal": "B_12873",
+        "movedM": 3.281,
+        "jumpPeakM": 1.153,
+        "grounded": true,
+        "rigs": 9,
+        "remainingM": 1194.303,
+        "pathPoints": 90,
+        "renderedRoute": true,
+        "stops": 435,
+        "treeInstances": 6073,
+        "renderedTrees": true,
+        "logSHA256": "718e572793fdfc857cc51a691c21792a0ad941951b0a618fffccf5542ebf938a",
+        "image": {
+          "file": "ue-J27.png",
+          "sha256": "775a0bd46b9cf632e0fc84efb4f096c49726491559edab25277e04d0f5b5d540",
+          "width": 1280,
+          "height": 800
+        }
+      }
+    ]
+  }
+}

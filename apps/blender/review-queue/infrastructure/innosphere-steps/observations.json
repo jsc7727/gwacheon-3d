@@ -1,0 +1,307 @@
+{
+  "reviewed": "2026-12-17",
+  "buildingId": "B_13192",
+  "files": {
+    "n31-B_13192.jpg": {
+      "month": "2026년 04월(최신)",
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UbAcHAmYfDVb33qWP2d34g,-92,25,80,Float",
+      "sha256": "ee938901bfdf361a56a71e12c660db57cff9ea21990de12432c3002fc8ad1240",
+      "note": "동쪽 주출입구와 화단·루버. 북동 계단은 사진 밖"
+    },
+    "av1-4.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "90087e61abefe9beb1dd9454a703f33185c2332883293a1e3a491906f99521ec",
+      "note": "동측 정면과 화단, 오른쪽에 계단 위 난간 일부. 트럭으로 아래가 가림"
+    },
+    "av1-5.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805790&pan=242&tilt=-28&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "727d7fd83181bbf037c93c2773e2d5b88a16bb9040015754051b60c576196418",
+      "note": "북쪽 차량 진입로와 지하주차장. 계단 출입구와 구분"
+    },
+    "av1-6.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805804&pan=300&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "ca9bee5a34c6c1acaeda0af06d0dd0c792b42eefaa6cf78a22edd6d06cd2968d",
+      "note": "남동 사선. 오른쪽 계단과 옹벽이 보이나 수목에 가림"
+    },
+    "av1-7.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805796&pan=230&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "67eb690b0c6612140e43b8b0a6e3ea0bc64e84d0455ae3360f2cc0b67139ff9e",
+      "note": "계단 중간 참과 난간, 유스월드 앞 벤치 및 상부 광장. 우측 계단 끝은 화면 밖"
+    },
+    "av5-3.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805799&pan=269&tilt=-45&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "3379e2c51601f0914744173c47f26c96d58d57cbf37357bbf0ec0be14995e195",
+      "note": "동측 고층부, 아래는 잘림"
+    },
+    "av5-4.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805808&pan=312&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "63c0221eca2ed58e4689a825e29d8ea48ab13f11135c42dfa8dbd90cbacc4411",
+      "note": "남동쪽 광장 및 남쪽 지선 횡단표시. 북동 계단 하부는 식재·거리 때문에 판독 보류"
+    },
+    "av5-5.jpg": {
+      "month": "2026년 06월",
+      "url": "https://map.kakao.com/?panoid=1211805796&pan=270&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "2a6f7d0f13f185cbae4a37929d54f5e1dad522fc2bc2495e11605fe3f7fb61cc",
+      "note": "동북부 계단 정면. 양끝과 중간 둘을 합한 네 줄의 검은 난간, 하단·참·상단, 우측 옹벽과 루버. 나무와 안내 화살표가 일부 가림"
+    },
+    "kifa0.png": {
+      "month": null,
+      "posted": "2026-09-29",
+      "url": "https://www.kifaonline.com/upload/ckImage/temp/20260929152558_b604685780bdb4ea4906e751b14590ec.png",
+      "sha256": "0f2a4b33f7bf7f8ab11830edecc0282d9fbe8e1347930041a1fbfb06d1fb3254",
+      "note": "건물 동측 주출입부와 식재, 계단 정면은 잘림"
+    },
+    "kifa1.jpg": {
+      "month": null,
+      "posted": "2026-09-29",
+      "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930104917_50b0e6a9651d17525d0a7900a8b75818.jpg",
+      "sha256": "55103dbea24cb64128f5f18ab0214b9102f3251445f6ac3a0c9fa768a8fface1",
+      "note": "남동쪽 항공, 광장·녹지와 도로의 위치 관계"
+    },
+    "kifa2.jpg": {
+      "month": null,
+      "posted": "2026-09-29",
+      "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930104942_73f642d015d8617dfb6975f939f3e57d.jpg",
+      "sha256": "eb87566fecde7b4e6c5e6d48cb3be92b345a849601474a2d10cd06ef9911f00f",
+      "note": "북동쪽 항공. 도로와 광장 사이 계단은 전선과 투시로 인해 단수 판독에 쓰지 않음"
+    },
+    "kifa3.jpg": {
+      "month": null,
+      "posted": "2026-09-29",
+      "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930105021_2679c9e217a8651f4a379da6f62dedfd.jpg",
+      "sha256": "bc20f526dae9c93bd3b94c0b1ad179b7096ac28c8d3bb62a1c0fc0e6c2332b1b",
+      "note": "남서쪽 항공. 북동 계단은 건물 뒤"
+    }
+  },
+  "pairFields": [
+    "av5-5.x",
+    "av5-5.y",
+    "av1-7.x",
+    "av1-7.y"
+  ],
+  "pairs": [
+    [
+      438,
+      522,
+      732,
+      539
+    ],
+    [
+      570,
+      516,
+      886,
+      558
+    ],
+    [
+      698,
+      511,
+      1153,
+      599
+    ],
+    [
+      514,
+      412,
+      803,
+      425
+    ],
+    [
+      589,
+      410,
+      905,
+      424
+    ],
+    [
+      678,
+      405,
+      1085,
+      424
+    ],
+    [
+      562,
+      400,
+      866,
+      410
+    ],
+    [
+      676,
+      396,
+      1080,
+      410
+    ],
+    [
+      676,
+      319,
+      1071,
+      275
+    ],
+    [
+      727,
+      310,
+      1185,
+      231
+    ]
+  ],
+  "pairNotes": "두 화면의 하단 난간 세 곳, 상단 난간 세 곳, 벤치와 모서리 및 2층 돌출부의 대략적인 대응점. 픽셀 원점은 왼쪽 위. 두 화면은 같은 위치에서 방향과 확대율만 바뀌었다.",
+  "plane": {
+    "width": 1280,
+    "height": 720,
+    "pano": "1211805796",
+    "pan": 270,
+    "tilt": -5,
+    "alternatePan": 230,
+    "lower": [
+      [
+        439,
+        524
+      ],
+      [
+        831,
+        512
+      ]
+    ],
+    "upper": [
+      [
+        513,
+        411
+      ],
+      [
+        758,
+        404
+      ]
+    ]
+  },
+  "scan": {
+    "file": "av5-5.jpg",
+    "xStart": 613,
+    "xEndExclusive": 625,
+    "yStart": 405,
+    "method": "행마다 RGB 산술평균 12개를 구해 중앙값을 반올림한 밝기. 위치 확인용 수치이며 사진은 포함하지 않음.",
+    "rowMedian": [
+      179,
+      189,
+      196,
+      137,
+      57,
+      70,
+      74,
+      53,
+      125,
+      96,
+      56,
+      70,
+      65,
+      54,
+      143,
+      97,
+      51,
+      69,
+      66,
+      56,
+      146,
+      152,
+      152,
+      153,
+      158,
+      129,
+      58,
+      66,
+      72,
+      68,
+      70,
+      50,
+      145,
+      133,
+      54,
+      68,
+      73,
+      75,
+      76,
+      44,
+      129,
+      156,
+      84,
+      54,
+      73,
+      68,
+      68,
+      64,
+      68,
+      140,
+      152,
+      84,
+      43,
+      68,
+      65,
+      66,
+      68,
+      45,
+      139,
+      152,
+      147,
+      99,
+      37,
+      58,
+      60,
+      63,
+      66,
+      33,
+      125,
+      138,
+      166,
+      136,
+      68,
+      58,
+      65,
+      65,
+      66,
+      64,
+      46,
+      129,
+      136,
+      150,
+      148,
+      112,
+      44,
+      63,
+      61,
+      58,
+      54,
+      36,
+      101,
+      131,
+      135,
+      146,
+      154,
+      89,
+      53,
+      64,
+      61,
+      64,
+      64,
+      60,
+      34,
+      106,
+      123,
+      133,
+      136,
+      153,
+      135,
+      102,
+      49,
+      73,
+      70,
+      68,
+      50,
+      122,
+      189,
+      187
+    ]
+  },
+  "limitations": "방향·기울기는 URL 값이다. 영상 기반 초점거리와 끝선·단수, 촬영점의 지도 정합은 추정이며 실제 좌표와 표고를 측정하지 않았다. 건축가협회 조감도와 다른 프로젝트의 이미지는 근거에서 제외했다."
+}

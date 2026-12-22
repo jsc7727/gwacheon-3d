@@ -1,0 +1,18 @@
+{
+  "commit": "e3fdb83152ee0343009709a71b5e6fa2d2dcb547",
+  "archiveSHA256": "93210a5f9ac3ab23bf6b5a8e0246956f252421bb03cc44b991a7c3d4035b5601",
+  "testedSHA256": "64c4862b74eb07fcdd10ec0775c53d389362aa10e4ae2d18d01a60fef23622d1",
+  "staticBytes": 263564399,
+  "staticFiles": 486,
+  "maxFileBytes": 13408839,
+  "cityPieces": 15,
+  "decodedBytes": 240196400,
+  "decodedSHA256": "7773ca631d0148752e06a49eb26c1b7a4ac1bc3009f84280cbd547747f9ec62a",
+  "compression": "zstd",
+  "compressedBytes": 101618138,
+  "catalog": "assets/blend-index-6d281ed00ef201d4b682.json",
+  "blenderFiles": 371,
+  "sharedFrames": 14,
+  "blendIndexVersion": 2,
+  "blenderBytes": 156028240
+}

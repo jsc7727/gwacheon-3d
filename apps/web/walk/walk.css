@@ -1,0 +1,177 @@
+.walking #map canvas{cursor:grab}
+.walking #map canvas:active{cursor:grabbing}
+#walking{position:fixed;inset:0;pointer-events:none;user-select:none;--glass:rgba(20,30,44,.87);--pad:max(18px,env(safe-area-inset-bottom));color:white}
+#walking :is(button,select,#stick){pointer-events:auto;color:white;touch-action:none}
+.walk-location,.walk-actions,.walk-guide,#run{position:absolute;display:flex;align-items:center;gap:12px;border-radius:15px;background:var(--glass);backdrop-filter:blur(12px);box-shadow:0 3px 14px #152a3c24;border:1px solid #ffffff25}
+.walk-location{top:var(--pad);left:var(--pad);padding:10px 14px;pointer-events:auto}
+.walk-location>svg:first-child{color:#98f0c3;width:24px;height:24px}
+.walk-location>svg:last-child{width:15px;position:absolute;right:12px;pointer-events:none}
+.walk-location span{font-size:11px;color:#c9d6e7;display:block;margin-bottom:3px}
+#walkPlace{appearance:none;cursor:pointer;background:none;border:0;padding:0 21px 0 0;font-family:inherit;font-weight:650;font-size:15px;min-width:160px;max-width:245px;text-overflow:ellipsis}
+#walkPlace option{color:#142136;background:#fff}
+.walk-actions{right:var(--pad);top:var(--pad);padding:4px;gap:3px}
+.walk-actions button,#run{display:flex;align-items:center;justify-content:center;gap:8px;height:42px;width:auto;padding:0 14px}
+.walk-actions button:hover,#run:hover,#walking button[aria-pressed=true]{background:#566479;color:white}
+#leaveWalk{background:#fcfcff;color:#202938!important;font-weight:650}
+#leaveWalk:hover{background:#e2ede9}
+.walk-guide{left:50%;transform:translateX(-50%);bottom:var(--pad);padding:12px 16px;gap:clamp(9px,1.1vw,18px);white-space:nowrap;font-size:12px}
+.walk-guide kbd{display:inline-block;color:white;background:#ffffff1a;font:600 12px system-ui;border:1px solid #ffffff38;border-radius:5px;padding:3px 6px;margin-right:3px}
+.walk-radar{position:absolute;right:var(--pad);bottom:calc(var(--pad) + 14px);width:149px;height:149px}
+#mini{width:100%;height:100%;box-shadow:0 2px 20px #1235;border-radius:50%;border:4px solid #fff}
+.walk-radar b,#metres{position:absolute;left:50%;transform:translateX(-50%);background:var(--glass);border-radius:25px;text-align:center}
+.walk-radar b{top:-7px;font-size:11px;line-height:22px;width:22px}
+#metres{bottom:-12px;min-width:65px;white-space:nowrap;font-size:13px;padding:6px 11px;font-variant-numeric:tabular-nums}
+#stick{position:absolute;bottom:var(--pad);left:var(--pad);border-radius:50%;width:116px;height:116px;background:#23324852;border:1px solid #fffa;box-shadow:inset 0 1px 18px #1223;display:grid;place-items:center;cursor:move}
+#knob{border-radius:50%;width:43px;height:43px;background:#fffffff5;box-shadow:0 2px 10px #10203b44}
+#run{left:calc(var(--pad) + 10px);bottom:calc(var(--pad) + 130px);font-size:12px;height:35px;padding:0 12px}
+#run svg{width:17px}
+@media (max-width:1070px),(pointer:coarse){
+ .walk-guide{display:none}
+}
+@media(max-width:620px){
+ #walking{--pad:12px}
+ .walk-actions button{padding:0 10px;font-size:13px;gap:4px}
+ .walk-actions svg{width:16px}
+ .walk-location{gap:6px;padding:9px}
+ .walk-location>svg:first-child{display:none}
+ #walkPlace{font-size:13px;min-width:0;max-width:calc(100vw - 215px)}
+ .walk-radar{width:106px;height:106px}
+ #stick{height:104px;width:104px}
+ #run{left:16px;bottom:130px}
+}
+#jump{position:absolute;bottom:calc(var(--pad) + 175px);right:calc(var(--pad) + 42px);width:68px;height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:50%;border:1px solid #ffffff8a;background:var(--glass);box-shadow:0 4px 12px #13223833;font-size:13px;user-select:none}
+#jump.air,#jump:active{background:#4054c4;transform:translateY(-4px)}
+@media(max-width:620px){#jump{bottom:150px;right:32px}}
+#walking :is(#routePicker,#guidance){position:absolute;pointer-events:auto;box-shadow:0 12px 30px #10223b2b;border-radius:17px}
+#routePicker{right:var(--pad);top:calc(var(--pad) + 60px);width:min(360px,100vw - 2*var(--pad));padding:13px;background:#fcfdff;color:#152742;z-index:5}
+.route-heading,.route-search{display:flex;align-items:center;gap:10px}
+.route-heading{justify-content:space-between;padding:0 0 8px 5px;font-size:17px}
+#routePicker :is(button,input){color:inherit}
+.route-search{padding:0 13px;background:#eef2f8;border:1px solid #e4e9ef;border-radius:11px;color:#496077}
+.route-search:focus-within{border-color:#5554ed}
+#routeQuery{outline:0;flex:1;min-width:0;height:46px;color:#172740}
+#routeResults{max-height:min(43dvh,355px);overflow:auto;overscroll-behavior:contain;margin-top:8px}
+#routeResults button{touch-action:pan-y;text-align:left;display:flex;align-items:start;flex-direction:column;gap:5px;width:100%;height:auto;padding:12px;font-weight:650}
+#routeResults button+button{border-top:1px solid #ebeff4}
+#routeResults small{font-weight:400;color:#596d82}
+#routePicker p{font-size:11.5px;margin:10px 4px 2px;line-height:1.5;color:#526479}
+#routeClose,#routeStop{width:32px;height:32px;flex:none;border-radius:50%}
+#guidance:not([hidden]){display:flex;align-items:center;gap:12px;background:var(--glass);color:white;backdrop-filter:blur(12px);padding:10px 13px;top:var(--pad);left:50%;transform:translateX(-50%);border:1px solid #ffffff25}
+.directionIcon{background:#a5f0c9;color:#163747;display:grid;place-items:center;width:41px;height:41px;border-radius:13px;flex:none}
+#routeArrow{width:28px;height:28px;stroke-width:2.6}
+#guidance>div:nth-child(2){min-width:0}
+#routeLine,#routeName{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#routeLine{font-size:16px}
+#routeName{color:#d1dfed;margin-top:4px;font-size:12px;max-width:225px}
+#roadNote:not([hidden]){display:flex;align-items:center;gap:6px;margin-top:5px;font-size:12px;color:#ffcf99;white-space:nowrap}
+#roadNote::before{content:"";flex:none;width:14px;height:4px;border-radius:2px;background:#ff852d}
+#routeStop{background:#ffffff1c;margin-left:auto}
+#routeStop:hover{background:#ffffff3c}
+#routeOpen{color:#a5f0c9!important}
+@media(max-width:1120px){
+ #guidance:not([hidden]){top:calc(var(--pad) + 68px);width:min(322px,100vw - 24px)}
+}
+@media(max-width:720px){
+ #walkPlace{min-width:0;max-width:calc(100vw - 299px)}
+ .walk-location>svg:first-child{display:none}
+ #routeOpen{padding-inline:9px;gap:4px}
+ .walk-actions button{padding-inline:9px}
+}
+@media(max-width:480px){
+ #walkPlace{max-width:calc(100vw - 235px)}
+ #routeOpen span{display:none}
+ #walkPlace,#routeQuery{font-size:13px}
+ #routePicker{top:74px}
+ .walk-location{max-width:calc(100vw - 216px)}
+}
+@media(max-height:560px){
+ #routeResults{max-height:calc(100dvh - 218px)}
+ #routePicker{top:8px;max-height:calc(100dvh - 15px)}
+ #guidance:not([hidden]){top:76px;left:var(--pad);transform:none}
+ .walk-radar{width:96px;height:96px}
+ #jump{bottom:137px;right:35px}
+ .walk-guide{display:none}
+}
+#quality{position:absolute;top:calc(var(--pad) + 67px);left:var(--pad);height:31px;width:auto;padding:0 12px;gap:7px;border-radius:20px;font-size:12px;background:var(--glass)!important;display:flex;align-items:center;box-shadow:0 1px 8px #152a3c21}
+#quality::before{content:"";display:block;width:7px;height:7px;border-radius:50%;background:#c7d1da}
+#quality[aria-pressed=true]::before{background:#83f0bc;box-shadow:0 0 8px #7df9b986}
+#guidance.arrived .directionIcon{background:#a5f0c9}
+#guidance.arrived #routeArrow{display:none}
+#guidance.arrived .directionIcon::after{content:'✓';font-size:22px}
+@media(max-width:1120px){#walking:has(#guidance:not([hidden])) #quality{top:calc(var(--pad) + 138px)}}
+@media(max-height:560px){#quality{display:none}}
+#walking #routePicker button,#walking #routePicker input{color:#162941}
+#walking #routePicker button:is(:hover,:focus-visible){color:#3948c0;background:#eef1ff}
+#walking #faceRoute{color:#163747}
+#walking #faceRoute:hover{background:#cbffe2}
+#expandRadar{position:absolute;inset:0;width:100%;height:100%;z-index:1;border-radius:inherit;cursor:zoom-in;background:transparent}
+.walk-radar{border-radius:50%}
+.walk-radar.expanded{top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:min(525px,92vw,65dvh);height:auto;aspect-ratio:1;border-radius:18px;z-index:4;box-shadow:0 0 0 200vmax #111b2d50}
+.walk-radar.expanded #mini{border-radius:18px}
+.walk-radar.expanded #expandRadar{cursor:zoom-out}
+#radarHelp{display:none}
+.walk-radar.expanded #radarHelp{display:block;position:absolute;right:11px;bottom:12px;padding:6px 11px;font-size:12px;border-radius:7px;background:var(--glass)}
+@media(max-width:620px){
+ #routeOpen{padding-inline:11px}
+ #routeOpen span{display:none}
+ #walkPlace{max-width:calc(100vw - 236px)}
+}
+@media(max-width:360px){
+ #leaveWalk svg,#perspective svg{display:none}
+ #walkPlace{max-width:calc(100vw - 185px)}
+ .walk-location{max-width:calc(100vw - 173px)}
+}
+
+/* Keep the independent route explorer available for direct walking links. */
+.streetHint,.exploring :is(.walk-location,.walk-guide),.exploring #guidance[hidden]~#radar:not(.expanded),
+#streetSound[aria-pressed=false] .lucide-volume-2,#streetSound[aria-pressed=true] .lucide-volume-x,
+#streetSound:disabled{display:none}
+.exploring #quality{top:var(--pad);height:34px}
+.exploring .walk-actions{border-radius:24px;background:#122033bc}
+.exploring .walk-actions button{height:36px;border-radius:20px;font-size:13px;padding-inline:12px}
+.exploring #streetSound{padding-inline:10px}
+.exploring #walking.flying{opacity:0}
+.exploring #walking.flying *{pointer-events:none}
+.exploring #walking{transition:opacity .28s}
+@media(pointer:fine) and (min-width:700px){
+  .exploring :is(#run,#jump,#stick){display:none}
+  .exploring .streetHint{display:block;position:absolute;bottom:24px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:11px 20px;border-radius:24px;background:#0b1d32bd;backdrop-filter:blur(10px);color:#dde4f0;font-size:13px;transition:opacity 1s}
+  .exploring .streetHint b{color:white}
+  .exploring .settled .streetHint{opacity:0}
+}
+@media(max-width:520px){
+  .exploring .walk-actions button{padding-inline:9px}
+  .exploring #viewLabel{display:none}
+  .exploring #quality{padding-inline:9px}
+}
+@media(pointer:coarse),(max-width:699px){
+  .exploring #guidance[hidden]~#jump{bottom:calc(var(--pad) + 14px);right:var(--pad)}
+}
+#streetTimes{position:absolute;top:calc(var(--pad) + 66px);left:calc(var(--pad) + 190px);z-index:4}
+.exploring #streetTimes{top:var(--pad)}
+#walking #streetClock{display:flex;width:auto;gap:6px;height:34px;border-radius:20px;padding:0 12px;background:var(--glass);font-size:13px;font-variant-numeric:tabular-nums}
+#streetClock svg{color:#ffd787;width:16px}
+#streetPeriods:not([hidden]){position:absolute;left:0;top:44px;display:flex;gap:4px;padding:6px;background:#132136ed;backdrop-filter:blur(10px);border-radius:15px;pointer-events:auto}
+#walking #streetPeriods button{font-size:13px;line-height:1.3;align-content:center;gap:3px;width:59px;height:52px}
+#streetPeriods small{font-size:11px;opacity:.87}
+#walking #streetPeriods button:hover,#walking #streetPeriods [aria-pressed=true]{background:#c5f2db;color:#143f36}
+@media(max-width:700px){
+  .exploring #streetTimes{left:var(--pad);top:calc(var(--pad) + 44px)}
+  body:not(.exploring) #streetPeriods:not([hidden]){left:-190px}
+}
+@media(max-width:480px){.exploring #streetTimes{left:calc(var(--pad) + 95px)}.exploring #streetPeriods:not([hidden]){left:-95px}}
+@media(max-height:560px){
+  #streetTimes,.exploring #streetTimes{left:calc(var(--pad) + 100px)}
+  #streetPeriods:not([hidden]),body:not(.exploring) #streetPeriods:not([hidden]){left:-100px}
+}
+
+#streetClock[data-night=true] .lucide-sun,#streetClock[data-night=false] .lucide-moon-star{display:none}
+#streetClock[data-night=true] svg{color:#cedaff}
+@media(min-width:481px) and (max-width:700px){
+ .exploring #streetTimes{top:calc(var(--pad) + 44px);left:var(--pad)}
+ #streetPeriods:not([hidden]){left:0}
+}
+#streetPeriods:not([hidden]){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:272px}
+#walking #streetPeriods button{width:100%}
+#walking #streetPeriods [data-weather]{border-radius:8px;height:40px;font-size:12px;font-weight:600}
+#streetPeriods [data-weather] svg{width:15px;height:15px}

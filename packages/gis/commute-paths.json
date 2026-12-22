@@ -1,0 +1,4129 @@
+{
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "realTime": false,
+  "source": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "inputs": {
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/inspection.json": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71",
+    "packages/gis/markings.py": "ec827e2017d635c0a1a2ed4c4deb74b1b76bad1c1bee5916d508e86ad2ff70b1",
+    "packages/gis/contact_audit.py": "f9ec6b03fb12f0992f58bc1c4969c6ee1ed6a4bcb55adaf1206de080cced8fe8",
+    "apps/web/overview-car-paths.json": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+    "packages/gis/overview-traffic.json": "972d86e08884a6f1a1bc015e07e0751d3a203262529dcdb1508d2a503022ce54",
+    "apps/web/overview-person-paths.json": "5bcf23c4a380abaf133341b8c9e7972cfc8b72a0bf73b2ffe2e8beffaeaa29b7",
+    "apps/web/overview-buses.json": "cb1462da81fd7591c9f35083460e463f407b7d1c1b0c9d4170e1a7b17201e670",
+    "packages/gis/overview_traffic.py": "d37d77bb407a642cce71de6ef2524a1c37c44e60cb68016e23a37dec2e77260f"
+  },
+  "output": "apps/web/commute-paths.json",
+  "sha256": "8244e94852d7ae6f6667a44966d7c8f4f6574f5a1e7b534ca02eb6855153a7b0",
+  "interpretation": [
+    "지도용 모의 기점과 종점이며 실시간 차량, 실노선, 배차 또는 회차 허용 여부가 아니다. 지상 전용으로 갈현고가교 6개 차로는 별도로 관리한다.",
+    "기존 차량 경로의 점과 순서를 유지한다. legs의 from과 to는 각 원본 선형 시작부터 차량 중심까지의 수평 누적 거리 m다. label은 반대편 끝에서 본 출발 방향을 도로명과 합친 모의 지점명이다.",
+    "동일한 도로 관리번호의 반대 방향 선형을 도로명 축에 투영한 뒤 공통 구간을 고른다. 교차로를 새로 횡단하지 않는다. 인계 지점 간격은 30m 이내다. J02·J22 접근 버스 네 쌍은 기존 정지표식 전후 주행 구간을 유지하기 위해 최대 60m까지 허용했다. 정차 뒤 보이지 않는 동안 같은 차량을 반대 방향 기점으로 인계하며 연결 선형은 없다.",
+    "버스 배정 수, 조합 수, 유지 거리와 두 기점의 근접성을 우선한다. 신호 접근 네 쌍을 제외한 일반 연결은 버스 원본 길이의 35%, 나머지는 33% 이상 남겼다. 모든 편도 길이는 최소 66m다. sharedReturns는 기존 복귀 차로의 동일 시간표·대기열을 사용한다. 별도 대향 구간이 부족한 unpaired는 원래 방향만 유지한다.",
+    "10.5×2.45m 버스와 4.6×1.86m 승용차에 회전 여유와 16cm를 더한 연속 차체 범위를 검사한다. 보행 선형과 55cm 이상 떨어져야 한다. 세 연속 표본의 외접반경은 급회전 검사용으로 도로 설계반경이 아니다.",
+    "건물·중앙분리대·보도·연석·수면·교각·신호 시설·수목을 피하고 GLB 도로면과 폭 보완면에서 검사했다. 과천시 차도면은 시점 차이가 있어 겹친 길이를 별도 집계했다. 차로 수·지면·노면 종단은 현장 측량값으로 확정하지 않는다."
+  ],
+  "oneWay": [
+    "R199-49",
+    "R1664-57",
+    "R1636-65",
+    "R1636-66",
+    "R1636-81",
+    "R199-83",
+    "R1664-85",
+    "R1664-90",
+    "R1665-93",
+    "R1656-95",
+    "R188-103",
+    "R1651-108",
+    "R1675-137",
+    "R1652-138",
+    "R1659-142",
+    "R30-143",
+    "R1659-144"
+  ],
+  "stationStops": [
+    {
+      "path": "R1664-23",
+      "stop": "220000116",
+      "fromOriginM": 212.0167,
+      "rightGapM": 2.3111
+    }
+  ],
+  "routes": [
+    {
+      "id": "R199-1",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        388.321,
+        613.927,
+        0.136
+      ],
+      "toENU": [
+        -4.261,
+        215.37,
+        11.414
+      ],
+      "metres": 559.604,
+      "minSampleRadiusM": 141.351,
+      "maxHeadingStepDeg": 1.2157,
+      "maxGrade": 0.03816,
+      "maxVerticalErrorM": 0.00552,
+      "cityCarriagewayOverlapM": 559.604
+    },
+    {
+      "id": "R199-2",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        389.863,
+        610.625,
+        -0.036
+      ],
+      "toENU": [
+        -208.386,
+        -168.448,
+        -4.64
+      ],
+      "metres": 995.83,
+      "minSampleRadiusM": 30.497,
+      "maxHeadingStepDeg": 5.6148,
+      "maxGrade": 0.06201,
+      "maxVerticalErrorM": 0.00717,
+      "cityCarriagewayOverlapM": 995.83
+    },
+    {
+      "id": "R199-3",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -24.249,
+        180.952,
+        12.309
+      ],
+      "toENU": [
+        -205.307,
+        -170.219,
+        -4.552
+      ],
+      "metres": 397.895,
+      "minSampleRadiusM": 29.497,
+      "maxHeadingStepDeg": 5.8014,
+      "maxGrade": 0.06052,
+      "maxVerticalErrorM": 0.00558,
+      "cityCarriagewayOverlapM": 397.895
+    },
+    {
+      "id": "R199-4",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -195.082,
+        -172.299,
+        -4.171
+      ],
+      "toENU": [
+        399.463,
+        600.635,
+        -0.507
+      ],
+      "metres": 988.564,
+      "minSampleRadiusM": 28.917,
+      "maxHeadingStepDeg": 5.9151,
+      "maxGrade": 0.06002,
+      "maxVerticalErrorM": 0.00691,
+      "cityCarriagewayOverlapM": 988.564
+    },
+    {
+      "id": "R199-5",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        385.93,
+        616.415,
+        0.302
+      ],
+      "toENU": [
+        -6.771,
+        217.736,
+        11.248
+      ],
+      "metres": 559.774,
+      "minSampleRadiusM": 151.319,
+      "maxHeadingStepDeg": 1.1351,
+      "maxGrade": 0.03919,
+      "maxVerticalErrorM": 0.00655,
+      "cityCarriagewayOverlapM": 559.774
+    },
+    {
+      "id": "R199-6",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -233.157,
+        -238.778,
+        -7.01
+      ],
+      "toENU": [
+        -345.222,
+        -777.03,
+        -10.843
+      ],
+      "metres": 549.803,
+      "minSampleRadiusM": 580.153,
+      "maxHeadingStepDeg": 0.2961,
+      "maxGrade": 0.02451,
+      "maxVerticalErrorM": 0.00349,
+      "cityCarriagewayOverlapM": 549.803
+    },
+    {
+      "id": "R199-7",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -229.198,
+        -236.729,
+        -6.882
+      ],
+      "toENU": [
+        -343.128,
+        -783.629,
+        -10.888
+      ],
+      "metres": 558.65,
+      "minSampleRadiusM": 637.523,
+      "maxHeadingStepDeg": 0.2696,
+      "maxGrade": 0.026,
+      "maxVerticalErrorM": 0.00426,
+      "cityCarriagewayOverlapM": 558.65
+    },
+    {
+      "id": "R199-8",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -225.802,
+        -237.345,
+        -6.813
+      ],
+      "toENU": [
+        -341.032,
+        -790.222,
+        -10.93
+      ],
+      "metres": 564.767,
+      "minSampleRadiusM": 619.732,
+      "maxHeadingStepDeg": 0.2773,
+      "maxGrade": 0.027,
+      "maxVerticalErrorM": 0.00524,
+      "cityCarriagewayOverlapM": 564.767
+    },
+    {
+      "id": "R199-9",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -330.444,
+        -790.481,
+        -11.032
+      ],
+      "toENU": [
+        -266.912,
+        -490.173,
+        -10.379
+      ],
+      "metres": 306.956,
+      "minSampleRadiusM": 882.242,
+      "maxHeadingStepDeg": 0.1948,
+      "maxGrade": 0.0135,
+      "maxVerticalErrorM": 0.00533,
+      "cityCarriagewayOverlapM": 306.956
+    },
+    {
+      "id": "R199-10",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -327.498,
+        -793.167,
+        -11.063
+      ],
+      "toENU": [
+        -212.251,
+        -240.209,
+        -6.533
+      ],
+      "metres": 564.849,
+      "minSampleRadiusM": 552.568,
+      "maxHeadingStepDeg": 0.311,
+      "maxGrade": 0.02901,
+      "maxVerticalErrorM": 0.0063,
+      "cityCarriagewayOverlapM": 564.849
+    },
+    {
+      "id": "R199-11",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        5.819,
+        205.871,
+        11.995
+      ],
+      "toENU": [
+        397.924,
+        603.934,
+        -0.402
+      ],
+      "metres": 558.918,
+      "minSampleRadiusM": 133.874,
+      "maxHeadingStepDeg": 1.2834,
+      "maxGrade": 0.03934,
+      "maxVerticalErrorM": 0.00472,
+      "cityCarriagewayOverlapM": 558.918
+    },
+    {
+      "id": "R199-12",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -322.852,
+        -788.041,
+        -11.079
+      ],
+      "toENU": [
+        -208.897,
+        -241.02,
+        -6.459
+      ],
+      "metres": 558.773,
+      "minSampleRadiusM": 552.491,
+      "maxHeadingStepDeg": 0.311,
+      "maxGrade": 0.03018,
+      "maxVerticalErrorM": 0.01329,
+      "cityCarriagewayOverlapM": 558.773
+    },
+    {
+      "id": "R199-13",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -318.204,
+        -782.909,
+        -11.087
+      ],
+      "toENU": [
+        -206.106,
+        -244.497,
+        -6.459
+      ],
+      "metres": 549.967,
+      "minSampleRadiusM": 521.58,
+      "maxHeadingStepDeg": 0.3296,
+      "maxGrade": 0.03067,
+      "maxVerticalErrorM": 0.01234,
+      "cityCarriagewayOverlapM": 549.967
+    },
+    {
+      "id": "R199-14",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        429.26,
+        610.873,
+        -0.852
+      ],
+      "toENU": [
+        838.44,
+        652.353,
+        3.687
+      ],
+      "metres": 411.376,
+      "minSampleRadiusM": 151.633,
+      "maxHeadingStepDeg": 1.1331,
+      "maxGrade": 0.02651,
+      "maxVerticalErrorM": 0.00394,
+      "cityCarriagewayOverlapM": 314.564
+    },
+    {
+      "id": "R199-15",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        433.725,
+        607.761,
+        -0.953
+      ],
+      "toENU": [
+        836.877,
+        648.686,
+        3.643
+      ],
+      "metres": 405.322,
+      "minSampleRadiusM": 168.879,
+      "maxHeadingStepDeg": 1.0172,
+      "maxGrade": 0.02768,
+      "maxVerticalErrorM": 0.00444,
+      "cityCarriagewayOverlapM": 305.443
+    },
+    {
+      "id": "R199-16",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -198.631,
+        -172.152,
+        -4.324
+      ],
+      "toENU": [
+        -18.619,
+        176.878,
+        12.508
+      ],
+      "metres": 395.493,
+      "minSampleRadiusM": 29.634,
+      "maxHeadingStepDeg": 5.7735,
+      "maxGrade": 0.05984,
+      "maxVerticalErrorM": 0.00597,
+      "cityCarriagewayOverlapM": 395.493
+    },
+    {
+      "id": "R1664-17",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        76.044,
+        1.228,
+        5.436
+      ],
+      "toENU": [
+        -30.93,
+        46.282,
+        8.658
+      ],
+      "metres": 116.115,
+      "minSampleRadiusM": 125.858,
+      "maxHeadingStepDeg": 1.3638,
+      "maxGrade": 0.06605,
+      "maxVerticalErrorM": 0.01572,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1664-18",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        73.708,
+        5.795,
+        5.81
+      ],
+      "toENU": [
+        -26.791,
+        48.219,
+        8.849
+      ],
+      "metres": 109.123,
+      "minSampleRadiusM": 127.551,
+      "maxHeadingStepDeg": 1.3459,
+      "maxGrade": 0.05138,
+      "maxVerticalErrorM": 0.01194,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R199-19",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        836.75,
+        666.1,
+        3.79
+      ],
+      "toENU": [
+        484.842,
+        629.11,
+        -1.073
+      ],
+      "metres": 353.928,
+      "minSampleRadiusM": 156.922,
+      "maxHeadingStepDeg": 1.095,
+      "maxGrade": 0.02517,
+      "maxVerticalErrorM": 0.004,
+      "cityCarriagewayOverlapM": 353.928
+    },
+    {
+      "id": "R199-20",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        834.345,
+        669.28,
+        3.79
+      ],
+      "toENU": [
+        487.366,
+        632.768,
+        -1.044
+      ],
+      "metres": 348.976,
+      "minSampleRadiusM": 159.675,
+      "maxHeadingStepDeg": 1.0761,
+      "maxGrade": 0.02567,
+      "maxVerticalErrorM": 0.0037,
+      "cityCarriagewayOverlapM": 348.976
+    },
+    {
+      "id": "R1664-21",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        402.632,
+        -127.78,
+        0.725
+      ],
+      "toENU": [
+        666.151,
+        -245.732,
+        6.943
+      ],
+      "metres": 288.713,
+      "minSampleRadiusM": 6798.147,
+      "maxHeadingStepDeg": 0.0253,
+      "maxGrade": 0.02636,
+      "maxVerticalErrorM": 0.00535,
+      "cityCarriagewayOverlapM": 28.821
+    },
+    {
+      "id": "R1664-22",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        529.793,
+        -188.478,
+        3.523
+      ],
+      "toENU": [
+        664.742,
+        -248.881,
+        6.887
+      ],
+      "metres": 147.851,
+      "minSampleRadiusM": 6798.147,
+      "maxHeadingStepDeg": 0.0253,
+      "maxGrade": 0.02719,
+      "maxVerticalErrorM": 0.00431,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1664-23",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        399.809,
+        -134.077,
+        0.556
+      ],
+      "toENU": [
+        663.333,
+        -252.029,
+        6.836
+      ],
+      "metres": 288.717,
+      "minSampleRadiusM": 6798.147,
+      "maxHeadingStepDeg": 0.0253,
+      "maxGrade": 0.02869,
+      "maxVerticalErrorM": 0.0049,
+      "cityCarriagewayOverlapM": 37.972
+    },
+    {
+      "id": "R1664-24",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        268.732,
+        -63.041,
+        -0.765
+      ],
+      "toENU": [
+        154.447,
+        -20.894,
+        1.754
+      ],
+      "metres": 121.81,
+      "minSampleRadiusM": 25973.857,
+      "maxHeadingStepDeg": 0.0425,
+      "maxGrade": 0.05689,
+      "maxVerticalErrorM": 0.00619,
+      "cityCarriagewayOverlapM": 15.166
+    },
+    {
+      "id": "R199-25",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        837.893,
+        673.192,
+        3.977
+      ],
+      "toENU": [
+        560.498,
+        641.946,
+        -0.721
+      ],
+      "metres": 279.196,
+      "minSampleRadiusM": 159.324,
+      "maxHeadingStepDeg": 1.0783,
+      "maxGrade": 0.02568,
+      "maxVerticalErrorM": 0.0035,
+      "cityCarriagewayOverlapM": 279.196
+    },
+    {
+      "id": "R199-26",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -273.715,
+        -488.749,
+        -10.38
+      ],
+      "toENU": [
+        -337.235,
+        -789.003,
+        -10.963
+      ],
+      "metres": 306.901,
+      "minSampleRadiusM": 882.046,
+      "maxHeadingStepDeg": 0.1948,
+      "maxGrade": 0.01167,
+      "maxVerticalErrorM": 0.00413,
+      "cityCarriagewayOverlapM": 306.901
+    },
+    {
+      "id": "R1656-27",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -415.759,
+        244.866,
+        -4.019
+      ],
+      "toENU": [
+        -225.733,
+        138.301,
+        -2.312
+      ],
+      "metres": 217.867,
+      "minSampleRadiusM": 6604.996,
+      "maxHeadingStepDeg": 0.026,
+      "maxGrade": 0.0532,
+      "maxVerticalErrorM": 0.01206,
+      "cityCarriagewayOverlapM": 1.982
+    },
+    {
+      "id": "R1664-28",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        669.117,
+        -239.105,
+        7.067
+      ],
+      "toENU": [
+        405.595,
+        -121.152,
+        0.921
+      ],
+      "metres": 288.716,
+      "minSampleRadiusM": 6798.147,
+      "maxHeadingStepDeg": 0.0253,
+      "maxGrade": 0.02635,
+      "maxVerticalErrorM": 0.00553,
+      "cityCarriagewayOverlapM": 25.695
+    },
+    {
+      "id": "R1664-29",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        667.708,
+        -242.254,
+        7.007
+      ],
+      "toENU": [
+        404.188,
+        -124.303,
+        0.83
+      ],
+      "metres": 288.713,
+      "minSampleRadiusM": 6798.147,
+      "maxHeadingStepDeg": 0.0253,
+      "maxGrade": 0.02553,
+      "maxVerticalErrorM": 0.00493,
+      "cityCarriagewayOverlapM": 26.976
+    },
+    {
+      "id": "R1636-30",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        7.242,
+        -287.544,
+        -6.971
+      ],
+      "toENU": [
+        137.798,
+        -37.899,
+        1.316
+      ],
+      "metres": 281.722,
+      "minSampleRadiusM": 10155.397,
+      "maxHeadingStepDeg": 0.0213,
+      "maxGrade": 0.05251,
+      "maxVerticalErrorM": 0.01476,
+      "cityCarriagewayOverlapM": 37.676
+    },
+    {
+      "id": "R1665-31",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        380.0,
+        -65.539,
+        1.289
+      ],
+      "toENU": [
+        480.859,
+        136.187,
+        10.987
+      ],
+      "metres": 225.535,
+      "minSampleRadiusM": 20114.39,
+      "maxHeadingStepDeg": 0.0128,
+      "maxGrade": 0.07003,
+      "maxVerticalErrorM": 0.00841,
+      "cityCarriagewayOverlapM": 51.712
+    },
+    {
+      "id": "R1636-32",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        134.422,
+        -36.134,
+        1.512
+      ],
+      "toENU": [
+        3.866,
+        -285.778,
+        -7.021
+      ],
+      "metres": 281.721,
+      "minSampleRadiusM": 633.918,
+      "maxHeadingStepDeg": 0.0677,
+      "maxGrade": 0.05206,
+      "maxVerticalErrorM": 0.01248,
+      "cityCarriagewayOverlapM": 43.473
+    },
+    {
+      "id": "R1656-33",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -510.001,
+        436.23,
+        1.113
+      ],
+      "toENU": [
+        -465.559,
+        706.382,
+        8.216
+      ],
+      "metres": 273.784,
+      "minSampleRadiusM": 2276.98,
+      "maxHeadingStepDeg": 0.0377,
+      "maxGrade": 0.06471,
+      "maxVerticalErrorM": 0.01505,
+      "cityCarriagewayOverlapM": 13.17
+    },
+    {
+      "id": "R1665-34",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        361.297,
+        -95.231,
+        0.16
+      ],
+      "toENU": [
+        486.399,
+        154.981,
+        12.763
+      ],
+      "metres": 279.744,
+      "minSampleRadiusM": 6688.977,
+      "maxHeadingStepDeg": 0.8561,
+      "maxGrade": 0.07677,
+      "maxVerticalErrorM": 0.00564,
+      "cityCarriagewayOverlapM": 54.471
+    },
+    {
+      "id": "R199-35",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        561.846,
+        624.699,
+        -0.714
+      ],
+      "toENU": [
+        840.003,
+        656.021,
+        3.741
+      ],
+      "metres": 279.962,
+      "minSampleRadiusM": 154.03,
+      "maxHeadingStepDeg": 1.1157,
+      "maxGrade": 0.02617,
+      "maxVerticalErrorM": 0.00348,
+      "cityCarriagewayOverlapM": 279.962
+    },
+    {
+      "id": "R1656-36",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -513.406,
+        436.789,
+        1.143
+      ],
+      "toENU": [
+        -468.963,
+        706.943,
+        8.263
+      ],
+      "metres": 273.785,
+      "minSampleRadiusM": 1956.459,
+      "maxHeadingStepDeg": 0.0439,
+      "maxGrade": 0.0647,
+      "maxVerticalErrorM": 0.01132,
+      "cityCarriagewayOverlapM": 13.222
+    },
+    {
+      "id": "R1665-37",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        482.988,
+        156.688,
+        13.271
+      ],
+      "toENU": [
+        357.89,
+        -93.528,
+        0.117
+      ],
+      "metres": 279.745,
+      "minSampleRadiusM": 318.677,
+      "maxHeadingStepDeg": 0.5388,
+      "maxGrade": 0.08378,
+      "maxVerticalErrorM": 0.00657,
+      "cityCarriagewayOverlapM": 54.087
+    },
+    {
+      "id": "R1656-38",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -472.722,
+        707.561,
+        8.208
+      ],
+      "toENU": [
+        -517.166,
+        437.407,
+        1.163
+      ],
+      "metres": 273.785,
+      "minSampleRadiusM": 2276.98,
+      "maxHeadingStepDeg": 0.0377,
+      "maxGrade": 0.07038,
+      "maxVerticalErrorM": 0.01567,
+      "cityCarriagewayOverlapM": 13.261
+    },
+    {
+      "id": "R1656-39",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -420.965,
+        251.741,
+        -3.841
+      ],
+      "toENU": [
+        -224.046,
+        141.311,
+        -2.209
+      ],
+      "metres": 225.769,
+      "minSampleRadiusM": 3642.928,
+      "maxHeadingStepDeg": 0.0354,
+      "maxGrade": 0.05304,
+      "maxVerticalErrorM": 0.01461,
+      "cityCarriagewayOverlapM": 2.029
+    },
+    {
+      "id": "R1634-40",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -207.144,
+        -532.076,
+        -8.638
+      ],
+      "toENU": [
+        -35.266,
+        -569.13,
+        -3.026
+      ],
+      "metres": 175.827,
+      "minSampleRadiusM": 472.58,
+      "maxHeadingStepDeg": 0.0908,
+      "maxGrade": 0.0641,
+      "maxVerticalErrorM": 0.01574,
+      "cityCarriagewayOverlapM": 11.595
+    },
+    {
+      "id": "R1634-41",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -245.46,
+        -520.286,
+        -9.967
+      ],
+      "toENU": [
+        16.405,
+        -576.74,
+        -1.856
+      ],
+      "metres": 267.881,
+      "minSampleRadiusM": 5672.58,
+      "maxHeadingStepDeg": 1.1961,
+      "maxGrade": 0.0607,
+      "maxVerticalErrorM": 0.01505,
+      "cityCarriagewayOverlapM": 11.066
+    },
+    {
+      "id": "R1634-42",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        17.208,
+        -573.01,
+        -1.875
+      ],
+      "toENU": [
+        -244.657,
+        -516.561,
+        -10.061
+      ],
+      "metres": 267.88,
+      "minSampleRadiusM": 209.16,
+      "maxHeadingStepDeg": 0.8207,
+      "maxGrade": 0.04402,
+      "maxVerticalErrorM": 0.01532,
+      "cityCarriagewayOverlapM": 11.768
+    },
+    {
+      "id": "R1637-43",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        7.366,
+        -37.999,
+        3.618
+      ],
+      "toENU": [
+        -92.797,
+        -222.127,
+        -5.422
+      ],
+      "metres": 209.609,
+      "minSampleRadiusM": 10213.3,
+      "maxHeadingStepDeg": 0.0168,
+      "maxGrade": 0.05411,
+      "maxVerticalErrorM": 0.01301,
+      "cityCarriagewayOverlapM": 10.307
+    },
+    {
+      "id": "R1637-44",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        4.336,
+        -36.349,
+        3.771
+      ],
+      "toENU": [
+        -95.829,
+        -220.479,
+        -5.297
+      ],
+      "metres": 209.611,
+      "minSampleRadiusM": 2551.438,
+      "maxHeadingStepDeg": 0.0336,
+      "maxGrade": 0.0628,
+      "maxVerticalErrorM": 0.01113,
+      "cityCarriagewayOverlapM": 10.134
+    },
+    {
+      "id": "R1664-45",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        150.952,
+        -31.02,
+        1.307
+      ],
+      "toENU": [
+        265.026,
+        -73.09,
+        -1.152
+      ],
+      "metres": 121.585,
+      "minSampleRadiusM": 38299.541,
+      "maxHeadingStepDeg": 0.009,
+      "maxGrade": 0.04988,
+      "maxVerticalErrorM": 0.00485,
+      "cityCarriagewayOverlapM": 52.246
+    },
+    {
+      "id": "R1664-46",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        149.548,
+        -34.178,
+        1.181
+      ],
+      "toENU": [
+        263.832,
+        -76.326,
+        -1.273
+      ],
+      "metres": 121.809,
+      "minSampleRadiusM": 25949.475,
+      "maxHeadingStepDeg": 0.009,
+      "maxGrade": 0.05038,
+      "maxVerticalErrorM": 0.00462,
+      "cityCarriagewayOverlapM": 42.372
+    },
+    {
+      "id": "R1667-47",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        510.293,
+        421.941,
+        3.857
+      ],
+      "toENU": [
+        510.683,
+        593.58,
+        -1.075
+      ],
+      "metres": 171.64,
+      "minSampleRadiusM": 26892.312,
+      "maxHeadingStepDeg": 0.0096,
+      "maxGrade": 0.05913,
+      "maxVerticalErrorM": 0.00438,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1656-48",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -222.182,
+        144.634,
+        -2.093
+      ],
+      "toENU": [
+        -419.101,
+        255.064,
+        -3.759
+      ],
+      "metres": 225.77,
+      "minSampleRadiusM": 644.275,
+      "maxHeadingStepDeg": 0.0667,
+      "maxGrade": 0.05236,
+      "maxVerticalErrorM": 0.01587,
+      "cityCarriagewayOverlapM": 2.017
+    },
+    {
+      "id": "R199-49",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -221.386,
+        -233.135,
+        -6.614
+      ],
+      "toENU": [
+        -267.257,
+        -457.416,
+        -10.38
+      ],
+      "metres": 228.928,
+      "minSampleRadiusM": 628.256,
+      "maxHeadingStepDeg": 0.2735,
+      "maxGrade": 0.02717,
+      "maxVerticalErrorM": 0.00363,
+      "cityCarriagewayOverlapM": 228.928
+    },
+    {
+      "id": "R1635-50",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -187.029,
+        96.47,
+        1.012
+      ],
+      "toENU": [
+        -279.974,
+        -99.552,
+        -6.254
+      ],
+      "metres": 216.941,
+      "minSampleRadiusM": 6755.992,
+      "maxHeadingStepDeg": 0.03,
+      "maxGrade": 0.04917,
+      "maxVerticalErrorM": 0.00647,
+      "cityCarriagewayOverlapM": 20.856
+    },
+    {
+      "id": "R1665-51",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        471.28,
+        140.977,
+        12.161
+      ],
+      "toENU": [
+        370.421,
+        -60.75,
+        1.26
+      ],
+      "metres": 225.535,
+      "minSampleRadiusM": 10020.488,
+      "maxHeadingStepDeg": 0.0171,
+      "maxGrade": 0.08083,
+      "maxVerticalErrorM": 0.00587,
+      "cityCarriagewayOverlapM": 51.657
+    },
+    {
+      "id": "R1635-52",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -183.911,
+        94.992,
+        1.255
+      ],
+      "toENU": [
+        -276.857,
+        -101.031,
+        -6.145
+      ],
+      "metres": 216.942,
+      "minSampleRadiusM": 1679.381,
+      "maxHeadingStepDeg": 0.051,
+      "maxGrade": 0.05885,
+      "maxVerticalErrorM": 0.01421,
+      "cityCarriagewayOverlapM": 25.225
+    },
+    {
+      "id": "R1635-53",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -273.414,
+        -102.663,
+        -6.018
+      ],
+      "toENU": [
+        -180.468,
+        93.36,
+        1.531
+      ],
+      "metres": 216.942,
+      "minSampleRadiusM": 1266.983,
+      "maxHeadingStepDeg": 0.1046,
+      "maxGrade": 0.07769,
+      "maxVerticalErrorM": 0.01599,
+      "cityCarriagewayOverlapM": 10.01
+    },
+    {
+      "id": "R1634-54",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -33.009,
+        -558.661,
+        -3.222
+      ],
+      "toENU": [
+        -204.887,
+        -521.606,
+        -9.607
+      ],
+      "metres": 175.827,
+      "minSampleRadiusM": 7557.843,
+      "maxHeadingStepDeg": 0.0227,
+      "maxGrade": 0.04404,
+      "maxVerticalErrorM": 0.01137,
+      "cityCarriagewayOverlapM": 7.829
+    },
+    {
+      "id": "R1637-55",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -86.421,
+        -225.597,
+        -5.675
+      ],
+      "toENU": [
+        13.744,
+        -41.467,
+        3.299
+      ],
+      "metres": 209.611,
+      "minSampleRadiusM": 638.192,
+      "maxHeadingStepDeg": 0.0855,
+      "maxGrade": 0.08944,
+      "maxVerticalErrorM": 0.00689,
+      "cityCarriagewayOverlapM": 10.85
+    },
+    {
+      "id": "R1637-56",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -89.45,
+        -223.948,
+        -5.557
+      ],
+      "toENU": [
+        10.713,
+        -39.82,
+        3.449
+      ],
+      "metres": 209.609,
+      "minSampleRadiusM": 6612.352,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.05943,
+      "maxVerticalErrorM": 0.01125,
+      "cityCarriagewayOverlapM": 10.541
+    },
+    {
+      "id": "R1664-57",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        148.141,
+        -37.337,
+        1.048
+      ],
+      "toENU": [
+        250.301,
+        -75.014,
+        -1.387
+      ],
+      "metres": 108.887,
+      "minSampleRadiusM": 9575.715,
+      "maxHeadingStepDeg": 0.0179,
+      "maxGrade": 0.04805,
+      "maxVerticalErrorM": 0.00392,
+      "cityCarriagewayOverlapM": 27.095
+    },
+    {
+      "id": "R199-58",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -152.649,
+        -8.025,
+        1.406
+      ],
+      "toENU": [
+        -214.35,
+        -164.237,
+        -4.791
+      ],
+      "metres": 168.711,
+      "minSampleRadiusM": 24.473,
+      "maxHeadingStepDeg": 5.252,
+      "maxGrade": 0.07904,
+      "maxVerticalErrorM": 0.01327,
+      "cityCarriagewayOverlapM": 168.711
+    },
+    {
+      "id": "R1631-59",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -547.393,
+        -458.296,
+        -6.046
+      ],
+      "toENU": [
+        -341.678,
+        -502.586,
+        -10.267
+      ],
+      "metres": 210.429,
+      "minSampleRadiusM": 7537.819,
+      "maxHeadingStepDeg": 0.0227,
+      "maxGrade": 0.06751,
+      "maxVerticalErrorM": 0.00818,
+      "cityCarriagewayOverlapM": 4.21
+    },
+    {
+      "id": "R1631-60",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -545.194,
+        -462.298,
+        -6.122
+      ],
+      "toENU": [
+        -342.404,
+        -505.958,
+        -10.271
+      ],
+      "metres": 207.437,
+      "minSampleRadiusM": 9156.861,
+      "maxHeadingStepDeg": 0.0187,
+      "maxGrade": 0.06267,
+      "maxVerticalErrorM": 0.00981,
+      "cityCarriagewayOverlapM": 4.238
+    },
+    {
+      "id": "R1631-61",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -340.15,
+        -495.488,
+        -10.258
+      ],
+      "toENU": [
+        -545.864,
+        -451.199,
+        -6.189
+      ],
+      "metres": 210.428,
+      "minSampleRadiusM": 7537.819,
+      "maxHeadingStepDeg": 0.0227,
+      "maxGrade": 0.06885,
+      "maxVerticalErrorM": 0.0061,
+      "cityCarriagewayOverlapM": 4.205
+    },
+    {
+      "id": "R1631-62",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -339.424,
+        -492.115,
+        -10.253
+      ],
+      "toENU": [
+        -545.138,
+        -447.827,
+        -6.238
+      ],
+      "metres": 210.428,
+      "minSampleRadiusM": 9156.861,
+      "maxHeadingStepDeg": 0.0187,
+      "maxGrade": 0.07319,
+      "maxVerticalErrorM": 0.00884,
+      "cityCarriagewayOverlapM": 4.206
+    },
+    {
+      "id": "R1631-63",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -546.666,
+        -454.924,
+        -6.116
+      ],
+      "toENU": [
+        -340.952,
+        -499.213,
+        -10.262
+      ],
+      "metres": 210.428,
+      "minSampleRadiusM": 9156.861,
+      "maxHeadingStepDeg": 0.0187,
+      "maxGrade": 0.06885,
+      "maxVerticalErrorM": 0.00872,
+      "cityCarriagewayOverlapM": 4.204
+    },
+    {
+      "id": "R1631-64",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -338.697,
+        -488.743,
+        -10.247
+      ],
+      "toENU": [
+        -541.487,
+        -445.084,
+        -6.491
+      ],
+      "metres": 207.437,
+      "minSampleRadiusM": 9156.861,
+      "maxHeadingStepDeg": 0.0187,
+      "maxGrade": 0.07019,
+      "maxVerticalErrorM": 0.00787,
+      "cityCarriagewayOverlapM": 4.261
+    },
+    {
+      "id": "R1636-65",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -175.428,
+        -185.452,
+        -3.787
+      ],
+      "toENU": [
+        -7.578,
+        -297.797,
+        -7.287
+      ],
+      "metres": 201.977,
+      "minSampleRadiusM": 3893.862,
+      "maxHeadingStepDeg": 0.0662,
+      "maxGrade": 0.04134,
+      "maxVerticalErrorM": 0.00649,
+      "cityCarriagewayOverlapM": 2.923
+    },
+    {
+      "id": "R1636-66",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -174.862,
+        -189.982,
+        -3.952
+      ],
+      "toENU": [
+        -9.57,
+        -300.616,
+        -7.337
+      ],
+      "metres": 198.9,
+      "minSampleRadiusM": 10817.738,
+      "maxHeadingStepDeg": 0.0186,
+      "maxGrade": 0.04035,
+      "maxVerticalErrorM": 0.00685,
+      "cityCarriagewayOverlapM": 2.718
+    },
+    {
+      "id": "R1667-67",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        506.843,
+        421.949,
+        4.103
+      ],
+      "toENU": [
+        507.233,
+        593.588,
+        -1.097
+      ],
+      "metres": 171.639,
+      "minSampleRadiusM": 8964.1,
+      "maxHeadingStepDeg": 0.0384,
+      "maxGrade": 0.07749,
+      "maxVerticalErrorM": 0.00936,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R199-68",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -191.105,
+        -170.968,
+        -3.957
+      ],
+      "toENU": [
+        -130.893,
+        -18.621,
+        2.584
+      ],
+      "metres": 164.544,
+      "minSampleRadiusM": 29.828,
+      "maxHeadingStepDeg": 5.7345,
+      "maxGrade": 0.04868,
+      "maxVerticalErrorM": 0.00473,
+      "cityCarriagewayOverlapM": 164.544
+    },
+    {
+      "id": "R1667-69",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        499.973,
+        593.605,
+        -1.139
+      ],
+      "toENU": [
+        499.583,
+        421.965,
+        4.589
+      ],
+      "metres": 171.64,
+      "minSampleRadiusM": 8964.1,
+      "maxHeadingStepDeg": 0.0191,
+      "maxGrade": 0.08066,
+      "maxVerticalErrorM": 0.01535,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1667-70",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        503.423,
+        593.596,
+        -1.119
+      ],
+      "toENU": [
+        503.033,
+        421.957,
+        4.385
+      ],
+      "metres": 171.639,
+      "minSampleRadiusM": 6723.076,
+      "maxHeadingStepDeg": 0.0191,
+      "maxGrade": 0.08083,
+      "maxVerticalErrorM": 0.01142,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1634-71",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        339.863,
+        -114.989,
+        -0.788
+      ],
+      "toENU": [
+        271.504,
+        -242.681,
+        -3.038
+      ],
+      "metres": 144.839,
+      "minSampleRadiusM": 14762.655,
+      "maxHeadingStepDeg": 0.0174,
+      "maxGrade": 0.03137,
+      "maxVerticalErrorM": 0.00575,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R200-72",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        399.295,
+        618.325,
+        -0.01
+      ],
+      "toENU": [
+        508.43,
+        737.684,
+        0.873
+      ],
+      "metres": 161.8,
+      "minSampleRadiusM": 86.143,
+      "maxHeadingStepDeg": 1.9922,
+      "maxGrade": 0.02419,
+      "maxVerticalErrorM": 0.00827,
+      "cityCarriagewayOverlapM": 161.8
+    },
+    {
+      "id": "R200-73",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        400.191,
+        624.291,
+        0.257
+      ],
+      "toENU": [
+        506.379,
+        740.639,
+        1.152
+      ],
+      "metres": 157.59,
+      "minSampleRadiusM": 85.251,
+      "maxHeadingStepDeg": 2.0098,
+      "maxGrade": 0.03276,
+      "maxVerticalErrorM": 0.00939,
+      "cityCarriagewayOverlapM": 157.59
+    },
+    {
+      "id": "R200-74",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        503.409,
+        743.026,
+        1.475
+      ],
+      "toENU": [
+        397.423,
+        626.91,
+        0.491
+      ],
+      "metres": 157.283,
+      "minSampleRadiusM": 90.429,
+      "maxHeadingStepDeg": 1.8918,
+      "maxGrade": 0.03448,
+      "maxVerticalErrorM": 0.01068,
+      "cityCarriagewayOverlapM": 157.283
+    },
+    {
+      "id": "R199-75",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -187.79,
+        -171.927,
+        -3.836
+      ],
+      "toENU": [
+        -131.247,
+        -27.228,
+        2.358
+      ],
+      "metres": 156.056,
+      "minSampleRadiusM": 33.72,
+      "maxHeadingStepDeg": 5.0764,
+      "maxGrade": 0.047,
+      "maxVerticalErrorM": 0.0054,
+      "cityCarriagewayOverlapM": 156.056
+    },
+    {
+      "id": "R200-76",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        500.082,
+        744.395,
+        1.865
+      ],
+      "toENU": [
+        391.516,
+        625.686,
+        0.639
+      ],
+      "metres": 160.936,
+      "minSampleRadiusM": 96.757,
+      "maxHeadingStepDeg": 1.7749,
+      "maxGrade": 0.04701,
+      "maxVerticalErrorM": 0.01311,
+      "cityCarriagewayOverlapM": 160.936
+    },
+    {
+      "id": "R1634-77",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        346.674,
+        -109.576,
+        -0.506
+      ],
+      "toENU": [
+        272.612,
+        -247.922,
+        -2.932
+      ],
+      "metres": 156.923,
+      "minSampleRadiusM": 6642.721,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.03035,
+      "maxVerticalErrorM": 0.00625,
+      "cityCarriagewayOverlapM": 7.113
+    },
+    {
+      "id": "R200-78",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        495.527,
+        744.234,
+        2.4
+      ],
+      "toENU": [
+        392.412,
+        631.654,
+        1.033
+      ],
+      "metres": 152.727,
+      "minSampleRadiusM": 98.662,
+      "maxHeadingStepDeg": 1.7379,
+      "maxGrade": 0.04809,
+      "maxVerticalErrorM": 0.01179,
+      "cityCarriagewayOverlapM": 152.727
+    },
+    {
+      "id": "R1634-79",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        275.971,
+        -249.721,
+        -2.793
+      ],
+      "toENU": [
+        350.033,
+        -111.374,
+        -0.458
+      ],
+      "metres": 156.924,
+      "minSampleRadiusM": 6642.721,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.02902,
+      "maxVerticalErrorM": 0.00761,
+      "cityCarriagewayOverlapM": 7.401
+    },
+    {
+      "id": "R1664-80",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        670.527,
+        -235.957,
+        7.137
+      ],
+      "toENU": [
+        535.578,
+        -175.553,
+        4.119
+      ],
+      "metres": 147.851,
+      "minSampleRadiusM": 87960.181,
+      "maxHeadingStepDeg": 0.0039,
+      "maxGrade": 0.02619,
+      "maxVerticalErrorM": 0.00444,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1636-81",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        70.916,
+        -173.234,
+        -4.149
+      ],
+      "toENU": [
+        139.468,
+        -42.152,
+        1.027
+      ],
+      "metres": 147.925,
+      "minSampleRadiusM": 4849.438,
+      "maxHeadingStepDeg": 0.0177,
+      "maxGrade": 0.05703,
+      "maxVerticalErrorM": 0.00976,
+      "cityCarriagewayOverlapM": 23.073
+    },
+    {
+      "id": "R1634-82",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        280.946,
+        -247.736,
+        -2.659
+      ],
+      "toENU": [
+        349.305,
+        -120.043,
+        -0.639
+      ],
+      "metres": 144.839,
+      "minSampleRadiusM": 10187.142,
+      "maxHeadingStepDeg": 0.0169,
+      "maxGrade": 0.02869,
+      "maxVerticalErrorM": 0.00567,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R199-83",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        841.142,
+        663.164,
+        3.834
+      ],
+      "toENU": [
+        691.317,
+        644.748,
+        0.559
+      ],
+      "metres": 150.952,
+      "minSampleRadiusM": 32283.219,
+      "maxHeadingStepDeg": 0.0106,
+      "maxGrade": 0.0255,
+      "maxVerticalErrorM": 0.00343,
+      "cityCarriagewayOverlapM": 150.952
+    },
+    {
+      "id": "R199-84",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        480.676,
+        607.972,
+        -1.205
+      ],
+      "toENU": [
+        568.073,
+        614.804,
+        -0.627
+      ],
+      "metres": 87.664,
+      "minSampleRadiusM": 33489.237,
+      "maxHeadingStepDeg": 0.0103,
+      "maxGrade": 0.011,
+      "maxVerticalErrorM": 0.00219,
+      "cityCarriagewayOverlapM": 87.664
+    },
+    {
+      "id": "R1664-85",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        517.332,
+        -167.387,
+        3.682
+      ],
+      "toENU": [
+        404.262,
+        -116.776,
+        0.949
+      ],
+      "metres": 123.88,
+      "minSampleRadiusM": 6798.147,
+      "maxHeadingStepDeg": 0.0253,
+      "maxGrade": 0.02902,
+      "maxVerticalErrorM": 0.00491,
+      "cityCarriagewayOverlapM": 22.829
+    },
+    {
+      "id": "R1664-86",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -61.271,
+        51.81,
+        8.044
+      ],
+      "toENU": [
+        16.33,
+        17.356,
+        7.332
+      ],
+      "metres": 84.906,
+      "minSampleRadiusM": 17683.076,
+      "maxHeadingStepDeg": 0.0126,
+      "maxGrade": 0.03187,
+      "maxVerticalErrorM": 0.00697,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1634-87",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        250.905,
+        -288.471,
+        -2.432
+      ],
+      "toENU": [
+        199.021,
+        -385.39,
+        2.563
+      ],
+      "metres": 109.933,
+      "minSampleRadiusM": 6642.721,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.08335,
+      "maxVerticalErrorM": 0.00719,
+      "cityCarriagewayOverlapM": 8.923
+    },
+    {
+      "id": "R1664-88",
+      "paired": true,
+      "busClearance": true,
+      "fromENU": [
+        -57.131,
+        53.746,
+        8.277
+      ],
+      "toENU": [
+        20.471,
+        19.291,
+        7.457
+      ],
+      "metres": 84.907,
+      "minSampleRadiusM": 6807.717,
+      "maxHeadingStepDeg": 0.0252,
+      "maxGrade": 0.03169,
+      "maxVerticalErrorM": 0.00528,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1634-89",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        247.921,
+        -286.735,
+        -2.544
+      ],
+      "toENU": [
+        196.542,
+        -382.711,
+        2.306
+      ],
+      "metres": 108.863,
+      "minSampleRadiusM": 6637.0,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.08174,
+      "maxVerticalErrorM": 0.0109,
+      "cityCarriagewayOverlapM": 8.76
+    },
+    {
+      "id": "R1664-90",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -70.891,
+        52.307,
+        7.69
+      ],
+      "toENU": [
+        20.41,
+        11.769,
+        6.927
+      ],
+      "metres": 99.896,
+      "minSampleRadiusM": 5533.211,
+      "maxHeadingStepDeg": 0.0214,
+      "maxGrade": 0.0357,
+      "maxVerticalErrorM": 0.01555,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1634-91",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        202.38,
+        -387.188,
+        2.763
+      ],
+      "toENU": [
+        254.264,
+        -290.269,
+        -2.288
+      ],
+      "metres": 109.933,
+      "minSampleRadiusM": 6642.721,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.08021,
+      "maxVerticalErrorM": 0.00529,
+      "cityCarriagewayOverlapM": 9.067
+    },
+    {
+      "id": "R1634-92",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        205.984,
+        -387.765,
+        2.87
+      ],
+      "toENU": [
+        257.363,
+        -291.79,
+        -2.157
+      ],
+      "metres": 108.862,
+      "minSampleRadiusM": 6637.0,
+      "maxHeadingStepDeg": 0.0259,
+      "maxGrade": 0.08142,
+      "maxVerticalErrorM": 0.00963,
+      "cityCarriagewayOverlapM": 9.322
+    },
+    {
+      "id": "R1665-93",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        496.756,
+        173.236,
+        14.1
+      ],
+      "toENU": [
+        509.642,
+        277.684,
+        15.724
+      ],
+      "metres": 105.926,
+      "minSampleRadiusM": 39.7,
+      "maxHeadingStepDeg": 4.3176,
+      "maxGrade": 0.08271,
+      "maxVerticalErrorM": 0.015,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R199-94",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        566.725,
+        632.051,
+        -0.678
+      ],
+      "toENU": [
+        479.327,
+        625.219,
+        -1.091
+      ],
+      "metres": 87.665,
+      "minSampleRadiusM": 33466.238,
+      "maxHeadingStepDeg": 0.0103,
+      "maxGrade": 0.009,
+      "maxVerticalErrorM": 0.00333,
+      "cityCarriagewayOverlapM": 87.665
+    },
+    {
+      "id": "R1656-95",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -446.192,
+        271.932,
+        -3.143
+      ],
+      "toENU": [
+        -500.827,
+        354.806,
+        -0.289
+      ],
+      "metres": 99.904,
+      "minSampleRadiusM": 28.93,
+      "maxHeadingStepDeg": 5.9102,
+      "maxGrade": 0.05336,
+      "maxVerticalErrorM": 0.01471,
+      "cityCarriagewayOverlapM": 59.349
+    },
+    {
+      "id": "R1659-96",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -466.443,
+        407.211,
+        0.339
+      ],
+      "toENU": [
+        -180.06,
+        325.925,
+        1.363
+      ],
+      "metres": 297.696,
+      "minSampleRadiusM": 5455.696,
+      "maxHeadingStepDeg": 0.0236,
+      "maxGrade": 0.02335,
+      "maxVerticalErrorM": 0.01194,
+      "cityCarriagewayOverlapM": 12.474
+    },
+    {
+      "id": "R381-97",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -315.456,
+        -276.895,
+        -8.613
+      ],
+      "toENU": [
+        -353.907,
+        -477.761,
+        -10.144
+      ],
+      "metres": 204.551,
+      "minSampleRadiusM": 122.164,
+      "maxHeadingStepDeg": 1.404,
+      "maxGrade": 0.01169,
+      "maxVerticalErrorM": 0.00175,
+      "cityCarriagewayOverlapM": 204.551
+    },
+    {
+      "id": "R381-98",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -357.878,
+        -509.692,
+        -10.224
+      ],
+      "toENU": [
+        -390.794,
+        -680.849,
+        -9.412
+      ],
+      "metres": 174.389,
+      "minSampleRadiusM": 73.084,
+      "maxHeadingStepDeg": 2.3455,
+      "maxGrade": 0.0531,
+      "maxVerticalErrorM": 0.01203,
+      "cityCarriagewayOverlapM": 174.389
+    },
+    {
+      "id": "R381-99",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -387.4,
+        -681.472,
+        -9.633
+      ],
+      "toENU": [
+        -354.447,
+        -510.043,
+        -10.237
+      ],
+      "metres": 174.663,
+      "minSampleRadiusM": 71.268,
+      "maxHeadingStepDeg": 2.4052,
+      "maxGrade": 0.03941,
+      "maxVerticalErrorM": 0.01257,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R381-100",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -350.502,
+        -478.311,
+        -10.163
+      ],
+      "toENU": [
+        -312.046,
+        -277.418,
+        -8.606
+      ],
+      "metres": 204.579,
+      "minSampleRadiusM": 123.845,
+      "maxHeadingStepDeg": 1.385,
+      "maxGrade": 0.01169,
+      "maxVerticalErrorM": 0.00146,
+      "cityCarriagewayOverlapM": 97.208
+    },
+    {
+      "id": "R1657-101",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -105.035,
+        516.04,
+        4.449
+      ],
+      "toENU": [
+        -220.675,
+        156.084,
+        -1.979
+      ],
+      "metres": 378.447,
+      "minSampleRadiusM": 72.434,
+      "maxHeadingStepDeg": 2.3675,
+      "maxGrade": 0.05944,
+      "maxVerticalErrorM": 0.0157,
+      "cityCarriagewayOverlapM": 15.389
+    },
+    {
+      "id": "R1657-102",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -217.332,
+        155.231,
+        -1.256
+      ],
+      "toENU": [
+        -101.787,
+        514.879,
+        4.375
+      ],
+      "metres": 378.124,
+      "minSampleRadiusM": 72.106,
+      "maxHeadingStepDeg": 2.3764,
+      "maxGrade": 0.08554,
+      "maxVerticalErrorM": 0.01538,
+      "cityCarriagewayOverlapM": 12.964
+    },
+    {
+      "id": "R188-103",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        730.947,
+        12.442,
+        18.616
+      ],
+      "toENU": [
+        737.964,
+        -339.312,
+        12.701
+      ],
+      "metres": 354.563,
+      "minSampleRadiusM": 37.278,
+      "maxHeadingStepDeg": 4.5935,
+      "maxGrade": 0.08408,
+      "maxVerticalErrorM": 0.01489,
+      "cityCarriagewayOverlapM": 304.802
+    },
+    {
+      "id": "R1659-104",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -179.117,
+        329.244,
+        1.421
+      ],
+      "toENU": [
+        -465.501,
+        410.531,
+        0.4
+      ],
+      "metres": 297.697,
+      "minSampleRadiusM": 1818.008,
+      "maxHeadingStepDeg": 0.0472,
+      "maxGrade": 0.0297,
+      "maxVerticalErrorM": 0.01444,
+      "cityCarriagewayOverlapM": 3.864
+    },
+    {
+      "id": "R1666-105",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        777.929,
+        81.162,
+        11.906
+      ],
+      "toENU": [
+        767.679,
+        330.739,
+        4.681
+      ],
+      "metres": 249.787,
+      "minSampleRadiusM": 35958.565,
+      "maxHeadingStepDeg": 0.0096,
+      "maxGrade": 0.04404,
+      "maxVerticalErrorM": 0.00759,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1651-106",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        11.625,
+        -120.105,
+        -1.663
+      ],
+      "toENU": [
+        -59.707,
+        -249.424,
+        -6.787
+      ],
+      "metres": 147.688,
+      "minSampleRadiusM": 4651.761,
+      "maxHeadingStepDeg": 0.0185,
+      "maxGrade": 0.07941,
+      "maxVerticalErrorM": 0.015,
+      "cityCarriagewayOverlapM": 20.121
+    },
+    {
+      "id": "R1666-107",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        764.232,
+        330.596,
+        4.624
+      ],
+      "toENU": [
+        774.481,
+        81.02,
+        11.982
+      ],
+      "metres": 249.786,
+      "minSampleRadiusM": 218859.802,
+      "maxHeadingStepDeg": 0.0008,
+      "maxGrade": 0.04537,
+      "maxVerticalErrorM": 0.01073,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1651-108",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        294.96,
+        -113.119,
+        -1.797
+      ],
+      "toENU": [
+        143.262,
+        -53.732,
+        0.317
+      ],
+      "metres": 162.908,
+      "minSampleRadiusM": 27757.93,
+      "maxHeadingStepDeg": 0.0124,
+      "maxGrade": 0.04085,
+      "maxVerticalErrorM": 0.01006,
+      "cityCarriagewayOverlapM": 18.555
+    },
+    {
+      "id": "R1651-109",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        233.896,
+        -224.179,
+        -3.723
+      ],
+      "toENU": [
+        92.777,
+        -148.828,
+        -3.373
+      ],
+      "metres": 159.976,
+      "minSampleRadiusM": 7651.966,
+      "maxHeadingStepDeg": 0.0337,
+      "maxGrade": 0.026,
+      "maxVerticalErrorM": 0.01579,
+      "cityCarriagewayOverlapM": 9.081
+    },
+    {
+      "id": "R1654-110",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        111.67,
+        -111.36,
+        -2.206
+      ],
+      "toENU": [
+        283.961,
+        -202.428,
+        -3.088
+      ],
+      "metres": 194.878,
+      "minSampleRadiusM": 1663.236,
+      "maxHeadingStepDeg": 0.0516,
+      "maxGrade": 0.0427,
+      "maxVerticalErrorM": 0.01322,
+      "cityCarriagewayOverlapM": 14.95
+    },
+    {
+      "id": "R1654-111",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        285.574,
+        -199.378,
+        -3.072
+      ],
+      "toENU": [
+        113.283,
+        -108.31,
+        -2.056
+      ],
+      "metres": 194.878,
+      "minSampleRadiusM": 1663.236,
+      "maxHeadingStepDeg": 0.0516,
+      "maxGrade": 0.03268,
+      "maxVerticalErrorM": 0.01401,
+      "cityCarriagewayOverlapM": 15.066
+    },
+    {
+      "id": "R1666-112",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        556.685,
+        339.416,
+        5.309
+      ],
+      "toENU": [
+        754.502,
+        338.22,
+        4.311
+      ],
+      "metres": 197.821,
+      "minSampleRadiusM": 6776.861,
+      "maxHeadingStepDeg": 0.0192,
+      "maxGrade": 0.0639,
+      "maxVerticalErrorM": 0.01155,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1666-113",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        754.523,
+        341.67,
+        4.165
+      ],
+      "toENU": [
+        556.706,
+        342.866,
+        5.108
+      ],
+      "metres": 197.821,
+      "minSampleRadiusM": 8982.523,
+      "maxHeadingStepDeg": 0.0191,
+      "maxGrade": 0.06406,
+      "maxVerticalErrorM": 0.01271,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1632-114",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -363.974,
+        -473.986,
+        -10.074
+      ],
+      "toENU": [
+        -329.199,
+        -291.054,
+        -8.661
+      ],
+      "metres": 186.208,
+      "minSampleRadiusM": 30531.731,
+      "maxHeadingStepDeg": 0.0188,
+      "maxGrade": 0.01222,
+      "maxVerticalErrorM": 0.00168,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1632-115",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -332.588,
+        -290.409,
+        -8.657
+      ],
+      "toENU": [
+        -367.363,
+        -473.341,
+        -10.052
+      ],
+      "metres": 186.208,
+      "minSampleRadiusM": 30542.423,
+      "maxHeadingStepDeg": 0.0112,
+      "maxGrade": 0.01289,
+      "maxVerticalErrorM": 0.00355,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R58-116",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        572.621,
+        152.627,
+        10.64
+      ],
+      "toENU": [
+        484.321,
+        94.239,
+        7.265
+      ],
+      "metres": 106.362,
+      "minSampleRadiusM": 53.768,
+      "maxHeadingStepDeg": 3.1859,
+      "maxGrade": 0.06845,
+      "maxVerticalErrorM": 0.01005,
+      "cityCarriagewayOverlapM": 106.362
+    },
+    {
+      "id": "R1661-117",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -125.758,
+        319.353,
+        2.689
+      ],
+      "toENU": [
+        -69.817,
+        485.027,
+        3.698
+      ],
+      "metres": 175.183,
+      "minSampleRadiusM": 29.626,
+      "maxHeadingStepDeg": 5.7636,
+      "maxGrade": 0.01103,
+      "maxVerticalErrorM": 0.00716,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1661-118",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -73.24,
+        485.459,
+        3.711
+      ],
+      "toENU": [
+        -129.004,
+        320.522,
+        2.578
+      ],
+      "metres": 174.42,
+      "minSampleRadiusM": 29.923,
+      "maxHeadingStepDeg": 5.7023,
+      "maxGrade": 0.01538,
+      "maxVerticalErrorM": 0.00763,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1651-119",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        91.152,
+        -151.871,
+        -3.485
+      ],
+      "toENU": [
+        232.27,
+        -227.223,
+        -3.718
+      ],
+      "metres": 159.976,
+      "minSampleRadiusM": 10192.94,
+      "maxHeadingStepDeg": 0.0169,
+      "maxGrade": 0.03068,
+      "maxVerticalErrorM": 0.01583,
+      "cityCarriagewayOverlapM": 5.503
+    },
+    {
+      "id": "R1660-120",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -162.319,
+        320.562,
+        1.794
+      ],
+      "toENU": [
+        -11.339,
+        268.36,
+        8.587
+      ],
+      "metres": 159.75,
+      "minSampleRadiusM": 2375.005,
+      "maxHeadingStepDeg": 0.208,
+      "maxGrade": 0.07575,
+      "maxVerticalErrorM": 0.01522,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1660-121",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        9.523,
+        341.837,
+        7.767
+      ],
+      "toENU": [
+        -94.596,
+        379.708,
+        3.124
+      ],
+      "metres": 110.793,
+      "minSampleRadiusM": 3758.026,
+      "maxHeadingStepDeg": 0.0294,
+      "maxGrade": 0.07803,
+      "maxVerticalErrorM": 0.01511,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1660-122",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -10.211,
+        271.621,
+        8.485
+      ],
+      "toENU": [
+        -161.192,
+        323.823,
+        1.84
+      ],
+      "metres": 159.751,
+      "minSampleRadiusM": 3628.32,
+      "maxHeadingStepDeg": 0.0243,
+      "maxGrade": 0.07545,
+      "maxVerticalErrorM": 0.01356,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1658-123",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -553.302,
+        565.208,
+        3.488
+      ],
+      "toENU": [
+        -671.416,
+        552.404,
+        4.112
+      ],
+      "metres": 120.711,
+      "minSampleRadiusM": 29.056,
+      "maxHeadingStepDeg": 5.8832,
+      "maxGrade": 0.0217,
+      "maxVerticalErrorM": 0.00985,
+      "cityCarriagewayOverlapM": 2.94
+    },
+    {
+      "id": "R1660-124",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -95.776,
+        376.467,
+        3.102
+      ],
+      "toENU": [
+        8.344,
+        338.595,
+        7.622
+      ],
+      "metres": 110.793,
+      "minSampleRadiusM": 6561.937,
+      "maxHeadingStepDeg": 0.018,
+      "maxGrade": 0.07478,
+      "maxVerticalErrorM": 0.01579,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1658-125",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -448.732,
+        531.065,
+        2.892
+      ],
+      "toENU": [
+        -335.297,
+        497.387,
+        2.357
+      ],
+      "metres": 118.329,
+      "minSampleRadiusM": 1806.083,
+      "maxHeadingStepDeg": 0.0475,
+      "maxGrade": 0.02769,
+      "maxVerticalErrorM": 0.01501,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1668-126",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        457.403,
+        421.113,
+        7.212
+      ],
+      "toENU": [
+        308.183,
+        433.191,
+        3.631
+      ],
+      "metres": 150.283,
+      "minSampleRadiusM": 37.431,
+      "maxHeadingStepDeg": 4.5746,
+      "maxGrade": 0.06189,
+      "maxVerticalErrorM": 0.01598,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1668-127",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        307.49,
+        429.811,
+        3.744
+      ],
+      "toENU": [
+        457.352,
+        417.664,
+        7.649
+      ],
+      "metres": 150.93,
+      "minSampleRadiusM": 38.491,
+      "maxHeadingStepDeg": 4.4517,
+      "maxGrade": 0.06151,
+      "maxVerticalErrorM": 0.01472,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1651-128",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -56.686,
+        -251.09,
+        -6.84
+      ],
+      "toENU": [
+        14.645,
+        -121.772,
+        -1.962
+      ],
+      "metres": 147.687,
+      "minSampleRadiusM": 4637.396,
+      "maxHeadingStepDeg": 0.0185,
+      "maxGrade": 0.07047,
+      "maxVerticalErrorM": 0.01576,
+      "cityCarriagewayOverlapM": 18.873
+    },
+    {
+      "id": "R343-129",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -280.24,
+        -89.342,
+        -6.121
+      ],
+      "toENU": [
+        -257.354,
+        19.979,
+        -4.041
+      ],
+      "metres": 111.886,
+      "minSampleRadiusM": 37.553,
+      "maxHeadingStepDeg": 4.5614,
+      "maxGrade": 0.02334,
+      "maxVerticalErrorM": 0.00154,
+      "cityCarriagewayOverlapM": 68.028
+    },
+    {
+      "id": "R343-130",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -260.76,
+        20.52,
+        -4.154
+      ],
+      "toENU": [
+        -283.677,
+        -88.868,
+        -6.211
+      ],
+      "metres": 111.955,
+      "minSampleRadiusM": 32.775,
+      "maxHeadingStepDeg": 5.2119,
+      "maxGrade": 0.02373,
+      "maxVerticalErrorM": 0.00155,
+      "cityCarriagewayOverlapM": 64.9
+    },
+    {
+      "id": "R345-131",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -124.532,
+        506.43,
+        4.557
+      ],
+      "toENU": [
+        -168.676,
+        378.024,
+        2.288
+      ],
+      "metres": 135.823,
+      "minSampleRadiusM": 113.045,
+      "maxHeadingStepDeg": 1.5183,
+      "maxGrade": 0.01869,
+      "maxVerticalErrorM": 0.00151,
+      "cityCarriagewayOverlapM": 23.737
+    },
+    {
+      "id": "R345-132",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -165.421,
+        376.88,
+        2.3
+      ],
+      "toENU": [
+        -121.318,
+        505.174,
+        4.476
+      ],
+      "metres": 135.704,
+      "minSampleRadiusM": 114.228,
+      "maxHeadingStepDeg": 1.5014,
+      "maxGrade": 0.01837,
+      "maxVerticalErrorM": 0.00081,
+      "cityCarriagewayOverlapM": 135.704
+    },
+    {
+      "id": "R188-133",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        764.443,
+        52.742,
+        13.533
+      ],
+      "toENU": [
+        845.406,
+        138.39,
+        11.36
+      ],
+      "metres": 117.858,
+      "minSampleRadiusM": 1816.415,
+      "maxHeadingStepDeg": 0.1419,
+      "maxGrade": 0.06633,
+      "maxVerticalErrorM": 0.0123,
+      "cityCarriagewayOverlapM": 117.858
+    },
+    {
+      "id": "R1658-134",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -334.315,
+        500.694,
+        2.578
+      ],
+      "toENU": [
+        -447.751,
+        534.373,
+        3.164
+      ],
+      "metres": 118.33,
+      "minSampleRadiusM": 585.387,
+      "maxHeadingStepDeg": 0.0733,
+      "maxGrade": 0.04871,
+      "maxVerticalErrorM": 0.01768,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1658-135",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -670.251,
+        549.144,
+        3.858
+      ],
+      "toENU": [
+        -553.796,
+        561.788,
+        3.414
+      ],
+      "metres": 119.026,
+      "minSampleRadiusM": 30.059,
+      "maxHeadingStepDeg": 5.6877,
+      "maxGrade": 0.01334,
+      "maxVerticalErrorM": 0.00811,
+      "cityCarriagewayOverlapM": 2.638
+    },
+    {
+      "id": "R188-136",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        842.904,
+        140.767,
+        11.242
+      ],
+      "toENU": [
+        761.933,
+        55.109,
+        13.568
+      ],
+      "metres": 117.871,
+      "minSampleRadiusM": 1808.022,
+      "maxHeadingStepDeg": 0.095,
+      "maxGrade": 0.06641,
+      "maxVerticalErrorM": 0.00952,
+      "cityCarriagewayOverlapM": 117.871
+    },
+    {
+      "id": "R1675-137",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -32.906,
+        25.985,
+        7.526
+      ],
+      "toENU": [
+        -83.273,
+        -67.271,
+        3.608
+      ],
+      "metres": 105.988,
+      "minSampleRadiusM": 1659.527,
+      "maxHeadingStepDeg": 0.077,
+      "maxGrade": 0.06402,
+      "maxVerticalErrorM": 0.01397,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1652-138",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        218.566,
+        -327.716,
+        -1.366
+      ],
+      "toENU": [
+        122.673,
+        -276.459,
+        -4.357
+      ],
+      "metres": 108.733,
+      "minSampleRadiusM": 634.704,
+      "maxHeadingStepDeg": 0.0675,
+      "maxGrade": 0.05214,
+      "maxVerticalErrorM": 0.01124,
+      "cityCarriagewayOverlapM": 3.174
+    },
+    {
+      "id": "R58-139",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        486.233,
+        91.369,
+        7.142
+      ],
+      "toENU": [
+        575.117,
+        150.24,
+        10.796
+      ],
+      "metres": 107.122,
+      "minSampleRadiusM": 51.341,
+      "maxHeadingStepDeg": 3.3419,
+      "maxGrade": 0.07039,
+      "maxVerticalErrorM": 0.01453,
+      "cityCarriagewayOverlapM": 107.122
+    },
+    {
+      "id": "R1658-140",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -350.606,
+        341.812,
+        -1.037
+      ],
+      "toENU": [
+        -367.454,
+        234.236,
+        -4.079
+      ],
+      "metres": 108.888,
+      "minSampleRadiusM": 7863.925,
+      "maxHeadingStepDeg": 0.0218,
+      "maxGrade": 0.04738,
+      "maxVerticalErrorM": 0.00935,
+      "cityCarriagewayOverlapM": 3.361
+    },
+    {
+      "id": "R1658-141",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -364.045,
+        233.702,
+        -4.074
+      ],
+      "toENU": [
+        -347.198,
+        341.279,
+        -1.014
+      ],
+      "metres": 108.888,
+      "minSampleRadiusM": 9091.736,
+      "maxHeadingStepDeg": 0.0189,
+      "maxGrade": 0.04738,
+      "maxVerticalErrorM": 0.0153,
+      "cityCarriagewayOverlapM": 3.393
+    },
+    {
+      "id": "R1659-142",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -536.501,
+        431.113,
+        1.167
+      ],
+      "toENU": [
+        -636.795,
+        472.128,
+        2.81
+      ],
+      "metres": 108.855,
+      "minSampleRadiusM": 18.592,
+      "maxHeadingStepDeg": 5.1788,
+      "maxGrade": 0.07073,
+      "maxVerticalErrorM": 0.01483,
+      "cityCarriagewayOverlapM": 8.096
+    },
+    {
+      "id": "R30-143",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -184.279,
+        444.446,
+        3.692
+      ],
+      "toENU": [
+        -286.585,
+        429.644,
+        2.028
+      ],
+      "metres": 108.84,
+      "minSampleRadiusM": 31.628,
+      "maxHeadingStepDeg": 4.9816,
+      "maxGrade": 0.0327,
+      "maxVerticalErrorM": 0.01562,
+      "cityCarriagewayOverlapM": 108.84
+    },
+    {
+      "id": "R1659-144",
+      "paired": false,
+      "busClearance": false,
+      "fromENU": [
+        -646.982,
+        481.293,
+        2.998
+      ],
+      "toENU": [
+        -694.166,
+        575.442,
+        4.731
+      ],
+      "metres": 105.854,
+      "minSampleRadiusM": 29.783,
+      "maxHeadingStepDeg": 5.7388,
+      "maxGrade": 0.07874,
+      "maxVerticalErrorM": 0.01395,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1658-145",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -339.928,
+        387.702,
+        0.16
+      ],
+      "toENU": [
+        -324.468,
+        486.414,
+        2.319
+      ],
+      "metres": 99.916,
+      "minSampleRadiusM": 27276.145,
+      "maxHeadingStepDeg": 0.0756,
+      "maxGrade": 0.0307,
+      "maxVerticalErrorM": 0.00381,
+      "cityCarriagewayOverlapM": 10.516
+    },
+    {
+      "id": "R1633-146",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -351.422,
+        -340.364,
+        -8.903
+      ],
+      "toENU": [
+        -449.553,
+        -322.054,
+        -8.626
+      ],
+      "metres": 99.824,
+      "minSampleRadiusM": 19885.715,
+      "maxHeadingStepDeg": 0.173,
+      "maxGrade": 0.00502,
+      "maxVerticalErrorM": 0.0025,
+      "cityCarriagewayOverlapM": 0.0
+    },
+    {
+      "id": "R1658-147",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -327.877,
+        486.949,
+        2.236
+      ],
+      "toENU": [
+        -343.336,
+        388.235,
+        0.124
+      ],
+      "metres": 99.917,
+      "minSampleRadiusM": 9097.657,
+      "maxHeadingStepDeg": 0.0204,
+      "maxGrade": 0.03052,
+      "maxVerticalErrorM": 0.00512,
+      "cityCarriagewayOverlapM": 10.243
+    },
+    {
+      "id": "R1633-148",
+      "paired": true,
+      "busClearance": false,
+      "fromENU": [
+        -450.186,
+        -325.447,
+        -8.625
+      ],
+      "toENU": [
+        -352.055,
+        -343.756,
+        -8.92
+      ],
+      "metres": 99.824,
+      "minSampleRadiusM": 3242.141,
+      "maxHeadingStepDeg": 0.0529,
+      "maxGrade": 0.00768,
+      "maxVerticalErrorM": 0.00205,
+      "cityCarriagewayOverlapM": 0.0
+    }
+  ],
+  "pairs": [
+    {
+      "id": "R199-1",
+      "returnId": "R199-11",
+      "terminalSeparationM": [
+        13.859,
+        13.85
+      ],
+      "maximumDirectionResidualDeg": 1.157,
+      "sharedStationM": [
+        1078.252,
+        1637.345
+      ]
+    },
+    {
+      "id": "R199-2",
+      "returnId": "R199-4",
+      "terminalSeparationM": [
+        13.855,
+        13.85
+      ],
+      "maximumDirectionResidualDeg": 0.718,
+      "sharedStationM": [
+        643.911,
+        1636.168
+      ]
+    },
+    {
+      "id": "R199-3",
+      "returnId": "R199-16",
+      "terminalSeparationM": [
+        6.95,
+        6.95
+      ],
+      "maximumDirectionResidualDeg": 0.29,
+      "sharedStationM": [
+        643.065,
+        1039.807
+      ]
+    },
+    {
+      "id": "R199-6",
+      "returnId": "R199-13",
+      "terminalSeparationM": [
+        27.65,
+        27.65
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        20.499,
+        570.385
+      ]
+    },
+    {
+      "id": "R199-7",
+      "returnId": "R199-12",
+      "terminalSeparationM": [
+        20.75,
+        20.75
+      ],
+      "maximumDirectionResidualDeg": 0.083,
+      "sharedStationM": [
+        14.495,
+        573.208
+      ]
+    },
+    {
+      "id": "R199-8",
+      "returnId": "R199-10",
+      "terminalSeparationM": [
+        13.85,
+        13.85
+      ],
+      "maximumDirectionResidualDeg": 0.013,
+      "sharedStationM": [
+        8.499,
+        573.308
+      ]
+    },
+    {
+      "id": "R199-9",
+      "returnId": "R199-26",
+      "terminalSeparationM": [
+        6.95,
+        6.951
+      ],
+      "maximumDirectionResidualDeg": 0.058,
+      "sharedStationM": [
+        10.498,
+        317.428
+      ]
+    },
+    {
+      "id": "R199-14",
+      "returnId": "R199-19",
+      "terminalSeparationM": [
+        58.497,
+        13.85
+      ],
+      "maximumDirectionResidualDeg": 0.884,
+      "sharedStationM": [
+        1730.322,
+        2084.559
+      ],
+      "approach": "J02"
+    },
+    {
+      "id": "R1664-17",
+      "returnId": "R1664-88",
+      "terminalSeparationM": [
+        58.435,
+        27.243
+      ],
+      "maximumDirectionResidualDeg": 3.284,
+      "sharedStationM": [
+        68.44,
+        126.373
+      ],
+      "approach": "J22"
+    },
+    {
+      "id": "R1664-18",
+      "returnId": "R1664-86",
+      "terminalSeparationM": [
+        58.531,
+        34.667
+      ],
+      "maximumDirectionResidualDeg": 3.3,
+      "sharedStationM": [
+        71.438,
+        123.374
+      ],
+      "approach": "J22"
+    },
+    {
+      "id": "R199-20",
+      "returnId": "R199-15",
+      "terminalSeparationM": [
+        20.75,
+        59.184
+      ],
+      "maximumDirectionResidualDeg": 0.135,
+      "sharedStationM": [
+        1733.123,
+        2082.56
+      ],
+      "approach": "J02"
+    },
+    {
+      "id": "R1664-21",
+      "returnId": "R1664-29",
+      "terminalSeparationM": [
+        3.809,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.013,
+      "sharedStationM": [
+        535.99,
+        824.703
+      ]
+    },
+    {
+      "id": "R1664-22",
+      "returnId": "R1664-80",
+      "terminalSeparationM": [
+        14.16,
+        14.159
+      ],
+      "maximumDirectionResidualDeg": 0.009,
+      "sharedStationM": [
+        676.852,
+        824.704
+      ]
+    },
+    {
+      "id": "R1664-23",
+      "returnId": "R1664-28",
+      "terminalSeparationM": [
+        14.16,
+        14.159
+      ],
+      "maximumDirectionResidualDeg": 0.025,
+      "sharedStationM": [
+        535.986,
+        824.704
+      ]
+    },
+    {
+      "id": "R1664-24",
+      "returnId": "R1664-46",
+      "terminalSeparationM": [
+        14.16,
+        14.159
+      ],
+      "maximumDirectionResidualDeg": 0.009,
+      "sharedStationM": [
+        265.897,
+        387.707
+      ]
+    },
+    {
+      "id": "R199-25",
+      "returnId": "R199-35",
+      "terminalSeparationM": [
+        17.301,
+        17.3
+      ],
+      "maximumDirectionResidualDeg": 0.519,
+      "sharedStationM": [
+        1806.748,
+        2086.559
+      ]
+    },
+    {
+      "id": "R1636-30",
+      "returnId": "R1636-32",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.016,
+      "sharedStationM": [
+        249.523,
+        531.245
+      ]
+    },
+    {
+      "id": "R1665-31",
+      "returnId": "R1665-51",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.013,
+      "sharedStationM": [
+        45.414,
+        270.95
+      ]
+    },
+    {
+      "id": "R1665-34",
+      "returnId": "R1665-37",
+      "terminalSeparationM": [
+        3.81,
+        3.814
+      ],
+      "maximumDirectionResidualDeg": 0.522,
+      "sharedStationM": [
+        10.492,
+        290.238
+      ]
+    },
+    {
+      "id": "R1656-36",
+      "returnId": "R1656-38",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.022,
+      "sharedStationM": [
+        590.72,
+        864.506
+      ]
+    },
+    {
+      "id": "R1656-39",
+      "returnId": "R1656-48",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.035,
+      "sharedStationM": [
+        146.442,
+        372.213
+      ]
+    },
+    {
+      "id": "R1634-40",
+      "returnId": "R1634-54",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.075,
+      "sharedStationM": [
+        68.429,
+        244.257
+      ]
+    },
+    {
+      "id": "R1634-41",
+      "returnId": "R1634-42",
+      "terminalSeparationM": [
+        3.81,
+        3.816
+      ],
+      "maximumDirectionResidualDeg": 0.817,
+      "sharedStationM": [
+        28.489,
+        296.37
+      ]
+    },
+    {
+      "id": "R1637-43",
+      "returnId": "R1637-56",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.017,
+      "sharedStationM": [
+        12.488,
+        222.098
+      ]
+    },
+    {
+      "id": "R1667-47",
+      "returnId": "R1667-69",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.019,
+      "sharedStationM": [
+        78.346,
+        249.986
+      ]
+    },
+    {
+      "id": "R1635-52",
+      "returnId": "R1635-53",
+      "terminalSeparationM": [
+        3.811,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.055,
+      "sharedStationM": [
+        107.825,
+        324.767
+      ]
+    },
+    {
+      "id": "R1637-55",
+      "returnId": "R1637-44",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.017,
+      "sharedStationM": [
+        12.487,
+        222.099
+      ]
+    },
+    {
+      "id": "R199-58",
+      "returnId": "R199-68",
+      "terminalSeparationM": [
+        24.2,
+        24.199
+      ],
+      "maximumDirectionResidualDeg": 2.093,
+      "sharedStationM": [
+        646.296,
+        812.664
+      ]
+    },
+    {
+      "id": "R1631-59",
+      "returnId": "R1631-62",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.013,
+      "sharedStationM": [
+        65.334,
+        275.764
+      ]
+    },
+    {
+      "id": "R1631-60",
+      "returnId": "R1631-64",
+      "terminalSeparationM": [
+        17.609,
+        17.61
+      ],
+      "maximumDirectionResidualDeg": 0.011,
+      "sharedStationM": [
+        65.334,
+        272.772
+      ]
+    },
+    {
+      "id": "R1631-61",
+      "returnId": "R1631-63",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.019,
+      "sharedStationM": [
+        65.334,
+        275.764
+      ]
+    },
+    {
+      "id": "R1667-67",
+      "returnId": "R1667-70",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.019,
+      "sharedStationM": [
+        78.345,
+        249.986
+      ]
+    },
+    {
+      "id": "R1634-71",
+      "returnId": "R1634-82",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.017,
+      "sharedStationM": [
+        741.793,
+        886.633
+      ]
+    },
+    {
+      "id": "R200-72",
+      "returnId": "R200-76",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.729,
+      "sharedStationM": [
+        11.49,
+        172.863
+      ]
+    },
+    {
+      "id": "R200-73",
+      "returnId": "R200-74",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 1.311,
+      "sharedStationM": [
+        16.439,
+        173.881
+      ]
+    },
+    {
+      "id": "R1634-77",
+      "returnId": "R1634-79",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        737.696,
+        894.621
+      ]
+    },
+    {
+      "id": "R199-84",
+      "returnId": "R199-94",
+      "terminalSeparationM": [
+        17.3,
+        17.3
+      ],
+      "maximumDirectionResidualDeg": 0.011,
+      "sharedStationM": [
+        1724.52,
+        1812.186
+      ]
+    },
+    {
+      "id": "R1634-87",
+      "returnId": "R1634-91",
+      "terminalSeparationM": [
+        3.81,
+        3.81
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        581.769,
+        691.704
+      ]
+    },
+    {
+      "id": "R1634-89",
+      "returnId": "R1634-92",
+      "terminalSeparationM": [
+        10.71,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.017,
+      "sharedStationM": [
+        582.962,
+        691.825
+      ]
+    },
+    {
+      "id": "R1659-96",
+      "returnId": "R1659-104",
+      "terminalSeparationM": [
+        3.451,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.014,
+      "sharedStationM": [
+        8.495,
+        306.193
+      ]
+    },
+    {
+      "id": "R381-97",
+      "returnId": "R381-100",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.038,
+      "sharedStationM": [
+        75.376,
+        279.948
+      ]
+    },
+    {
+      "id": "R381-98",
+      "returnId": "R381-99",
+      "terminalSeparationM": [
+        3.449,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.064,
+      "sharedStationM": [
+        312.033,
+        486.572
+      ]
+    },
+    {
+      "id": "R1657-101",
+      "returnId": "R1657-102",
+      "terminalSeparationM": [
+        3.449,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.046,
+      "sharedStationM": [
+        11.48,
+        389.772
+      ]
+    },
+    {
+      "id": "R1666-105",
+      "returnId": "R1666-107",
+      "terminalSeparationM": [
+        3.451,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.001,
+      "sharedStationM": [
+        594.771,
+        844.558
+      ]
+    },
+    {
+      "id": "R1651-106",
+      "returnId": "R1651-128",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.016,
+      "sharedStationM": [
+        8.497,
+        156.186
+      ]
+    },
+    {
+      "id": "R1651-109",
+      "returnId": "R1651-119",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        655.912,
+        815.888
+      ]
+    },
+    {
+      "id": "R1654-110",
+      "returnId": "R1654-111",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        81.452,
+        276.33
+      ]
+    },
+    {
+      "id": "R1666-112",
+      "returnId": "R1666-113",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.019,
+      "sharedStationM": [
+        376.667,
+        574.489
+      ]
+    },
+    {
+      "id": "R1632-114",
+      "returnId": "R1632-115",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.013,
+      "sharedStationM": [
+        16.443,
+        202.652
+      ]
+    },
+    {
+      "id": "R58-116",
+      "returnId": "R58-139",
+      "terminalSeparationM": [
+        3.453,
+        3.448
+      ],
+      "maximumDirectionResidualDeg": 1.587,
+      "sharedStationM": [
+        248.93,
+        355.691
+      ]
+    },
+    {
+      "id": "R1661-117",
+      "returnId": "R1661-118",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.526,
+      "sharedStationM": [
+        8.485,
+        183.32
+      ]
+    },
+    {
+      "id": "R1660-120",
+      "returnId": "R1660-122",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.024,
+      "sharedStationM": [
+        9.489,
+        169.24
+      ]
+    },
+    {
+      "id": "R1660-121",
+      "returnId": "R1660-124",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.014,
+      "sharedStationM": [
+        267.955,
+        378.749
+      ]
+    },
+    {
+      "id": "R1658-123",
+      "returnId": "R1658-135",
+      "terminalSeparationM": [
+        3.455,
+        3.462
+      ],
+      "maximumDirectionResidualDeg": 3.371,
+      "sharedStationM": [
+        512.376,
+        632.347
+      ]
+    },
+    {
+      "id": "R1658-125",
+      "returnId": "R1658-134",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        284.299,
+        402.629
+      ]
+    },
+    {
+      "id": "R1668-126",
+      "returnId": "R1668-127",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 3.142,
+      "sharedStationM": [
+        48.485,
+        199.116
+      ]
+    },
+    {
+      "id": "R343-129",
+      "returnId": "R343-130",
+      "terminalSeparationM": [
+        3.47,
+        3.449
+      ],
+      "maximumDirectionResidualDeg": 3.279,
+      "sharedStationM": [
+        95.293,
+        207.282
+      ]
+    },
+    {
+      "id": "R345-131",
+      "returnId": "R345-132",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.236,
+      "sharedStationM": [
+        8.492,
+        144.265
+      ]
+    },
+    {
+      "id": "R188-133",
+      "returnId": "R188-136",
+      "terminalSeparationM": [
+        3.45,
+        3.451
+      ],
+      "maximumDirectionResidualDeg": 0.032,
+      "sharedStationM": [
+        8.501,
+        126.367
+      ]
+    },
+    {
+      "id": "R1658-140",
+      "returnId": "R1658-141",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.022,
+      "sharedStationM": [
+        8.495,
+        117.384
+      ]
+    },
+    {
+      "id": "R1658-145",
+      "returnId": "R1658-147",
+      "terminalSeparationM": [
+        3.45,
+        3.45
+      ],
+      "maximumDirectionResidualDeg": 0.012,
+      "sharedStationM": [
+        164.372,
+        264.29
+      ]
+    },
+    {
+      "id": "R1633-146",
+      "returnId": "R1633-148",
+      "terminalSeparationM": [
+        3.45,
+        3.451
+      ],
+      "maximumDirectionResidualDeg": 0.07,
+      "sharedStationM": [
+        10.487,
+        110.313
+      ]
+    },
+    {
+      "id": "R1635-50",
+      "returnId": "R1635-53",
+      "terminalSeparationM": [
+        7.26,
+        7.26
+      ],
+      "maximumDirectionResidualDeg": 0.021,
+      "sharedStationM": [
+        107.825,
+        324.767
+      ]
+    },
+    {
+      "id": "R1656-33",
+      "returnId": "R1656-38",
+      "terminalSeparationM": [
+        7.26,
+        7.26
+      ],
+      "maximumDirectionResidualDeg": 0.019,
+      "sharedStationM": [
+        590.72,
+        864.505
+      ]
+    },
+    {
+      "id": "R1664-45",
+      "returnId": "R1664-24",
+      "terminalSeparationM": [
+        10.713,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 0.009,
+      "sharedStationM": [
+        265.897,
+        387.707
+      ]
+    },
+    {
+      "id": "R1656-27",
+      "returnId": "R1656-48",
+      "terminalSeparationM": [
+        10.731,
+        7.26
+      ],
+      "maximumDirectionResidualDeg": 0.026,
+      "sharedStationM": [
+        146.442,
+        372.212
+      ]
+    },
+    {
+      "id": "R200-78",
+      "returnId": "R200-73",
+      "terminalSeparationM": [
+        11.432,
+        10.71
+      ],
+      "maximumDirectionResidualDeg": 1.044,
+      "sharedStationM": [
+        16.44,
+        173.88
+      ]
+    },
+    {
+      "id": "R199-5",
+      "returnId": "R199-11",
+      "terminalSeparationM": [
+        17.31,
+        17.3
+      ],
+      "maximumDirectionResidualDeg": 1.19,
+      "sharedStationM": [
+        1078.252,
+        1637.344
+      ]
+    },
+    {
+      "id": "R199-75",
+      "returnId": "R199-58",
+      "terminalSeparationM": [
+        27.65,
+        28.754
+      ],
+      "maximumDirectionResidualDeg": 3.878,
+      "sharedStationM": [
+        646.296,
+        812.664
+      ]
+    }
+  ],
+  "summary": {
+    "sourcePaths": 148,
+    "pairedIDs": 131,
+    "exclusivePairs": 62,
+    "sharedReturns": 7,
+    "oneWayIDs": 17,
+    "busIDs": 18,
+    "additionalBusClearances": 5,
+    "heightProbes": 94484,
+    "pairwiseDisjointTests": 10878,
+    "clockwiseOrCounterclockwiseTurnsAdded": 0,
+    "maxTransferGapM": 59.184,
+    "maxDirectionResidualDeg": 3.878,
+    "minBusRadiusM": 125.858,
+    "minRadiusM": 18.592,
+    "maxGrade": 0.08944,
+    "maxVerticalErrorM": 0.01768,
+    "pairedMetres": 30199.996,
+    "pairedCarriagewayOverlapM": 13916.991,
+    "minRightM": 1.5097,
+    "maxHeadingStepDeg": 7.1031
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-16",
+  "approved": false,
+  "applied": false,
+  "basis": "EPSG:5186 도시 원점 198450, 534750. survey.py 도로 중심선 후보를 카카오 공식 링크에 질의하여 Location urlX와 urlY를 2.5로 나누고 EPSG:5181에서 5186으로 환산 후 원점을 빼고 재조회했다. 반복 Location은 실제 측량점이 아니다. 각 면 양단 4%를 빼고 21개 표본까지 선분이 주변 건물 또는 같은 동과 6cm 넘게 겹치면 차폐로 보았다. 가로수는 공공 가로수 좌표 반경 1.25m의 교차 수다. 담장·식생·지형의 영상 가림 및 처마·울타리·카메라 고도는 수평 시선에 포함하지 않았다. 촬영 위치 Z는 GIS 지형 추정값에 1.70m를 더한 제안일 뿐이다.",
+  "sources": {
+    "apps/blender/gail_steps.py": "22f9dcdb2dfc1fca14fd5da55b75575a24689f1bbeb166a73647611c55963053",
+    "packages/gis/gail-steps-review.json": "8fcf5ceae73bae446e2a0300a90a0791245b977627b6419b76a15f1213174120",
+    "packages/gis/street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "packages/gis/source/15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+    "packages/gis/source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "packages/gis/source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+  },
+  "buildings": {
+    "B_459": {
+      "address": "가일로 22",
+      "buildingId": "B_459",
+      "register": "110811162",
+      "groundM": 60.3879,
+      "height": 12.4,
+      "floors": 3,
+      "titles": [
+        {
+          "roof": "(철근)콘크리트",
+          "roofDetail": "(철근)콘크리트",
+          "structure": "철근콘크리트구조",
+          "use": "공동주택"
+        }
+      ],
+      "maps": {
+        "naver": "https://map.naver.com/p?c=14135636.821,4497330.752,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496146&urlY=1088110&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "walls": [
+        {
+          "vertices": [
+            5,
+            23
+          ],
+          "chain": [
+            [
+              10.222,
+              494.533
+            ],
+            [
+              7.966,
+              497.133
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            23,
+            22
+          ],
+          "chain": [
+            [
+              7.966,
+              497.133
+            ],
+            [
+              8.177,
+              497.387
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            22,
+            21
+          ],
+          "chain": [
+            [
+              8.177,
+              497.387
+            ],
+            [
+              -3.012,
+              506.678
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            21,
+            16
+          ],
+          "chain": [
+            [
+              -3.012,
+              506.678
+            ],
+            [
+              -6.648,
+              503.616
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            16,
+            15
+          ],
+          "chain": [
+            [
+              -6.648,
+              503.616
+            ],
+            [
+              2.238,
+              492.51
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            15,
+            17
+          ],
+          "chain": [
+            [
+              2.238,
+              492.51
+            ],
+            [
+              3.682,
+              493.458
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            17,
+            11
+          ],
+          "chain": [
+            [
+              3.682,
+              493.458
+            ],
+            [
+              5.846,
+              490.987
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            11,
+            10
+          ],
+          "chain": [
+            [
+              5.846,
+              490.987
+            ],
+            [
+              5.279,
+              490.452
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            10,
+            9
+          ],
+          "chain": [
+            [
+              5.279,
+              490.452
+            ],
+            [
+              11.936,
+              482.374
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            9,
+            4
+          ],
+          "chain": [
+            [
+              11.936,
+              482.374
+            ],
+            [
+              22.155,
+              490.865
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            4,
+            3
+          ],
+          "chain": [
+            [
+              22.155,
+              490.865
+            ],
+            [
+              15.574,
+              498.85
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            3,
+            5
+          ],
+          "chain": [
+            [
+              15.574,
+              498.85
+            ],
+            [
+              10.222,
+              494.533
+            ]
+          ]
+        }
+      ],
+      "confirmed": [
+        [
+          "카카오 뒤 박공과 검은 원형 환기창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211802012&pan=211&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 후면 벽돌·단창·세로 홈통",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211802007&pan=252&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 전면 박공 원형과 삼각창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805507&pan=58&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 슬래브 밑 등과 중앙 글씨 판독 보류",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805507&pan=24&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 발코니·난간과 상부 확대",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805507&pan=31&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "limits": "2024년 101호 명부의 정식 사무소명과 2026년 영상의 표기 중 영상에 보이는 글자만 사용했다. 전신주에 가린 중앙 금색 글씨는 읽지 못했다. 대장 재게시의 1층 사무소·휴게음식점·계단실은 현행 점포별 위치를 보장하지 않는다. 빈 주차공간 깊이, 난간 꼬임·피치, 가리개 틈, 창 분할과 단 치수는 근사값이다. 실내 동선이나 차량 통과는 열지 않았다. 중앙 금색 건물명은 확대해도 첫 글자를 확정하지 못해 제외했다. 작은 삼각창과 전면 원형 개구 간 간격, 매립등 위치·지름, 후면 단창·홈통 위치와 환기창 크기는 추정했다. 실제 후면의 모든 개구부를 확인한 것은 아니다."
+    },
+    "B_3969": {
+      "address": "가일로 23",
+      "buildingId": "B_3969",
+      "register": "11081100181114",
+      "groundM": 59.1191,
+      "height": 11.8,
+      "floors": 4,
+      "titles": [
+        {
+          "roof": "(철근)콘크리트",
+          "roofDetail": "(철근)콘크리트",
+          "structure": "철근콘크리트구조",
+          "use": "단독주택"
+        }
+      ],
+      "maps": {
+        "naver": "https://map.naver.com/p?c=14135584.934,4497318.912,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496043&urlY=1088087&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "walls": [
+        {
+          "vertices": [
+            9,
+            5
+          ],
+          "chain": [
+            [
+              -33.265,
+              476.127
+            ],
+            [
+              -28.684,
+              478.935
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            5,
+            7
+          ],
+          "chain": [
+            [
+              -28.684,
+              478.935
+            ],
+            [
+              -24.842,
+              481.891
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            7,
+            4
+          ],
+          "chain": [
+            [
+              -24.842,
+              481.891
+            ],
+            [
+              -32.822,
+              493.565
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            4,
+            3
+          ],
+          "chain": [
+            [
+              -32.822,
+              493.565
+            ],
+            [
+              -40.654,
+              487.95
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            3,
+            9
+          ],
+          "chain": [
+            [
+              -40.654,
+              487.95
+            ],
+            [
+              -33.265,
+              476.127
+            ]
+          ]
+        }
+      ],
+      "confirmed": [
+        [
+          "카카오 북서 기둥·상부 세 구간의 창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805488&pan=166&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 북서 난간과 옥상 경사 끝",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805491&pan=185&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 도로 쪽 기둥 사이 주차공간",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805500&pan=240&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 천막 뒤 하부 주차 음영과 가림",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805497&pan=210&tilt=-1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 후면의 청록 종창과 상단 패널 위치",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803137&pan=75&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 후면의 작은 유리·환기구·연창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803133&pan=108&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "limits": "1층은 대장 재게시에서 다가구주택 12.7㎡로 확인되며 총 주차는 6대다. 2~4층 면적은 순서대로 150.5㎡, 117.8㎡, 95.8㎡다. 하층 덮개와 적치물에 가려 내부 깊이, 출입문·상호, 지지대 전체 수와 간격은 확인하지 못했다. 기존 본체에 얕은 음영으로 기둥 사이 개방부를 표현했다. 실제로 통과하는 주차 동선은 만들지 않았다. 작은 창과 환기구 수·배치, 연창 분할, 난간 간격과 후퇴 깊이는 추정이다. 지적 외곽·기단·대장 높이는 그대로 두고 후퇴는 입면 돌출 폭과 음영으로만 표현했다."
+    }
+  },
+  "pages": [
+    {
+      "name": "address22",
+      "url": "https://heyzip.kr/building/4129010300103570007",
+      "status": "200",
+      "bytes": 69863,
+      "sha256": "79a395adac5c1c0d7c186687faf5051ce76fc20311e64e553a8143e979abcbdd"
+    },
+    {
+      "name": "address23",
+      "url": "https://heyzip.kr/building/4129010300103560001",
+      "status": "200",
+      "bytes": 66704,
+      "sha256": "392afe53456e5f8df67d7c5d2ce76e813330672fc0e517b43fe9d63926c3b5e6"
+    },
+    {
+      "name": "office22",
+      "url": "https://frea.purpleo.co.kr/view/48003",
+      "status": "200",
+      "bytes": 348225,
+      "sha256": "b95757c1c900c3764650f7d8ab5d80968a3412f06c53b7b6f9c4783ac7040a9e"
+    },
+    {
+      "name": "site22",
+      "url": "https://findby.co.kr/details/13840-412903195002-st-652b1f918c641f9e38941d73",
+      "status": "200",
+      "bytes": 83346,
+      "sha256": "9b1f4c4fb3ee4fedb91962ff35656827d6fce6eda07639bc2c56f684a4413944"
+    },
+    {
+      "name": "site23",
+      "url": "https://findby.co.kr/details/13840-412903195002-st-652b1f928c641f9e38941db5",
+      "status": "200",
+      "bytes": 85688,
+      "sha256": "ca914d738aa6062c6041ab6adb91a9d3d22405d36beb9746c2440b9575efa189"
+    }
+  ],
+  "records": {
+    "locations.json": "b22008675c88360366fdd51b5f6e9e52edd39c64ff7e0298134f71e34e9b556a",
+    "sight.json": "c25cef4d4eb8ef23815f68885f0f0a37e0a8885402b18fd37f7baa117d257e45",
+    "angle.json": "72eb8c33a51e4a7ddc0dbbdfa63b391c95fc5eeb0b910d694ad5e26aaa568a79",
+    "r1-mesh-audit.json": "dddac66472415222508f0061abc652bb027042bbeee1bf362731d57ea68a5696",
+    "20261216-foothills/r1/queue.json": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce",
+    "viewcheck.json": "a35cb50814d2702c01996d4dab39dab1c903ca75e215252f1b9a95a35c3e1b47",
+    "checks.json": "4c384d80c14a0e1e9bcb56af8e5973df1da382baf8ce1fc9f2879de94b83df4b"
+  },
+  "search": [
+    "경기 과천시 가일로 22 갈현동 357-7 건축사 외관 사진 입면도",
+    "과천정보부동산·과천정보공인중개사 가일로 22 101호 간판",
+    "갈현동 356-1 가일로 23 다가구주택 건축사진 입면도 2012 377㎡",
+    "과천시·국토부 관련 지번, 중개소 명부, 건축공개자료"
+  ],
+  "excluded": [
+    {
+      "url": "https://jootek.com/folio/1020515",
+      "reason": "갈현동 4층이지만 2013년 207㎡로 가일로 23의 2012년 377㎡와 불일치."
+    },
+    {
+      "url": "https://irts.molit.go.kr/usr/cmn/main/home/RtecsLreaSearchIframe.do?pageIndex=252",
+      "reason": "검색 결과에서 단서로 보였지만 동적 명부 원문에서 동일 주소의 상호와 사진을 확인하지 못해 배제."
+    }
+  ],
+  "limits": "두 주소의 측후면과 지붕에 귀속이 확인되는 공개 준공사진·도면을 일반 검색에서 발견하지 못했다. 별도 이미지 검색은 429로 제한됐다. 지도 링크의 좌표 계산, 제작 전 공개 이미지 판독과 지도 데이터 대조를 구분한다. 카카오 사진과 지도 타일은 복제하지 않았다.",
+  "candidateOnly": true,
+  "publicRecords": {
+    "B_459": {
+      "address": "가일로 22",
+      "date": 2007,
+      "use": "공동주택",
+      "floorsM2": {
+        "1": {
+          "사무소": 44.3,
+          "휴게음식점": 128.3,
+          "계단실": 20.5
+        },
+        "2": 233.1,
+        "3": 186.7
+      },
+      "history": "2024-12-09 명부 재게시의 101호 사무소 정식명은 실물 간판 글자와 구분한다. 전용면적과 층별 면적을 혼용하지 않는다.",
+      "sources": [
+        "address22",
+        "site22",
+        "office22"
+      ]
+    },
+    "B_3969": {
+      "address": "가일로 23",
+      "date": 2012,
+      "use": "다가구주택",
+      "floorsM2": {
+        "1": 12.7,
+        "2": 150.5,
+        "3": 117.8,
+        "4": 95.8
+      },
+      "parking": 6,
+      "limits": "1층 12.7㎡와 지도상 외곽 140.586㎡는 다른 값이다. 대장 면적과 주차대수로 창·기둥 또는 실제 출입구를 추정하지 않는다.",
+      "sources": [
+        "address23",
+        "site23"
+      ]
+    }
+  },
+  "moduleSHA256": "09cea2d67072c5b3d57f2bc6635d16facc2b1f8ea8d950cf8c95d4ca53c3223c",
+  "documentSHA256": "574de0a013a181672a5485d7c8bfb1382441d98a53b15a3d70f11761c3f65971",
+  "audit": {
+    "B_459": {
+      "silhouetteHeightM": 12.4,
+      "triangles": 17625,
+      "minAreaM2": 6.22271822422844e-05,
+      "maxZ": 12.393,
+      "removedLegacyTrianglesBySelectedEdge": {
+        "0": 606,
+        "2": 418,
+        "4": 606,
+        "5": 66,
+        "1": 24
+      },
+      "baseSamples": 531,
+      "baseFitRangeM": [
+        -0.02200000000000024,
+        -0.020999999999999908
+      ],
+      "otherBuildingClearanceM": 0.24951583463129776
+    },
+    "B_3969": {
+      "silhouetteHeightM": 11.8,
+      "triangles": 7146,
+      "minAreaM2": 0.0003379999999997643,
+      "maxZ": 13.221,
+      "removedLegacyTrianglesBySelectedEdge": {
+        "0": 846,
+        "1": 284,
+        "2": 460
+      },
+      "baseSamples": 399,
+      "baseFitRangeM": [
+        -0.02200000000000024,
+        -0.02200000000000024
+      ],
+      "otherBuildingClearanceM": 3.456082546131624,
+      "projection144px": {
+        "shaft": 95.98235749669996,
+        "panelSamples": [
+          86.3834361537193,
+          104.00610823446803,
+          121.12111922299272
+        ]
+      }
+    },
+    "signs": [
+      [
+        "과천정보부동산",
+        "Yellow",
+        10.371184610554659,
+        2.645,
+        0.868,
+        3.947,
+        0.295
+      ]
+    ],
+    "moduleSHA256": "09cea2d67072c5b3d57f2bc6635d16facc2b1f8ea8d950cf8c95d4ca53c3223c"
+  },
+  "checksLimit": "기존 GLB 삼각형과 지면에 대해 보완 모듈을 수치 시험했다. 실제 글리프 생성 대신 기존 문자 호출을 대조했다. Blender 미실행. 신규 시점은 검토 추천이고 렌더가 아니다."
+}

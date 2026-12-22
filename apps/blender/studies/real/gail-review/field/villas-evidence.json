@@ -1,0 +1,815 @@
+{
+  "asOf": "2026-12-16",
+  "approved": false,
+  "applied": false,
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "crs": "EPSG:5186",
+  "datumM": 55,
+  "inputSHA256": {
+    "../../apps/blender/review-queue/20261216-gail/r1/sources/gail_villas.py": "920b71704fd4c4d0fb94c0effafd188e0bd6cd877c8fca9f6bd6c33e0f08aaa9",
+    "../../apps/blender/review-queue/20261216-gail/r1/sources/gail-villas-review.json": "51cb121fdab5f9c6a41a31d68afa240a8ac73b10566e1c80d0106071f3b8b03b",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+    "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+  },
+  "method": "원본 좌표의 지도 도형과 지적도 투영을 대조했다. 공식 카카오 /link/roadview의 Location에서 urlX, urlY의 0.4배와 북향 보정 100000m를 적용하고 EPSG:4326으로 재투영한 공식 링크 회신의 동일성을 확인했다. 도로 검색점 대신 회신 촬영점에서 벽 가운데를 향한 방위를 구했다. 가림 후보는 건물 도형과 대장 높이 및 현행 보간 지반만으로 시험했다. 시야와 날짜는 화면 대조 전까지 미확인이다. 수관·차량·사설 시설물·실제 지형 경사는 미포함이다.",
+  "buildings": {
+    "B_896": {
+      "name": "빌라트해오름",
+      "register": "110811163",
+      "height": 13.58,
+      "address": "가일로 14-15",
+      "floors": 4,
+      "centroid": [
+        198457.35,
+        535261.487
+      ],
+      "area": 355.051,
+      "titles": [
+        {
+          "roof": "(철근)콘크리트",
+          "roofDetail": "(철근)콘크리트",
+          "structure": "철근콘크리트구조",
+          "use": "공동주택"
+        }
+      ],
+      "maps": {
+        "naver": "https://map.naver.com/p?c=14135635.429,4497352.652,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496143&urlY=1088154&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "groundM": 60.8967,
+      "walls": [
+        {
+          "a": [
+            10.422,
+            497.443
+          ],
+          "b": [
+            3.712,
+            507.23
+          ],
+          "outwardBearing": 235.565,
+          "lengthM": 11.8663
+        },
+        {
+          "a": [
+            3.712,
+            507.23
+          ],
+          "b": [
+            1.946,
+            505.979
+          ],
+          "outwardBearing": 144.687,
+          "lengthM": 2.1642
+        },
+        {
+          "a": [
+            1.946,
+            505.979
+          ],
+          "b": [
+            -0.32,
+            509.858
+          ],
+          "outwardBearing": 239.708,
+          "lengthM": 4.4924
+        },
+        {
+          "a": [
+            -0.32,
+            509.858
+          ],
+          "b": [
+            -1.364,
+            509.256
+          ],
+          "outwardBearing": 150.031,
+          "lengthM": 1.2051
+        },
+        {
+          "a": [
+            -1.364,
+            509.256
+          ],
+          "b": [
+            -6.924,
+            518.224
+          ],
+          "outwardBearing": 238.202,
+          "lengthM": 10.5517
+        },
+        {
+          "a": [
+            -6.924,
+            518.224
+          ],
+          "b": [
+            7.368,
+            524.188
+          ],
+          "outwardBearing": 337.349,
+          "lengthM": 15.4865
+        },
+        {
+          "a": [
+            7.368,
+            524.188
+          ],
+          "b": [
+            20.856,
+            504.695
+          ],
+          "outwardBearing": 55.319,
+          "lengthM": 23.7045
+        },
+        {
+          "a": [
+            20.856,
+            504.695
+          ],
+          "b": [
+            10.422,
+            497.443
+          ],
+          "outwardBearing": 145.199,
+          "lengthM": 12.7067
+        }
+      ],
+      "lotPNU": "4129010300103570024",
+      "lotAreaM2": 406.5608,
+      "overlapM2": 333.8973,
+      "coverage": 0.940417,
+      "publicSources": [
+        "https://heyzip.kr/building/4129010300103570024",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-빌라트해오름/jrx3y1"
+      ],
+      "photoCandidates": [
+        {
+          "pid": "1211805497",
+          "query": "https://map.kakao.com/link/roadview/37.41666290,126.98228828",
+          "redirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41665751,126.98227366",
+          "verifiedSame": true,
+          "xy": [
+            -19.2,
+            504.4
+          ],
+          "wall": 4,
+          "wallXY": [
+            -4.144,
+            513.74
+          ],
+          "bearing": 58.187,
+          "pan": 58,
+          "tilt": -16,
+          "lengthM": 17.7,
+          "screenChecked": true,
+          "date": "2026-06",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 59.572,
+          "url": "https://map.kakao.com/?panoid=1211805497&pan=58&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "수목 사이 후면 북서쪽 상층의 연청색 유리 발코니, 약 세 칸과 은백색 세로난간."
+        },
+        {
+          "pid": "1211805497",
+          "query": "https://map.kakao.com/link/roadview/37.41666290,126.98228828",
+          "redirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41665751,126.98227366",
+          "verifiedSame": true,
+          "xy": [
+            -19.2,
+            504.4
+          ],
+          "wall": 2,
+          "wallXY": [
+            0.813,
+            507.9185
+          ],
+          "bearing": 80.029,
+          "pan": 80,
+          "tilt": -14,
+          "lengthM": 20.3,
+          "screenChecked": true,
+          "date": "2026-06",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 59.572,
+          "url": "https://map.kakao.com/?panoid=1211805497&pan=80&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "계단식 돌출과 짙은 금속 처마 비교. 하층은 가림."
+        },
+        {
+          "pid": "1211805494",
+          "query": "https://map.kakao.com/link/roadview/37.41673806,126.98220728",
+          "redirect": "https://map.kakao.com/?panoid=1211805494&pan=130.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496060.0&urlY=1088154.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41672237,126.98219683",
+          "verifiedSame": true,
+          "xy": [
+            -26.0,
+            511.6
+          ],
+          "wall": 4,
+          "wallXY": [
+            -4.144,
+            513.74
+          ],
+          "bearing": 84.408,
+          "pan": 84,
+          "tilt": -10,
+          "lengthM": 22.0,
+          "screenChecked": true,
+          "date": "2026-06",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 59.525,
+          "url": "https://map.kakao.com/?panoid=1211805494&pan=84&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "상층 유리 발코니와 처마 대조. 옆의 붉은 공인중개사 표기는 다른 건물이라 제외."
+        },
+        {
+          "pid": "1211805500",
+          "query": "https://map.kakao.com/link/roadview/37.41661405,126.98233830",
+          "redirect": "https://map.kakao.com/?panoid=1211805500&pan=141.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496093.0&urlY=1088117.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41658904,126.98234597",
+          "verifiedSame": true,
+          "xy": [
+            -12.8,
+            496.8
+          ],
+          "wall": 4,
+          "wallXY": [
+            -4.144,
+            513.74
+          ],
+          "bearing": 27.066,
+          "pan": 27,
+          "tilt": -9,
+          "lengthM": 19.0,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 59.712,
+          "url": "https://map.kakao.com/?panoid=1211805500&pan=27&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802028",
+          "query": "https://map.kakao.com/link/roadview/37.41695288,126.98256833",
+          "redirect": "https://map.kakao.com/?panoid=1211802028&pan=333.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496138.0&urlY=1088227.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41698552,126.98254922",
+          "verifiedSame": true,
+          "xy": [
+            5.2,
+            540.8
+          ],
+          "wall": 5,
+          "wallXY": [
+            0.222,
+            521.206
+          ],
+          "bearing": 194.255,
+          "pan": 194,
+          "tilt": -10,
+          "lengthM": 20.2,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 61.826,
+          "url": "https://map.kakao.com/?panoid=1211802028&pan=194&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802032",
+          "query": "https://map.kakao.com/link/roadview/37.41704080,126.98251094",
+          "redirect": "https://map.kakao.com/?panoid=1211802032&pan=332.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496126.0&urlY=1088249.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41706480,126.98249497",
+          "verifiedSame": true,
+          "xy": [
+            0.4,
+            549.6
+          ],
+          "wall": 5,
+          "wallXY": [
+            0.222,
+            521.206
+          ],
+          "bearing": 180.359,
+          "pan": 180,
+          "tilt": -9,
+          "lengthM": 28.4,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 61.746,
+          "url": "https://map.kakao.com/?panoid=1211802032&pan=180&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802003",
+          "query": "https://map.kakao.com/link/roadview/37.41654436,126.98291719",
+          "redirect": "https://map.kakao.com/?panoid=1211802003&pan=325.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496220.0&urlY=1088102.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41653506,126.98291984",
+          "verifiedSame": true,
+          "xy": [
+            38.0,
+            490.8
+          ],
+          "wall": 7,
+          "wallXY": [
+            15.639,
+            501.069
+          ],
+          "bearing": 294.666,
+          "pan": 295,
+          "tilt": -10,
+          "lengthM": 24.6,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 61.825,
+          "url": "https://map.kakao.com/?panoid=1211802003&pan=295&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802007",
+          "query": "https://map.kakao.com/link/roadview/37.41662490,126.98284486",
+          "redirect": "https://map.kakao.com/?panoid=1211802007&pan=323.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496206.0&urlY=1088123.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41661074,126.98285657",
+          "verifiedSame": true,
+          "xy": [
+            32.4,
+            499.2
+          ],
+          "wall": 7,
+          "wallXY": [
+            15.639,
+            501.069
+          ],
+          "bearing": 276.363,
+          "pan": 276,
+          "tilt": -10,
+          "lengthM": 16.9,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 61.716,
+          "url": "https://map.kakao.com/?panoid=1211802007&pan=276&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802016",
+          "query": "https://map.kakao.com/link/roadview/37.41675203,126.98271861",
+          "redirect": "https://map.kakao.com/?panoid=1211802016&pan=328.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496177.0&urlY=1088163.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41675488,126.98272549",
+          "verifiedSame": true,
+          "xy": [
+            20.8,
+            515.2
+          ],
+          "wall": 6,
+          "wallXY": [
+            14.112,
+            514.4415
+          ],
+          "bearing": 263.53,
+          "pan": 264,
+          "tilt": -12,
+          "lengthM": 6.7,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 61.268,
+          "url": "https://map.kakao.com/?panoid=1211802016&pan=264&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "layoutLink": "https://s3.ap-northeast-2.amazonaws.com/zippoom-blueprint/0b09912d-951b-4275-8841-1c6c29a3e0aa%EA%B0%88%ED%98%84%EB%8F%99%20357-24-39700002007112107364848427200.webp",
+      "limits": "공개 도면 항목과 배치도 링크까지 확인했다. 배치도에서 실제 입면·창·4층 후퇴 깊이·옥상 설비는 확정하지 않았다. 해오름의 명칭은 보조 대조이며 표지의 위치와 글자 순서는 기존 판독 유지."
+    },
+    "B_7847": {
+      "name": "가일로 14-30",
+      "register": "11081100186532",
+      "height": 13.45,
+      "address": "가일로 14-30",
+      "floors": 3,
+      "centroid": [
+        198456.175,
+        535346.786
+      ],
+      "area": 86.605,
+      "titles": [
+        {
+          "roof": "(철근)콘크리트",
+          "roofDetail": "경사지붕",
+          "structure": "철근콘크리트구조",
+          "use": "제2종근린생활시설"
+        }
+      ],
+      "maps": {
+        "naver": "https://map.naver.com/p?c=14135633.931,4497460.373,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496140&urlY=1088367&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "groundM": 65.2702,
+      "walls": [
+        {
+          "a": [
+            0.534,
+            600.182
+          ],
+          "b": [
+            9.852,
+            602.248
+          ],
+          "outwardBearing": 347.499,
+          "lengthM": 9.5443
+        },
+        {
+          "a": [
+            9.852,
+            602.248
+          ],
+          "b": [
+            11.816,
+            593.389
+          ],
+          "outwardBearing": 77.5,
+          "lengthM": 9.0741
+        },
+        {
+          "a": [
+            11.816,
+            593.389
+          ],
+          "b": [
+            2.499,
+            591.323
+          ],
+          "outwardBearing": 167.497,
+          "lengthM": 9.5433
+        },
+        {
+          "a": [
+            2.499,
+            591.323
+          ],
+          "b": [
+            0.534,
+            600.182
+          ],
+          "outwardBearing": 257.494,
+          "lengthM": 9.0743
+        }
+      ],
+      "lotPNU": "4129010300103570026",
+      "lotAreaM2": 403.1293,
+      "overlapM2": 86.6024,
+      "coverage": 1.0,
+      "publicSources": [
+        "https://heyzip.kr/building/4129010300103570026",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-357-26/zwfr74"
+      ],
+      "photoCandidates": [
+        {
+          "pid": "1208327683",
+          "query": "https://map.kakao.com/link/roadview/37.41751110,126.98234819",
+          "redirect": "https://map.kakao.com/?panoid=1208327683&pan=50.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496147.0&urlY=1088334.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41737116,126.98258979",
+          "verifiedSame": true,
+          "xy": [
+            8.8,
+            583.6
+          ],
+          "wall": 2,
+          "wallXY": [
+            7.1575,
+            592.356
+          ],
+          "bearing": 349.376,
+          "pan": 349,
+          "tilt": -19,
+          "lengthM": 8.9,
+          "screenChecked": true,
+          "date": "2026-04",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 64.377,
+          "url": "https://map.kakao.com/?panoid=1208327683&pan=349&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "남면 중앙 2분할 전고 유리와 흰 난간, 오른쪽 작은 창 상하 두 곳과 차콜 하부 문."
+        },
+        {
+          "pid": "1211802045",
+          "query": "https://map.kakao.com/link/roadview/37.41739935,126.98242656",
+          "redirect": "https://map.kakao.com/?panoid=1211802045&pan=31.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496134.0&urlY=1088317.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41730988,126.98253107",
+          "verifiedSame": true,
+          "xy": [
+            3.6,
+            576.8
+          ],
+          "wall": 2,
+          "wallXY": [
+            7.1575,
+            592.356
+          ],
+          "bearing": 12.881,
+          "pan": 13,
+          "tilt": -14,
+          "lengthM": 16.0,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 63.463,
+          "url": "https://map.kakao.com/?panoid=1211802045&pan=13&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802040",
+          "query": "https://map.kakao.com/link/roadview/37.41723871,126.98240248",
+          "redirect": "https://map.kakao.com/?panoid=1211802040&pan=30.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496121.0&urlY=1088296.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41723419,126.98247234",
+          "verifiedSame": true,
+          "xy": [
+            -1.6,
+            568.4
+          ],
+          "wall": 2,
+          "wallXY": [
+            7.1575,
+            592.356
+          ],
+          "bearing": 20.081,
+          "pan": 20,
+          "tilt": -13,
+          "lengthM": 25.5,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 62.496,
+          "url": "https://map.kakao.com/?panoid=1211802040&pan=20&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1208327684",
+          "query": "https://map.kakao.com/link/roadview/37.41766309,126.98260328",
+          "redirect": "https://map.kakao.com/?panoid=1208327684&pan=84.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496170.0&urlY=1088341.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41739640,126.98269372",
+          "verifiedSame": true,
+          "xy": [
+            18.0,
+            586.4
+          ],
+          "wall": 1,
+          "wallXY": [
+            10.834,
+            597.8185
+          ],
+          "bearing": 327.889,
+          "pan": 328,
+          "tilt": -19,
+          "lengthM": 13.5,
+          "screenChecked": true,
+          "date": "2026-04",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 65.715,
+          "url": "https://map.kakao.com/?panoid=1208327684&pan=328&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "동면 중앙 돌출 지붕창의 짙은 피복과 유리 두 칸. 얕은 밤색 우진각처럼 보이는 지붕."
+        },
+        {
+          "pid": "1208327684",
+          "query": "https://map.kakao.com/link/roadview/37.41766309,126.98260328",
+          "redirect": "https://map.kakao.com/?panoid=1208327684&pan=84.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496170.0&urlY=1088341.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41739640,126.98269372",
+          "verifiedSame": true,
+          "xy": [
+            18.0,
+            586.4
+          ],
+          "wall": 2,
+          "wallXY": [
+            7.1575,
+            592.356
+          ],
+          "bearing": 298.781,
+          "pan": 299,
+          "tilt": -20,
+          "lengthM": 12.4,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 65.715,
+          "url": "https://map.kakao.com/?panoid=1208327684&pan=299&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1208327685",
+          "query": "https://map.kakao.com/link/roadview/37.41754600,126.98285183",
+          "redirect": "https://map.kakao.com/?panoid=1208327685&pan=99.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496195.0&urlY=1088339.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41738921,126.98280668",
+          "verifiedSame": true,
+          "xy": [
+            28.0,
+            585.6
+          ],
+          "wall": 1,
+          "wallXY": [
+            10.834,
+            597.8185
+          ],
+          "bearing": 305.443,
+          "pan": 305,
+          "tilt": -15,
+          "lengthM": 21.1,
+          "screenChecked": true,
+          "date": "2026-04",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 67.368,
+          "url": "https://map.kakao.com/?panoid=1208327685&pan=305&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "동면 황갈색 혼합 가로벽돌과 중앙 2분할창 두 층. 왼쪽 굵은 검은 관과 중간의 가는 검은 선."
+        },
+        {
+          "pid": "1208327686",
+          "query": "https://map.kakao.com/link/roadview/37.41766315,126.98303255",
+          "redirect": "https://map.kakao.com/?panoid=1208327686&pan=107.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496220.0&urlY=1088333.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41736760,126.98291965",
+          "verifiedSame": true,
+          "xy": [
+            38.0,
+            583.2
+          ],
+          "wall": 1,
+          "wallXY": [
+            10.834,
+            597.8185
+          ],
+          "bearing": 298.285,
+          "pan": 298,
+          "tilt": -12,
+          "lengthM": 30.8,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 68.818,
+          "url": "https://map.kakao.com/?panoid=1208327686&pan=298&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pid": "1211802093",
+          "query": "https://map.kakao.com/link/roadview/37.41755832,126.98211192",
+          "redirect": "https://map.kakao.com/?panoid=1211802093&pan=357.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495994.0&urlY=1088379.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41753324,126.98189841",
+          "verifiedSame": true,
+          "xy": [
+            -52.4,
+            601.6
+          ],
+          "wall": 3,
+          "wallXY": [
+            1.5165,
+            595.7525
+          ],
+          "bearing": 96.19,
+          "pan": 96,
+          "tilt": -9,
+          "lengthM": 54.2,
+          "screenChecked": true,
+          "date": "2026-06",
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 61.45,
+          "url": "https://map.kakao.com/?panoid=1211802093&pan=96&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "readBy": "주 작업자 실화면 대조",
+          "note": "서면 수목·비닐 가림으로 추가 개구부 판독 보류."
+        },
+        {
+          "pid": "1211802102",
+          "query": "https://map.kakao.com/link/roadview/37.41766305,126.98228698",
+          "redirect": "https://map.kakao.com/?panoid=1211802102&pan=3.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495997.0&urlY=1088429.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41771345,126.98191192",
+          "verifiedSame": true,
+          "xy": [
+            -51.2,
+            621.6
+          ],
+          "wall": 0,
+          "wallXY": [
+            5.193,
+            601.215
+          ],
+          "bearing": 109.874,
+          "pan": 110,
+          "tilt": -6,
+          "lengthM": 60.0,
+          "screenChecked": false,
+          "date": null,
+          "blocksAt2m7m11m": [
+            [],
+            [],
+            []
+          ],
+          "estimatedCameraGroundM": 62.072,
+          "url": "https://map.kakao.com/?panoid=1211802102&pan=110&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "mislabeledView": {
+        "panoId": "1208327683",
+        "lostDirection": 102,
+        "actualHeading": 349,
+        "vertexHeadings": [
+          333.504,
+          3.229,
+          17.124,
+          320.79
+        ],
+        "reason": "102°는 검색 도로점에서 계산한 방위이다. 이곳으로 이동한 실제 1208327683 촬영점에서 102°는 동남동쪽으로 향해 건물이 보이지 않는다. 349°는 남측 면이며 서면의 근거로 쓸 수 없다. 카카오 링크를 street-review.json의 원래 구도로 고쳤다."
+      },
+      "limits": "지상 3층과 경사지붕, 지하층은 구분한다. 층별개요와 상가 정보로 지하 차고·실물 간판의 위치, 후면 창, 용마루 높이를 단정할 수 없다."
+    }
+  },
+  "webReview": {
+    "date": "2026-12-16",
+    "addressQueries": [
+      "과천 갈현동 357-24 빌라트해오름 외관 건축물 배치도",
+      "과천시 가일로 14-30 갈현동 357-26 건축물 사진 도면",
+      "갈현동 357-26 근생 정비시설 건축사진"
+    ],
+    "excluded": [
+      {
+        "title": "과천다층",
+        "url": "https://magazine.brique.co/project/ohoo-architects-gwacheon-layers/",
+        "reason": "다른 지도 건물 B_13291"
+      },
+      {
+        "title": "과천 갈현동 S.R. 하우스·갈현동 인근 빌라",
+        "reason": "같은 행정동 이름만으로 해당 지번·건물임을 특정하지 못했다."
+      }
+    ],
+    "office": "https://heyzip.kr/building/4129010300103570026",
+    "officeNote": "재게시된 층별개요에서 지1층 수리점·주차장·설비·소매점의 용도와 1~3층 각 80.3㎡ 사무소를 대조했다. 업소명·주소 검색만으로 실물 간판과 차고 위치를 채택하지 않는다."
+  }
+}

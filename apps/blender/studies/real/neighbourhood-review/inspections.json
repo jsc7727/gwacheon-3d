@@ -1,0 +1,2636 @@
+{
+  "batch": "20261216-neighbourhood",
+  "revision": "r2",
+  "scope": "r2 판정 당시의 입면 대조. 후속 수정·재검 또는 통합·배포 상태는 포함하지 않는다.",
+  "manifest": {
+    "file": "../../../review-queue/20261216-neighbourhood/r2/queue.json",
+    "sha256": "c81487608d4b322a582ff8940e68aad0a807fbdfb6e7a6be5c19440f5c637be4"
+  },
+  "district": {
+    "file": "../../../review-queue/20261216-neighbourhood/r2/district.blend",
+    "sha256": "7fcdd2330a2e1d95cdd0e69752f53e87f87f2acd6b5a6fec8fb0d15432da629b"
+  },
+  "hashAlgorithm": "SHA-256",
+  "cameraUnits": "eye와 target은 anchor 기준 m, lensMm은 mm, light는 방향 벡터",
+  "buildings": [
+    {
+      "order": 1,
+      "id": "B_13173",
+      "name": "갈현동 과천지식정보타운 단독3 10-1",
+      "address": "과천대로6라길 3",
+      "label": "우편함과 모서리 창",
+      "result": "held",
+      "recorded": "2026-12-16T05:44:17.106435+00:00",
+      "recordedKST": "2026-12-16T14:44:17.106435+09:00",
+      "reviewNote": "네이버 28°와 카카오 17°(2026.6)의 창 배열·홈·우편함과 우측 반원 패널을 대조했다. 우편함 위 상부 패널과 창 비율은 유사하다. 실제 1층 왼쪽은 두꺼운 밝은 모서리 선이 검은 천장에 닿기 전 크게 휘어 올라가지만 렌더에는 작은 모따기와 직각 창틀만 두드러진다. 주차장과 구분한 뒤 정면과 서측의 둥근 개구를 보강하고 상부의 작은 환기창을 재확인한다. 후면은 추정이다.",
+      "observed": "우편함 위 패널, 상층 창의 비례와 오른쪽 반원 패널을 대조했다.",
+      "limits": "뒤쪽 창은 추정이며 상부의 작은 환기창은 다시 살펴야 한다.",
+      "recheck": "1층 왼쪽 모서리가 실물보다 각져 보인다. 주차장과 유리면을 구분하고 밝은 모서리가 검은 천장으로 휘어 올라가는 곡선을 정면과 서측에서 맞춘다.",
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_13173.json",
+      "reviewDecisionSHA256": "d8ad7ffcf48cbdd968ac13cd4598324165cc8f5fee56af24c1c000a8e35f8e58",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_13173.blend",
+      "individualSHA256": "ece7e60c181cdb791f81f830ffe5ad168a74683a79b442b0c4c78bd413dec9bd",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane6r.py",
+        "sha256": "0345604181196451b24015a10f8b052f0f5dcfbc1e20ebe4fb3e183c95e225c9"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane6r-review.json",
+        "sha256": "675128d185dd739c766ba9023a51d83f2edfc6c1b3bc2b6fd9ec92f4650aef98"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13173/cameras.json",
+        "sha256": "2cbcbc34d1eb0ee4c3ce401120ef7bd26a01e3af9578d71d4d9aeee6c62c10b0"
+      },
+      "evidenceDate": "2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211808010&pan=17&tilt=-23&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "",
+      "otherViews": [
+        {
+          "title": "기존 네이버 거리뷰의 밝은 세로 홈과 모따기",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eKhJXjGBIPEN8KEyWYvIng,28,14,90,0,0,Float"
+        },
+        {
+          "title": "도로명과 지번·대장 자료 대조",
+          "date": "2026-12-16 확인",
+          "url": "https://zippoom.com/부동산/경기-과천시-갈현동-840-7/5qfdo6"
+        },
+        {
+          "title": "과천시 연속지적도 갈현동 840-7",
+          "date": "2026-07-27",
+          "url": "https://www.data.go.kr/data/15144894/fileData.do"
+        },
+        {
+          "title": "과천시 새주소건물",
+          "date": "2026-08-06",
+          "url": "https://www.data.go.kr/data/15146680/fileData.do"
+        },
+        {
+          "title": "상층 넓은 창과 하부가 둥근 패널",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808010&pan=17&tilt=-42&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13173/lane6r-three-west.png",
+          "sha256": "1318e60530102d172174c53f7c66d8470172900ecd2177f60a544f93838d7be7",
+          "width": 950,
+          "height": 646,
+          "caption": "서측 모서리",
+          "camera": {
+            "name": "lane6r-three-west",
+            "anchor": "Ground",
+            "eye": [
+              -11.247,
+              -167.219,
+              5.9
+            ],
+            "target": [
+              6.76,
+              -157.35,
+              5.24
+            ],
+            "lensMm": 19,
+            "light": [
+              -0.84,
+              -0.555,
+              1.29
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13173/three-low.png",
+          "sha256": "054026a177ba5c3f36cb443f66f6817e5a8cdda1ddef74a18020f0c49a520404",
+          "width": 950,
+          "height": 646,
+          "caption": "우편함과 반원 패널",
+          "camera": {
+            "name": "three-low",
+            "anchor": "B_13173",
+            "eye": [
+              -6,
+              -13,
+              2.1
+            ],
+            "target": [
+              -2,
+              -5,
+              4.5
+            ],
+            "lensMm": 15,
+            "light": [
+              -0.36,
+              -0.9,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13173/lane6r-three-glass.png",
+          "sha256": "32f9c8b43d22d3fae28f4eb50f69ce1ad0849319723c1bc9e57d0750b51d38d0",
+          "width": 950,
+          "height": 646,
+          "caption": "유리문 위쪽",
+          "camera": {
+            "name": "lane6r-three-glass",
+            "anchor": "Ground",
+            "eye": [
+              3.598,
+              -164.499,
+              -1.65
+            ],
+            "target": [
+              5.09,
+              -161.957,
+              -1.251
+            ],
+            "lensMm": 16,
+            "light": [
+              -0.433,
+              -0.912,
+              1.28
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13173/three-north.png",
+          "sha256": "cf67232a8a3a8d1d0e97f75436c07716c1439b121f7575213250e643f8516420",
+          "width": 950,
+          "height": 646,
+          "caption": "북쪽 추정 창",
+          "camera": {
+            "name": "three-north",
+            "anchor": "B_13173",
+            "eye": [
+              -9,
+              12.5,
+              17
+            ],
+            "target": [
+              0,
+              4,
+              10
+            ],
+            "lensMm": 16,
+            "light": [
+              -0.42,
+              0.76,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13173/three-roof.png",
+          "sha256": "f80d315f9d712f203087f81bdaed0efdcfe8ac5b3a3ca2efcb6e26412bc308c6",
+          "width": 950,
+          "height": 646,
+          "caption": "옥상",
+          "camera": {
+            "name": "three-roof",
+            "anchor": "B_13173",
+            "eye": [
+              -14,
+              -9,
+              44
+            ],
+            "target": [
+              0,
+              0,
+              10
+            ],
+            "lensMm": 31,
+            "light": [
+              -0.5,
+              -0.61,
+              1.3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "B_13851",
+      "name": "과천대로6라길 23",
+      "address": "과천대로6라길 23",
+      "label": "두 박공의 유리 입면",
+      "result": "held",
+      "recorded": "2026-12-16T05:46:03.970263+00:00",
+      "recordedKST": "2026-12-16T14:46:03.970263+09:00",
+      "reviewNote": "네이버 VIO_Z_7sUAKzdeslh83dyw 298°(2026.4)에서 큰 박공의 여섯 열과 오른쪽으로 높아지는 세 열의 유리, 사이의 좁은 홈과 기둥을 확인했다. 렌더에서는 뒤에 남은 평지붕의 사각 벽이 유리의 좌우 경사보다 높다. 옆면·옥상에서도 드러나므로 실제 박공 단면을 재구성하고 앞 유리와의 접합을 재검한다. 뒤쪽은 이웃 건물에 가려 판독 보류.",
+      "observed": "네이버 298°에서 큰 박공의 여섯 열, 오른쪽으로 높아지는 세 열의 유리, 사이의 좁은 홈과 기둥을 확인했다.",
+      "limits": "뒤쪽은 이웃 건물에 가려 판독을 보류했다.",
+      "recheck": "좌우 사선 유리 뒤로 평지붕의 사각 벽이 솟아 있다. 박공 단면을 바꾸고 유리와 지붕이 만나는 선을 모서리와 위쪽에서 다시 비교한다.",
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_13851.json",
+      "reviewDecisionSHA256": "49aa4a3107887c5fa6914f6c37b2bf6dad02c81b870da8c39b65a357ebe031d1",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_13851.blend",
+      "individualSHA256": "aeb0b097472949b2e1a2f5c1bdf52bd8281118988a44db4888e73a215d907db7",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane6r.py",
+        "sha256": "0345604181196451b24015a10f8b052f0f5dcfbc1e20ebe4fb3e183c95e225c9"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane6r-review.json",
+        "sha256": "675128d185dd739c766ba9023a51d83f2edfc6c1b3bc2b6fd9ec92f4650aef98"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13851/cameras.json",
+        "sha256": "f8d9b53b2dc4f40ced7280b427ca87888edaf6cea1c94dcaa3d24c602e48e22c"
+      },
+      "evidenceDate": "2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211807903&pan=303&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "",
+      "otherViews": [
+        {
+          "title": "기존 네이버 거리뷰의 박공형 유리 입면",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=VIO_Z_7sUAKzdeslh83dyw,298,7,90,0,0,Float"
+        },
+        {
+          "title": "도로명과 지번·대장 자료 대조",
+          "date": "2026-12-16 확인",
+          "url": "https://zippoom.com/부동산/경기-과천시-갈현동-841-7/al3d6a"
+        },
+        {
+          "title": "과천시 연속지적도 갈현동 841-7",
+          "date": "2026-07-27",
+          "url": "https://www.data.go.kr/data/15144894/fileData.do"
+        },
+        {
+          "title": "과천시 새주소건물",
+          "date": "2026-08-06",
+          "url": "https://www.data.go.kr/data/15146680/fileData.do"
+        },
+        {
+          "title": "이웃 건물과 겹쳐 관찰 보류한 최초 네이버 시점",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=YhpfvCyz_WQudgP66Ox6ww,80,14,90,0,0,Float"
+        },
+        {
+          "title": "이웃 건물과 겹쳐 관찰 보류한 최초 카카오 시점",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211807990&pan=75&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13851/lane6r-fontes.png",
+          "sha256": "258dc1b3146b28cab06c7dc041c0b9b83306f97d0e9c55abe23c75228d3ebea4",
+          "width": 950,
+          "height": 646,
+          "caption": "유리 뒤 사각 벽",
+          "camera": {
+            "name": "lane6r-fontes",
+            "anchor": "Ground",
+            "eye": [
+              138.356,
+              -224.823,
+              3.71
+            ],
+            "target": [
+              114.402,
+              -211.701,
+              4.125
+            ],
+            "lensMm": 27,
+            "light": [
+              0.88,
+              -0.475,
+              1.34
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13851/fontes-corner.png",
+          "sha256": "e97db9527d3f2d2c04667d97ff6ed292f10d870214d1c3e09c166518c4d70c01",
+          "width": 950,
+          "height": 646,
+          "caption": "모서리 접합",
+          "camera": {
+            "name": "fontes-corner",
+            "anchor": "B_13851",
+            "eye": [
+              15,
+              7,
+              10
+            ],
+            "target": [
+              0,
+              1,
+              8
+            ],
+            "lensMm": 16,
+            "light": [
+              0.77,
+              0.46,
+              1.33
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13851/lane6r-fontes-base.png",
+          "sha256": "0ba2cc036fd92d50564fb4dd92611d140697b8b51386c5fd527996e37b38322b",
+          "width": 950,
+          "height": 646,
+          "caption": "기둥과 좁은 홈",
+          "camera": {
+            "name": "lane6r-fontes-base",
+            "anchor": "Ground",
+            "eye": [
+              126.036,
+              -218.173,
+              -2.32
+            ],
+            "target": [
+              116.37,
+              -213.135,
+              0.317
+            ],
+            "lensMm": 21,
+            "light": [
+              0.832,
+              -0.496,
+              1.31
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13851/fontes-roof.png",
+          "sha256": "75924e3891049649026af4d288ad12f85f6f5b6f172490473aaf1c2a87cd7f1d",
+          "width": 950,
+          "height": 646,
+          "caption": "상부 평면",
+          "camera": {
+            "name": "fontes-roof",
+            "anchor": "B_13851",
+            "eye": [
+              9,
+              -8,
+              42
+            ],
+            "target": [
+              0,
+              0,
+              11
+            ],
+            "lensMm": 29,
+            "light": [
+              0.41,
+              -0.63,
+              1.23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "B_10191",
+      "name": "가일로 15-9",
+      "address": "가일로 15-9",
+      "label": "ITEMSHOP",
+      "result": "approved",
+      "recorded": "2026-12-16T05:47:44.232388+00:00",
+      "recordedKST": "2026-12-16T14:47:44.232388+09:00",
+      "reviewNote": "가일로 15-9의 카카오 161°와 네이버 149°에서 확인한 ITEMSHOP 검은 간판과 1층 상가, 좌측 흰 차양과 계단실 세로 유리, 난간, 연속 반사창, 주차 가드와 지면 접합을 비교했다. 모서리 시점은 이웃 벽에 일부 가렸다. 실제 3층은 좁은 창이 왼쪽에 더 치우치며 계단실 위 지붕과 후퇴면의 단차, 뒷면과 작은 글자는 확인 범위에서 제외한다.",
+      "observed": "검은 상호판과 상가, 왼쪽 흰 차양과 계단실 세로 유리, 반사창·난간, 주차 가드의 접지를 확인했다.",
+      "limits": "모서리가 이웃 벽에 일부 가렸다. 실물의 좁은 3층 창은 더 왼쪽에 있다. 계단실 지붕, 후퇴면 단차와 뒷면, 작은 글자는 확인 범위에서 제외했다.",
+      "recheck": null,
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_10191.json",
+      "reviewDecisionSHA256": "d6e5e97fabda045b7673cc65dfb44bd369df61608eb193be2d7b5d97454e9c50",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_10191.blend",
+      "individualSHA256": "862da305ef748b7ac254838216cd2e4f7252a881984c37f2b41a1e5a64a9c57d",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/gail_houses.py",
+        "sha256": "c9d3a1aa106ed281654b45a47489bf70213be7d20057f0e5c3f94832b4680601"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/gail-houses-review.json",
+        "sha256": "f63dcd0045b84908b687bb8650dbead7738b211279b53d01c0d21138d32328d4"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_10191/cameras.json",
+        "sha256": "682b19efa5b5b78ace5a88ea245494ed2eeb32801f363b104bb5e7edd5dca694"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211803741&pan=161&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "ITEMSHOP",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰 기존 전면 대조",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=NC2481Tt_SYjQPCAsf5OYw,149,8,90,0,0,Float"
+        },
+        {
+          "title": "과천시 연속지적도 대지 확인",
+          "date": "2026-07-27",
+          "url": "https://www.data.go.kr/data/15144894/fileData.do"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_10191/gail159-north.png",
+          "sha256": "7aa6ea5a830683acaefc75af7d4ea5256a6f099ecd7d12f0a4295b81c5114dca",
+          "width": 950,
+          "height": 646,
+          "caption": "상가와 계단실",
+          "camera": {
+            "name": "gail159-north",
+            "anchor": "Ground",
+            "eye": [
+              -9,
+              426,
+              9
+            ],
+            "target": [
+              -2,
+              415,
+              11
+            ],
+            "lensMm": 22,
+            "light": [
+              -0.6,
+              0.89,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_10191/gail159-shop.png",
+          "sha256": "375f0ddb3825d22e8f2f80a4e141dff53c9d6d48e7dbbe1a7165ab46559c13e2",
+          "width": 950,
+          "height": 646,
+          "caption": "상호판과 주차 가드",
+          "camera": {
+            "name": "gail159-shop",
+            "anchor": "Ground",
+            "eye": [
+              -5.5,
+              420.5,
+              7.5
+            ],
+            "target": [
+              -2,
+              415,
+              7.6
+            ],
+            "lensMm": 20,
+            "light": [
+              -0.6,
+              0.89,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_10191/item-corner.png",
+          "sha256": "794d8c2f02fd33e9781b18f630554afdaf64c23a289d0fb4f9001dea3625c4bb",
+          "width": 950,
+          "height": 646,
+          "caption": "이웃 벽에 가린 모서리",
+          "camera": {
+            "name": "item-corner",
+            "anchor": "B_10191",
+            "eye": [
+              9,
+              19,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              6
+            ],
+            "lensMm": 19,
+            "light": [
+              0.43,
+              0.68,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_10191/item-above.png",
+          "sha256": "505bd80b3b6f9d8109311f0ec909c9832837ad49086571346dc1e259d8fd1576",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕 외곽",
+          "camera": {
+            "name": "item-above",
+            "anchor": "B_10191",
+            "eye": [
+              -8,
+              7,
+              42
+            ],
+            "target": [
+              0,
+              0,
+              8
+            ],
+            "lensMm": 28,
+            "light": [
+              -0.5,
+              0.6,
+              1.24
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_10191/item-rear.png",
+          "sha256": "8c0ef022b8af7c2fb0b0ae01f9cf612633e9cca2ea80a2d8760b9ae03511da18",
+          "width": 950,
+          "height": 646,
+          "caption": "뒷면",
+          "camera": {
+            "name": "item-rear",
+            "anchor": "B_10191",
+            "eye": [
+              16,
+              -18,
+              11
+            ],
+            "target": [
+              2,
+              -3,
+              5
+            ],
+            "lensMm": 18,
+            "light": [
+              0.58,
+              -0.73,
+              1.3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": "B_3844",
+      "name": "가일1로 14",
+      "address": "가일1로 14",
+      "label": "가일1로 양문 상가",
+      "result": "held",
+      "recorded": "2026-12-16T05:48:53.792164+00:00",
+      "recordedKST": "2026-12-16T14:48:53.792164+09:00",
+      "reviewNote": "가일1로 14의 네이버 87°와 카카오 87°에서 본 1층 큰 양문·상부 은색 띠와 14 표찰, 2·3층의 격자창을 대조했다. 실물과 비교해 양끝 창이 지나치게 크며 작은 중간 창이 세로로 길다. 밝은 회색 석재의 수평 줄눈 띠가 짙은 벽돌 조각처럼 드러나고, 임대 안내 위 작은 돌출 인방이 빠져 있다. 창 크기와 마감, 표찰 바탕색을 수정 후 재검한다. 옥상과 후면은 현장 대조 전이다.",
+      "observed": "1층 양문과 은색 띠, 14번 표찰, 2·3층 격자창을 확인했다.",
+      "limits": "옥상과 후면은 현장 대조 전이다.",
+      "recheck": "양 끝 창을 줄이고 가운데 작은 창의 높이를 낮춘다. 벽돌처럼 보이는 부분을 밝은 회색 석재와 수평 줄눈으로 바꾸고 임대 안내 위 인방과 표찰 바탕색을 다시 맞춘다.",
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_3844.json",
+      "reviewDecisionSHA256": "edcb91b5e838f5310eb927b976ab1103189f886f6a86851ed67fea94dfff4737",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_3844.blend",
+      "individualSHA256": "42ff2b50c4ffea88a25154f9de5c6bb0103baef47878d192a5e1fbadce1c1bbd",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/gail_houses.py",
+        "sha256": "c9d3a1aa106ed281654b45a47489bf70213be7d20057f0e5c3f94832b4680601"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/gail-houses-review.json",
+        "sha256": "f63dcd0045b84908b687bb8650dbead7738b211279b53d01c0d21138d32328d4"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_3844/cameras.json",
+        "sha256": "a9d5c48222d484e4351518791fe4090aaedca2a22ba7cde554fdec0164c5a6ef"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211805341&pan=87&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "14",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰 기존 전면 대조",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=qxSUs7vJDsyf-J6RK1hS4A,87,9,90,0,0,Float"
+        },
+        {
+          "title": "과천시 연속지적도 대지 확인",
+          "date": "2026-07-27",
+          "url": "https://www.data.go.kr/data/15144894/fileData.do"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_3844/gail114-west.png",
+          "sha256": "5fd5ec91de4acfe98ceed1581f1a4bcc1aafa37180409dfd7af13f1af340633c",
+          "width": 950,
+          "height": 646,
+          "caption": "격자창의 폭과 높이",
+          "camera": {
+            "name": "gail114-west",
+            "anchor": "Ground",
+            "eye": [
+              -286,
+              594.4,
+              10.9
+            ],
+            "target": [
+              -274.8,
+              593.8,
+              11.4
+            ],
+            "lensMm": 22,
+            "light": [
+              -0.95,
+              0.13,
+              1.35
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_3844/gail114-shop.png",
+          "sha256": "d753c65e7b69c5baaa01ac27d0a87a89c0e8407540f1e319f86fcbc5d9f38f6e",
+          "width": 950,
+          "height": 646,
+          "caption": "1층 양문과 14 표찰",
+          "camera": {
+            "name": "gail114-shop",
+            "anchor": "Ground",
+            "eye": [
+              -281,
+              594.4,
+              8.12
+            ],
+            "target": [
+              -274.8,
+              593.8,
+              8.32
+            ],
+            "lensMm": 19,
+            "light": [
+              -0.95,
+              0.13,
+              1.35
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_3844/14-side.png",
+          "sha256": "1fc898c83d2e13ac8e03398fbf1021e9de4daa6714e21af09ddd4db761e7bfc5",
+          "width": 950,
+          "height": 646,
+          "caption": "측면과 외벽 재질",
+          "camera": {
+            "name": "14-side",
+            "anchor": "B_3844",
+            "eye": [
+              -14,
+              12,
+              6
+            ],
+            "target": [
+              0,
+              0,
+              5
+            ],
+            "lensMm": 19,
+            "light": [
+              -0.5,
+              0.63,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_3844/14-above.png",
+          "sha256": "502cd1feeb0a0fd2a4af99692aa2130aa6e99289d39b4736ef771f098879b574",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕",
+          "camera": {
+            "name": "14-above",
+            "anchor": "B_3844",
+            "eye": [
+              -8,
+              7,
+              38
+            ],
+            "target": [
+              0,
+              0,
+              6
+            ],
+            "lensMm": 30,
+            "light": [
+              -0.4,
+              0.67,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_3844/14-rear.png",
+          "sha256": "9f4ff4a9e876bf2840b073b4e10fb54a47f66a1de0b95f5b32aca3f536a0b107",
+          "width": 950,
+          "height": 646,
+          "caption": "후면",
+          "camera": {
+            "name": "14-rear",
+            "anchor": "B_3844",
+            "eye": [
+              16,
+              -9,
+              12
+            ],
+            "target": [
+              2,
+              0,
+              6
+            ],
+            "lensMm": 18,
+            "light": [
+              0.7,
+              -0.4,
+              1.2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "B_11931",
+      "name": "갈현동 7-8 제1종근린생활시설 (정경호)",
+      "address": "찬우물로 24-6",
+      "label": "INTREE",
+      "result": "approved",
+      "recorded": "2026-12-16T05:50:45.581832+00:00",
+      "recordedKST": "2026-12-16T14:50:45.581832+09:00",
+      "reviewNote": "찬우물로 24-6을 카카오 동측 291°(−20°·−42°), 서측 107°(2026.6)와 네이버 281°(2026.4)에서 대조했다. 동측 테라스 난간과 돌출 처마·매립등, 유리 격자, 오른쪽 문, 반대쪽 INTREE 금속 표지와 24-6 번호를 확인했다. 석재와 벽돌은 촬영본보다 어둡고 가로 줄눈은 근거리에서만 읽힌다. 짧은 박공형 가장자리와 옆창은 추정, 실제 지붕과 상단 작은 상호는 미확인.",
+      "observed": "동쪽 테라스 난간, 처마 매립등, 유리 격자와 오른쪽 문, 서쪽의 금속 상호와 24-6 표찰을 확인했다.",
+      "limits": "석재와 벽돌은 촬영본보다 어둡고 가로 줄눈은 가까이서만 보인다. 짧은 박공 끝과 옆창은 추정이다. 실제 지붕과 상단 작은 글자는 미확인이다.",
+      "recheck": null,
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_11931.json",
+      "reviewDecisionSHA256": "d28e7a44a7e3da63982690e15208e95afaa7104d8042085f2849c9c6c1a23170",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_11931.blend",
+      "individualSHA256": "6967d957117a70be422a92b5b2c4497e08d8967d6aca0740c5b4b83b12cd4708",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/chanumul.py",
+        "sha256": "ef78508ce078eb9ef103db48a8d2ca61cd5716ad861fd3129cb78e3283fb02f6"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/chanumul-review.json",
+        "sha256": "566e0cebb148c337e0e2e128c95bd307d26f69366e9ace975414c1d8725be974"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/cameras.json",
+        "sha256": "4f60b3bf52cfcd7d82a7c956bdb1b4f9869f2740cfa72349c17c3ffdc58b812e"
+      },
+      "evidenceDate": "네이버 2026-04 기존 기록 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211801966&pan=291&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "INTREE · 24-6",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰 기존 관찰",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=KjkF4A-FZoNx1S-FtkOdYw,281,14,90,0,0,Float"
+        },
+        {
+          "title": "카카오 로드뷰 정면",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211801966&pan=291&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "동측 상부 박공형 돌출부",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211801966&pan=291&tilt=-42&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "서측 후면 출입부와 건물번호",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211801657&pan=107&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "갈현동 7-8 건축물대장 재게시",
+          "date": "2026-09 집계",
+          "url": "https://heyzip.kr/building/4129010300100070008"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/intree-east.png",
+          "sha256": "bbaf66f6822eb5994ab59ad25575157ec7e616ff7f6764967fd53672de7da58f",
+          "width": 950,
+          "height": 646,
+          "caption": "동측 유리 격자",
+          "camera": {
+            "name": "intree-east",
+            "anchor": "Ground",
+            "eye": [
+              259.35,
+              576.593,
+              10.3
+            ],
+            "target": [
+              248.65,
+              579.06,
+              11.0
+            ],
+            "lensMm": 18,
+            "light": [
+              0.93,
+              -0.45,
+              1.35
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/review-11931-low.png",
+          "sha256": "6e1d908a6ed1fc9d2b2a21a0b7091e9da96264d65180ae3c4ab59fef80d7ae12",
+          "width": 950,
+          "height": 646,
+          "caption": "테라스와 출입구",
+          "camera": {
+            "name": "review-11931-low",
+            "anchor": "B_11931",
+            "eye": [
+              20.3675,
+              -4.6959,
+              1.68
+            ],
+            "target": [
+              10.0107,
+              -2.3081,
+              3.05
+            ],
+            "lensMm": 29.5,
+            "light": [
+              0.9744,
+              -0.2247,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/intree-west.png",
+          "sha256": "b85cdd78a2b3a65ca83944212ac7be4105a508b4a991e2b1b2f24afcf9c28359",
+          "width": 950,
+          "height": 646,
+          "caption": "서쪽 상호와 표찰",
+          "camera": {
+            "name": "intree-west",
+            "anchor": "Ground",
+            "eye": [
+              222.35,
+              584.18,
+              6.99
+            ],
+            "target": [
+              228.55,
+              584.16,
+              7.27
+            ],
+            "lensMm": 23,
+            "light": [
+              -0.85,
+              0.27,
+              1.4
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/intree-roofline.png",
+          "sha256": "3ee51d6e07284e529967bfe1400deca78ebd4f5006e812d93566bf39ace270f3",
+          "width": 950,
+          "height": 646,
+          "caption": "박공 가장자리",
+          "camera": {
+            "name": "intree-roofline",
+            "anchor": "B_11931",
+            "eye": [
+              28,
+              -8,
+              10
+            ],
+            "target": [
+              3,
+              -1,
+              8
+            ],
+            "lensMm": 26,
+            "light": [
+              0.78,
+              -0.41,
+              1.22
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/review-11931-side.png",
+          "sha256": "89d2cf396426f7dd3d8dc135b1109c281ecd8e8ae8aa3ce1cc07188915bd85ca",
+          "width": 950,
+          "height": 646,
+          "caption": "옆창",
+          "camera": {
+            "name": "review-11931-side",
+            "anchor": "B_11931",
+            "eye": [
+              4.3992,
+              19.0804,
+              8.3692
+            ],
+            "target": [
+              1.2618,
+              5.4725,
+              6.7228
+            ],
+            "lensMm": 20.0,
+            "light": [
+              0.2247,
+              0.9744,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/review-11931-rear.png",
+          "sha256": "667f45dfc30e3ab3e01638e56ce3b50362208fabd2bb88cf4fc102eac5cde36a",
+          "width": 950,
+          "height": 646,
+          "caption": "반대쪽 벽",
+          "camera": {
+            "name": "review-11931-rear",
+            "anchor": "B_11931",
+            "eye": [
+              -21.3548,
+              4.9236,
+              8.3692
+            ],
+            "target": [
+              -10.2924,
+              2.373,
+              6.7228
+            ],
+            "lensMm": 15.9,
+            "light": [
+              -0.9744,
+              0.2247,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11931/review-11931-roof.png",
+          "sha256": "e8d8c31f250318a16c1a6b2a2b1cb9c4d1dd01301a2e39ef0298198358c1b208",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕",
+          "camera": {
+            "name": "review-11931-roof",
+            "anchor": "B_11931",
+            "eye": [
+              21.5147,
+              -16.2026,
+              51.1574
+            ],
+            "target": [
+              0.0,
+              0.0,
+              13.72
+            ],
+            "lensMm": 45.3,
+            "light": [
+              0.7988,
+              -0.6016,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "id": "B_7564",
+      "name": "나무와사람들",
+      "address": "찬우물로 30",
+      "label": "나무와사람들",
+      "result": "approved",
+      "recorded": "2026-12-16T05:51:49.075102+00:00",
+      "recordedKST": "2026-12-16T14:51:49.075102+09:00",
+      "reviewNote": "네이버 310°와 카카오 312°·285°에서 찬우물로 쪽 혼합 벽돌과 긴 창의 반복, 흰 상층·녹색 두겁과 두 층 유리 모서리, 유리 차양, DUNN-EDWARDS PAINTS 표기를 비교했다. 창 비율과 흰 인방을 단순화했으며 간판의 주황색 두께는 사진보다 옅다. 옆면과 후면의 창, 기존 지붕의 경사·옥탑 위치는 추정이다. 대지 경계가 확인되지 않는 벤치는 보류했다.",
+      "observed": "혼합 벽돌과 긴 창, 흰 상층과 녹색 두겁, 두 층 높이의 유리 모서리와 차양, DUNN-EDWARDS PAINTS 표기를 비교했다.",
+      "limits": "창과 흰 인방을 단순화했고 주황색 간판의 두께가 약하게 보인다. 측후면 창과 지붕 경사·옥탑은 추정이다. 부지 경계가 불분명한 벤치는 제외했다.",
+      "recheck": null,
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_7564.json",
+      "reviewDecisionSHA256": "88bd7a1df12d2486ba15ea65afc74dc046c099cfe3baba59b516556a4272e116",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_7564.blend",
+      "individualSHA256": "6b4348a8f305e3adda9c6dfa78305ce908b1ac8f56395a71b58d4c0fcaecb1dd",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/chanumul.py",
+        "sha256": "ef78508ce078eb9ef103db48a8d2ca61cd5716ad861fd3129cb78e3283fb02f6"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/chanumul-review.json",
+        "sha256": "566e0cebb148c337e0e2e128c95bd307d26f69366e9ace975414c1d8725be974"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_7564/cameras.json",
+        "sha256": "2e1b74931ebca381f66c4274dac841cb162d91c56b6f4e323a19660a40606866"
+      },
+      "evidenceDate": "네이버 2026-04 기존 기록 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211801621&pan=312&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "DUNN-EDWARDS PAINTS",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰 기존 관찰",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=JBD6WfdwFcown-xAMDYo3Q,310,14,90,0,0,Float"
+        },
+        {
+          "title": "카카오 로드뷰 정면",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211801621&pan=312&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "박공지붕 아래 모서리 유리와 차양",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211801621&pan=285&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "회사 연혁 2016년 갈현동 이전 항목",
+          "date": "촬영일 미확인",
+          "url": "https://www.jeswood.com/shop/company.php"
+        },
+        {
+          "title": "갈현동 11-13 건축물대장 재게시",
+          "date": "2026-09 집계",
+          "url": "https://heyzip.kr/building/4129010300100110013"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_7564/chanumul-showroom.png",
+          "sha256": "6f658e7fc4992938a2ce85987afad2f5061094a08f567889a3a8f1a5794a6675",
+          "width": 950,
+          "height": 646,
+          "caption": "혼합 벽돌과 상호",
+          "camera": {
+            "name": "chanumul-showroom",
+            "anchor": "Ground",
+            "eye": [
+              191.4,
+              509.6,
+              10.5
+            ],
+            "target": [
+              185.63,
+              515.39,
+              11.45
+            ],
+            "lensMm": 13,
+            "light": [
+              0.72,
+              -0.8,
+              1.37
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_7564/chanumul-glass.png",
+          "sha256": "8014f9e088fcb9c58b5ba088758c9830d64f8a0fdb41b9285e6b7a5fab6b7e38",
+          "width": 950,
+          "height": 646,
+          "caption": "유리 모서리와 차양",
+          "camera": {
+            "name": "chanumul-glass",
+            "anchor": "Ground",
+            "eye": [
+              182.68,
+              500.75,
+              7.31
+            ],
+            "target": [
+              178.79,
+              507.93,
+              8.83
+            ],
+            "lensMm": 23,
+            "light": [
+              0.53,
+              -0.93,
+              1.34
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_7564/review-7564-side.png",
+          "sha256": "e7b72db538183589575abaccefbe87d7a0917867a4c627cae6288125f3a86b6b",
+          "width": 950,
+          "height": 646,
+          "caption": "흰 상층과 녹색 두겁",
+          "camera": {
+            "name": "review-7564-side",
+            "anchor": "B_7564",
+            "eye": [
+              -18.4201,
+              -18.3564,
+              7.6128
+            ],
+            "target": [
+              -8.1905,
+              -8.1622,
+              6.1152
+            ],
+            "lensMm": 23.2,
+            "light": [
+              -0.7083,
+              -0.7059,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_7564/review-7564-rear.png",
+          "sha256": "d1efec4c29e5827aef9f68251e4d35e9067cd1cdc487edfd53c674034c60048a",
+          "width": 950,
+          "height": 646,
+          "caption": "후면 창",
+          "camera": {
+            "name": "review-7564-rear",
+            "anchor": "B_7564",
+            "eye": [
+              -11.217,
+              22.1091,
+              7.6128
+            ],
+            "target": [
+              -3.8015,
+              7.4929,
+              6.1152
+            ],
+            "lensMm": 24.7,
+            "light": [
+              -0.4524,
+              0.8918,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_7564/review-7564-roof.png",
+          "sha256": "42ed24fcc03d61e05e30b2d6f0af17a66d5fbab4fa40d4f709cc440ca1513902",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕",
+          "camera": {
+            "name": "review-7564-roof",
+            "anchor": "B_7564",
+            "eye": [
+              13.1456,
+              -34.4233,
+              63.6986
+            ],
+            "target": [
+              0.0,
+              0.0,
+              12.48
+            ],
+            "lensMm": 65.0,
+            "light": [
+              0.3568,
+              -0.9342,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "B_13291",
+      "name": "갈현동 과천지식정보타운 단독7블록 35-5 상가주택",
+      "address": "과천대로7바길 4",
+      "label": "과천다층 · CAFE DONGNAE",
+      "result": "held",
+      "recorded": "2026-12-16T05:54:36.603731+00:00",
+      "recordedKST": "2026-12-16T14:54:36.603731+09:00",
+      "reviewNote": "카카오 남쪽 2°·서쪽 95°, 네이버 19°, 브리크의 과천다층 남측 준공 사진 8·모서리 7과 10·테라스 9를 실제 대조했다. 간판과 차양, 좌측 천창, 뒤 계단실·실외기는 반영됐다. 실제 남측은 중앙 돌출창 한 개와 우측 높은 직각 벽으로 구분되나 모형은 검은 윗면인 돌출창 둘로 보인다. 지붕 형상과 두겁 재질·수직 벽을 교정하고, 검은 유리처럼 보이는 모서리의 2층 발코니를 열린 난간으로 재구성할 필요가 있다.",
+      "observed": "남·서측 거리 영상과 브리크 준공 사진에서 상호와 붉은 차양, 왼쪽 천창, 뒤 계단실과 실외기를 대조했다.",
+      "limits": "렌더에서는 중앙 돌출창과 오른쪽의 높은 직각 벽이 검은 윗면을 가진 돌출창 두 개처럼 보인다.",
+      "recheck": "지붕과 두겁 재질, 오른쪽 수직 벽을 교정하고 모서리 2층의 검은 유리 표현을 열린 발코니 난간으로 바꿔 재검한다.",
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_13291.json",
+      "reviewDecisionSHA256": "f089b3252b418f7cdcafe32777708eeb0bbd620b11ba2c88aa579390d49e91c8",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_13291.blend",
+      "individualSHA256": "a8f06ec045e13af3442eb4caf725dfc130efb92e5e54bcf030a778b979dbc43d",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7b.py",
+        "sha256": "9d8ad07abd95cdcaa7360063aa5d347d60de56eadbc4b14abf9d685e4ef3f9d1"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7b-review.json",
+        "sha256": "8f3fd73d0fe5c1a126378c15b17afe5c4800f5e342ba25e0f2d280e9c181317b"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/cameras.json",
+        "sha256": "2d5b14f8745289020f5e9a84ee4812cded76e3aba61d443d6186d1b7dfeaa89b"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211802986&pan=2&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "CAFE DONGNAE · TAKE OUT · coffee",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=TIVIyC6JdkFML6FoY2OPaw,19,7,90,0,0,Float"
+        },
+        {
+          "title": "7라길에서 본 남측 입면",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802986&pan=2&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "카페 정면과 문",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802986&pan=2&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "7바길 코너·필로티",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211803204&pan=95&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "상가자료의 지번·도로명과 1층 대조",
+          "date": "기준일 미확인",
+          "url": "https://bizsurfing.com/p/1486848/%EC%B9%B4%ED%8E%98%EB%8F%99%EB%84%A4%EA%B3%BC%EC%B2%9C%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4%EC%A0%90"
+        },
+        {
+          "title": "2026-04-22 브리크매거진 과천다층. 설계 오후건축사사무소, 사진 윤준환",
+          "date": "2026-04-22 공개",
+          "url": "https://magazine.brique.co/project/ohoo-architects-gwacheon-layers/"
+        },
+        {
+          "title": "1층 카페와 필로티·모따기 대지 경계",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-scaled.jpg"
+        },
+        {
+          "title": "2층 외부 발코니와 두 세대",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-4-scaled.jpg"
+        },
+        {
+          "title": "3층 곡면창과 두 세대",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-3-scaled.jpg"
+        },
+        {
+          "title": "4층 긴 전면부와 후면 테라스",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-2-scaled.jpg"
+        },
+        {
+          "title": "옥상조경 상세",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-5-scaled.jpg"
+        },
+        {
+          "title": "2층 테라스 난간 상세",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-6-scaled.jpg"
+        },
+        {
+          "title": "남남서쪽 정면과 오른쪽 이웃 외벽",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-8-scaled.jpg"
+        },
+        {
+          "title": "둥근 모서리·원형 기둥과 2층 난간",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-10-scaled.jpg"
+        },
+        {
+          "title": "모서리 2·3층 이음과 옆벽",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-7-scaled.jpg"
+        },
+        {
+          "title": "서남측 입면과 차양",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-14-scaled.jpg"
+        },
+        {
+          "title": "북동측 후면 창과 실외기·후퇴 테라스",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-13-scaled.jpg"
+        },
+        {
+          "title": "지붕 돌출창 및 금속 이음부",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-6-scaled.jpg"
+        },
+        {
+          "title": "서측 경사지붕과 필로티",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-scaled.jpg"
+        },
+        {
+          "title": "후면 테라스와 식재·난간",
+          "date": "2026-04-22 공개",
+          "url": "https://media.brique.co/2026/04/gwacheon-layers-9-scaled.jpg"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/B_13291-1.png",
+          "sha256": "c244b442786d0b89831b9666bfa3a597e6eb025cd9e8aa68779dd20e6695d520",
+          "width": 950,
+          "height": 646,
+          "caption": "남측 입면",
+          "camera": {
+            "name": "B_13291-1",
+            "anchor": "Ground",
+            "eye": [
+              -72,
+              290,
+              7.55
+            ],
+            "target": [
+              -68,
+              301,
+              11.97
+            ],
+            "lensMm": 15,
+            "light": [
+              0.12,
+              -0.98,
+              1.28
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/B_13291-2.png",
+          "sha256": "bbc88d3137fc1d69a8da8fa811d6d10a8a781b2514951bbd7e4d888fb3266413",
+          "width": 950,
+          "height": 646,
+          "caption": "모서리 발코니",
+          "camera": {
+            "name": "B_13291-2",
+            "anchor": "Ground",
+            "eye": [
+              -81,
+              305,
+              8.08
+            ],
+            "target": [
+              -75,
+              303,
+              10.62
+            ],
+            "lensMm": 14,
+            "light": [
+              -0.76,
+              -0.4,
+              1.39
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/B_13291-4.png",
+          "sha256": "f260fc4895af87740bd44e52d307d6637256fccacd18fa51bbd08b446de41670",
+          "width": 950,
+          "height": 646,
+          "caption": "상부 돌출부",
+          "camera": {
+            "name": "B_13291-4",
+            "anchor": "B_13291",
+            "eye": [
+              -17,
+              -17,
+              27
+            ],
+            "target": [
+              0,
+              0,
+              11
+            ],
+            "lensMm": 29,
+            "light": [
+              -0.57,
+              -0.83,
+              1.2
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/review-13291-low.png",
+          "sha256": "24953764f713e3ccdf8f9330bafdf1a35e57bfa70168c30bf98bfd801b124b11",
+          "width": 950,
+          "height": 646,
+          "caption": "카페 간판과 차양",
+          "camera": {
+            "name": "review-13291-low",
+            "anchor": "B_13291",
+            "eye": [
+              -6.7655,
+              -18.6052,
+              1.6163
+            ],
+            "target": [
+              -1.6545,
+              -4.5499,
+              3.05
+            ],
+            "lensMm": 29.3,
+            "light": [
+              -0.3417,
+              -0.9398,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/review-13291-rear.png",
+          "sha256": "a43d2a05c9382c6b9a49048b89acc05ce9d8e66eae670cdeb88ca8337ac375c6",
+          "width": 950,
+          "height": 646,
+          "caption": "계단실과 실외기",
+          "camera": {
+            "name": "review-13291-rear",
+            "anchor": "B_13291",
+            "eye": [
+              6.1264,
+              16.8477,
+              9.7661
+            ],
+            "target": [
+              1.5972,
+              4.3923,
+              7.8449
+            ],
+            "lensMm": 16.1,
+            "light": [
+              0.3417,
+              0.9398,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13291/review-13291-roof.png",
+          "sha256": "3288bc132033eb8432ccf66f2ce2127513a0d1a37966ace11ac82ba50262d72a",
+          "width": 950,
+          "height": 646,
+          "caption": "천창과 두겁",
+          "camera": {
+            "name": "review-13291-roof",
+            "anchor": "B_13291",
+            "eye": [
+              -16.5458,
+              -17.1438,
+              49.128
+            ],
+            "target": [
+              0,
+              0,
+              16.01
+            ],
+            "lensMm": 65,
+            "light": [
+              -0.6944,
+              -0.7195,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "id": "B_13511",
+      "name": "과천대로7바길 12",
+      "address": "과천대로7바길 12",
+      "label": "모따기 창과 흰 외장",
+      "result": "approved",
+      "recorded": "2026-12-16T05:55:40.386687+00:00",
+      "recordedKST": "2026-12-16T14:55:40.386687+09:00",
+      "reviewNote": "7바길 12 카카오 133°·110°(2026.6)와 네이버 110°(2026.4)에서 보이는 모따기 창과 기둥, 흰색 외장 줄눈, 2·3층의 꺾여 이어지는 검은 창과 위층의 띠창, 작은 측창 위치를 대조했다. 원본 기단과 옥상은 유지했다. 어두운 저층 유리의 고창 구분이 약하며 측면 일부는 수목 가림, 후면 배열·창 폭은 추정이다. 임대 광고는 제외했다.",
+      "observed": "모따기한 모서리 창과 기둥, 외장 줄눈, 2·3층에 이어지는 검은 창과 상층 띠창, 작은 측창의 위치를 대조했다.",
+      "limits": "저층 유리의 고창 구분이 약하다. 측면 일부는 수목에 가렸고 후면 창 배열과 폭은 추정이다. 임대 광고를 제외했다.",
+      "recheck": null,
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_13511.json",
+      "reviewDecisionSHA256": "a5ccfd9428973a134eacca2856202694e94b918e46f8f1da4af94cce68b655ff",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_13511.blend",
+      "individualSHA256": "bf60c4e3da6f4dca334a19a3b799bc24b729dfa78932e6589b1fc996c552b2ed",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7b.py",
+        "sha256": "9d8ad07abd95cdcaa7360063aa5d347d60de56eadbc4b14abf9d685e4ef3f9d1"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7b-review.json",
+        "sha256": "8f3fd73d0fe5c1a126378c15b17afe5c4800f5e342ba25e0f2d280e9c181317b"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13511/cameras.json",
+        "sha256": "38c251797528b4aa1c63258c24d0f4967ca1925ede1e7a73c7d83ed4fbaff0f5"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211803228&pan=133&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=A5jjiJSnqn-LDyUPggUTlQ,110,14,90,0,0,Float"
+        },
+        {
+          "title": "북서 모서리와 상부 유리",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211803228&pan=133&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "서측 저층 상가 유리와 기둥",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211803228&pan=110&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13511/B_13511-1.png",
+          "sha256": "588b7cb30bd16181bbc0734ed4e09e0acbfa0eab0eb102f6e8d6c04162d96942",
+          "width": 950,
+          "height": 646,
+          "caption": "꺾인 모서리 창",
+          "camera": {
+            "name": "B_13511-1",
+            "anchor": "Ground",
+            "eye": [
+              -65.5,
+              359.5,
+              6.49
+            ],
+            "target": [
+              -54,
+              352,
+              11.95
+            ],
+            "lensMm": 17,
+            "light": [
+              -0.94,
+              0.59,
+              1.44
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13511/B_13511-2.png",
+          "sha256": "0764256aa66e578984efcb92f146ee948158d99bc1cddf60335edc3d772c088a",
+          "width": 950,
+          "height": 646,
+          "caption": "기둥과 저층 유리",
+          "camera": {
+            "name": "B_13511-2",
+            "anchor": "Ground",
+            "eye": [
+              -64,
+              354,
+              5.91
+            ],
+            "target": [
+              -57,
+              352,
+              7.12
+            ],
+            "lensMm": 16,
+            "light": [
+              -0.86,
+              0.44,
+              1.28
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13511/review-13511-side.png",
+          "sha256": "7c7ee2b28b8055494ea8f67b7346a8fa6c16ab3d6f3c0d7c96d354f0deeb893d",
+          "width": 950,
+          "height": 646,
+          "caption": "나무에 가린 옆면",
+          "camera": {
+            "name": "review-13511-side",
+            "anchor": "B_13511",
+            "eye": [
+              13.857,
+              21.2474,
+              10.5469
+            ],
+            "target": [
+              2.9199,
+              4.4773,
+              8.4721
+            ],
+            "lensMm": 22.1,
+            "light": [
+              0.5463,
+              0.8376,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13511/review-13511-rear.png",
+          "sha256": "6f191afac3168bc2ce0d5ea5534fc92e4bf7a0975e8b71dca8f112e593b94911",
+          "width": 950,
+          "height": 646,
+          "caption": "후면 배열",
+          "camera": {
+            "name": "review-13511-rear",
+            "anchor": "B_13511",
+            "eye": [
+              22.9905,
+              -14.9938,
+              10.5469
+            ],
+            "target": [
+              6.2204,
+              -4.0568,
+              8.4721
+            ],
+            "lensMm": 22.9,
+            "light": [
+              0.8376,
+              -0.5463,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13511/review-13511-roof.png",
+          "sha256": "98539fe332438416692e705f6424a24728e3f3ed82308106a5aa5cdfafa30dc3",
+          "width": 950,
+          "height": 646,
+          "caption": "기존 옥상",
+          "camera": {
+            "name": "review-13511-roof",
+            "anchor": "B_13511",
+            "eye": [
+              -14.5143,
+              22.4454,
+              54.4438
+            ],
+            "target": [
+              0.0,
+              0.0,
+              17.29
+            ],
+            "lensMm": 65.0,
+            "light": [
+              -0.543,
+              0.8397,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "id": "B_14131",
+      "name": "과천대로7다길 16",
+      "address": "과천대로7다길 16",
+      "label": "흰 석판과 수평창",
+      "result": "approved",
+      "recorded": "2026-12-16T05:57:10.341855+00:00",
+      "recordedKST": "2026-12-16T14:57:10.341855+09:00",
+      "reviewNote": "7다길 16의 남남서측을 카카오 27°·네이버 16°와 비교했다. 기둥 양편의 검은 유리와 위쪽 고창, 2·3층 양쪽 넓은 창과 가운데 낮은 두 창, 짙은 난간, 흰색 석판의 줄눈을 확인했다. 4층의 작은 구멍 두 곳은 실제보다 높다. 촬영 각도에서 보이는 상부 돌출 두 곳의 평면과 높이, 측면과 후면의 창은 실측하지 않아 기단과 경사지붕을 유지했다.",
+      "observed": "남남서쪽 기둥 양옆의 유리와 고창, 2·3층 양쪽 넓은 창과 가운데 낮은 창 두 곳, 어두운 난간과 흰 석판 줄눈을 비교했다.",
+      "limits": "4층의 작은 개구 두 곳이 실물보다 높다. 상단 돌출부의 평면과 높이, 측후면 창은 미실측이며 기존 경사지붕과 기단을 유지했다.",
+      "recheck": null,
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_14131.json",
+      "reviewDecisionSHA256": "52b5a5719764923bac4bcf32ab1ead0e1e6d3011b3a2e1527f91d1993397f3f8",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_14131.blend",
+      "individualSHA256": "70edfee4ecd7fa7cc8b690c80f1b830b3a1343b9345bbc0ecafde15efdaf8730",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7d.py",
+        "sha256": "0385155ffd430c3759fc8525816aefa6ea47867afe5662b5ec6ecd615da33714"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7d-review.json",
+        "sha256": "4fe4e5c68762197cec9fc47fff3b7aab1bf38a386197bc4f2ad940093992bdce"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_14131/cameras.json",
+        "sha256": "fb4cbe9da7f5ab892cbc461d1127022f599ea7410268ca5e1d455fafa67b8248"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211802908&pan=27&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰 남측 전면",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eorwjdSB3iJocyVHlGL4EA,16,14,90,0,0,Float"
+        },
+        {
+          "title": "카카오 로드뷰 남측 전면",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802908&pan=27&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "거리 촬영 이후의 인허가 주소 · 간판 미확인",
+          "date": "2026-09-10",
+          "url": "https://dining.ayo.pe.kr/restaurant/ca13eb3b44c95b4e21f6bf2ad8495856"
+        },
+        {
+          "title": "네이버 위성지도 위치",
+          "date": "촬영일 미확인",
+          "url": "https://map.naver.com/p?c=14135320.157,4497158.789,18,0,0,1,dh"
+        },
+        {
+          "title": "카카오 스카이뷰 위치",
+          "date": "촬영일 미확인",
+          "url": "https://map.kakao.com/?urlX=495517&urlY=1087770&map_type=TYPE_SKYVIEW&map_level=2"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_14131/lane7d-16.png",
+          "sha256": "f91fc6bb41685f438fd3dfc63c40c62c1c8b5172475004179aaa413262da0dfc",
+          "width": 950,
+          "height": 646,
+          "caption": "창 배열과 난간",
+          "camera": {
+            "name": "lane7d-16",
+            "anchor": "Ground",
+            "eye": [
+              -247.0159,
+              343.5765,
+              7.8125
+            ],
+            "target": [
+              -244.5891,
+              353.2775,
+              8.5625
+            ],
+            "lensMm": 14,
+            "light": [
+              -0.2427,
+              -0.9701,
+              1.25
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_14131/lane7d-16-shop.png",
+          "sha256": "5bc62c319a4a03e3c16561ec62003a80afbba6f2f40495fc30a7b4583bd3b4e5",
+          "width": 950,
+          "height": 646,
+          "caption": "유리와 기둥",
+          "camera": {
+            "name": "lane7d-16-shop",
+            "anchor": "Ground",
+            "eye": [
+              -249.3921,
+              347.6756,
+              2.3825
+            ],
+            "target": [
+              -244.6182,
+              353.1611,
+              2.8825
+            ],
+            "lensMm": 20,
+            "light": [
+              -0.2427,
+              -0.9701,
+              1.25
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_14131/review-14131-side.png",
+          "sha256": "3198e6bc149846ae33691d2a60ccfdabd9aa85b4decd519fb6062ecc4d8ac8b3",
+          "width": 950,
+          "height": 646,
+          "caption": "측면과 박공",
+          "camera": {
+            "name": "review-14131-side",
+            "anchor": "B_14131",
+            "eye": [
+              -28.0443,
+              7.0156,
+              10.7848
+            ],
+            "target": [
+              -8.1826,
+              2.047,
+              8.6632
+            ],
+            "lensMm": 23.4,
+            "light": [
+              -0.9701,
+              0.2427,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_14131/review-14131-roof.png",
+          "sha256": "a203fbd10d4f589385b1918eed91fcf0038412e22c1f7a25b48ba533601c4661",
+          "width": 950,
+          "height": 646,
+          "caption": "경사지붕",
+          "camera": {
+            "name": "review-14131-roof",
+            "anchor": "B_14131",
+            "eye": [
+              -15.941,
+              -20.3707,
+              53.6346
+            ],
+            "target": [
+              0.0,
+              0.0,
+              17.68
+            ],
+            "lensMm": 65.0,
+            "light": [
+              -0.6163,
+              -0.7875,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_14131/review-14131-rear.png",
+          "sha256": "9331c0b84a139198845d5c7f35b14bfa0ffdac4d8b37f66060c5b9ebc5a2fe9a",
+          "width": 950,
+          "height": 646,
+          "caption": "후면 창",
+          "camera": {
+            "name": "review-14131-rear",
+            "anchor": "B_14131",
+            "eye": [
+              -6.2831,
+              25.2846,
+              10.7848
+            ],
+            "target": [
+              -1.3456,
+              5.415,
+              8.6632
+            ],
+            "lensMm": 20.8,
+            "light": [
+              -0.2412,
+              0.9705,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "id": "B_13052",
+      "name": "갈현동 과천지식정보타운 공공주택지구 6블",
+      "address": "과천대로7다길 8",
+      "label": "MAXCIO Wear House",
+      "result": "held",
+      "recorded": "2026-12-16T05:58:38.850347+00:00",
+      "recordedKST": "2026-12-16T14:58:38.850347+09:00",
+      "reviewNote": "네이버 348°와 카카오 350° 화면에서 MAXCIO Wear House 글자는 오른쪽의 짙은 회색 사각 패널에 비교적 크게 나타난다. 전면 렌더의 작은 글자는 1층 차양 위쪽에 너무 붙었고 바탕 패널과 대비가 약하다. 가운데 세 층 검은 띠와 우측 세로창을 다시 맞추고, 동측 입면까지 연속되는 좁은 창을 확인한다. 맞은편 FLOWER와 임시 수입의류 현수막을 제외한다. 지붕 경사와 후면은 추정이다.",
+      "observed": "오른쪽 상호판과 세로창, 가운데 세 층의 검은 띠를 거리 영상과 대조했다.",
+      "limits": "지붕 경사와 후면은 추정이다. 맞은편 FLOWER와 임시 수입 의류 현수막은 제외한다.",
+      "recheck": "간판이 작고 차양에 붙어 보인다. 짙은 회색 사각 패널과 글자 크기·대비를 맞추고 검은 띠와 동쪽까지 이어지는 좁은 창을 다시 확인한다.",
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_13052.json",
+      "reviewDecisionSHA256": "3951a654c8a0b7b9fe3bb62f6bfb0405d7656eb04fadf2f7ad2ab2868fb3cf05",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_13052.blend",
+      "individualSHA256": "8b5f16596b0b5ced3cfc340e7bce04f2d89e240c2beac04f9a41ed53c1bccedf",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7d.py",
+        "sha256": "0385155ffd430c3759fc8525816aefa6ea47867afe5662b5ec6ecd615da33714"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/lane7d-review.json",
+        "sha256": "4fe4e5c68762197cec9fc47fff3b7aab1bf38a386197bc4f2ad940093992bdce"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/cameras.json",
+        "sha256": "d349ebaa1fc0268cbd6b84f3152e956e94a8979548f3555f919527b0e6aad481"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211802924&pan=350&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "MAXCIO Wear House",
+      "otherViews": [
+        {
+          "title": "네이버 거리뷰 남측 전면",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=5co6h9D-qGBT15kSkPhZLQ,348,7,90,0,0,Float"
+        },
+        {
+          "title": "카카오 로드뷰 남측 전면",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802924&pan=350&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "저층 유리와 오른쪽 차양",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802924&pan=350&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "네이버 위성지도 위치",
+          "date": "촬영일 미확인",
+          "url": "https://map.naver.com/p?c=14135352.570,4497177.021,18,0,0,1,dh"
+        },
+        {
+          "title": "카카오 스카이뷰 위치",
+          "date": "촬영일 미확인",
+          "url": "https://map.kakao.com/?urlX=495581&urlY=1087806&map_type=TYPE_SKYVIEW&map_level=2"
+        },
+        {
+          "title": "막스시오 과천 업체 정보",
+          "date": "2026-12-16 열람",
+          "url": "https://www.albamon.com/jobs/detail-company/ENM4di8OAizXsGeTWXN9cQ%3D%3D"
+        },
+        {
+          "title": "과천점 기업 로고",
+          "date": "2026-12-16 열람",
+          "url": "https://file.albamon.com/Albamon/Recruit/Photo/C-Photo-View?FN=2025%2F8%2F20%2FJK_CO_jtakor25082022071819.jpg"
+        },
+        {
+          "title": "이집 상가 정보",
+          "date": "2026-12-16 열람",
+          "url": "https://ijip.app/s/whrctpw3"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/7d8-full.png",
+          "sha256": "5de3137734f2b68c992dd86fb0a996656fc3c0b9f069658c670e78859a2e2c38",
+          "width": 950,
+          "height": 646,
+          "caption": "전면과 검은 띠",
+          "camera": {
+            "name": "7d8-full",
+            "anchor": "B_13052",
+            "eye": [
+              1.319,
+              -17.0837,
+              8
+            ],
+            "target": [
+              0,
+              -3,
+              8.2
+            ],
+            "lensMm": 15,
+            "light": [
+              0.2,
+              -0.75,
+              1.3
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/lane7d-8-hood.png",
+          "sha256": "3d1064b72494adb5ad2347f82f42da729e62b5a5795dbd05bed49b4a57c1fcab",
+          "width": 950,
+          "height": 646,
+          "caption": "간판과 차양 사이",
+          "camera": {
+            "name": "lane7d-8-hood",
+            "anchor": "Ground",
+            "eye": [
+              -219.8358,
+              360.9028,
+              3.0391
+            ],
+            "target": [
+              -214.4215,
+              365.2127,
+              3.8391
+            ],
+            "lensMm": 23,
+            "light": [
+              -0.2438,
+              -0.9698,
+              1.25
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/review-13052-low.png",
+          "sha256": "6308816b7c683f0182d98315b6a1a0a67b2d6bd596ebd70c39afff757f6fdea0",
+          "width": 950,
+          "height": 646,
+          "caption": "보행 시점의 대비",
+          "camera": {
+            "name": "review-13052-low",
+            "anchor": "B_13052",
+            "eye": [
+              1.319,
+              -17.0837,
+              1.1042
+            ],
+            "target": [
+              0.4984,
+              -6.4556,
+              3.05
+            ],
+            "lensMm": 24.9,
+            "light": [
+              0.077,
+              -0.997,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/7d8-corner.png",
+          "sha256": "086882bb041551e200faeb01197c4485f77012a216cd8b93f320722e2d7cc040",
+          "width": 950,
+          "height": 646,
+          "caption": "동측으로 이어지는 창",
+          "camera": {
+            "name": "7d8-corner",
+            "anchor": "B_13052",
+            "eye": [
+              13,
+              -17,
+              12
+            ],
+            "target": [
+              3,
+              0,
+              9
+            ],
+            "lensMm": 18,
+            "light": [
+              0.62,
+              -0.72,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/review-13052-side.png",
+          "sha256": "999889d05c97ce27b95271fbd451a5d08045277c06f0032fb7d1cb3c6cd26a01",
+          "width": 950,
+          "height": 646,
+          "caption": "수목과 측면",
+          "camera": {
+            "name": "review-13052-side",
+            "anchor": "B_13052",
+            "eye": [
+              25.7031,
+              -2.0613,
+              9.7417
+            ],
+            "target": [
+              7.272,
+              -0.5832,
+              7.8253
+            ],
+            "lensMm": 23.0,
+            "light": [
+              0.9968,
+              -0.0799,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/review-13052-roof.png",
+          "sha256": "2d0474324762cbb42e43b1113b44db98889583a53ced19881922a4ed027fdb5f",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕",
+          "camera": {
+            "name": "review-13052-roof",
+            "anchor": "B_13052",
+            "eye": [
+              -5.768,
+              -10.5858,
+              34.1581
+            ],
+            "target": [
+              0.0,
+              0.0,
+              15.97
+            ],
+            "lensMm": 29.8,
+            "light": [
+              -0.4785,
+              -0.8781,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13052/review-13052-rear.png",
+          "sha256": "bd69ba36e8862c0332bb1618eed581937c26a51be8ebdab3fafeec9c988ee6f2",
+          "width": 950,
+          "height": 646,
+          "caption": "뒷면",
+          "camera": {
+            "name": "review-13052-rear",
+            "anchor": "B_13052",
+            "eye": [
+              -6.055,
+              25.3868,
+              9.7417
+            ],
+            "target": [
+              -1.7652,
+              7.4011,
+              7.8253
+            ],
+            "lensMm": 22.3,
+            "light": [
+              -0.232,
+              0.9727,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "id": "B_13172",
+      "name": "과천대로12길 51",
+      "address": "과천대로12길 51",
+      "label": "과천대로12길 조적 건물",
+      "result": "approved",
+      "recorded": "2026-12-16T06:00:08.449360+00:00",
+      "recordedKST": "2026-12-16T15:00:08.449360+09:00",
+      "reviewNote": "12길 51 카카오 357°와 네이버 정남측에서 보이는 저층을 재대조했다. 보정한 보행 높이와 전경에서 짧은 왼쪽과 긴 오른쪽 유리, 흰 조적 기둥과 문 두 곳의 하단 접합을 확인했다. 2·3층의 좁은 창과 넓은 창, 4층 난간과 오른쪽 상부 창을 비교했다. 회갈색 조적의 색과 간격, 위쪽 지붕선·후면의 구획은 근사값이다. 차량·나무가 가리는 곳과 보행로 실제 경사는 미확인이다.",
+      "observed": "보정한 보행 시점에서 왼쪽의 짧은 창과 오른쪽의 긴 창, 흰 기둥, 문 두 곳의 하단을 비교했다. 2·3층의 창 폭과 4층 난간·오른쪽 상부 창도 확인했다.",
+      "limits": "회갈색 벽돌 색과 간격, 지붕선과 후면 창 구획은 추정이다. 차량·나무에 가린 부분과 실제 보행로 경사는 미확인이다.",
+      "recheck": null,
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_13172.json",
+      "reviewDecisionSHA256": "bcfe894151f1ade40e76d87c7a894b0560bb341958c695f2c2176c3c8cafa7a1",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_13172.blend",
+      "individualSHA256": "25383e6a6d8ca2ba780dff64f5e38895e4ab9feac0eb29abfb631d28dda02936",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/brick_pair.py",
+        "sha256": "7e9b632046bda2890867263b8b8ff43fd604fc2d122c9a126ef82302510dac5b"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/brick-pair-review.json",
+        "sha256": "fe5dd80045c0995b754a61ca327df1d87f30a0cd5fd2bb05175c8abb96dbbe5c"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/cameras.json",
+        "sha256": "0cc57818aa0a350fbe5c5078ccdecb6d6240fb5651802673e87bf4b416b3bbd6"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211805670&pan=357&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "",
+      "otherViews": [
+        {
+          "title": "네이버 정면 거리뷰",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=LPT4EfQBNwd8-dQ4AYxMsQ,360,11,90,0,0,Float"
+        },
+        {
+          "title": "카카오 정면 로드뷰",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211805670&pan=357&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "기존 도형 위치 확인용 네이버 위성지도",
+          "date": "추가 판독 보류",
+          "url": "https://map.naver.com/p?c=14136172.051,4497161.066,18,0,0,1,dh"
+        },
+        {
+          "title": "기존 도형 위치 확인용 카카오 스카이뷰",
+          "date": "추가 판독 보류",
+          "url": "https://map.kakao.com/?urlX=497210&urlY=1087774&map_type=TYPE_SKYVIEW&map_level=2"
+        },
+        {
+          "title": "갈현동 821-6과 과천대로12길 51 주소 대조",
+          "date": "2026-12 확인",
+          "url": "https://cdn.zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-821-6/bvuzar"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/12-street.png",
+          "sha256": "a81a60321c49644de5cc715a89b78af2557167624027ff12de406b6a5306c654",
+          "width": 950,
+          "height": 646,
+          "caption": "거리 전경",
+          "camera": {
+            "name": "12-street",
+            "anchor": "B_13172",
+            "eye": [
+              3,
+              -19.871000000000002,
+              7.7087
+            ],
+            "target": [
+              0,
+              -5,
+              7.1
+            ],
+            "lensMm": 13,
+            "light": [
+              0.16,
+              -0.92,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/review-13172-low.png",
+          "sha256": "4ec588a3759c5838f4d81a406962fc509eb21fd3aec22818ea19848df822e8ed",
+          "width": 950,
+          "height": 646,
+          "caption": "문 두 곳과 흰 기둥",
+          "camera": {
+            "name": "review-13172-low",
+            "anchor": "B_13172",
+            "eye": [
+              0,
+              -15.871,
+              3.7087
+            ],
+            "target": [
+              0,
+              -8.009,
+              3.05
+            ],
+            "lensMm": 19.5,
+            "light": [
+              0,
+              -1,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/B_13172-1.png",
+          "sha256": "e5bc3f50d77a077b3634c14b7443e3abab1c1c800e0da4ff9e35f3fe2ea8aeaf",
+          "width": 950,
+          "height": 646,
+          "caption": "하단이 가린 구도",
+          "camera": {
+            "name": "B_13172-1",
+            "anchor": "Ground",
+            "eye": [
+              433.77,
+              332.45,
+              19.56
+            ],
+            "target": [
+              433.77,
+              351.75,
+              22.19
+            ],
+            "lensMm": 22,
+            "light": [
+              0.19,
+              -0.97,
+              1.31
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/review-13172-side.png",
+          "sha256": "2c2e1e7544f7ab00fa07fb3235e4b754568c5fbaf8045ec1046fa425487da709",
+          "width": 950,
+          "height": 646,
+          "caption": "측면 창",
+          "camera": {
+            "name": "review-13172-side",
+            "anchor": "B_13172",
+            "eye": [
+              20.7697,
+              0.0,
+              11.0959
+            ],
+            "target": [
+              5.707,
+              0.0,
+              8.9131
+            ],
+            "lensMm": 16.1,
+            "light": [
+              1.0,
+              0.0,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/review-13172-roof.png",
+          "sha256": "ed472fa7cc05bd44d00fb61a1e578dbeaf4e3f98dec46b68a4de83a43233b8ae",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕선",
+          "camera": {
+            "name": "review-13172-roof",
+            "anchor": "B_13172",
+            "eye": [
+              -12.1326,
+              -27.2502,
+              59.6524
+            ],
+            "target": [
+              0.0,
+              0.0,
+              18.19
+            ],
+            "lensMm": 60.6,
+            "light": [
+              -0.4067,
+              -0.9135,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_13172/review-13172-rear.png",
+          "sha256": "671ce462ee61cd412ee0df86a93afcab544743f484fcc3c8502b9bb9344e30fb",
+          "width": 950,
+          "height": 646,
+          "caption": "후면",
+          "camera": {
+            "name": "review-13172-rear",
+            "anchor": "B_13172",
+            "eye": [
+              0.0,
+              29.8284,
+              11.0959
+            ],
+            "target": [
+              0.0,
+              8.763,
+              8.9131
+            ],
+            "lensMm": 23.4,
+            "light": [
+              -0.0,
+              1.0,
+              1.32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "id": "B_11937",
+      "name": "Edelweiss",
+      "address": "과천대로6나길 175",
+      "label": "Edelweiss · emart24",
+      "result": "held",
+      "recorded": "2026-12-16T06:02:04.065432+00:00",
+      "recordedKST": "2026-12-16T15:02:04.065432+09:00",
+      "reviewNote": "6나길 175의 카카오 211°와 네이버 208° 사진의 과천사랑부동산·175, 아치문, 노란 띠를 비교했다. 현 모형은 검은 글자를 노란 배경 위에 넣었으나 원본은 노란 띠가 중앙에서 끊기고 노랑과 흰색 emart24 글자가 어두운 바탕 위에 놓인다. 색과 글자를 고치고 지도상 3.62m 후퇴한 지상부와 연속되어 보이는 상층 전면의 관계를 다시 확인한다. 지상 도형의 홈을 임의로 메우지 않는다.",
+      "observed": "과천사랑부동산 표지와 175 표찰, 아치문과 노란 띠를 대조했다.",
+      "limits": "지도상 지상부는 3.62m 물러나 있지만 사진에서는 상층이 이어져 보인다. 지상 외곽의 홈은 보존한다.",
+      "recheck": "현재 렌더에는 노란 바탕에 검은 글씨가 보인다. 현장처럼 중앙에서 노란 띠를 끊고 어두운 바탕 위에 노란색과 흰색 글씨를 배치한 뒤 위층과의 관계를 확인한다.",
+      "decisionFile": "../../../review-queue/20261216-neighbourhood/r2/decisions/B_11937.json",
+      "reviewDecisionSHA256": "94416b4ff10e312a8156039d03da1064427f2ae9d9688aa5daaa4a9a170f7902",
+      "individualFile": "../../../review-queue/20261216-neighbourhood/r2/B_11937.blend",
+      "individualSHA256": "469c453bc6f6ff3ccd088ab919635f6afb68ba6a4a5d49142fac0add129bb077",
+      "sourceModule": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/brick_pair.py",
+        "sha256": "7e9b632046bda2890867263b8b8ff43fd604fc2d122c9a126ef82302510dac5b"
+      },
+      "sourceEvidence": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/sources/brick-pair-review.json",
+        "sha256": "fe5dd80045c0995b754a61ca327df1d87f30a0cd5fd2bb05175c8abb96dbbe5c"
+      },
+      "cameraFile": {
+        "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/cameras.json",
+        "sha256": "ff2962fbf21f73f48dce64f170cc6b913192ea494ffa94077ade758b45921e6d"
+      },
+      "evidenceDate": "네이버 2026-04 · 카카오 2026-06",
+      "primaryURL": "https://map.kakao.com/?panoid=1211808018&pan=211&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sign": "emart24 · 과천사랑부동산 · 175",
+      "otherViews": [
+        {
+          "title": "네이버 정면 거리뷰",
+          "date": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UYxPa-6iJf6xHQhlBhvjmg,208,14,90,0,0,Float"
+        },
+        {
+          "title": "카카오 정면 로드뷰",
+          "date": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808018&pan=211&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "title": "기존 도형 위치 확인용 네이버 위성지도",
+          "date": "추가 판독 보류",
+          "url": "https://map.naver.com/p?c=14135672.017,4496531.149,18,0,0,1,dh"
+        },
+        {
+          "title": "기존 도형 위치 확인용 카카오 스카이뷰",
+          "date": "추가 판독 보류",
+          "url": "https://map.kakao.com/?urlX=496216&urlY=1086527&map_type=TYPE_SKYVIEW&map_level=2"
+        },
+        {
+          "title": "이마트24 R과천지정타점 도로명 주소",
+          "date": "2026-12 확인",
+          "url": "https://dining.ayo.pe.kr/convenience/5960e8ac2d6e9ec644ddb5cefe8b8df1"
+        },
+        {
+          "title": "국토교통부 중개사무소 검색 · 과천대로6나길 175 102호",
+          "date": "2026-12 확인",
+          "url": "https://irts.molit.go.kr/usr/cmn/main/home/RtecsLreaSearch.do?pageIndex=843"
+        }
+      ],
+      "renders": [
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/emart-front.png",
+          "sha256": "1f2f88290097750ab9fe207c41c13deda0279b6df7cf95b4f12e1268dabc3904",
+          "width": 950,
+          "height": 646,
+          "caption": "상층과 지상부의 관계",
+          "camera": {
+            "name": "emart-front",
+            "anchor": "B_11937",
+            "eye": [
+              9.3488,
+              16.207,
+              8
+            ],
+            "target": [
+              1,
+              3,
+              8
+            ],
+            "lensMm": 14,
+            "light": [
+              0.39,
+              0.88,
+              1.28
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/review-11937-low.png",
+          "sha256": "3c827f3f1137fb6b78f6cfb77318b2f61377caa22d6d06f74a6824285c9fafd7",
+          "width": 950,
+          "height": 646,
+          "caption": "노란 띠와 아치문",
+          "camera": {
+            "name": "review-11937-low",
+            "anchor": "B_11937",
+            "eye": [
+              9.3488,
+              16.207,
+              2.2352
+            ],
+            "target": [
+              4.0034,
+              6.9402,
+              3.05
+            ],
+            "lensMm": 33,
+            "light": [
+              0.4997,
+              0.8662,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/B_11937-2.png",
+          "sha256": "cbbb3e8b0e41a7ab3e547999ab777bfca5178fd7bffc8c26457dd79319166a03",
+          "width": 950,
+          "height": 646,
+          "caption": "상호의 바탕색",
+          "camera": {
+            "name": "B_11937-2",
+            "anchor": "Ground",
+            "eye": [
+              42.95,
+              -126.94,
+              -1.062
+            ],
+            "target": [
+              40.24,
+              -132.91,
+              -0.929
+            ],
+            "lensMm": 19,
+            "light": [
+              0.49,
+              0.85,
+              1.25
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/emart-side.png",
+          "sha256": "24c8957b23303654be02244944730886f2dd9e45dbe9cc37a1da932921aee7d8",
+          "width": 950,
+          "height": 646,
+          "caption": "모서리와 후퇴한 부분",
+          "camera": {
+            "name": "emart-side",
+            "anchor": "B_11937",
+            "eye": [
+              15,
+              10,
+              8
+            ],
+            "target": [
+              3,
+              1,
+              8
+            ],
+            "lensMm": 17,
+            "light": [
+              0.8,
+              0.52,
+              1.34
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/review-11937-side.png",
+          "sha256": "fd17748e5066c88b76c7cbd71b33c1216d2a9d9a495281837a85e941c0fd314b",
+          "width": 950,
+          "height": 646,
+          "caption": "인접한 두 건물",
+          "camera": {
+            "name": "review-11937-side",
+            "anchor": "B_11937",
+            "eye": [
+              -7.0506,
+              18.3462,
+              9.76
+            ],
+            "target": [
+              -2.2992,
+              5.9828,
+              7.84
+            ],
+            "lensMm": 13.5,
+            "light": [
+              -0.3587,
+              0.9334,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/review-11937-roof.png",
+          "sha256": "1717ccd2c9a130093d7a64c3638b4679baa26450ea206cf277e8a073292ef323",
+          "width": 950,
+          "height": 646,
+          "caption": "지붕 외곽",
+          "camera": {
+            "name": "review-11937-roof",
+            "anchor": "B_11937",
+            "eye": [
+              18.9202,
+              13.7574,
+              48.5165
+            ],
+            "target": [
+              0.0,
+              0.0,
+              16.0
+            ],
+            "lensMm": 59.1,
+            "light": [
+              0.8088,
+              0.5881,
+              1.32
+            ]
+          }
+        },
+        {
+          "file": "../../../review-queue/20261216-neighbourhood/r2/renders/B_11937/review-11937-rear.png",
+          "sha256": "379e48fe86c33d0cb49898573f6946daa0a7da9275d6eeeaceb05f31c37c49a3",
+          "width": 950,
+          "height": 646,
+          "caption": "가려진 후면",
+          "camera": {
+            "name": "review-11937-rear",
+            "anchor": "B_11937",
+            "eye": [
+              -19.1126,
+              -17.2224,
+              9.76
+            ],
+            "target": [
+              -5.3507,
+              -4.8215,
+              7.84
+            ],
+            "lensMm": 22.6,
+            "light": [
+              -0.7429,
+              -0.6694,
+              1.32
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "buildings": 12,
+    "approved": 6,
+    "held": 6,
+    "renders": 67
+  }
+}

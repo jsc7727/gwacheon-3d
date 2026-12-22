@@ -1,0 +1,243 @@
+{
+  "B_13131": {
+    "view": "H7팰리스 서측 CU·필로티·계단실, 동측 상가 세 구간과 상층 6열, 남쪽 CU 띠·상층 간격과 옥상",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808557&pan=90&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300108210001",
+    "sign": "Nice to CU",
+    "note": "과천대로12다길 7의 크림색 큰 석재 판, 검은 수직 연창과 계단실의 개폐창, 얇은 검은 차양을 대조했다. 서측 2·3층은 왼쪽과 오른쪽 두 곳씩 창을 두고, 4층은 왼쪽 한 곳과 우측 직사각창·가로창을 구분했다. 필로티 뒤 실외기, CU의 유리 다섯 칸과 불투명 하부, 크기가 다른 실외기 세 대를 반영했다. 동쪽 18.298m를 왼쪽부터 CU의 보라색 띠와 차콜 차양·냉장 진열대, 주황 차양 및 검정 차양의 상가로 나눴다. 2~3층에 폭이 다른 6열, 4층에 코너 쪽과 작은 창·가운데 후퇴부 및 오른쪽 두 창을 표현했다. 남쪽에서는 CU 가로띠, 2·3층 창 한 개씩, 4층 세로창과 보통창, 비대칭 상단 선을 확인했다.",
+    "limits": "4층과 최고 높이 18.205m는 건축물대장 기준이다. 실외기·캐노피·글자 치수, 개폐창 각도와 출입문 방향은 추정이다. 북측은 이웃에 가려 창 수·벽면 색을 추정했다. 동측의 상가 구획과 차양 폭, 창 위치와 후퇴 깊이, 남쪽의 작은 창 위치 및 상단 경사는 추정이다. 동측 가운데·오른쪽의 글자와 냉장 진열대 브랜드는 판독하지 못해 생략했다. 남측 상단은 외장으로만 표현하고 기존 옥상과 본체는 유지했다. 필로티는 벽체 음영으로 나타냈으며 안쪽 통행은 구현하지 않았다. 옥상 검은 패널의 용도와 세부 분할은 확인하지 못했다.",
+    "roofPhoto": "위성지도에서 북쪽 이웃 지붕과 분리되는 동서 방향 짙은 사각형을 확인했다. 건물 폭의 약 55%를 차지하는 판 한 장으로 표현했다. 서측 계단실 위 흰 테두리의 높이와 지붕 설비 위치는 추정이다.",
+    "estimatesM": {
+      "retailBandTop": 4.55,
+      "upperPitch": 4.18,
+      "roofCoverLength": 5.11,
+      "eastShopOffsets": [
+        7.329,
+        11.534
+      ],
+      "eastCanopyDepth": 1.016,
+      "eastGroundReliefMax": 0.042
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기단의 표고와 외곽선을 유지하고 유리 하단과 문틀을 보도·앞마당의 삼각형에 맞췄다. 문손잡이와 인방은 문 중앙 높이를 기준으로 수평을 유지한다.",
+      "limits": "모형의 지표에 맞춘 추정치다. 실제 문턱과 실내 바닥, 보행자 진입 경사는 측량하지 않았다. 동측 외곽선과 실폭도로의 최소 이격은 모형에서 약 4.8cm다. 창과 냉장 진열대의 하부만 4.2cm 이내 얕은 입면으로 줄였다. 실제 깊이와 보도 경계는 미확인이다. 별도의 지면 장애물을 만들지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.019
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 도로 쪽 입면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=_tH8RuPS-jckJ9xy2xGW9A,90,15,90,0,0,Float"
+      ],
+      [
+        "서측 계단실과 상부 개폐창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808557&pan=90&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상가 창 하단과 실외기 세 대",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808557&pan=81&tilt=10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남서 모서리와 흰색 옥탑 단부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808555&pan=60&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성지도 지붕 경계와 북측 판",
+        "항공 촬영일 미확인",
+        "https://map.naver.com/p?c=14136242.376,4497192.961,19,0,0,1,dh"
+      ],
+      [
+        "씨유과천푸르지오점 인허가 주소와 101호",
+        "2026-05-19 인허가",
+        "https://oncorner.co.kr/s/yf3n57xwqkbv"
+      ],
+      [
+        "H7팰리스 건물명·주소와 층수",
+        "2026-12-16 대조",
+        "https://heyzip.kr/building/4129010300108210001"
+      ],
+      [
+        "동쪽 CU·상가와 상부 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211888043&pan=260&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남측 CU 띠와 창 배치",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805688&pan=356&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "rearEvidence": "동측 24→21은 영상 대조, 남측 25→24 구간은 원거리 대조. 북측은 과천대로12다길 3 건물에 가려 미확인이다.",
+    "additionalGeometry": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "parcel": "4129010300108210001",
+      "parcelAreaM2": 264.03534,
+      "parcelSource": "과천시 연속지적도 2026-07-27 15144894 LP_PA_BBND",
+      "sourcesSha256": {
+        "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+        "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab"
+      },
+      "cameraEstimate": [
+        [
+          511.6,
+          388,
+          260
+        ],
+        [
+          494.4,
+          339.2,
+          356
+        ]
+      ],
+      "edgeIds": [
+        [
+          24,
+          21
+        ],
+        [
+          25,
+          24
+        ]
+      ],
+      "visibleSamples": [
+        21,
+        21
+      ],
+      "limit": "사진 지점의 응답 좌표를 환산하여 양끝에서 4%씩 제외한 21개 표본을 확인했다. 평면상 건물과의 가림이 없더라도 수목과 차량 아래는 확인할 수 없다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "동측 3구간과 도로 표면의 간섭",
+        "2·3층 창 6열과 후퇴부 음영",
+        "남측 상단과 기존 지붕 구분",
+        "서측 기존 간판·실외기 및 옥상 패널 보존"
+      ],
+      "views": [
+        [
+          "B_13131",
+          [
+            21.61,
+            3.04,
+            4.7
+          ],
+          [
+            4.8,
+            0,
+            7.6
+          ],
+          22,
+          [
+            0.97,
+            0.11,
+            1.3
+          ]
+        ],
+        [
+          "B_13131",
+          [
+            4.409,
+            -45.76,
+            3.1
+          ],
+          [
+            1.83,
+            -9.22,
+            8.1
+          ],
+          42,
+          [
+            0.41,
+            -0.93,
+            1.36
+          ]
+        ]
+      ]
+    }
+  },
+  "B_12235": {
+    "view": "EG빌딩 북측 과천검도관 출입부, 회색 석재와 난간, 동서 지붕면",
+    "scope": "visible",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808510&pan=176&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://fgy.purpleo.co.kr/view/8845",
+    "sign": "과천검도관",
+    "note": "과천대로12나길 11의 흰 간판과 검은 글자·작은 붉은 표식, 1층 유리 출입문과 우측 주차공간을 대조했다. 북측 왼쪽은 짙은 회색 무창 석재판으로 두고 2·3층 가운데는 3분할 창과 검은 금속 난간, 우측에는 가로창을 배치했다. 최상층의 작은 창 두 곳을 구분했다.",
+    "limits": "4층과 최고 높이 16.3m, 경사지붕은 건축물대장 기준이다. 주차공간 안쪽은 암부로 표현했다. 양옆과 남쪽 후면은 다른 건물에 가려 입면 분할과 창·난간을 추정했다. 지붕 재질과 이음, 서측 돌출부의 수평 위치·크기와 검은 판의 용도는 미확인이다.",
+    "roofPhoto": "위성지도의 남북 방향 회색 용마루를 따라 이전 모형의 대각선 마루를 수정했다. 서쪽 짙은 면의 회색 돌출부 두 곳과 밝은 면의 마루 옆 검은 사각을 참고했다.",
+    "estimatesM": {
+      "eave": 13.2,
+      "upperPitch": 3.47,
+      "signWidth": 5.2
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기단의 표고와 외곽선을 유지하고 유리 하단과 문틀을 보도·앞마당의 삼각형에 맞췄다. 문손잡이와 인방은 문 중앙 높이를 기준으로 수평을 유지한다.",
+      "limits": "모형의 지표에 맞춘 추정치다. 실제 문턱과 실내 바닥, 보행자 진입 경사는 측량하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.019
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰 도로 쪽 입면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=BqChLE194uULBWgt5b5SBw,181,14,90,0,0,Float"
+      ],
+      [
+        "북측 두 색 석재와 중층 난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808510&pan=176&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "검도관 간판, 현관과 우측 필로티",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808510&pan=179&tilt=9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측은 이웃에 가려 판독 보류",
+        "추가 시야",
+        "https://map.kakao.com/?panoid=1211808514&pan=234&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남측은 이웃에 가려 판독 보류",
+        "추가 시야",
+        "https://map.kakao.com/?panoid=1211808551&pan=340&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성지도의 남북 용마루와 경사면",
+        "항공 촬영일 미확인",
+        "https://map.naver.com/p?c=14136191.850,4497218.813,19,0,0,1,dh"
+      ],
+      [
+        "EG빌딩 주소와 4층 표제부 대조",
+        "2026-12-16 대조",
+        "https://heyzip.kr/building/4129010300108200004"
+      ],
+      [
+        "과천검도관 1층 인허가 정보",
+        "2026-03-23 기준",
+        "https://fgy.purpleo.co.kr/view/8845"
+      ]
+    ]
+  }
+}

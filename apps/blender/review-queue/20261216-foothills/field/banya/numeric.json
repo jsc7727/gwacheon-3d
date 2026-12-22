@@ -1,0 +1,108 @@
+{
+  "B_6040": {
+    "triangles": 10336,
+    "outputLayers": [
+      "Detail",
+      "Facade",
+      "Glazing"
+    ],
+    "minTriangleM2": 2.999754975051076e-05,
+    "zRangeM": [
+      -0.3345375657081604,
+      9.845000267028809
+    ],
+    "maxGroundInsertionM": 0.022000151291313053,
+    "minDistanceToOtherM": 3.1805041565419634,
+    "minDistanceToRoadM": 13.235527521462421,
+    "rearUpperStaleFaces": [],
+    "rearPointsOutsideParcel": 0,
+    "views": [
+      {
+        "name": "gail19-front",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 2.601917424026782
+      },
+      {
+        "name": "gail19-door",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 1.693795853334529
+      },
+      {
+        "name": "gail19-slot",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 6.731521982175066
+      },
+      {
+        "name": "gail19-paving",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 3.914884625275578
+      },
+      {
+        "name": "gail19-back",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 4.557530716896057
+      },
+      {
+        "name": "gail19-pipes",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 9.030003659777968
+      },
+      {
+        "name": "gail19-turn",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 4.912223007410027
+      }
+    ]
+  },
+  "B_11892": {
+    "triangles": 3236,
+    "outputLayers": [
+      "Detail",
+      "Facade",
+      "Glazing"
+    ],
+    "minTriangleM2": 3.247542190365493e-05,
+    "zRangeM": [
+      -0.2555696666240692,
+      10.935999870300293
+    ],
+    "maxGroundInsertionM": 0.022000222845486306,
+    "minDistanceToOtherM": 3.3486802587823536,
+    "minDistanceToRoadM": 14.303824220626579,
+    "rearUpperStaleFaces": [],
+    "rearPointsOutsideParcel": 0,
+    "views": [
+      {
+        "name": "banya-front",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 2.4809597571798028
+      },
+      {
+        "name": "banya-door",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 1.6163382266056177
+      },
+      {
+        "name": "banya-side",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 3.792079330290231
+      },
+      {
+        "name": "banya-back",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 4.181129525878278
+      },
+      {
+        "name": "banya-back-rail",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 10.868400605442131
+      },
+      {
+        "name": "banya-low-wing",
+        "otherOverlapM": 0.0,
+        "aboveGradeM": 4.599761024904706
+      }
+    ],
+    "frontRails": 5
+  }
+}

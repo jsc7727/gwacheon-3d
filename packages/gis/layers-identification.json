@@ -1,0 +1,212 @@
+{
+  "reviewedOn": "2026-12-16",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "project": "과천다층",
+  "buildingId": "B_13291",
+  "status": "high-confidence-match",
+  "applied": false,
+  "basis": "설계사가 공개한 주소는 갈현동까지다. 대지면적·용도·층수로 좁힌 후보를 원본 필지, 도로 접면, 상층 곡면, 인접 건물과 층별 세대 구성으로 교차 대조했다. 대장 식별자는 변경하지 않았다.",
+  "publication": {
+    "siteM2": 229.3,
+    "footprintM2": 137.3,
+    "grossFloorM2": 451.57,
+    "yearCompleted": 2025,
+    "floors": 4
+  },
+  "candidates": {
+    "B_13291": {
+      "address": "과천대로7바길 4",
+      "lot": "813-6",
+      "pnu": "4129010300108130006",
+      "register": "1000000000000005637153",
+      "heightM": 16.01,
+      "floors": 4,
+      "centroid": [
+        198381.995,
+        535052.077
+      ],
+      "titleSiteM2": 229.3,
+      "parcelProjectionM2": 229.285646,
+      "planarParcelAspect": 1.41355,
+      "buildingGISDimensionsM": [
+        16.138,
+        9.445
+      ],
+      "grossFloorM2Rounded": 450,
+      "individualFloorsM2Rounded": [
+        91.3,
+        135.2,
+        137.3,
+        86.6
+      ],
+      "floorSource": "https://heyzip.kr/building/4129010300108130006",
+      "resolution": "selected"
+    },
+    "B_13331": {
+      "address": "과천대로7바길 5",
+      "lot": "812-4",
+      "pnu": "4129010300108120004",
+      "register": "1000000000000005204211",
+      "heightM": 16.33,
+      "floors": 4,
+      "centroid": [
+        198359.506,
+        535073.726
+      ],
+      "titleSiteM2": 229.3,
+      "parcelProjectionM2": 229.300695,
+      "planarParcelAspect": 1.45306,
+      "buildingGISDimensionsM": [
+        15.14,
+        9.795
+      ],
+      "grossFloorM2Rounded": 433,
+      "individualFloorsM2Rounded": [
+        86.7,
+        127.4,
+        127.4,
+        91.3
+      ],
+      "floorSource": "https://heyzip.kr/building/4129010300108120004",
+      "resolution": "excluded"
+    }
+  },
+  "matches": [
+    "1층 도면의 도로 두 면이 만나는 왼쪽 사선 절취부는 813-6 필지 남서쪽 약 5m 모따기와 일치한다. 812-4 필지의 이쪽 모서리는 직각이다.",
+    "813-6은 남쪽 전면이 동쪽에서 남쪽으로 20.152도 기울고 코너에는 약 0.715m씩의 지도 현 여덟 개가 이어진다. 812-4는 5점 중 3점이 한 선상에 놓인 사각형으로 곡면이 없다.",
+    "3층·4층의 남서 곡면, 2층 후퇴와 난간, 뒤쪽 계단부 홈이 대응한다. 2·3층 두 세대와 4층 한 세대의 도면 구성은 813-6과 맞고 812-4는 3층 한 세대다.",
+    "정면 사진 우측의 검은 U자 세로 벽과 좁은 창은 813-6 동남동쪽에 붙은 B_13231의 조사 내용과 맞는다. 두 지상 외곽선 간 최단 거리는 약 1.384m다.",
+    "새주소건물 관리번호 13291의 중심과 외곽선 전체가 813-6 필지 안이다. 1층 카페·위층 갈색 패널과 검정 띠는 기존 카카오 및 네이버 관찰과도 일치한다."
+  ],
+  "limits": [
+    "기사 연면적 451.57㎡와 813-6 재게시 자료의 연면적 약 450㎡는 다르다. 1층 카페 평면과 이후 사진관 등재도 같은 상태로 단정하지 않았다. 기사에 나온 건축면적과 대장의 3층 면적은 수치가 같아도 서로 다른 개념이다.",
+    "사진과 도면은 배치와 재질 검토용이다. 도형 위치와 폭은 GIS, 최고 높이는 대장으로 유지했다. 후면 계단 깊이·개별 창호·금속 지붕 단차 등은 미측량이다."
+  ],
+  "modelScope": "lane7b.py의 B_13291 제작 사본에만 반영. 7바길 12, 7바길 5, 원본 지도 및 공개본은 미변경. Blender 순차 검수 대기.",
+  "localInputs": [
+    {
+      "path": "source/15144894.zip",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    {
+      "path": "source/15146680.zip",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+    },
+    {
+      "path": "source/register.csv",
+      "sha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    },
+    {
+      "path": "source/structure.json",
+      "sha256": "923573dc9792a36cb113a707c8fb50075e0be4b77823f7e2b33ee696022a3640"
+    }
+  ],
+  "sources": [
+    {
+      "role": "2026-04-22 브리크매거진 과천다층. 설계 오후건축사사무소, 사진 윤준환",
+      "url": "https://magazine.brique.co/project/ohoo-architects-gwacheon-layers/",
+      "bytes": 177577,
+      "sha256": "18f1d72f867dbc28b677476bed3ef563cc09b4f27642dd94ceb9f2464dd9b657"
+    },
+    {
+      "role": "1층 카페와 필로티·모따기 대지 경계",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-scaled.jpg",
+      "bytes": 399286,
+      "sha256": "680f1d23ea7ad720e9266e7a32347a4c473dfcfcbfe52d2b92aae5d0aab2ad31"
+    },
+    {
+      "role": "2층 외부 발코니와 두 세대",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-4-scaled.jpg",
+      "bytes": 144605,
+      "sha256": "3ecc4c7dbb24682bab04a91b2ff252d044c4438d787a01e020fb36cec1ebcfb6"
+    },
+    {
+      "role": "3층 곡면창과 두 세대",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-3-scaled.jpg",
+      "bytes": 145116,
+      "sha256": "14170692948c6de02124a0459f03a05bf62d3e16091502d8ff8dfcca955d0804"
+    },
+    {
+      "role": "4층 긴 전면부와 후면 테라스",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-2-scaled.jpg",
+      "bytes": 147644,
+      "sha256": "5483f522bd2c31f77f87884ef9e1cca3ec391f37a217c5adba544289fdb8288a"
+    },
+    {
+      "role": "옥상조경 상세",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-5-scaled.jpg",
+      "bytes": 126471,
+      "sha256": "2f0cdb9a423567fc20d1c280ec6c9081b55a93a067aea83352b5967164386bcd"
+    },
+    {
+      "role": "2층 테라스 난간 상세",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-plan-6-scaled.jpg",
+      "bytes": 123619,
+      "sha256": "d6ffb2c919bcef85998652dbf80b8e3681d2ea70eab6524170037408b08b1a61"
+    },
+    {
+      "role": "남남서쪽 정면과 오른쪽 이웃 외벽",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-8-scaled.jpg",
+      "bytes": 389499,
+      "sha256": "6ad49b4ac20b3faaefa4e680023ac4a59654ea65b893e6b21c7942efbb6c7cce"
+    },
+    {
+      "role": "둥근 모서리·원형 기둥과 2층 난간",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-10-scaled.jpg",
+      "bytes": 363083,
+      "sha256": "3edaf6e1a6bc7d6e17923fd80b3d1f361d45e6fb0f0667b0f97f60187882703d"
+    },
+    {
+      "role": "모서리 2·3층 이음과 옆벽",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-7-scaled.jpg",
+      "bytes": 281068,
+      "sha256": "8ee5563aa171d98b372e15ef6be2d5f4f135fb5c95a7f8eb733601f928e37505"
+    },
+    {
+      "role": "서남측 입면과 차양",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-14-scaled.jpg",
+      "bytes": 375262,
+      "sha256": "652eeea843074fc4cc6b88d0749dfdfa97e4ab9645dc7cb0735fe2c95b7b7977"
+    },
+    {
+      "role": "북동측 후면 창과 실외기·후퇴 테라스",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-13-scaled.jpg",
+      "bytes": 559152,
+      "sha256": "5ee138098e7d110c5fb029baad0b23f135490ea194660b7e22b018e897f1cd31"
+    },
+    {
+      "role": "지붕 돌출창 및 금속 이음부",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-6-scaled.jpg",
+      "bytes": 501037,
+      "sha256": "0fee4c8231afd70c12425ba1a28dd2f5c9113765d541f1e93a487c4934765724"
+    },
+    {
+      "role": "서측 경사지붕과 필로티",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-scaled.jpg",
+      "bytes": 312840,
+      "sha256": "575e10e377d2b2495e65a4c0ebd36293c05d0d15f384ddf61e512efdf5dd0e04"
+    },
+    {
+      "role": "후면 테라스와 식재·난간",
+      "url": "https://media.brique.co/2026/04/gwacheon-layers-9-scaled.jpg",
+      "bytes": 290171,
+      "sha256": "1a418cff2558f6008facd8a9a772f255c2455c3568785cfc5441535b9862fcb5"
+    },
+    {
+      "role": "813-6 도로명·층별 건축물대장 재게시",
+      "url": "https://heyzip.kr/building/4129010300108130006",
+      "bytes": 68596,
+      "sha256": "58b15ca8a9e7f172d70d7d7ad18048d233255a28438a0cd265cbe4114db5a8bc"
+    },
+    {
+      "role": "812-4 도로명·층별 건축물대장 재게시",
+      "url": "https://heyzip.kr/building/4129010300108120004",
+      "bytes": 67136,
+      "sha256": "79fb2696d89324a2485d787a4c6efd4874ac7e58fc6e78afd2e9f10aeb239366"
+    }
+  ]
+}

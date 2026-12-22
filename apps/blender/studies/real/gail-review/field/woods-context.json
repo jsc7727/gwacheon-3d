@@ -1,0 +1,1327 @@
+{
+  "version": "20261216-gail/r1",
+  "date": "2026-12-16",
+  "queueSHA256": "3706a22b0fabac3d0570ac353286dcead51dccaa3fc6baf801b4858137282d85",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "buildings": {
+    "B_8311": {
+      "address": "가일1로 12",
+      "groundM": 61.9534,
+      "height": 11.85,
+      "floors": 3,
+      "title": "11081100187372",
+      "pitched": true,
+      "plinthAreaM2": 261.703,
+      "rawOutlineM": [
+        [
+          -256.22,
+          573.224
+        ],
+        [
+          -255.934,
+          563.825
+        ],
+        [
+          -271.433,
+          563.248
+        ],
+        [
+          -272.107,
+          580.946
+        ],
+        [
+          -259.107,
+          581.527
+        ],
+        [
+          -258.913,
+          577.727
+        ],
+        [
+          -257.513,
+          577.725
+        ],
+        [
+          -257.32,
+          573.225
+        ],
+        [
+          -256.22,
+          573.224
+        ]
+      ],
+      "existingStart": [
+        -277.747,
+        571.39,
+        87.0
+      ],
+      "existingStop": [
+        -277.5,
+        571.5
+      ],
+      "assemblySHA256": "4fb8e8202aa0a7a3ef870964e92b6911d863c6faac2d26483076be2fc831babb",
+      "fixedComparedWithAssetGLB": {
+        "B_8311": {
+          "oldPositions": 22,
+          "newPositions": 22,
+          "maxNearestDeltaM": 2.16e-05,
+          "positionSHA256": "54bd8d8843eb65c52bd28be2798ee68ea5180d41b5885b4df22de05b7a247fc6",
+          "cornerSHA256": "c3b672f2a7ed1bd65400ddb41158ed2888674f1f1361f5bfc36d5902048bb891"
+        },
+        "B_8311_Detail_Concrete": {
+          "oldPositions": 8,
+          "newPositions": 8,
+          "maxNearestDeltaM": 2.16e-05,
+          "positionSHA256": "5dbd08c246881dd3944ad76807b1901b824bde117fdeb7b0aac864f1c8cf6bb6",
+          "cornerSHA256": "ea974ac5576419c0b9b5ead32dcec483fbcb8290c2a96aac283574de4f26c083"
+        },
+        "B_8311_Detail_Stone": {
+          "oldPositions": 8,
+          "newPositions": 8,
+          "maxNearestDeltaM": 2.16e-05,
+          "positionSHA256": "4c4872f858f709bb45af101a040f6f3b032c06f5e5f50eff3b75d09528541469",
+          "cornerSHA256": "ea974ac5576419c0b9b5ead32dcec483fbcb8290c2a96aac283574de4f26c083"
+        },
+        "B_8311_Foundation_Stone": {
+          "oldPositions": 20,
+          "newPositions": 20,
+          "maxNearestDeltaM": 2.16e-05,
+          "positionSHA256": "7ecec587bc339db683b8fc3f56e7c65bf26ae167d0188d259fc1691ccbc585a5",
+          "cornerSHA256": "11c971161d650650a9fb22fe9d403b1547a67855e266a350a55451378323a672"
+        },
+        "B_8311_Roof_Zinc": {
+          "oldPositions": 11,
+          "newPositions": 11,
+          "maxNearestDeltaM": 2.16e-05,
+          "positionSHA256": "cf15dd963b143012661bad6e901cebf6cde4e3b1ad096e01215ef273987a8c85",
+          "cornerSHA256": "ee4af19c800863c0ae12bf6472df931ef7f9b630d086ce2372f0ab99d826a08e"
+        },
+        "B_8311_Sign_Frame": {
+          "oldPositions": 1090,
+          "newPositions": 1090,
+          "maxNearestDeltaM": 2.16e-05,
+          "positionSHA256": "7e2d064d4f85b0321557c933e80cd66eb1ee771c87dc3f111a3565a6c01499c2",
+          "cornerSHA256": "0461f2def8ea6d025e136ecd6b7586391fd6e271adb74b51ed02b6d48dd65772"
+        }
+      },
+      "deferred": "동측으로 꺾이는 후면과 내부 마당의 창·승강기·기계설비는 추가 판독 근거가 없어 기존 추정을 유지했다.",
+      "observed": "가일1로 12 서측의 짙은 반점 석재 기단과 저층 유리·기둥, 검은 난간과 오른쪽 수직 표지·금속 환기함",
+      "evidence": [
+        [
+          "네이버 거리뷰에서 본 서측",
+          "2026-04",
+          "https://map.naver.com/p?c=16.00,0,0,0,adh&p=jNSTh6FunswhcmRzgFIMrg,87,14,90,0,0,Float"
+        ],
+        [
+          "과천시 새주소건물 외벽 좌표",
+          "2026-08-06",
+          "https://www.data.go.kr/data/15146680/fileData.do"
+        ],
+        [
+          "과천시 연속지적도 대조",
+          "2026-07-27",
+          "https://www.data.go.kr/data/15144894/fileData.do"
+        ],
+        [
+          "네이버 위성 비교용 링크",
+          "촬영일 미확인",
+          "https://map.naver.com/p?c=14135293.736,4497429.119,18,0,0,1,dh"
+        ],
+        [
+          "카카오 스카이뷰 비교용 링크",
+          "촬영일 미확인",
+          "https://map.kakao.com/?urlX=495464&urlY=1088305&map_type=TYPE_SKYVIEW&map_level=2"
+        ]
+      ],
+      "keptBoundingBoxWallM": {
+        "B_8311_Sign_Frame": [
+          [
+            13.6353,
+            0.4505,
+            4.7235
+          ],
+          [
+            14.1353,
+            0.5695,
+            7.69
+          ]
+        ],
+        "B_8311_Detail_Concrete": [
+          [
+            13.4853,
+            0.14,
+            4.1
+          ],
+          [
+            14.2853,
+            0.45,
+            7.95
+          ]
+        ],
+        "B_8311_Detail_Stone": [
+          [
+            -0.0,
+            0.12,
+            2.95
+          ],
+          [
+            17.7108,
+            0.44,
+            3.58
+          ]
+        ]
+      },
+      "recommended": [
+        {
+          "panoID": "1211805347",
+          "pan": 93,
+          "tilt": -14,
+          "url": "https://map.kakao.com/?panoid=1211805347&pan=93&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "기존 서측",
+          "scope": "prior west observation"
+        },
+        {
+          "panoID": "1211805344",
+          "pan": 119,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805344&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "북서 모서리",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211805353",
+          "pan": 47,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805353&pan=47&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "남서 모서리",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802509",
+          "pan": 258,
+          "tilt": -10,
+          "url": "https://map.kakao.com/?panoid=1211802509&pan=258&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동측 중앙",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802505",
+          "pan": 286,
+          "tilt": -9,
+          "url": "https://map.kakao.com/?panoid=1211802505&pan=286&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동남 모서리",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802513",
+          "pan": 227,
+          "tilt": -6,
+          "url": "https://map.kakao.com/?panoid=1211802513&pan=227&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동북 모서리",
+          "scope": "camera candidate"
+        }
+      ]
+    },
+    "B_416": {
+      "address": "가일1로 18",
+      "groundM": 61.9465,
+      "height": 8.0,
+      "floors": 2,
+      "title": "110811064",
+      "pitched": false,
+      "plinthAreaM2": 98.438,
+      "rawOutlineM": [
+        [
+          -277.964,
+          619.563
+        ],
+        [
+          -277.023,
+          619.824
+        ],
+        [
+          -277.65,
+          625.002
+        ],
+        [
+          -277.127,
+          626.1
+        ],
+        [
+          -279.116,
+          629.134
+        ],
+        [
+          -278.802,
+          629.343
+        ],
+        [
+          -279.691,
+          630.598
+        ],
+        [
+          -276.74,
+          632.246
+        ],
+        [
+          -275.834,
+          631.141
+        ],
+        [
+          -272.732,
+          625.752
+        ],
+        [
+          -270.152,
+          620.969
+        ],
+        [
+          -270.823,
+          620.556
+        ],
+        [
+          -270.332,
+          620.402
+        ],
+        [
+          -269.687,
+          619.963
+        ],
+        [
+          -269.042,
+          619.396
+        ],
+        [
+          -268.913,
+          618.364
+        ],
+        [
+          -269.171,
+          617.693
+        ],
+        [
+          -269.739,
+          617.203
+        ],
+        [
+          -270.616,
+          617.126
+        ],
+        [
+          -270.325,
+          615.536
+        ],
+        [
+          -277.127,
+          614.49
+        ],
+        [
+          -277.964,
+          619.563
+        ]
+      ],
+      "existingStart": [
+        -281.5,
+        621.5,
+        83.53
+      ],
+      "existingStop": [
+        -281.5,
+        621.5
+      ],
+      "assemblySHA256": "3ebe977a03a3b09a9ea34603ae82e69f53d02f9b4af84303ced689d0acde9d1d",
+      "fixedComparedWithAssetGLB": {
+        "B_416": {
+          "oldPositions": 42,
+          "newPositions": 42,
+          "maxNearestDeltaM": 3.22e-05,
+          "positionSHA256": "ea941c3af32a2a7050cc6474de2c3d71511c8d301a89591d3bbecfd63c6773b3",
+          "cornerSHA256": "a2850dc3b48d4c048c1024e2dd82cd22a3b72234fce11b72a251084e0342c55f"
+        },
+        "B_416_Foundation_Stone": {
+          "oldPositions": 42,
+          "newPositions": 42,
+          "maxNearestDeltaM": 3.22e-05,
+          "positionSHA256": "012e11b7cd69c6088580e93a2cefa19f73846b847dd4ada27fe361f0205e97e6",
+          "cornerSHA256": "a5aaf28332fd0a026cd8d0c8c078a166292463c2797a46b69bd192b73d31abc0"
+        },
+        "B_416_Roof_Roof2": {
+          "oldPositions": 22,
+          "newPositions": 22,
+          "maxNearestDeltaM": 3.22e-05,
+          "positionSHA256": "0d1bb50bb29d0e03afc7dde91cf3eb237cecdb1a5781376c0d35398465781f3e",
+          "cornerSHA256": "c8c96f66e58c2c89fb287f3ef1cf6c02feedf5af58d7643ffe9b29aef45e71dc"
+        }
+      },
+      "deferred": "동측 뒷면에 보이는 원통형 탑과 굴뚝은 위치·높이 및 부속 대상이 확정되지 않아 추가하지 않았다. 후면 외벽과 남북 측면 창 역시 추정이다.",
+      "observed": "가일1로 18 서측 흰 미장벽, 낮은 박공과 사선부 창, 검정 가로 블라인드·줄무늬 차양·출입부, 남서쪽의 삼각 유리와 은색 곡면 난간",
+      "evidence": [
+        [
+          "네이버 거리뷰에서 본 서측",
+          "2026-04",
+          "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ryPkBQfwYK3335yb19D_Jg,87,4,90,0,0,Float"
+        ],
+        [
+          "과천시 새주소건물 외벽 좌표",
+          "2026-08-06",
+          "https://www.data.go.kr/data/15146680/fileData.do"
+        ],
+        [
+          "과천시 연속지적도 대조",
+          "2026-07-27",
+          "https://www.data.go.kr/data/15144894/fileData.do"
+        ],
+        [
+          "네이버 위성 비교용 링크",
+          "촬영일 미확인",
+          "https://map.naver.com/p?c=14135280.882,4497492.300,18,0,0,1,dh"
+        ],
+        [
+          "카카오 스카이뷰 비교용 링크",
+          "촬영일 미확인",
+          "https://map.kakao.com/?urlX=495439&urlY=1088430&map_type=TYPE_SKYVIEW&map_level=2"
+        ]
+      ],
+      "eastCurve": {
+        "gisBaseVertexIDs": [
+          31,
+          39,
+          38,
+          35,
+          34,
+          30,
+          29,
+          25
+        ],
+        "localXY": [
+          [
+            -270.616,
+            617.126
+          ],
+          [
+            -269.739,
+            617.203
+          ],
+          [
+            -269.171,
+            617.693
+          ],
+          [
+            -268.913,
+            618.364
+          ],
+          [
+            -269.042,
+            619.396
+          ],
+          [
+            -269.687,
+            619.963
+          ],
+          [
+            -270.332,
+            620.402
+          ],
+          [
+            -270.823,
+            620.556
+          ]
+        ],
+        "circleCentreApprox": [
+          -270.608,
+          618.734
+        ],
+        "radiusApproxM": 1.707,
+        "largestRadialResidualM": 0.171,
+        "scope": "동남쪽 7분절 외곽의 평면 형상만 원 근사. 지붕 구조·탑·굴뚝의 높이 또는 귀속 증명이 아니다."
+      },
+      "recommended": [
+        {
+          "panoID": "1211805332",
+          "pan": 93,
+          "tilt": -12,
+          "url": "https://map.kakao.com/?panoid=1211805332&pan=93&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "기존 서측",
+          "scope": "prior west observation"
+        },
+        {
+          "panoID": "1211805335",
+          "pan": 52,
+          "tilt": -11,
+          "url": "https://map.kakao.com/?panoid=1211805335&pan=52&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "남서 삼각 채광창과 난간",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211805329",
+          "pan": 130,
+          "tilt": -7,
+          "url": "https://map.kakao.com/?panoid=1211805329&pan=130&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "북서측 저층 박공",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802532",
+          "pan": 274,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802532&pan=274&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동측 아래",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802532",
+          "pan": 274,
+          "tilt": 8,
+          "url": "https://map.kakao.com/?panoid=1211802532&pan=274&tilt=8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동측 위",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802536",
+          "pan": 201,
+          "tilt": -6,
+          "url": "https://map.kakao.com/?panoid=1211802536&pan=201&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동북",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802528",
+          "pan": 303,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802528&pan=303&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동남 곡면",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802532",
+          "pan": 236,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802532&pan=236&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동남 곡면 근접",
+          "scope": "camera candidate"
+        },
+        {
+          "panoID": "1211802536",
+          "pan": 175,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802536&pan=175&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "label": "동남 곡면 북쪽에서",
+          "scope": "camera candidate"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "id": "B_8311",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 0,
+      "localXY": [
+        -282.0,
+        571.114
+      ],
+      "angle": 87,
+      "link": "https://map.kakao.com/link/roadview/37.41725813,126.97930480",
+      "redirect": "https://map.kakao.com/?panoid=1211805347&pan=174.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495417.0&urlY=1088308.0",
+      "pano": "1211805347",
+      "point": [
+        -283.2,
+        573.2
+      ],
+      "shift": 2.407,
+      "range": 18.875,
+      "pan": 93,
+      "blocked": [],
+      "targetXY": [
+        -271.7864602264923,
+        572.5292152647775
+      ],
+      "raysToNearestM": 11.43,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805347&pan=93&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": -8,
+      "localXY": [
+        -281.969,
+        563.118
+      ],
+      "angle": 63,
+      "link": "https://map.kakao.com/link/roadview/37.41718608,126.97930517",
+      "redirect": "https://map.kakao.com/?panoid=1211805350&pan=179.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495419.0&urlY=1088284.0",
+      "pano": "1211805350",
+      "point": [
+        -282.4,
+        563.6
+      ],
+      "shift": 0.647,
+      "range": 19.941,
+      "pan": 65,
+      "blocked": [],
+      "targetXY": [
+        -271.6393051991733,
+        568.665194977699
+      ],
+      "raysToNearestM": 11.89,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805350&pan=65&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 8,
+      "localXY": [
+        -282.443,
+        579.102
+      ],
+      "angle": 111,
+      "link": "https://map.kakao.com/link/roadview/37.41733010,126.97929977",
+      "redirect": "https://map.kakao.com/?panoid=1211805344&pan=176.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495415.0&urlY=1088333.0",
+      "pano": "1211805344",
+      "point": [
+        -284.0,
+        583.2
+      ],
+      "shift": 4.384,
+      "range": 22.565,
+      "pan": 119,
+      "blocked": [],
+      "targetXY": [
+        -271.93296772645215,
+        576.3762326747028
+      ],
+      "raysToNearestM": 13.86,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805344&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": -17,
+      "localXY": [
+        -282.901,
+        554.237
+      ],
+      "angle": 46,
+      "link": "https://map.kakao.com/link/roadview/37.41710606,126.97929466",
+      "redirect": "https://map.kakao.com/?panoid=1211805353&pan=196.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495415.0&urlY=1088259.0",
+      "pano": "1211805353",
+      "point": [
+        -284.0,
+        553.6
+      ],
+      "shift": 1.27,
+      "range": 26.978,
+      "pan": 47,
+      "blocked": [],
+      "targetXY": [
+        -271.513279974608,
+        565.3560044371112
+      ],
+      "raysToNearestM": 17.15,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805353&pan=47&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": -29,
+      "localXY": [
+        -287.411,
+        543.153
+      ],
+      "angle": 39,
+      "link": "https://map.kakao.com/link/roadview/37.41700619,126.97924374",
+      "redirect": "https://map.kakao.com/?panoid=1211805356&pan=207.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495406.0&urlY=1088236.0",
+      "pano": "1211805356",
+      "point": [
+        -287.6,
+        544.4
+      ],
+      "shift": 1.261,
+      "range": 36.154,
+      "pan": 40,
+      "blocked": [],
+      "targetXY": [
+        -271.4481102691046,
+        563.644767867377
+      ],
+      "raysToNearestM": 25.12,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805356&pan=40&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 29,
+      "localXY": [
+        -283.548,
+        600.073
+      ],
+      "angle": 146,
+      "link": "https://map.kakao.com/link/roadview/37.41751905,126.97928724",
+      "redirect": "https://map.kakao.com/?panoid=1211805338&pan=175.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495412.0&urlY=1088383.0",
+      "pano": "1211805338",
+      "point": [
+        -285.2,
+        603.2
+      ],
+      "shift": 3.537,
+      "range": 37.444,
+      "pan": 146,
+      "blocked": [],
+      "targetXY": [
+        -270.34255447155783,
+        581.0248571424635
+      ],
+      "raysToNearestM": 26.69,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805338&pan=146&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 0,
+      "localXY": [
+        -248.48,
+        577.897
+      ],
+      "angle": 250,
+      "link": "https://map.kakao.com/link/roadview/37.41731931,126.97968344",
+      "redirect": "https://map.kakao.com/?panoid=1211802509&pan=342.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495507.0&urlY=1088314.0",
+      "pano": "1211802509",
+      "point": [
+        -247.2,
+        575.6
+      ],
+      "shift": 2.63,
+      "range": 17.513,
+      "pan": 258,
+      "blocked": [],
+      "targetXY": [
+        -257.3330228029048,
+        573.5286404822363
+      ],
+      "raysToNearestM": 10.34,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802509&pan=258&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": -8,
+      "localXY": [
+        -245.607,
+        570.434
+      ],
+      "angle": 275,
+      "link": "https://map.kakao.com/link/roadview/37.41725207,126.97971591",
+      "redirect": "https://map.kakao.com/?panoid=1211802505&pan=340.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495515.0&urlY=1088291.0",
+      "pano": "1211802505",
+      "point": [
+        -244.0,
+        566.4
+      ],
+      "shift": 4.342,
+      "range": 21.139,
+      "pan": 286,
+      "blocked": [],
+      "targetXY": [
+        -256.11544093895606,
+        569.7878090393282
+      ],
+      "raysToNearestM": 12.58,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802505&pan=286&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 8,
+      "localXY": [
+        -251.15,
+        585.438
+      ],
+      "angle": 225,
+      "link": "https://map.kakao.com/link/roadview/37.41738725,126.97965326",
+      "redirect": "https://map.kakao.com/?panoid=1211802513&pan=338.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495499.0&urlY=1088338.0",
+      "pano": "1211802513",
+      "point": [
+        -250.4,
+        585.2
+      ],
+      "shift": 0.787,
+      "range": 19.147,
+      "pan": 227,
+      "blocked": [],
+      "targetXY": [
+        -258.35877755896155,
+        577.7262082536556
+      ],
+      "raysToNearestM": 10.92,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802513&pan=227&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 17,
+      "localXY": [
+        -254.114,
+        593.936
+      ],
+      "angle": 205,
+      "link": "https://map.kakao.com/link/roadview/37.41746382,126.97961975",
+      "redirect": "https://map.kakao.com/?panoid=1211802520&pan=343.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495490.0&urlY=1088362.0",
+      "pano": "1211802520",
+      "point": [
+        -254.0,
+        594.8
+      ],
+      "shift": 0.871,
+      "range": 24.958,
+      "pan": 205,
+      "blocked": [],
+      "targetXY": [
+        -260.0741718644308,
+        581.4837748574436
+      ],
+      "raysToNearestM": 14.64,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802520&pan=205&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": -29,
+      "localXY": [
+        -237.045,
+        551.259
+      ],
+      "angle": 307,
+      "link": "https://map.kakao.com/link/roadview/37.41707932,126.97981268",
+      "redirect": "https://map.kakao.com/?panoid=1211802497&pan=326.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495534.0&urlY=1088244.0",
+      "pano": "1211802497",
+      "point": [
+        -236.4,
+        547.6
+      ],
+      "shift": 3.715,
+      "range": 37.169,
+      "pan": 311,
+      "blocked": [],
+      "targetXY": [
+        -255.9617553358106,
+        564.7371412632316
+      ],
+      "raysToNearestM": 26.01,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802497&pan=311&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_8311",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 29,
+      "localXY": [
+        -258.102,
+        605.253
+      ],
+      "angle": 191,
+      "link": "https://map.kakao.com/link/roadview/37.41756578,126.97957468",
+      "redirect": "https://map.kakao.com/?panoid=1211802524&pan=337.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495483.0&urlY=1088385.0",
+      "pano": "1211802524",
+      "point": [
+        -256.8,
+        604.0
+      ],
+      "shift": 1.807,
+      "range": 32.79,
+      "pan": 193,
+      "blocked": [],
+      "targetXY": [
+        -262.15546992220453,
+        581.3907568442461
+      ],
+      "raysToNearestM": 23.23,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802524&pan=193&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 0,
+      "localXY": [
+        -284.604,
+        621.561
+      ],
+      "angle": 87,
+      "link": "https://map.kakao.com/link/roadview/37.41771266,126.97927525",
+      "redirect": "https://map.kakao.com/?panoid=1211805332&pan=176.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495409.0&urlY=1088432.0",
+      "pano": "1211805332",
+      "point": [
+        -286.4,
+        622.8
+      ],
+      "shift": 2.182,
+      "range": 11.85,
+      "pan": 93,
+      "blocked": [],
+      "targetXY": [
+        -277.32061622529636,
+        622.2818258605815
+      ],
+      "raysToNearestM": 9.09,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805332&pan=93&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": -8,
+      "localXY": [
+        -284.211,
+        613.571
+      ],
+      "angle": 48,
+      "link": "https://map.kakao.com/link/roadview/37.41764067,126.97927971",
+      "redirect": "https://map.kakao.com/?panoid=1211805335&pan=176.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495410.0&urlY=1088408.0",
+      "pano": "1211805335",
+      "point": [
+        -286.0,
+        613.2
+      ],
+      "shift": 1.827,
+      "range": 14.502,
+      "pan": 52,
+      "blocked": [],
+      "targetXY": [
+        -277.9510409854275,
+        619.4844562951896
+      ],
+      "raysToNearestM": 10.21,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805335&pan=52&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 8,
+      "localXY": [
+        -285.053,
+        629.549
+      ],
+      "angle": 125,
+      "link": "https://map.kakao.com/link/roadview/37.41778463,126.97927016",
+      "redirect": "https://map.kakao.com/?panoid=1211805329&pan=176.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495407.0&urlY=1088457.0",
+      "pano": "1211805329",
+      "point": [
+        -287.2,
+        632.8
+      ],
+      "shift": 3.896,
+      "range": 16.538,
+      "pan": 130,
+      "blocked": [],
+      "targetXY": [
+        -277.61310824127946,
+        624.6973340882699
+      ],
+      "raysToNearestM": 12.55,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805329&pan=130&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": -17,
+      "localXY": [
+        -283.77,
+        604.582
+      ],
+      "angle": 28,
+      "link": "https://map.kakao.com/link/roadview/37.41755968,126.97928472",
+      "redirect": "https://map.kakao.com/?panoid=1211805338&pan=175.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495412.0&urlY=1088383.0",
+      "pano": "1211805338",
+      "point": [
+        -285.2,
+        603.2
+      ],
+      "shift": 1.989,
+      "range": 21.706,
+      "pan": 29,
+      "blocked": [],
+      "targetXY": [
+        -277.52001047975614,
+        616.8720097536475
+      ],
+      "raysToNearestM": 15.68,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805338&pan=29&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 17,
+      "localXY": [
+        -285.557,
+        638.535
+      ],
+      "angle": 146,
+      "link": "https://map.kakao.com/link/roadview/37.41786560,126.97926445",
+      "redirect": "https://map.kakao.com/?panoid=1211805326&pan=176.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495406.0&urlY=1088482.0",
+      "pano": "1211805326",
+      "point": [
+        -287.6,
+        642.8
+      ],
+      "shift": 4.729,
+      "range": 24.439,
+      "pan": 148,
+      "blocked": [],
+      "targetXY": [
+        -279.0250754428357,
+        629.1945198485583
+      ],
+      "raysToNearestM": 16.08,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805326&pan=148&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": -29,
+      "localXY": [
+        -283.181,
+        592.596
+      ],
+      "angle": 16,
+      "link": "https://map.kakao.com/link/roadview/37.41745168,126.97929140",
+      "redirect": "https://map.kakao.com/?panoid=1211805341&pan=176.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495413.0&urlY=1088358.0",
+      "pano": "1211805341",
+      "point": [
+        -284.8,
+        593.2
+      ],
+      "shift": 1.728,
+      "range": 30.681,
+      "pan": 19,
+      "blocked": [],
+      "targetXY": [
+        -277.1724136128857,
+        614.7652488150167
+      ],
+      "raysToNearestM": 22.87,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805341&pan=19&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일1로",
+      "road": 28,
+      "offsetM": 29,
+      "localXY": [
+        -286.294,
+        650.512
+      ],
+      "angle": 158,
+      "link": "https://map.kakao.com/link/roadview/37.41797351,126.97925609",
+      "redirect": "https://map.kakao.com/?panoid=1211805323&pan=176.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495404.0&urlY=1088507.0",
+      "pano": "1211805323",
+      "point": [
+        -288.4,
+        652.8
+      ],
+      "shift": 3.11,
+      "range": 33.649,
+      "pan": 156,
+      "blocked": [],
+      "targetXY": [
+        -278.65144680486856,
+        631.1785434312357
+      ],
+      "raysToNearestM": 23.72,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211805323&pan=156&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false
+    },
+    {
+      "id": "B_416",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 0,
+      "localXY": [
+        -269.346,
+        625.129
+      ],
+      "angle": 240,
+      "link": "https://map.kakao.com/link/roadview/37.41774484,126.97944761",
+      "redirect": "https://map.kakao.com/?panoid=1211802532&pan=329.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495459.0&urlY=1088429.0",
+      "pano": "1211802532",
+      "point": [
+        -266.4,
+        621.6
+      ],
+      "shift": 4.597,
+      "range": 8.186,
+      "pan": 274,
+      "blocked": [],
+      "targetXY": [
+        -270.639268129392,
+        621.8723346755357
+      ],
+      "raysToNearestM": 4.25,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802532&pan=274&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false,
+      "eastArcPan": 236
+    },
+    {
+      "id": "B_416",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 8,
+      "localXY": [
+        -273.623,
+        631.883
+      ],
+      "angle": 186,
+      "link": "https://map.kakao.com/link/roadview/37.41780569,126.97939928",
+      "redirect": "https://map.kakao.com/?panoid=1211802536&pan=326.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495446.0&urlY=1088450.0",
+      "pano": "1211802536",
+      "point": [
+        -271.6,
+        630.0
+      ],
+      "shift": 2.764,
+      "range": 8.416,
+      "pan": 201,
+      "blocked": [],
+      "targetXY": [
+        -273.0158085991075,
+        626.2450511091522
+      ],
+      "raysToNearestM": 4.01,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802536&pan=201&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false,
+      "eastArcPan": 175
+    },
+    {
+      "id": "B_416",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": -17,
+      "localXY": [
+        -260.831,
+        610.416
+      ],
+      "angle": 310,
+      "link": "https://map.kakao.com/link/roadview/37.41761229,126.97954384",
+      "redirect": "https://map.kakao.com/?panoid=1211802528&pan=332.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495471.0&urlY=1088407.0",
+      "pano": "1211802528",
+      "point": [
+        -261.6,
+        612.8
+      ],
+      "shift": 2.505,
+      "range": 15.974,
+      "pan": 306,
+      "blocked": [],
+      "targetXY": [
+        -269.0051877929294,
+        618.1242402749781
+      ],
+      "raysToNearestM": 9.12,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802528&pan=306&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false,
+      "eastArcPan": 303
+    },
+    {
+      "id": "B_416",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": 17,
+      "localXY": [
+        -279.297,
+        638.783
+      ],
+      "angle": 164,
+      "link": "https://map.kakao.com/link/roadview/37.41786785,126.97933516",
+      "redirect": "https://map.kakao.com/?panoid=1211802540&pan=313.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495430.0&urlY=1088470.0",
+      "pano": "1211802540",
+      "point": [
+        -278.0,
+        638.0
+      ],
+      "shift": 1.515,
+      "range": 16.242,
+      "pan": 168,
+      "blocked": [],
+      "targetXY": [
+        -276.75477123413833,
+        632.2377509339682
+      ],
+      "raysToNearestM": 5.9,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802540&pan=168&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false,
+      "eastArcPan": 159
+    },
+    {
+      "id": "B_416",
+      "name": "가일로",
+      "road": 243,
+      "offsetM": -29,
+      "localXY": [
+        -256.044,
+        599.472
+      ],
+      "angle": 321,
+      "link": "https://map.kakao.com/link/roadview/37.41751369,126.97959794",
+      "redirect": "https://map.kakao.com/?panoid=1211802524&pan=337.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495483.0&urlY=1088385.0",
+      "pano": "1211802524",
+      "point": [
+        -256.8,
+        604.0
+      ],
+      "shift": 4.591,
+      "range": 25.382,
+      "pan": 316,
+      "blocked": [],
+      "targetXY": [
+        -269.74366746693255,
+        617.2025901995966
+      ],
+      "raysToNearestM": 18.49,
+      "treeCandidates": [],
+      "url": "https://map.kakao.com/?panoid=1211802524&pan=316&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "screenReviewed": false,
+      "eastArcPan": 317
+    }
+  ],
+  "scope": "촬영 위치는 공식 로드뷰 링크 응답의 urlX/Y에서 계산한 약 0.4m 격자 후보이다. pan은 도형 중심으로 계산한 북기준 방위, tilt는 대조 추천값이다. 촬영월과 실제 외관은 화면 대조 전까지 미확인이다. 수목은 평면 거리 2m 이내 후보이며 높이와 차폐를 확정하지 않는다.",
+  "inputSHA256": {
+    "packages/gis/gail1-woods-review.json": "9b15ab99234686902239f04aa42a15f94f62931ea1b467ac2b8f7c5d6f2ce78e",
+    "apps/blender/gail1_woods.py": "1bee2d8a4d9a56e282c926d8fed665862a7d6120ecc6624e6a0db186f110087c",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "packages/gis/source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "packages/gis/source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/../assets/map.json": "8b867c731c03b334cb781fdc92a6f4ae2261ab1f752870e29205614ffb934e09",
+    "packages/gis/../assets/Gwacheon.glb": "266513a0f410e1be9128fd2dc6459105f4dc26de820d77092e50ef8918a4346b"
+  },
+  "screenObservations": "신규 시점은 좌표 안내뿐이다. 기존 2026-04 네이버와 2026-06 카카오 서측 판독은 r1 출처에서 인용한다.",
+  "public": [
+    {
+      "id": "B_8311",
+      "url": "https://heyzip.kr/building/4129010300103950006",
+      "type": "건물주소·층별 용도 재게시. 실물 외관 근거로 사용 안 함.",
+      "sha256": "c88350697002f235e8433b8972d05cea43ef0bc5d8245cc679289a82a2158a7d",
+      "bytes": 67982
+    },
+    {
+      "id": "B_416",
+      "url": "https://heyzip.kr/building/4129010300103990000",
+      "type": "건물주소·층별 용도 재게시. 실물 외관 근거로 사용 안 함.",
+      "sha256": "8e5df7c36cb54f70fc999d8ff3a5152aaf82b2bd4dc6de52b36bb48d692d03ee",
+      "bytes": 66540
+    },
+    {
+      "id": "B_8311",
+      "url": "https://findby.co.kr/details/13840-412903195001-st-652b1f918c641f9e38941d82",
+      "type": "갈현동 395-6의 가일1로 12 주소 확인."
+    },
+    {
+      "id": "B_416",
+      "url": "https://modoo.io/juso/41290103319500100001800000",
+      "type": "갈현동 399의 가일1로 18 주소 확인."
+    }
+  ],
+  "researchLimits": "가일1로 12·18 및 갈현동 395-6·399 도면·사진·입주사 관련 공개 검색을 대조했으나 해당 동의 측면·후면·옥상까지 식별 가능한 공개 도면과 현장 사진을 추가 확보하지 못했다. 주변 과천대로7나길 18과 구별한다. 명칭과 사업자 주소 자료만 갖고 외부 상호를 추가하지 않았다.",
+  "objectNames": {
+    "B_8311": {
+      "B_8311": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 0
+      },
+      "B_8311_Detail_Concrete": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 2
+      },
+      "B_8311_Detail_Stone": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 2
+      },
+      "B_8311_Foundation_Stone": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 0
+      },
+      "B_8311_Roof_Zinc": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 0
+      },
+      "B_8311_Sign_Frame": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 2
+      }
+    },
+    "B_416": {
+      "B_416": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 0
+      },
+      "B_416_Foundation_Stone": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 0
+      },
+      "B_416_Roof_Roof2": {
+        "objectBlock": 1,
+        "meshBlockSuffix001": 0
+      }
+    }
+  }
+}

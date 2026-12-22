@@ -1,0 +1,856 @@
+{
+  "B_13971": {
+    "scope": "visible",
+    "view": "가일1로 21 동면 농구교실 입면, 남측 높은 창과 북측 가로 골판",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "링담농구교실 · 과천지정타점 · 21",
+    "note": "정면 판독에서 가로 골 여섯 줄과 평활면을 번갈아 두고 중앙·귀의 세로 이음을 넣었다. 위쪽 흰틀 창 두 칸 아래 작은 양분 창과 진회색 양문, 긴 손잡이와 은색 경사 차양을 분리했다. 농구공 받침이 있는 상호와 흰 띠 위의 지점명을 축소하고 번호판은 문 왼쪽으로 옮겼다. 남면의 높은 창 네 칸과 낮은 수직 개구, 남북 처마의 어두운 반복부와 세로 이음을 추가했다.",
+    "limits": "높은 창이 있는 지상 1층이다. 상호 글자 폭·색, 골판 피치와 접합부, 처마 가장자리의 띠와 걸쇠, 차양·양문의 치수는 영상 비례 추정이다. 남측 아래의 좁은 개구는 판으로 표현했으며 개폐·실내·통행을 판정하지 않았다. 흰 띠의 연락처는 옮기지 않았다. 실제와 달라 보이는 박공 정점과 용마루는 원본에 그대로 두었다.",
+    "roofPhoto": "동쪽 정면의 박공 정점은 남측 귀에서 약 5.03m로 보인다. 현행 비대칭 모형은 약 7.93m다. 이번 후보는 기존 지붕 삼각망과 경계에만 두겁·물받이·가로 골 끝을 맞췄다. 지붕 중앙선 변경은 별도 수치 검토로 남겼다.",
+    "rearEvidence": "남측 9→8면에서 상단 흰 창 네 개와 하단 개구 한 곳, 북측 3→5면은 가로 골과 세로 이음 및 차양 끝까지 보이나 새 창은 식별되지 않았다. 서쪽은 1211805296에서 앞 건물이 가려 기존 추정을 유지했다.",
+    "estimatesM": {
+      "doorWidth": 1.822,
+      "canopyProjection": 0.834,
+      "upperWindowBottom": 4.194,
+      "claddingPitch": 0.083,
+      "claddingCourse": 0.974,
+      "signCentre": 3.526,
+      "signAlong": 3.332,
+      "branchAlong": 5.704,
+      "addressAlong": 4.692,
+      "addressCentre": 2.179,
+      "verticalSeamAlong": 5.031,
+      "ballRadius": 0.129,
+      "southUpperPitch": 4.86846
+    },
+    "addressSource": "https://heyzip.kr/building/4129010300104160003",
+    "addressPageSHA256": "33d779b918deae806ce62467cc3a0dad4ac3dbb1a9acdb5ce95ac2f6372a8e82",
+    "groundFit": {
+      "basis": "동측 8→4→3 중간점과 기준선의 거리는 0.19mm다. 동쪽 양문, 남측 좁은 개구 하부와 남북 기단·홈통을 지표에 맞췄다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "limits": "지표 삼각망 기준이다. 실제 대지의 포장 경사와 문턱 표고는 미측량이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "gis": {
+      "pnu": "4129010300104160003",
+      "lot": "갈현동 416-3",
+      "registeredLotM2": 390,
+      "cadastralLotM2": 389.2996,
+      "outlineInsideM2": 193.66555,
+      "insideLotRatio": 1.0,
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "register": "1000000000000006433688",
+      "height": 8.8,
+      "floors": 1,
+      "groundM": 61.9947,
+      "areaM2": 193.674,
+      "completionYearFromAddressPage": 2025,
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      },
+      "sourceDates": {
+        "15144894.zip": "2026-07-27",
+        "15146680.zip": "2026-08-06"
+      },
+      "floorAreasM2FromAddressPage": [
+        200.0
+      ],
+      "floorAreaLimits": "헤이집 대장 층별개요 재게시. GIS 수평면적과 상이하며 층별 외곽 또는 처마 위치 산정에 사용하지 않음."
+    },
+    "sight": {
+      "eyeLocal": [
+        -290.65,
+        683.82
+      ],
+      "firstHits": [
+        {
+          "heading": 255,
+          "id": "B_13971",
+          "distanceM": 13.27
+        }
+      ],
+      "limits": "지도 조사 시점의 수평 시선과 건물 외곽 교차다. 파노라마의 실제 촬영 좌표와 구분한다. 별도 확대 판독 지점의 방향을 이 좌표로 옮기지 않았다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "상호·지점명과 농구공 받침의 위치와 간격, 파란 21 번호판의 문 왼쪽 배치",
+        "동쪽 높은 창 두 개, 하단 왼쪽 두 칸과 긴 손잡이 두 개, 경사 차양의 단차",
+        "남측 상단 네 창과 낮은 개구, 양쪽 긴 처마 끝 반복부, 북면 창의 이전 묘사 제거",
+        "비대칭 기존 용마루·벽체와 금속 마감 정합, 서쪽의 가린 면과 문의 지표 접촉"
+      ],
+      "views": [
+        [
+          "gail21-sign",
+          "Ground",
+          [
+            -288.92,
+            677.83,
+            8.928
+          ],
+          [
+            -303.7,
+            675.62,
+            11.115
+          ],
+          30,
+          [
+            1,
+            0.21,
+            1.4
+          ]
+        ],
+        [
+          "gail21-folds",
+          "Ground",
+          [
+            -290.65,
+            683.82,
+            9.014
+          ],
+          [
+            -307.26,
+            678.7,
+            11.915
+          ],
+          26,
+          [
+            1,
+            0.41,
+            1.23
+          ]
+        ],
+        [
+          "gail21-door",
+          "Ground",
+          [
+            -298,
+            677.19,
+            8.534
+          ],
+          [
+            -303.66,
+            677.83,
+            8.363
+          ],
+          26,
+          [
+            0.84,
+            0.35,
+            1.2
+          ]
+        ],
+        [
+          "gail21-south-return",
+          "Ground",
+          [
+            -287.02,
+            660.94,
+            8.594
+          ],
+          [
+            -314.2,
+            671.5,
+            11.56
+          ],
+          34,
+          [
+            0.68,
+            -0.88,
+            1.4
+          ]
+        ],
+        [
+          "gail21-northwest",
+          "Ground",
+          [
+            -328.25,
+            726.79,
+            9.679
+          ],
+          [
+            -323.35,
+            677.46,
+            11.2
+          ],
+          58,
+          [
+            -0.49,
+            0.84,
+            1.3
+          ]
+        ],
+        [
+          "gail21-roof-check",
+          "Ground",
+          [
+            -288.36,
+            661.08,
+            33.12
+          ],
+          [
+            -313.67,
+            676.45,
+            12.61
+          ],
+          35,
+          [
+            0.84,
+            -0.51,
+            1.22
+          ]
+        ],
+        [
+          "gail21-door-fit",
+          "Ground",
+          [
+            -299,
+            676.84,
+            8.492
+          ],
+          [
+            -303.708,
+            676.574,
+            8.234
+          ],
+          28,
+          [
+            1,
+            0.16,
+            1.3
+          ]
+        ],
+        [
+          "gail21-lights",
+          "Ground",
+          [
+            -301.8,
+            663.23,
+            8.007
+          ],
+          [
+            -314.141,
+            671.474,
+            11.793
+          ],
+          32,
+          [
+            0.67,
+            -0.87,
+            1.4
+          ]
+        ]
+      ]
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,252,1,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 북동측 가로 결과 두겁",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805314&pan=255&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "채용 공고의 상호와 근무 주소",
+        "2026-12-16 조회",
+        "https://www.albamon.com/jobs/detail/120287222?logpath=7&productCount=1&sc=524"
+      ],
+      [
+        "토지이음 416-3 지번과 면적",
+        "2026-12-16 조회",
+        "https://www.eum.go.kr/web/ar/lu/luLandDet.jsp?bobn=416&bubn=3&chk=0&isNoScr=script&landGbn=1&mode=search&pnu=4129010300104160003&scale=&selGbn=umd&selRi=00&selSgg=290&selSido=41&selUmd=0103"
+      ],
+      [
+        "대장 재게시 주소와 준공 연도",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300104160003"
+      ],
+      [
+        "연속지적도 대지 대조",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "건물 외곽선",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135231.693,4497560.899,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495341&urlY=1088566&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "카카오 정면 확대. 중앙의 세로 이음과 박공 정점, 농구공 받침·남색 윤곽과 흰 지점명 띠, 왼쪽의 21 표지를 확인",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-12&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 남면 흰틀 높은 창 네 곳과 중앙 하단의 좁은 판, 어두운 처마 반복부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805320&pan=291&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 북면의 가로 골과 세로 이음, 검은 처마 끝과 어두운 반복부. 수목 아래쪽과 벽 끝은 미확인",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805314&pan=264&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 서쪽 후면 시선이 붉은 벽돌 다른 건물에 가려 대조 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "numericDraft": {
+      "trianglesExcludingText": 7012,
+      "verticesExcludingText": 7918,
+      "facesExcludingText": 3655,
+      "groundVertices": 405,
+      "groundMinM": -0.31938,
+      "groundMaxM": -0.059116,
+      "baseEmbedM": 0.022,
+      "topM": 8.788,
+      "minimumRoadSeparationM": 9.067674,
+      "nearestBuilding": "B_429",
+      "nearestSeparationM": 2.490571,
+      "maxProjectionM": 0.834158,
+      "touchingGroundMaxProjectionM": 0.218168,
+      "materials": [
+        "Alu",
+        "Concrete",
+        "Cover",
+        "Frame",
+        "Graphite",
+        "Navy",
+        "Obsidian",
+        "Ochre",
+        "Pane1",
+        "Pane3",
+        "Shade",
+        "Smoked",
+        "Steel",
+        "Stone",
+        "Violet",
+        "Zinc"
+      ],
+      "letters": [
+        "링담농구교실",
+        "과천지정타점",
+        "21"
+      ],
+      "removedFromCurrentGLBTriangles": {
+        "Facade_Alu": 168,
+        "Facade_Pane0": 30,
+        "Facade_Pane1": 6,
+        "Facade_Pane2": 6,
+        "Facade_Pane3": 6,
+        "Facade_Shade": 12,
+        "Facade_Steel": 12,
+        "Glazing_Smoked": 4,
+        "Glazing_Steel": 4,
+        "Trim_Alu": 168,
+        "Trim_Steel": 144
+      },
+      "minimumTriangleAreaM2": 4.390072e-05,
+      "degenerateTriangleCount": 0,
+      "limits": "r1 본체 좌표와 공용 GLB 지표를 이용한 수치 모의검사다. 접지 집계는 중복 모서리를 포함한다. 교체 삼각형 수는 공용 GLB에서 제거할 삼각형의 수다. Blender 글꼴·실제 렌더와 현장 실측은 별도다."
+    },
+    "obstacles": [],
+    "additionalStreetViews": [
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "ba67de479c148bb42c3c30363ffc697824b33b3255ebe025dcfb58705a18e9f2",
+        "read": "정면 두 개의 높은 창과 하단 양분 창, 양문·은색 차양·긴 손잡이"
+      },
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-12&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "8f19b61ccd4f046b05a7b264e5bc584d6a76baf34c2502942ebc3f1d8a8a1ba5",
+        "read": "정면 확대. 중앙의 세로 이음과 박공 정점, 농구공 받침·남색 윤곽과 흰 지점명 띠, 왼쪽의 21 표지를 확인"
+      },
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805320&pan=291&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "878385aebb520b5d239a5b6437872f82c6eb46410bd342723cc70e6393f0e550",
+        "read": "남면 흰틀 높은 창 네 곳과 중앙 하단의 좁은 판, 어두운 처마 반복부"
+      },
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805314&pan=264&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "6b60d168d0399351ec75f6a428bd1d58c607f35c641e0a95de08e46250a3161f",
+        "read": "북면의 가로 골과 세로 이음, 검은 처마 끝과 어두운 반복부. 수목 아래쪽과 벽 끝은 미확인"
+      },
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "07f31c08b19676923d607bcb9863b1e18892349c52e231d1571c8789b957291c",
+        "read": "서쪽 후면 시선이 붉은 벽돌 다른 건물에 가려 대조 보류"
+      }
+    ]
+  },
+  "B_417": {
+    "scope": "visible",
+    "view": "가일1로 22 서면의 돌출창과 세로창, 남쪽 짧은 면의 반원 개구",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211802544&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "",
+    "note": "서측 15→14의 2층 흰틀 돌출창과 은회색 하부, 작은 창 두 곳을 기준으로 황갈색 벽돌 줄눈과 길게 뻗은 처마를 맞췄다. 긴 창 하단을 두 칸으로 나누고 양쪽 수직 배관을 더했다. 남서쪽에서 보이는 박공이 남쪽을 향하므로 서면의 꺾인 장식을 걷었다. 남측 10→9면에 검은 반원 개구와 작은 창 두 개, 하단 넓은 창을 맞췄다.",
+    "limits": "담장과 수목 뒤 1층 현관을 특정하지 않았다. 황갈색 벽돌 색·줄눈, 긴 창의 하부 망, 반원 개구의 깊이와 재질, 배관 및 두 창의 폭은 근사다. 남측 단차 중 10→9면을 관찰한 창의 대응면으로 추정했다. 기존 윤곽 약 1.98㎡가 지적 경계 밖에 있다. 서측 돌출은 기존 1.21m 이내이고 새주소 도형과 대장 높이·층수를 유지했다.",
+    "roofPhoto": "영상에서 주동의 뒤쪽 회색 지붕과 낮은 날개의 긴 처마 및 남쪽 박공이 보인다. 서면에 잘못 투영한 r1 박공 장식은 직선 처마로 교체했다. 기존 지붕 삼각망과 9.1m 최고점은 유지했다. 실제 지붕 단차, 경사와 용마루는 미확인이다.",
+    "rearEvidence": "남서 사선에서 관찰한 2층 상단 어두운 반원과 작은 창 두 곳, 아래 큰 창을 짧은 남면에 반영했다. 수목에 가린 남측 지면과 동쪽 뒤편은 기존 묘사를 유지했다. 실물 주택과 양옆 흰색 주택·갈색 단층을 구분했다.",
+    "estimatesM": {
+      "upperBayWidth": 5.557,
+      "upperBayProjection": 1.201,
+      "silverApronBottom": 3.485,
+      "lowEaveTop": 6.768,
+      "tallWindowAlong": 9.3035,
+      "tallWindowHeight": 2.386,
+      "insectScreenTop": 3.742,
+      "southHalfRoundRadius": 1.013,
+      "southHalfRoundBase": 5.847,
+      "brickPitch": 0.225,
+      "brickCourse": 0.078
+    },
+    "addressSource": "https://heyzip.kr/building/4129010300104010002",
+    "addressPageSHA256": "f8688148aa1a00609b0d7a9aab91c0956d5098c5d34be97236e3733d67157193",
+    "groundFit": {
+      "basis": "서측 15→14와 남측 10→9 기단을 지표에 맞췄다. 상층 돌출창과 처마를 지면까지 연장하지 않았다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "limits": "지표 삼각망 기준이다. 실제 대지의 포장 경사와 문턱 표고는 미측량이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "gis": {
+      "pnu": "4129010300104010002",
+      "lot": "갈현동 401-2",
+      "registeredLotM2": 390,
+      "cadastralLotM2": 387.40914,
+      "outlineInsideM2": 165.8769,
+      "insideLotRatio": 0.988232,
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "register": "110811066",
+      "height": 9.1,
+      "floors": 2,
+      "groundM": 64.9039,
+      "areaM2": 167.851,
+      "completionYearFromAddressPage": 2003,
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      },
+      "sourceDates": {
+        "15144894.zip": "2026-07-27",
+        "15146680.zip": "2026-08-06"
+      },
+      "floorAreasM2FromAddressPage": [
+        124.5,
+        74.3
+      ],
+      "floorAreaLimits": "헤이집 대장 층별개요 재게시. GIS 수평면적과 상이하며 층별 외곽 또는 처마 위치 산정에 사용하지 않음.",
+      "additionalAddressSHA256": "f48b96baa5d9ba90b5bbae2d9f0c04347e2fbce2a7b63834352d187d7261ed4d"
+    },
+    "sight": {
+      "eyeLocal": [
+        -292.58,
+        700.93
+      ],
+      "firstHits": [
+        {
+          "heading": 119,
+          "id": "B_417",
+          "distanceM": 41.91
+        }
+      ],
+      "limits": "지도 조사 시점의 수평 시선과 건물 외곽 교차다. 파노라마의 실제 촬영 좌표와 구분한다. 별도 확대 판독 지점의 방향을 이 좌표로 옮기지 않았다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "서쪽 돌출창의 유리 측면과 기존 프레임 뒤의 겹침, 하부 알루미늄 패널",
+        "긴 세로창 하단 두 칸과 배관·가로 처마선, 기존 서측 장식 박공 제거",
+        "남측 반원 개구와 윗창 두 곳·아래 큰 창, 수목 가림 및 원래 지붕 단차 보류",
+        "서측 기존 지적 경계 차이 유지, 1층 현관 판독 보류와 인접 주택 분리"
+      ],
+      "views": [
+        [
+          "gail22-road",
+          "Ground",
+          [
+            -292.58,
+            700.93,
+            9.4
+          ],
+          [
+            -255.5,
+            683.47,
+            13.894
+          ],
+          68,
+          [
+            -1,
+            0.31,
+            1.24
+          ]
+        ],
+        [
+          "gail22-bay",
+          "Ground",
+          [
+            -266.95,
+            683.61,
+            10.079
+          ],
+          [
+            -255.073,
+            686.48,
+            14.444
+          ],
+          30,
+          [
+            -1,
+            0.4,
+            1.39
+          ]
+        ],
+        [
+          "gail22-mesh",
+          "Ground",
+          [
+            -264.73,
+            675.48,
+            10.021
+          ],
+          [
+            -255.958,
+            678.61,
+            13.854
+          ],
+          28,
+          [
+            -0.84,
+            0.55,
+            1.39
+          ]
+        ],
+        [
+          "gail22-south-return",
+          "Ground",
+          [
+            -287.02,
+            660.94,
+            8.594
+          ],
+          [
+            -254.13,
+            675.18,
+            14.075
+          ],
+          47,
+          [
+            -0.84,
+            -0.45,
+            1.29
+          ]
+        ],
+        [
+          "gail22-north-corner",
+          "Ground",
+          [
+            -292.58,
+            700.93,
+            9.4
+          ],
+          [
+            -249.17,
+            689.24,
+            15.01
+          ],
+          60,
+          [
+            -0.84,
+            0.46,
+            1.35
+          ]
+        ],
+        [
+          "gail22-roof-check",
+          "Ground",
+          [
+            -265.7,
+            666.4,
+            36.2
+          ],
+          [
+            -249.44,
+            682.36,
+            15.23
+          ],
+          34,
+          [
+            -0.81,
+            -0.77,
+            1.37
+          ]
+        ],
+        [
+          "gail22-south-arch",
+          "Ground",
+          [
+            -257.8,
+            665.68,
+            10.193
+          ],
+          [
+            -254.52,
+            674.442,
+            14.876
+          ],
+          34,
+          [
+            0.11,
+            -0.92,
+            1.33
+          ]
+        ],
+        [
+          "gail22-west-sash",
+          "Ground",
+          [
+            -260.4,
+            680.0,
+            10.514
+          ],
+          [
+            -255.82,
+            681.76,
+            14.144
+          ],
+          31,
+          [
+            -0.92,
+            -0.27,
+            1.31
+          ]
+        ]
+      ]
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uei5hNlzRSeaiTk_CRmpWg,115,8,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802544&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 서쪽 수목 뒤 보조 구도",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805317&pan=77&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "대장 재게시 주소와 준공 연도",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300104010002"
+      ],
+      [
+        "연속지적도 대지 대조",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "건물 외곽선",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135312.465,4497568.372,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495501&urlY=1088581&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "집품 주소·준공시점·구조 대조",
+        "2026-12-16 조회",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-401-2/q20be1"
+      ],
+      [
+        "카카오 남서 사선의 남측 반원 개구와 작은 두 창, 큰 아래창. 아래쪽 수목과 담장 뒤는 미확인",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805320&pan=64&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 서쪽의 낮은 수평 처마·수직 배관과 세로창 상하단. 전봇대가 돌출창 일부를 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805317&pan=94&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "numericDraft": {
+      "trianglesExcludingText": 18216,
+      "verticesExcludingText": 32812,
+      "facesExcludingText": 9044,
+      "groundVertices": 127,
+      "groundMinM": -0.953094,
+      "groundMaxM": -0.175815,
+      "baseEmbedM": 0.022,
+      "topM": 8.608471,
+      "minimumRoadSeparationM": 13.118956,
+      "nearestBuilding": "B_418",
+      "nearestSeparationM": 4.635168,
+      "maxProjectionM": 1.201,
+      "touchingGroundMaxProjectionM": 0.103,
+      "materials": [
+        "Alu",
+        "Blind",
+        "Clay",
+        "Concrete",
+        "Earth",
+        "Frame",
+        "Graphite",
+        "Obsidian",
+        "Ochre",
+        "Pane0",
+        "Pane1",
+        "Pane3",
+        "Sand",
+        "Shade",
+        "Smoked",
+        "Steel",
+        "Stone",
+        "Zinc"
+      ],
+      "letters": [],
+      "removedFromCurrentGLBTriangles": {
+        "Facade_Pane0": 8,
+        "Facade_Pane3": 14,
+        "Facade_Sand": 2,
+        "Facade_Shade": 8,
+        "Facade_Smoked": 8,
+        "Glazing_Smoked": 4,
+        "Glazing_Steel": 4,
+        "Trim_Alu": 16,
+        "Trim_Earth": 228,
+        "Trim_Frame": 168,
+        "Trim_Graphite": 12,
+        "Trim_PearlWhite": 12,
+        "Trim_Steel": 24,
+        "Trim_Stone": 12
+      },
+      "minimumTriangleAreaM2": 9.35e-05,
+      "degenerateTriangleCount": 0,
+      "limits": "r1 본체 좌표와 공용 GLB 지표를 이용한 수치 모의검사다. 접지 집계는 중복 모서리를 포함한다. 교체 삼각형 수는 공용 GLB에서 제거할 삼각형의 수다. Blender 글꼴·실제 렌더와 현장 실측은 별도다."
+    },
+    "obstacles": [],
+    "additionalStreetViews": [
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211802544&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "505acdf62a7fb42a1f8dc7edba4568a1a8bf59a908523f2e44ebb46325755e14",
+        "read": "북서쪽 돌출창·흰 하부, 위아래 작은 창과 중간 흰 가로틀을 둔 긴 창"
+      },
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805320&pan=64&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "0d3518c3be9780ffaa78a266ee008b1f016f8017e757b38c060c4fdfe08e54ca",
+        "read": "남서 사선의 남측 반원 개구와 작은 두 창, 큰 아래창. 아래쪽 수목과 담장 뒤는 미확인"
+      },
+      {
+        "viewed": "2026-12-17",
+        "captured": "2026-06",
+        "provider": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805317&pan=94&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "30be952d694c3796b836134c7012015e884a69edf53f0a0bdaa7fd0ee304627c",
+        "read": "서쪽의 낮은 수평 처마·수직 배관과 세로창 상하단. 전봇대가 돌출창 일부를 가림"
+      }
+    ]
+  }
+}

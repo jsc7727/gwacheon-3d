@@ -1,0 +1,240 @@
+{
+  "B_11931": {
+    "view": "찬우물로 24-6 동쪽의 상층 돌출부·유리창과 서쪽의 출입부",
+    "scope": "visible",
+    "date": "네이버 2026-04 기존 기록 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211801966&pan=291&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300100070008",
+    "sources": [
+      {
+        "url": "https://heyzip.kr/building/4129010300100070008",
+        "bytes": 68604,
+        "sha256": "fc5cdf4b195452325ea1ab00ac8887670fd7c18caa42dfc724dc4c6f0b0f5d69",
+        "reviewed": "2026-12-16"
+      }
+    ],
+    "otherViews": [
+      [
+        "네이버 거리뷰 기존 관찰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=KjkF4A-FZoNx1S-FtkOdYw,281,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211801966&pan=291&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 상부 박공형 돌출부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211801966&pan=291&tilt=-42&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 후면 출입부와 건물번호",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211801657&pan=107&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "갈현동 7-8 건축물대장 재게시",
+        "2026-09 집계",
+        "https://heyzip.kr/building/4129010300100070008"
+      ]
+    ],
+    "sign": "INTREE · 24-6",
+    "note": "동쪽은 가로로 긴 짙은 벽돌과 검은 격자 유리, 오른쪽 출입문, 테라스 난간과 흰색 소핏의 원형 조명, 상층 박공 모양 돌출부와 좌측 작은 창·우측 긴 창을 반영했다. 반대편 금속판의 INTREE와 건물번호를 대조했다. 공개 대장의 3층 면적 168.1㎡가 2층 182.8㎡보다 작다는 점은 층별 차이 확인에만 사용했다.",
+    "rearEvidence": "카카오 서측 영상에서 검은 유리문, 왼쪽 금속 상호판과 하단 번호판, 벽등, 굽은 수직면, 왼쪽 차량 공간을 일부 확인했다. 후퇴 거리와 안쪽 구조는 미확인이다.",
+    "limits": "벽돌 열 간격, 검은 격자 수, 돌출 깊이, 개별 층 높이와 조명 수, 남북 측면 창은 추정이다. 박공처럼 보이는 전면 가장자리만 재현하고 기존 대장 높이와 평지붕, 기단을 유지했다. 차량 공간과 테라스는 입면 깊이 차이로 표현했다. 통과 가능한 필로티나 실내를 구현하지 않았다. 상호는 촬영 시점의 글자이며 현재 사용 여부는 미확인이다.",
+    "estimatesM": {
+      "frontHeader": 3.45,
+      "terraceRailBase": 7.631,
+      "projectedSoffit": 9.207,
+      "projectedDepth": 1.043
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "동쪽 9.44m와 서쪽 6.14m 벽의 경사면에서 유리·기둥·문턱을 개별 보정했다.",
+      "limits": "기단 표고와 보행면 삼각망은 추정이다. 문턱·창턱과 실내외의 단차는 실측하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "동면 유리 하단과 돌출부·원형 조명, 박공 형태와 기존 지붕의 관계",
+        "서쪽 INTREE, 24-6 표지와 서측 통로의 가림 및 보행 간섭",
+        "미관찰 측면과 기존 기단 보존"
+      ],
+      "views": [
+        [
+          "intree-east",
+          "Ground",
+          [
+            259.35,
+            576.593,
+            10.3
+          ],
+          [
+            248.65,
+            579.06,
+            11.0
+          ],
+          18,
+          [
+            0.93,
+            -0.45,
+            1.35
+          ]
+        ],
+        [
+          "intree-west",
+          "Ground",
+          [
+            222.35,
+            584.18,
+            6.99
+          ],
+          [
+            228.55,
+            584.16,
+            7.27
+          ],
+          23,
+          [
+            -0.85,
+            0.27,
+            1.4
+          ]
+        ]
+      ]
+    }
+  },
+  "B_7564": {
+    "view": "찬우물로 30 나무와사람들 과천 본사 남동쪽 주면과 유리 모서리",
+    "scope": "visible",
+    "date": "네이버 2026-04 기존 기록 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211801621&pan=312&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.jeswood.com/shop/company.php",
+    "sources": [
+      {
+        "url": "https://www.jeswood.com/shop/company.php",
+        "bytes": 74585,
+        "sha256": "0be23a8204babc1201d6b7fa76e014e8318826178800f0c857499dd0521b19c0",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "url": "https://www.jeswood.com/shop/skin/responsive/images/year16_1.png",
+        "sha256": "ccee0231b07bfa47184e133db26d0fffaefb14de5dec517317849f3ac074ff8d",
+        "bytes": 143953,
+        "reviewed": "2026-12-16"
+      },
+      {
+        "url": "https://heyzip.kr/building/4129010300100110013",
+        "bytes": 68253,
+        "sha256": "44ebb8c950b17af41594aff553f27da9e8dd48961e729e14ba02c56a098e39c3",
+        "reviewed": "2026-12-16"
+      }
+    ],
+    "otherViews": [
+      [
+        "네이버 거리뷰 기존 관찰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=JBD6WfdwFcown-xAMDYo3Q,310,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211801621&pan=312&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "박공지붕 아래 모서리 유리와 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211801621&pan=285&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "회사 연혁 2016년 갈현동 이전 항목",
+        "촬영일 미확인",
+        "https://www.jeswood.com/shop/company.php"
+      ],
+      [
+        "갈현동 11-13 건축물대장 재게시",
+        "2026-09 집계",
+        "https://heyzip.kr/building/4129010300100110013"
+      ]
+    ],
+    "sign": "DUNN-EDWARDS PAINTS",
+    "note": "나무와사람들 공식 소개의 2016년 이전 사진과 카카오 2026년 6월 영상을 대조했다. 좌측 모서리의 2개 층 유리벽과 투명 차양, 저층의 붉은 혼합벽돌과 6열의 긴 창, 중간층의 흰 글자와 주황색 두께, 위층의 흰색과 녹색 두겁을 반영했다. 대장 경사스라브와 모형의 기존 지붕 정점을 유지했다.",
+    "rearEvidence": "남동쪽과 모서리 일부만 확인했다. 북서쪽 후면과 가려진 측면의 창·벽돌·홈통 배치는 추정이다.",
+    "limits": "창 비율, 글자 폭·서체·두께, 개별 벽돌과 측면 창 위치는 추정이다. 지붕 경사와 용마루 위치는 기존 근사값이고 대장 옥탑 19㎡의 위치는 확인하지 못했다. 사진 속 노란 벤치는 가정한 위치가 지도 도로와 겹쳐 보류했다. 회사 연혁에 사진 촬영일이 표시되지 않아 현재 외관 판단에는 6월 거리 영상을 우선했다.",
+    "estimatesM": {
+      "brickTop": 6.85,
+      "greenTrim": 0.198,
+      "signCenterZ": 3.282,
+      "canopyProjection": 1.319
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "남동쪽 20.34m의 유리 하단과 벽돌 창턱, 왼쪽 모서리의 유리문 하부를 지표면에 맞추었다.",
+      "limits": "기단 표고와 보행면 삼각망은 추정이다. 문턱·창턱과 실내외의 단차는 실측하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "두 색의 영문 표지와 창 사이 간격",
+        "대형 창턱과 코너 차양, 6열 창과 상부 녹색 띠",
+        "기존 경사 지붕과 맞닿는 이음부 및 가려진 후면"
+      ],
+      "views": [
+        [
+          "chanumul-showroom",
+          "Ground",
+          [
+            191.4,
+            509.6,
+            10.5
+          ],
+          [
+            185.63,
+            515.39,
+            11.45
+          ],
+          13,
+          [
+            0.72,
+            -0.8,
+            1.37
+          ]
+        ],
+        [
+          "chanumul-glass",
+          "Ground",
+          [
+            182.68,
+            500.75,
+            7.31
+          ],
+          [
+            178.79,
+            507.93,
+            8.83
+          ],
+          23,
+          [
+            0.53,
+            -0.93,
+            1.34
+          ]
+        ]
+      ]
+    }
+  }
+}

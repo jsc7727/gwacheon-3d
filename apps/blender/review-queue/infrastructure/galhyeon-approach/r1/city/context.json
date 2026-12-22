@@ -1,0 +1,1284 @@
+{
+  "span": "A1-A2-approach",
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "verifiedElevation": false,
+  "notNavigable": true,
+  "origin": [
+    198450,
+    534750
+  ],
+  "crs": "EPSG:5186",
+  "datumM": 55,
+  "sourceSHA256": "e6a59239067c50bbfcf686a4d74b37149596bb31555974ef3fa4fe1ad5b8044d",
+  "sourceContextSHA256": "060003b918c3a8bd0fe4d988a9a6e563b82360029282dfb57fb4ade259e6fee2",
+  "geometrySHA256": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+  "contextCode": "d005e63bf0dd30326e1304988f47647f369ba4d6d36fd1319ce28dca49ca630e",
+  "bridgeNodes": 6108,
+  "bodyCount": 435,
+  "partCount": 112,
+  "triangles": 125219,
+  "parts": [
+    {
+      "object": "GH_AP_0000_A1_Pavement_Left_Asphalt",
+      "segment": "A1",
+      "part": "A1_Pavement_Left",
+      "finish": "Asphalt",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 5.1283779498589865e-06,
+      "uvSHA256": "7fda394a6382295dea648ffe69774251e2357dccfd8d97f325d99bf1279f2129"
+    },
+    {
+      "object": "GH_AP_0001_A1_Subgrade_Left_Slab",
+      "segment": "A1",
+      "part": "A1_Subgrade_Left",
+      "finish": "Slab",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 5.1283779498589865e-06,
+      "uvSHA256": "4cc68da399707bc96e5ed88843d1873268245c0fde3232e549e0714383085eee"
+    },
+    {
+      "object": "GH_AP_0002_A1_Edge_Left_Slab",
+      "segment": "A1",
+      "part": "A1_Edge_Left",
+      "finish": "Slab",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.84491312136015e-06,
+      "uvSHA256": "4dbca8a02f3d9f2a0293e50aa7b843a37d0f575975b9002956bcc0e2fe462c0c"
+    },
+    {
+      "object": "GH_AP_0003_A1_Barrier_Left_Pale",
+      "segment": "A1",
+      "part": "A1_Barrier_Left",
+      "finish": "Pale",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.800581848485308e-06,
+      "uvSHA256": "106fbecc547890795086e9f415362869a45fd64366644be87339a2235efd584f"
+    },
+    {
+      "object": "GH_AP_0004_A1_BarrierCap_Left_Zinc",
+      "segment": "A1",
+      "part": "A1_BarrierCap_Left",
+      "finish": "Zinc",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 4.84491312136015e-06,
+      "uvSHA256": "e7e645215e54ee691251313df3aa4f30be8abcc38c94df2dc66c29affe3eb70f"
+    },
+    {
+      "object": "GH_AP_0005_A1_Pavement_Right_Asphalt",
+      "segment": "A1",
+      "part": "A1_Pavement_Right",
+      "finish": "Asphalt",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 5.242888335033058e-06,
+      "uvSHA256": "61af3fdc197ab2cc8a1641ee27e903ef2f37358b6631da29621a1db23eead6cf"
+    },
+    {
+      "object": "GH_AP_0006_A1_Subgrade_Right_Slab",
+      "segment": "A1",
+      "part": "A1_Subgrade_Right",
+      "finish": "Slab",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 5.242888335033058e-06,
+      "uvSHA256": "357ba6f0170344c221b09b5276aed1470c507a5fbb1ebb8054a793b787004632"
+    },
+    {
+      "object": "GH_AP_0007_A1_Edge_Right_Slab",
+      "segment": "A1",
+      "part": "A1_Edge_Right",
+      "finish": "Slab",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 5.242888335033058e-06,
+      "uvSHA256": "113430f525b2f09ab00bcadb4b94caadf2c788fd67fd1c87781fd6938bb0a0c3"
+    },
+    {
+      "object": "GH_AP_0008_A1_Barrier_Right_Pale",
+      "segment": "A1",
+      "part": "A1_Barrier_Right",
+      "finish": "Pale",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 5.409202174178063e-06,
+      "uvSHA256": "00a2b1f313bfd3890ef706736502f2b583b3d9c41aea3e182cadf4f5a53a24de"
+    },
+    {
+      "object": "GH_AP_0009_A1_BarrierCap_Right_Zinc",
+      "segment": "A1",
+      "part": "A1_BarrierCap_Right",
+      "finish": "Zinc",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 5.439130177364859e-06,
+      "uvSHA256": "e2fb966ab7750354f0c637daa0eb8f4891cb117a723d3c10ded8ad36c76752b8"
+    },
+    {
+      "object": "GH_AP_0010_A1_Median_Pale",
+      "segment": "A1",
+      "part": "A1_Median",
+      "finish": "Pale",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 5.405829483606794e-06,
+      "uvSHA256": "723b2e3636f55e53873235c9383746b1b04b3e20e913f18d63299883f6f3b2aa"
+    },
+    {
+      "object": "GH_AP_0011_A1_MedianTop_Steel",
+      "segment": "A1",
+      "part": "A1_MedianTop",
+      "finish": "Steel",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 4.995498329662951e-06,
+      "uvSHA256": "35d6f331cd56456722e906752c54da0f5f2963a3ce74e97747939304476ab9e3"
+    },
+    {
+      "object": "GH_AP_0012_A1_Lane_Left_Ochre",
+      "segment": "A1",
+      "part": "A1_Lane_Left",
+      "finish": "Ochre",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.826813096769911e-06,
+      "uvSHA256": "d6e2030e1137128c10024de52081bfa8b8cd42adc17e98964e89e1e7a30a6884"
+    },
+    {
+      "object": "GH_AP_0013_A1_Lane_Left_White",
+      "segment": "A1",
+      "part": "A1_Lane_Left",
+      "finish": "White",
+      "vertices": 60,
+      "triangles": 30,
+      "maxPlacementErrorM": 4.891379205673729e-06,
+      "uvSHA256": "5963b5d8edab12e896fa043c67474f5b7bd321e6dd9361a3a4f6c56d8241386f"
+    },
+    {
+      "object": "GH_AP_0014_A1_Lane_Right_Ochre",
+      "segment": "A1",
+      "part": "A1_Lane_Right",
+      "finish": "Ochre",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 5.211981545016897e-06,
+      "uvSHA256": "5ac2023f9602e854ab18fc9217d354ad3ca39745cf7fdc966bcd771a53f24f36"
+    },
+    {
+      "object": "GH_AP_0015_A1_Lane_Right_White",
+      "segment": "A1",
+      "part": "A1_Lane_Right",
+      "finish": "White",
+      "vertices": 60,
+      "triangles": 30,
+      "maxPlacementErrorM": 5.335510479653749e-06,
+      "uvSHA256": "a6cdd09fa178da739919d7f786d0285d29e45b93df5d8330bf449341a2e28fa1"
+    },
+    {
+      "object": "GH_AP_0016_A1_Noise_Left_Blue",
+      "segment": "A1",
+      "part": "A1_Noise_Left",
+      "finish": "Blue",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.855360543842835e-06,
+      "uvSHA256": "18905a9640cecd99a272281e86359ee023e9e16ffa2723ddddabdc69d5080f60"
+    },
+    {
+      "object": "GH_AP_0017_A1_Gasket_Left_Zinc",
+      "segment": "A1",
+      "part": "A1_Gasket_Left",
+      "finish": "Zinc",
+      "vertices": 1920,
+      "triangles": 960,
+      "maxPlacementErrorM": 4.842411954086856e-06,
+      "uvSHA256": "e145a25b5d46f9fe98d3cd1f46aa34f352f854b91d5c54f6e166743b28a18131"
+    },
+    {
+      "object": "GH_AP_0018_A1_Louvre_Left_Steel",
+      "segment": "A1",
+      "part": "A1_Louvre_Left",
+      "finish": "Steel",
+      "vertices": 3840,
+      "triangles": 1920,
+      "maxPlacementErrorM": 4.945193211369769e-06,
+      "uvSHA256": "272d7d14f18a82402655e006051a00b2697e383b79462f3355e6d9810c189dbd"
+    },
+    {
+      "object": "GH_AP_0019_A1_Noise_Left_Sky",
+      "segment": "A1",
+      "part": "A1_Noise_Left",
+      "finish": "Sky",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.855360543842835e-06,
+      "uvSHA256": "e66be5e0845f95dfc0a81cc4c69280d8ff624bcaf4d12cf15238bafc0243e7ac"
+    },
+    {
+      "object": "GH_AP_0020_A1_Noise_Left_Glass",
+      "segment": "A1",
+      "part": "A1_Noise_Left",
+      "finish": "Glass",
+      "vertices": 960,
+      "triangles": 480,
+      "maxPlacementErrorM": 4.812344002402824e-06,
+      "uvSHA256": "5355c1634008d7adfee62e1ee907f3d8cdd4143ba0655e9876522e8136529a55"
+    },
+    {
+      "object": "GH_AP_0021_A1_Eave_Left_Zinc",
+      "segment": "A1",
+      "part": "A1_Eave_Left",
+      "finish": "Zinc",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.693244420650444e-06,
+      "uvSHA256": "74c93ac3bb7f59388a2f839d8f7816f7fa3b7ffdbbdd13e956b135a4a1e8ae25"
+    },
+    {
+      "object": "GH_AP_0022_A1_SideRail_Left_Steel",
+      "segment": "A1",
+      "part": "A1_SideRail_Left",
+      "finish": "Steel",
+      "vertices": 720,
+      "triangles": 360,
+      "maxPlacementErrorM": 4.663785944103438e-06,
+      "uvSHA256": "78a8a546096cbd313c72eeb81e44039e49477460b47bb279d8987eca5113f272"
+    },
+    {
+      "object": "GH_AP_0023_A1_GlazedRoof_Left_Roof",
+      "segment": "A1",
+      "part": "A1_GlazedRoof_Left",
+      "finish": "Roof",
+      "vertices": 9600,
+      "triangles": 4800,
+      "maxPlacementErrorM": 5.419094236458477e-06,
+      "uvSHA256": "25ea60e61f2d942f6d2bf0fa48af4f528d27f995485d0cee7b5706dae3467cff"
+    },
+    {
+      "object": "GH_AP_0024_A1_Rafter_Left_Frame",
+      "segment": "A1",
+      "part": "A1_Rafter_Left",
+      "finish": "Frame",
+      "vertices": 28800,
+      "triangles": 14400,
+      "maxPlacementErrorM": 5.41629532335719e-06,
+      "uvSHA256": "c048bb5201c22e02d045f85d069da328cb04211f62e9c05e5c817221bc7fadfe"
+    },
+    {
+      "object": "GH_AP_0025_A1_Purlin_Left_Steel",
+      "segment": "A1",
+      "part": "A1_Purlin_Left",
+      "finish": "Steel",
+      "vertices": 4800,
+      "triangles": 2400,
+      "maxPlacementErrorM": 5.430858379895653e-06,
+      "uvSHA256": "2fc93de3791361f4048ac749e2d5ad17e5703a53b300597e5722651a1c1832cc"
+    },
+    {
+      "object": "GH_AP_0026_A1_ServiceRail_Left_Steel",
+      "segment": "A1",
+      "part": "A1_ServiceRail_Left",
+      "finish": "Steel",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.160950649951701e-06,
+      "uvSHA256": "aa0a04bd6acc90a4eb77f132b1f05052b2a611c9011b8af2f73b5159ddd9caa5"
+    },
+    {
+      "object": "GH_AP_0027_A1_Post_Left_Frame",
+      "segment": "A1",
+      "part": "A1_Post_Left",
+      "finish": "Frame",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.444401153908984e-06,
+      "uvSHA256": "e2e5e931cf0efeeaffe7ab586fc894f9516c61b8e4bfb05ae2cab753616b7f9f"
+    },
+    {
+      "object": "GH_AP_0028_A1_Post_Left_Zinc",
+      "segment": "A1",
+      "part": "A1_Post_Left",
+      "finish": "Zinc",
+      "vertices": 960,
+      "triangles": 480,
+      "maxPlacementErrorM": 5.161883848359139e-06,
+      "uvSHA256": "d394d734dc9fa2a55871c2d28474d0622febdf31c89fafe236c7969c70f5346e"
+    },
+    {
+      "object": "GH_AP_0029_A1_Foot_Left_Steel",
+      "segment": "A1",
+      "part": "A1_Foot_Left",
+      "finish": "Steel",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.032710419072828e-06,
+      "uvSHA256": "518c4bcd656a438324c9e7e02d8316567060d16131b00b60a3615db958096576"
+    },
+    {
+      "object": "GH_AP_0030_A1_Brace_Left_Frame",
+      "segment": "A1",
+      "part": "A1_Brace_Left",
+      "finish": "Frame",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.187992371702421e-06,
+      "uvSHA256": "719eee0a80b02bde9f553560a5e26ab0c27285842a5477fbcf0ca5a4563f059a"
+    },
+    {
+      "object": "GH_AP_0031_A1_Noise_Right_Blue",
+      "segment": "A1",
+      "part": "A1_Noise_Right",
+      "finish": "Blue",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.327191047399538e-06,
+      "uvSHA256": "05196340d2ec3f9903d9f169b4e6ca81cbb7f644b5ed9d66e1ebc37a47f3d9a4"
+    },
+    {
+      "object": "GH_AP_0032_A1_Gasket_Right_Zinc",
+      "segment": "A1",
+      "part": "A1_Gasket_Right",
+      "finish": "Zinc",
+      "vertices": 1920,
+      "triangles": 960,
+      "maxPlacementErrorM": 5.432812770322926e-06,
+      "uvSHA256": "33b4c5e7e0069674581340a9b346f91734dbe6b338c8fee2e9314f06ee0a8eb2"
+    },
+    {
+      "object": "GH_AP_0033_A1_Louvre_Right_Steel",
+      "segment": "A1",
+      "part": "A1_Louvre_Right",
+      "finish": "Steel",
+      "vertices": 3840,
+      "triangles": 1920,
+      "maxPlacementErrorM": 5.350642140911077e-06,
+      "uvSHA256": "a2c379b36d02bc23fbb7ab25d14dc8825837b0888ef221b652bd3af63bb9df1c"
+    },
+    {
+      "object": "GH_AP_0034_A1_Noise_Right_Sky",
+      "segment": "A1",
+      "part": "A1_Noise_Right",
+      "finish": "Sky",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.327191047399538e-06,
+      "uvSHA256": "6d77a1c9ef09a47e43aadc421cbe586287a37f6b71066cc2af4420f05211c3ae"
+    },
+    {
+      "object": "GH_AP_0035_A1_Noise_Right_Glass",
+      "segment": "A1",
+      "part": "A1_Noise_Right",
+      "finish": "Glass",
+      "vertices": 960,
+      "triangles": 480,
+      "maxPlacementErrorM": 5.39695582801869e-06,
+      "uvSHA256": "8ad7a6754646ab581fcf1306a001c61d91f95cd0331840a4763aacc97d5ec22d"
+    },
+    {
+      "object": "GH_AP_0036_A1_Eave_Right_Zinc",
+      "segment": "A1",
+      "part": "A1_Eave_Right",
+      "finish": "Zinc",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 5.355364692150033e-06,
+      "uvSHA256": "c53632438ba43bbd54bc5648564df6b5a36253a2fb1ba55f69139b3471df32eb"
+    },
+    {
+      "object": "GH_AP_0037_A1_SideRail_Right_Steel",
+      "segment": "A1",
+      "part": "A1_SideRail_Right",
+      "finish": "Steel",
+      "vertices": 720,
+      "triangles": 360,
+      "maxPlacementErrorM": 5.164114952549426e-06,
+      "uvSHA256": "f7b95be89065b09c52084451be016f33e752b2b8eddf353a427ac1bdb3fb95d7"
+    },
+    {
+      "object": "GH_AP_0038_A1_GlazedRoof_Right_Roof",
+      "segment": "A1",
+      "part": "A1_GlazedRoof_Right",
+      "finish": "Roof",
+      "vertices": 9600,
+      "triangles": 4800,
+      "maxPlacementErrorM": 5.439922688310617e-06,
+      "uvSHA256": "c1869873c1f2d444948ce6a54b959abd7cd43ebdc425c41b69d41c10b16cb3c0"
+    },
+    {
+      "object": "GH_AP_0039_A1_Rafter_Right_Frame",
+      "segment": "A1",
+      "part": "A1_Rafter_Right",
+      "finish": "Frame",
+      "vertices": 28800,
+      "triangles": 14400,
+      "maxPlacementErrorM": 5.445318095098628e-06,
+      "uvSHA256": "e6eac83aaf05f251bb4988fd38f96706c0e2d8c93408bfb9ce98ba91e22c2cdd"
+    },
+    {
+      "object": "GH_AP_0040_A1_Purlin_Right_Steel",
+      "segment": "A1",
+      "part": "A1_Purlin_Right",
+      "finish": "Steel",
+      "vertices": 4800,
+      "triangles": 2400,
+      "maxPlacementErrorM": 5.440438883397292e-06,
+      "uvSHA256": "57ca3695cf4ce7c6b77a28e4098d2b8cc447894e7b1de25300f63a6f41deb419"
+    },
+    {
+      "object": "GH_AP_0041_A1_ServiceRail_Right_Steel",
+      "segment": "A1",
+      "part": "A1_ServiceRail_Right",
+      "finish": "Steel",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.445525687264308e-06,
+      "uvSHA256": "f495be08f22a1456988812023545019e7d7348bd9b0a7d2c3929446ccbd421e9"
+    },
+    {
+      "object": "GH_AP_0042_A1_Post_Right_Frame",
+      "segment": "A1",
+      "part": "A1_Post_Right",
+      "finish": "Frame",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.421964772267529e-06,
+      "uvSHA256": "ec111ff8887861f0573f819cfa0cc8515a40fa2a7c801bae3109839249825f18"
+    },
+    {
+      "object": "GH_AP_0043_A1_Post_Right_Zinc",
+      "segment": "A1",
+      "part": "A1_Post_Right",
+      "finish": "Zinc",
+      "vertices": 960,
+      "triangles": 480,
+      "maxPlacementErrorM": 5.43403257324826e-06,
+      "uvSHA256": "a12fd1aec7406336b2b83c1df2c9bfc7deb73a04c957391b949c57cb6d1b4d12"
+    },
+    {
+      "object": "GH_AP_0044_A1_Foot_Right_Steel",
+      "segment": "A1",
+      "part": "A1_Foot_Right",
+      "finish": "Steel",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.402178715030459e-06,
+      "uvSHA256": "f21770094a91b28a562af0f301ab37b65e6994864d4f72905e80c432f735fd79"
+    },
+    {
+      "object": "GH_AP_0045_A1_Brace_Right_Frame",
+      "segment": "A1",
+      "part": "A1_Brace_Right",
+      "finish": "Frame",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.3909590178591316e-06,
+      "uvSHA256": "b204710d29466e511b22efe390aac747b5fc29f693e590caae60ccad18f93054"
+    },
+    {
+      "object": "GH_AP_0046_A1_Apron_A1Grey",
+      "segment": "A1",
+      "part": "A1_Apron",
+      "finish": "A1Grey",
+      "vertices": 21,
+      "triangles": 24,
+      "maxPlacementErrorM": 4.7097049105104816e-06,
+      "uvSHA256": "5fdd6049c72c8bec03db690af323e9eb6c61a5432f259df2388889332b001907"
+    },
+    {
+      "object": "GH_AP_0047_A1_Ribs_A1Rib",
+      "segment": "A1",
+      "part": "A1_Ribs",
+      "finish": "A1Rib",
+      "vertices": 966,
+      "triangles": 644,
+      "maxPlacementErrorM": 4.9631562433205545e-06,
+      "uvSHA256": "8cf4a6cbc83888676aac879c9a932cde5ec8c37cbaaac7bbf74ea3fc433a2783"
+    },
+    {
+      "object": "GH_AP_0048_A1_Joints_A1Joint",
+      "segment": "A1",
+      "part": "A1_Joints",
+      "finish": "A1Joint",
+      "vertices": 67,
+      "triangles": 66,
+      "maxPlacementErrorM": 4.960097498951654e-06,
+      "uvSHA256": "e234899ad2a838a31debb6a6890ebb4c7d8d60f280f97d8477f69c321f3ff0d1"
+    },
+    {
+      "object": "GH_AP_0049_A1_RightRound_A1Grass",
+      "segment": "A1",
+      "part": "A1_RightRound",
+      "finish": "A1Grass",
+      "vertices": 65,
+      "triangles": 94,
+      "maxPlacementErrorM": 4.7299353127527866e-06,
+      "uvSHA256": "8755e10fb1cd78ce5fbc959d1dcb0d067ad5177fa8a4230ea592d280e2f78ea5"
+    },
+    {
+      "object": "GH_AP_0050_A1_RightVerge_A1Grass",
+      "segment": "A1",
+      "part": "A1_RightVerge",
+      "finish": "A1Grass",
+      "vertices": 88,
+      "triangles": 121,
+      "maxPlacementErrorM": 6.385309575307474e-06,
+      "uvSHA256": "38b7c68d06522863b0a2e80dfc81cd9f07efb08e7e412f0369491beb778dfb59"
+    },
+    {
+      "object": "GH_AP_0051_A1_RightSeat_A1Soil",
+      "segment": "A1",
+      "part": "A1_RightSeat",
+      "finish": "A1Soil",
+      "vertices": 9,
+      "triangles": 8,
+      "maxPlacementErrorM": 4.703319348209334e-06,
+      "uvSHA256": "01ccf4b3d0faf024d6d3a1bd634326ab8259d01527d948eacca851848d14444d"
+    },
+    {
+      "object": "GH_AP_0052_A1_LeftFace_A1Verge",
+      "segment": "A1",
+      "part": "A1_LeftFace",
+      "finish": "A1Verge",
+      "vertices": 27,
+      "triangles": 32,
+      "maxPlacementErrorM": 4.9349403639098455e-06,
+      "uvSHA256": "bc1ea3f0733f5724de5a2f580e7d41875c36f3532c49c798eb2fff9552b67ecb"
+    },
+    {
+      "object": "GH_AP_0053_A1_LeftRound_A1Verge",
+      "segment": "A1",
+      "part": "A1_LeftRound",
+      "finish": "A1Verge",
+      "vertices": 67,
+      "triangles": 95,
+      "maxPlacementErrorM": 5.4380364531425585e-06,
+      "uvSHA256": "9269d79487cd2470e9c35d88cd8245df801bc5d36370ac6186b050efcb867f47"
+    },
+    {
+      "object": "GH_AP_0054_A1_LeftVerge_A1Verge",
+      "segment": "A1",
+      "part": "A1_LeftVerge",
+      "finish": "A1Verge",
+      "vertices": 65,
+      "triangles": 80,
+      "maxPlacementErrorM": 4.967107997799758e-06,
+      "uvSHA256": "169f51eba7983fbbf7be820eef96a571bc4dd98aceffd100dec7907e8acdc3f0"
+    },
+    {
+      "object": "GH_AP_0055_A1_LeftSeat_A1Soil",
+      "segment": "A1",
+      "part": "A1_LeftSeat",
+      "finish": "A1Soil",
+      "vertices": 12,
+      "triangles": 12,
+      "maxPlacementErrorM": 4.720740093944187e-06,
+      "uvSHA256": "13aa1ab895eefeae4c09ca941e06551b82f12dfd0fe50c92d8763a269070c637"
+    },
+    {
+      "object": "GH_AP_0056_A1_Tufts_A1Tuft",
+      "segment": "A1",
+      "part": "A1_Tufts",
+      "finish": "A1Tuft",
+      "vertices": 1542,
+      "triangles": 771,
+      "maxPlacementErrorM": 6.396661774488166e-06,
+      "uvSHA256": "99f098ebd205e5adf10be05e9b139cae23394ea25f1af3900f6061671c6d8a5e"
+    },
+    {
+      "object": "GH_AP_0057_A2_Pavement_Left_Asphalt",
+      "segment": "A2",
+      "part": "A2_Pavement_Left",
+      "finish": "Asphalt",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 4.558719751912577e-06,
+      "uvSHA256": "15782001580b834d8ac4d847b872e4d7e563c9e442cfb46a92b7abe77ccbd2fe"
+    },
+    {
+      "object": "GH_AP_0058_A2_Subgrade_Left_Slab",
+      "segment": "A2",
+      "part": "A2_Subgrade_Left",
+      "finish": "Slab",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 4.558719751912577e-06,
+      "uvSHA256": "4ff3a26bd40f2364e3d7b2c94cacc616143c7e1f3e1613209fd90f43e63b6884"
+    },
+    {
+      "object": "GH_AP_0059_A2_Edge_Left_Slab",
+      "segment": "A2",
+      "part": "A2_Edge_Left",
+      "finish": "Slab",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.349377547896438e-06,
+      "uvSHA256": "9eff947a9178e5f9ba1867d11819d05b56d488ea6737233117244763b558996c"
+    },
+    {
+      "object": "GH_AP_0060_A2_Barrier_Left_Pale",
+      "segment": "A2",
+      "part": "A2_Barrier_Left",
+      "finish": "Pale",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.5853895471736905e-06,
+      "uvSHA256": "0c23caab21e19fd169883ff3900fc4c93dd0509d9e29264eb90c7cd9e14c8016"
+    },
+    {
+      "object": "GH_AP_0061_A2_BarrierCap_Left_Zinc",
+      "segment": "A2",
+      "part": "A2_BarrierCap_Left",
+      "finish": "Zinc",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 4.578896778184571e-06,
+      "uvSHA256": "f99eb9b5419e764053899e4bd28c7babad8c477fdec694567c4732ff0eeec069"
+    },
+    {
+      "object": "GH_AP_0062_A2_Pavement_Right_Asphalt",
+      "segment": "A2",
+      "part": "A2_Pavement_Right",
+      "finish": "Asphalt",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 4.558719751912577e-06,
+      "uvSHA256": "2b42eebf04ec5bb4e9a78a3390dc81cb0097b1846bca2856a28b2c663cf9f231"
+    },
+    {
+      "object": "GH_AP_0063_A2_Subgrade_Right_Slab",
+      "segment": "A2",
+      "part": "A2_Subgrade_Right",
+      "finish": "Slab",
+      "vertices": 40,
+      "triangles": 20,
+      "maxPlacementErrorM": 4.558719751912577e-06,
+      "uvSHA256": "cabf7f579efd54749d3933a6b6c75d96b4a6e5267fb95c458b185b3c70ada83e"
+    },
+    {
+      "object": "GH_AP_0064_A2_Edge_Right_Slab",
+      "segment": "A2",
+      "part": "A2_Edge_Right",
+      "finish": "Slab",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.427932310591132e-06,
+      "uvSHA256": "9727a5993503ed3fa85f8226c63ab4120d63646596bae8c30c7d0d8421807ff6"
+    },
+    {
+      "object": "GH_AP_0065_A2_Barrier_Right_Pale",
+      "segment": "A2",
+      "part": "A2_Barrier_Right",
+      "finish": "Pale",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.974957732883922e-06,
+      "uvSHA256": "de68e19151e757d05ac6bfffe346267d24e11204eca036b90415b42c5294d118"
+    },
+    {
+      "object": "GH_AP_0066_A2_BarrierCap_Right_Zinc",
+      "segment": "A2",
+      "part": "A2_BarrierCap_Right",
+      "finish": "Zinc",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 4.701561579167901e-06,
+      "uvSHA256": "db11983319f212f129fa8d91a67f26a090c930b1c84acb202403f97ac6f6cb60"
+    },
+    {
+      "object": "GH_AP_0067_A2_Median_Pale",
+      "segment": "A2",
+      "part": "A2_Median",
+      "finish": "Pale",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 4.559230774248135e-06,
+      "uvSHA256": "73c56feb910cbdcdccd3e790fd8b251f4afc9674923d8e3fe38619809666bdd0"
+    },
+    {
+      "object": "GH_AP_0068_A2_MedianTop_Steel",
+      "segment": "A2",
+      "part": "A2_MedianTop",
+      "finish": "Steel",
+      "vertices": 120,
+      "triangles": 60,
+      "maxPlacementErrorM": 4.51483077767989e-06,
+      "uvSHA256": "cff56e6ff4fc638e3df89e27ea5018c35302b026a870d2e97cf033363188ae56"
+    },
+    {
+      "object": "GH_AP_0069_A2_Lane_Left_Ochre",
+      "segment": "A2",
+      "part": "A2_Lane_Left",
+      "finish": "Ochre",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.437399297785305e-06,
+      "uvSHA256": "958edf3c6ff9a5783768c0459c829f4c0b3baf8e8f0b7970d9fe9f2f43c0ed86"
+    },
+    {
+      "object": "GH_AP_0070_A2_Lane_Left_White",
+      "segment": "A2",
+      "part": "A2_Lane_Left",
+      "finish": "White",
+      "vertices": 60,
+      "triangles": 30,
+      "maxPlacementErrorM": 4.579740220833628e-06,
+      "uvSHA256": "8f5e36e847a08ead341490d58307ffc29f468bb8c27b48264fc80bef20e90c3d"
+    },
+    {
+      "object": "GH_AP_0071_A2_MedianBand_Left_Tint",
+      "segment": "A2",
+      "part": "A2_MedianBand_Left",
+      "finish": "Tint",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.486160491978808e-06,
+      "uvSHA256": "89494f53f1f55dd4f61559c87d2fd87c2424a7d73cc69de16562e35f85426f21"
+    },
+    {
+      "object": "GH_AP_0072_A2_Lane_Right_Ochre",
+      "segment": "A2",
+      "part": "A2_Lane_Right",
+      "finish": "Ochre",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.493450603604288e-06,
+      "uvSHA256": "0f977e7fef80548b42b05673ee2127a25756cb68ed0cea1e081ba9f0b932b4f2"
+    },
+    {
+      "object": "GH_AP_0073_A2_Lane_Right_White",
+      "segment": "A2",
+      "part": "A2_Lane_Right",
+      "finish": "White",
+      "vertices": 60,
+      "triangles": 30,
+      "maxPlacementErrorM": 4.970775989932008e-06,
+      "uvSHA256": "770f583e842fc7236f26249d5b26deaa7320ec1f9d8c2dbd5a457f44e3a3af74"
+    },
+    {
+      "object": "GH_AP_0074_A2_MedianBand_Right_Tint",
+      "segment": "A2",
+      "part": "A2_MedianBand_Right",
+      "finish": "Tint",
+      "vertices": 20,
+      "triangles": 10,
+      "maxPlacementErrorM": 4.435685696080327e-06,
+      "uvSHA256": "0b4ec5029c8f43e98559b6defc153b630966521d010512069f314c8c17c88596"
+    },
+    {
+      "object": "GH_AP_0075_A2_Noise_Left_Blue",
+      "segment": "A2",
+      "part": "A2_Noise_Left",
+      "finish": "Blue",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.568928886783397e-06,
+      "uvSHA256": "28a44f87e64997a810073120a98ae5dc27171451bc0695c4244d1de8089e0c82"
+    },
+    {
+      "object": "GH_AP_0076_A2_Gasket_Left_Zinc",
+      "segment": "A2",
+      "part": "A2_Gasket_Left",
+      "finish": "Zinc",
+      "vertices": 1920,
+      "triangles": 960,
+      "maxPlacementErrorM": 4.585159899761493e-06,
+      "uvSHA256": "4d0f658dab2941680414847b8195aa203eb7b3ef8397d4cf61876904f929c46f"
+    },
+    {
+      "object": "GH_AP_0077_A2_Louvre_Left_Steel",
+      "segment": "A2",
+      "part": "A2_Louvre_Left",
+      "finish": "Steel",
+      "vertices": 3840,
+      "triangles": 1920,
+      "maxPlacementErrorM": 4.517170452800201e-06,
+      "uvSHA256": "b4f68784acf60273a5b9950a721c5a769ab4ea0b1f4fe84e912a43157c2f454d"
+    },
+    {
+      "object": "GH_AP_0078_A2_Noise_Left_Sky",
+      "segment": "A2",
+      "part": "A2_Noise_Left",
+      "finish": "Sky",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.568928886783397e-06,
+      "uvSHA256": "a1c17e207e098bdb27c6358a8a930ed0c65f764b97d022b92cf1a3464a174eb7"
+    },
+    {
+      "object": "GH_AP_0079_A2_Noise_Left_Glass",
+      "segment": "A2",
+      "part": "A2_Noise_Left",
+      "finish": "Glass",
+      "vertices": 960,
+      "triangles": 480,
+      "maxPlacementErrorM": 4.568291217310616e-06,
+      "uvSHA256": "9d92d3cd881424ae82b68ed812122e1e000f795990e9d3832d29d6904fcca783"
+    },
+    {
+      "object": "GH_AP_0080_A2_Eave_Left_Zinc",
+      "segment": "A2",
+      "part": "A2_Eave_Left",
+      "finish": "Zinc",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.586665568240278e-06,
+      "uvSHA256": "9cd3c8254e9a3e90d69f97bbf06fd0438ef8d68fa75e846f6360ed4387d87096"
+    },
+    {
+      "object": "GH_AP_0081_A2_SideRail_Left_Steel",
+      "segment": "A2",
+      "part": "A2_SideRail_Left",
+      "finish": "Steel",
+      "vertices": 720,
+      "triangles": 360,
+      "maxPlacementErrorM": 4.557271154226328e-06,
+      "uvSHA256": "a02465016fb028377835cde4852cbe296be32abf76947a3b417cadceb687cf76"
+    },
+    {
+      "object": "GH_AP_0082_A2_GlazedRoof_Left_Roof",
+      "segment": "A2",
+      "part": "A2_GlazedRoof_Left",
+      "finish": "Roof",
+      "vertices": 9600,
+      "triangles": 4800,
+      "maxPlacementErrorM": 4.598858140525408e-06,
+      "uvSHA256": "fba189be8aa81fd5c0e91db0d0f67cee319b498e1e304302d9656bb7c45ce2a5"
+    },
+    {
+      "object": "GH_AP_0083_A2_Rafter_Left_Frame",
+      "segment": "A2",
+      "part": "A2_Rafter_Left",
+      "finish": "Frame",
+      "vertices": 28800,
+      "triangles": 14400,
+      "maxPlacementErrorM": 4.6041693622100865e-06,
+      "uvSHA256": "71c866970d303235071853d9cae67b37a8a8c69c6f5b39630fe21553885bf213"
+    },
+    {
+      "object": "GH_AP_0084_A2_Purlin_Left_Steel",
+      "segment": "A2",
+      "part": "A2_Purlin_Left",
+      "finish": "Steel",
+      "vertices": 4800,
+      "triangles": 2400,
+      "maxPlacementErrorM": 4.5880207721893385e-06,
+      "uvSHA256": "e2fdea6ee1248991508a2a8f28efe0e27227a0e6f7981b7f4771b0ce68e51e36"
+    },
+    {
+      "object": "GH_AP_0085_A2_ServiceRail_Left_Steel",
+      "segment": "A2",
+      "part": "A2_ServiceRail_Left",
+      "finish": "Steel",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.5770818246637646e-06,
+      "uvSHA256": "d4937e2f031becc3df4815b8389470efa2b3e8194170795357abc6494dc47462"
+    },
+    {
+      "object": "GH_AP_0086_A2_Post_Left_Frame",
+      "segment": "A2",
+      "part": "A2_Post_Left",
+      "finish": "Frame",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.532606169505016e-06,
+      "uvSHA256": "c4db812f9379656a49a067e9ce39d724d51d6d672bc58ef0289db59f79c20a09"
+    },
+    {
+      "object": "GH_AP_0087_A2_Post_Left_Zinc",
+      "segment": "A2",
+      "part": "A2_Post_Left",
+      "finish": "Zinc",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.5990429384801246e-06,
+      "uvSHA256": "ff84d0fe9f34f5a2d79ddea8f07c6c863a5f26b68e328ae100fa0c0e1658b0a5"
+    },
+    {
+      "object": "GH_AP_0088_A2_Foot_Left_Steel",
+      "segment": "A2",
+      "part": "A2_Foot_Left",
+      "finish": "Steel",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.571768499772588e-06,
+      "uvSHA256": "fd2ef5eae1577dc5b493bbb7f9870a76552b2f977fc0d25a3fd01a98a2a76822"
+    },
+    {
+      "object": "GH_AP_0089_A2_Brace_Left_Frame",
+      "segment": "A2",
+      "part": "A2_Brace_Left",
+      "finish": "Frame",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.579659730552521e-06,
+      "uvSHA256": "67052b9fa3bb627efd084697bc956ea71998f0f476ca4d1c8b20ea7805b00d7c"
+    },
+    {
+      "object": "GH_AP_0090_A2_Noise_Right_Blue",
+      "segment": "A2",
+      "part": "A2_Noise_Right",
+      "finish": "Blue",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.9937660833165864e-06,
+      "uvSHA256": "69c9f22ffb674482326529d0c50b5b073189921feb718bd4fdcc7451e4c05dec"
+    },
+    {
+      "object": "GH_AP_0091_A2_Gasket_Right_Zinc",
+      "segment": "A2",
+      "part": "A2_Gasket_Right",
+      "finish": "Zinc",
+      "vertices": 1920,
+      "triangles": 960,
+      "maxPlacementErrorM": 5.081974734366668e-06,
+      "uvSHA256": "1be2f644a02663bc9c04e28fccdba0ebc70abc06d076f2058a6926d7c5ce0409"
+    },
+    {
+      "object": "GH_AP_0092_A2_Louvre_Right_Steel",
+      "segment": "A2",
+      "part": "A2_Louvre_Right",
+      "finish": "Steel",
+      "vertices": 3840,
+      "triangles": 1920,
+      "maxPlacementErrorM": 5.0605470391928975e-06,
+      "uvSHA256": "bded76ae312ea4cd16a17e7fbdef8cdc7275551f18a4fe8f50a10a49810df8f7"
+    },
+    {
+      "object": "GH_AP_0093_A2_Noise_Right_Sky",
+      "segment": "A2",
+      "part": "A2_Noise_Right",
+      "finish": "Sky",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.9937660833165864e-06,
+      "uvSHA256": "bf98ad9a43292069e8c67015083f2f4846a2bf70c4738d5b3812a155a71047d0"
+    },
+    {
+      "object": "GH_AP_0094_A2_Noise_Right_Glass",
+      "segment": "A2",
+      "part": "A2_Noise_Right",
+      "finish": "Glass",
+      "vertices": 960,
+      "triangles": 480,
+      "maxPlacementErrorM": 5.037129483298486e-06,
+      "uvSHA256": "e714d3d07ee065c3eb80c718a7ea980929e26b8d451bf9b6f8a4bd9a01e667d2"
+    },
+    {
+      "object": "GH_AP_0095_A2_Eave_Right_Zinc",
+      "segment": "A2",
+      "part": "A2_Eave_Right",
+      "finish": "Zinc",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 4.828188878036599e-06,
+      "uvSHA256": "d09960570f0f0777c9217762cefc718480c0c885b127bebc09cda1175a1a2636"
+    },
+    {
+      "object": "GH_AP_0096_A2_SideRail_Right_Steel",
+      "segment": "A2",
+      "part": "A2_SideRail_Right",
+      "finish": "Steel",
+      "vertices": 720,
+      "triangles": 360,
+      "maxPlacementErrorM": 4.695840289059561e-06,
+      "uvSHA256": "34ff72ede79837d863bd06d6493b8c8d859917d285e952ad8c4a04b10b3f680d"
+    },
+    {
+      "object": "GH_AP_0097_A2_GlazedRoof_Right_Roof",
+      "segment": "A2",
+      "part": "A2_GlazedRoof_Right",
+      "finish": "Roof",
+      "vertices": 9600,
+      "triangles": 4800,
+      "maxPlacementErrorM": 5.06805906752561e-06,
+      "uvSHA256": "57ab414db1faf1dc3b7ed4d408e34136db1f6403c759a64e553e54c8e52dbfff"
+    },
+    {
+      "object": "GH_AP_0098_A2_Rafter_Right_Frame",
+      "segment": "A2",
+      "part": "A2_Rafter_Right",
+      "finish": "Frame",
+      "vertices": 28800,
+      "triangles": 14400,
+      "maxPlacementErrorM": 5.0786379119927005e-06,
+      "uvSHA256": "bb26f98c3d1926dc362d2e37209a9c472baa93f23896c3939d239e193ba4a08e"
+    },
+    {
+      "object": "GH_AP_0099_A2_Purlin_Right_Steel",
+      "segment": "A2",
+      "part": "A2_Purlin_Right",
+      "finish": "Steel",
+      "vertices": 4800,
+      "triangles": 2400,
+      "maxPlacementErrorM": 5.081215476820944e-06,
+      "uvSHA256": "9769e002760caa6cc44e886b0442829361d3babb308b53ea934c91bcc45e07e1"
+    },
+    {
+      "object": "GH_AP_0100_A2_ServiceRail_Right_Steel",
+      "segment": "A2",
+      "part": "A2_ServiceRail_Right",
+      "finish": "Steel",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 4.890414800229337e-06,
+      "uvSHA256": "adac967380c8ef10d76df488b53e8ab6b8d096c33e680649d94ba68523c57a80"
+    },
+    {
+      "object": "GH_AP_0101_A2_Post_Right_Frame",
+      "segment": "A2",
+      "part": "A2_Post_Right",
+      "finish": "Frame",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 5.031204580063786e-06,
+      "uvSHA256": "480ea2e6be8231a18f865cad0b82ed605516448e92ba181880ebddea1fc6e4ec"
+    },
+    {
+      "object": "GH_AP_0102_A2_Post_Right_Zinc",
+      "segment": "A2",
+      "part": "A2_Post_Right",
+      "finish": "Zinc",
+      "vertices": 480,
+      "triangles": 240,
+      "maxPlacementErrorM": 5.0341664064035285e-06,
+      "uvSHA256": "7cc48d27e648ef1b20f71d761932b26784fdefa0988545e2d4a02a78616aac0f"
+    },
+    {
+      "object": "GH_AP_0103_A2_Foot_Right_Steel",
+      "segment": "A2",
+      "part": "A2_Foot_Right",
+      "finish": "Steel",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 5.0799602604456595e-06,
+      "uvSHA256": "2a4b1fba8c40b5784e1a472684fa5c2c4531dda63a24561416f79a46c60e88c5"
+    },
+    {
+      "object": "GH_AP_0104_A2_Brace_Right_Frame",
+      "segment": "A2",
+      "part": "A2_Brace_Right",
+      "finish": "Frame",
+      "vertices": 240,
+      "triangles": 120,
+      "maxPlacementErrorM": 5.033461604853073e-06,
+      "uvSHA256": "ae7bc5d6547bb97ffab25ae3d4b3f5396e27bf24ae8c0106cc5ebc54dd3896fd"
+    },
+    {
+      "object": "GH_AP_0105_A2_LowerFacing_BankJoint_BankJoint",
+      "segment": "A2",
+      "part": "A2_LowerFacing_BankJoint",
+      "finish": "BankJoint",
+      "vertices": 32,
+      "triangles": 48,
+      "maxPlacementErrorM": 4.9296134534415614e-06,
+      "uvSHA256": "d502e637c5ce479c4e70847f6d000a8959dfa20175c34106edba996850a46400"
+    },
+    {
+      "object": "GH_AP_0106_A2_LowerFacing_BankCool_BankCool",
+      "segment": "A2",
+      "part": "A2_LowerFacing_BankCool",
+      "finish": "BankCool",
+      "vertices": 904,
+      "triangles": 1356,
+      "maxPlacementErrorM": 4.722042888261058e-06,
+      "uvSHA256": "37949dbd08c3dafadec095f0c71e35119a024aecd233c1ef3f0ba2f7553ec904"
+    },
+    {
+      "object": "GH_AP_0107_A2_LowerFacing_BankStone_BankStone",
+      "segment": "A2",
+      "part": "A2_LowerFacing_BankStone",
+      "finish": "BankStone",
+      "vertices": 1256,
+      "triangles": 1884,
+      "maxPlacementErrorM": 4.722042888261058e-06,
+      "uvSHA256": "102cdf41442ee75e84438cb6e05185eeec9caad370661f8b9c2179caa99eb666"
+    },
+    {
+      "object": "GH_AP_0108_A2_LowerFacing_BankPale_BankPale",
+      "segment": "A2",
+      "part": "A2_LowerFacing_BankPale",
+      "finish": "BankPale",
+      "vertices": 880,
+      "triangles": 1320,
+      "maxPlacementErrorM": 4.722042888261058e-06,
+      "uvSHA256": "ba1ed6772b9bb50e85e88eea22eee1f2aca018739dd4c8d118dc199b9fef9265"
+    },
+    {
+      "object": "GH_AP_0109_A2_Apron_BankSoil_BankSoil",
+      "segment": "A2",
+      "part": "A2_Apron_BankSoil",
+      "finish": "BankSoil",
+      "vertices": 2366,
+      "triangles": 4728,
+      "maxPlacementErrorM": 5.082132588540844e-06,
+      "uvSHA256": "e6c49c4e6390a5eaa68d777581cd37a35afee6de482c535a47105e0a182198ab"
+    },
+    {
+      "object": "GH_AP_0110_A2_ApronTurf_BankGrass_BankGrass",
+      "segment": "A2",
+      "part": "A2_ApronTurf_BankGrass",
+      "finish": "BankGrass",
+      "vertices": 1638,
+      "triangles": 3268,
+      "maxPlacementErrorM": 5.082132588540844e-06,
+      "uvSHA256": "4ef13424b76e58d5b3684668eaae0d3029d005fcdbec6c50d8484adfce5a7a60"
+    },
+    {
+      "object": "GH_AP_0111_A2_ApronTurf_BankMoss_BankMoss",
+      "segment": "A2",
+      "part": "A2_ApronTurf_BankMoss",
+      "finish": "BankMoss",
+      "vertices": 546,
+      "triangles": 1088,
+      "maxPlacementErrorM": 5.0812107019737596e-06,
+      "uvSHA256": "69180cd71000ba7328239923f591dd1f1ab3fe7324dc18bce4fc587ccd9c7a9b"
+    }
+  ],
+  "protectedMeshes": {
+    "bridge": {
+      "nodes": 6108,
+      "sha256": "69836659e980d98b7f15ec38714d540613c22eea0f32eaaf66172f4815fdd67c"
+    },
+    "buildings": {
+      "nodes": 10331,
+      "sha256": "9d26d77f3f28889daa47ed4ac4ddaa752c6db6a03310bdef4734d6f77ba0e5cb"
+    },
+    "other": {
+      "nodes": 75,
+      "sha256": "fe701da21aca35ad474d8f91ddae0c818343cb1318cc6f6c008a622940ef4829"
+    },
+    "trees": {
+      "nodes": 17,
+      "sha256": "32640274fccd0fc17de10bea033de41905c113d71869c7351b0808051bc55209"
+    },
+    "groundAndWater": {
+      "nodes": 9,
+      "sha256": "3c658090d8ae44522e0035539191b07ef47a83d83c73145a748afad10f6edeed"
+    },
+    "roads": {
+      "nodes": 28,
+      "sha256": "56a78200e48bc282653a7674c3f72a8c8593eba0a39ffae9e11a6fb9791c993b"
+    }
+  },
+  "terminalPlanes": {
+    "A1": {
+      "start": [
+        -410.490962305,
+        -70.632064237
+      ],
+      "end": [
+        -431.234749434,
+        -56.681058591
+      ],
+      "near": [
+        -0.902961102505108,
+        0.42972229097727715
+      ],
+      "far": [
+        -0.8165257866935078,
+        0.5773089637833005
+      ],
+      "across": [
+        -0.577308964,
+        -0.816525787
+      ],
+      "distanceM": 25.0
+    },
+    "A2": {
+      "start": [
+        35.426158098,
+        -362.114841775
+      ],
+      "end": [
+        56.312642844,
+        -375.853518628
+      ],
+      "near": [
+        0.9215716752584294,
+        -0.3882082525673199
+      ],
+      "far": [
+        0.8376941970871964,
+        -0.5461395720568482
+      ],
+      "across": [
+        -0.546139572,
+        -0.837694197
+      ],
+      "distanceM": 25.0
+    }
+  },
+  "cartography": {
+    "Highway_Cover": {
+      "before": 1440,
+      "after": 1361,
+      "unchanged": 1331,
+      "ends": {
+        "A1": {
+          "removedOrSplit": 57,
+          "newFaces": 15,
+          "maxCutRoundingM": 2.4335402871500378e-05
+        },
+        "A2": {
+          "removedOrSplit": 52,
+          "newFaces": 15,
+          "maxCutRoundingM": 7.4336642574834855e-06
+        }
+      },
+      "uvSHA256": "5bc46be3d581cb5e7774ecdf93b6e5c8a0f9b2c9dfe0137ec3e54e2cf59c0b3e"
+    },
+    "Highway_Alu": {
+      "before": 1141,
+      "after": 1090,
+      "unchanged": 1077,
+      "ends": {
+        "A1": {
+          "removedOrSplit": 33,
+          "newFaces": 6,
+          "maxCutRoundingM": 1.9447247003867574e-05
+        },
+        "A2": {
+          "removedOrSplit": 31,
+          "newFaces": 7,
+          "maxCutRoundingM": 5.745803768775204e-06
+        }
+      },
+      "uvSHA256": "8e8da59a4304495d56fefcdea4d7c21e540ba0ec4247e2c80a8d81254c4188a4"
+    }
+  },
+  "overlaySHA256": {
+    "Highway_Cover": [
+      "2170247b4b94065e536a113ce1d48391d9e88de2efeb3f47fdf8aaaa3a82ea35",
+      "b704391a55e486a37534549bc326b242434d3e1aabbfc66c32a2b0be0bc75a33",
+      "5bc46be3d581cb5e7774ecdf93b6e5c8a0f9b2c9dfe0137ec3e54e2cf59c0b3e"
+    ],
+    "Highway_Alu": [
+      "c71b93dfe0b36b428c2867fd58c404df2966651fcae6edda56c54f95b5a6cf29",
+      "4d4106ba795f2ad9c6f39a30e3a8e7b271340095b707423e9d613a3ae64dcaef",
+      "8e8da59a4304495d56fefcdea4d7c21e540ba0ec4247e2c80a8d81254c4188a4"
+    ]
+  },
+  "trialOnlyTreeHold": [],
+  "hold": [
+    "P3_Right_Column",
+    "P5_Left_Column",
+    "P5_Right_Column",
+    "P6_Left_Column",
+    "P12_Right_Column"
+  ],
+  "riverPathConflictsKept": [
+    "P3_Right_Column",
+    "P12_Right_Column"
+  ],
+  "scope": "Two estimated approach studies. No route update, approval or public import.",
+  "packedSHA256": "97b62c0ada9ed621fb92c475cdb038a7891e22383dd52a56597d277a9dd3a456",
+  "glb": "Galhyeon-approach.glb",
+  "glbSHA256": "b453a94d30dbc2c822c07525518e4854dc2117d4375d4785b5354da2c1e2df90"
+}

@@ -1,0 +1,660 @@
+{
+  "B_472": {
+    "view": "가일로 56 전시동의 정원 쪽 석재 박공과 아치 현관, 남쪽 문자·원창, 서쪽 주차 마당",
+    "scope": "visible",
+    "date": "카카오 2026-06 · 네이버 2026-04(r1) · 방문 사진 게시 2026-04~11(촬영일 미상)",
+    "url": "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=-4&zoom=3&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://omgwacheon.com/ko/visit",
+    "sign": "OPERA MUSEUM",
+    "note": "가일로 56 주동을 전시동으로 대조했다. 동쪽 정원에서 석재 박공벽과 원창, 왼쪽 세로창 둘과 흰 두 줄 글자, 오른쪽 큰 창과 갈색 차양, 두 원기둥이 받친 둥근 현관 덮개와 외부 계단을 확인했다. 남측에는 미색 벽돌과 돌 띠, 원창 아래 창 셋과 왼쪽 창 위 돌출 영문을 반영했다. 서쪽 두 줄 돌띠와 어두운 창 2+1칸, 붉은 표식의 보이는 부분과 주차부를 거리 화면에 맞췄다.",
+    "limits": "도면·측량값이 없는 입면 각부의 크기와 분할, 석재 톤, 상호 서체·깊이, 아치·계단·테라스와 두 지붕의 교차 위치 및 높이는 추정이다. 동·남은 정원 사진과 도형의 대응 방향이며 촬영 좌표가 없다. 북측과 남쪽 수목 뒤, 서쪽 전경에 가린 부분과 작은 영문은 미확인이다. 계단과 현관은 내부 통행을 허용하지 않는다. 수목·가구·실내·안내판·설비를 추가하지 않았다.",
+    "rearEvidence": "가일로 48 B_471 교육동의 삼각 유리창 두 곳과 54 B_12411의 붉은 벽돌·유리는 별개다. 정원 사진에서 전시동·교육동과 두 갈래 안내판, 전시동의 남동 모서리와 같은 탑을 식별했다. 카카오 서쪽 거리 화면만으로는 전시동의 정원 입구를 볼 수 없다. 북측은 원래 추정 표현을 유지한다.",
+    "roofPhoto": "남측 경사 슬라브와 기존 Roof_Zinc를 유지하고 동쪽 박공 두 사면은 원래 동쪽 경사면과 만나는 선까지 Detail로 표현했다. 연청색 반원통 지붕과 가는 테두리, 받침은 정원 사진으로 확인했다. 투광재의 종류와 실제 투명도는 미확인이며 Pane2 색으로 표현했다. 서측의 겹처마와 녹색 난간은 r1 별도 표현을 유지했다. 서·동 두 돌출부의 연결 구조는 미확인이다.",
+    "gis": {
+      "register": "110811056",
+      "pnu": "4129010300103880001",
+      "address": "가일로 56",
+      "centroidEPSG5186": [
+        198182.387,
+        535202.996
+      ],
+      "floors": 3,
+      "height": 10.5,
+      "groundM": 58.2609,
+      "areaM2": 189.91,
+      "registeredLotM2": 640.0,
+      "cadastralLotM2": 552.571171,
+      "insideLotRatio": 0.977271102,
+      "edgeVertexIds": [
+        13,
+        12
+      ],
+      "streetEdge": [
+        [
+          -275.261,
+          460.458
+        ],
+        [
+          -272.914,
+          445.13
+        ]
+      ],
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "limits": "건물 원도형의 약 2.27%는 지적 경계를 벗어난다. 두 GIS 원본과 기단 좌표는 그대로 유지했다. 가일로 48 갈현동 387-1의 2층 대장과 54번지의 앞 건물은 대조에서 분리했다.",
+      "visibleEdges": {
+        "west": [
+          13,
+          12
+        ],
+        "south": [
+          12,
+          9
+        ],
+        "east": [
+          9,
+          8
+        ]
+      },
+      "originEPSG5186": [
+        198450,
+        534750
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "relativeRangeM": [
+        -0.50435,
+        0.02941
+      ],
+      "basis": "기단 표고 58.2609m, 기준면 55m 유지. 외장과 테라스 및 계단 옆면을 지표에서 22mm 매입한다. 서·남·동 767회 표본 범위는 기존 도시 GLB 지표 기준이다. 계단 하단선의 최고 지표 위 0.972m에 수평 테라스를 둔다.",
+      "limits": "모형 지표와 원기단 사이의 높이 차이다. 현장 실측과 입구 높이 검증을 거치지 않았다."
+    },
+    "estimatesM": {
+      "bandHeights": [
+        2.697,
+        5.481
+      ],
+      "centerWindowWidth": 1.882,
+      "upperWindowHeight": 1.423,
+      "centerPierWidth": 0.394,
+      "canopyDepth": 0.881,
+      "towerWidth": 3.995,
+      "towerDepth": 2.835,
+      "roofRailLength": 6.426,
+      "eastTerraceDepth": 2.42,
+      "eastStairWidth": 3.36,
+      "eastStairRun": 1.65,
+      "eastRiser": 0.162,
+      "eastCanopyDepth": 2.473,
+      "eastGablePeak": 10.071,
+      "eastBarrelPeak": 10.441,
+      "southOculusRadius": 0.581,
+      "eastOculusRadius": 0.464
+    },
+    "otherViews": [
+      [
+        "서측 마당의 저층과 층간 석재 띠",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 상단의 돌출부·처마·난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 보완 촬영점의 마당 안쪽 주동",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uKkapU1vuQKI9M7ad6xYGA,102,7,90,0,0,Float"
+      ],
+      [
+        "앞 건물 54 표지와 벽돌 유리면으로 가린 남측 시야",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805400&pan=28&tilt=3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남측의 첫 촬영점 · 앞 건물로 주동 확인 보류",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=5366MhYJYlhDQhfldYsgsQ,23,4,90,0,0,Float"
+      ],
+      [
+        "오페라박물관 과천 공식 관람 안내 · 가일로 56과 관람객 주차장",
+        "2026-12-16 열람",
+        "https://omgwacheon.com/ko/visit"
+      ],
+      [
+        "공식 개관 공지 · 2025년 10월 18일 개관 안내",
+        "2025-10-17",
+        "https://omgwacheon.com/ko/notices/17"
+      ],
+      [
+        "과천시의 야외정원 행사 공지 · 정원 위치·경계는 미확정",
+        "2026-05-08",
+        "https://www.gccity.go.kr/gcapp/bbs/view.do?bIdx=192028&mId=0101000000&ptIdx=111"
+      ],
+      [
+        "박물관 홈페이지 소개 영상은 전시 위주여서 외장 치수 근거에서 제외",
+        "2026-12-16 열람",
+        "https://omgwacheon.com/ko"
+      ],
+      [
+        "가일로 56의 대장 재게시 · 지상 3층과 전시장 용도 대조",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300103880001"
+      ],
+      [
+        "가일로 48 동명 2층 건물의 대장 재게시 · 이 주동에서 제외",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300103870001"
+      ],
+      [
+        "지도 위치 대조용 네이버 위성지도",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135289.675,4497278.717,18,0,0,1,dh"
+      ],
+      [
+        "지도 위치 대조용 카카오 스카이뷰",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495456&urlY=1088007&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "과천시 새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "서측 주차부와 층별 창 대조 1",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=7&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 주차부와 층별 창 대조 2",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=-4&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 주차부와 층별 창 대조 3",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=7&zoom=3&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 주차부와 층별 창 대조 4",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=-4&zoom=3&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "정원에서 왼쪽 전시동과 오른쪽 교육동을 분리",
+        "2026-04-01 게시",
+        "https://m.blog.naver.com/jinlove3749/224230576550"
+      ],
+      [
+        "동측 유리 위 흰 영문, 반원통 지붕과 아치 하부",
+        "2026-05-14 게시",
+        "https://m.blog.naver.com/rchyna/224285546538"
+      ],
+      [
+        "갈림길의 전시 관람과 매표소 안내를 분리",
+        "2026-05-14 게시",
+        "https://m.blog.naver.com/rchyna/224285546538"
+      ],
+      [
+        "남측 원창과 창 셋, 돌출 영문 두 줄, 모서리와 원통형 지붕",
+        "2026-09-20 게시",
+        "https://m.blog.naver.com/aramo555/224417608986"
+      ],
+      [
+        "남동 모서리와 두 박공, 서쪽의 붉은 벽돌 별동",
+        "2026-11-13 게시",
+        "https://m.blog.naver.com/mklmkl1/224464849206"
+      ],
+      [
+        "교육동의 두 삼각 유리창은 전시동에서 제외",
+        "2026-06-29 게시",
+        "https://m.blog.naver.com/gccity_blog/224330811248"
+      ],
+      [
+        "계단과 난간을 대조하되 붉은 차양 사진과 갈색 차양 사진의 선후 관계는 미확인",
+        "2026-06-19 게시",
+        "https://m.blog.naver.com/u-meta/224320882481"
+      ]
+    ],
+    "obstacles": [
+      [
+        [
+          -259.44459,
+          447.37956
+        ],
+        [
+          -255.41413,
+          448.01342
+        ],
+        [
+          -255.93614,
+          451.33263
+        ],
+        [
+          -257.5661,
+          451.07629
+        ],
+        [
+          -258.75304,
+          458.62352
+        ],
+        [
+          -261.15354,
+          458.246
+        ]
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "정원 입구 원기둥·아치, 갈색 차양과 유리의 간격, 계단 양옆 지면 침투와 장애물 대조",
+        "박공 양쪽 원창과 남측의 창 셋·글자, 동측 세로창과 흰 글자가 틀과 겹치는지 확인",
+        "원래 Zinc 지붕과 두 사면의 접합부 및 반원통 탑 맞물림, 북측 가림과 서측 겹처마 대조",
+        "주차 마당의 두 층 창과 붉은 표식, 동·남 식재 가림을 보행 눈높이에서 확인",
+        "opera-south 시선은 높이 미확인 가일로 52의 평면 도형 B_474·B_475를 지나므로 실제 지상 시야의 증거에서 제외한다. 남동 사선과 방문 사진으로 함께 비교한다."
+      ],
+      "views": [
+        [
+          "opera-west",
+          "Ground",
+          [
+            -291,
+            459,
+            5.91
+          ],
+          [
+            -274.09,
+            452.79,
+            7.81
+          ],
+          26,
+          [
+            -0.9,
+            0.22,
+            1.38
+          ]
+        ],
+        [
+          "opera-yard",
+          "Ground",
+          [
+            -280.97,
+            451.49,
+            4.17
+          ],
+          [
+            -274.11,
+            452.54,
+            4.71
+          ],
+          20,
+          [
+            -0.78,
+            -0.46,
+            1.21
+          ]
+        ],
+        [
+          "opera-brick",
+          "Ground",
+          [
+            -283.7,
+            456.13,
+            8.08
+          ],
+          [
+            -274.84,
+            457.49,
+            8.25
+          ],
+          29,
+          [
+            -0.95,
+            0.17,
+            1.24
+          ]
+        ],
+        [
+          "opera-canopy",
+          "Ground",
+          [
+            -279.2,
+            450.2,
+            4.18
+          ],
+          [
+            -273.48,
+            448.59,
+            5.24
+          ],
+          23,
+          [
+            -0.89,
+            -0.43,
+            1.17
+          ]
+        ],
+        [
+          "opera-roof",
+          "Ground",
+          [
+            -282.28,
+            453.46,
+            15.76
+          ],
+          [
+            -273.67,
+            454.78,
+            12.47
+          ],
+          29,
+          [
+            -0.81,
+            0.28,
+            1.34
+          ]
+        ],
+        [
+          "opera-road",
+          "Ground",
+          [
+            -314.29,
+            462.85,
+            3.7
+          ],
+          [
+            -274.09,
+            452.79,
+            7.31
+          ],
+          47,
+          [
+            -0.9,
+            0.17,
+            1.25
+          ]
+        ],
+        [
+          "opera-garden",
+          "Ground",
+          [
+            -243.1,
+            455.4,
+            6.1
+          ],
+          [
+            -260.1,
+            452.88,
+            8.34
+          ],
+          26,
+          [
+            0.92,
+            0.17,
+            1.34
+          ]
+        ],
+        [
+          "opera-arch",
+          "Ground",
+          [
+            -251.3,
+            448.6,
+            4.92
+          ],
+          [
+            -259.7,
+            449.1,
+            6.45
+          ],
+          23,
+          [
+            0.83,
+            -0.21,
+            1.18
+          ]
+        ],
+        [
+          "opera-south",
+          "Ground",
+          [
+            -265.44,
+            433.1,
+            10.6
+          ],
+          [
+            -266.15,
+            446.1,
+            10.05
+          ],
+          23,
+          [
+            0.22,
+            -0.91,
+            1.29
+          ]
+        ],
+        [
+          "opera-corner",
+          "Ground",
+          [
+            -248.4,
+            438.1,
+            6.4
+          ],
+          [
+            -261.51,
+            449.5,
+            8.76
+          ],
+          24,
+          [
+            0.68,
+            -0.66,
+            1.3
+          ]
+        ],
+        [
+          "opera-lantern",
+          "Ground",
+          [
+            -252.1,
+            445.4,
+            17.78
+          ],
+          [
+            -262.41,
+            450.66,
+            12.74
+          ],
+          28,
+          [
+            0.71,
+            -0.63,
+            1.3
+          ]
+        ]
+      ]
+    },
+    "webSnapshots": [
+      {
+        "url": "https://omgwacheon.com/ko/visit",
+        "sha256": "d80d5d6b7b06f876cdd19cd5b89af1279a1f98d8b9149e99c9540e968be6fcc7"
+      },
+      {
+        "url": "https://omgwacheon.com/ko/notices/17",
+        "sha256": "2f700be4960a9aa06ec597063e491d6321b35b1cec2a6605c3522c777c09701c"
+      },
+      {
+        "url": "https://www.gccity.go.kr/gcapp/bbs/view.do?bIdx=192028&mId=0101000000&ptIdx=111",
+        "sha256": "2e6da627b7842784e7185fb1a36816a310cbf18cc321f1f358cfe372cf156ce5"
+      },
+      {
+        "url": "https://omgwacheon.com/ko",
+        "sha256": "655e59864f23ca39921db69b0f4993e9b909fde8e9d36c3e613282faaee37abf"
+      },
+      {
+        "url": "https://heyzip.kr/building/4129010300103880001",
+        "sha256": "fe5f54bb7b692729b8da99685bf9e4be5a961c17e3d99fecd1c17c91b250a57a"
+      },
+      {
+        "url": "https://heyzip.kr/building/4129010300103870001",
+        "sha256": "dcb2bcf98e2ecf721b4668de0115ab14ceb6ddf2e040fc0dd9e1a19f97cd5dc3"
+      },
+      {
+        "url": "https://omgwacheon.com/ko/visit",
+        "sha256": "836ece7941c0d41837c88f59b9b0a3c142733e77d9fc4552cf70188bae803037",
+        "retrieved": "2026-12-17"
+      },
+      {
+        "url": "https://omgwacheon.com/ko/notices/17",
+        "sha256": "65f9b421f1bb7e9f3498a70b90f56c6fec2114b384591596c2ac9e9725d8f508",
+        "retrieved": "2026-12-17"
+      },
+      {
+        "url": "https://www.gccity.go.kr/gcapp/bbs/view.do?bIdx=192028&mId=0101000000&ptIdx=111",
+        "sha256": "b4122188df2eadfb81850f2cd8d154ab214fee5d243827cd5b4299f82b1000de",
+        "retrieved": "2026-12-17"
+      }
+    ],
+    "obstacleKinds": [
+      "정원 현관 계단·테라스"
+    ],
+    "obstacleBasis": "동측 9→8 면을 기준으로 테라스와 계단을 한 개의 L자 외곽으로 잡고 건물에 1cm 물렸다. 32.274㎡ 추정치다. 길 안내 연결과 출입구 지정은 보류한다.",
+    "roadviewEvidence": [
+      {
+        "url": "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=7&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "capture": "2026-06",
+        "sha256": "6f5f7ab67aaa54b350c0b0995a30d7d2352549cf85c98a2a91ecb24b42de9d27"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=-4&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "capture": "2026-06",
+        "sha256": "6ced2ae4384c870e8e3b9e1ee45603b1675732d29c4cb6e3c51499c9894912e2"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=7&zoom=3&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "capture": "2026-06",
+        "sha256": "fe582fe54a1fee48cd7288e870deb1ab321e03fd6ef79ba5e448a32fbad39e93"
+      },
+      {
+        "url": "https://map.kakao.com/?panoid=1211805385&pan=100&tilt=-4&zoom=3&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "capture": "2026-06",
+        "sha256": "41e934ec0cc9c6c9a785d42fbd488f93779c95be17cb15efabaf756aa7422b86"
+      }
+    ],
+    "fieldPhotos": [
+      {
+        "url": "https://m.blog.naver.com/jinlove3749/224230576550",
+        "published": "2026-04-01",
+        "capture": null,
+        "imageIndex": 2,
+        "pageSHA256": "b16426062df7a30aeed31e2dc4ba384ba95e93716dc3f12b214551c242f676e0",
+        "imageSHA256": "a03ba58f9ea3d324604038ef927cf30e0a0d20679e93b606c9d8e3f341beafd7",
+        "note": "정원에서 왼쪽 전시동과 오른쪽 교육동을 분리"
+      },
+      {
+        "url": "https://m.blog.naver.com/jinlove3749/224230576550",
+        "published": "2026-04-01",
+        "capture": null,
+        "imageIndex": 3,
+        "pageSHA256": "b16426062df7a30aeed31e2dc4ba384ba95e93716dc3f12b214551c242f676e0",
+        "imageSHA256": "41d02f6a68675cdc3577e6a2be20a3a72dde95c9aad821c230c5b42ec2a47f81",
+        "note": "동측 석재·원창과 아치, 기둥과 현관 계단, 갈색 차양"
+      },
+      {
+        "url": "https://m.blog.naver.com/jinlove3749/224230576550",
+        "published": "2026-04-01",
+        "capture": null,
+        "imageIndex": 27,
+        "pageSHA256": "b16426062df7a30aeed31e2dc4ba384ba95e93716dc3f12b214551c242f676e0",
+        "imageSHA256": "8ae3643dac10342769fbf3bbd52beb9a45a9677919fd9d4c79d4c25d600dd1dd",
+        "note": "테라스 석재 난간과 원형 장식, 창 앞의 이동 가구는 제외"
+      },
+      {
+        "url": "https://m.blog.naver.com/rchyna/224285546538",
+        "published": "2026-05-14",
+        "capture": null,
+        "imageIndex": 1,
+        "pageSHA256": "a6468c636cbe10e243217af4c04549e0325c7303dcd53eaa25623ed5828155ec",
+        "imageSHA256": "886510c7a1014196c39313ed546a449c2e49d23f75ab8c828cbff2fa5f7fe456",
+        "note": "동측 유리 위 흰 영문, 반원통 지붕과 아치 하부"
+      },
+      {
+        "url": "https://m.blog.naver.com/rchyna/224285546538",
+        "published": "2026-05-14",
+        "capture": null,
+        "imageIndex": 3,
+        "pageSHA256": "a6468c636cbe10e243217af4c04549e0325c7303dcd53eaa25623ed5828155ec",
+        "imageSHA256": "286c9aa4133c68991f78869efdb6948c545013a1e83d7440707d690163b2a5f4",
+        "note": "갈림길의 전시 관람과 매표소 안내를 분리"
+      },
+      {
+        "url": "https://m.blog.naver.com/aramo555/224417608986",
+        "published": "2026-09-20",
+        "capture": null,
+        "imageIndex": 7,
+        "pageSHA256": "dd8fda7d12e40d562bfffd4a9952a0d0a29637f0236fad2001b76317795d295c",
+        "imageSHA256": "f5ad896285f3454a1f0a775034c524c8b74f606ab07696d414cd721c12b4204b",
+        "note": "남측 원창과 창 셋, 돌출 영문 두 줄, 모서리와 원통형 지붕"
+      },
+      {
+        "url": "https://m.blog.naver.com/mklmkl1/224464849206",
+        "published": "2026-11-13",
+        "capture": null,
+        "imageIndex": 2,
+        "pageSHA256": "435fa31bf0974b4580540b480318348c1abea972ab00ce8b1a4a531cca540660",
+        "imageSHA256": "b67cc8a914cd7c305b3e93284f6b8cf4d090931b2dbdb866161f8acdc6cf2eff",
+        "note": "남동 모서리와 두 박공, 서쪽의 붉은 벽돌 별동"
+      },
+      {
+        "url": "https://m.blog.naver.com/gccity_blog/224330811248",
+        "published": "2026-06-29",
+        "capture": null,
+        "imageIndex": 10,
+        "pageSHA256": "fa5b7bbf104e1d7c506a1067b72f3c8d0f5a3a4a20a197e4deab591ad6b5c19b",
+        "imageSHA256": "29349d432272bd9387056f99279ab6d0acd378ac5ece95a4f32a3159f2cdb830",
+        "note": "교육동의 두 삼각 유리창은 전시동에서 제외"
+      },
+      {
+        "url": "https://m.blog.naver.com/u-meta/224320882481",
+        "published": "2026-06-19",
+        "capture": null,
+        "imageIndex": 3,
+        "pageSHA256": "23306b3b5eba07025a20353e09dcc036c5e281e0a04a71afd6e066de5cb89593",
+        "imageSHA256": "9910400c6bc213c045de126aa390633ab4aa00f497af649883aba16801df6fa6",
+        "note": "계단과 난간을 대조하되 붉은 차양 사진과 갈색 차양 사진의 선후 관계는 미확인"
+      }
+    ],
+    "parentDraft": {
+      "batch": "20261216-avenue",
+      "revision": "r1",
+      "sha256": {
+        "B_472.blend": "ea30f1642312bc7ce4b5b8db23321be50b321c4e94356e3920b66a1ce8fbf559",
+        "queue.json": "e6ad45a6b271baab40774f8673456061ad67c4388f43490c9d8391cd889a0d9e",
+        "sources/gail_opera.py": "6579b14918194c51bcb010a83355c8be1213a53533a49425d9f0e7657ab196c8",
+        "sources/gail-opera-review.json": "3f6924a8f4ca20825f82d882e746695194748faa89fb11ddd89c374bc5581c07",
+        "sources/GwacheonSigns.ttf": "9bfaed8e40092d17dcbbcdd9a5c0b983ea9ef2e9ee3277293ac329dffcc7b78f"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@gc/gis",
+  "private": true,
+  "scripts": {
+    "gis": "uv run --locked prepare.py && uv run --locked roof_plan.py",
+    "navigation": "uv run --locked walk.py && uv run --locked navigation.py",
+    "terrain": "uv run terrain.py && uv run --locked gardens.py",
+    "gardens": "uv run --locked gardens.py"
+  }
+}

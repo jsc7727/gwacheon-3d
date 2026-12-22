@@ -1,0 +1,202 @@
+{
+  "asOf": "2026-12-16",
+  "source": "RDL_TREE_PS",
+  "applied": false,
+  "approved": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "sourceTrees": 33,
+  "treeMeshGroup": {
+    "nodes": 17,
+    "vertices": 153368,
+    "faces": 244480,
+    "sha256": "f1f24d2ddbbe613fe8b7ae3a854b176a3c27d3ac78b8e6977e9777be12447d8c"
+  },
+  "roadOutsidePaving": [
+    {
+      "id": 105469,
+      "localXY": [
+        -202.37,
+        -166.63
+      ],
+      "xy5186": [
+        198247.63,
+        534583.37
+      ],
+      "road": "과천대로",
+      "axisM": 1.652,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.837,
+      "underCartographicCover": false
+    },
+    {
+      "id": 106639,
+      "localXY": [
+        -220.76,
+        -240.1
+      ],
+      "xy5186": [
+        198229.24,
+        534509.9
+      ],
+      "road": "과천대로",
+      "axisM": 1.422,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.677,
+      "underCartographicCover": false
+    },
+    {
+      "id": 105482,
+      "localXY": [
+        -218.92,
+        -230.4
+      ],
+      "xy5186": [
+        198231.08,
+        534519.6
+      ],
+      "road": "과천대로",
+      "axisM": 1.628,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.825,
+      "underCartographicCover": false
+    },
+    {
+      "id": 105480,
+      "localXY": [
+        -216.86,
+        -221.71
+      ],
+      "xy5186": [
+        198233.14,
+        534528.29
+      ],
+      "road": "과천대로",
+      "axisM": 1.41,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.663,
+      "underCartographicCover": true
+    },
+    {
+      "id": 105477,
+      "localXY": [
+        -214.46,
+        -211.35
+      ],
+      "xy5186": [
+        198235.54,
+        534538.65
+      ],
+      "road": "과천대로",
+      "axisM": 1.204,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.827,
+      "underCartographicCover": true
+    },
+    {
+      "id": 105475,
+      "localXY": [
+        -212.27,
+        -202.93
+      ],
+      "xy5186": [
+        198237.73,
+        534547.07
+      ],
+      "road": "과천대로",
+      "axisM": 1.066,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.727,
+      "underCartographicCover": true
+    },
+    {
+      "id": 105474,
+      "localXY": [
+        -209.75,
+        -192.9
+      ],
+      "xy5186": [
+        198240.25,
+        534557.1
+      ],
+      "road": "과천대로",
+      "axisM": 1.435,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.695,
+      "underCartographicCover": true
+    },
+    {
+      "id": 105472,
+      "localXY": [
+        -205.25,
+        -177.19
+      ],
+      "xy5186": [
+        198244.75,
+        534572.81
+      ],
+      "road": "과천대로",
+      "axisM": 1.482,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 20.756,
+      "underCartographicCover": false
+    },
+    {
+      "id": 104325,
+      "localXY": [
+        -181.48,
+        -190.48
+      ],
+      "xy5186": [
+        198268.52,
+        534559.52
+      ],
+      "road": null,
+      "axisM": null,
+      "priorDecision": null,
+      "driveEdgeDistanceM": 0.55,
+      "underCartographicCover": false
+    },
+    {
+      "id": 104324,
+      "localXY": [
+        -178.37,
+        -180.24
+      ],
+      "xy5186": [
+        198271.63,
+        534569.76
+      ],
+      "road": "과천대로6길",
+      "axisM": 0.789,
+      "priorDecision": "retain-review",
+      "driveEdgeDistanceM": 1.411,
+      "underCartographicCover": false
+    }
+  ],
+  "mainAxisCount": 8,
+  "centrelineRangeM": [
+    1.066,
+    1.652
+  ],
+  "sourcesSHA256": {
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/context.json": "8e470730ab11f857850d1e45e43d649599b82bad6ad333082fc0f5c5ffe54b73",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/city/context.json": "060003b918c3a8bd0fe4d988a9a6e563b82360029282dfb57fb4ade259e6fee2",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/city/renders/j104.png": "fdc8172da6ca812dfbb66375a3c2ad834c0419f34ecc1d1e8e700da2c264d572",
+    "packages/gis/fixture-review.json": "713daf7b498fa4e2f3f8ed9375817aa938af1fb3d1ad7e0345ca984eff5bef9a",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/assets/walk.json": "969bb8dbf2c2e7f1f603587e40f2d6d2f860eec869bef1817581933ff93866e3",
+    "packages/gis/galhyeon-p6-review.json": "69ac43eb2051e85253d386962195c3ee939fb4c23a03a0543c03b3def5341b59",
+    "packages/gis/source/15129912.zip": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1"
+  },
+  "review": [
+    "J104 렌더에서 수목이 황색 선 사이로 보인다. 차도와 보도의 평면 차집합, 가로수 원점과 충돌 기둥을 대조했다.",
+    "가로수 33개 중 열 점이 보도 밖 차도 도형 안에 있다. 이 가운데 여덟 점은 과천대로의 중앙 식재열 후보이며 나머지 두 점은 측면 별도 판독 대상이다.",
+    "네이버 2026년 4월 suObD3grhdTLIu9v3bn6bA 244°와 카카오 2026년 6월 1211728510 245°·1211728521 337°는 P6 공사 중 촬영이다. 중앙분리대 폭과 개별 수목의 잔존 여부를 확정하지 못했다.",
+    "중앙부 도로의 준공 후 보도·식수대 경계, 차선과 수목을 다시 대조한다. 10개 모두 원래 좌표와 보행 충돌을 유지했다."
+  ]
+}

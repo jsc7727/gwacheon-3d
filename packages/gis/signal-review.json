@@ -1,0 +1,508 @@
+{
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "sources": {
+    "15129910": {
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "date": "2026-02-04",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    "15145144": {
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    "15145195": {
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    "15129912": {
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "date": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    }
+  },
+  "notice": "2026년 12월 검토. J는 도로명 중심선의 교차·근접 후보이며 신호 존재 여부와 별개다. 회색 및 노란 기둥, 횡단 표시 등 관찰 범위는 observed 참조. 신호 개수, 지주·등 위치, 방향, 길이, 색상 상태, 지반, 횡단 폭과 배치는 도로 형상에 맞춘 표현용 추정이며 실제 통행·신호 운영 정보가 아니다.",
+  "approachFormat": "[TL_SPRD_MANAGE.RDS_MAN_NO, 교차점에서 바깥을 보는 북 기준 시계방향 도, 도로축을 따른 추정 이격 m]",
+  "classes": {
+    "main": "과천대로",
+    "major": "폭 20m 이상 도로",
+    "local": "이면도로",
+    "off": "차도면에서 2m 초과 이격",
+    "joint": "분기 방향 2개 이하",
+    "grade": "입체 교차 가능성"
+  },
+  "reviews": {
+    "J02": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211798432",
+      "pan": 45.4,
+      "url": "https://map.kakao.com/?panoid=1211798432&pan=45.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "삼각 교통섬 두 곳 주위 회색 신호등 여러 개와 횡단보도. 도로 정비로 공공 좌표와 차이 있음.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          199,
+          226,
+          32
+        ],
+        [
+          199,
+          86,
+          55
+        ]
+      ]
+    },
+    "J05": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211729328",
+      "pan": 42.8,
+      "url": "https://map.kakao.com/?panoid=1211729328&pan=42.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "갈현동주민센터앞 J04·J05 과천대로 양방향 회색 차량등과 보행등. 측면의 기존 횡단면 100423·100424는 별도.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          199,
+          43,
+          28
+        ],
+        [
+          199,
+          223,
+          28
+        ]
+      ],
+      "center": [
+        192.526,
+        409.069
+      ]
+    },
+    "J06": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211804064",
+      "pan": 115.7,
+      "url": "https://map.kakao.com/?panoid=1211804064&pan=115.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "사거리 전방 회색 차량 4구, 보행등과 횡단보도.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          199,
+          32,
+          21
+        ],
+        [
+          199,
+          212,
+          21
+        ],
+        [
+          1664,
+          114,
+          32
+        ],
+        [
+          1656,
+          299,
+          32
+        ]
+      ]
+    },
+    "J13": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805203",
+      "pan": 11.4,
+      "url": "https://map.kakao.com/?panoid=1211805203&pan=11.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "흰 횡단보도와 보행등, 회색 4구 차량등.",
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1656,
+          9,
+          11
+        ],
+        [
+          1656,
+          189,
+          11
+        ],
+        [
+          1658,
+          107,
+          15
+        ],
+        [
+          1658,
+          287,
+          15
+        ]
+      ]
+    },
+    "J14": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211802793",
+      "pan": 106.6,
+      "url": "https://map.kakao.com/?panoid=1211802793&pan=106.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "흰 횡단보도, 회색 4구 차량등과 보행등. 7다길 동남동 106도는 도로 경계 647을 따르고, 2019년 옛 도로 571과 겹치는 남측 기둥 위치는 보류.",
+      "singleEdge": {
+        "1659": 647
+      },
+      "color": "white",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1656,
+          9,
+          11
+        ],
+        [
+          1659,
+          106,
+          16
+        ]
+      ]
+    },
+    "J16": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211888028",
+      "pan": 4.9,
+      "url": "https://map.kakao.com/?panoid=1211888028&pan=4.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥, 4구 차량등과 보행 표시.",
+      "color": "yellow",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1667,
+          0,
+          14
+        ],
+        [
+          1665,
+          181,
+          14
+        ],
+        [
+          1666,
+          90,
+          15
+        ],
+        [
+          1666,
+          270,
+          15
+        ]
+      ]
+    },
+    "J22": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211804107",
+      "pan": 108.2,
+      "url": "https://map.kakao.com/?panoid=1211804107&pan=108.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥과 차량 4구. 보행등 형상은 미확인.",
+      "color": "yellow",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1664,
+          111,
+          15
+        ],
+        [
+          1664,
+          294,
+          15
+        ],
+        [
+          1637,
+          209,
+          20
+        ]
+      ]
+    },
+    "J24": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211804143",
+      "pan": 111.0,
+      "url": "https://map.kakao.com/?panoid=1211804143&pan=111.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "트럭 너머로 회색 차량 신호등. 횡단면과 보행등은 보류.",
+      "color": "white",
+      "lenses": 4,
+      "walk": false,
+      "approaches": [
+        [
+          1664,
+          291,
+          15
+        ]
+      ]
+    },
+    "J27": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211808571",
+      "pan": 208.2,
+      "url": "https://map.kakao.com/?panoid=1211808571&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥, 4구 차량등과 보행 표시. 대각선 횡단은 미확인.",
+      "color": "yellow",
+      "lenses": 4,
+      "walk": true,
+      "approaches": [
+        [
+          1665,
+          27,
+          21
+        ],
+        [
+          1664,
+          114,
+          17
+        ],
+        [
+          1634,
+          208,
+          21
+        ],
+        [
+          1664,
+          290,
+          24
+        ]
+      ]
+    },
+    "J38": {
+      "source": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211808621",
+      "pan": 208.2,
+      "url": "https://map.kakao.com/?panoid=1211808621&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "observed": "노란 횡단보도·기둥, 3구 차량등과 보행등.",
+      "color": "yellow",
+      "lenses": 3,
+      "walk": true,
+      "approaches": [
+        [
+          1634,
+          28,
+          11
+        ],
+        [
+          1634,
+          208,
+          11
+        ],
+        [
+          1652,
+          298,
+          16
+        ]
+      ]
+    },
+    "S12": {
+      "source": "과천시 공지·네이버 위성지도",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2585&mId=0301140000",
+      "aerial": [
+        "https://map.naver.com/p?c=14136261.233,4497328.140,17,0,0,1,dh",
+        "https://map.naver.com/p?c=14136261.229,4497362.238,17,0,0,1,dh"
+      ],
+      "observed": "과천대로12가길 S1·S2 사이 횡단보도 신호등 가동 공지. 위성에서 횡단면 두 곳 대조. 각 기둥과 등기구 형식은 추정. 대로 합류부는 보류.",
+      "center": [
+        505.0,
+        505.5
+      ],
+      "color": "white",
+      "lenses": 3,
+      "walk": true,
+      "approaches": [
+        [
+          1667,
+          0,
+          13.5
+        ],
+        [
+          1667,
+          180,
+          13.5
+        ]
+      ]
+    }
+  },
+  "controllerNote": "TRL_TRSN_PS 17점 모두 SGN000, SGN_CNT=0, FTF_IDN=0. 종류·개수·제어기 연결 미상. TRL_SICT_PS 세 점은 제어기 위치 자료로만 기록.",
+  "inventoryNote": "TRL_PDCR_AS의 roadOverlap은 도로 보완 뒤 차도 도형과 겹치는 면적 비율이다. TRL_TRSN_PS의 edgeM은 가장 가까운 차도 경계까지의 거리이며 음수는 차도 내부를 뜻한다. mapped는 모델에 원좌표를 채택한 경우다. 등기구 형식과 현재 작동 여부의 확인을 뜻하지 않는다.",
+  "junctions": [
+    {"id": "J01", "xy": [504.141, 623.673], "roads": ["과천대로", "과천대로12가길"], "roadIds": [199, 1667], "kind": "main", "status": "hold", "roadview": "https://map.kakao.com/link/roadview/37.41773292,126.98818537"},
+    {"id": "J02", "xy": [399.215, 610.009], "roads": ["과천대로", "중앙로", "찬우물로"], "roadIds": [199, 200, 192], "kind": "main", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41760967,126.98700009"},
+    {"id": "J03", "xy": [245.512, 462.303], "roads": ["과천대로", "찬우물로"], "roadIds": [199, 194], "kind": "main", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41627862,126.98526403"},
+    {"id": "J04", "xy": [199.093, 416.038], "roads": ["과천대로", "과천대로12길"], "roadIds": [199, 1666], "kind": "main", "status": "with-J05", "roadview": "https://map.kakao.com/link/roadview/37.41586169,126.98473975"},
+    {"id": "J05", "xy": [185.958, 402.099], "roads": ["과천대로", "가일로"], "roadIds": [199, 30], "kind": "main", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41573608,126.98459140"},
+    {"id": "J06", "xy": [-94.152, 72.268], "roads": ["과천대로", "과천대로8길", "과천대로7길"], "roadIds": [199, 1664, 1656], "kind": "main", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41276378,126.98142793"},
+    {"id": "J07", "xy": [-161.433, -57.635], "roads": ["과천대로", "삼현로", "벌말로"], "roadIds": [199, 246, 29], "kind": "main", "status": "public-point-only", "roadview": "https://map.kakao.com/link/roadview/37.41159321,126.98066824"},
+    {"id": "J08", "xy": [-199.931, -164.148], "roads": ["과천대로", "과천대로5길", "과천대로6길"], "roadIds": [199, 1635, 1636], "kind": "main", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41063343,126.98023363"},
+    {"id": "J09", "xy": [-274.924, -511.469], "roads": ["과천대로", "과천대로1길", "과천대로2길"], "roadIds": [199, 1631, 1634], "kind": "main", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40750386,126.97938740"},
+    {"id": "J10", "xy": [-317.198, -713.264], "roads": ["과천대로", "재경길"], "roadIds": [199, 59], "kind": "main", "status": "hold", "roadview": "https://map.kakao.com/link/roadview/37.40568556,126.97891043"},
+    {"id": "J11", "xy": [-476.942, 670.18], "roads": ["과천대로7길", "과천대로7나길"], "roadIds": [1656, 1673], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41815033,126.97710236"},
+    {"id": "J12", "xy": [387.508, 613.659], "roads": ["중앙로", "찬우물로"], "roadIds": [200, 192], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41764255,126.98686783"},
+    {"id": "J13", "xy": [-497.166, 547.244], "roads": ["과천대로7길", "과천대로7나길"], "roadIds": [1656, 1658], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41704260,126.97687424"},
+    {"id": "J14", "xy": [-517.522, 423.503], "roads": ["과천대로7길", "과천대로7다길"], "roadIds": [1656, 1659], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41592763,126.97664463"},
+    {"id": "J15", "xy": [504.93, 418.671], "roads": ["과천대로12가길", "과천대로12나길"], "roadIds": [1667, 1668], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41588582,126.98819458"},
+    {"id": "J16", "xy": [505.566, 341.446], "roads": ["과천대로8가길", "과천대로12가길", "과천대로12길"], "roadIds": [1665, 1667, 1666], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41519000,126.98820187"},
+    {"id": "J17", "xy": [-440.548, 264.907], "roads": ["과천대로7길", "벌말로"], "roadIds": [1656, 29], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41449882,126.97751458"},
+    {"id": "J18", "xy": [-367.765, 224.091], "roads": ["과천대로7길", "과천대로7나길"], "roadIds": [1656, 1672, 1658], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41413122,126.97833685"},
+    {"id": "J19", "xy": [-222.811, 142.803], "roads": ["과천대로7길", "과천대로7가길"], "roadIds": [1656, 1657], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41339908,126.97997445"},
+    {"id": "J20", "xy": [-171.908, 114.256], "roads": ["과천대로7길", "과천대로5길"], "roadIds": [1656, 1635], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41314197,126.98054952"},
+    {"id": "J21", "xy": [-23.035, 40.692], "roads": ["과천대로8길"], "roadIds": [1664, 1675], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41247940,126.98223133"},
+    {"id": "J22", "xy": [37.678, 13.736], "roads": ["과천대로8길", "과천대로6가길"], "roadIds": [1664, 1637], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41223662,126.98291719"},
+    {"id": "J23", "xy": [-224.772, 4.371], "roads": ["과천대로5길", "벌말로"], "roadIds": [1635, 29], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41215178,126.97995264"},
+    {"id": "J24", "xy": [142.007, -25.663], "roads": ["과천대로8길", "과천대로6길"], "roadIds": [1664, 1636], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41188180,126.98409573"},
+    {"id": "J25", "xy": [129.265, -50.105], "roads": ["과천대로6길", "과천대로6나길"], "roadIds": [1636, 1651], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41166155,126.98395185"},
+    {"id": "J26", "xy": [339.435, -98.501], "roads": ["과천대로8길", "샛말로"], "roadIds": [1664, 58], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41122579,126.98632594"},
+    {"id": "J27", "xy": [352.236, -103.222], "roads": ["과천대로8길", "과천대로2길", "과천대로8가길"], "roadIds": [1664, 1634, 1665], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.41118327,126.98647054"},
+    {"id": "J28", "xy": [101.157, -103.852], "roads": ["과천대로6길", "과천대로6마길"], "roadIds": [1636, 1654], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41117723,126.98363445"},
+    {"id": "J29", "xy": [-26.753, -104.706], "roads": ["과천대로6가길", "과천대로8길"], "roadIds": [1637, 1675], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41116933,126.98218964"},
+    {"id": "J30", "xy": [-250.447, -131.538], "roads": ["과천대로5길", "삼현로"], "roadIds": [1635, 246], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41092716,126.97966295"},
+    {"id": "J31", "xy": [80.142, -144.037], "roads": ["과천대로6길", "과천대로6나길"], "roadIds": [1636, 1651], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41081513,126.98339716"},
+    {"id": "J32", "xy": [53.599, -194.79], "roads": ["과천대로6길", "과천대로6라길"], "roadIds": [1636, 1653], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41035779,126.98309745"},
+    {"id": "J33", "xy": [296.595, -207.159], "roads": ["과천대로2길", "과천대로6마길"], "roadIds": [1634, 1654], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41024670,126.98584221"},
+    {"id": "J34", "xy": [34.511, -231.29], "roads": ["과천대로6길", "과천대로6다길"], "roadIds": [1636, 1652], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41002888,126.98288191"},
+    {"id": "J35", "xy": [-97.824, -235.102], "roads": ["과천대로6가길", "과천대로6길"], "roadIds": [1637, 1636], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40999432,126.98138714"},
+    {"id": "J36", "xy": [-62.847, -258.513], "roads": ["과천대로6길", "과천대로6나길"], "roadIds": [1636, 1651], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40978344,126.98178227"},
+    {"id": "J37", "xy": [14.963, -268.67], "roads": ["과천대로6길", "과천대로6라길"], "roadIds": [1636, 1653], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40969205,126.98266118"},
+    {"id": "J38", "xy": [228.241, -334.844], "roads": ["과천대로2길", "과천대로6다길"], "roadIds": [1634, 1652], "kind": "major", "status": "reviewed", "roadview": "https://map.kakao.com/link/roadview/37.40909614,126.98507035"},
+    {"id": "J39", "xy": [-369.041, -491.217], "roads": ["과천대로1길", "과천대로1가길"], "roadIds": [1631, 1632], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40768615,126.97832430"},
+    {"id": "J40", "xy": [-354.517, -494.344], "roads": ["과천대로1길", "삼현로"], "roadIds": [1631, 381], "kind": "major", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40765800,126.97848835"},
+    {"id": "J41", "xy": [-295.421, 697.449], "roads": ["가일1로"], "roadIds": [28, 242], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41839640,126.97915287"},
+    {"id": "J42", "xy": [259.359, 680.17], "roads": ["찬우물로"], "roadIds": [224, 225], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41824165,126.98542007"},
+    {"id": "J43", "xy": [319.193, 647.84], "roads": ["찬우물로"], "roadIds": [192, 224], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41795044,126.98609604"},
+    {"id": "J44", "xy": [-285.688, 640.866], "roads": ["가일1로", "가일로"], "roadIds": [28, 243], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41788660,126.97926296"},
+    {"id": "J45", "xy": [-54.12, 605.64], "roads": ["가일로", "김영철길"], "roadIds": [60, 61], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41756964,126.98187896"},
+    {"id": "J46", "xy": [-582.977, 567.776], "roads": ["과천대로7나길"], "roadIds": [1658, 1673], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41722741,126.97590481"},
+    {"id": "J47", "xy": [-683.557, 545.465], "roads": ["과천대로7나길", "과천대로7다길", "벌말로"], "roadIds": [1658, 1659, 29], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41702615,126.97476868"},
+    {"id": "J48", "xy": [219.366, 543.492], "roads": ["찬우물로"], "roadIds": [192, 225], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41701011,126.98496853"},
+    {"id": "J49", "xy": [234.266, 533.007], "roads": ["찬우물로"], "roadIds": [192, 193, 194], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41691565,126.98513687"},
+    {"id": "J50", "xy": [-101.714, 520.205], "roads": ["과천대로7가길", "가일로"], "roadIds": [1657, 30], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41679977,126.98134152"},
+    {"id": "J51", "xy": [-126.645, 509.876], "roads": ["가일로"], "roadIds": [345, 30, 243], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41670666,126.98105990"},
+    {"id": "J52", "xy": [-106.596, 506.554], "roads": ["과천대로7가길", "과천대로7마길"], "roadIds": [1657, 1661], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41667676,126.98128639"},
+    {"id": "J53", "xy": [-90.3, 422.905], "roads": ["과천대로7마길", "과천대로7바길"], "roadIds": [1661, 1662], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41592310,126.98147066"},
+    {"id": "J54", "xy": [477.364, 419.087], "roads": ["과천대로12나길", "과천대로12다길"], "roadIds": [1668, 1669], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41588953,126.98788318"},
+    {"id": "J55", "xy": [-145.942, 396.549], "roads": ["과천대로7가길", "과천대로7라길"], "roadIds": [1657, 1660], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41568553,126.98084217"},
+    {"id": "J56", "xy": [-105.137, 381.707], "roads": ["과천대로7라길", "과천대로7마길"], "roadIds": [1660, 1661], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41555187,126.98130316"},
+    {"id": "J57", "xy": [-343.789, 374.191], "roads": ["과천대로7나길", "과천대로7다길"], "roadIds": [1658, 1659], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41548369,126.97860730"},
+    {"id": "J58", "xy": [-60.408, 365.438], "roads": ["과천대로7라길", "과천대로7바길"], "roadIds": [1660, 1662], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41540536,126.98180846"},
+    {"id": "J59", "xy": [-17.439, 349.808], "roads": ["과천대로7라길"], "roadIds": [1660, 1674], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41526461,126.98229388"},
+    {"id": "J60", "xy": [-171.437, 325.271], "roads": ["과천대로7가길", "과천대로7다길", "과천대로7라길"], "roadIds": [1657, 1659, 1660], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41504325,126.98055435"},
+    {"id": "J61", "xy": [-130.458, 311.371], "roads": ["과천대로7라길", "과천대로7마길"], "roadIds": [1660, 1661], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41491809,126.98101728"},
+    {"id": "J62", "xy": [-85.113, 295.693], "roads": ["과천대로7라길", "과천대로7바길"], "roadIds": [1660, 1662], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41477691,126.98152954"},
+    {"id": "J63", "xy": [-42.621, 281.001], "roads": ["과천대로7라길"], "roadIds": [1660, 1674], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41464460,126.98200957"},
+    {"id": "J64", "xy": [-507.447, 266.387], "roads": ["삼현로"], "roadIds": [247, 361], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41451201,126.97675888"},
+    {"id": "J65", "xy": [-385.477, 198.523], "roads": ["과천대로7길", "벌말로"], "roadIds": [1672, 29], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41390081,126.97813685"},
+    {"id": "J66", "xy": [-396.788, 182.194], "roads": ["과천대로7길", "삼현로"], "roadIds": [1672, 361], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41375365,126.97800912"},
+    {"id": "J67", "xy": [814.517, 108.383], "roads": ["구리안로"], "roadIds": [188, 301], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41309035,126.99169207"},
+    {"id": "J68", "xy": [778.315, 69.986], "roads": ["과천대로12길", "구리안로"], "roadIds": [1666, 188], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41274436,126.99128318"},
+    {"id": "J69", "xy": [770.763, 61.965], "roads": ["구리안로", "안샛길"], "roadIds": [188, 33], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41267208,126.99119788"},
+    {"id": "J70", "xy": [-249.414, 33.812], "roads": ["삼현로", "벌말로"], "roadIds": [343, 29], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41241700,126.97967421"},
+    {"id": "J71", "xy": [177.286, -68.904], "roads": ["과천대로6나길"], "roadIds": [1651, 1670], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41149224,126.98449431"},
+    {"id": "J72", "xy": [40.304, -71.684], "roads": ["과천대로6나길", "과천대로6마길"], "roadIds": [1651, 1654], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41146698,126.98294702"},
+    {"id": "J73", "xy": [222.421, -86.574], "roads": ["과천대로6나길", "과천대로6바길"], "roadIds": [1651, 1655], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41133310,126.98500418"},
+    {"id": "J74", "xy": [262.202, -102.147], "roads": ["과천대로6나길"], "roadIds": [1651, 1671], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41119283,126.98545355"},
+    {"id": "J75", "xy": [147.289, -128.236], "roads": ["과천대로6마길", "과천대로6나길"], "roadIds": [1654, 1670], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41095760,126.98415559"},
+    {"id": "J76", "xy": [188.915, -150.238], "roads": ["과천대로6마길", "과천대로6바길"], "roadIds": [1654, 1655], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41075942,126.98462582"},
+    {"id": "J77", "xy": [-9.064, -161.184], "roads": ["과천대로6나길", "과천대로6라길"], "roadIds": [1651, 1653], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41066048,126.98238956"},
+    {"id": "J78", "xy": [226.659, -170.188], "roads": ["과천대로6마길", "과천대로6나길"], "roadIds": [1654, 1671], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41057972,126.98505219"},
+    {"id": "J79", "xy": [-296.523, -183.082], "roads": ["삼현로"], "roadIds": [246, 343], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41046265,126.97914262"},
+    {"id": "J80", "xy": [263.216, -189.511], "roads": ["과천대로6나길", "과천대로6마길"], "roadIds": [1651, 1654], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41040567,126.98546515"},
+    {"id": "J81", "xy": [167.532, -190.7], "roads": ["과천대로6나길", "과천대로6바길"], "roadIds": [1651, 1655], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41039482,126.98438437"},
+    {"id": "J82", "xy": [-29.001, -197.328], "roads": ["과천대로6나길", "과천대로6다길"], "roadIds": [1651, 1652], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41033479,126.98216444"},
+    {"id": "J83", "xy": [-322.447, -203.759], "roads": ["삼현로"], "roadIds": [246, 381, 361], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41027630,126.97884985"},
+    {"id": "J84", "xy": [725.678, -213.779], "roads": ["구리안로", "제비울길"], "roadIds": [188, 36], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41018754,126.99068892"},
+    {"id": "J85", "xy": [72.488, -251.59], "roads": ["과천대로6다길", "과천대로6라길"], "roadIds": [1652, 1653], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40984604,126.98331092"},
+    {"id": "J86", "xy": [121.507, -277.792], "roads": ["과천대로6다길", "과천대로6바길"], "roadIds": [1652, 1655], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40961003,126.98386466"},
+    {"id": "J87", "xy": [197.143, -318.222], "roads": ["과천대로6다길", "과천대로6바길"], "roadIds": [1652, 1655], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40924587,126.98471907"},
+    {"id": "J88", "xy": [-483.088, -327.237], "roads": ["삼현로", "과천대로1나길"], "roadIds": [246, 1633], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40916340,126.97703568"},
+    {"id": "J89", "xy": [-341.031, -344.06], "roads": ["과천대로1가길", "과천대로1나길"], "roadIds": [1632, 1633], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40901212,126.97864029"},
+    {"id": "J90", "xy": [-42.365, 521.027], "roads": ["가일로", "김영철길"], "roadIds": [30, 61], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41680728,126.98201194", "repaired": true},
+    {"id": "J91", "xy": [59.046, 453.882], "roads": ["가일로"], "roadIds": [30, 60], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41620246,126.98315766", "repaired": true},
+    {"id": "J92", "xy": [36.465, 452.9], "roads": ["가일로"], "roadIds": [30, 191], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41619358,126.98290258", "repaired": true},
+    {"id": "J93", "xy": [138.679, 439.775], "roads": ["가일로", "찬우물로"], "roadIds": [30, 192], "kind": "local", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41607548,126.98405725", "repaired": true},
+    {"id": "J94", "xy": [-183.094, -39.849], "roads": ["삼현로", "벌말로"], "roadIds": [246, 29], "kind": "off", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41175343,126.98042352"},
+    {"id": "J95", "xy": [-506.244, -344.708], "roads": ["삼현로", "과천대로1나길"], "roadIds": [246, 1633, 247], "kind": "off", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40900592,126.97677417"},
+    {"id": "J96", "xy": [-740.114, 672.68], "roads": ["과천대로7다길", "벌말로"], "roadIds": [1659, 29], "kind": "joint", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41817224,126.97412940"},
+    {"id": "J97", "xy": [-313.541, 461.916], "roads": ["가일로", "가일1로"], "roadIds": [30, 28], "kind": "joint", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41627418,126.97894877"},
+    {"id": "J98", "xy": [-480.327, 310.811], "roads": ["과천대로7길", "벌말로"], "roadIds": [1656, 29], "kind": "joint", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41491234,126.97706511"},
+    {"id": "J99", "xy": [405.783, -1.997], "roads": ["과천대로8가길", "샛말로"], "roadIds": [1665, 58], "kind": "joint", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41209540,126.98707523"},
+    {"id": "J100", "xy": [-508.743, 1.978], "roads": ["제2경인고속도로", "삼현로"], "roadIds": [1591, 247], "kind": "grade", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41212963,126.97674497"},
+    {"id": "J101", "xy": [-376.224, -94.218], "roads": ["제2경인고속도로", "삼현로"], "roadIds": [1591, 361], "kind": "grade", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41126317,126.97824213"},
+    {"id": "J102", "xy": [-292.077, -150.065], "roads": ["제2경인고속도로", "삼현로"], "roadIds": [1591, 343], "kind": "grade", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41076015,126.97919275"},
+    {"id": "J103", "xy": [-274.069, -161.933], "roads": ["제2경인고속도로", "삼현로"], "roadIds": [1591, 246], "kind": "grade", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41065325,126.97939620"},
+    {"id": "J104", "xy": [-211.273, -203.32], "roads": ["과천대로", "제2경인고속도로"], "roadIds": [199, 1591], "kind": "grade", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.41028047,126.98010561"},
+    {"id": "J105", "xy": [166.916, -449.398], "roads": ["제2경인고속도로", "과천대로2길"], "roadIds": [1591, 1634], "kind": "grade", "status": "unreviewed", "roadview": "https://map.kakao.com/link/roadview/37.40806390,126.98437789"}
+  ],
+  "signals": [
+    {"id": 100136, "xy": [-199.95, -36.25], "lod": null, "status": "hold", "reason": "현행 영상과 좌표 일치 미확인", "edgeM": 2.761},
+    {"id": 100151, "xy": [-131.33, -40.44], "lod": null, "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -0.952},
+    {"id": 100152, "xy": [-135.89, -49.17], "lod": null, "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -2.657},
+    {"id": 100153, "xy": [-38.08, 189.83], "lod": null, "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -0.918},
+    {"id": 100154, "xy": [-176.0, -35.9], "lod": null, "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -2.545},
+    {"id": 100155, "xy": [-194.7, -84.17], "lod": null, "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -0.979},
+    {"id": 100156, "xy": [-152.87, -89.77], "lod": null, "status": "mapped", "reason": "공공 횡단면 100308 동단 근처 차도 외측. 해당 위치만 사용, 보행등 형식은 추정", "crossing": 100308, "edgeM": 1.9, "junction": "J07"},
+    {"id": 100157, "xy": [-144.54, -83.23], "lod": null, "status": "hold", "reason": "현행 영상과 좌표 일치 미확인", "edgeM": 2.473},
+    {"id": 100353, "xy": [729.266, -178.175], "lod": "20230217", "status": "hold", "reason": "현행 영상과 좌표 일치 미확인", "edgeM": 3.195},
+    {"id": 100355, "xy": [676.553, 658.636], "lod": "20230217", "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -9.054},
+    {"id": 100358, "xy": [362.357, 614.371], "lod": "20230217", "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -0.324},
+    {"id": 100359, "xy": [336.541, 524.446], "lod": "20230217", "status": "hold", "reason": "현행 영상과 좌표 일치 미확인", "edgeM": 0.61},
+    {"id": 100361, "xy": [398.555, 651.306], "lod": "20230217", "status": "mapped", "reason": "보완된 중앙로 횡단면 100419 북서단에서 2.98m 떨어진 보도 위. 보행등 형식은 추정", "edgeM": 0.384, "junction": "J02", "crossing": 100419},
+    {"id": 100362, "xy": [427.755, 636.111], "lod": "20230217", "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -7.077},
+    {"id": 100363, "xy": [422.495, 629.835], "lod": "20230217", "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -12.763},
+    {"id": 100364, "xy": [450.455, 633.123], "lod": "20230217", "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -12.049},
+    {"id": 100365, "xy": [425.749, 588.516], "lod": "20230217", "status": "hold", "reason": "차도 안쪽에 있어 기둥 위치 미확정", "edgeM": -2.409}
+  ],
+  "controllers": [
+    {"id": 14, "xy": [680.149, 663.33], "status": "hold"},
+    {"id": 15, "xy": [380.316, 634.133], "status": "hold"},
+    {"id": 16, "xy": [380.964, 634.591], "status": "hold"}
+  ],
+  "crossings": [
+    {"id": 100079, "xy": [-130.895, -82.26], "roadOverlap": 0.0, "lod": null, "status": "hold"},
+    {"id": 100080, "xy": [269.559, -72.567], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100081, "xy": [428.395, -155.202], "roadOverlap": 0.3096, "lod": null, "status": "hold"},
+    {"id": 100085, "xy": [605.286, 204.57], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100086, "xy": [518.51, 112.6], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100092, "xy": [-230.045, -172.714], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100093, "xy": [-211.984, -117.996], "roadOverlap": 0.9807, "lod": null, "status": "road-match"},
+    {"id": 100095, "xy": [344.35, -92.301], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100096, "xy": [421.753, 20.715], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100308, "xy": [-173.768, -86.326], "roadOverlap": 0.9998, "lod": null, "status": "road-match"},
+    {"id": 100309, "xy": [90.975, -150.81], "roadOverlap": 0.997, "lod": null, "status": "road-match"},
+    {"id": 100310, "xy": [-199.737, -89.783], "roadOverlap": 0.9991, "lod": null, "status": "road-match"},
+    {"id": 100311, "xy": [235.82, -53.64], "roadOverlap": 1.0, "lod": null, "status": "road-match"},
+    {"id": 100312, "xy": [607.359, 226.857], "roadOverlap": 0.0, "lod": null, "status": "hold"},
+    {"id": 100418, "xy": [454.256, 661.014], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100419, "xy": [414.256, 644.021], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100420, "xy": [367.584, 624.178], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100421, "xy": [97.822, 452.852], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100422, "xy": [142.083, 444.35], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100423, "xy": [170.148, 417.65], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100424, "xy": [214.119, 390.847], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"},
+    {"id": 100425, "xy": [-183.684, 443.776], "roadOverlap": 1.0, "lod": "20230217", "status": "road-match"}
+  ]
+}

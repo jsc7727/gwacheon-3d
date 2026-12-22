@@ -1,0 +1,1818 @@
+{
+  "scope": "갈현고가교 연장부가 실제로 표시되는 경우에 한해 적용하는 웹 지표 가림 후보. 지형 모델 수정과 토목 공사 실측을 의미하지 않는다.",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "navigable": false,
+  "sources": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "inputs": {
+    "apps/blender/review-queue/infrastructure/galhyeon-extensions/r1/geometry.json": "0bb110d2154783f77208880ede5acec9b9e94a32d4a670aba4ac430870229570",
+    "packages/gis/galhyeon-extensions.json": "8bed598f8052c379b24488a5043af00c11c4f0b71ea4da6d1760bae3d6c8e323",
+    "packages/gis/fixture-review.json": "713daf7b498fa4e2f3f8ed9375817aa938af1fb3d1ad7e0345ca984eff5bef9a",
+    "packages/gis/overview-forest.json": "f151720622fe7600e30b0bd2bd785a377261ff381e9b90b5ff1742edec11591b",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414",
+    "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "packages/assets/walk-grid.bin": "039cd93fb68607d693c28d9e7b9754754f751e5ebe8c02685d13bb343e2d872d"
+  },
+  "geometrySHA256": "0bb110d2154783f77208880ede5acec9b9e94a32d4a670aba4ac430870229570",
+  "asphaltAreaM2": 28670.4199,
+  "raster": {
+    "file": "viaduct-cut.png",
+    "width": 2560,
+    "height": 1280,
+    "pixelMetres": 0.2,
+    "format": "RGB8 PNG, north up, NoColorSpace, NearestFilter, flipY=true",
+    "tiles": [
+      {
+        "end": "A1",
+        "lowerLeftEN": [
+          -800,
+          32
+        ],
+        "offsetX": 0,
+        "pixels": 1280
+      },
+      {
+        "end": "A2",
+        "lowerLeftEN": [
+          128,
+          -672
+        ],
+        "offsetX": 1280,
+        "pixels": 1280
+      }
+    ],
+    "packing": "R=255 for eligible fragments. Asphalt height in metres = (256*G+B)/100 - 128.",
+    "layers": [
+      "Forest",
+      "Ground"
+    ],
+    "biasM": 0.03,
+    "edgeInsetM": 0.143,
+    "cornerBoundM": 0.284421,
+    "bytes": 47077,
+    "sha256": "d2eee9b30320420e74cc5bac8c6610bda9ddd37cf4229262c6e6da1b9ad982cb"
+  },
+  "checks": [
+    "신규 포장 삼각형과 기존 지표 삼각형의 수평 교차 영역마다 모든 경계 꼭짓점의 선형 표고 차이를 검사했다.",
+    "두 창의 색상 후보는 새 포장 위에만 있다. 최종 모든 화소 사각형의 네 모서리와 내부에서 건물·도로·보행로·하천·조경 보호 도형과의 교차가 없다.",
+    "R=255 중에서도 원본 상대 높이가 포장 높이에서 3cm를 뺀 값 이상인 지표 조각만 가린다. 경사진 표면의 접합 오차를 줄이는 표시 여유다.",
+    "기존 입체 교량, 평면 덮개, 건물, 식생의 좌표·고도나 보행 충돌선과 격자를 바꾸지 않는다. 보호 도형의 수평 중첩 면적은 절토 면적이 아니다.",
+    "canopy는 Canopy_Leaf0~4 순서의 전역 0기반 수관 번호, outer는 위성 표본의 0기반 순서다. 수관은 실제 가로수가 아닌 추정 외곽선과 최고점 기준의 보수적인 표시 보류 후보이다.",
+    "실제 수목·가로등은 시 원자료 ID와 기존 보류 87그루까지 포함해 포장 12m 이내를 검사했다. 위성 표본은 개별 수목 조사 결과가 아니다."
+  ],
+  "slopeLimit": 0.06795033169153897,
+  "gradeToleranceM": 0.011795,
+  "summary": {
+    "A1": {
+      "candidatePixels": 118968,
+      "aboveAtCentre": 112292,
+      "maxGroundMinusAsphaltM": 9.33091
+    },
+    "A2": {
+      "candidatePixels": 17442,
+      "aboveAtCentre": 9211,
+      "maxGroundMinusAsphaltM": 1.21556
+    }
+  },
+  "layers": {
+    "A1Left": {
+      "Forest": {
+        "intersections": 854,
+        "maxGroundMinusAsphaltM": 6.64702,
+        "peakEN": [
+          -730.0,
+          243.03852
+        ]
+      },
+      "Ground": {
+        "intersections": 1321,
+        "maxGroundMinusAsphaltM": 6.57702,
+        "peakEN": [
+          -730.0,
+          243.03852
+        ]
+      }
+    },
+    "A1Right": {
+      "Forest": {
+        "intersections": 259,
+        "maxGroundMinusAsphaltM": 8.88388,
+        "peakEN": [
+          -690.0,
+          138.77995
+        ]
+      },
+      "Ground": {
+        "intersections": 1152,
+        "maxGroundMinusAsphaltM": 9.33485,
+        "peakEN": [
+          -690.0,
+          120.0
+        ]
+      }
+    },
+    "A2Left": {
+      "Forest": {
+        "intersections": 622,
+        "maxGroundMinusAsphaltM": 1.23214,
+        "peakEN": [
+          251.27386,
+          -480.0
+        ]
+      },
+      "Ground": {
+        "intersections": 1415,
+        "maxGroundMinusAsphaltM": 1.16214,
+        "peakEN": [
+          251.27386,
+          -480.0
+        ]
+      }
+    },
+    "A2Right": {
+      "Forest": {
+        "intersections": 754,
+        "maxGroundMinusAsphaltM": -0.94543,
+        "peakEN": [
+          231.26748,
+          -490.0
+        ]
+      },
+      "Ground": {
+        "intersections": 1466,
+        "maxGroundMinusAsphaltM": -1.01543,
+        "peakEN": [
+          231.26748,
+          -490.0
+        ]
+      }
+    }
+  },
+  "guardAreaM2": {
+    "Garden_Walk": 276.29886,
+    "Road_Curb": 40.17722,
+    "Road_Dash": 6.22294,
+    "Road_Stripe": 13.88021,
+    "Roads": 928.06497,
+    "municipal_build": 0.0,
+    "municipal_cars": 1214.74171,
+    "municipal_median": 0.0,
+    "municipal_walk": 0.0,
+    "riverCorridor": 0.0
+  },
+  "canopy": [
+    187,
+    191,
+    215,
+    1127,
+    1133,
+    1138,
+    1139,
+    1146,
+    1147,
+    1152,
+    1153,
+    1163,
+    1164,
+    1165,
+    1169,
+    1170,
+    1177,
+    1178,
+    1186,
+    1198,
+    1205,
+    1206,
+    1215,
+    1216,
+    1217,
+    1247,
+    1258,
+    2623,
+    2634,
+    2635,
+    2636,
+    2645,
+    2646,
+    2650,
+    2651,
+    2652,
+    2656,
+    2657,
+    2666,
+    2673,
+    2679,
+    2680,
+    2685,
+    2689,
+    2690,
+    2706,
+    2707,
+    2712,
+    2721,
+    2744,
+    3524,
+    3532,
+    3533,
+    3534,
+    3547,
+    3548,
+    3549,
+    3552,
+    3556,
+    3557,
+    3582,
+    3586,
+    3770,
+    4236,
+    4242,
+    4243,
+    4245,
+    4264,
+    4266,
+    4285,
+    4290,
+    4291,
+    4300,
+    4305,
+    4482,
+    5000,
+    5004,
+    5005,
+    5023,
+    5029,
+    5033,
+    5037,
+    5063,
+    5064,
+    5082
+  ],
+  "outer": [
+    282,
+    323,
+    324,
+    348,
+    371,
+    372,
+    393,
+    413,
+    414
+  ],
+  "canopyCount": 5165,
+  "outerCount": 2905,
+  "canopySHA256": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+  "outerSHA256": "4d37fc8557edcece68a68a664539d8d2a8121a102681b20f8de62f9c018f5bed",
+  "packedSHA256": "7773ca631d0148752e06a49eb26c1b7a4ac1bc3009f84280cbd547747f9ec62a",
+  "treeReview": {
+    "canopy": [
+      {
+        "index": 187,
+        "rootENZ": [
+          239.22162,
+          -464.03369,
+          16.31885
+        ],
+        "radiusM": 8.3485,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.7812,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 187,
+        "originalRadiusM": 6.9715,
+        "originalIntersects": false
+      },
+      {
+        "index": 191,
+        "rootENZ": [
+          255.73119,
+          -537.28302,
+          9.33088
+        ],
+        "radiusM": 9.1969,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 5.2994,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 191,
+        "originalRadiusM": 7.7377,
+        "originalIntersects": false
+      },
+      {
+        "index": 215,
+        "rootENZ": [
+          311.43301,
+          -510.05032,
+          16.91372
+        ],
+        "radiusM": 8.9021,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.7432,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 215,
+        "originalRadiusM": 8.5832,
+        "originalIntersects": true
+      },
+      {
+        "index": 1127,
+        "rootENZ": [
+          -740.64429,
+          252.2899,
+          27.59182
+        ],
+        "radiusM": 7.8015,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.6035,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1127,
+        "originalRadiusM": 6.5107,
+        "originalIntersects": true
+      },
+      {
+        "index": 1133,
+        "rootENZ": [
+          -730.90112,
+          253.0354,
+          27.5931
+        ],
+        "radiusM": 5.0184,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 15.5733,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1133,
+        "originalRadiusM": 5.0184,
+        "originalIntersects": true
+      },
+      {
+        "index": 1138,
+        "rootENZ": [
+          -719.90979,
+          232.61383,
+          26.26517
+        ],
+        "radiusM": 7.5827,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.8671,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1138,
+        "originalRadiusM": 6.954,
+        "originalIntersects": true
+      },
+      {
+        "index": 1139,
+        "rootENZ": [
+          -720.1272,
+          261.36118,
+          25.9003
+        ],
+        "radiusM": 7.2301,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.5147,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1139,
+        "originalRadiusM": 7.1051,
+        "originalIntersects": true
+      },
+      {
+        "index": 1146,
+        "rootENZ": [
+          -703.64294,
+          223.9567,
+          23.90211
+        ],
+        "radiusM": 5.5392,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 15.4228,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1146,
+        "originalRadiusM": 5.5392,
+        "originalIntersects": true
+      },
+      {
+        "index": 1147,
+        "rootENZ": [
+          -705.75897,
+          248.12776,
+          22.96702
+        ],
+        "radiusM": 9.1586,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.3801,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1147,
+        "originalRadiusM": 7.7775,
+        "originalIntersects": true
+      },
+      {
+        "index": 1152,
+        "rootENZ": [
+          -695.01331,
+          239.30301,
+          24.28971
+        ],
+        "radiusM": 5.9939,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 13.9529,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1152,
+        "originalRadiusM": 5.6385,
+        "originalIntersects": true
+      },
+      {
+        "index": 1153,
+        "rootENZ": [
+          -695.59314,
+          247.83096,
+          20.92191
+        ],
+        "radiusM": 8.5886,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.191,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1153,
+        "originalRadiusM": 8.5886,
+        "originalIntersects": true
+      },
+      {
+        "index": 1163,
+        "rootENZ": [
+          -677.31073,
+          190.27364,
+          21.29071
+        ],
+        "radiusM": 6.1675,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 13.0297,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1163,
+        "originalRadiusM": 5.8835,
+        "originalIntersects": true
+      },
+      {
+        "index": 1164,
+        "rootENZ": [
+          -674.44348,
+          204.83125,
+          19.24766
+        ],
+        "radiusM": 7.6652,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.0271,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1164,
+        "originalRadiusM": 6.3865,
+        "originalIntersects": true
+      },
+      {
+        "index": 1165,
+        "rootENZ": [
+          -674.12177,
+          214.23981,
+          16.75758
+        ],
+        "radiusM": 5.3543,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 9.6076,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1165,
+        "originalRadiusM": 5.3543,
+        "originalIntersects": true
+      },
+      {
+        "index": 1169,
+        "rootENZ": [
+          -666.06049,
+          186.70499,
+          18.27988
+        ],
+        "radiusM": 6.0155,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.2776,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1169,
+        "originalRadiusM": 6.0155,
+        "originalIntersects": true
+      },
+      {
+        "index": 1170,
+        "rootENZ": [
+          -666.84442,
+          213.90964,
+          17.66088
+        ],
+        "radiusM": 7.9584,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.5574,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1170,
+        "originalRadiusM": 7.9584,
+        "originalIntersects": true
+      },
+      {
+        "index": 1177,
+        "rootENZ": [
+          -660.03387,
+          176.31778,
+          17.96224
+        ],
+        "radiusM": 6.2282,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.3779,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1177,
+        "originalRadiusM": 5.9424,
+        "originalIntersects": true
+      },
+      {
+        "index": 1178,
+        "rootENZ": [
+          -654.88123,
+          199.03619,
+          12.68603
+        ],
+        "radiusM": 8.2491,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.4586,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1178,
+        "originalRadiusM": 7.6037,
+        "originalIntersects": true
+      },
+      {
+        "index": 1186,
+        "rootENZ": [
+          -649.50806,
+          185.96457,
+          12.62382
+        ],
+        "radiusM": 9.3532,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.246,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1186,
+        "originalRadiusM": 8.3031,
+        "originalIntersects": true
+      },
+      {
+        "index": 1198,
+        "rootENZ": [
+          -639.98328,
+          163.01454,
+          14.35783
+        ],
+        "radiusM": 8.7501,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.521,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1198,
+        "originalRadiusM": 8.4424,
+        "originalIntersects": true
+      },
+      {
+        "index": 1205,
+        "rootENZ": [
+          -628.96564,
+          71.91994,
+          14.03224
+        ],
+        "radiusM": 7.6577,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.8087,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1205,
+        "originalRadiusM": 6.5312,
+        "originalIntersects": true
+      },
+      {
+        "index": 1206,
+        "rootENZ": [
+          -629.35925,
+          172.32816,
+          9.96975
+        ],
+        "radiusM": 9.3198,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 8.9204,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1206,
+        "originalRadiusM": 7.7661,
+        "originalIntersects": true
+      },
+      {
+        "index": 1215,
+        "rootENZ": [
+          -619.40009,
+          59.29741,
+          7.46789
+        ],
+        "radiusM": 7.8652,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.8733,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1215,
+        "originalRadiusM": 7.8652,
+        "originalIntersects": true
+      },
+      {
+        "index": 1216,
+        "rootENZ": [
+          -624.74707,
+          143.63937,
+          12.14603
+        ],
+        "radiusM": 6.3092,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 7.2482,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1216,
+        "originalRadiusM": 5.7094,
+        "originalIntersects": true
+      },
+      {
+        "index": 1217,
+        "rootENZ": [
+          -621.90167,
+          162.47926,
+          10.73203
+        ],
+        "radiusM": 6.6157,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 6.4089,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1217,
+        "originalRadiusM": 6.6157,
+        "originalIntersects": true
+      },
+      {
+        "index": 1247,
+        "rootENZ": [
+          -594.55121,
+          132.42091,
+          4.86171
+        ],
+        "radiusM": 8.47,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 6.1149,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1247,
+        "originalRadiusM": 8.3966,
+        "originalIntersects": true
+      },
+      {
+        "index": 1258,
+        "rootENZ": [
+          -583.75201,
+          125.4972,
+          3.50463
+        ],
+        "radiusM": 8.2264,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 4.1523,
+        "mesh": "Canopy_Leaf0",
+        "withinMesh": 1258,
+        "originalRadiusM": 7.4714,
+        "originalIntersects": true
+      },
+      {
+        "index": 2623,
+        "rootENZ": [
+          -730.64612,
+          267.47107,
+          26.46404
+        ],
+        "radiusM": 8.6286,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.8233,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1181,
+        "originalRadiusM": 7.2097,
+        "originalIntersects": false
+      },
+      {
+        "index": 2634,
+        "rootENZ": [
+          -708.77136,
+          235.43254,
+          26.22929
+        ],
+        "radiusM": 8.174,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 20.2076,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1192,
+        "originalRadiusM": 8.174,
+        "originalIntersects": true
+      },
+      {
+        "index": 2635,
+        "rootENZ": [
+          -709.96338,
+          238.29105,
+          26.71936
+        ],
+        "radiusM": 6.6536,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.036,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1193,
+        "originalRadiusM": 6.6536,
+        "originalIntersects": true
+      },
+      {
+        "index": 2636,
+        "rootENZ": [
+          -713.55298,
+          251.28169,
+          27.9181
+        ],
+        "radiusM": 8.6403,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 20.0526,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1194,
+        "originalRadiusM": 8.2138,
+        "originalIntersects": true
+      },
+      {
+        "index": 2645,
+        "rootENZ": [
+          -701.28973,
+          215.96901,
+          26.11543
+        ],
+        "radiusM": 7.9803,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.6445,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1203,
+        "originalRadiusM": 7.9803,
+        "originalIntersects": true
+      },
+      {
+        "index": 2646,
+        "rootENZ": [
+          -704.56262,
+          241.27844,
+          26.82418
+        ],
+        "radiusM": 9.363,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.5259,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1204,
+        "originalRadiusM": 8.4208,
+        "originalIntersects": true
+      },
+      {
+        "index": 2650,
+        "rootENZ": [
+          -697.0304,
+          212.58524,
+          25.34295
+        ],
+        "radiusM": 5.7959,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 15.1552,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1208,
+        "originalRadiusM": 5.7959,
+        "originalIntersects": true
+      },
+      {
+        "index": 2651,
+        "rootENZ": [
+          -695.8551,
+          224.07655,
+          22.5432
+        ],
+        "radiusM": 5.9455,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 14.9017,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1209,
+        "originalRadiusM": 5.9455,
+        "originalIntersects": true
+      },
+      {
+        "index": 2652,
+        "rootENZ": [
+          -692.27887,
+          232.73552,
+          22.59206
+        ],
+        "radiusM": 5.374,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 13.0302,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1210,
+        "originalRadiusM": 5.374,
+        "originalIntersects": true
+      },
+      {
+        "index": 2656,
+        "rootENZ": [
+          -686.4483,
+          197.14732,
+          21.06422
+        ],
+        "radiusM": 5.6182,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.8403,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1214,
+        "originalRadiusM": 4.8008,
+        "originalIntersects": false
+      },
+      {
+        "index": 2657,
+        "rootENZ": [
+          -681.96948,
+          220.16106,
+          21.2068
+        ],
+        "radiusM": 5.9619,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.7854,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1215,
+        "originalRadiusM": 5.7757,
+        "originalIntersects": true
+      },
+      {
+        "index": 2666,
+        "rootENZ": [
+          -679.14148,
+          198.61543,
+          17.6674
+        ],
+        "radiusM": 8.2229,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 17.0731,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1224,
+        "originalRadiusM": 8.2229,
+        "originalIntersects": true
+      },
+      {
+        "index": 2673,
+        "rootENZ": [
+          -668.17657,
+          195.58478,
+          18.11068
+        ],
+        "radiusM": 7.9346,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 14.1055,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1231,
+        "originalRadiusM": 7.9346,
+        "originalIntersects": true
+      },
+      {
+        "index": 2679,
+        "rootENZ": [
+          -655.68616,
+          172.12946,
+          15.32069
+        ],
+        "radiusM": 7.7321,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 13.5269,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1237,
+        "originalRadiusM": 7.197,
+        "originalIntersects": true
+      },
+      {
+        "index": 2680,
+        "rootENZ": [
+          -656.31635,
+          187.67961,
+          13.77821
+        ],
+        "radiusM": 7.6846,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.6527,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1238,
+        "originalRadiusM": 6.8666,
+        "originalIntersects": true
+      },
+      {
+        "index": 2685,
+        "rootENZ": [
+          -648.79218,
+          166.03812,
+          14.76266
+        ],
+        "radiusM": 9.1973,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 14.1245,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1243,
+        "originalRadiusM": 8.1455,
+        "originalIntersects": true
+      },
+      {
+        "index": 2689,
+        "rootENZ": [
+          -636.8891,
+          165.56816,
+          13.03596
+        ],
+        "radiusM": 7.3678,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.346,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1247,
+        "originalRadiusM": 7.2269,
+        "originalIntersects": true
+      },
+      {
+        "index": 2690,
+        "rootENZ": [
+          -643.28766,
+          185.87579,
+          12.59372
+        ],
+        "radiusM": 9.3073,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.037,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1248,
+        "originalRadiusM": 8.2178,
+        "originalIntersects": true
+      },
+      {
+        "index": 2706,
+        "rootENZ": [
+          -622.34277,
+          55.38841,
+          10.13853
+        ],
+        "radiusM": 6.5894,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.7172,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1264,
+        "originalRadiusM": 6.5894,
+        "originalIntersects": true
+      },
+      {
+        "index": 2707,
+        "rootENZ": [
+          -619.76288,
+          167.99403,
+          8.63162
+        ],
+        "radiusM": 8.4333,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 6.8987,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1265,
+        "originalRadiusM": 7.46,
+        "originalIntersects": true
+      },
+      {
+        "index": 2712,
+        "rootENZ": [
+          -612.5979,
+          142.90015,
+          9.33379
+        ],
+        "radiusM": 6.8652,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 4.719,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1270,
+        "originalRadiusM": 5.7191,
+        "originalIntersects": true
+      },
+      {
+        "index": 2721,
+        "rootENZ": [
+          -601.04388,
+          133.88193,
+          5.05265
+        ],
+        "radiusM": 7.1499,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 5.8031,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1279,
+        "originalRadiusM": 7.1499,
+        "originalIntersects": true
+      },
+      {
+        "index": 2744,
+        "rootENZ": [
+          -588.99829,
+          115.93067,
+          3.53846
+        ],
+        "radiusM": 6.0465,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 2.5179,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1302,
+        "originalRadiusM": 6.0465,
+        "originalIntersects": true
+      },
+      {
+        "index": 2770,
+        "rootENZ": [
+          -558.20288,
+          89.62724,
+          -1.39233
+        ],
+        "radiusM": 6.1563,
+        "axisInside": false,
+        "visibleConflict": false,
+        "upperBoundMinusRoadM": -0.5045,
+        "mesh": "Canopy_Leaf1",
+        "withinMesh": 1328,
+        "originalRadiusM": 5.5452,
+        "originalIntersects": true
+      },
+      {
+        "index": 3524,
+        "rootENZ": [
+          -718.2016,
+          247.29109,
+          28.18601
+        ],
+        "radiusM": 6.5455,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 17.2167,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 599,
+        "originalRadiusM": 6.0208,
+        "originalIntersects": true
+      },
+      {
+        "index": 3532,
+        "rootENZ": [
+          -686.03711,
+          202.54561,
+          19.66795
+        ],
+        "radiusM": 8.3744,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 17.2574,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 607,
+        "originalRadiusM": 7.7196,
+        "originalIntersects": true
+      },
+      {
+        "index": 3533,
+        "rootENZ": [
+          -688.04663,
+          217.48566,
+          22.31538
+        ],
+        "radiusM": 7.855,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 15.3836,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 608,
+        "originalRadiusM": 6.9018,
+        "originalIntersects": true
+      },
+      {
+        "index": 3534,
+        "rootENZ": [
+          -684.39453,
+          234.37202,
+          21.69496
+        ],
+        "radiusM": 6.3077,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 11.8007,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 609,
+        "originalRadiusM": 5.4839,
+        "originalIntersects": true
+      },
+      {
+        "index": 3547,
+        "rootENZ": [
+          -632.78241,
+          151.66226,
+          12.06916
+        ],
+        "radiusM": 6.4963,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 8.6305,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 622,
+        "originalRadiusM": 5.8687,
+        "originalIntersects": true
+      },
+      {
+        "index": 3548,
+        "rootENZ": [
+          -630.80841,
+          163.10231,
+          9.82898
+        ],
+        "radiusM": 8.2903,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.4445,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 623,
+        "originalRadiusM": 8.2903,
+        "originalIntersects": true
+      },
+      {
+        "index": 3549,
+        "rootENZ": [
+          -634.125,
+          174.8196,
+          10.0461
+        ],
+        "radiusM": 8.5334,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 9.6556,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 624,
+        "originalRadiusM": 8.5334,
+        "originalIntersects": true
+      },
+      {
+        "index": 3552,
+        "rootENZ": [
+          -622.88513,
+          153.9821,
+          9.26426
+        ],
+        "radiusM": 7.5951,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 7.5332,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 627,
+        "originalRadiusM": 6.5823,
+        "originalIntersects": true
+      },
+      {
+        "index": 3556,
+        "rootENZ": [
+          -613.44916,
+          132.2502,
+          10.78456
+        ],
+        "radiusM": 7.4762,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 7.3651,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 631,
+        "originalRadiusM": 6.684,
+        "originalIntersects": true
+      },
+      {
+        "index": 3557,
+        "rootENZ": [
+          -615.38025,
+          152.62354,
+          9.45026
+        ],
+        "radiusM": 7.9976,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 6.6786,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 632,
+        "originalRadiusM": 6.8441,
+        "originalIntersects": true
+      },
+      {
+        "index": 3582,
+        "rootENZ": [
+          -564.50403,
+          86.09565,
+          2.12665
+        ],
+        "radiusM": 8.3582,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 4.0226,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 657,
+        "originalRadiusM": 8.3582,
+        "originalIntersects": true
+      },
+      {
+        "index": 3586,
+        "rootENZ": [
+          -556.69464,
+          77.08659,
+          0.49371
+        ],
+        "radiusM": 6.0745,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 0.1184,
+        "mesh": "Canopy_Leaf2",
+        "withinMesh": 661,
+        "originalRadiusM": 6.0745,
+        "originalIntersects": true
+      },
+      {
+        "index": 3770,
+        "rootENZ": [
+          230.90248,
+          -520.41547,
+          9.73746
+        ],
+        "radiusM": 7.9528,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 8.1464,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 102,
+        "originalRadiusM": 7.9528,
+        "originalIntersects": false
+      },
+      {
+        "index": 4236,
+        "rootENZ": [
+          -730.31415,
+          241.31769,
+          28.2931
+        ],
+        "radiusM": 6.0766,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 16.5674,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 568,
+        "originalRadiusM": 5.1423,
+        "originalIntersects": true
+      },
+      {
+        "index": 4242,
+        "rootENZ": [
+          -711.52216,
+          223.81303,
+          28.32792
+        ],
+        "radiusM": 8.9656,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 20.9242,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 574,
+        "originalRadiusM": 8.3425,
+        "originalIntersects": true
+      },
+      {
+        "index": 4243,
+        "rootENZ": [
+          -713.28461,
+          258.85306,
+          27.1265
+        ],
+        "radiusM": 7.2377,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.4006,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 575,
+        "originalRadiusM": 7.2377,
+        "originalIntersects": true
+      },
+      {
+        "index": 4245,
+        "rootENZ": [
+          -705.36072,
+          228.64734,
+          27.02745
+        ],
+        "radiusM": 9.0085,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.952,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 577,
+        "originalRadiusM": 7.9032,
+        "originalIntersects": true
+      },
+      {
+        "index": 4264,
+        "rootENZ": [
+          -650.57581,
+          178.09698,
+          13.52826
+        ],
+        "radiusM": 8.4833,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 12.5567,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 596,
+        "originalRadiusM": 8.4833,
+        "originalIntersects": true
+      },
+      {
+        "index": 4266,
+        "rootENZ": [
+          -637.63593,
+          180.92746,
+          12.24638
+        ],
+        "radiusM": 9.2699,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 9.5043,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 598,
+        "originalRadiusM": 7.8234,
+        "originalIntersects": true
+      },
+      {
+        "index": 4285,
+        "rootENZ": [
+          -601.50098,
+          139.06279,
+          7.84303
+        ],
+        "radiusM": 6.4033,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 2.7909,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 617,
+        "originalRadiusM": 5.6619,
+        "originalIntersects": true
+      },
+      {
+        "index": 4290,
+        "rootENZ": [
+          -592.84332,
+          111.65015,
+          4.57475
+        ],
+        "radiusM": 6.712,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 3.109,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 622,
+        "originalRadiusM": 6.0053,
+        "originalIntersects": true
+      },
+      {
+        "index": 4291,
+        "rootENZ": [
+          -598.41486,
+          125.32829,
+          6.22626
+        ],
+        "radiusM": 6.4348,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 4.3453,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 623,
+        "originalRadiusM": 6.4348,
+        "originalIntersects": true
+      },
+      {
+        "index": 4300,
+        "rootENZ": [
+          -582.68024,
+          102.96225,
+          4.34851
+        ],
+        "radiusM": 6.1601,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 2.2795,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 632,
+        "originalRadiusM": 6.1601,
+        "originalIntersects": true
+      },
+      {
+        "index": 4305,
+        "rootENZ": [
+          -576.18799,
+          112.35363,
+          1.51033
+        ],
+        "radiusM": 6.51,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 0.0413,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 637,
+        "originalRadiusM": 5.4989,
+        "originalIntersects": true
+      },
+      {
+        "index": 4317,
+        "rootENZ": [
+          -551.71265,
+          79.07344,
+          -0.2802
+        ],
+        "radiusM": 5.4156,
+        "axisInside": false,
+        "visibleConflict": false,
+        "upperBoundMinusRoadM": -1.5396,
+        "mesh": "Canopy_Leaf3",
+        "withinMesh": 649,
+        "originalRadiusM": 5.4156,
+        "originalIntersects": true
+      },
+      {
+        "index": 4482,
+        "rootENZ": [
+          222.10889,
+          -514.63568,
+          10.50349
+        ],
+        "radiusM": 7.7494,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 7.8024,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 89,
+        "originalRadiusM": 7.0971,
+        "originalIntersects": false
+      },
+      {
+        "index": 5000,
+        "rootENZ": [
+          -732.66693,
+          260.6817,
+          28.7303
+        ],
+        "radiusM": 7.4707,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.7728,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 607,
+        "originalRadiusM": 7.4707,
+        "originalIntersects": true
+      },
+      {
+        "index": 5004,
+        "rootENZ": [
+          -724.17474,
+          239.27264,
+          28.45279
+        ],
+        "radiusM": 8.35,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 21.4489,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 611,
+        "originalRadiusM": 8.35,
+        "originalIntersects": true
+      },
+      {
+        "index": 5005,
+        "rootENZ": [
+          -718.19513,
+          266.44461,
+          26.51356
+        ],
+        "radiusM": 8.466,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.6535,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 612,
+        "originalRadiusM": 7.4726,
+        "originalIntersects": true
+      },
+      {
+        "index": 5023,
+        "rootENZ": [
+          -675.89734,
+          222.25816,
+          20.06632
+        ],
+        "radiusM": 5.1806,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 9.3764,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 630,
+        "originalRadiusM": 5.1806,
+        "originalIntersects": true
+      },
+      {
+        "index": 5029,
+        "rootENZ": [
+          -669.29071,
+          204.4861,
+          16.00906
+        ],
+        "radiusM": 6.5617,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 10.4785,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 636,
+        "originalRadiusM": 6.1998,
+        "originalIntersects": true
+      },
+      {
+        "index": 5033,
+        "rootENZ": [
+          -660.61774,
+          206.18614,
+          14.23454
+        ],
+        "radiusM": 5.6287,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 7.3375,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 640,
+        "originalRadiusM": 5.6287,
+        "originalIntersects": true
+      },
+      {
+        "index": 5037,
+        "rootENZ": [
+          -647.9649,
+          196.07945,
+          12.21424
+        ],
+        "radiusM": 7.8937,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 8.3506,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 644,
+        "originalRadiusM": 7.0861,
+        "originalIntersects": true
+      },
+      {
+        "index": 5063,
+        "rootENZ": [
+          -600.76025,
+          126.13112,
+          6.56217
+        ],
+        "radiusM": 5.6275,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 2.4084,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 670,
+        "originalRadiusM": 5.2379,
+        "originalIntersects": true
+      },
+      {
+        "index": 5064,
+        "rootENZ": [
+          -607.08685,
+          151.22552,
+          7.69321
+        ],
+        "radiusM": 8.4238,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 6.8724,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 671,
+        "originalRadiusM": 7.7462,
+        "originalIntersects": true
+      },
+      {
+        "index": 5082,
+        "rootENZ": [
+          -576.19324,
+          94.27879,
+          2.79292
+        ],
+        "radiusM": 6.4017,
+        "axisInside": true,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 0.2803,
+        "mesh": "Canopy_Leaf4",
+        "withinMesh": 689,
+        "originalRadiusM": 5.3706,
+        "originalIntersects": true
+      }
+    ],
+    "outer": [
+      {
+        "index": 282,
+        "rootENZ": [
+          -725.89435,
+          140.25229,
+          23.75954
+        ],
+        "radiusM": 6.9169,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 15.8113
+      },
+      {
+        "index": 323,
+        "rootENZ": [
+          -703.76746,
+          121.74872,
+          26.18557
+        ],
+        "radiusM": 6.9526,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 26.2908
+      },
+      {
+        "index": 324,
+        "rootENZ": [
+          -696.39014,
+          121.74673,
+          26.76001
+        ],
+        "radiusM": 6.9102,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 19.2739
+      },
+      {
+        "index": 348,
+        "rootENZ": [
+          -689.01532,
+          112.49596,
+          26.37879
+        ],
+        "radiusM": 6.9491,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 26.7613
+      },
+      {
+        "index": 371,
+        "rootENZ": [
+          -681.64044,
+          103.24521,
+          25.28162
+        ],
+        "radiusM": 6.9387,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 24.1275
+      },
+      {
+        "index": 372,
+        "rootENZ": [
+          -674.26312,
+          103.24324,
+          24.70263
+        ],
+        "radiusM": 6.9343,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 22.206
+      },
+      {
+        "index": 393,
+        "rootENZ": [
+          -666.88824,
+          93.99249,
+          22.90291
+        ],
+        "radiusM": 6.9439,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 22.821
+      },
+      {
+        "index": 413,
+        "rootENZ": [
+          -659.51337,
+          84.74175,
+          21.03979
+        ],
+        "radiusM": 6.9199,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 17.0202
+      },
+      {
+        "index": 414,
+        "rootENZ": [
+          -652.13605,
+          84.73981,
+          19.68619
+        ],
+        "radiusM": 6.9415,
+        "axisInside": false,
+        "visibleConflict": true,
+        "upperBoundMinusRoadM": 18.5452
+      }
+    ],
+    "fixtures": [],
+    "grove": [],
+    "inventory": {
+      "trees": 860,
+      "lamps": 193,
+      "grove": 135
+    }
+  }
+}

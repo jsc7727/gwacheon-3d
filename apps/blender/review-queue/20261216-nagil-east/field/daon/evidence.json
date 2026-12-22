@@ -1,0 +1,284 @@
+{
+  "batch": "20261216-nagil-east",
+  "sourceRevision": "r1",
+  "asOf": "2026-12-17",
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "inputs": {
+    "apps/blender/review-queue/20261216-nagil-east/r1/queue.json": "51c2e7ccea492a37144d1f1e6f886530a039b522bc6114bb3b37a6796573e4d4",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/nagil_daon.py": "3c2dca61dacc9e75a2a24c192bcea01804bf78203f43b0a23e3647c229cdbfa3",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/nagil-daon-review.json": "5da61a4429e8dc7e98720a45b9fdf9387409faa042a7c2a238f4412531cc81d0",
+    "apps/blender/review-queue/20261216-nagil-east/r1/B_13311.blend": "16a2140ba1d7534fe28708e79252c3374fab6c30c52446ff59b68252b2348024",
+    "apps/blender/review-queue/20261216-nagil-east/r1/B_12678.blend": "46b565adff1f3e0d67dd7a098a5c9f4d43c32ebb97efb9828a3b3ece847cb4f1",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/gail_fronts.py": "5ca4f17672053086101d0de8ee912280e27ee06ab7bd620a47bbaa0da199476b",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/gail_houses.py": "c9d3a1aa106ed281654b45a47489bf70213be7d20057f0e5c3f94832b4680601",
+    "apps/blender/review-queue/20261216-nagil-east/r1/sources/lane6_shops.py": "9aa5a6987a1e5abf2366e0e26bec6ec65600312df6b7390fe55797561150b13c",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450"
+  },
+  "candidateSHA256": {
+    "nagil_daon.py": "e600833a47f271b95524e78a997bb254a37bcf0f31102b7c11c062daf9888dae",
+    "nagil-daon-review.json": "3753d809488838bc9c0e6a63acf298a9c2f87fe092e5a8916668d38962353320",
+    "check.py": "950eb7918bbc43cb9f950ef1c0db0391ea6bef35b4557f02197d2a986a8d92b9"
+  },
+  "publicRecordLimits": "공개 주소와 대장 재게시의 건물명·지번·연도·층별 개요를 확인했다. 집품 두 주소의 대표 이미지가 대상과 다르게 표시된 매물이라 사용하지 않았다. r1 주소 대조 HTML은 당시 해시를 유지하고 현 시점 해시는 따로 기록했다.",
+  "newGlyphs": [],
+  "obstacleChanges": [],
+  "records": {
+    "B_13311": {
+      "views": [
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "d35e17d14c75d64ef2a9d77a7c1df0319a54c943766c9a41c2cfaa9f9f6e5415",
+          "bytes": 297058,
+          "read": "미색 벽돌과 단일 가로 분할창, 왼쪽 난간과 두 개의 깊은 4층 창"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=7&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "b6fee0409b5220063aeba68003abd1138dcd550b82602a68845307f03246f889",
+          "bytes": 310146,
+          "read": "매단 명상공간 판과 작은 직각 돌출판, 우편함과 기둥 검정 모서리 보호대"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=-41&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "86e95269083110e61b7b70c7aafade49664ab41fd05e63a7f7095e0a6c1fdebd",
+          "bytes": 254140,
+          "read": "상층 중앙창의 좁은 왼쪽 구획과 넓은 오른쪽 구획, 박공창과 금속 끝선"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808036&pan=72&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "fb4cdac4ddd37dddf9a3d54dd84c3ad2a135c39ec669ea412709d64b71498dcc",
+          "bytes": 261055,
+          "read": "인접한 고른 흰 벽을 분리하고 154 왼쪽의 갈색 금속 돌출창과 측창, 밝은 선홈통 확인"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808038&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "09225dff832c8321eaa596238312006f50d8c9db5f4ea452304a8bd58a50c833",
+          "bytes": 291903,
+          "read": "왼쪽 모서리의 홈통과 테라스 가는 난간, 흰 글자와 황토색 판의 돌출 깊이"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808039&pan=49&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "9ca67cc7de20e6239be4632545aeb497cdb1a0784a45dd0a5b59747b3cc0c292",
+          "bytes": 310521,
+          "read": "152호를 향하는 구도 왼쪽 끝에서 154호 오른쪽 모서리의 선홈통과 창 없는 벽돌 일부를 확인했다. 152호 창과 설비는 옮기지 않았다."
+        },
+        {
+          "provider": "네이버 거리뷰",
+          "captured": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=dE05TVRivQTGOpA-7I_djw,28,14,80,Float",
+          "sha256": "bb7f0d6d9a7c3506069b8a9f50c9fe61d578b77893ea70ea8f1a1d8419695341",
+          "bytes": 222322,
+          "read": "중심 창의 왼쪽 작은 칸과 깊은 창턱, 154 표찰과 검은 모서리 띠, 출입부 가림"
+        }
+      ],
+      "publicRecords": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108370009",
+          "sha256": "14b3120a4ee8c47bdf78fbf4cca2e129001e55836c7c0900066088384b5e7998",
+          "bytes": 66900
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/zip/13824",
+          "sha256": "ef6e152bf46cdc26b3e2d0d89d794bf7d5856d041c0480f61f3f2d119b69e027",
+          "bytes": 221758
+        },
+        {
+          "url": "https://findby.co.kr/details/13824-412904860662-st-6757879426a40001018b7839",
+          "sha256": "4a952e53161a364f67621153a00991d9bcb58bf8d8333386328bc520baab2672",
+          "bytes": 84435
+        },
+        {
+          "url": "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-837-9/efj36j",
+          "sha256": "fe74380652c7be0f52b4c4808259160c443e6708611d6e45763af4f47cd555dc",
+          "bytes": 313488
+        }
+      ],
+      "columnStudy": {
+        "url": "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=7&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewWidthPx": 1280,
+        "wallPixelRange": [
+          340,
+          961
+        ],
+        "pierCenterPixels": [
+          468,
+          831
+        ],
+        "gisWidthM": 10.477341,
+        "projectedPierCentersM": [
+          2.1596,
+          8.284
+        ],
+        "retainedPierCentersM": [
+          0.2315,
+          10.2458
+        ],
+        "possibleShiftM": [
+          1.9281,
+          -1.9618
+        ],
+        "applied": false,
+        "limits": "정면 아래 외장 양끝의 수평 영상 폭을 그대로 나눈 값이다. 후퇴·원근·광학왜곡·기둥 깊이는 보정하지 않은 검토치다. 기존 표찰과 기둥 위치를 이번 후보에 유지했다."
+      },
+      "numeric": {
+        "profile": "nagil154_meditation",
+        "baseAreaM2": 148.439611,
+        "preservedBaseVertices": 8,
+        "sameBodyAndRoofAsR1": true,
+        "unpairedEdges": 0,
+        "obstacles": 0,
+        "letterCalls": [
+          "154",
+          "명상공간"
+        ],
+        "bodyMaxM": 15.515,
+        "generatedMaxM": 15.515,
+        "vertices": 26437,
+        "triangles": 15195,
+        "minTriangleAreaM2": 0.000144,
+        "embeddedCorners": 273,
+        "minimumGapM": -0.022,
+        "roadClearanceM": 0.44498
+      }
+    },
+    "B_12678": {
+      "views": [
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808036&pan=72&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "fb4cdac4ddd37dddf9a3d54dd84c3ad2a135c39ec669ea412709d64b71498dcc",
+          "bytes": 261055,
+          "read": "오른쪽 무창 측벽 상부와 가는 패널 줄눈, 낮은 창과 황흑 기둥 보호대"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "4880f546a1505c134e9184ef743116b2db2cfd72f9684f9dd79fbc43631a333d",
+          "bytes": 301451,
+          "read": "두 층의 중앙 창 아래 작은 단과 저층 유리문·흰 벽·작은 창"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=6&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "6dab5627a428a02ed0d4d54300ae42d7c277b0fe53a8d4d3b4cf1fd6b36253db",
+          "bytes": 309016,
+          "read": "주차 멈춤턱, 우측 기둥의 표찰과 하부 줄무늬, 우편함 배열, 차량 가림"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=-40&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "14782fb87c3b99af68fe3007921a95f3c1e96b74842251a37cce3ac90644f46d",
+          "bytes": 216396,
+          "read": "박공 속 작은 창, 측면이 빈 듯 보이는 흰 사각 테라스, 중앙창 분할과 상층 끝 세로창"
+        },
+        {
+          "provider": "카카오 로드뷰",
+          "captured": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211808038&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "sha256": "09225dff832c8321eaa596238312006f50d8c9db5f4ea452304a8bd58a50c833",
+          "bytes": 291903,
+          "read": "오른쪽 벽의 가로 줄눈과 작은 돌기, 모서리에서 보이는 주차부와 차량 멈춤턱"
+        },
+        {
+          "provider": "네이버 거리뷰",
+          "captured": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eC658hJqoZ8zh1hxqA1mXQ,28,14,80,Float",
+          "sha256": "60d1167495d29352c7ece017cf4b734a451caacaf58c0cfc19576c79eff80ee4",
+          "bytes": 202776,
+          "read": "흰 줄눈 판재와 2·3층 하부 창의 세 칸, 주차부의 물러난 흰 벽, 멈춤턱·기둥"
+        }
+      ],
+      "publicRecords": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108370010",
+          "sha256": "6f9ded4eebdb1a99a2a1a6a8319d727879436b187e78babaca15afdac76b11ca",
+          "bytes": 66855
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/zip/13824",
+          "sha256": "ef6e152bf46cdc26b3e2d0d89d794bf7d5856d041c0480f61f3f2d119b69e027",
+          "bytes": 221758
+        },
+        {
+          "url": "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-%EB%8F%99%EB%AA%85%EB%8B%A4%EC%98%A8/yt16bn",
+          "sha256": "b05eb4af254f843e8975da2fd89c71b1094a046a661166cf78de1f556fa1a4e0",
+          "bytes": 314009
+        },
+        {
+          "url": "https://tenant.zaritalk.com/real-residence-review/residence/building/1358629",
+          "sha256": "73034b9ca0031acb7f47316e1bdd760587223b9c339e0f92962b591acfaec807",
+          "bytes": 291254
+        }
+      ],
+      "columnStudy": {
+        "url": "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=6&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "viewWidthPx": 1280,
+        "wallPixelRange": [
+          298,
+          943
+        ],
+        "pierCenterPixels": [
+          419,
+          805
+        ],
+        "gisWidthM": 10.858044,
+        "projectedPierCentersM": [
+          2.0369,
+          8.5349
+        ],
+        "retainedPierCentersM": [
+          0.2315,
+          10.6265
+        ],
+        "possibleShiftM": [
+          1.8054,
+          -2.0916
+        ],
+        "applied": false,
+        "limits": "정면 아래 외장 양끝의 수평 영상 폭을 그대로 나눈 값이다. 후퇴·원근·광학왜곡·기둥 깊이는 보정하지 않은 검토치다. 기존 표찰과 기둥 위치를 이번 후보에 유지했다."
+      },
+      "numeric": {
+        "profile": "nagil156_daon",
+        "baseAreaM2": 150.9755855,
+        "preservedBaseVertices": 12,
+        "sameBodyAndRoofAsR1": true,
+        "unpairedEdges": 0,
+        "obstacles": 2,
+        "letterCalls": [
+          "156"
+        ],
+        "bodyMaxM": 15.382,
+        "generatedMaxM": 15.382,
+        "vertices": 3321,
+        "triangles": 3449,
+        "minTriangleAreaM2": 0.000144,
+        "embeddedCorners": 317,
+        "minimumGapM": -0.024424,
+        "roadClearanceM": 0.34862
+      }
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "B_13231": {
+    "view": "과천대로7라길 25 남남서면 1층 상가와 2~4층 창호, 남동쪽 곡면 모서리",
+    "scope": "visible",
+    "date": "2026-04 네이버 기록 · 2026-06 카카오",
+    "url": "https://map.kakao.com/?panoid=1211802990&pan=30&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://daejeon.ferrorium.com/p/hair/2014766378",
+    "otherViews": [
+      [
+        "네이버 거리뷰 기존 관찰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=WCbso-JWLTluZmI4SQ2qjQ,19,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802990&pan=30&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 상층 창 배열과 모서리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802990&pan=30&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "102호 스트럭트바버샵의 간판과 나선형 조명 사진 2장",
+        "촬영일 미확인",
+        "https://daejeon.ferrorium.com/p/hair/2014766378"
+      ]
+    ],
+    "sign": "STRUCT · 25",
+    "note": "과천대로7라길 25의 102호 매장 사진에서 짙은 입체 글자와 투광등 2개, 흑백 나선 조명을 확인했다. 로드뷰에서 정면 오른쪽 간판과 왼쪽 기둥의 25 표지, 가는 중앙 기둥과 검정 유리틀을 배치했다. 위층의 밝은 세로 줄눈과 U자 하단의 짙은 벽돌 띠, 큰 창과 좁은 창, 2·3층의 난간, 4층 오른쪽의 폭넓은 창을 구분했다. 둥근 모서리의 방향은 지도 정점에 맞췄다.",
+    "limits": "남쪽 벽의 평면 굴곡은 지도 기준이다. 모서리의 층별 곡률, 창 폭과 난간 높이, 간판 크기, 조명의 고정 위치, 출입문 폭과 방향은 사진을 참고한 추정이다. 측면과 북측 후면의 창 배열도 추정이다. 임대 안내지는 생략했다. 옥상 설비는 판독하지 못해 기존 지붕을 유지한다.",
+    "estimatesM": {
+      "levelStarts": [
+        4.03,
+        7.65,
+        11.27
+      ],
+      "fluteSpacing": 0.091,
+      "shopHeader": 2.891,
+      "signCenterZ": 3.372,
+      "signWidthLimit": 2.174
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "정면 건물도 외곽 28·5·24번 정점을 따른 두 직선 구간 길이는 합계 약 12.19m이다. 남서쪽으로 낮아지는 보행면을 따라 두 점포의 유리 하단과 문턱, 기둥과 모서리 유리를 보정했다.",
+      "limits": "지도상 기단과 지형 삼각면을 따른다. 실제 건물 바닥과 경계석의 단차는 측량하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "sources": [
+      {
+        "url": "https://daejeon.ferrorium.com/p/hair/2014766378",
+        "readOn": "2026-12-16",
+        "sha256": "548bdd2a73107b155c6da41e3d498283935592bca9bb6938b9bc4db820daa938",
+        "bytes": 126953
+      },
+      {
+        "url": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260217_255%2F1771338539678aTEIf_JPEG%2F%25B0%25A3%25C6%25C7.jpeg&type=f300_300",
+        "sha256": "98fec45f11d675f59f62aaafe809488bef78ac5370524d5df8926c004072483f",
+        "bytes": 23605
+      },
+      {
+        "url": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260217_66%2F1771338539911VIoQc_JPEG%2F%25B0%25A3%25C6%25C72.jpeg&type=f300_300",
+        "sha256": "e5aade925e693c143bc601214272cb6a7da13f7ca8b1fbfee8e5aaaabddc4292",
+        "bytes": 22169
+      }
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "STRUCT와 조명 두 개, 25번 건물번호판 위치와 유리 하단의 경사",
+        "상층 U자 벽돌 띠, 소형창과 큰 난간창 배열 및 모서리의 짧은 면 이음",
+        "북측 미확인 창과 바버폴 돌출, 기존 기단과 지붕의 보존 여부"
+      ],
+      "views": [
+        [
+          "ra25-front",
+          "Ground",
+          [
+            -60.24,
+            278.81,
+            12.41
+          ],
+          [
+            -55.07,
+            292.38,
+            13.03
+          ],
+          21,
+          [
+            -0.49,
+            -0.84,
+            1.25
+          ]
+        ],
+        [
+          "ra25-struct",
+          "Ground",
+          [
+            -54.19,
+            286.21,
+            7.51
+          ],
+          [
+            -52.91,
+            291.54,
+            8.21
+          ],
+          22,
+          [
+            -0.5,
+            -0.89,
+            1.3
+          ]
+        ],
+        [
+          "ra25-curve",
+          "Ground",
+          [
+            -39.48,
+            285.67,
+            11.53
+          ],
+          [
+            -48.04,
+            291.63,
+            12.57
+          ],
+          19,
+          [
+            0.6,
+            -0.8,
+            1.21
+          ]
+        ]
+      ]
+    },
+    "rearEvidence": "남남서면과 남동쪽 모서리만 대조했다. 북측 후면의 창 배열은 추정이다."
+  },
+  "B_13471": {
+    "view": "찬우물로 6-12 서측 정면과 북서쪽 벽 일부",
+    "scope": "visible",
+    "date": "2026-04 네이버 기록 · 2026-06 카카오",
+    "url": "https://map.kakao.com/?panoid=1211801719&pan=88&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300100030001",
+    "otherViews": [
+      [
+        "네이버 거리뷰 기존 관찰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=qglZZxPihXevm2pdzsYa1Q,89,11,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211801719&pan=88&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "갈현동 3-1 건축물대장 층별개요 재게시",
+        "2026-09 집계",
+        "https://heyzip.kr/building/4129010300100030001"
+      ]
+    ],
+    "sign": "6-12",
+    "note": "흰 외벽의 서쪽 면에서 2·3층의 가로로 긴 3분할 창과 상부 돌출 차양, 1층의 왼쪽 사각 기둥과 건물번호 6-12, 은색 낙수관, 검은 연속 유리, 들여놓은 1층 천장의 조명 및 왼쪽 측면의 검은 차양을 대조했다. 대장 재게시 자료의 1층 109.4㎡와 2·3층 각 161.3㎡는 층별 차이를 확인하는 데만 썼다.",
+    "limits": "건물 외곽과 기단은 지도 기준 그대로 두고 기둥·띠와 유리면의 깊이 차이로 후퇴감을 표현했다. 필로티 안쪽과 실내는 구현하지 않았다. 정차 차량에 가려진 정면 출입문은 특정하지 않았고, 차양 깊이와 측면 창호·동측 후면은 추정이다. 6-12는 건물번호이다. 상호와 옥상 설비는 판독 보류다.",
+    "estimatesM": {
+      "levelStarts": [
+        3.41,
+        6.62
+      ],
+      "pierDepth": 0.541,
+      "upperShadeDepth": 0.679,
+      "glassDepth": 0.131
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "서쪽 벽 11~10번 정점 사이 약 9.88m의 면에 유리와 흰 기둥을 배치했다. 남쪽으로 낮아지는 지표에 맞게 유리 하단과 기둥, 낙수관의 하단을 따로 계산했다.",
+      "limits": "지도상 기단과 지형 삼각면을 따른다. 실제 건물 바닥과 경계석의 단차는 측량하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "sources": [
+      {
+        "url": "https://heyzip.kr/building/4129010300100030001",
+        "readOn": "2026-12-16",
+        "sha256": "e08f44d82ba4c565184c677fe051d1918ad4f62bf3403f4feb51c39003c799cc",
+        "bytes": 66076
+      }
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "6-12 표지와 은색 낙수관이 왼쪽 기둥에 맞는지 확인",
+        "앞 기둥과 어두운 유리의 상대 깊이, 2·3층 차양과 3분할 창, 북서면 검은 차양 확인",
+        "차량에 가려진 구간, 동측 후면과 지붕의 미확인 범위 유지"
+      ],
+      "views": [
+        [
+          "chanumul-front",
+          "Ground",
+          [
+            248.23,
+            729.65,
+            13.42
+          ],
+          [
+            259.46,
+            729.56,
+            13.92
+          ],
+          22,
+          [
+            -0.91,
+            0.26,
+            1.19
+          ]
+        ],
+        [
+          "chanumul-pier",
+          "Ground",
+          [
+            253.71,
+            734.27,
+            10.54
+          ],
+          [
+            259.05,
+            733.54,
+            11.04
+          ],
+          23,
+          [
+            -0.83,
+            0.54,
+            1.17
+          ]
+        ]
+      ]
+    },
+    "rearEvidence": "서측 정면과 북서쪽 일부를 대조했다. 나무와 건물 뒤로 가려진 동측 후면의 창호·벽체 색은 추정이다."
+  }
+}

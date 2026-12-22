@@ -1,0 +1,172 @@
+{
+  "B_3074": {
+    "displayName": "이대감",
+    "url": "https://blog.naver.com/dearlivia/224494152037",
+    "scope": "visible",
+    "date": "2026-10·11 게시 · 촬영일 미상",
+    "view": "찬우물로 28 도로에 가까운 동의 남동쪽 주차장 면과 출입구",
+    "sign": "異岱感",
+    "addressSource": "https://www.diningcode.com/profile.php?rid=EOzoe0Lcnlbq",
+    "note": "찬우물로 28의 앞 건물과 뒤 건물이 도로명주소를 공유한다. 식당 이대감의 지번 11-4와 겹치는 앞 건물에서만 공개 방문 사진을 참고했다. 미색 외벽의 넓은 아치와 가로창, 검정 입체 문자, 돌출 포치의 둥근 벽감과 측면 아치 통로, 원형 유리가 있는 갈색 양개문과 긴 손잡이를 반영했다.",
+    "limits": "네이버·카카오 거리 영상은 수목과 앞뒤 동이 겹쳐 식별 보류를 유지했다. 10월 10일 게시 사진에는 문자 표지가 보이지 않는다. 11월 27일 게시 사진의 세 글자를 異岱感으로 읽었다. 사진 판독에 따른 서체와 글자 근사이며 설치 시점과 원문을 사업자에게 확인하지 않았다. 정확한 촬영일, 창호와 아치의 치수, 포치 깊이, 지붕 마감과 뒤편 창 배열은 미확인이다. 접지부는 추정 지반을 반영했고 화분과 디딤판은 촬영 시점에 따라 달라진다. B_5595에는 이 상호와 외관을 적용하지 않는다. 포치 앞 7단은 공통 지형과 문턱 사이 약 1.2m의 차이를 연결하기 위한 추정 계단이다. 계단과 화단의 범위는 측량값이 아니다.",
+    "alignment": "국토교통부 표제부 11081892는 갈현동 11-4번지, 대지면적 330㎡이고 이름은 마침표로 기재돼 있다. 두 도형이 동일 표제부로 연결돼 있어 높이 6.5m만으로는 구분할 수 없다. 2026년 7월 연속지적도의 11-4대 324.84㎡와 B_3074 수평투영 면적 193.547㎡ 중 177.382㎡(91.65%)가 겹친다. 반면 B_5595는 11-16전 위에 있어 11-4대 중첩이 없다. 앞 도형 남동면의 2.43m 단차를 사진의 포치 위치와 대조했다. 사진만으로 정확한 배치가 확인됐다는 의미는 아니다.",
+    "estimatesM": {
+      "wing": 5.79,
+      "porticoWidth": 3.74,
+      "doorRecess": 1.98,
+      "upperArchRise": 1.59,
+      "stairRun": 2.044,
+      "landingDepth": 0.93,
+      "plantingDepth": 2.37
+    },
+    "otherViews": [
+      [
+        "주차장 쪽 정면과 포치",
+        "2026-10-06 게시",
+        "https://blog.naver.com/minhee0713/224433059161"
+      ],
+      [
+        "간판 근접 사진과 아치 조명",
+        "2026-11-27 게시",
+        "https://blog.naver.com/dearlivia/224494152037"
+      ],
+      [
+        "후퇴한 양개문 입구",
+        "2026-11-27 게시",
+        "https://blog.naver.com/dearlivia/224494152037"
+      ],
+      [
+        "닫힌 문과 원형창",
+        "2026-11-22 게시",
+        "https://blog.naver.com/beautifuldays365/224487025491"
+      ],
+      [
+        "아치형 통로와 낮은 화단",
+        "2026-10-10 게시",
+        "https://blog.naver.com/jy841215/224437282439"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "공개 방문 사진 · 2026-10-06",
+        "url": "https://blog.naver.com/minhee0713/224433059161",
+        "image": "https://postfiles.pstatic.net/MjAyNjEwMDZfNzYg/MDAxNzkxMjY4NjI1NDE4.EzhEIY58dUpz2CuGnSXMMyvV3-sBy80Zo83ltfk_JhIg.YXR2XbEwi_tUb9Wb_9WrfS98pIWDBkVlAaLeJynD-uYg.JPEG/IMG%EF%BC%BF1817.jpg?type=w773",
+        "published": "2026-10-06",
+        "sha256": "a9f3ed73ce98e88d209a417b97b8830a2be6435784dbe24729121bf25107600f",
+        "use": "정면 전경과 출입구"
+      },
+      {
+        "title": "공개 방문 사진 · 2026-11-27",
+        "url": "https://blog.naver.com/dearlivia/224494152037",
+        "image": "https://postfiles.pstatic.net/MjAyNjExMjFfMjEw/MDAxNzk1MjMxNDE1MDc4.EUFFH-PiYJjC0n35TwZlFOvuc2Mu5ujezaug40Z7MhMg.hZ30j7qm6td2RB5h_ncpQvv-wSGlO2KXIYEmKLNRgFQg.JPEG/SE-6f17b762-4cb0-490e-8c92-7e8e7b7ca13b.jpg?type=w966",
+        "published": "2026-11-27",
+        "sha256": "0323f44bc13122c0ffb02859a36c418c565c569b5d2c5e08981a5f2b102aebf0",
+        "use": "검은색 입체 상호와 아치형 조명"
+      },
+      {
+        "title": "공개 방문 사진 · 2026-11-27",
+        "url": "https://blog.naver.com/dearlivia/224494152037",
+        "image": "https://postfiles.pstatic.net/MjAyNjExMjFfMTk2/MDAxNzk1MjMxNDE2MjI1.1rGESv1b17Br-Glc50bE86oCtBgRwcuqy5j_J98VTQgg.SoFSeNkfmtngBwFnqb6tm92jJ6deJEeiNuCJYucerUcg.JPEG/SE-f528d7a7-2021-4b37-a7c3-8df0b44ad29d.jpg?type=w966",
+        "published": "2026-11-27",
+        "sha256": "34242e815e29fb0cf9513f229a988be67d4d8487d5cedc29fe7bb3598a6e4b83",
+        "use": "출입구와 벽체"
+      },
+      {
+        "title": "공개 방문 사진 · 2026-11-22",
+        "url": "https://blog.naver.com/beautifuldays365/224487025491",
+        "image": "https://postfiles.pstatic.net/MjAyNjExMjJfMTQ1/MDAxNzk1MzI0NTU3OTA5.Cr7H8GfJkLq1UYSQ4xvISFq8JTrDvToTPvSufzANe1Ig.cGDrXCO80QL7tpHcZpp3wdRkFSwg26HA2KXcMgiesWUg.JPEG/IMG%EF%BC%BF0603.jpg?type=w773",
+        "published": "2026-11-22",
+        "sha256": "e0b752d832fd49b72ff4975c94479369fed11fd6083ffb16d0d62a2a47efc582",
+        "use": "양개문과 원형 창"
+      },
+      {
+        "title": "공개 방문 사진 · 2026-10-10",
+        "url": "https://blog.naver.com/jy841215/224437282439",
+        "image": "https://postfiles.pstatic.net/MjAyNjEwMTBfMjQw/MDAxNzkxNjIzMDQxMjA4.nu2vGqsD7XVtMJDcAFYXejbivYOb6adW9llWZ63wh4wg.4IYmtL12OZ0IjPjXjgR85zIRKmfEVc4-PMk_hrJDerkg.JPEG/%EA%B3%BC%EC%B2%9C_%EB%A7%9B%EC%A7%91_%EC%9D%B4%EB%8C%80%EA%B0%90_%EB%B6%88%EC%87%BC_%EB%B6%84%EC%9C%84%EA%B8%B0_%EC%A2%8B%EC%9D%80_%ED%95%9C%EC%9A%B0_%EC%B2%A0%ED%8C%90_%EC%BD%94%EC%8A%A4_%ED%95%9C%EC%A0%95%EC%8B%9D_(21).jpg?type=w966",
+        "published": "2026-10-10",
+        "sha256": "5103ce5173c791b2fd613af7fc8517399436b41116e58fafddb88647a8cba600",
+        "use": "왼쪽 정면 전경과 포치 측면의 아치 통로, 화단과 원형 디딤판. 본문에 여름 방문으로 기재됐다. 이 사진에서는 같은 벽의 문자 표지가 보이지 않는다."
+      },
+      {
+        "title": "다이닝코드 이대감",
+        "url": "https://www.diningcode.com/profile.php?rid=EOzoe0Lcnlbq",
+        "use": "경기 과천시 찬우물로 28, 갈현동 11-4에 등록된 식당 이름과 공개 방문기 확인."
+      },
+      {
+        "title": "이대감 철판한정식 인허가 정보 재게시",
+        "url": "https://dining.ayo.pe.kr/restaurant/d1eecb49412896fa37cb5c80d03b6e77",
+        "published": "2025-12-15 자료 기준",
+        "use": "일반음식점 상호와 찬우물로 28의 1·2층을 확인했다."
+      },
+      {
+        "title": "과천시 새주소건물",
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "published": "2026-08-06",
+        "use": "건물군 번호 922의 도형 3074와 5595를 별도 비교했다."
+      },
+      {
+        "title": "과천시 연속지적도",
+        "url": "https://www.data.go.kr/data/15144894/fileData.do",
+        "published": "2026-07-27",
+        "use": "EPSG:5186 기준 11-4대와 11-16전의 건물 도형 중첩 면적을 대조했다."
+      }
+    ],
+    "obstacles": [
+      [
+        [
+          178.7647,
+          536.0229
+        ],
+        [
+          184.6311,
+          541.8046
+        ],
+        [
+          182.9766,
+          543.4833
+        ],
+        [
+          177.1102,
+          537.7016
+        ]
+      ],
+      [
+        [
+          185.4107,
+          541.1964
+        ],
+        [
+          188.1371,
+          544.1302
+        ],
+        [
+          187.4236,
+          544.7932
+        ],
+        [
+          184.6973,
+          541.8594
+        ]
+      ],
+      [
+        [
+          187.3311,
+          540.2514
+        ],
+        [
+          189.3052,
+          542.3757
+        ],
+        [
+          187.8035,
+          543.7712
+        ],
+        [
+          185.8294,
+          541.6469
+        ]
+      ]
+    ],
+    "obstacleBasis": "남동쪽 출입구 축을 따라 추정한 앞뜰 화단·층계참·추정 계단 순이다. EPSG:5186의 도시 원점 동쪽 198450m, 북쪽 534750m를 뺀 동·북 방향 미터 좌표로 기록했다."
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "B_13311": {
+    "view": "과천대로6나길 154 남서 벽돌 입면·양쪽 모서리와 측면, 상부 테라스·박공 및 갈색 돌출창",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300108370009",
+    "sign": "명상공간 · 154",
+    "note": "12→9→8의 남서쪽 10.477m 벽을 따라 가로로 긴 미색 벽돌을 엇갈리게 쌓은 줄눈과 짙은 장방형 창틀을 맞췄다. 각 층 왼쪽 창은 낮고 중앙창과 4층 두 창은 왼쪽 구획이 좁다. 아래의 양쪽 기둥에 검은 모서리 띠와 금속 띠, 유리 앞의 짙은 반환부, 기존 명상공간과 154 표찰, 글자가 불명확한 작은 직각판을 구분했다.",
+    "limits": "대장 재게시의 1층 일반음식점 49.7㎡와 계단실 18.2㎡는 실물 간판의 점포 폭이나 현재 영업 상태를 입증하지 않는다. 명상공간의 글자체·위치, 어두운 유리 뒤쪽의 깊이와 문·우편함 배치, 창틀의 정확한 색과 폭은 근사값이다. 지상 공간에 실내 진입이나 차량 경로는 추가하지 않았다. 기둥은 사진상 양 끝에서 안으로 물려 보인다. 기둥과 표찰은 r1 위치를 유지했고, 정면 투영치와 차이는 별도 검토표에 남겼다. 주차 깊이·바닥 단차·처마와 판재 치수는 추정이다.",
+    "rearEvidence": "1211808036의 72°와 1211808038의 344°에서 북서쪽 13→12 모서리 일부에 벽돌과 작은 창 두 줄, 난간과 선홈통이 보인다. 1211808039의 49° 왼쪽 끝에서 남동쪽 8→4의 모서리와 홈통을 확인했다. 양쪽 모두 첫 번째 창 구획만 교체했다. 측면 안쪽과 북동 후면은 기존 추정 배열을 유지했다.",
+    "gis": {
+      "address": "과천대로6나길 154",
+      "register": "1000000000000005356096",
+      "pnu": "4129010300108370009",
+      "floors": 4,
+      "height": 15.515,
+      "groundM": 51.5922,
+      "areaM2": 148.435,
+      "registeredLotM2": 219.9,
+      "cadastralLotM2": 219.919449,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        12,
+        9,
+        8
+      ],
+      "wallChain": [
+        [
+          132.934,
+          -165.39
+        ],
+        [
+          137.162,
+          -167.661
+        ],
+        [
+          142.164,
+          -170.348
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 원기단 사이의 차이에 맞춰 외장 하단을 내렸다. 실제 현장에서 문턱·경사를 측량하지 않았다.",
+      "relativeRangeM": [
+        -0.3447,
+        -0.29163
+      ],
+      "basis": "기존 추정 지반 51.5922m를 고정하고 유리와 양쪽 기둥의 하단을 각각 지표 삼각형 높이에 따라 내렸다."
+    },
+    "otherViews": [
+      [
+        "거리 쪽 입면 38° / -12°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 쪽 입면 38° / 9°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 쪽 입면 38° / -42°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=-42&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=dE05TVRivQTGOpA-7I_djw,28,14,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300108370009"
+      ],
+      [
+        "네이버 위성지도 위치 대조용",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135803.741,4496502.634,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조용",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496478&urlY=1086471&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "매단 명상공간 판과 작은 직각 돌출판, 우편함과 기둥 검정 모서리 보호대",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=7&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상층 중앙창의 좁은 왼쪽 구획과 넓은 오른쪽 구획, 박공창과 금속 끝선",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=38&tilt=-41&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "인접한 고른 흰 벽을 분리하고 154 왼쪽의 갈색 금속 돌출창과 측창, 밝은 선홈통 확인",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=72&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "왼쪽 모서리의 홈통과 테라스 가는 난간, 흰 글자와 황토색 판의 돌출 깊이",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "152호를 향하는 구도 왼쪽 끝에서 154호 오른쪽 모서리의 선홈통과 창 없는 벽돌 일부를 확인했다. 152호 창과 설비는 옮기지 않았다.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808039&pan=49&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "중심 창의 왼쪽 작은 칸과 깊은 창턱, 154 표찰과 검은 모서리 띠, 출입부 가림",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=dE05TVRivQTGOpA-7I_djw,28,14,80,Float"
+      ],
+      [
+        "주소·대장 재게시 대조",
+        "2026-12-17 확인",
+        "https://juso.zzxxccvv.com/zip/13824"
+      ],
+      [
+        "주소·대장 재게시 대조",
+        "2026-12-17 확인",
+        "https://findby.co.kr/details/13824-412904860662-st-6757879426a40001018b7839"
+      ],
+      [
+        "주소·대장 재게시 대조",
+        "2026-12-17 확인",
+        "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-837-9/efj36j"
+      ]
+    ],
+    "webSnapshots": [
+      {
+        "url": "https://heyzip.kr/building/4129010300108370009",
+        "sha256": "f0dc27c575e51478dd5069424c6b2f8bd62eb640209bef7eca040f07e231278f"
+      }
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "na154-front",
+          "Ground",
+          [
+            132.58,
+            -177.12,
+            3.28
+          ],
+          [
+            137.45,
+            -168.05,
+            3.56
+          ],
+          16,
+          [
+            -0.54,
+            -0.87,
+            1.29
+          ]
+        ],
+        [
+          "na154-walk",
+          "Ground",
+          [
+            134.62,
+            -173.33,
+            -2.19
+          ],
+          [
+            137.45,
+            -168.05,
+            -1.88
+          ],
+          21,
+          [
+            -0.63,
+            -0.79,
+            1.27
+          ]
+        ],
+        [
+          "na154-corner",
+          "Ground",
+          [
+            127.91,
+            -171.78,
+            3.12
+          ],
+          [
+            134.6,
+            -166.52,
+            3.53
+          ],
+          20,
+          [
+            -0.85,
+            -0.56,
+            1.32
+          ]
+        ],
+        [
+          "na154-high",
+          "Ground",
+          [
+            139.74,
+            -178.13,
+            8.28
+          ],
+          [
+            140.3,
+            -169.59,
+            7.78
+          ],
+          25,
+          [
+            -0.22,
+            -0.85,
+            1.27
+          ]
+        ],
+        [
+          "na154-roof",
+          "Ground",
+          [
+            130.4,
+            -172.5,
+            26.57
+          ],
+          [
+            141.08,
+            -161.65,
+            10.3
+          ],
+          25,
+          [
+            -0.62,
+            -0.94,
+            1.37
+          ]
+        ]
+      ],
+      "check": [
+        "미색 벽돌과 어두운 창틀 깊이, 2·3층 창 배열 및 4층 큰 창 두 칸",
+        "현판·154 표찰의 글자 가림과 기둥·통유리 접지",
+        "박공과 수평창, 물러난 테라스와 갈색 금속 돌출창, 뒤쪽 지붕 이음",
+        "실제 기둥의 후퇴와 기존 위치를 대조하고, 표찰·주차 멈춤턱·장애물 및 차량 가림을 함께 재검",
+        "앞쪽 모서리의 신규 외장과 안쪽 추정 창 경계, 테라스 난간과 지붕 접합을 대조"
+      ]
+    },
+    "roofRevision": {
+      "previous": "Roof_Roof2",
+      "replacement": "Roof_Zinc",
+      "terrace": "Roof_Concrete",
+      "eaveM": 12.473,
+      "terraceTopM": 9.531,
+      "terraceSetbackM": 1.581,
+      "terraceFraction": 0.2,
+      "ridgeFraction": 0.6,
+      "removedGenericEquipment": [
+        "Concrete",
+        "Frame",
+        "Shade",
+        "Steel"
+      ],
+      "basis": "기존 평지붕의 일괄 생성 장비 네 재질 그룹은 개별 위치가 확인되지 않아 이번 사본에서 제외했다. 해당 도형에 관측 피복이나 기존 실물 글자 메시는 없다. 바닥 도형과 지번 경계, 대장 높이는 유지했다."
+    },
+    "roofPhoto": "4층 왼쪽의 좁은 테라스와 세로 난간, 옆으로 보이는 갈색 금속 돌출부와 두 칸으로 보이는 측창, 다락의 작은 창을 대조했다. r1의 맞배지붕, 15.515m 상한과 테라스 단면은 유지했다. 금속 돌출부의 높이와 뒤편 끝은 추정이다.",
+    "estimatesM": {
+      "deepFrameProjection": 0.411,
+      "plaqueProjection": 0.414,
+      "loftWindowWidth": 1.39,
+      "dormerFrontSetback": 1.574,
+      "brickPitch": 0.083,
+      "brickLength": 0.31,
+      "dormerTop": 13.977,
+      "displayPanelProjection": 0.584
+    }
+  },
+  "B_12678": {
+    "view": "과천대로6나길 156 남서 백색 판재 입면, 남동 측면과 테라스·박공, 주차 틈과 흰 기둥",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300108370010",
+    "sign": "156",
+    "note": "15→23→10의 남서쪽 10.858m 벽에 밝은 판재, 2·3층 넓은 유리와 그 아래 낮은 창을 적용했다. 중앙 세 구획은 가운데가 좌우보다 넓고 4층 창에도 비슷한 분할이 보인다. 오른쪽 가로살 없는 두 창과 상층 좁은 세로창을 구분했다. 1층은 왼쪽 유리와 흰 벽 일부, 우편함 두 열과 작은 창, 황흑 보호대와 기존 156 표찰을 유지했다.",
+    "limits": "1층 대장 재게시의 일반음식점 62.8㎡와 계단실 14.6㎡는 점포 위치 확인과 구분한다. 고정창 아래쪽 창의 형식과 문 위치·우편함 개수, 차량에 일부 가려진 기둥 하부, 멈춤턱 수량과 배치는 추정이다. 건물명은 현판으로 판독하지 못해 쓰지 않았다. 실제 차고 통행은 구현하지 않았다. 기둥은 사진상 양 끝에서 안으로 물려 보인다. 기둥과 표찰은 r1 위치를 유지했고, 정면 투영치와 차이는 별도 검토표에 남겼다. 주차 깊이·바닥 단차·처마와 판재 치수는 추정이다.",
+    "rearEvidence": "1211808038의 344°와 1211808036의 72°에서 보이는 남동쪽 10→9의 앞부분에 수평 줄눈과 작은 돌기를 반영했다. 뒤쪽과 반대편은 인접 건물과 차량에 가려 기존 추정 외장을 유지했다.",
+    "gis": {
+      "address": "과천대로6나길 156",
+      "register": "1000000000000004363397",
+      "pnu": "4129010300108370010",
+      "floors": 4,
+      "height": 15.382,
+      "groundM": 51.6756,
+      "areaM2": 150.974,
+      "registeredLotM2": 220.0,
+      "cadastralLotM2": 219.918209,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        15,
+        23,
+        10
+      ],
+      "wallChain": [
+        [
+          121.894,
+          -159.439
+        ],
+        [
+          126.49,
+          -161.907
+        ],
+        [
+          131.46,
+          -164.576
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 원기단 사이의 차이에 맞춰 외장 하단을 내렸다. 실제 현장에서 문턱·경사를 측량하지 않았다.",
+      "relativeRangeM": [
+        -0.38084,
+        -0.28937
+      ],
+      "basis": "기존 지반 표고 51.6756m를 유지하고 양쪽 기둥과 문틀은 각각 지표에 맞췄다. 멈춤턱은 여섯 구간별 지표 높이를 사용했다."
+    },
+    "otherViews": [
+      [
+        "거리 쪽 입면 28° / -12°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 쪽 입면 28° / 9°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "거리 쪽 입면 28° / -40°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=-40&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eC658hJqoZ8zh1hxqA1mXQ,28,14,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300108370010"
+      ],
+      [
+        "네이버 위성지도 위치 대조용",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135790.202,4496510.098,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조용",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496451&urlY=1086486&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "오른쪽 무창 측벽 상부와 가는 패널 줄눈, 낮은 창과 황흑 기둥 보호대",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=72&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "주차 멈춤턱, 우측 기둥의 표찰과 하부 줄무늬, 우편함 배열, 차량 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=6&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "박공 속 작은 창, 측면이 빈 듯 보이는 흰 사각 테라스, 중앙창 분할과 상층 끝 세로창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=28&tilt=-40&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "오른쪽 벽의 가로 줄눈과 작은 돌기, 모서리에서 보이는 주차부와 차량 멈춤턱",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "흰 줄눈 판재와 2·3층 하부 창의 세 칸, 주차부의 물러난 흰 벽, 멈춤턱·기둥",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eC658hJqoZ8zh1hxqA1mXQ,28,14,80,Float"
+      ],
+      [
+        "주소·대장 재게시 대조",
+        "2026-12-17 확인",
+        "https://juso.zzxxccvv.com/zip/13824"
+      ],
+      [
+        "주소·대장 재게시 대조",
+        "2026-12-17 확인",
+        "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-%EB%8F%99%EB%AA%85%EB%8B%A4%EC%98%A8/yt16bn"
+      ],
+      [
+        "주소·대장 재게시 대조",
+        "2026-12-17 확인",
+        "https://tenant.zaritalk.com/real-residence-review/residence/building/1358629"
+      ]
+    ],
+    "webSnapshots": [
+      {
+        "url": "https://heyzip.kr/building/4129010300108370010",
+        "sha256": "7f23919db6445df823469ce0d573a54d94c9d0dd6e7e5327d6c8d40cb60adf7b"
+      }
+    ],
+    "obstacles": [
+      [
+        [
+          122.576841,
+          -160.340306
+        ],
+        [
+          123.894826,
+          -161.048072
+        ],
+        [
+          123.7827,
+          -161.25687
+        ],
+        [
+          122.464715,
+          -160.549105
+        ]
+      ],
+      [
+        [
+          128.96241,
+          -163.769395
+        ],
+        [
+          130.280395,
+          -164.477161
+        ],
+        [
+          130.168269,
+          -164.68596
+        ],
+        [
+          128.850284,
+          -163.978194
+        ]
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "daon156-front",
+          "Ground",
+          [
+            121.71,
+            -171.26,
+            3.23
+          ],
+          [
+            126.58,
+            -162.19,
+            3.24
+          ],
+          16,
+          [
+            -0.53,
+            -0.88,
+            1.28
+          ]
+        ],
+        [
+          "daon156-walk",
+          "Ground",
+          [
+            123.74,
+            -167.47,
+            -2.24
+          ],
+          [
+            126.58,
+            -162.19,
+            -1.95
+          ],
+          20,
+          [
+            -0.65,
+            -0.73,
+            1.24
+          ]
+        ],
+        [
+          "daon156-corner",
+          "Ground",
+          [
+            129.04,
+            -172.36,
+            3.51
+          ],
+          [
+            129.6,
+            -163.81,
+            3.72
+          ],
+          21,
+          [
+            -0.13,
+            -0.86,
+            1.33
+          ]
+        ],
+        [
+          "daon156-high",
+          "Ground",
+          [
+            116.88,
+            -165.82,
+            8.82
+          ],
+          [
+            123.56,
+            -160.57,
+            7.88
+          ],
+          24,
+          [
+            -0.65,
+            -0.81,
+            1.32
+          ]
+        ],
+        [
+          "daon156-roof",
+          "Ground",
+          [
+            120.78,
+            -164.4,
+            25.4
+          ],
+          [
+            130.32,
+            -155.74,
+            9.81
+          ],
+          24,
+          [
+            -0.65,
+            -0.81,
+            1.32
+          ]
+        ]
+      ],
+      "check": [
+        "2·3층 세 칸 고정창과 낮은 하부창, 4층의 가는 세로창",
+        "흰 기둥의 황흑 보호대와 156 표찰, 유리문 접지 및 차량 멈춤턱의 충돌 이격",
+        "왼쪽 테라스 후퇴와 밝은 난간, 다락창과 지붕 폐합",
+        "실제 기둥의 후퇴와 기존 위치를 대조하고, 표찰·주차 멈춤턱·장애물 및 차량 가림을 함께 재검",
+        "앞쪽 모서리의 신규 외장과 안쪽 추정 창 경계, 테라스 난간과 지붕 접합을 대조"
+      ]
+    },
+    "roofRevision": {
+      "previous": "Roof_Roof2",
+      "replacement": "Roof_Zinc",
+      "terrace": "Roof_Concrete",
+      "eaveM": 12.473,
+      "terraceTopM": 9.531,
+      "terraceSetbackM": 1.581,
+      "terraceFraction": 0.2,
+      "ridgeFraction": 0.6,
+      "removedGenericEquipment": [
+        "Concrete",
+        "Frame",
+        "Shade",
+        "Steel"
+      ],
+      "basis": "기존 평지붕의 일괄 생성 장비 네 재질 그룹은 개별 위치가 확인되지 않아 이번 사본에서 제외했다. 해당 도형에 관측 피복이나 기존 실물 글자 메시는 없다. 바닥 도형과 지번 경계, 대장 높이는 유지했다."
+    },
+    "roofPhoto": "왼쪽 테라스의 밝은 직사각형 외곽과 가는 난간, 측면과 연결된 것처럼 보이는 안쪽을 표현했다. r1 후퇴부와 박공 최고점 15.382m를 유지했다. 내부가 뚫렸는지와 뒤 지붕 끝 위치는 자료가 불충분하다. 별도 통행을 열지 않았다.",
+    "obstacleKinds": [
+      "주차 멈춤턱 왼쪽",
+      "주차 멈춤턱 오른쪽"
+    ],
+    "obstacleBasis": "두 멈춤턱의 노란 띠 바깥 면을 포함한 동·북 지역 좌표의 추정 경계다. 출입구와 겹치지 않도록 구분했다.",
+    "estimatesM": {
+      "stopWidth": 1.496,
+      "stopDepth": 0.237,
+      "stopHeight": 0.109,
+      "loftWindowWidth": 1.081,
+      "centerWindowWidth": 2.277,
+      "upperWindowWidth": 2.744,
+      "terraceRailTop": 10.404
+    }
+  }
+}

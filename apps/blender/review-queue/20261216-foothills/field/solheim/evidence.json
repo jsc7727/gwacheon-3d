@@ -1,0 +1,241 @@
+{
+  "asOf": "2026-12-16",
+  "batch": "20261216-foothills",
+  "referenceRevision": "r1",
+  "status": "pending",
+  "approved": false,
+  "applied": false,
+  "blenderChecked": false,
+  "geometryChanged": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "inputs": {
+    "apps/blender/solheim.py": "0ee6bd0560f8ba34a4a83426015ce67359c6a8c5b3a5b817fe29f4b3fd1d0008",
+    "packages/gis/solheim-review.json": "8eaee88f493088c9a82f7112a050b052be5ae18264035dba4d89f88455d86bee",
+    "packages/gis/street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "packages/gis/source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "packages/gis/source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "apps/blender/review-queue/20261216-foothills/r1/queue.json": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/solheim-review.json": "8eaee88f493088c9a82f7112a050b052be5ae18264035dba4d89f88455d86bee",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/solheim.py": "0ee6bd0560f8ba34a4a83426015ce67359c6a8c5b3a5b817fe29f4b3fd1d0008",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/assets/Zelkova.glb": "4dc9b97e8bbc27a9b2f40f15a916136369156141f8a3b0949acc148607db49a1",
+    "apps/blender/render_trees.py": "6dea0a972d5668a0a28d06d535d99e5a10bc827a0027eade853d18413d15159a",
+    "apps/blender/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7"
+  },
+  "modelReference": {
+    "snapshot": "20261216-north-r3-map",
+    "citySHA256": "7644ae09d8324040791174025289e448c715f54b458f0c42782f993b37c39bef",
+    "scope": "조사 당시 수관·기단 계산의 기준 모델이며 현재 배포본의 해시를 뜻하지 않는다."
+  },
+  "web": [
+    {
+      "name": "address",
+      "url": "https://juso.zzxxccvv.com/a/경기/과천시/가일로/26-14",
+      "accessed": "2026-12-16",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "heyzip",
+      "url": "https://heyzip.kr/building/4129010300103820000",
+      "accessed": "2026-12-16",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "length": 67190,
+      "sha256": "1d7e6a179fb1f0a53bc90747e238784c57850e18137b505c47e7a4203a6b960c",
+      "nameVisible": true
+    },
+    {
+      "name": "zippoom",
+      "url": "https://zippoom.com/부동산/경기-과천시-갈현동-솔하임/w6q5ca",
+      "accessed": "2026-12-16",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "length": 488523,
+      "sha256": "c09c0e4352384ace4e2425108e3c4fcc211e79184667fa054db78f54ebd20f9b",
+      "nameVisible": true
+    },
+    {
+      "name": "dorojuso",
+      "url": "https://dorojuso.kr/4129010300103820000000003/경기도-과천시-가일로-26-14-갈현동",
+      "accessed": "2026-12-16",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "method": [
+    "실제 영상 판독 범위는 r1의 건물별 note, rearEvidence, roofPhoto와 같은 범위다. 이번 조사는 공개 자료 확인과 좌표 계산만 추가했다.",
+    "카카오 링크의 응답 좌표를 0.4배하고 EPSG:5181에서 EPSG:5186으로 변환했다. 시점과 판독 근거는 solheim-review.json의 sightReview에서 구분한다.",
+    "건물 외곽을 향하는 평면 시선과 모델 수관을 고려한 높이별 시선을 별도로 계산했다. 벽의 양 끝을 뺀 21개 점, 지면과 지붕은 추정값을 사용했다.",
+    "후면 검토 카메라와 기존 입면의 하부 접지 수치만 계산했다. 글자 메시와 카메라 화면은 Blender 검수 대기 중이다."
+  ],
+  "records": {
+    "B_8309": {
+      "priorReadings": [
+        {
+          "panoId": "1211802469",
+          "pan": 312,
+          "tilt": -14,
+          "label": "남동 큰창·모서리",
+          "month": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802469&pan=312&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802473",
+          "pan": 342,
+          "tilt": -14,
+          "label": "남측 4층",
+          "month": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802473&pan=342&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802473",
+          "pan": 321,
+          "tilt": 1,
+          "label": "현관·표지",
+          "month": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802473&pan=321&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "calculatedOnly": [
+        {
+          "panoId": "1211802460",
+          "pan": 305,
+          "tilt": -10,
+          "label": "동쪽 뒤로 꺾이는 부분",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802465",
+          "pan": 303,
+          "tilt": -14,
+          "label": "남동 돌출부 직각",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802465&pan=303&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802477",
+          "pan": 24,
+          "tilt": -12,
+          "label": "입구 왼쪽 좁은 면",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802520",
+          "pan": 123,
+          "tilt": -3,
+          "label": "북측 뒷벽, 비스듬하고 원거리",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802520&pan=123&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "roof": "양 동 모두 대장에 철근콘크리트 경사지붕으로 기록됐다. 어두운 두겁만 가장자리에 덧대고, 재게시된 옥탑 계단실 11.8㎡는 위치와 높이가 없어 설치를 보류했다. 용마루 경사와 방향은 현재 모형의 추정치를 유지했다. 네이버 위성지도와 집품 배치도는 윤곽만 대조했다.",
+      "rearLimits": "배치도상 북측에 안으로 파인 부분을 확인했다. 남동향에서 가려지는 북동쪽과 서측 깊은 곳은 기존 표현을 유지한다. 동간 통로의 입구 쪽 두 구간만 짧은 환기창과 수직관을 반영했다. 뒤편 개구부와 기계 설비는 판독 보류다.",
+      "reviewCamera": "solheim-8309-back",
+      "baseNumeric": {
+        "triangles": 8844,
+        "minAreaM2": 1.7080713123773448e-05,
+        "degenerate": 0,
+        "detailZRangeM": [
+          -0.9487813115119934,
+          14.784971237182617
+        ],
+        "bottomSamples": 4617,
+        "bottomToTerrainM": [
+          -0.022826856800236328,
+          -0.021382225781514386
+        ],
+        "vertexToRoadM": 0.5361864213931387
+      }
+    },
+    "B_8308": {
+      "priorReadings": [
+        {
+          "panoId": "1211802488",
+          "pan": 79,
+          "tilt": -15,
+          "label": "계단형 서면",
+          "month": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802480",
+          "pan": 57,
+          "tilt": -15,
+          "label": "B동 남향",
+          "month": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802480&pan=57&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802480",
+          "pan": 72,
+          "tilt": 2,
+          "label": "문틀·우편함",
+          "month": "2026-06",
+          "url": "https://map.kakao.com/?panoid=1211802480&pan=72&tilt=2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "calculatedOnly": [
+        {
+          "panoId": "1211802477",
+          "pan": 345,
+          "tilt": -25,
+          "label": "동간 통로·환기창",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802493",
+          "pan": 90,
+          "tilt": -19,
+          "label": "서면 중앙",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802493&pan=90&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802497",
+          "pan": 97,
+          "tilt": -12,
+          "label": "서면 사선",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802497&pan=97&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "panoId": "1211802520",
+          "pan": 127,
+          "tilt": -3,
+          "label": "북측 뒷벽, 비스듬하고 원거리",
+          "month": null,
+          "url": "https://map.kakao.com/?panoid=1211802520&pan=127&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "roof": "양 동 모두 대장에 철근콘크리트 경사지붕으로 기록됐다. 회색 경사 금속 마감과 작고 긴 돌출창을 확인했다. 기존 지붕은 자르지 않고 처마 아래에 창과 덮개만 표현했다. 용마루 경사와 방향은 현재 모형의 추정치를 유지했다. 네이버 위성지도와 집품 배치도는 윤곽만 대조했다.",
+      "rearLimits": "북측의 계단식 절삭부는 새주소 원형을 유지했다. 북쪽 후면과 동측 깊은 곳은 기존 표현을 유지한다. 동간 통로의 입구 쪽 두 구간만 짧은 환기창과 수직관을 반영했다. 뒤편 개구부와 기계 설비는 판독 보류다.",
+      "reviewCamera": "solheim-8308-back",
+      "baseNumeric": {
+        "triangles": 6270,
+        "minAreaM2": 4.185729929463069e-05,
+        "degenerate": 0,
+        "detailZRangeM": [
+          -0.9128316640853882,
+          14.984986305236816
+        ],
+        "bottomSamples": 4680,
+        "bottomToTerrainM": [
+          -0.02383306512700134,
+          -0.020267282968715605
+        ],
+        "vertexToRoadM": 1.0523955293418996
+      }
+    }
+  }
+}

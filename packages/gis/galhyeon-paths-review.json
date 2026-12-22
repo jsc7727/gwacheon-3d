@@ -1,0 +1,760 @@
+{
+  "asOf": "2026-12-16",
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "verifiedElevation": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "avatarRadiusM": 0.33,
+  "controllerOffsetM": 0.025,
+  "requiredDiameterM": 0.71,
+  "halfWindowM": 6.0,
+  "scope": "갈현고가교 r3의 성남 방향 오른쪽 기둥과 현행 하천 지형 비교. 미승인 모형의 수치이며 실제 하부 통행, 수직고 또는 법정 보행 폭 판정에는 사용할 수 없다.",
+  "method": [
+    "좌표는 동·북 순서, 높이는 기준 표고 55m를 뺀 값이다. XY5186 이외 좌표는 원점 기준이다. along은 하천 안내선의 국소 접선, bankward는 하상에서 기둥을 향한 직교 단위벡터다. 양의 횡방향은 둑 쪽이다.",
+    "GLB 기둥의 실제 정점에서 하단 띠(Pour)와 몸통(Cast)의 평면 외곽을 각각 구했다. 띠는 매입되어 기단 투영은 보수적인 충돌 범위다. 각 지형 삼각형과의 교차부에서 높이와 기울기를 확인했다. Highway_Cover는 중복되는 기존 도로 도형으로 하천 지면 합계에서 제외한다.",
+    "기둥 중심 전후 6m에서 River_Sand를 길로 한정한다. 기단과 길 양 경계 간 최단거리를 재고 웹 반경과 간격을 합한 0.355m만큼 길 안쪽과 기단 바깥쪽을 제외했다. 양끝을 잇는 연속 다각형과 중심점 배치 불가 구간을 구했다. deficitM은 남은 폭 대비 부족분으로 호안 침범 깊이를 포함하지 않는다.",
+    "--check --probe는 메모리의 현행 웹 보행 장애물 목록에 기단과 길 외곽 두 폐곡선만 추가한다. 시험선 양끝에서 각 330프레임 동안 60Hz로 직진한다. 수평 충돌 검증으로, 높이는 별도 지형 삼각형으로 확인한다.",
+    "시험점은 양쪽 5m 범위의 모형용 좌표다. trace의 경사는 시험선과 길이 방향으로 만나는 삼각형의 종·횡 경사 범위다. ground는 각 기단 투영에 닿는 삼각형만 집계한다. 양의 값은 해당 축 방향의 오르막이다.",
+    "현재 웹은 상부 도형을 포함한 최고면을 밟는다. 기존 하천 보행 TIN은 덮개에서 잘려 있으며 1m 안내 격자 비용 0은 차단이다. 단면상의 통과 판정으로 웹 길 안내나 현장 통행을 확정하지 않는다.",
+    "카카오 로드뷰 2026년 6월 여섯 구도는 주 작업자가 직접 대조했다. 수평 방위선 계산에는 별도로 r3의 촬영점별 기존 판독값을 사용했다. 한 점씩 ±1° 회전, 동서남북 0.4m 이동, 한 점씩 제외해 재교차하고 그 변화량만 원래 기둥에 가상 적용했다. 시도별 통과 횟수는 확률 또는 위치 신뢰구간이 아니다.",
+    "하천 안내선과 2.6m 길 폭은 추정이다. 이 오차가 영상 시선 민감도에 포함되지는 않는다. 준공 후 단면과 독립적인 양안 관측을 확보할 때까지 공용 도로·지형·기둥·격자는 유지한다."
+  ],
+  "inputs": {
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/Galhyeon-P2-P12.glb": "593997d7358e62b57b8444de03ae39a011530245a67e0c89d5a297b17d012c07",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/inspection.json": "67c1daf914b4c1326546311dee90c7d80f489fb551a99430ad0446c62fef0bdb",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/metadata.json": "85b4d931322d212abad0fc11e3b2d128f509d1f81a0c63dbb1f85b003ad94db6",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/river-bridges.wkb": "a43f54f5134707559e1dc5fbe7f7c1c03104fc80f1aebbc08b5bff3aa443aff3",
+    "packages/assets/walk.json": "eb1041f72134e0e2ca1f9476d349148fd8aa506566efb4d24b18e721090ec20a",
+    "packages/assets/walk-grid.bin": "23b7213ea54ad2cba128086b3b08bbcf09761ae08bfcf40f50820b265f84b59a",
+    "packages/gis/river-review.json": "907956088589cabb1f20dfa9d0ee5b07f6f952525e925a48064db712d5c8eb08",
+    "packages/gis/waterways.json": "1e2cec84a544b9e86e9634e77282ed0902a60291e0f76533516e647ec22361e5",
+    "packages/gis/river_plan.py": "a36a5fe50935be954c45a4504393385135a012523ef3c6b6eab809f335295660",
+    "packages/gis/navigation.py": "37cfb5e6d37e0b293b01cbdd833d958ae027e76aa97dfb8d88e1c1ea899551a8",
+    "apps/web/walk/simulation.js": "fed03de576a30b48e48ceef4a4c5995c86be100251a6a754318f08e03013136c",
+    "apps/web/walk/surface.js": "0fc670afb2e63761c37be7a96fb47bb42e0d9e5d573c40a72a60e9d5f276c41a",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/sources/galhyeon-west.json": "e4c45ad346d2cbc88180a9416c6fcc8ff09e3243f193ef61ce14e05566d93091",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/sources/galhyeon-east.json": "3fee97438bddce6cc3c7bf3e8057106cac74f5d73a4af92406b5a2f872f19767"
+  },
+  "piers": {
+    "P3": {
+      "part": "P3_Right_Column",
+      "stream": "갈현천",
+      "localXY": [
+        -338.25303,
+        -128.39678
+      ],
+      "xy5186": [
+        198111.74697,
+        534621.60322
+      ],
+      "axisFootXY": [
+        -343.30976,
+        -128.90245
+      ],
+      "distanceToAxisM": 5.08195,
+      "along": [
+        0.0995,
+        -0.99504
+      ],
+      "bankward": [
+        0.99504,
+        0.0995
+      ],
+      "source": [
+        "https://map.naver.com/p?c=14135010.082,4497034.930,17,0,0,1,dh",
+        "https://map.naver.com/p?c=14135325.800,4496606.915,16,0,0,1,dh",
+        "https://map.naver.com/p?c=14135224.042,4496186.398,16,0,0,1,dh"
+      ],
+      "riverEvidence": [
+        "갈현천으로 표기된 기존 교량 6개가 모두 622 계열 구거와 일부 이상 겹친다. 622-49는 B_11273 등 건물과 겹쳐 본류 후보에서 제외했다. 622-43은 여러 갈래를 포함한다.",
+        "제2경인고속도로 부근의 북향 좌표 534600m와 534650m에서 동서로 절단했을 때 구거 중앙과 변경안 하천구역 중앙 사이에 약 25m 차이가 있었다. 구거를 따라 임의의 일정 폭을 줄 수 없다.",
+        "과천대로1길 실폭도로 658, 제2경인고속도로 581, 삼현로와 과천대로7길 부근을 구별해 비교한다. 도로면과 하천의 수평 중첩은 층위 확인 대상이다."
+      ],
+      "collarM2": 3.28891,
+      "castM2": 3.19959,
+      "shaftZ": [
+        -9.22953,
+        3.423
+      ],
+      "ground": {
+        "Water": {
+          "gapM": 3.55553,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "Ground": {
+          "gapM": 6.79405,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "River_Stone": {
+          "gapM": 2.58782,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "River_Curb": {
+          "gapM": 0.30815,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "River_Sand": {
+          "gapM": 0.0,
+          "baseOverlapM2": 3.28891,
+          "shaftOverlapM2": 3.19959,
+          "localZ": [
+            -8.9794,
+            -8.944
+          ],
+          "alongPct": [
+            -1.59662,
+            -1.51678
+          ],
+          "acrossPct": [
+            0.76126,
+            0.78761
+          ]
+        },
+        "River_Lawn": {
+          "gapM": 0.24406,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "River_Concrete": {
+          "gapM": 8.45791,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "Highway_Cover": {
+          "gapM": 0.0,
+          "baseOverlapM2": 3.28891,
+          "shaftOverlapM2": 3.19959,
+          "localZ": [
+            -7.23048,
+            -7.1947
+          ],
+          "alongPct": [
+            -1.38271,
+            -1.37833
+          ],
+          "acrossPct": [
+            -1.07374,
+            -1.07016
+          ]
+        }
+      },
+      "existingRoadGapM": {
+        "mapRoad": 41.90757,
+        "Road_Paving": 112.83207,
+        "RDL_RDAR_AS": 44.47884
+      },
+      "stationZeroPathM": [
+        -1.33214,
+        1.26805
+      ],
+      "collarAcrossM": [
+        -1.02399,
+        1.02399
+      ],
+      "clearance": {
+        "connected": false,
+        "noCentreIntervalM": [
+          [
+            -0.973,
+            0.97297
+          ]
+        ],
+        "water": {
+          "gapM": 0.30815,
+          "remainingCentreWidthM": 0.0,
+          "deficitM": 0.40185
+        },
+        "bank": {
+          "gapM": 0.24406,
+          "remainingCentreWidthM": 0.0,
+          "deficitM": 0.46594
+        }
+      },
+      "shaftOnly": {
+        "connected": false,
+        "noCentreIntervalM": [
+          [
+            -0.95245,
+            0.9528
+          ]
+        ],
+        "water": {
+          "gapM": 0.32215,
+          "remainingCentreWidthM": 0.0,
+          "deficitM": 0.38785
+        },
+        "bank": {
+          "gapM": 0.25806,
+          "remainingCentreWidthM": 0.0,
+          "deficitM": 0.45194
+        }
+      },
+      "trace": {
+        "offsetFromBaseM": -0.03204,
+        "bankwardFromPathCentreM": 0.0,
+        "through": false,
+        "headingDeg": 174.28941,
+        "minEdgeGapM": 1.16314,
+        "minBaseGapM": 0.0,
+        "minCurrentWallGapM": 13.78073,
+        "minCurrentPoleGapM": 57.84967,
+        "slopes": {
+          "alongPct": [
+            -2.0215,
+            -1.31263
+          ],
+          "acrossPct": [
+            0.66437,
+            0.90424
+          ]
+        },
+        "points": [
+          {
+            "stationM": -5,
+            "localXY": [
+              -338.78243,
+              -123.42478
+            ],
+            "riverLocalZ": -8.89016,
+            "legacyCoverLocalZ": -7.14314,
+            "coverAbovePathM": 1.74702,
+            "edgeGapM": 1.29987,
+            "baseGapM": 3.97617,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": -2,
+            "localXY": [
+              -338.48392,
+              -126.40989
+            ],
+            "riverLocalZ": -8.93173,
+            "legacyCoverLocalZ": -7.18463,
+            "coverAbovePathM": 1.7471,
+            "edgeGapM": 1.3,
+            "baseGapM": 0.97667,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": 0,
+            "localXY": [
+              -338.28491,
+              -128.39996
+            ],
+            "riverLocalZ": -8.96189,
+            "legacyCoverLocalZ": -7.21228,
+            "coverAbovePathM": 1.74962,
+            "edgeGapM": 1.3001,
+            "baseGapM": 0.0,
+            "centreFits": false,
+            "routeCost": 0
+          },
+          {
+            "stationM": 2,
+            "localXY": [
+              -338.0859,
+              -130.39004
+            ],
+            "riverLocalZ": -8.99498,
+            "legacyCoverLocalZ": -7.24149,
+            "coverAbovePathM": 1.7535,
+            "edgeGapM": 1.29996,
+            "baseGapM": 0.97642,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": 5,
+            "localXY": [
+              -337.78739,
+              -133.37515
+            ],
+            "riverLocalZ": -9.05047,
+            "legacyCoverLocalZ": -7.29543,
+            "coverAbovePathM": 1.75503,
+            "edgeGapM": 1.16314,
+            "baseGapM": 3.97611,
+            "centreFits": true,
+            "routeCost": 0
+          }
+        ]
+      },
+      "legacy": {
+        "coveredAreaM2": 31.21606,
+        "lowerWalkTinM2": 0.0,
+        "routeCells": 48,
+        "openRouteCells": 0,
+        "deckMaskBoundaryM": 17.68116
+      },
+      "imageFit": {
+        "centreFromRays5186": [
+          198111.7391,
+          534621.58305
+        ],
+        "rayMinusModelXYM": [
+          -0.00788,
+          -0.02017
+        ],
+        "centreDifferenceM": 0.02165,
+        "rawFitBankwardDeltaM": -0.00985,
+        "camerasUsed": 4,
+        "rmsDeg": 0.19876,
+        "maximumCrossTrackM": 0.42959,
+        "sensitivity": {
+          "turnOneDegree": {
+            "trials": 8,
+            "maximumXYM": 1.1571,
+            "bankwardChangeM": [
+              -1.15458,
+              1.1571
+            ],
+            "connectedCount": 2,
+            "maximumSideGapRangeM": [
+              0.34122,
+              1.46525
+            ]
+          },
+          "cameraShift40cm": {
+            "trials": 16,
+            "maximumXYM": 0.36928,
+            "bankwardChangeM": [
+              -0.36928,
+              0.36928
+            ],
+            "connectedCount": 0,
+            "maximumSideGapRangeM": [
+              0.27678,
+              0.67742
+            ]
+          },
+          "omitOne": {
+            "trials": 4,
+            "maximumXYM": 0.80563,
+            "bankwardChangeM": [
+              -0.05947,
+              0.80563
+            ],
+            "connectedCount": 1,
+            "maximumSideGapRangeM": [
+              0.29758,
+              1.11377
+            ]
+          }
+        },
+        "comparisonViews": [
+          {
+            "panoId": "1211808938",
+            "date": "2026-06",
+            "cameraXY5186": [
+              198048.0,
+              534621.6
+            ],
+            "distanceM": 63.74697,
+            "bearingToModelDeg": 89.9971,
+            "pan": 90,
+            "tilt": 5,
+            "note": "P2·P3 표찰, 주차 차량과 녹색 가설펜스. 오른쪽 둑에 갈색 난간과 낮은 다리.",
+            "url": "https://map.kakao.com/?panoid=1211808938&pan=90&tilt=5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "panoId": "1211803979",
+            "date": "2026-06",
+            "cameraXY5186": [
+              198178.4,
+              534643.2
+            ],
+            "distanceM": 70.06459,
+            "bearingToModelDeg": 252.04675,
+            "pan": 252,
+            "tilt": 4,
+            "note": "과천대로5길에서 본 P3 앞 흙막이와 강재 가설 구조. 공사 구간에 가려짐.",
+            "url": "https://map.kakao.com/?panoid=1211803979&pan=252&tilt=4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "panoId": "1211803845",
+            "date": "2026-06",
+            "cameraXY5186": [
+              198099.6,
+              534691.2
+            ],
+            "distanceM": 70.64885,
+            "bearingToModelDeg": 170.09969,
+            "pan": 170,
+            "tilt": 6,
+            "note": "삼현로에서 돌제방과 목제형 난간, 밝은 포장길과 녹지가 교량 쪽으로 휨. 하부에 장비와 주차 차량.",
+            "url": "https://map.kakao.com/?panoid=1211803845&pan=170&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "observation": "P3의 바닥 접점은 가려짐. 난간과 포장길이 어느 쪽으로 통과하는지는 판독 보류."
+      },
+      "decision": "양쪽 모두 모형 보행 폭이 부족하다. 중앙의 보행 시험점은 충돌 검사용이다. 실제 갈현천 길이 끊겼다는 근거는 없다. 가설물 철거 후 기단과 보행면 양 끝이 함께 보이는 시점 또는 준공 측점이 필요하다. 길과 기둥을 옮기거나 호안과 잔디를 통행 면적으로 편입하지 않는다."
+    },
+    "P12": {
+      "part": "P12_Right_Column",
+      "stream": "제비울천",
+      "localXY": [
+        -7.13139,
+        -343.47526
+      ],
+      "xy5186": [
+        198442.86861,
+        534406.52474
+      ],
+      "axisFootXY": [
+        -4.05391,
+        -345.72655
+      ],
+      "distanceToAxisM": 3.81304,
+      "along": [
+        0.59042,
+        0.8071
+      ],
+      "bankward": [
+        -0.8071,
+        0.59042
+      ],
+      "source": [
+        "https://map.naver.com/p?c=14135993.534,4496325.443,17,0,0,1,dh",
+        "https://map.naver.com/p?c=14135993.534,4496325.443,16,0,0,1,dh"
+      ],
+      "riverEvidence": [
+        "제비울천으로 기록된 1160은 610-21구와 일부 겹치지만 1157과 1164는 도로 또는 대지 위에 놓인다. 610 구거는 구간별로 단절되어 있으며 연결부의 하상 위치를 확정할 수 없다.",
+        "동쪽 그랑레브 데시앙 부근은 3월 현장 사진에 보이는 702동 번호와 GIS의 B_11955 위치를 보조 대조한다. 촬영 좌표는 확인되지 않았다. 갈현천과 샛말로 측 지형을 혼용하지 않는다."
+      ],
+      "collarM2": 3.28891,
+      "castM2": 3.19959,
+      "shaftZ": [
+        -8.96523,
+        7.20903
+      ],
+      "ground": {
+        "Water": {
+          "gapM": 2.65588,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "Ground": {
+          "gapM": 6.36419,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "River_Stone": {
+          "gapM": 1.3205,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "River_Curb": {
+          "gapM": 0.0,
+          "baseOverlapM2": 1.51532,
+          "shaftOverlapM2": 1.47243,
+          "localZ": [
+            -8.71249,
+            -8.34551
+          ],
+          "alongPct": [
+            0.00012,
+            0.00068
+          ],
+          "acrossPct": [
+            38.24144,
+            38.24205
+          ]
+        },
+        "River_Sand": {
+          "gapM": 0.0,
+          "baseOverlapM2": 1.77359,
+          "shaftOverlapM2": 1.72717,
+          "localZ": [
+            -8.34551,
+            -8.33714
+          ],
+          "alongPct": [
+            0.0,
+            0.00037
+          ],
+          "acrossPct": [
+            0.77074,
+            0.77108
+          ]
+        },
+        "River_Lawn": {
+          "gapM": 1.51417,
+          "baseOverlapM2": 0.0,
+          "shaftOverlapM2": 0.0
+        },
+        "Highway_Cover": {
+          "gapM": 0.0,
+          "baseOverlapM2": 3.28891,
+          "shaftOverlapM2": 3.19959,
+          "localZ": [
+            -7.047,
+            -6.97068
+          ],
+          "alongPct": [
+            -0.1466,
+            -0.1466
+          ],
+          "acrossPct": [
+            -3.72392,
+            -3.72392
+          ]
+        }
+      },
+      "existingRoadGapM": {
+        "mapRoad": 33.15997,
+        "Road_Paving": 203.7227,
+        "RDL_RDAR_AS": 6.0678
+      },
+      "stationZeroPathM": [
+        -0.06314,
+        2.53695
+      ],
+      "collarAcrossM": [
+        -1.02277,
+        1.02277
+      ],
+      "clearance": {
+        "connected": true,
+        "noCentreIntervalM": [],
+        "water": {
+          "gapM": 0.0,
+          "remainingCentreWidthM": 0.0,
+          "deficitM": 0.71
+        },
+        "bank": {
+          "gapM": 1.51417,
+          "remainingCentreWidthM": 0.80417,
+          "deficitM": 0.0
+        }
+      },
+      "shaftOnly": {
+        "connected": true,
+        "noCentreIntervalM": [],
+        "water": {
+          "gapM": 0.0,
+          "remainingCentreWidthM": 0.0,
+          "deficitM": 0.71
+        },
+        "bank": {
+          "gapM": 1.52816,
+          "remainingCentreWidthM": 0.81816,
+          "deficitM": 0.0
+        }
+      },
+      "trace": {
+        "offsetFromBaseM": 1.77986,
+        "bankwardFromPathCentreM": 0.54296,
+        "through": true,
+        "headingDeg": 36.18684,
+        "minEdgeGapM": 0.75695,
+        "minBaseGapM": 0.75709,
+        "minCurrentWallGapM": 15.36746,
+        "minCurrentPoleGapM": 198.98138,
+        "slopes": {
+          "alongPct": [
+            -3e-05,
+            0.00079
+          ],
+          "acrossPct": [
+            0.77074,
+            0.77165
+          ]
+        },
+        "points": [
+          {
+            "stationM": -5,
+            "localXY": [
+              -11.52001,
+              -346.45987
+            ],
+            "riverLocalZ": -8.3313,
+            "legacyCoverLocalZ": -7.07368,
+            "coverAbovePathM": 1.25763,
+            "edgeGapM": 0.75695,
+            "baseGapM": 4.28335,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": -2,
+            "localXY": [
+              -9.74875,
+              -344.03859
+            ],
+            "riverLocalZ": -8.3313,
+            "legacyCoverLocalZ": -7.07219,
+            "coverAbovePathM": 1.25911,
+            "edgeGapM": 0.75703,
+            "baseGapM": 1.65336,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": 0,
+            "localXY": [
+              -8.56791,
+              -342.42439
+            ],
+            "riverLocalZ": -8.3313,
+            "legacyCoverLocalZ": -7.07512,
+            "coverAbovePathM": 1.25618,
+            "edgeGapM": 0.75709,
+            "baseGapM": 0.75709,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": 2,
+            "localXY": [
+              -7.38707,
+              -340.8102
+            ],
+            "riverLocalZ": -8.3313,
+            "legacyCoverLocalZ": -7.07806,
+            "coverAbovePathM": 1.25324,
+            "edgeGapM": 0.75714,
+            "baseGapM": 1.65336,
+            "centreFits": true,
+            "routeCost": 0
+          },
+          {
+            "stationM": 5,
+            "localXY": [
+              -5.61581,
+              -338.38891
+            ],
+            "riverLocalZ": -8.33129,
+            "legacyCoverLocalZ": -7.07303,
+            "coverAbovePathM": 1.25826,
+            "edgeGapM": 0.75722,
+            "baseGapM": 4.28334,
+            "centreFits": true,
+            "routeCost": 0
+          }
+        ]
+      },
+      "legacy": {
+        "coveredAreaM2": 31.20097,
+        "lowerWalkTinM2": 0.0,
+        "routeCells": 54,
+        "openRouteCells": 0,
+        "deckMaskBoundaryM": 20.21205
+      },
+      "imageFit": {
+        "centreFromRays5186": [
+          198442.75164,
+          534406.25662
+        ],
+        "rayMinusModelXYM": [
+          -0.11696,
+          -0.26812
+        ],
+        "centreDifferenceM": 0.29252,
+        "rawFitBankwardDeltaM": -0.0639,
+        "camerasUsed": 6,
+        "rmsDeg": 0.22211,
+        "maximumCrossTrackM": 0.47674,
+        "sensitivity": {
+          "turnOneDegree": {
+            "trials": 12,
+            "maximumXYM": 1.25767,
+            "bankwardChangeM": [
+              -1.06366,
+              1.05014
+            ],
+            "connectedCount": 11,
+            "maximumSideGapRangeM": [
+              0.46405,
+              2.57782
+            ]
+          },
+          "cameraShift40cm": {
+            "trials": 24,
+            "maximumXYM": 0.46887,
+            "bankwardChangeM": [
+              -0.39567,
+              0.39567
+            ],
+            "connectedCount": 24,
+            "maximumSideGapRangeM": [
+              1.11851,
+              1.90984
+            ]
+          },
+          "omitOne": {
+            "trials": 6,
+            "maximumXYM": 0.86061,
+            "bankwardChangeM": [
+              -0.12907,
+              0.72625
+            ],
+            "connectedCount": 6,
+            "maximumSideGapRangeM": [
+              0.78794,
+              1.64324
+            ]
+          }
+        },
+        "comparisonViews": [
+          {
+            "panoId": "1211808405",
+            "date": "2026-06",
+            "cameraXY5186": [
+              198439.6,
+              534459.2
+            ],
+            "distanceM": 52.77657,
+            "bearingToModelDeg": 176.44923,
+            "pan": 177,
+            "tilt": 4,
+            "note": "과천대로6길",
+            "url": "https://map.kakao.com/?panoid=1211808405&pan=177&tilt=4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "panoId": "1211808401",
+            "date": "2026-06",
+            "cameraXY5186": [
+              198455.6,
+              534465.2
+            ],
+            "distanceM": 60.04061,
+            "bearingToModelDeg": 192.2423,
+            "pan": 192,
+            "tilt": 7,
+            "note": "과천대로6길",
+            "url": "https://map.kakao.com/?panoid=1211808401&pan=192&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          {
+            "panoId": "1211808411",
+            "date": "2026-06",
+            "cameraXY5186": [
+              198414.4,
+              534475.2
+            ],
+            "distanceM": 74.34213,
+            "bearingToModelDeg": 157.48406,
+            "pan": 158,
+            "tilt": 7,
+            "note": "과천대로6길",
+            "url": "https://map.kakao.com/?panoid=1211808411&pan=158&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        ],
+        "observation": "세 구도 종합. 횡단보도·보도·검정 울타리 뒤의 교각, 녹색 운동장과 낮은 수변, P12 뒤 계단식 회색 옹벽과 사면. 하부 길과 기둥 사이의 정량 이격은 확인 불가."
+      },
+      "decision": "제비울천 길의 둑 쪽에 기둥과 보행자 간격을 확보할 수 있다. 기존 외곽 안의 시험선으로 검증한다. 호안의 강한 횡경사를 길 폭으로 산입하지 않는다. 두 기하를 고정하고 기단과 옹벽 쪽 길 폭을 재확인하기 전까지 경로를 개방하지 않는다."
+    }
+  }
+}

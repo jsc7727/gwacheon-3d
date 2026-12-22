@@ -1,0 +1,959 @@
+{
+  "dateKST": "2026-12-16",
+  "batch": "20261216-local",
+  "revision": "r1",
+  "applied": false,
+  "scope": "원본 r1 네 동의 근거를 고정해 두고, 후속 거리 판독과 상호·지적 경계의 차이를 분리한다. 원본 사진은 모델 또는 배포 에셋에 포함하지 않는다.",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "axis": [
+    "easting_m",
+    "northing_m"
+  ],
+  "method": "원본 도형의 하단 벽을 따라 면적을 계산하고 같은 좌표계의 지번 경계와 교차했다. 추가 카카오 촬영점은 새주소 도로명구간에서 링크를 요청하고 리디렉션의 urlX·urlY를 2.5로 나눈 뒤 북쪽에 100000m를 더한 추정 좌표다. 각 대상 벽의 21개 지점으로 향한 수평선이 건물 평면 안에서 6cm를 넘으면 가림으로 집계했다.",
+  "limits": "screenChecked가 true인 경우만 카카오 화면을 대조했다. 가림 계산에는 지형·수목·건물 높이를 반영하지 않았다. 보이는 글자와 주소상 입점 목록이 다를 수 있다. 공개 페이지와 사진 파일의 SHA-256은 각 URL을 확인할 당시의 응답 기준이다. 위성 촬영시점 및 실측 정보가 없는 면은 보류했다.",
+  "sourceSHA256": {
+    "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+  },
+  "manifestSHA256": "dc92f1d694df0337ffda484b5cd726e9f426b5d626fb2a369687fb184a6c0fd1",
+  "buildings": {
+    "B_12532": {
+      "name": "갈현동 과천지식정보타운 단독2 5-2 상가주",
+      "address": "과천대로6나길 78-5",
+      "register": "1000000000000003516212",
+      "pnu": "4129010300108310007",
+      "heightM": 17.25,
+      "groundM": 53.1596,
+      "titleFloors": 4,
+      "centreXY": [
+        198628.34,
+        534650.413
+      ],
+      "localXY": [
+        178.34,
+        -99.587
+      ],
+      "polygonAreaM2": 173.169393,
+      "parcelAreaM2": 256.742255,
+      "parcelBoundaryClearanceM": 0.4997,
+      "coveredByParcel": true,
+      "fractionInsideOwnParcel": 1.0,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/lane6-shops-review.json",
+        "sha256": "5b432a82b7d2b788b572efe635be582271218d3e8fceece5ce31047fdc8ab19a",
+        "url": "https://map.kakao.com/?panoid=1211807960&pan=124&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "date": "네이버 2026-04 · 카카오 2026-06",
+        "view": "과천대로6나길 78-5 서북측 필로티와 흰 띠, 푸른 연속창과 상부 테라스",
+        "sign": "",
+        "limits": "대장 지상 4층, 높이 17.25m와 기존 외곽선, 기단, 옥상 도형을 유지했다. 층별 단차와 창틀 치수·패널 깊이 및 색은 사진과 지도에 맞춘 추정값이다. 지붕 설비와 실제 출입 가능 여부를 확인하지 않았다. 필로티는 기존 도형을 보존하기 위해 입면의 음영과 얕은 기둥·계단 부조로 나타냈다. 내부 차량 진입과 계단 보행, 테라스 안쪽 통로는 구현하지 않았다. 계단 수와 개폐창의 각 칸 위치, 사각창 크기는 추정이다. 주소로 검색된 업체를 보이는 간판으로 간주하지 않았다."
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135850.577,4496581.018,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496571&urlY=1086626&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false,
+        "limits": "링크로 건물 중심만 확인했다. 별도 항공사진 판독은 보류했다."
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300108310007",
+        "source": "https://heyzip.kr/building/4129010300108310007",
+        "sha256": "9ef05f71b8c8ad3133f40facde3183634e90c27d9b009d0877ea8232ba80d4e4",
+        "bytes": 69708,
+        "scope": "갈현동 831-7. 1층 계단실, 주차장과 중개사무소, 2층 컨설팅R.E 주소 확인. 주소상 업체명을 간판으로 옮기지 않는다."
+      },
+      "extraSources": [
+        {
+          "url": "https://jootek.com/folio/1080120",
+          "source": "https://jootek.com/folio/1080120",
+          "sha256": "57f37cc1367b6378ee9acefdb59e5547565e0658fc64ecb1a8892e6a9387f119",
+          "bytes": 98505
+        },
+        {
+          "url": "https://place.clariosync.com/p/5548360/%EC%BB%A8%EC%84%A4%ED%8C%85r.e",
+          "source": "https://place.clariosync.com/p/5548360/%EC%BB%A8%EC%84%A4%ED%8C%85r.e",
+          "sha256": "4db0193e4c18e486320d22b05610096a6ca1da563e57c839fae5a3ecbc5b27c4",
+          "bytes": 156352
+        }
+      ],
+      "additionalPhotos": [],
+      "originalPhotos": [],
+      "additionalViews": [
+        {
+          "screenChecked": true,
+          "panoId": "1211807958",
+          "month": "2026-06",
+          "pan": 141,
+          "tilt": -12,
+          "url": "https://map.kakao.com/?panoid=1211807958&pan=141&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "옆 BHC 건물과 구분되는 78-5의 전면을 확인했다. 가로 띠와 연속창은 기존 해석과 부합한다. BHC 간판은 이 건물에 옮기지 않는다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211807928",
+          "month": "2026-06",
+          "pan": 306,
+          "tilt": -11,
+          "url": "https://map.kakao.com/?panoid=1211807928&pan=306&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "빈 땅 너머 흰색 후면이 보인다. 하부 녹색 통창 두 묶음, 위쪽 창 네 개, 우측 위 두 층의 난간을 추가 판독했다. 인접동의 가림이 있어 각 부품의 절대 위치는 미확정이다."
+        }
+      ],
+      "planSightlines": [
+        {
+          "panoId": "1211807958",
+          "road": "과천대로6나길",
+          "localXY": [
+            169.937,
+            -83.607
+          ],
+          "point": [
+            170.8,
+            -82.4
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41135975,126.98441133",
+          "redirect": "https://map.kakao.com/?panoid=1211807958&pan=208.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496552.0&urlY=1086669.0",
+          "target": [
+            [
+              187.915,
+              -98.542
+            ],
+            [
+              173.928,
+              -91.025
+            ]
+          ],
+          "sight": {
+            "pan": 140.7,
+            "obliquity": 67.5,
+            "distanceM": 15.99,
+            "clear": 12,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "blockers": [
+              "B_12096"
+            ]
+          },
+          "screenChecked": true
+        },
+        {
+          "panoId": "1211807928",
+          "road": "과천대로6바길",
+          "localXY": [
+            205.822,
+            -118.244
+          ],
+          "point": [
+            206.8,
+            -118.8
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41104772,126.98481674",
+          "redirect": "https://map.kakao.com/?panoid=1211807928&pan=28.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496642.0&urlY=1086578.0",
+          "target": [
+            [
+              182.752,
+              -108.148
+            ],
+            [
+              187.915,
+              -98.542
+            ]
+          ],
+          "sight": {
+            "pan": 305.8,
+            "obliquity": 7.5,
+            "distanceM": 26.45,
+            "clear": 9,
+            "blockedFromLeft": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_12094"
+            ]
+          },
+          "screenChecked": true
+        },
+        {
+          "panoId": "1211807962",
+          "road": "과천대로6나길",
+          "localXY": [
+            162.431,
+            -98.403
+          ],
+          "point": [
+            161.2,
+            -100.0
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41122643,126.98432657",
+          "redirect": "https://map.kakao.com/?panoid=1211807962&pan=208.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496528.0&urlY=1086625.0",
+          "target": [
+            [
+              168.765,
+              -100.631
+            ],
+            [
+              182.752,
+              -108.148
+            ]
+          ],
+          "sight": {
+            "pan": 106.8,
+            "obliquity": 78.5,
+            "distanceM": 15.21,
+            "clear": 6,
+            "blockedFromLeft": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_12734"
+            ]
+          },
+          "screenChecked": false
+        }
+      ],
+      "rearLimit": "녹색 유리와 상층 난간은 후속 대조 후보이며 B_12094의 가림이 있는 후면 전체를 단정하지 않는다."
+    },
+    "B_14093": {
+      "name": "과천대로7마길 8",
+      "address": "과천대로7마길 8",
+      "register": "1000000000000006568726",
+      "pnu": "4129010300108120008",
+      "heightM": 15.177,
+      "groundM": 58.2911,
+      "titleFloors": 4,
+      "centreXY": [
+        198347.575,
+        535091.453
+      ],
+      "localXY": [
+        -102.425,
+        341.453
+      ],
+      "polygonAreaM2": 140.194011,
+      "parcelAreaM2": 229.072649,
+      "parcelBoundaryClearanceM": 0.5833,
+      "coveredByParcel": true,
+      "fractionInsideOwnParcel": 1.0,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/two-lanes-review.json",
+        "sha256": "d4098034416ed680ace40f786010c30ba3fa12954ede51c527efd5913239b186",
+        "url": "https://map.kakao.com/?panoid=1211803188&pan=121&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "date": "네이버 거리뷰 2026-04 기존 판독 · 카카오 로드뷰 2026-06 재대조",
+        "view": "7마길 8 서북서측 세로결 외장과 빨래방의 전면 유리·돌출 표지",
+        "sign": "WASHENJOY · 24",
+        "limits": "실물 전면에서 관찰한 박공과 테라스 난간을 입면으로 표현했고, 원래 옥상 평면과 대장 높이는 유지했다. 박공 뒤 실제 용마루와 테라스 깊이는 미확인이다. 1층 필로티는 음영 표현이며 차량 통과나 실내 이동은 구현하지 않았다. 표식의 곡선과 색, 24 표지 양면 표기는 추정이며 임시 현수막은 제외했다. 상호는 거리 영상 촬영 시점에 보인 범위다. 현재 입점 상태와 서체·치수·재료·경사는 확정하지 않았다."
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135497.428,4497137.899,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495869&urlY=1087729&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false,
+        "limits": "링크로 건물 중심만 확인했다. 별도 항공사진 판독은 보류했다."
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300108120008",
+        "source": "https://heyzip.kr/building/4129010300108120008",
+        "sha256": "2bf2959210e3de771625f9e0ff7f61d858a0ce260f368a6759a5fdc49fdd00e7",
+        "bytes": 68300,
+        "scope": "갈현동 812-8 건물명 늘 함께하신. 공식 과천정보타운점 지점 주소와 2026년 9월 입점 목록의 과천지식정보타운점을 대조했다."
+      },
+      "extraSources": [
+        {
+          "url": "https://washenjoy.co.kr/_store/%ea%b3%bc%ec%b2%9c%ec%a0%95%eb%b3%b4%ed%83%80%ec%9a%b4/",
+          "source": "https://washenjoy.co.kr/_store/%ea%b3%bc%ec%b2%9c%ec%a0%95%eb%b3%b4%ed%83%80%ec%9a%b4/",
+          "sha256": "309ba9d1037406da9de57073a308970a6e2a02a5391f951967b0951d494336b9",
+          "bytes": 75833
+        },
+        {
+          "url": "https://washenjoy.co.kr/%eb%a7%a4%ec%9e%a5%ec%b0%be%ea%b8%b0/%ec%9a%b0%eb%a6%ac%eb%8f%99%eb%84%a4-%eb%a7%a4%ec%9e%a5-%ea%b2%80%ec%83%89/",
+          "source": "https://washenjoy.co.kr/%eb%a7%a4%ec%9e%a5%ec%b0%be%ea%b8%b0/%ec%9a%b0%eb%a6%ac%eb%8f%99%eb%84%a4-%eb%a7%a4%ec%9e%a5-%ea%b2%80%ec%83%89/",
+          "sha256": "9a882a07750324cea08cde8c90c1edf82c1835df9bd0a9ed618415960fa9961a",
+          "bytes": 107167
+        }
+      ],
+      "additionalPhotos": [
+        {
+          "url": "https://washenjoy.co.kr/wp-content/uploads/2026/06/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2.jpg",
+          "bytes": 199026,
+          "sha256": "7bab833857a6168645fd28326fbff0c44c0b276b68b045ec75de008e127da28a",
+          "source": "https://washenjoy.co.kr/_store/%ea%b3%bc%ec%b2%9c%ec%a0%95%eb%b3%b4%ed%83%80%ec%9a%b4/",
+          "localReviewFile": "B_14093-Store-1.jpg",
+          "shotOn": null,
+          "uploadFolder": "2026-06",
+          "scope": "실내에서 밖을 본 창틀과 점포 앞 천장, 출입구 쪽 지점 표식과 천장등. 맞은편 가게의 표시는 제외한다."
+        },
+        {
+          "url": "https://washenjoy.co.kr/wp-content/uploads/2026/06/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C.jpg",
+          "bytes": 195151,
+          "sha256": "32e91a77c95ad5f5c6f53e86966bfb7392ffe8aaedc78d67e48e31108e7c1e07",
+          "source": "https://washenjoy.co.kr/_store/%ea%b3%bc%ec%b2%9c%ec%a0%95%eb%b3%b4%ed%83%80%ec%9a%b4/",
+          "localReviewFile": "B_14093-Store-4.jpg",
+          "shotOn": null,
+          "uploadFolder": "2026-06",
+          "scope": "유리 출입문과 옆 불투명 필름 일부, 실내 표식. 실내 배치와 가격표는 사용하지 않는다."
+        }
+      ],
+      "originalPhotos": [],
+      "additionalViews": [
+        {
+          "screenChecked": true,
+          "panoId": "1211803188",
+          "month": "2026-06",
+          "pan": 121,
+          "tilt": -17,
+          "url": "https://map.kakao.com/?panoid=1211803188&pan=121&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "전면 WASHENJOY 영문과 24 돌출 표지, 유리의 푸른 빛과 4층 오각창을 확인했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211802966",
+          "month": "2026-06",
+          "pan": 14,
+          "tilt": -11,
+          "url": "https://map.kakao.com/?panoid=1211802966&pan=14&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "가까운 다른 건물과 겹쳐 대상 옆면으로 판정할 수 없어 보류했다."
+        }
+      ],
+      "planSightlines": [
+        {
+          "panoId": "1211803184",
+          "road": "과천대로7마길",
+          "localXY": [
+            -114.855,
+            354.721
+          ],
+          "point": [
+            -112.4,
+            359.2
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41530870,126.98119344",
+          "redirect": "https://map.kakao.com/?panoid=1211803184&pan=200.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495844.0&urlY=1087773.0",
+          "target": [
+            [
+              -93.709,
+              343.446
+            ],
+            [
+              -107.448,
+              348.415
+            ]
+          ],
+          "sight": {
+            "pan": 138.3,
+            "obliquity": 61.6,
+            "distanceM": 17.77,
+            "clear": 4,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "blockers": [
+              "B_12058"
+            ]
+          },
+          "screenChecked": false
+        },
+        {
+          "panoId": "1211803216",
+          "road": "과천대로7바길",
+          "localXY": [
+            -72.107,
+            332.422
+          ],
+          "point": [
+            -71.6,
+            331.2
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41510786,126.98167638",
+          "redirect": "https://map.kakao.com/?panoid=1211803216&pan=19.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495946.0&urlY=1087703.0",
+          "target": [
+            [
+              -96.169,
+              336.643
+            ],
+            [
+              -93.709,
+              343.446
+            ]
+          ],
+          "sight": {
+            "pan": 290.8,
+            "obliquity": 0.9,
+            "distanceM": 24.96,
+            "clear": 0,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_13816"
+            ]
+          },
+          "screenChecked": false
+        },
+        {
+          "panoId": "1211802966",
+          "road": "과천대로7라길",
+          "localXY": [
+            -118.826,
+            307.35
+          ],
+          "point": [
+            -115.6,
+            306.8
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41488187,126.98114868",
+          "redirect": "https://map.kakao.com/?panoid=1211802966&pan=111.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495836.0&urlY=1087642.0",
+          "target": [
+            [
+              -110.851,
+              339.005
+            ],
+            [
+              -104.755,
+              336.801
+            ]
+          ],
+          "sight": {
+            "pan": 14.1,
+            "obliquity": 5.8,
+            "distanceM": 32.07,
+            "clear": 14,
+            "blockedFromLeft": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_13251"
+            ]
+          },
+          "screenChecked": true
+        }
+      ],
+      "rearLimit": "공식 사진은 매장 안에서 찍혔다. 창·문·표식 일부만 확인되며 정면 전체나 후면의 근거가 아니다."
+    },
+    "B_4037": {
+      "name": "가일로 40",
+      "address": "가일로 40",
+      "register": "11081100180974",
+      "pnu": "4129010300103840002",
+      "heightM": 11.95,
+      "groundM": 60.0781,
+      "titleFloors": 3,
+      "centreXY": [
+        198270.866,
+        535233.579
+      ],
+      "localXY": [
+        -179.134,
+        483.579
+      ],
+      "polygonAreaM2": 73.524288,
+      "parcelAreaM2": 334.967385,
+      "parcelBoundaryClearanceM": 0.0,
+      "coveredByParcel": false,
+      "fractionInsideOwnParcel": 0.964989,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/gail-38-40-review.json",
+        "sha256": "fc8ef17fe0b7f78281d1a979fbe786035eb4822379a1aed494c016232c5b9ef3",
+        "url": "https://map.kakao.com/?panoid=1211805442&pan=338&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "date": "카카오 2026-06 대체 시선 · 네이버 2026-04 식별 보류",
+        "view": "가일로 40의 남동쪽으로 향한 두 점포 면, 밝은 줄눈의 혼합벽돌, 흰 창틀과 검은 난간",
+        "sign": "",
+        "limits": "6월 사진의 파란 간판 문자는 불분명하다. 과거 편의점 자료와 9월 상가 목록의 이름을 실제 간판으로 옮기지 않았다. 점포 분할·진입문 위치·필름 높이·혼합벽돌 비율과 창호 규격·난간 간격은 추정이다. 옥상 난간과 통신설비의 전체 위치와 치수는 판독을 보류했고 기존 경사 지붕은 유지했다. 38번 필지와 도형이 일부 중첩하지만 대장과 도로명 및 주된 지번은 일치하므로 경계와 좌표를 수정하지 않았다."
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135400.930,4497317.362,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495677&urlY=1088084&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false,
+        "limits": "링크로 건물 중심만 확인했다. 별도 항공사진 판독은 보류했다."
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300103840002",
+        "source": "https://heyzip.kr/building/4129010300103840002",
+        "sha256": "b624afc73f3b0f84576d67443f61825895e76711131c6363615a7bcbf79052cb",
+        "bytes": 71194,
+        "scope": "갈현동 384-2. 9월 목록의 중개업소·편의점과 영상의 카빌드 문구를 구분한다. 왼쪽 청록 필름에 남은 예전 상표는 현행 영업의 근거가 아니다."
+      },
+      "extraSources": [],
+      "additionalPhotos": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "source": "카카오 로드뷰, 두 건물 공통 1360×860 검토 화면",
+          "month": "2026-06",
+          "captureSha256": "e698c33f553443897bd0042993d2f5402f5b868dde40b3857d1b34a4a243a510",
+          "localReviewFile": "B_4037-K-1211805445-325.png",
+          "scope": "실물 대조 전용. 지도 화면은 모델·배포 자료에 복제하지 않는다."
+        }
+      ],
+      "originalPhotos": [],
+      "additionalViews": [
+        {
+          "screenChecked": true,
+          "panoId": "1211805445",
+          "month": "2026-06",
+          "pan": 325,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "왼쪽 전진한 벽돌면의 두 필름창과 상층 흰 두 칸 창, 오른쪽 물러난 점포의 파란 판과 흰 카빌드·노란 신차장기렌트 | 리스 문구, 오른쪽 유리문과 그 옆 별도 검은 출입문을 확인했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211805442",
+          "month": "2026-06",
+          "pan": 338,
+          "tilt": -14,
+          "url": "https://map.kakao.com/?panoid=1211805442&pan=338&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "왼쪽 측면의 돌출창과 옥상 장비 일부가 보인다. 안테나 형식과 전체 위치는 미확인이다."
+        }
+      ],
+      "planSightlines": [
+        {
+          "panoId": "1211805442",
+          "road": "가일로",
+          "localXY": [
+            -169.446,
+            465.557
+          ],
+          "point": [
+            -169.6,
+            460.4
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41630726,126.98057651",
+          "redirect": "https://map.kakao.com/?panoid=1211805442&pan=23.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495701.0&urlY=1088026.0",
+          "target": [
+            [
+              -180.571,
+              476.927
+            ],
+            [
+              -176.831,
+              479.578
+            ]
+          ],
+          "sight": {
+            "pan": 333.0,
+            "obliquity": 8.3,
+            "distanceM": 20.04,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          },
+          "screenChecked": true
+        },
+        {
+          "panoId": "1211805451",
+          "road": "가일로",
+          "localXY": [
+            -157.659,
+            484.28
+          ],
+          "point": [
+            -153.2,
+            485.2
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41647597,126.98070962",
+          "redirect": "https://map.kakao.com/?panoid=1211805451&pan=43.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495742.0&urlY=1088088.0",
+          "target": [
+            [
+              -172.657,
+              485.793
+            ],
+            [
+              -176.614,
+              489.879
+            ]
+          ],
+          "sight": {
+            "pan": 277.0,
+            "obliquity": 51.1,
+            "distanceM": 21.6,
+            "clear": 7,
+            "blockedFromLeft": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_462"
+            ]
+          },
+          "screenChecked": false
+        },
+        {
+          "panoId": "1211805445",
+          "road": "가일로",
+          "localXY": [
+            -166.583,
+            472.233
+          ],
+          "point": [
+            -165.2,
+            469.2
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41636741,126.98060883",
+          "redirect": "https://map.kakao.com/?panoid=1211805445&pan=28.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495712.0&urlY=1088048.0",
+          "target": [
+            [
+              -178.005,
+              481.969
+            ],
+            [
+              -172.657,
+              485.793
+            ]
+          ],
+          "sight": {
+            "pan": 325.4,
+            "obliquity": 1.0,
+            "distanceM": 17.84,
+            "clear": 21,
+            "blockedFromLeft": [],
+            "blockers": []
+          },
+          "screenChecked": true
+        }
+      ],
+      "rearLimit": "후면은 미확인이다. 가일로 38 필지와의 중첩은 좌표를 임의로 조정하지 않는다.",
+      "fractionInsideNo38Parcel": 0.035011
+    },
+    "B_462": {
+      "name": "가일로 38",
+      "address": "가일로 38",
+      "register": "11081100186192",
+      "pnu": "4129010300103810001",
+      "heightM": 13.33,
+      "groundM": 60.4652,
+      "titleFloors": 3,
+      "centreXY": [
+        198280.294,
+        535244.81
+      ],
+      "localXY": [
+        -169.706,
+        494.81
+      ],
+      "polygonAreaM2": 234.809383,
+      "parcelAreaM2": 389.324458,
+      "parcelBoundaryClearanceM": 0.74823,
+      "coveredByParcel": true,
+      "fractionInsideOwnParcel": 1.0,
+      "original": {
+        "file": "apps/blender/review-queue/20261216-local/r1/sources/gail-38-40-review.json",
+        "sha256": "fc8ef17fe0b7f78281d1a979fbe786035eb4822379a1aed494c016232c5b9ef3",
+        "url": "https://map.kakao.com/?panoid=1211805454&pan=276&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "date": "카카오 2026-06 대체 시선 · 네이버 2026-04 식별 보류",
+        "view": "가일로 38 동쪽 상가의 긴 면과 남동쪽 사선 모서리, 2~3층 창과 수평 띠",
+        "sign": "부동산 · 공인중개사",
+        "limits": "가일로 38-1과 36의 외장·상호는 적용하지 않았다. 주소 자료와 영상의 업체명 앞부분을 확정할 수 없어 문구 일부만 남겼다. 정확한 출입문 위치와 창 크기, 판재 간격·색, 난간 높이, 광고판 규격과 작은 상부 창의 위치는 추정이다. 현장 박공과 대장 모임지붕, 기존 평평한 상부 표현이 일치하지 않아 이번에는 지붕을 그대로 두었다."
+      },
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135412.783,4497331.548,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495701&urlY=1088112&map_type=TYPE_SKYVIEW&map_level=2",
+        "screenChecked": false,
+        "limits": "링크로 건물 중심만 확인했다. 별도 항공사진 판독은 보류했다."
+      },
+      "addressReview": {
+        "url": "https://heyzip.kr/building/4129010300103810001",
+        "source": "https://heyzip.kr/building/4129010300103810001",
+        "sha256": "76b20c73bd88ab243aff9a10cac55eb2095af80f5c62cdc354c9319042204648",
+        "bytes": 69955,
+        "scope": "갈현동 381-1. 원주민부동산공인중개사사무소와 원주민부동산 주소를 도로 실물 판독과 비교했다. 38-1은 별도 건물이다."
+      },
+      "extraSources": [
+        {
+          "url": "https://www.placeview.co.kr/id/NTY5MjE2OTAz",
+          "source": "https://www.placeview.co.kr/id/NTY5MjE2OTAz",
+          "sha256": "937d79095855f1bdb202d2d43e8f45225fe74a1a34bdd7fae62119afd7a5d7b6",
+          "bytes": 28812
+        },
+        {
+          "url": "https://frea.purpleo.co.kr/view/47996",
+          "source": "https://frea.purpleo.co.kr/view/47996",
+          "sha256": "ae9353eefb3f9d5f36fe99afffa6c087a147603c72326f8c77daebe72f2d8076",
+          "bytes": 349909
+        }
+      ],
+      "additionalPhotos": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211805445&pan=325&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "source": "카카오 로드뷰, 두 건물 공통 1360×860 검토 화면",
+          "month": "2026-06",
+          "captureSha256": "e698c33f553443897bd0042993d2f5402f5b868dde40b3857d1b34a4a243a510",
+          "localReviewFile": "B_4037-K-1211805445-325.png",
+          "scope": "실물 대조 전용. 지도 화면은 모델·배포 자료에 복제하지 않는다."
+        }
+      ],
+      "originalPhotos": [],
+      "additionalViews": [
+        {
+          "screenChecked": true,
+          "panoId": "1211805445",
+          "month": "2026-06",
+          "pan": 340,
+          "tilt": -9,
+          "url": "https://map.kakao.com/?panoid=1211805445&pan=340&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "가일로 40의 오른쪽에 있는 38의 남쪽 면과 모따기를 대조했다. 검은 띠의 금색 원주민부동산과 노란 바탕 부동산 문구, 상단 수평 난간과 후퇴한 지붕 일부를 관찰했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211805454",
+          "month": "2026-06",
+          "pan": 276,
+          "tilt": -14,
+          "url": "https://map.kakao.com/?panoid=1211805454&pan=276&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "동면의 검은 수평띠와 공인중개사 문구, 경사진 상단을 대조했다."
+        },
+        {
+          "screenChecked": true,
+          "panoId": "1211802465",
+          "month": "2026-06",
+          "pan": 188,
+          "tilt": -10,
+          "url": "https://map.kakao.com/?panoid=1211802465&pan=188&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "observation": "북쪽 영상에서는 앞쪽 두 건물에 가려 후면 판독을 보류했다."
+        }
+      ],
+      "planSightlines": [
+        {
+          "panoId": "1211805445",
+          "road": "가일로",
+          "localXY": [
+            -167.531,
+            470.291
+          ],
+          "point": [
+            -165.2,
+            469.2
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41634991,126.98059813",
+          "redirect": "https://map.kakao.com/?panoid=1211805445&pan=28.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495712.0&urlY=1088048.0",
+          "target": [
+            [
+              -180.274,
+              491.162
+            ],
+            [
+              -164.383,
+              486.233
+            ]
+          ],
+          "sight": {
+            "pan": 339.9,
+            "obliquity": 37.3,
+            "distanceM": 20.76,
+            "clear": 13,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "blockers": [
+              "B_4037"
+            ]
+          },
+          "screenChecked": true
+        },
+        {
+          "panoId": "1211802465",
+          "road": "가일로",
+          "localXY": [
+            -160.595,
+            526.813
+          ],
+          "point": [
+            -161.2,
+            526.4
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41685920,126.98067635",
+          "redirect": "https://map.kakao.com/?panoid=1211802465&pan=283.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495722.0&urlY=1088191.0",
+          "target": [
+            [
+              -159.259,
+              499.024
+            ],
+            [
+              -170.553,
+              502.444
+            ]
+          ],
+          "sight": {
+            "pan": 188.2,
+            "obliquity": 8.6,
+            "distanceM": 25.93,
+            "clear": 11,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              20
+            ],
+            "blockers": [
+              "B_7725",
+              "B_7726"
+            ]
+          },
+          "screenChecked": true
+        },
+        {
+          "panoId": "1211802484",
+          "road": "가일로",
+          "localXY": [
+            -206.529,
+            533.631
+          ],
+          "point": [
+            -210.8,
+            534.0
+          ],
+          "link": "https://map.kakao.com/link/roadview/37.41692055,126.98015744",
+          "redirect": "https://map.kakao.com/?panoid=1211802484&pan=286.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495598.0&urlY=1088210.0",
+          "target": [
+            [
+              -176.753,
+              502.456
+            ],
+            [
+              -178.161,
+              498.058
+            ]
+          ],
+          "sight": {
+            "pan": 135.3,
+            "obliquity": 27.6,
+            "distanceM": 47.44,
+            "clear": 0,
+            "blockedFromLeft": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "blockers": [
+              "B_3537",
+              "B_466",
+              "B_7726"
+            ]
+          },
+          "screenChecked": false
+        }
+      ],
+      "rearLimit": "북쪽과 서쪽을 확인하지 못했고 남면 왼쪽은 40에서 가린다. 현장 모임지붕과 기존 지붕 도형의 차이는 보류한다."
+    }
+  }
+}

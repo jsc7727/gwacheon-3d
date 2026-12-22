@@ -1,0 +1,403 @@
+{
+  "B_11452": {
+    "view": "과천대로8길 정면, 두 단부와 1·2호 현관",
+    "scope": "visible",
+    "date": "2023-01 현장 사진 게시 · 2026-06 카카오 로드뷰",
+    "url": "https://thephilheim.tistory.com/28",
+    "note": "4개 라인 106세대다. 99A 두 라인은 26층, 84A 두 라인은 27층이다. 정면의 왼쪽 위와 오른쪽 중간에 분홍색 금속 패널을 두고, 그 사이를 어두운 세로 창열과 좁은 창으로 나눴다. 측벽의 601 표기와 1·2호 현관의 높은 석재 문틀, 금속 자동문, 캐노피와 계단 난간을 현장 사진에서 확인했다.",
+    "sign": "601 · 1 · 2",
+    "limits": "도로 쪽 분홍색 구획은 각도에 따라 보이는 범위가 달라 흰색 프레임의 너비·깊이를 추정했다. 3·4호 현관은 1·2호 사진을 참고했고 문자 표기는 보류했다. 대장 최고 높이 78.3m와 지상 외곽은 고정했다. 낮은 지붕 경계와 높이는 동호수표의 층수 차를 적용한 추정이다. 창짝, 난간, 실외기실 가림판·금속 패널의 재질 색과 간격, 입구 상세 치수는 추정이다. 공동현관과 필로티는 외관만 표현했다.",
+    "otherViews": [
+      [
+        "601동 남서쪽 외벽과 분홍색 구획",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804278&pan=36&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "단지 남쪽 입면 전경과 현관 위 1·601·2, 계단 상세",
+        "2023-01 게시 · 촬영월 미상",
+        "https://thephilheim.tistory.com/28"
+      ],
+      [
+        "대우건설 중정과 계단실 사진",
+        "촬영월 미상",
+        "https://www.prugio.com/PrugioBoard/Cast/view/%EA%B3%BC%EC%B2%9C%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4%EB%B2%A8%EB%9D%BC%EB%A5%B4%ED%85%8C-223.jpg"
+      ],
+      [
+        "대우건설 푸르지오 단지 갤러리",
+        "촬영월 미상",
+        "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243"
+      ],
+      [
+        "대한주택건설협회 과천지식정보타운 S6BL 504세대 공급 기록",
+        "2022-10 입주 예정",
+        "https://khba.or.kr/user/isale/moveInInfo.do?busiResuSeq=29&memSeq=1978-0070"
+      ],
+      [
+        "분양자료 재게시본의 단지 배치와 동호수표·세대 평면",
+        "2022-09 게시",
+        "https://hwangsabu.tistory.com/784"
+      ]
+    ],
+    "estimatesM": {
+      "storeyPitch": 2.85,
+      "stoneBase": 9.05,
+      "frameProjection": 0.338,
+      "lowerRoofs": [
+        75.45
+      ],
+      "openFrameHeight": 2.74
+    },
+    "stackFloors": [
+      [
+        1,
+        26
+      ],
+      [
+        1,
+        26
+      ],
+      [
+        1,
+        27
+      ],
+      [
+        1,
+        27
+      ]
+    ],
+    "referenceSha256": {
+      "공식 갤러리 2": "b0c009edf8ebedd3974104623f9a6d8e7d6fe9a6ada98a1bda731b0fe700c308",
+      "현장 사진 1": "af4d3a2cbd65c24964baec40f110a1d3ba11ff0ce80c5909d5a18efd83e10def",
+      "현장 사진 2": "24e0f0b8b750df6153b6750e1269cbf2aaebd541d8e38fbd931df1c32178b407",
+      "현장 사진 19": "ffcab320fe27057fa509fa8b1405214efd4e7b1fcfc4172f5a9a854bea2fcb63",
+      "현장 사진 22": "408c796d13d2b2896e669a114c35366dd34ab02d46d4dc4b6f64b213d8ea798a",
+      "현장 사진 38": "9609ac0b268c00702414be8106cf5957fe4401c1adfcb8d0acc6e2842fbd15de",
+      "배치도·평면 자료 24": "0591afff578ba1da003a753f8b8f0ba5e3851a12b42fae82701fec7ab081c612",
+      "배치도·평면 자료 28": "91f3e4ef07435900abdd3711cc1d8090f4dbe8490b15706f89ea7e746b84ca29",
+      "배치도·평면 자료 31": "8ee68088a5562908aae0a1367b1de25dcb1303ff8b57280eb1de4bcb1fdf8cd3",
+      "배치도·평면 자료 35": "df6c76bdc35db306c965030e3535066a09b2b755d9663ed77f35b1693a0a4a9a"
+    }
+  },
+  "B_11453": {
+    "view": "동쪽에서 꺾이는 두 날개, 고속도로 쪽 단부와 북동쪽 계단실",
+    "scope": "visible",
+    "date": "2023-01 현장 사진 게시 · 2026-06 카카오 로드뷰",
+    "url": "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243",
+    "note": "1층 필로티 위로 2층부터 29층까지 4개 라인 112세대가 배치된다. 공식 갤러리에서 분홍색 상층 패널과 옥상 개방형 장식, 세로 PRUGIO를 확인했다. 단지 안쪽 사진에서는 반대 단부의 602 표기와 띠가 보인다. 거리뷰에서 보이는 돌출 계단실은 폭이 다른 회색·흰색 기둥과 작은 창을 겹쳐 표현했다.",
+    "sign": "602 · PRUGIO",
+    "limits": "진입구별 개방 높이와 실내 천장고는 확인하지 못했다. 1층은 짙은 색 면과 기둥으로 깊이를 표현했다. 로고와 옥상의 구조 세부는 근사했다. 대장 최고 높이 84m와 지상 외곽은 고정했다. 창짝, 난간, 실외기실 가림판·금속 패널의 재질 색과 간격, 입구 상세 치수는 추정이다. 공동현관과 필로티는 외관만 표현했다.",
+    "otherViews": [
+      [
+        "602동 동북쪽 후면의 계단실과 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805856&pan=271&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "어린이집과 돌담 앞에서 본 602 번호, 측벽과 입면",
+        "2023-01 게시 · 촬영월 미상",
+        "https://thephilheim.tistory.com/28"
+      ],
+      [
+        "대우건설 단지 전경 및 세로 표기",
+        "촬영월 미상",
+        "https://www.prugio.com/PrugioBoard/Cast/view/%EA%B3%BC%EC%B2%9C%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4%EB%B2%A8%EB%9D%BC%EB%A5%B4%ED%85%8C-234.jpg"
+      ],
+      [
+        "대우건설 푸르지오 단지 갤러리",
+        "촬영월 미상",
+        "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243"
+      ],
+      [
+        "대한주택건설협회 과천지식정보타운 S6BL 504세대 공급 기록",
+        "2022-10 입주 예정",
+        "https://khba.or.kr/user/isale/moveInInfo.do?busiResuSeq=29&memSeq=1978-0070"
+      ],
+      [
+        "분양자료 재게시본의 단지 배치와 동호수표·세대 평면",
+        "2022-09 게시",
+        "https://hwangsabu.tistory.com/784"
+      ]
+    ],
+    "estimatesM": {
+      "storeyPitch": 2.85,
+      "stoneBase": 9.05,
+      "frameProjection": 0.338,
+      "openFrameHeight": 2.74
+    },
+    "stackFloors": [
+      [
+        2,
+        29
+      ],
+      [
+        2,
+        29
+      ],
+      [
+        2,
+        29
+      ],
+      [
+        2,
+        29
+      ]
+    ],
+    "referenceSha256": {
+      "공식 갤러리 1": "6f81ab1dcaf3c2f49ef542018bd4ca0be4407fe8082e5e7ec4da52466036a50d",
+      "현장 사진 2": "24e0f0b8b750df6153b6750e1269cbf2aaebd541d8e38fbd931df1c32178b407",
+      "현장 사진 39": "d7057e47f38eeb3ae61501a7b50088bf09d592c623c12ea6b9d8634fc53e21c1",
+      "현장 사진 47": "66650e4a16ab3789dbed0ab55bc1920547011ce1f00e7235264202b11eb5457f",
+      "현장 사진 67": "e52f1c42cd40f8eccd2a7da06a6d6c01a25dc16a1e3d77cd05aa70756202d727",
+      "배치도·평면 자료 24": "0591afff578ba1da003a753f8b8f0ba5e3851a12b42fae82701fec7ab081c612",
+      "배치도·평면 자료 28": "91f3e4ef07435900abdd3711cc1d8090f4dbe8490b15706f89ea7e746b84ca29",
+      "배치도·평면 자료 31": "8ee68088a5562908aae0a1367b1de25dcb1303ff8b57280eb1de4bcb1fdf8cd3",
+      "배치도·평면 자료 35": "df6c76bdc35db306c965030e3535066a09b2b755d9663ed77f35b1693a0a4a9a"
+    }
+  },
+  "B_11454": {
+    "view": "북서쪽 끝벽과 24층·29층 연결부",
+    "scope": "visible",
+    "date": "2023-01 현장 사진 게시 · 2024-07 카카오 로드뷰",
+    "url": "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243",
+    "note": "5개 라인 133세대다. 동호수표에서 4·5호는 24층, 1~3호는 29층이며 1호는 3층부터 시작한다. 공식 갤러리의 낮은 날개와 높게 이어지는 창열을 단지 배치도와 대조했다. 북서쪽 단부에서 세로 PRUGIO와 회색 수평 띠를 확인했다.",
+    "sign": "PRUGIO",
+    "limits": "동번호를 식별하지 못해 표기하지 않았다. 숲 쪽 후면은 단지의 유사한 계단실을 참고했다. 주동 사이로 일부 가려진 분홍 패널의 경계와 1호 아래 구조는 추정이다. 대장 최고 높이 84m와 지상 외곽은 고정했다. 낮은 지붕 경계와 높이는 동호수표의 층수 차를 적용한 추정이다. 창짝, 난간, 실외기실 가림판·금속 패널의 재질 색과 간격, 입구 상세 치수는 추정이다. 공동현관과 필로티는 외관만 표현했다.",
+    "otherViews": [
+      [
+        "603동 북서 단부의 세로 PRUGIO 표기와 두 동의 측벽 띠",
+        "2024-07",
+        "https://map.kakao.com/?panoid=1182604901&pan=145&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "놀이터 방향으로 바라본 단지 북측 주동과 저층 석재",
+        "2023-01 게시 · 촬영월 미상",
+        "https://thephilheim.tistory.com/28"
+      ],
+      [
+        "대우건설 단지 전경 및 세로 표기",
+        "촬영월 미상",
+        "https://www.prugio.com/PrugioBoard/Cast/view/%EA%B3%BC%EC%B2%9C%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4%EB%B2%A8%EB%9D%BC%EB%A5%B4%ED%85%8C-234.jpg"
+      ],
+      [
+        "대우건설 푸르지오 단지 갤러리",
+        "촬영월 미상",
+        "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243"
+      ],
+      [
+        "대한주택건설협회 과천지식정보타운 S6BL 504세대 공급 기록",
+        "2022-10 입주 예정",
+        "https://khba.or.kr/user/isale/moveInInfo.do?busiResuSeq=29&memSeq=1978-0070"
+      ],
+      [
+        "분양자료 재게시본의 단지 배치와 동호수표·세대 평면",
+        "2022-09 게시",
+        "https://hwangsabu.tistory.com/784"
+      ]
+    ],
+    "estimatesM": {
+      "storeyPitch": 2.85,
+      "stoneBase": 9.05,
+      "frameProjection": 0.338,
+      "lowerRoofs": [
+        69.75
+      ]
+    },
+    "stackFloors": [
+      [
+        3,
+        29
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        24
+      ]
+    ],
+    "referenceSha256": {
+      "공식 갤러리 1": "6f81ab1dcaf3c2f49ef542018bd4ca0be4407fe8082e5e7ec4da52466036a50d",
+      "현장 사진 39": "d7057e47f38eeb3ae61501a7b50088bf09d592c623c12ea6b9d8634fc53e21c1",
+      "현장 사진 67": "e52f1c42cd40f8eccd2a7da06a6d6c01a25dc16a1e3d77cd05aa70756202d727",
+      "현장 사진 76": "894a769f233025354ab87fab30e300d5fd2658c526969ccb9be9526dd00560d7",
+      "배치도·평면 자료 24": "0591afff578ba1da003a753f8b8f0ba5e3851a12b42fae82701fec7ab081c612",
+      "배치도·평면 자료 28": "91f3e4ef07435900abdd3711cc1d8090f4dbe8490b15706f89ea7e746b84ca29",
+      "배치도·평면 자료 31": "8ee68088a5562908aae0a1367b1de25dcb1303ff8b57280eb1de4bcb1fdf8cd3",
+      "배치도·평면 자료 34": "7f331c400c2f18067882a35a5450a12bd26fdf25275f172b88be4d738388b631",
+      "배치도·평면 자료 36": "da35a523fbadb06fc2e4349fdb320c559f126a921f58f2938e5bf7571a9e4149"
+    }
+  },
+  "B_11455": {
+    "view": "잔디마당 북쪽 저층부와 분홍 패널, 세 높이의 지붕",
+    "scope": "visible",
+    "date": "2023-01 현장 사진 게시 · 2024-07 카카오 로드뷰",
+    "url": "https://thephilheim.tistory.com/28",
+    "note": "5개 라인 98세대다. 동호수표에서 4·5호는 19층, 1호는 20층, 2·3호는 21층이며 3호는 3층부터 시작한다. 잔디마당에서 촬영한 사진에서 분홍색 구획, 흰 프레임, 검은 수평 띠, 저층 석재와 보행 통로를 확인했다.",
+    "sign": "",
+    "limits": "동번호와 통로 안의 문자는 읽히지 않아 생략했다. 안쪽으로 접힌 후면과 코어는 같은 단지 사진을 참고했고 분홍 구획의 일부 색과 높이는 추정이다. 대장 최고 높이 61.2m와 지상 외곽은 고정했다. 낮은 지붕 경계와 높이는 동호수표의 층수 차를 적용한 추정이다. 창짝, 난간, 실외기실 가림판·금속 패널의 재질 색과 간격, 입구 상세 치수는 추정이다. 공동현관과 필로티는 외관만 표현했다.",
+    "otherViews": [
+      [
+        "604동 쪽 측벽의 수평 띠",
+        "2024-07",
+        "https://map.kakao.com/?panoid=1182604901&pan=145&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "잔디마당과 유리 파고라에서 보이는 저층부와 상층 프레임",
+        "2023-01 게시 · 촬영월 미상",
+        "https://thephilheim.tistory.com/28"
+      ],
+      [
+        "대우건설 중정과 계단실 사진",
+        "촬영월 미상",
+        "https://www.prugio.com/PrugioBoard/Cast/view/%EA%B3%BC%EC%B2%9C%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4%EB%B2%A8%EB%9D%BC%EB%A5%B4%ED%85%8C-223.jpg"
+      ],
+      [
+        "대우건설 푸르지오 단지 갤러리",
+        "촬영월 미상",
+        "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243"
+      ],
+      [
+        "대한주택건설협회 과천지식정보타운 S6BL 504세대 공급 기록",
+        "2022-10 입주 예정",
+        "https://khba.or.kr/user/isale/moveInInfo.do?busiResuSeq=29&memSeq=1978-0070"
+      ],
+      [
+        "분양자료 재게시본의 단지 배치와 동호수표·세대 평면",
+        "2022-09 게시",
+        "https://hwangsabu.tistory.com/784"
+      ]
+    ],
+    "estimatesM": {
+      "storeyPitch": 2.85,
+      "stoneBase": 9.05,
+      "frameProjection": 0.338,
+      "lowerRoofs": [
+        55.5,
+        58.35
+      ]
+    },
+    "stackFloors": [
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        3,
+        21
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        1,
+        19
+      ]
+    ],
+    "referenceSha256": {
+      "공식 갤러리 2": "b0c009edf8ebedd3974104623f9a6d8e7d6fe9a6ada98a1bda731b0fe700c308",
+      "현장 사진 12": "16668692bdd96b6f0f6716e2c32f9b39f27e847a163bc570ab375130ce3933cf",
+      "현장 사진 13": "b397e1d24cdea95633f957eaf0ee0ee237bf79893e83ecb79126b7e603522318",
+      "현장 사진 14": "4f38ebce14de176e459d0fcfc7952c884d224c25dbcdef540c1eb596286a0ff5",
+      "현장 사진 16": "ed3b3f19a962733daedd55048397505c0fb0ac4baaa0f12f626940bb5e0f480e",
+      "현장 사진 21": "b5195b2d4ef866185ed71bc9d45fe1302efb0d598bb1a4fd9262c6f4466dfd5b",
+      "현장 사진 71": "f38a5a0a13cfa28883bcfbfd145dfefbdc4c705f2d1a28071b5a744bf67fc66d",
+      "배치도·평면 자료 24": "0591afff578ba1da003a753f8b8f0ba5e3851a12b42fae82701fec7ab081c612",
+      "배치도·평면 자료 28": "91f3e4ef07435900abdd3711cc1d8090f4dbe8490b15706f89ea7e746b84ca29",
+      "배치도·평면 자료 31": "8ee68088a5562908aae0a1367b1de25dcb1303ff8b57280eb1de4bcb1fdf8cd3",
+      "배치도·평면 자료 34": "7f331c400c2f18067882a35a5450a12bd26fdf25275f172b88be4d738388b631"
+    }
+  },
+  "B_11456": {
+    "view": "남쪽 정문 옆 두 단부와 19층 주동의 저층부",
+    "scope": "visible",
+    "date": "2023-01 현장 사진 게시 · 2026-06 카카오 로드뷰",
+    "url": "https://thephilheim.tistory.com/28",
+    "note": "3개 라인 55세대다. 74A 중 한 라인은 3층부터 시작하며 나머지는 1층부터 배치된다. 정문 옆 605 숫자, 좁은 창이 난 회색 단부와 짙은 세로 띠, 서쪽 상부의 세로 PRUGIO를 사진과 거리뷰에서 대조했다. 왼쪽 상단 일곱 층을 분홍색으로 나누고 흰색 개방 프레임을 올렸다.",
+    "sign": "605 · PRUGIO",
+    "limits": "건물 안쪽 계단실과 필로티의 깊이는 유사 동을 참고했다. 현장 사진에서 수목에 가린 문자와 주차장 안내 표지는 복제하지 않았다. 대장 최고 높이 55.5m와 지상 외곽은 고정했다. 창짝, 난간, 실외기실 가림판·금속 패널의 재질 색과 간격, 입구 상세 치수는 추정이다. 공동현관과 필로티는 외관만 표현했다.",
+    "otherViews": [
+      [
+        "605동 중앙부의 좁은 창과 상층 분홍색 외벽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804257&pan=27&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "정문 옆 605 숫자와 학교 방향에서 본 세로 표기",
+        "2023-01 게시 · 촬영월 미상",
+        "https://thephilheim.tistory.com/28"
+      ],
+      [
+        "대우건설 중정과 계단실 사진",
+        "촬영월 미상",
+        "https://www.prugio.com/PrugioBoard/Cast/view/%EA%B3%BC%EC%B2%9C%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4%EB%B2%A8%EB%9D%BC%EB%A5%B4%ED%85%8C-223.jpg"
+      ],
+      [
+        "605동 단부의 가로 동번호와 세로 띠",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804278&pan=350&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "대우건설 푸르지오 단지 갤러리",
+        "촬영월 미상",
+        "https://www.prugio.com/gallery/gallery-complex.aspx?gal_sort=243"
+      ],
+      [
+        "대한주택건설협회 과천지식정보타운 S6BL 504세대 공급 기록",
+        "2022-10 입주 예정",
+        "https://khba.or.kr/user/isale/moveInInfo.do?busiResuSeq=29&memSeq=1978-0070"
+      ],
+      [
+        "분양자료 재게시본의 단지 배치와 동호수표·세대 평면",
+        "2022-09 게시",
+        "https://hwangsabu.tistory.com/784"
+      ]
+    ],
+    "estimatesM": {
+      "storeyPitch": 2.85,
+      "stoneBase": 9.05,
+      "frameProjection": 0.338,
+      "openFrameHeight": 2.74
+    },
+    "stackFloors": [
+      [
+        3,
+        19
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        1,
+        19
+      ]
+    ],
+    "referenceSha256": {
+      "공식 갤러리 2": "b0c009edf8ebedd3974104623f9a6d8e7d6fe9a6ada98a1bda731b0fe700c308",
+      "현장 사진 1": "af4d3a2cbd65c24964baec40f110a1d3ba11ff0ce80c5909d5a18efd83e10def",
+      "현장 사진 2": "24e0f0b8b750df6153b6750e1269cbf2aaebd541d8e38fbd931df1c32178b407",
+      "현장 사진 71": "f38a5a0a13cfa28883bcfbfd145dfefbdc4c705f2d1a28071b5a744bf67fc66d",
+      "현장 사진 72": "eed993b2570ef1e9b389723345f95c5deef2573ee59ea7255691745ca9051ec9",
+      "현장 사진 76": "894a769f233025354ab87fab30e300d5fd2658c526969ccb9be9526dd00560d7",
+      "배치도·평면 자료 24": "0591afff578ba1da003a753f8b8f0ba5e3851a12b42fae82701fec7ab081c612",
+      "배치도·평면 자료 28": "91f3e4ef07435900abdd3711cc1d8090f4dbe8490b15706f89ea7e746b84ca29",
+      "배치도·평면 자료 29": "102f71b86206fdb3f1e0be43993acf50f46188e170308a749f813ce2370a1c54",
+      "배치도·평면 자료 30": "a683d3bc75cbc854aabb71a103252d3c9440a3e0cb0378a890d44cabd183f866"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+:root{--paper:#f7f6f1;--ink:#243733;--teal:#1c5b50;--muted:#62726f;--line:#24373322;--edge:clamp(16px,3vw,56px);--foot:clamp(72px,10vh,104px)}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);font:500 15px/1.3 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr var(--foot);
+  user-select:none;letter-spacing:-.035em;overflow:hidden
+}
+header,footer,h1,nav,section,button,.hint,#names span{display:flex;align-items:center}
+header,footer{padding-inline:var(--edge);gap:12px}
+header{padding-top:clamp(12px,2.3vh,28px)}
+h1{font-size:clamp(18px,1.5vw,25px);letter-spacing:-.055em;margin:0 auto 0 0;gap:10px;font-weight:750}
+h1 small{color:var(--muted);font-size:13px;font-weight:540;border-left:1px solid var(--line);margin-left:5px;padding-left:16px;letter-spacing:-.03em}
+svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+h1 svg{width:28px;height:28px;color:var(--teal);stroke-width:2.4}
+button{font:inherit;letter-spacing:inherit;justify-content:center;border:0;background:none;color:inherit;cursor:pointer;min-height:36px;padding:0 17px;border-radius:28px;white-space:nowrap;font-weight:600}
+button:hover{background:#2632300c}
+:focus-visible{outline:2px solid #549e8f;outline-offset:2px}
+button:active{transform:scale(.97)}
+nav{background:#eaeae4;border-radius:30px;padding:4px;font-size:14px}
+nav button[aria-pressed=true]{background:#fff;box-shadow:0 2px 6px #1b29291a}
+#clean{padding:0;width:40px;height:40px}
+main{min-height:0;min-width:0;position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+canvas{display:block;min-height:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-3px}
+canvas:active{cursor:grabbing}
+#loading{position:absolute;left:50%;top:50%;margin:0;transform:translate(-50%,-50%);font-size:15px;color:var(--muted);text-align:center}
+#names{display:flex;justify-content:center;height:clamp(29px,4vh,46px);visibility:hidden}
+#names span{width:var(--span,33.33%);justify-content:center;gap:.62em;font-size:clamp(13px,1.15vw,19px);font-weight:620;white-space:nowrap}
+b{display:grid;place-items:center;font-size:.9em;color:#fff;width:1.72em;aspect-ratio:1;border-radius:6px;font-weight:690;background:#506d90;letter-spacing:0}
+#names span:nth-child(2) b{background:#edc263;color:#47381c}
+#names span:nth-child(3) b{background:#285b49}
+footer{justify-content:space-between;position:relative;color:var(--muted);font-size:13px}
+section{position:absolute;left:50%;transform:translateX(-50%);padding:6px;gap:2px;background:#fff;border:1px solid var(--line);border-radius:40px;box-shadow:0 4px 18px #24373309;color:var(--ink);font-size:15px}
+section button{height:40px}
+section button[aria-pressed=true]{background:#e1eee9;color:#154e43}
+#play{background:var(--teal);color:white;width:40px;padding:0;margin-right:3px}
+#play svg{width:19px;stroke-width:3}
+#play #paused{fill:currentColor;display:none}
+#play[data-paused] #paused{display:block}
+#play[data-paused] #playing{display:none}
+#speed{font:650 14px system-ui;font-variant-numeric:tabular-nums;width:61px;padding:0;position:relative;letter-spacing:0}
+#speed::before{content:"";position:absolute;left:-1px;height:17px;border-left:1px solid var(--line)}
+.hint{gap:7px}
+output{font:570 14px ui-monospace,monospace;font-variant-numeric:tabular-nums}
+body[data-ready=yes]:not([data-clean]) #names{visibility:visible}
+body[data-clean]{grid-template-rows:1fr}
+body[data-clean] :is(header,footer,#names){display:none}
+@media(max-width:740px){
+  h1 small,.hint,output{display:none}
+  header{gap:4px}
+  nav button{padding:0 11px;font-size:13px}
+  section{font-size:14px}
+  section button{padding-inline:clamp(8px,3vw,16px)}
+  #names span{flex-direction:column;gap:6px;text-align:center;white-space:normal;word-break:keep-all;font-size:clamp(11px,2.9vw,15px);padding:0 4px}
+  #names{height:60px}
+}
+@media(max-width:460px){
+  :root{--edge:10px}
+  h1{gap:5px;font-size:16px}
+  h1 svg{width:21px}
+  nav button{padding:0 8px}
+  #clean{width:33px}
+  #speed{width:45px}
+}
+@media(max-aspect-ratio:1/1){
+  body:not([data-clean]) main{height:min(100%,calc(78vw + 76px));align-self:center}
+}
+@media(max-height:520px){
+  :root{--foot:58px}
+  header{padding-top:4px}
+  #names{height:24px}
+  #names span{font-size:12px;flex-direction:row}
+  section button,#play{height:35px}
+  #play{width:35px}
+  section{padding:4px;font-size:13px}
+}

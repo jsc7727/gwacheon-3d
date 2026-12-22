@@ -1,0 +1,305 @@
+{
+  "buildingId": "B_13531",
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "verifiedElevation": false,
+  "originalBodyModified": false,
+  "roofOnly": true,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "heightM": 14.86,
+  "groundM": 65.9566,
+  "gisCornersENU": [
+    [
+      444.223,
+      381.455
+    ],
+    [
+      457.256,
+      381.48
+    ],
+    [
+      457.232,
+      394.204
+    ],
+    [
+      444.199,
+      394.179
+    ]
+  ],
+  "spanM": 13.033023977573238,
+  "depthM": 12.724022634371558,
+  "westReference": {
+    "r2PeakM": 14.809,
+    "northRunM": 5.606,
+    "southRunM": 7.118022634371558,
+    "northSlope": 0.345,
+    "southSlope": 0.292
+  },
+  "plan": {
+    "eaveSouthM": 12.730537390763505,
+    "eaveNorthM": 12.874929999999999,
+    "ridgeM": 14.86,
+    "southSlope": 0.2991649111866729,
+    "northSlope": 0.3540973956475206,
+    "metalThicknessM": 0.063,
+    "ridgeLine": [
+      [
+        444.20957401451307,
+        388.5730099723405,
+        14.86
+      ],
+      [
+        457.242574014513,
+        388.59800997234055,
+        14.86
+      ]
+    ],
+    "southFoldCount": 29,
+    "ridgeLineENU": [
+      [
+        444.20957401451307,
+        388.5730099723405,
+        25.816599999999994
+      ],
+      [
+        457.242574014513,
+        388.59800997234055,
+        25.816599999999994
+      ]
+    ]
+  },
+  "dormer": {
+    "leftM": 8.274030108354289,
+    "rightM": 11.355393045258644,
+    "centreFraction": 0.7530647985989491,
+    "widthM": 3.0813629369043554,
+    "frontSetbackM": 1.645373612939745,
+    "roofRunM": 5.472649021431813,
+    "glassRecessM": 0.081,
+    "sillM": 13.222775441547519,
+    "headM": 14.770999999999999,
+    "paneBottomM": 13.33525651808242,
+    "paneTopM": 14.297594617325483,
+    "glassIntervalsM": [
+      [
+        8.60499131268846,
+        9.259151087322408
+      ],
+      [
+        9.343151087322408,
+        11.070081662211946
+      ]
+    ]
+  },
+  "imageComparison": {
+    "pixels": {
+      "facade": [
+        376,
+        1518
+      ],
+      "grade": 1575,
+      "eave": 553,
+      "ridge": 414,
+      "cap": 386,
+      "sill": 517,
+      "glassBottom": 508,
+      "glassTop": 431,
+      "dormer": [
+        1101,
+        1371
+      ],
+      "glass": [
+        1130,
+        1346
+      ],
+      "divider": 1191,
+      "front4Top": 626,
+      "front4Bottom": 797
+    },
+    "normalisedM": {
+      "grade": 0.0,
+      "eave": 12.772851135407906,
+      "ridge": 14.510058873002523,
+      "cap": 14.860000000000001,
+      "sill": 13.222775441547519,
+      "glassBottom": 13.33525651808242,
+      "glassTop": 14.297594617325483,
+      "front4Top": 11.860504625735912,
+      "front4Bottom": 9.72336417157275
+    },
+    "apparentRatio": 0.2589928057553957,
+    "sillFractionOfModelSlope": 0.23115599618840113,
+    "pixelRatioRunM": 1.8435166535063028,
+    "eaveDifferenceM": 0.0423137446444013,
+    "fourthFloorTopToEaveRatio": 0.061396131202691336,
+    "gauge": "DSC06741 정면 사진에서 지면~돌출창 지붕을 14.86m로 정규화한 단순 비례다. 마루는 더 먼 곳에 있어 창 지붕보다 낮게 투영된다. 픽셀을 실측 좌표로 간주하지 않는다."
+  },
+  "heightConvention": "평면은 도시 EN, 치수와 최고점은 기단 상대 m. GLB만 기준고 55m를 뺀 지반을 포함하는 도시 좌표로 저장한다.",
+  "conflicts": {
+    "joinableWithoutChange": false,
+    "r2ThirdFrameTopM": 9.668,
+    "photoScaledFourthSillM": 9.63436417157275,
+    "fourthToThirdGapIfDirectRescaleM": -0.03363582842724888,
+    "flatBodyOcclusion": "기존 본체는 전체 외곽에서 14.86m까지 올라온다. 후보는 그 안쪽에 들어가서 본체를 유지한 상태로는 지붕을 겹쳐 볼 수 없다.",
+    "existingGLBReference": {
+      "B_13531": {
+        "minM": 0.0,
+        "maxM": 14.859999656677246,
+        "aboveHeightLimitM": 0.0
+      },
+      "B_13531_Equipment_Concrete": {
+        "minM": 14.9399995803833,
+        "maxM": 16.209999084472656,
+        "aboveHeightLimitM": 1.3499990844726568
+      },
+      "B_13531_Equipment_Frame": {
+        "minM": 15.130000114440918,
+        "maxM": 16.270000457763672,
+        "aboveHeightLimitM": 1.4100004577636724
+      },
+      "B_13531_Equipment_Shade": {
+        "minM": 16.239999771118164,
+        "maxM": 16.239999771118164,
+        "aboveHeightLimitM": 1.3799997711181646
+      },
+      "B_13531_Equipment_Steel": {
+        "minM": 15.199999809265137,
+        "maxM": 16.18000030517578,
+        "aboveHeightLimitM": 1.3200003051757818
+      },
+      "B_13531_Roof_Roof2": {
+        "minM": 14.925000190734863,
+        "maxM": 14.925000190734863,
+        "aboveHeightLimitM": 0.06500019073486385
+      }
+    },
+    "currentEaveBandM": [
+      13.633,
+      13.758
+    ],
+    "southFrameConflicts": [
+      {
+        "name": "left",
+        "alongSouthM": [
+          0.7381986237297342,
+          3.0800701196999256
+        ],
+        "existingGlassM": [
+          11.346,
+          13.158
+        ],
+        "frameHeadM": 13.222,
+        "aboveOuterEaveM": 0.49146260923649443,
+        "aboveLinerM": 0.554462609236495
+      },
+      {
+        "name": "centre",
+        "alongSouthM": [
+          3.894634118298253,
+          8.06927461111468
+        ],
+        "existingGlassM": [
+          10.824,
+          13.193
+        ],
+        "frameHeadM": 13.257,
+        "aboveOuterEaveM": 0.5264626092364946,
+        "aboveLinerM": 0.5894626092364952
+      },
+      {
+        "name": "right",
+        "alongSouthM": [
+          8.9856591095378,
+          11.582081855069967
+        ],
+        "existingGlassM": [
+          10.824,
+          13.193
+        ],
+        "frameHeadM": 13.257,
+        "aboveOuterEaveM": 0.5264626092364946,
+        "aboveLinerM": 0.5894626092364952
+      }
+    ],
+    "southLinerM": 12.667537390763504,
+    "existingEaveBandAboveNewTopM": 1.027462609236494,
+    "minimumEaveToPreserveR2FramesM": 13.32,
+    "openingHeightIfOldEaveKeptM": 1.1020000000000003,
+    "imageFourthFloorGapM": 0.9123465096719947,
+    "note": "창틀 상단과 처마의 높이 중첩은 남측 입면에서의 수직 비교다. 실측값이나 돌출면 사이 실제 관통 깊이가 아니다. 원래 Roof2와 장비의 상단은 이미 대장 높이 위다."
+  },
+  "tests": {
+    "triangles": 536,
+    "distinctVertices": 328,
+    "unpairedEdges": 0,
+    "minimumTriangleM2": 0.00028999999999916267,
+    "planAreaM2": 165.8324919999997,
+    "projectedM2": 165.83249199999963,
+    "projectedDifferenceM2": 0.0,
+    "minimumZ": 12.667537390763504,
+    "maximumZ": 14.86,
+    "details": "돌출창 자리에 기존 지붕 상면을 남기지 않았다. 뒤편의 미확인 시설, 내부 다락과 상부 구조체는 제외했다."
+  },
+  "photos": [
+    {
+      "title": "DSC06741-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/wySd3ZNQFifCI2oV5g4DW3MdHJqTYTvvz4fG5ajIp1GhNA9uiz7QQBJZH9eMb1in6mBAEIRM8Tp5WHEVUB1cyIpKyYQaWKnxXgjv7P-1IPOFZ6N5c5H7EQ=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 2806369,
+      "sha256": "01fa0b67c030a9c8ad92f44916a0c31f4e6c40d810046691edbe29062ca4d796",
+      "observed": "남쪽 16 표찰과 전면 가로 벽돌, 2·3층 가는 분할창과 십자, 4층 2·3·3열 창, 박공과 돌출창",
+      "dateOriginal": "2025:03:17 18:30:41"
+    },
+    {
+      "title": "DSC06657-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/wkki63zmTliavZqkvA0ANckidYHxiC5_fpVU5IPuYc7IMma6S8ZQP3z3dnyiC5W5LHjVKIy73nWdoEuQGrRVnNqDHYN5jguATHTePhM9qizyNJIL3diNqQ=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 843240,
+      "sha256": "99e28bec8def9fcbdc524571bc3f10c5976f94a8a821cac38d801f8be8d434b9",
+      "observed": "다락 내부의 삼각 천장만 확인",
+      "dateOriginal": "2025:03:17 17:48:40"
+    },
+    {
+      "title": "DSC06660-Enhanced-NR.jpg",
+      "url": "https://lh3.googleusercontent.com/-Lghb0GhHIL9Fi_pc06J0uNb7xkgyPciJEmUUtfTebO8uKgaBg26qQijkZcrHvvDXbfMdcDideY9F1fjB6HZ7t6qUqqxRDnmcQMeVGcDiWFKVm05L0fnUg=s0",
+      "source": "https://miraehousing.co.kr/index/view/5299099",
+      "bytes": 1173069,
+      "sha256": "3f65bb32502ba7e85f3c3b5d03c8262edbbcbe0e0eb59a452e2354d5cf2bb5b8",
+      "observed": "다락 내부와 2칸 돌출창. 외벽 전체 깊이는 미확인.",
+      "dateOriginal": "2025:03:17 17:49:16"
+    }
+  ],
+  "sources": {
+    "r2QueueSHA256": "18aaac6b73a4892f1461c5c15d07333bbfa84cebd9cff01491e69d9ea774ea0e",
+    "r2ModuleSHA256": "c5141ac29fe3922aa012349de5c5ac94d7a5ae3868a4ac31ad984f3659dc5119",
+    "r2EditorSHA256FromQueue": "a44150139ba67b7684bc52d5c99f95b62307a7b9f7d17b2631cfaadd531e74ef",
+    "priorGLBExtractSHA256": "390cb40c8a5f4c7b2d6c274b8082d32c14b4435046e6adfefbe8356046dea4b2",
+    "gisSHA256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "sourceContext": "동일 본체·기단·상부 보존을 전제로 검토한 r2의 참고 자료다. 기존 GLB에서 해당 동만 추출한 old.npz를 사용했다. Blender 사본을 열거나 덮어쓰지 않았다.",
+    "views": [
+      {
+        "date": "2026-06",
+        "note": "서쪽 박공선과 다락창. 지붕 실측 배율로 사용하지 않음.",
+        "url": "https://map.kakao.com/?panoid=1211808541&pan=71&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "date": "2026-06",
+        "note": "남쪽 우측 지붕창과 중앙 격자 관찰. 격자는 입면 범위.",
+        "url": "https://map.kakao.com/?panoid=1211805676&pan=355&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      }
+    ]
+  },
+  "limits": [
+    "단독 지붕만 만든 임시 가설이다. 원본·r2·r3에 적용하지 않는다. 치수는 사진과 r2 서면선의 상대 비례이며 원점·외곽·대장 높이는 고정했다.",
+    "용마루 방향은 서면 박공과 남면 처마에서 추정한다. 북측은 형상 근거가 없어 무늬를 만들지 않았다. 금속 이음 수와 색·지붕창 뒷길이와 양옆 귀는 모형 가정이다.",
+    "기존 남면 4층의 높이·창 분할과 처마 띠를 함께 재검토해야 한다. 북·동측 상단의 기존 가상 창과 후면 처마, 서면 장식선도 같이 검수해야 한다.",
+    "본체를 잘라내거나 기존 Roof2·Equipment를 삭제하지 않았다. 별도 사본에서 상단 정합을 확인하기 전에는 기존 모형과 합치지 않는다."
+  ],
+  "glbSHA256": "6582a41d023f4414473fb5f79e1a77c9c97d0c17959b913cad69a44519ced7e9"
+}

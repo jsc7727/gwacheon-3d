@@ -1,0 +1,66 @@
+#map canvas.citizenHit{cursor:pointer}
+#citizenCard:not([hidden]){
+  position:absolute;top:calc(var(--gap) + 65px);left:var(--gap);width:min(328px,100vw - 2 * var(--gap));
+  padding:16px;z-index:2;max-height:calc(100dvh - 154px);overflow:auto;overscroll-behavior:contain;
+  box-shadow:0 12px 38px #192a4140,0 0 0 1px #1c314414;color:#1f3047;font-variant-numeric:tabular-nums
+}
+#citizenCard [hidden],#citizenCard[hidden],#lifeMarker[hidden]{display:none!important}
+#citizenCard :is(.lifeHead,.lifeWho,.lifeStatus,.lifeControls){display:flex;align-items:center;gap:10px}
+#citizenCard .lifeHead{justify-content:space-between;color:#4b50c7;font-size:14px}
+#lifeClose{height:32px;width:32px;margin:-5px -5px -5px 0;font-size:22px;font-weight:400}
+.lifeWho{padding:12px 0}
+.lifeWho .identity{display:grid;place-items:center;width:39px;height:39px;border-radius:50%;color:white;font-weight:700;text-shadow:0 1px 4px #000;box-shadow:inset 0 0 25px #10223844;flex:none}
+#lifeName{display:block;font-size:18px}
+#lifeJob{font-size:12px;color:#57687f;word-break:keep-all}
+#lifeCast{margin-left:auto;border-radius:9px;border:1px solid #d7dfeb;font:600 13px system-ui;color:#364b65;max-width:105px;background:white;padding:7px}
+.lifeStatus{border-top:1px solid #e2e7ee;padding-top:12px}
+#lifeTime{font-size:19px;font-weight:700}
+#lifeState{font-size:13px;color:#176748;border-radius:7px;padding:5px 8px;background:#e4f3e9;line-height:1.35;word-break:keep-all}
+#lifeDest{word-break:keep-all;margin:7px 0 11px;font-size:14px;line-height:1.4}
+#lifeSeek{width:100%;height:16px;cursor:ew-resize;accent-color:#484dcb;touch-action:pan-y}
+#lifeChapters{display:flex;gap:3px;margin:7px 0 12px}
+#lifeChapters button{font:600 12px system-ui;flex:1;white-space:nowrap;gap:3px;align-content:center;padding:2px;color:#425675;background:#edf1f7;border-radius:8px}
+#lifeChapters button:is([aria-pressed=true],:hover){color:#393dbe;background:#e5e5ff;box-shadow:inset 0 0 0 1px #8588e5}
+#lifeChapters small{font-size:11px;opacity:.81}
+#citizenCard :is(#lifePlay,#lifeStart,#lifeSpeed){height:37px;border-radius:9px;font-size:14px}
+#citizenCard :is(#lifePlay,#lifeStart){width:100%;background:#283a56;color:white}
+#citizenCard :is(#lifePlay,#lifeStart):hover{background:#415779}
+#lifeSpeed{background:#e9eef6;min-width:52px}
+#lifeDetails{border-top:1px solid #e2e7ee;margin-top:12px;padding-top:9px;font-size:13px}
+#lifeDetails summary{cursor:pointer;color:#434abc;font-weight:650}
+#lifeDetails dl{display:grid;grid-template-columns:auto auto;gap:6px;font-size:12px;line-height:1.45;word-break:keep-all}
+#lifeNote{display:block;margin-top:7px;color:#58697e;line-height:1.45;font-size:11.5px;word-break:keep-all}
+#lifeMarker{position:absolute;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));padding:6px 10px;font-weight:650;font-size:13px;color:white;border-radius:14px;box-shadow:0 3px 14px #09143952;background:#4448c7;z-index:1;white-space:nowrap}
+#lifeMarker:after{content:'';position:absolute;bottom:-10px;left:calc(50% - 6px);border:6px solid transparent;border-top-color:#4448c7}
+#citizenCard button:focus-visible,#citizenCard select:focus-visible{outline:2px solid #676bdf;outline-offset:2px}
+#busGuide .rideOptions{display:flex;gap:6px;flex:none}
+.rideOptions button{width:100%;height:34px;font-size:13px;border-radius:8px;color:#176748;background:#e9f6ef}
+.rideOptions button:hover{background:#d5f1e2}
+#lifeState[data-light=red]{color:#9a3632;background:#fde9e7}
+#lifeState[data-light=flash]{color:#785114;background:#fff2cb}
+#lifeChapters button{width:auto;min-width:0}
+@media(max-width:345px),(max-height:590px){#lifeChapters button{font-size:11px;letter-spacing:-.5px}#lifeChapters small{font-size:10px}}
+.observing #districtTools,.observing footer{display:none!important}
+@media(max-width:690px){
+  #citizenCard:not([hidden]){top:auto;bottom:var(--gap);left:var(--gap);width:calc(100vw - 2 * var(--gap));max-height:min(44dvh,380px);padding:12px 14px}
+  #citizenCard .lifeHead{font-size:12px}
+  .lifeWho{padding:3px 0 8px}
+  #lifeName{font-size:16px}
+  #lifeJob{font-size:11px}
+  .lifeWho .identity{width:32px;height:32px}
+  .lifeStatus{padding-top:6px}
+  #lifeDest{margin:4px 0 6px;font-size:13px}
+  #lifeChapters{margin:4px 0 7px}
+  #lifeChapters button{height:39px}
+  #lifeNote{margin-top:4px}
+  #lifeDetails{margin-top:7px;padding-top:6px}
+  .observing nav{bottom:calc(min(44dvh,380px) + var(--gap) + 10px)}
+}
+@media(max-height:590px){
+ #citizenCard:not([hidden]){width:min(285px,46vw);top:calc(var(--gap) + 55px);bottom:var(--gap);max-height:none;padding:12px}
+ .observing nav{bottom:var(--gap)}
+ #lifeChapters{gap:2px}
+ #lifeChapters button{font-size:11px;width:auto}
+ #lifeNote{font-size:11px}
+}
+#lifeMove{height:37px;min-width:56px;color:#2f5175;background:#e7eef6;border-radius:9px;font-size:13px}

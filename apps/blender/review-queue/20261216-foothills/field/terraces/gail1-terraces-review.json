@@ -1,0 +1,743 @@
+{
+  "B_429": {
+    "url": "https://map.kakao.com/?panoid=1211805305&pan=198&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://juso.zzxxccvv.com/a/경기/과천시/가일1로/23",
+    "view": "가일1로 23 북측 박공과 흰 난간, 동측 아치 계단창, 서측 앞부분",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 · 공개사진 2026-11-30 게시",
+    "sign": "",
+    "note": "공개 매물 사진은 29번(갈현동 416-1)을 찍은 것으로 왼쪽 배경의 황색 벽돌집만 23번(416-2)과 대조했다. 북측 중앙 박공 아래 흰 돌출 난간 세 층과 3분할 유리, 오른쪽 긴 3연창과 아래 방범창, 왼쪽 두 층 작은 방범창과 계량기를 구분했다. 동측 10.935m 면에는 반원형 상부와 수평살 네 개가 있는 세로 계단실 창, 그 왼쪽 두 줄의 유리블록과 두 흰 띠를 냈다. 현관에는 진회색 박공 차양과 흰 문을 넣었다.",
+    "limits": "벽돌 줄눈·색 배합과 창틀 두께, 난간 간격, 차양, 계량기와 방범창 치수는 사진 비례 추정이다. 지도 모델에서 실제 박공과 용마루가 일치하는지 확인되지 않아 원래 지붕 아래에 작은 박공과 처마를 덧댔다. 가려진 출입구 내부나 실내 동선을 새로 열지 않았다. 동별 치수를 확인할 공개 준공 입면도·단면도를 확보하지 못해 건물 외곽과 높이는 새주소 원도형과 대장값을 사용했다.",
+    "rearEvidence": "북측과 동측, 29번 사진에서 보이는 서쪽 앞부분만 보완했다. 서측 뒤 한 구간과 남쪽의 기둥·창·외부 통로는 미확인으로 기존 표현을 유지했다.",
+    "roofPhoto": "대장에는 기타지붕·경사지붕으로 적혔다. 거리와 29번 사진에서 보이는 어두운 경사 처마와 중앙 밝은 박공, 동측 현관의 작은 박공을 구분했다. 기존 Roof_Zinc와 주 지붕 정점을 유지하고 용마루의 방향·경사는 추정으로 남겼다.",
+    "otherViews": [
+      [
+        "카카오 북측 황색 벽돌과 박공",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805305&pan=198&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 출입면과 상층 교차 대조",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=HIBVW7o5OGJRXF6xgfLkpA,197,7,90,0,0,Float"
+      ],
+      [
+        "네이버 북동측 보조 시점. 이웃과 겹친 구간은 같은 벽면이 이어지는 경우에만 사용",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=DtXnLZl0MFkp_aIssV4I2Q,247,14,90,0,0,Float"
+      ],
+      [
+        "카카오 동북측 코너와 북향 창의 연속성",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805308&pan=231&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 동쪽 아치창·유리블록·박공 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805308&pan=249&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "29번 공개 사진 왼쪽 배경. 23번 북측과 서쪽 일부 확인",
+        "2026-11-30 게시",
+        "https://blog.naver.com/gwacheon_city/224498050966"
+      ],
+      [
+        "건축물대장 1층 개요 재게시",
+        "2026-12-16 열람",
+        "https://zippoom.com/부동산/경기-과천시-갈현동-416-2/4k6hc0"
+      ],
+      [
+        "도로명·지번·사용승인일 대조",
+        "2026-12-16 열람",
+        "https://juso.zzxxccvv.com/a/경기/과천시/가일1로/23"
+      ],
+      [
+        "네이버 위성지도 위치 참조. 옥상 세부 판독 보류",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135234.834,4497579.064,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참조. 입면 근거에 넣지 않음",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495347&urlY=1088602&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소 건물 도형 및 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도 갈현동 416-2",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://blog.naver.com/gwacheon_city/224498050966",
+        "posted": "2026-11-30",
+        "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMzBfMjM5/MDAxNzk2MDA3MTI1NzM4.gUIslb93U_yPsDRuQvLjDzVc_7paOTWqTULpcHxiEG4g.cekHR6qVl08Fkbf0JhAN2c81CMjcrRMDLZwdtffD2ncg.JPEG/KakaoTalk_20261130_112704573.jpg?type=w800",
+        "ordinal": 1,
+        "bytes": 92419,
+        "sha256": "9789e0e8ca0d97b3901b04ad552718942cbea086ae41238cd1b05fed236fc504",
+        "observed": "416-1 소개 사진에서 정면의 붉은 단층은 29번이다. 사진 왼쪽 배경의 3층 황색 벽돌집에서 흰 박공과 3단 난간, 그 우측 창띠와 벽돌 측면을 확인했다. 촬영일과 거리는 미확정이다."
+      }
+    ],
+    "estimatesM": {
+      "balconyLevels": [
+        0.203,
+        3.271,
+        6.339
+      ],
+      "guardTop": 0.943,
+      "brickModule": [
+        0.236,
+        0.087
+      ],
+      "stairWindowRadius": 0.933,
+      "entryHoodDepth": 0.928
+    },
+    "obstacles": [],
+    "obstacleKinds": [],
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "기준표고 55m와 지반 표고 62.3391m를 분리했다. 북측은 기단에서 약 0.06~0.27m 낮은 지표를 따른다.",
+      "limits": "삼각망 기반 추정으로 현장 계단 높이와 출입 문턱의 실측값이 아니다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "mockAudit": {
+        "surface": "frontage_grade 삼각망과 하단 경계 수치 대조",
+        "samples": 2565,
+        "embedRangeM": [
+          0.02143,
+          0.02232
+        ],
+        "blenderChecked": false
+      }
+    },
+    "lot": {
+      "municipalNumber": "429",
+      "buildingCode": "4129010300104160002003021",
+      "originalLot": "갈현동 416-2",
+      "register": "110811077",
+      "unit": "",
+      "heightM": 11.68,
+      "groundM": 62.3391,
+      "floors": 3,
+      "centroidEPSG5186": [
+        198138.829,
+        535440.835
+      ],
+      "footprintM2": 156.929,
+      "currentParcelOverlapPercent": [
+        [
+          "416-2",
+          100.0
+        ]
+      ],
+      "approved": "2003-11-05",
+      "registerLotM2": 330,
+      "parcelM2": 329.97,
+      "limits": "현재 지적도상 필지 면적과 건축물대장 대지면적의 차이를 유지한다. 대장과 도로명주소 및 건물관리번호를 대조했고 재배치하지 않았다.",
+      "sha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail1-23-north",
+          "Ground",
+          [
+            -304.64,
+            711.67,
+            9.502
+          ],
+          [
+            -311.144,
+            698.113,
+            12.14
+          ],
+          25,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "gail1-23-west",
+          "Ground",
+          [
+            -323.55,
+            708.43,
+            9.215
+          ],
+          [
+            -315.16,
+            696.89,
+            12.07
+          ],
+          26,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "gail1-23-rails",
+          "Ground",
+          [
+            -309.017,
+            704.3,
+            8.998
+          ],
+          [
+            -309.2,
+            697.991,
+            11.611
+          ],
+          21,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "gail1-23-east",
+          "Ground",
+          [
+            -295.45,
+            697.51,
+            9.271
+          ],
+          [
+            -304.49,
+            690.71,
+            11.418
+          ],
+          23,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ],
+        [
+          "gail1-23-roof",
+          "Ground",
+          [
+            -300.73,
+            704.74,
+            31.656
+          ],
+          [
+            -311.171,
+            690.835,
+            17.36
+          ],
+          32,
+          [
+            0.52,
+            0.82,
+            1.191
+          ]
+        ]
+      ],
+      "check": [
+        "기존 원점·외곽선·지반·본체·기단·지붕·대장 높이 유지",
+        "지형 경계와 현관 하단, 차도 이격과 보행 충돌 확인",
+        "북측 세 층 난간의 기둥 간격과 3분할 유리, 오른쪽 방범창",
+        "동측 아치와 수평살 네 개·유리블록·차양, 미확인 남측 보존"
+      ]
+    }
+  },
+  "B_11460": {
+    "url": "https://map.kakao.com/?panoid=1211805288&pan=346&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://juso.zzxxccvv.com/a/경기/과천시/가일1로/34",
+    "view": "가일1로 34 남면 차고·상층 창·표지 및 동·북·서 입면도 45~48의 창과 외부 기둥",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "sign": "34",
+    "note": "건물명은 갈현동 410 단독주택이고 표제부 주용도는 제1종근린생활시설이다. 재게시된 대장에 1층 휴게음식점 206.1㎡·주차장 73.6㎡, 2층 단독주택 202.0㎡, 3층 단독주택 71.2㎡로 나뉜다. 남측 10.162m 면에 넓은 나무 차고문과 어두운 외부 계단을, 안으로 들어간 4.914m 면에 목재문·큰 유리·얇은 캐노피를 배치했다. 흰 수평판과 4개의 짧은 절곡면을 따르는 난간을 잇고 상층에서는 왼쪽 높은 복도에서 오른쪽으로 내려간 다음 수평으로 꺾인다. 오른쪽 유리블록은 위 한 줄에 반원 개구 무늬를 두고 아래 두 줄에 사각 유리를 두었다. 가온건축 준공 자료의 네 방향 입면도를 GIS 벽에 대응했다. 남측 상층 두 개구와 현관 기둥의 34, 서면의 가는 창 네 곳, 동면의 1층 긴 유리와 기둥 및 뒤쪽 상층 2열 세로창·수평창, 북쪽 회색 창호와 둥근 흰색 벽을 보완했다.",
+    "limits": "앞쪽 계단과 녹색 차양은 저층 남측 영상을 따른 기존 얕은 투영이다. 2022년 준공 당시 11번 사진의 목재문과 실제 후퇴부, 2층과 3층의 테라스와 외부 계단, 두 지붕과 천창은 별도 체적 교정 전까지 남아 있는 차이다. 현관 34 표지의 부착 높이와 폭은 사진 비례이며 위 목판의 서예와 주변 문자는 넣지 않았다. 북·동·서측 창·기둥의 실제 치수와 내부는 미실측이다. 실내 통행과 역사적 사용 용도를 추정하지 않는다.",
+    "rearEvidence": "가온건축 북면도 47·서면도 48·동면도 46과 홍석규의 01·03 준공사진에서 입면별 개구와 북서쪽 회전부를 확인했다. 그림의 화면비와 외곽에 맞춘 후보로 창의 치수·깊이와 가구 위치는 실측하지 않았다. 거리 영상에서 북쪽 정면은 직접 재확인하지 못했다.",
+    "roofPhoto": "준공사진 01·03·07·40과 단면 42~44에 서로 다른 청록색 앞·뒤 지붕과 그 사이 유리 천창, 계단과 마당이 보인다. 기존 모형의 평지붕·설비 및 상층 본체와 다르다. 지붕과 중정은 별도 형상 교정까지 r1의 Roof_Roof1과 장비·대장 최고높이를 보존한다.",
+    "otherViews": [
+      [
+        "카카오 남측 차고와 계단·녹색 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805288&pan=346&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 출입면과 상층 교차 대조",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=8VWzkIxsb6eqI779110HWQ,354,14,90,0,0,Float"
+      ],
+      [
+        "카카오 동남측 안쪽 꺾임과 유리블록·목재문",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805288&pan=27&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "대장 층별개요와 주용도 재게시. 영업 상태 및 상호 추정에 사용하지 않음",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300104100000"
+      ],
+      [
+        "도로명·지번·사용승인일 대조",
+        "2026-12-16 열람",
+        "https://juso.zzxxccvv.com/a/경기/과천시/가일1로/34"
+      ],
+      [
+        "네이버 위성지도 위치 참조. 옥상 세부 판독 보류",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135166.139,4497637.411,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참조. 입면 근거에 넣지 않음",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495211&urlY=1088718&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소 건물 도형 및 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도 갈현동 410",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "가온건축 장연재 현장 사진·A~C 단면도 및 4면 입면도",
+        "2025-09-29 게시",
+        "https://magazine.brique.co/project/studio-gaon-jangyounjae/"
+      ]
+    ],
+    "photos": [
+      {
+        "bytes": 1073873,
+        "sha256": "9341bc7d6a6de3d416e3b25ef18ee52b330fbec5baed64460138ee0ccd09e734",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-01.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "남동측 사선. 녹색 두 지붕, 중앙 유리 천창, 옥상 계단과 중정, 동측 1층 기둥과 상부 창.",
+        "number": "01",
+        "kind": "photo",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 739943,
+        "sha256": "3438958cedfd88d6b38b7dd592677bf33e0df8902e18d7608af2b057e851b2ad",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-02.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "남면 목재 차고와 흰 테라스, 상부 가로창과 계단식 난간, 녹색 비탈 처마.",
+        "number": "02",
+        "kind": "photo",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 1088139,
+        "sha256": "0d2279bd548ddc6efc0fad4b513643f25f808ebf3075e9eb5c7d2a7298db5518",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-03.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "남서 사선. 서측 저층 가늘고 긴 창, 북서부 둥근 윤곽과 마당.",
+        "number": "03",
+        "kind": "photo",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 873359,
+        "sha256": "e808a1834a4881b7a2be6bdadb2e040cc852828e51897f99484c12ebc2938f30",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-07.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "상공에서 두 지붕, 천창과 비어 있는 중정의 상대 위치. 남측 도로가 사진 상단.",
+        "number": "07",
+        "kind": "photo",
+        "usage": "evidenceOnly"
+      },
+      {
+        "bytes": 922101,
+        "sha256": "37beb90827b3bd6c2a7621aaff29c8ba43c8fb88128ec303bd421cdd0efec6db",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-40.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "둘러진 옥상 데크의 중앙 개방부와 외부 계단, 천창 일부분.",
+        "number": "40",
+        "kind": "photo",
+        "usage": "evidenceOnly"
+      },
+      {
+        "bytes": 751065,
+        "sha256": "393d2862c4f60ba9c215d6538cbcef912c747cf93c29a47ab96c0d81b057d5d1",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-06.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "남동쪽 오목한 모서리의 목재문, 수평창, 높게 꺾이는 난간과 외부 기둥.",
+        "number": "06",
+        "kind": "photo",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 158186,
+        "sha256": "143cd70d5fd3f51282b97e6e0358964f5831f2394e620c8d8a0c489fc3a695da",
+        "url": "https://media.brique.co/2025/09/studio-GAON-42.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "A 단면의 층별 후퇴와 주차공간.",
+        "number": "42",
+        "kind": "section",
+        "usage": "evidenceOnly"
+      },
+      {
+        "bytes": 149808,
+        "sha256": "eb2e29e6a52c5bbff46b16d237b945d4657e1c7b7abeb03d74825b83bef4fc1f",
+        "url": "https://media.brique.co/2025/09/studio-GAON-43.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "B 단면에서 중앙의 빈 공간과 상층의 분리.",
+        "number": "43",
+        "kind": "section",
+        "usage": "evidenceOnly"
+      },
+      {
+        "bytes": 149733,
+        "sha256": "a5266e7ac67bb175439a19c71ce6eb61e76b303876f56a90a5e6166e0f8abaa4",
+        "url": "https://media.brique.co/2025/09/studio-GAON-44.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "C 단면의 동서 입면 높이 구분.",
+        "number": "44",
+        "kind": "section",
+        "usage": "evidenceOnly"
+      },
+      {
+        "bytes": 142016,
+        "sha256": "d142fe43690380b43fdbf13249520fa561cbeba098dc8bd83dface6a75cbdfc4",
+        "url": "https://media.brique.co/2025/09/studio-GAON-45.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "남면도. 차고문 상부 흰 판 뒤 세로창·가로창, 외부 계단.",
+        "number": "45",
+        "kind": "elevation",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 142037,
+        "sha256": "a7d2a2d584dbe5ccc0942fe7eb708573d43f76abcd66a20884f69fbf940c3198",
+        "url": "https://media.brique.co/2025/09/studio-GAON-46.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "동면도. 하부 기둥과 긴 유리창 및 북쪽 두 줄 세로창과 가로창.",
+        "number": "46",
+        "kind": "elevation",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 129021,
+        "sha256": "a8965fe71b636a0a1a751962c82286d32268e644d282bd332702b9d66fc59faa",
+        "url": "https://media.brique.co/2025/09/studio-GAON-47.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "북면도. 좌측 저층 유리와 상부 가로·세로창, 중앙 창과 서쪽 끝의 개구.",
+        "number": "47",
+        "kind": "elevation",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 131270,
+        "sha256": "7c59c05f510654eaa35270065bb33af65f5c7a2fe006cc8bf808a4ae7c076498",
+        "url": "https://media.brique.co/2025/09/studio-GAON-48.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "서면도. 남부 긴 흰 벽의 좁은 세로창 네 곳, 뒤쪽 곡면 외곽.",
+        "number": "48",
+        "kind": "elevation",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 621557,
+        "sha256": "967945c11e2a4a628c25e679c46bdf0a4d55917ae646b4994875b88e30c2cc3d",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-13.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "유리블록과 위쪽 원형 개구부, 흰 계단 난간.",
+        "number": "13",
+        "kind": "photo",
+        "usage": "facadeReference"
+      },
+      {
+        "bytes": 572474,
+        "sha256": "cb02c3635b25c952a08f531e6729bc47f02810c512a12750afcdc17fead46c5a",
+        "url": "https://media.brique.co/2025/09/studio-GAON%C2%A9Seokgyu-Hong-11.jpg",
+        "source": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+        "published": "2025-09-29",
+        "observed": "문 옆 어두운 기둥의 주소 34. 목판 서예체와 하부 작은 문구는 보류.",
+        "number": "11",
+        "kind": "photo",
+        "usage": "facadeReference"
+      }
+    ],
+    "estimatesM": {
+      "garageWidth": 5.977,
+      "canopyDepth": 0.961,
+      "stairLandings": [
+        8.602,
+        6.114
+      ],
+      "guardTop": 0.971,
+      "greenEaveDepth": 1.147
+    },
+    "obstacles": [],
+    "obstacleKinds": [],
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "기준표고 55m와 지반 표고 63.713m를 분리했다. 남측은 기단에서 약 0.32~0.35m, 들어간 우측은 약 0.16~0.23m 아래의 지표를 따른다.",
+      "limits": "삼각망 기반 추정으로 현장 계단 높이와 출입 문턱의 실측값이 아니다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "mockAudit": {
+        "surface": "다시 계산한 비문자 정점과 지표 삼각형. 28mm 이내 표본 개수.",
+        "samples": 1122,
+        "maxEmbedM": 0.022002,
+        "roadClearanceM": 1.45052,
+        "blenderChecked": false
+      }
+    },
+    "lot": {
+      "municipalNumber": "11460",
+      "buildingCode": "4129010300104100000001013",
+      "originalLot": "갈현동 410",
+      "register": "1000000000000000210180",
+      "unit": "주건축물제1동",
+      "heightM": 11.0,
+      "groundM": 63.713,
+      "floors": 3,
+      "centroidEPSG5186": [
+        198084.213,
+        535487.049
+      ],
+      "footprintM2": 330.148,
+      "currentParcelOverlapPercent": [
+        [
+          "410",
+          100.0
+        ]
+      ],
+      "approved": "2022-10-07",
+      "registerLotM2": 496,
+      "parcelM2": 488.17,
+      "limits": "현재 지적도상 필지 면적과 건축물대장 대지면적의 차이를 유지한다. 대장과 도로명주소 및 건물관리번호를 대조했고 재배치하지 않았다.",
+      "sha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail1-34-south",
+          "Ground",
+          [
+            -364.24,
+            721.33,
+            9.914
+          ],
+          [
+            -367.39,
+            724.756,
+            12.052
+          ],
+          15,
+          [
+            0.63,
+            -0.82,
+            1.118
+          ]
+        ],
+        [
+          "gail1-34-wide",
+          "Ground",
+          [
+            -362.674,
+            714.584,
+            10.008
+          ],
+          [
+            -366.713,
+            724.992,
+            13.85
+          ],
+          20,
+          [
+            0.63,
+            -0.82,
+            1.118
+          ]
+        ],
+        [
+          "gail1-34-corner",
+          "Ground",
+          [
+            -356.794,
+            721.559,
+            9.781
+          ],
+          [
+            -362.453,
+            729.733,
+            12.612
+          ],
+          23,
+          [
+            0.63,
+            -0.82,
+            1.118
+          ]
+        ],
+        [
+          "gail1-34-entry",
+          "Ground",
+          [
+            -370.112,
+            719.19,
+            9.757
+          ],
+          [
+            -369.187,
+            724.955,
+            10.733
+          ],
+          24,
+          [
+            0.63,
+            -0.82,
+            1.118
+          ]
+        ],
+        [
+          "gail1-34-roof",
+          "Ground",
+          [
+            -350.66,
+            714.18,
+            35.649
+          ],
+          [
+            -365.79,
+            737.049,
+            18.131
+          ],
+          32,
+          [
+            0.63,
+            -0.82,
+            1.118
+          ]
+        ],
+        [
+          "gail1-34-east",
+          "Ground",
+          [
+            -339.4,
+            735.5,
+            14.2
+          ],
+          [
+            -357.8,
+            739,
+            13.2
+          ],
+          21,
+          [
+            0.98,
+            -0.18,
+            1.25
+          ]
+        ],
+        [
+          "gail1-34-west",
+          "Ground",
+          [
+            -390.2,
+            727.1,
+            13.2
+          ],
+          [
+            -373.8,
+            733,
+            12.8
+          ],
+          22,
+          [
+            -0.93,
+            -0.21,
+            1.31
+          ]
+        ],
+        [
+          "gail1-34-north",
+          "Ground",
+          [
+            -364,
+            765.82,
+            14.5
+          ],
+          [
+            -364,
+            748.25,
+            14.3
+          ],
+          23,
+          [
+            0.21,
+            0.92,
+            1.12
+          ]
+        ]
+      ],
+      "check": [
+        "기존 원점·외곽선·지반·본체·기단·지붕·대장 높이 유지",
+        "지형 경계와 현관 하단, 차도 이격과 보행 충돌 확인",
+        "차고와 외부 계단의 단차와 목제문·오목한 벽의 유리블록 세 줄",
+        "상층 왼쪽 녹색 차양과 우측으로 낮아지는 백색 난간, 뒤편 기존 지붕 보존",
+        "가온건축 도면 45~48과 각 입면의 외곽·창·기둥 위치 대조. 숫자 34 확인 및 실제 천창과 지붕·후퇴부 차이 추적."
+      ]
+    },
+    "identification": {
+      "url": "https://magazine.brique.co/project/studio-gaon-jangyounjae/",
+      "publication": "브리크매거진 장연재 Jangyounjae",
+      "source": "가온건축 Studio GAON",
+      "sha256": "acfdb8f0876c0ad0d9715fe41e225f68c9cb4dac71ce565f65ff529149e5e60d",
+      "date": "2025-09-29",
+      "area": 496.0,
+      "totalArea": 552.88,
+      "buildingArea": 285.83,
+      "floors": 3,
+      "completion": 2022,
+      "finish": "STO",
+      "evidence": "과천시, 496㎡ 대지와 3층 철근콘크리트 구조·2022년 준공, 층별 연면적 합계 약 553㎡, 사진 11 속 34번 표지, 사진 01·02와 거리 영상의 특유한 우측 유리블록·남면 차고와 경사난간 및 북서 곡면이 모두 대응한다. 작품명은 안내 명칭을 바꾸지 않는다."
+    }
+  }
+}

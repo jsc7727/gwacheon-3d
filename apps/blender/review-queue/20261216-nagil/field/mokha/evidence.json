@@ -1,0 +1,219 @@
+{
+  "batch": "20261216-nagil",
+  "date": "2026-12-17",
+  "status": "pending",
+  "approved": false,
+  "applied": false,
+  "blenderChecked": false,
+  "sourceSHA256": {
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/assets/Gwacheon.glb": "6f184e5847198e7278c0681abe246e0699201c7f302f6357379592e9bf1bd55f",
+    "packages/assets/map.json": "010481f4ca08559dd9e948669e4505a1f25956fdf01ad8591be968f615f51ce4",
+    "r1/sources/nagil_mokha.py": "2061b2fab8e7f1ae15bad4ab5b051bed402c842e51806b750950091fdfc9ef1f",
+    "r1/sources/nagil-mokha-review.json": "3b6a701be4a527e5b9b33e82a17c2909e9d99607226a19b77cd1a149b3d520cd",
+    "r1/sources/GwacheonSigns.ttf": "2715d7b3f0712eec7e8ecec7acbd87b79ae12218892d7cce64c88b43abcfef2d",
+    "r1/queue.json": "63bc475c731e7303bbd8fead5c35edf0811aaef5303bd70a4ff8c482f5c27fbd",
+    "r1/B_12473.blend": "c9eed4b1d30905b4bcec037d15bddf76a144c9d84db9147c27addc8720f888f9",
+    "r1/B_13151.blend": "4e08fb8e5404eb891972c48464347f48fa894241809515db39e73806fc0efeeb"
+  },
+  "buildings": {
+    "B_12473": {
+      "geometry": {
+        "lotOutsideM2": 0.0,
+        "lotClearanceM": 0.07361,
+        "guardedBasePoints": 4,
+        "centroidEPSG5186": [
+          198598.023,
+          534550.717
+        ],
+        "titleHeightM": 18.64,
+        "estimatedGradeM": 50.8693,
+        "emittedTopM": 18.419,
+        "numericTrianglesWithoutText": 24465,
+        "requestedLetters": [
+          [
+            "CU",
+            "PearlWhite"
+          ],
+          [
+            "CU",
+            "PearlWhite"
+          ],
+          [
+            "CU",
+            "PearlWhite"
+          ]
+        ],
+        "profile": "nagil_mokha_shop_arch",
+        "unchangedGroups": [
+          "Detail_Violet",
+          "Equipment_Concrete",
+          "Equipment_Frame",
+          "Equipment_Shade",
+          "Equipment_Steel",
+          "Foundation_Stone",
+          "Roof_Roof2",
+          "Sign_Frame"
+        ],
+        "terrainSamples": 517,
+        "relativeGroundRangeM": [
+          -0.166326,
+          -0.06101
+        ],
+        "newProjectionStreetGapM": 1.6834,
+        "intersectingBuildings": [],
+        "sourceSHA256": "cd276cbf284a1139c79969c7eebe17a90e6ce5e13ef10db0ee0eeb09ee0edd27"
+      },
+      "sources": {
+        "checked": "2026-12-17",
+        "usageApprovalReported": "2024-03-18",
+        "repostedAreas432M2": [
+          118.3,
+          121.6,
+          121.6
+        ],
+        "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+        "publicPages": [
+          {
+            "url": "https://heyzip.kr/building/4129010300108410006",
+            "sha256": "5404919ad6f241cce0c06be4671bc64b20bfc64f9bfaa75d11459fea278759b9",
+            "bytes": 69321
+          },
+          {
+            "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/149",
+            "sha256": "a059ab145838e6028c6b8c4f7e3723bb0aa55012967206393f55d8d226312be1",
+            "bytes": 145028
+          },
+          {
+            "url": "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000",
+            "sha256": "4368956bab28669eef81e1bd97e3849c5bdc4bb49d9216ebd092670841d2937d",
+            "bytes": 190259
+          }
+        ],
+        "street": [
+          {
+            "url": "https://map.kakao.com/?panoid=1211808043&pan=221&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "트인 주차면과 점포·보존 간판",
+            "sha256": "522ba3c85a9c20dd1eb04ee4e26f27cbefeba21f311c76412558924af826d5df"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808043&pan=208&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "상층 아치와 수평 두겁 위 돌출부",
+            "sha256": "449b6255199056ede1f9ea956bc22b4a97d06a4d0c23af5ba62fefb41d897dad"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808045&pan=249&tilt=-24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "교차로에서 본 큰 아치와 짧은 보라색 띠",
+            "sha256": "d02d9e5459242b0a8079e2e01534826eb702300fbce950474af9ef9e79cac49a"
+          },
+          {
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,-152,12,80,Float",
+            "month": "2026-04",
+            "scope": "정면 비례와 저층 기둥",
+            "sha256": "2fe9ff8c16082ab4fd5f5a3977abe8bea158fcea87064d45348fb5eea62eb932"
+          }
+        ]
+      }
+    },
+    "B_13151": {
+      "geometry": {
+        "lotOutsideM2": 0.0,
+        "lotClearanceM": 0.70428,
+        "guardedBasePoints": 10,
+        "centroidEPSG5186": [
+          198612.928,
+          534577.782
+        ],
+        "titleHeightM": 15.14,
+        "estimatedGradeM": 51.3432,
+        "emittedTopM": 14.919,
+        "numericTrianglesWithoutText": 12560,
+        "requestedLetters": [
+          [
+            "150",
+            "Frame"
+          ]
+        ],
+        "profile": "nagil_150_bevel",
+        "unchangedGroups": [
+          "Equipment_Concrete",
+          "Equipment_Frame",
+          "Equipment_Shade",
+          "Equipment_Steel",
+          "Foundation_Stone",
+          "Roof_Roof2"
+        ],
+        "terrainSamples": 496,
+        "relativeGroundRangeM": [
+          -0.229378,
+          -0.138828
+        ],
+        "newProjectionStreetGapM": 0.6497,
+        "intersectingBuildings": [],
+        "sourceSHA256": "cd276cbf284a1139c79969c7eebe17a90e6ce5e13ef10db0ee0eeb09ee0edd27"
+      },
+      "sources": {
+        "checked": "2026-12-17",
+        "usageApprovalReported": "2024-11-15",
+        "repostedAreas432M2": [
+          92.8,
+          100.5,
+          124.3
+        ],
+        "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+        "publicPages": [
+          {
+            "url": "https://heyzip.kr/building/4129010300108370007",
+            "sha256": "35941cc30e8e51bfd66b980fcb3aa44ba488bc2170b16e2664a4b47e6e536f57",
+            "bytes": 67286
+          },
+          {
+            "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/150",
+            "sha256": "25f65a13f6c3d7ce635f01d58b7d2e39f70d5873f41f9433376fb79acfa76b39",
+            "bytes": 140559
+          },
+          {
+            "url": "https://www.gccity.go.kr/dept/contents.do?mId=0210040100",
+            "sha256": "10cb24695fedcdf39cb97b73b8014ab9e24c75447516ec123ac7bb71d0f9f976",
+            "bytes": 354507
+          }
+        ],
+        "street": [
+          {
+            "url": "https://map.kakao.com/?panoid=1211808043&pan=15&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "주차 기둥과 상가 유리",
+            "sha256": "d1c2342e2d2982b53d35bf1055094222fcccd6093d9c7355f105c363b97bd04b"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808043&pan=28&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "핀과 최상단 짧은 창",
+            "sha256": "ec09eec2ae1e553ae18a57f3ccd0f6d18c0a17be425b2f3c40b7c93486d031a2"
+          },
+          {
+            "url": "https://map.kakao.com/?panoid=1211808045&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+            "month": "2026-06",
+            "scope": "모따기와 1층 유리 전면·윗층 돌출부",
+            "sha256": "b874757cf9e9df635dc0fdebd0d7621735c68f53fc723099129c586ecc0c14dc"
+          },
+          {
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,28,14,80,Float",
+            "month": "2026-04",
+            "scope": "정면 비례와 저층 기둥",
+            "sha256": "a795e80c37d418906abb3e9f806806d03b90a3ef2b188e199e4fc93cfae7c87a"
+          }
+        ]
+      }
+    }
+  },
+  "candidateSHA256": {
+    "nagil_mokha.py": "cd276cbf284a1139c79969c7eebe17a90e6ce5e13ef10db0ee0eeb09ee0edd27",
+    "nagil-mokha-review.json": "d6bb5828e5855a049e96c2801afbee1b5ee365724724f7ca0e96f1505f0b9bdf"
+  }
+}

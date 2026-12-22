@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>과천지식정보타운 | 거리 외관 대조</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?no-inline">
+  <style>
+    *{box-sizing:border-box}body{margin:0;font:14px/1.55 -apple-system,"Apple SD Gothic Neo",sans-serif;color:#26344a}
+    main{max-width:1480px;padding:32px 4vw;margin:auto}
+    h1{font-size:26px;margin:24px 0 4px;letter-spacing:-.7px}
+    p{margin:6px 0;color:#57657c}a{color:#3c4dc4;text-decoration:none}a:hover{text-decoration:underline}
+    form{display:flex;align-items:center;gap:12px;margin:20px 0 12px;flex-wrap:wrap}
+    form[hidden]{display:none}
+    input,select{font:inherit;padding:9px 12px;border-radius:7px;border:1px solid #cdd5e1;background:white;color:#25354a}
+    input{width:min(310px,100%)}output{margin-left:auto;font-weight:600}
+    .scroll{overflow:auto;max-height:72vh;border:1px solid #e0e6ed;border-radius:10px}
+    table{border-collapse:collapse;width:100%;text-align:left}
+    td,th{padding:11px 13px;border-bottom:1px solid #e8ecf2;white-space:nowrap}
+    th{position:sticky;top:0;background:#f1f4f8;font-weight:600;color:#4f5d74}
+    tr:hover{background:#f8fafd}
+    td:nth-child(2),td:last-child{white-space:normal;word-break:keep-all;min-width:166px}
+    td:last-child{min-width:280px}
+    td:nth-child(2){min-width:212px}
+    td:nth-child(3){white-space:normal;min-width:132px}
+    .conflict{color:#8b4b16;line-height:1.55}
+    summary{cursor:pointer;color:#385293}
+    details{margin-top:5px}
+    details a{display:block}
+    td:first-child{font-variant-numeric:tabular-nums;font-weight:600}
+    .held{color:#955622}.observed{color:#216847}
+    small{display:block;color:#63728c;font-weight:400}
+    @media(max-width:720px){main{padding:16px}h1{font-size:22px}.scroll{max-height:58vh}}
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="관련 페이지"><a href="/">← 과천지식정보타운 3D 지도</a> · <a href="/guide">이용 안내</a> · <a href="/road-review">도로·교차로 검토</a></nav>
+  <h1>과천지식정보타운 건물별 거리 외관 대조</h1>
+  <p id="summary"><!--review-summary--></p>
+  <p>지도 ID로 건물을 열고, 촬영월을 누르면 거리 영상을 볼 수 있습니다. 거리에서 보인 면과 공개 건축 자료를 따로 표시합니다. 가려진 면과 세부 치수는 추정입니다.</p>
+  <p>그랑레브는 지도와 LH 배치도의 동 번호가 다릅니다. ‘현장 701동’, ‘지도 701동’, ‘LH 701동’으로 구분해 찾을 수 있습니다.</p>
+  <form hidden>
+    <input type="search" aria-label="주소, 시설명, 동 번호, 지도 ID로 찾기" placeholder="주소, 시설명, 동 번호, 지도 ID로 찾기">
+    <select aria-label="관찰 범위"><option value="">전체 결과</option><option>양쪽 관찰</option><option>네이버만 관찰</option><option>카카오만 관찰</option><option>식별 보류</option><option>공개 사진·도면</option><option>사진·도면만 반영</option><option>별도 자료 대조</option><option>추가 촬영점</option><option>영상 시점 불일치</option><option>동 번호 불일치</option><option>현장 동 번호 확인</option><option>단지 내 유사 동 참고</option></select>
+    <output></output>
+  </form>
+  <div class="scroll"><table>
+    <thead><tr><th>지도 ID</th><th>주소 · 건물</th><th>관찰 범위</th><th>네이버 거리뷰</th><th>카카오 로드뷰</th><th>관찰 내용 또는 보류 사유</th></tr></thead>
+    <tbody><!--review-body--></tbody>
+  </table></div>
+</main>
+<script type="module">
+import { buildings } from '@gc/assets/map.json'
+import log from '../../packages/gis/street-review.json'
+import library from '../../packages/gis/library-review.json'
+import bori from '../../packages/gis/bori-review.json'
+import idaegam from '../../packages/gis/idaegam-review.json'
+import {matchBuilding} from '@gc/assets/building-label.mjs'
+const photoOnly={...library,...bori,...idaegam}
+const tbody=document.querySelector('tbody')
+const form=document.querySelector('form')
+const entries=[...tbody.rows]
+for(const a of tbody.querySelectorAll('a')){
+  a.target='_blank'
+  a.rel='noopener noreferrer'
+}
+function display(){
+  const q=form.querySelector('input').value
+  const filter=form.querySelector('select').value
+  const visible=[]
+  for(const tr of entries){
+    const id=tr.dataset.key
+    const o=log[id],data=buildings[id]
+    const record=data.architectureReview
+    const doc=photoOnly[id]||(record?.districtStudy&&{...data.observed,...record})
+    if(!matchBuilding(data,id,q))continue
+    if(filter==='추가 촬영점' ? !(o?.recheck||o?.alternative||o?.primary)
+      :filter==='영상 시점 불일치' ? !o?.timeConflict
+      :filter==='동 번호 불일치' ? !record?.unitConflict
+      :filter==='현장 동 번호 확인' ? !(record?.unitConflict&&record.fieldUnit)
+      :filter==='단지 내 유사 동 참고' ? record?.scope!=='complex'
+      :filter==='식별 보류' ? !o||o.apply||photoOnly[id]
+      :filter==='사진·도면만 반영' ? !photoOnly[id]
+      :filter==='별도 자료 대조' ? !!o
+      :filter==='공개 사진·도면' ? !doc : filter && o?.status!==filter)continue
+    visible.push(tr)
+  }
+  tbody.replaceChildren(...visible)
+  form.querySelector('output').textContent=visible.length+'개 도형'
+}
+form.onsubmit=e=>e.preventDefault()
+form.oninput=display
+form.hidden=false
+display()
+</script>
+</body>
+</html>

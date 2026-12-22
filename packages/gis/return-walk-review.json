@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-21",
+  "scope": "김민지 귀가 일과 전용 예시. 동행 보행자나 일반 교통과 횡단을 동시 재생하지 않는다. 일반 길찾기와 공용 모델·격자에는 변경 없음.",
+  "crs": "EPSG:5186, ENU m, origin [198450,534750,55]. Local coordinates in return-walk.json checks.anchors. Runtime places use Three [E,U,-N].",
+  "inputs": {
+    "source/15129910.zip": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+    "source/15129912.zip": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+    "source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "signal-review.json": "c14d8978992973199abcd014282318fba6a7750e81ab79b54380f0d2c7cd8c8a",
+    "generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "../../apps/web/transit/return-service.json": "1d90802c00243089456e9c79da55f72323143e368ee70139bf959d0db7c3127a",
+    "return-walk.json": "08e99ee895f041df62189fc02eeffe0f79cb7ae662cd3940961c471753d67ef1"
+  },
+  "source": [
+    {
+      "name": "과천시 공간정보 교통시설물",
+      "asOf": "2026-02-04",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do",
+      "layer": "TRL_PDCR_AS, TRL_TRSN_PS"
+    },
+    {
+      "name": "과천시 공간정보 도로부속물",
+      "asOf": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do",
+      "layer": "RDL_RDAR_AS, RDL_SWAR_AS, RDL_MDST_AS, RDL_PROT_LS, RDL_OVPS_AS"
+    },
+    {
+      "name": "과천시 공간정보 새주소 도로구간",
+      "asOf": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "layer": "TL_SPRD_MANAGE"
+    },
+    {
+      "name": "비상교육 과천 본사 방문길 안내",
+      "url": "https://visang.com/pageLoad?page_id=%2Fkr%2Fcontact%2Fcontact",
+      "finding": "21072에서 버스 진행방향 약 70m 이동 후 린파밀리에 쪽 약 50m 횡단. 거리와 방향의 독립 대조이며 정확한 단부 좌표 근거로 쓰지 않음."
+    },
+    {
+      "name": "GBIS 경기도 버스정보",
+      "url": "https://www.gbis.go.kr/",
+      "asOf": "2026-12-21",
+      "finding": "노선 220000012, 60→61. 대기점은 모의 승하차 지점. 원래 정류장과 문 위치는 transit-return-review.json 참조."
+    }
+  ],
+  "J07": {
+    "junction": [
+      -161.433,
+      -57.635
+    ],
+    "crossing": 100308,
+    "signal": 100156,
+    "estimate": true,
+    "finding": "시 등록 횡단보도 100308, 신호등 100156, 기존 Road_Cross 도색에 맞춘 동서 동선. 현재 흰 도색의 실제 위치 및 현행 보행 신호 주기는 별도 확인 필요. 인접 100079는 기존 hold 유지.",
+    "caveat": "동측 보행 구간은 날짜가 비어 있는 시 차도면 100557 및 100677 합계 24.06m 중첩. 이 구간은 현재 지상 차도면과 겹치지 않으며 Garden_Walk와 현장 보행 공간을 우선했다. 단절부를 가로지르던 최단 경로 대신 실폭 도로 가장자리를 비켜간다.",
+    "observations": [
+      {
+        "month": "2026-06",
+        "panoId": "1211729157",
+        "pan": 104,
+        "url": "https://map.kakao.com/?panoid=1211729157&pan=104&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "교차로 동쪽 포장과 공사장 가림막, 연석 및 잔디띠로 분리된 차도."
+      },
+      {
+        "month": "2026-06",
+        "panoId": "1211729160",
+        "pan": 155,
+        "url": "https://map.kakao.com/?panoid=1211729160&pan=155&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "건물 사이 넓은 포장면과 차도 경계."
+      },
+      {
+        "month": "2026-06",
+        "panoId": "1211729152",
+        "pan": 117,
+        "url": "https://map.kakao.com/?panoid=1211729152&pan=117&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "5 GATE 앞 보도."
+      }
+    ]
+  },
+  "J09": {
+    "junction": [
+      -274.924,
+      -511.469
+    ],
+    "crossing": null,
+    "estimate": true,
+    "finding": "정류장 간 직선 연결은 보류. 남쪽 J09 북측의 보도 100792와 100793 사이를 연결한다. 대장 횡단면 누락 구간이며 공식 방문 안내와 로드뷰상 존재·방향, 시 보도·차도 실폭, 지장물과 GIS 높이로 정합한 모의 횡단이다. 정확한 단부와 도색 폭·신호 주기·접근성은 미확인.",
+    "observations": [
+      {
+        "month": "2026-06",
+        "panoId": "1211729022",
+        "pan": 11.3,
+        "url": "https://map.kakao.com/?panoid=1211729022&pan=11.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "북쪽 횡단면의 흰색 노면 표시, 양쪽 지주와 북향 차량등."
+      },
+      {
+        "month": "2026-06",
+        "panoId": "1211728605",
+        "pan": 191.6,
+        "url": "https://map.kakao.com/?panoid=1211728605&pan=191.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "남향 시점의 흰색 횡단보도 및 오른쪽 보도 모퉁이."
+      },
+      {
+        "month": "2026-06",
+        "panoId": "1211808743",
+        "pan": 283.1,
+        "url": "https://map.kakao.com/?panoid=1211808743&pan=283.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "과천대로를 건너는 보행자."
+      }
+    ]
+  },
+  "alternatives": "3번 21121·21073은 표지 좌표가 차도비용 48이며, 인근 셀은 각각 집까지 약 272m·303m. 21082는 도보 연결이 있으나 3번의 20→27번 장거리 회차를 요구한다. 6번 역방향 21072의 직접 횡단, 상하부를 잇는 가상의 육교·지하 연결은 사용하지 않았다.",
+  "measurements": {
+    "B_14091-J07E": {
+      "streetAfterSubtractingPavingM": 0.0,
+      "municipalRoadM": {
+        "100557": 19.131,
+        "100677": 4.9289
+      },
+      "municipalPavingM": {
+        "100791": 55.0893,
+        "100795": 13.5917
+      },
+      "municipalCrossingM": {},
+      "modelGardenWalkM": 45.398,
+      "modelPavingM": 68.681,
+      "modelWhiteBarsM": 0.0,
+      "barrierIntersections": []
+    },
+    "J07E-J07W": {
+      "streetAfterSubtractingPavingM": 38.6307,
+      "municipalRoadM": {
+        "100677": 21.1578,
+        "100679": 18.9384
+      },
+      "municipalPavingM": {
+        "100795": 2.0352,
+        "100733": 2.4669
+      },
+      "municipalCrossingM": {
+        "100308": 37.8415
+      },
+      "modelGardenWalkM": 1.4655,
+      "modelPavingM": 4.502,
+      "modelWhiteBarsM": 20.0577,
+      "barrierIntersections": []
+    },
+    "J07W-220000029": {
+      "streetAfterSubtractingPavingM": 0.0,
+      "municipalRoadM": {},
+      "municipalPavingM": {
+        "100733": 14.4164
+      },
+      "municipalCrossingM": {},
+      "modelGardenWalkM": 0.0,
+      "modelPavingM": 14.4164,
+      "modelWhiteBarsM": 0.0,
+      "barrierIntersections": []
+    },
+    "220000082-J09W": {
+      "streetAfterSubtractingPavingM": 0.0,
+      "municipalRoadM": {},
+      "municipalPavingM": {
+        "100792": 69.4574
+      },
+      "municipalCrossingM": {},
+      "modelGardenWalkM": 0.0,
+      "modelPavingM": 69.4574,
+      "modelWhiteBarsM": 0.0,
+      "barrierIntersections": []
+    },
+    "J09W-J09E": {
+      "streetAfterSubtractingPavingM": 42.1034,
+      "municipalRoadM": {
+        "100679": 42.1055
+      },
+      "municipalPavingM": {
+        "100792": 2.5708,
+        "100793": 2.1959
+      },
+      "municipalCrossingM": {},
+      "modelGardenWalkM": 0.0,
+      "modelPavingM": 4.7688,
+      "modelWhiteBarsM": 0.0,
+      "barrierIntersections": []
+    },
+    "J09E-B_12676": {
+      "streetAfterSubtractingPavingM": 0.0,
+      "municipalRoadM": {},
+      "municipalPavingM": {
+        "100793": 64.7993
+      },
+      "municipalCrossingM": {},
+      "modelGardenWalkM": 0.0,
+      "modelPavingM": 64.8014,
+      "modelWhiteBarsM": 0.0,
+      "barrierIntersections": []
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "B_13192": {
+    "view": "이노스피어 동측 중앙 출입구와 과천유스월드 입구, 북동측 계단 및 북측 루버·차량 출입 외장",
+    "scope": "visible",
+    "date": "카카오 2026-06 · 네이버 2026-04 · 과천시 개관 사진 2025-08-29",
+    "url": "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1391&mId=0301140000",
+    "sign": "INNOSPHERE · 과천유스월드 · Gwacheon Youthworld · 청소년이용시설",
+    "note": "동쪽 남단의 넓은 두 흰 기둥과 은빛 핀 6칸을 따라 기존 INNOSPHERE 남색 간판 아래에 밝은 사각 문틀과 반사 양문을 넣었다. 오른쪽 흰 핀의 폭이 넓어지는 구간 뒤로 과천유스월드의 별도 출입구를 구분했다. 과천시 개관 사진의 청록색 글자와 작은 한영 표기, 상부 고정창, 청색 안내 지주와 벤치를 6월 로드뷰의 위치와 대조했다. 북동쪽 2단 계단과 검은 난간, 북측 검은 루버 및 주차장 입구의 그늘을 추가했다. 기존 V자 기둥과 수직 핀, 저층 띠는 유지하고 하단의 어두운 천장과 2층 유리 이음·난간 모서리를 보강했다.",
+    "limits": "출입구 위치와 폭, 창과 핀 수, 기둥 깊이, 계단 방향·단높이와 난간, 지주·벤치의 좌표는 사진 비례에 따른 추정이다. 상층 2~3개 층 단위의 변화는 거리에서 보이지만 각 층의 세로 핀 폭과 이음선은 실측하지 않아 기존 모형을 유지했다. 난간은 투명 유리의 끝선과 고정부 위주로 표현했다. 청록색 글씨의 서체와 표장은 단순화했다. 임시 행사 현수막은 넣지 않았다. 어두운 주차 진입부와 문은 외장 표현이며 실제 출입 가능 여부와 실내·주차 경사로는 미확인이다.",
+    "roofPhoto": "네이버 위성 기존 판독에서 남동쪽 H와 집열판 형상 및 서쪽 낮은 부분을 확인했다. 건축물대장은 철근콘크리트 지붕이다. 옥상 설비, 기존 2층 테라스와 서쪽 후퇴 형상은 보존한다. 위성 촬영일과 기계실 높이는 미확인이다.",
+    "rearEvidence": "북동 모서리에서 보이는 북면을 검은 루버와 주차장 입구까지 반영했다. 북측 나머지 구간과 서측 후면·남측은 기존 유리와 핀을 유지하고 경사에 닿는 기단 마감만 추가했다. 후면 출입문과 실제 창 위치는 확정하지 않았다.",
+    "originalParts": [
+      "B_13192_Sign_Blue"
+    ],
+    "newGlyphs": "용설",
+    "estimatesM": {
+      "podiumTop": 9.776,
+      "mainPortalWidth": 6.616,
+      "mainProjection": 1.451,
+      "youthStationFromSE": 32.108,
+      "youthPortalWidth": 2.594,
+      "benchWidth": 1.737,
+      "stairWidth": 3.28,
+      "upperStepRelativeToBase": 0.051,
+      "lowerStepRelativeToBase": -0.088,
+      "parkingMouthWidth": 7.802
+    },
+    "groundFit": {
+      "basis": "기존 기단 기준과 지표 삼각망을 유지하고, 문·기둥·둘레 벽 하단을 위치별로 샘플링했다. 북서쪽 저층 유리와 지표 높이 차이가 0.57m에 이르는 부분에는 기존 창 밑의 석재 마감을 연장했다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "contact-review.json"
+      ],
+      "limits": "유리창 턱과 실제 출입문을 구분했다. 현장 포장·단차 실측값이 아니며 새 충돌 외곽과 길 안내 확인은 검수 후 진행한다.",
+      "baseEmbedM": 0.022,
+      "sampleMaxSpacingM": 0.15
+    },
+    "gis": {
+      "register": "1000000000000004810323",
+      "address": "과천대로12길 140",
+      "registeredBlock": "지식11-2블록",
+      "height": 73.32,
+      "floors": 15,
+      "groundM": 61.1019,
+      "areaM2": 2939.202,
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "centroid": [
+        199164.795,
+        534989.669
+      ],
+      "sourceRingVertexIds": [
+        5,
+        4,
+        3,
+        9,
+        7
+      ],
+      "sourceRing": [
+        [
+          680.354,
+          218.349
+        ],
+        [
+          749.205,
+          218.3
+        ],
+        [
+          749.217,
+          233.947
+        ],
+        [
+          749.236,
+          260.989
+        ],
+        [
+          680.384,
+          261.038
+        ]
+      ],
+      "overlappingParcels": [
+        {
+          "pnu": "4129010300107870000",
+          "area": 2559.69,
+          "overlap": 71.671
+        },
+        {
+          "pnu": "4129010300107800000",
+          "area": 1066.365,
+          "overlap": 29.853
+        },
+        {
+          "pnu": "4129010300107790000",
+          "area": 1628.081,
+          "overlap": 397.21
+        },
+        {
+          "pnu": "4129010300107780000",
+          "area": 1509.689,
+          "overlap": 511.396
+        },
+        {
+          "pnu": "4129010300107830000",
+          "area": 3346.163,
+          "overlap": 1516.523
+        },
+        {
+          "pnu": "4129010300107770000",
+          "area": 1486.556,
+          "overlap": 412.563
+        }
+      ],
+      "limits": "건물 외곽은 현재 연속지적도 6개 필지와 겹친다. 한 필지의 대지면적으로 재조정하지 않았다.",
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "otherViews": [
+      [
+        "네이버 동쪽 입면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UbAcHAmYfDVb33qWP2d34g,268,25,90,0,0,Float"
+      ],
+      [
+        "동쪽 중앙 출입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 상층 핀 배열",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 남단의 기둥과 반사창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805804&pan=300&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동쪽 계단과 별도 출입부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805796&pan=230&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북벽 V자 지지대와 루버·차량 출입부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805790&pan=242&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 과천 유스월드 시설 위치 공지",
+        "2025-07-04",
+        "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=184702&mId=0301010000&ptIdx=111"
+      ],
+      [
+        "과천시 개관 보도자료와 1층 표기",
+        "2025-08-29",
+        "https://www.gccity.go.kr/portal/newsList/view.do?idx=1391&mId=0301140000"
+      ],
+      [
+        "과천시 개관식 사진의 문틀·문구·청색 지주·벤치",
+        "2025-08-29",
+        "https://www.gccity.go.kr/common/imgView.do?attachId=843a7f1482bf8330f03b96cf6e9509e6ee813c2dedb7de39fda2361ba8d232f7&fileSn=3743fa93046d4584eb9e93f9fe62c66e&mode=origin"
+      ],
+      [
+        "기존 네이버 위성 판독 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14136525.084,4497009.517,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 대조 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=497912&urlY=1087474&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "과천시 연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 새주소건물 도형",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ]
+    ],
+    "referencesSha256": {
+      "https://www.gccity.go.kr/portal/newsList/view.do?idx=1391&mId=0301140000": "12ca666a7ae49b26f7c3d2656619e437a76f01cfef965064af1a6d6b743a25cc",
+      "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=184702&mId=0301010000&ptIdx=111": "7565c2ff443edf80c979865290547358a29221e7dab30f31b8ef8c13e13b0e11",
+      "https://www.gccity.go.kr/common/imgView.do?attachId=843a7f1482bf8330f03b96cf6e9509e6ee813c2dedb7de39fda2361ba8d232f7&fileSn=3743fa93046d4584eb9e93f9fe62c66e&mode=origin": "c3e5474bdcb1e2579c77e39e5a8ca03ab8801dafbcff67bdce0be1785a46ac91"
+    },
+    "obstacles": [
+      [
+        [
+          749.25109,
+          236.33097
+        ],
+        [
+          749.25591,
+          242.95897
+        ],
+        [
+          750.68791,
+          242.95793
+        ],
+        [
+          750.68309,
+          236.32993
+        ]
+      ],
+      [
+        [
+          749.25837,
+          249.10897
+        ],
+        [
+          749.26026,
+          251.70697
+        ],
+        [
+          749.85326,
+          251.70654
+        ],
+        [
+          749.85137,
+          249.10854
+        ]
+      ],
+      [
+        [
+          750.18216,
+          252.9483
+        ],
+        [
+          750.18245,
+          253.3423
+        ],
+        [
+          750.34645,
+          253.34218
+        ],
+        [
+          750.34616,
+          252.94818
+        ]
+      ],
+      [
+        [
+          749.97172,
+          253.71245
+        ],
+        [
+          749.973,
+          255.47445
+        ],
+        [
+          750.53,
+          255.47405
+        ],
+        [
+          750.52872,
+          253.71205
+        ]
+      ],
+      [
+        [
+          749.82698,
+          256.82956
+        ],
+        [
+          749.82936,
+          260.10956
+        ],
+        [
+          751.37136,
+          260.10844
+        ],
+        [
+          751.36898,
+          256.82844
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "동측 중앙 입면의 돌출 문틀",
+      "유스월드 문틀",
+      "안내 지주",
+      "긴 의자",
+      "북동측 계단과 검은 난간"
+    ],
+    "obstacleBasis": "원점 기준 동·북 좌표로 환산한 외장 추정 범위다. 두 문과 계단을 실측 통행구로 연결하지 않는다.",
+    "numericDraft": {
+      "trianglesExcludingLettering": 20518,
+      "areaMinM2": 9.199999999995284e-05,
+      "lowVertices": 1855,
+      "lowEmbedM": 0.022,
+      "maximumNewZM": 9.143,
+      "roadClearanceVerticesM": 8.9668,
+      "neighbourClearanceVerticesM": 8.1623,
+      "labels": [
+        [
+          "INNOSPHERE",
+          "Blue"
+        ],
+        [
+          "과천유스월드",
+          "Teal"
+        ],
+        [
+          "Gwacheon Youthworld",
+          "Graphite"
+        ],
+        [
+          "청소년이용시설",
+          "Graphite"
+        ]
+      ],
+      "frontStripCentreLine": [
+        [
+          752.61,
+          237.18
+        ],
+        [
+          752.61,
+          262.54
+        ]
+      ],
+      "minimumStudyClearanceM": 1.1969,
+      "limits": "현행 GLB의 소유 식재와 신규 외곽 다섯 곳에 대한 수평 이격이다. 전체 보행망 또는 도로 시설물 충돌 검증은 별도다. 기존 생성 함수와 공통 지표 삼각망을 이용한 수치 모의 검사이며 글자 메시는 제외했다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "중앙 기존 남색 글자 보존과 돌출 사각문, 반사 양문 간격",
+        "과천시 사진의 시설명, 영문과 청소년이용시설 작은 글자, 흰 기둥과 고정창",
+        "계단·난간·안내 지주·벤치와 화단 사이의 보행 폭 및 지표 접지",
+        "V자 기둥 보존, 2층 유리 난간과 북면의 검은 루버·차량 진입 음영"
+      ],
+      "views": [
+        [
+          "inno-east-doors",
+          "Ground",
+          [
+            759.221,
+            239.548,
+            7.9373
+          ],
+          [
+            750.527,
+            239.641,
+            8.116
+          ],
+          26,
+          [
+            1,
+            -0.412,
+            1.23
+          ]
+        ],
+        [
+          "inno-youth",
+          "Ground",
+          [
+            753.591,
+            250.38,
+            7.5468
+          ],
+          [
+            749.77,
+            250.412,
+            8.127
+          ],
+          16,
+          [
+            1,
+            0.27,
+            1.1
+          ]
+        ],
+        [
+          "inno-stair",
+          "Ground",
+          [
+            754.358,
+            261.342,
+            7.4464
+          ],
+          [
+            750.034,
+            256.201,
+            7.231
+          ],
+          18,
+          [
+            0.87,
+            0.46,
+            1.28
+          ]
+        ],
+        [
+          "inno-v-brace",
+          "Ground",
+          [
+            770.8,
+            227.2,
+            8.6466
+          ],
+          [
+            749.35,
+            244.7,
+            11.43
+          ],
+          25,
+          [
+            0.96,
+            -0.47,
+            1.39
+          ]
+        ],
+        [
+          "inno-north-screen",
+          "Ground",
+          [
+            746.688,
+            272.8,
+            6.9902
+          ],
+          [
+            733.2,
+            261.35,
+            9.351
+          ],
+          21,
+          [
+            0.48,
+            1,
+            1.34
+          ]
+        ],
+        [
+          "inno-corner",
+          "Ground",
+          [
+            766.4,
+            276.8,
+            13.2
+          ],
+          [
+            738.05,
+            258.46,
+            19.41
+          ],
+          24,
+          [
+            0.7,
+            0.7,
+            1.21
+          ]
+        ]
+      ]
+    }
+  }
+}

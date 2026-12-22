@@ -1,0 +1,106 @@
+{
+  "B_12398": {
+    "scope": "visible",
+    "view": "펜타원 SK VIEW 101동 북면과 동측",
+    "url": "https://map.kakao.com/?panoid=1211729493&pan=175&tilt=-18&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "2026-06 카카오",
+    "note": "북쪽 단부에 흰 바탕과 두 줄의 회색 띠가 있고 그 사이에 수직으로 오목한 유리면과 작은 창이 이어진다. 오른쪽 진회색 코어의 작은 환기창 두 줄, 위쪽 SK VIEW, 저층의 크림색과 금색 핀을 대조했다.",
+    "sign": "SK VIEW",
+    "limits": "기숙사 4개 동의 기존 지도와 15층 56.6m를 유지했다. 저층 층고와 외피 깊이, 대면부·가려진 서측·발코니 난간과 개별 창 분할은 추정이다. 광장의 상호와 점포 글자는 생략했다.",
+    "otherViews": [
+      [
+        "101동 북서 단부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729493&pan=175&tilt=-18&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기숙사 4개 동 중정 쪽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "입주 초기 남서 출입부 사진",
+        "2024-03 게시",
+        "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27"
+      ]
+    ]
+  },
+  "B_12399": {
+    "scope": "complex",
+    "view": "펜타원 SK VIEW 102동 중정 방향",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "2026-06 카카오",
+    "note": "101동 뒤 두 번째 동의 중정 쪽 상층에 밝은 격자와 어두운 코어가 보인다. 개별 창의 간격과 저층 상가 구성은 101동을 참고했다.",
+    "sign": "",
+    "limits": "기숙사 4개 동의 기존 지도와 15층 56.6m를 유지했다. 저층 층고와 외피 깊이, 대면부·가려진 서측·발코니 난간과 개별 창 분할은 추정이다. 광장의 상호와 점포 글자는 생략했다.",
+    "otherViews": [
+      [
+        "101동 북서 단부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729493&pan=175&tilt=-18&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기숙사 4개 동 중정 쪽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "입주 초기 남서 출입부 사진",
+        "2024-03 게시",
+        "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27"
+      ]
+    ]
+  },
+  "B_12400": {
+    "scope": "complex",
+    "view": "펜타원 SK VIEW 103동 중정 방향",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "2026-06 카카오",
+    "note": "좁은 틈 사이로 밝은 수직 프레임과 짙은 측벽이 일부 보인다. 개별 저층부는 식별하지 못해 같은 단지의 반복 입면을 참고했다.",
+    "sign": "",
+    "limits": "기숙사 4개 동의 기존 지도와 15층 56.6m를 유지했다. 저층 층고와 외피 깊이, 대면부·가려진 서측·발코니 난간과 개별 창 분할은 추정이다. 광장의 상호와 점포 글자는 생략했다.",
+    "otherViews": [
+      [
+        "101동 북서 단부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729493&pan=175&tilt=-18&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기숙사 4개 동 중정 쪽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "입주 초기 남서 출입부 사진",
+        "2024-03 게시",
+        "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27"
+      ]
+    ]
+  },
+  "B_12401": {
+    "scope": "visible",
+    "view": "펜타원 SK VIEW 104동 남서측 저층부와 중정 측벽",
+    "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+    "date": "2024-03 게시 · 2026-06 카카오",
+    "note": "남서쪽 단지 입구 사진에 1층 대형 유리창과 적갈색 출입구 띠, 상층 흰 격자와 어두운 입면, 돌출 슬래브가 보인다. 광장 표석은 건물과 분리되어 있어 벽면에 넣지 않았다.",
+    "sign": "",
+    "limits": "기숙사 4개 동의 기존 지도와 15층 56.6m를 유지했다. 저층 층고와 외피 깊이, 대면부·가려진 서측·발코니 난간과 개별 창 분할은 추정이다. 광장의 상호와 점포 글자는 생략했다.",
+    "otherViews": [
+      [
+        "101동 북서 단부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729493&pan=175&tilt=-18&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "기숙사 4개 동 중정 쪽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "입주 초기 남서 출입부 사진",
+        "2024-03 게시",
+        "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27"
+      ]
+    ]
+  }
+}

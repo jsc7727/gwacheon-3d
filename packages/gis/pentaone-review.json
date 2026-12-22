@@ -1,0 +1,408 @@
+{
+  "B_12392": {
+    "sign": "OUT",
+    "scope": "visible",
+    "view": "남측 차량 출구와 동측 상부, G동 사이",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805765&pan=355&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+    "planUnit": "A동",
+    "planFloors": 15,
+    "note": "과천 펜타원 A동. 남쪽 로비 유리와 흰 원기둥, 우측 차로 위 흰 바탕에 짙은 OUT 표지를 두었다. 우측 하부에서 중간까지 돌출한 푸른 유리와 왼쪽의 검은 격자, 상부 8칸을 나누고 동쪽으로 짙은 선을 이었다. G동 사이에는 하부 유리면과 열린 테라스, 위쪽 5칸 유리 연결부를 구분했다.",
+    "limits": "두 동 사이의 하부 5개 층·테라스 1개 층·상부 1개 층은 사진상 층 구분으로 추정했다. 연결부 깊이, 로비 문 위치, 북서쪽 가려진 면과 공조실 개구부도 추정이다. 연결부는 A동 외장에 귀속하며 건축물대장 도형은 그대로 두었다. 보행용 별도 좌표는 지상 유리면의 모델상 투영 범위이다.",
+    "otherViews": [
+      [
+        "남측 차량 출구와 로비",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805765&pan=355&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "A·G동 사이 유리 연결부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805762&pan=0&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 방음벽 위 A·B·C동",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729597&pan=278&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "오각 A·G동 위치",
+        "운영사 안내",
+        "https://ogak.kr/about.html"
+      ],
+      [
+        "시행사 동별 배치와 기준층",
+        "설계 자료",
+        "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14"
+      ],
+      [
+        "A동 기준층 도면",
+        "설계 자료",
+        "https://gtocnd.com/assets/images/sub/drawing_A.jpg"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "GTO C&D 과천펜타원 배치도와 기준층 도면",
+        "url": "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14",
+        "use": "그림 상단이 동쪽, 왼쪽이 북쪽인 배치로 건물 외곽과 각 동을 대조했다. 도면 왼쪽 하단 공조실이 서측 북부로 향한다. 남측 로비와 우측 차량 출구는 거리 영상에서 판독했다."
+      },
+      {
+        "title": "건원건축 과천 펜타원",
+        "url": "https://www.kunwon.com/board/perform.read.php?BBS_GUBUN=1&BBS_IDX=535&SC_LOCAL=&SC_LP=&SC_SUPPLY=&SC_YEAR=&SC_word=&page=1",
+        "use": "설계 설명의 지식산업센터 6개 동과 기숙사 4개 동을 구분했다."
+      },
+      {
+        "title": "과천시 지식10 입주기업 현황",
+        "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+        "use": "과천대로12길 117을 확인했다. 입주사 목록으로 간판을 추정하지 않았다."
+      },
+      {
+        "title": "삼구아이앤씨 2024년 4월호 26~27쪽",
+        "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+        "use": "2024년 2월 사용승인 이후 마당과 저층의 창, 금속 띠, 환기구를 대조했다."
+      }
+    ],
+    "obstacles": [
+      [
+        [
+          727.935,
+          356.895
+        ],
+        [
+          736.349,
+          356.82
+        ],
+        [
+          736.374,
+          359.683
+        ],
+        [
+          727.961,
+          359.758
+        ]
+      ]
+    ]
+  },
+  "B_12393": {
+    "sign": "",
+    "scope": "visible",
+    "view": "동쪽 상부와 서쪽 출입마당 방향",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211729597&pan=278&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+    "planUnit": "B동",
+    "planFloors": 15,
+    "note": "과천 펜타원 B동. 동쪽에서 A동과 C동의 짙은 창틀 사이로 보이는 밝은 세로 날개를 적용했다. 서쪽 마당 사진의 수직 흰 띠, 그 사이의 푸른 유리, 가는 가로선과 저층 유리면의 촘촘한 금속 날개를 반영했다. 서북쪽 요철은 대장 외곽을 따른다.",
+    "limits": "방음벽 아래 동쪽 저층은 가려져 있다. 서쪽 사진의 동 구분은 104동과 뒤편 두 업무동의 순서 및 배치도에 근거한다. 남쪽 출입구 중심, 서북부 그릴, 핀 수·폭과 북측 배색은 추정이다. 마당의 독립 표지 PENTA 1을 건물 간판으로 쓰지 않았다.",
+    "otherViews": [
+      [
+        "동측 방음벽 위 A·B·C동",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729597&pan=278&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "준공 직후 서쪽 마당과 상가 저층",
+        "2024-04 발행",
+        "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27"
+      ],
+      [
+        "남측 차량 출구와 로비",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805765&pan=355&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "시행사 동별 배치와 기준층",
+        "설계 자료",
+        "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14"
+      ],
+      [
+        "B동 기준층 도면",
+        "설계 자료",
+        "https://gtocnd.com/assets/images/sub/drawing_B.jpg"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "GTO C&D 과천펜타원 배치도와 기준층 도면",
+        "url": "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14",
+        "use": "그림 상단이 동쪽, 왼쪽이 북쪽인 배치로 건물 외곽과 각 동을 대조했다. 기준층의 북서 공조실과 계단실, 남쪽의 트인 업무공간을 서쪽 단차에 맞췄다."
+      },
+      {
+        "title": "건원건축 과천 펜타원",
+        "url": "https://www.kunwon.com/board/perform.read.php?BBS_GUBUN=1&BBS_IDX=535&SC_LOCAL=&SC_LP=&SC_SUPPLY=&SC_YEAR=&SC_word=&page=1",
+        "use": "설계 설명의 지식산업센터 6개 동과 기숙사 4개 동을 구분했다."
+      },
+      {
+        "title": "과천시 지식10 입주기업 현황",
+        "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+        "use": "과천대로12길 117을 확인했다. 입주사 목록으로 간판을 추정하지 않았다."
+      },
+      {
+        "title": "삼구아이앤씨 2024년 4월호 26~27쪽",
+        "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+        "use": "2024년 2월 사용승인 이후 마당과 저층의 창, 금속 띠, 환기구를 대조했다."
+      }
+    ],
+    "obstacles": []
+  },
+  "B_12394": {
+    "sign": "",
+    "scope": "visible",
+    "view": "동측 상부와 서쪽 마당 너머 측면",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211729597&pan=278&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+    "planUnit": "C동",
+    "planFloors": 15,
+    "note": "과천 펜타원 C동. 동쪽 방음벽 위로 보이는 짙은 프레임과 준공 직후 서쪽 마당 사진에서 흰 핀 건물 뒤쪽에 보이는 유리 격자를 대조했다. 가는 금속 세로선에 두 층 간격의 굵은 수평선을 겹치고, 서쪽 중정 쪽 저층에 별도의 작은 유리 분할을 넣었다.",
+    "limits": "서쪽 마당 사진의 동 구분은 배치 순서에 의거했다. 동측의 가린 저층, 서쪽 문 위치와 환기구 폭, 남북측의 반복 간격과 색은 추정이다. 입주사 명칭이나 동 문자는 판독되지 않았다.",
+    "otherViews": [
+      [
+        "동측 방음벽 위 A·B·C동",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729597&pan=278&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "준공 직후 서쪽 마당과 상가 저층",
+        "2024-04 발행",
+        "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27"
+      ],
+      [
+        "가온아이 제공 D동과 오른쪽 E동 사진",
+        "2024-10-16 게재",
+        "https://www.mt.co.kr/future/2024/10/16/2024101517184088910"
+      ],
+      [
+        "시행사 동별 배치와 기준층",
+        "설계 자료",
+        "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14"
+      ],
+      [
+        "C동 기준층 도면",
+        "설계 자료",
+        "https://gtocnd.com/assets/images/sub/drawing_C.jpg"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "GTO C&D 과천펜타원 배치도와 기준층 도면",
+        "url": "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14",
+        "use": "그림 상단이 동쪽, 왼쪽이 북쪽인 배치로 건물 외곽과 각 동을 대조했다. 공조실은 도면 하단 왼쪽에 있어 서측 북반부이다. 북쪽 끝 화장실과의 상대 위치를 구분했다."
+      },
+      {
+        "title": "건원건축 과천 펜타원",
+        "url": "https://www.kunwon.com/board/perform.read.php?BBS_GUBUN=1&BBS_IDX=535&SC_LOCAL=&SC_LP=&SC_SUPPLY=&SC_YEAR=&SC_word=&page=1",
+        "use": "설계 설명의 지식산업센터 6개 동과 기숙사 4개 동을 구분했다."
+      },
+      {
+        "title": "과천시 지식10 입주기업 현황",
+        "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+        "use": "과천대로12길 117을 확인했다. 입주사 목록으로 간판을 추정하지 않았다."
+      },
+      {
+        "title": "삼구아이앤씨 2024년 4월호 26~27쪽",
+        "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+        "use": "2024년 2월 사용승인 이후 마당과 저층의 창, 금속 띠, 환기구를 대조했다."
+      }
+    ],
+    "obstacles": []
+  },
+  "B_12395": {
+    "sign": "",
+    "scope": "visible",
+    "view": "동쪽 정면과 남측, 지상 기둥",
+    "date": "2024-10-16",
+    "url": "https://www.mt.co.kr/future/2024/10/16/2024101517184088910",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+    "planUnit": "D동",
+    "planFloors": 15,
+    "note": "과천 펜타원 D동. 가온아이 제공 신사옥 사진의 동측 전면과 남쪽 측면에서 짙은 창과 흰 수직 부재 사이 짧은 가로판이 반 층씩 엇갈린다. 테두리와 아래쪽 수평보, 지상 노출 기둥을 구분하고 기준층 도면의 장변 기둥 배치를 대조했다.",
+    "limits": "사진은 2024년 10월 입주 보도 자료이며 촬영일은 미상이다. 밝은 외장이 석재인지 금속인지 확정하지 않았다. 북측과 서측의 반복 창, 서쪽 중앙 공조실 날개, 중정 출입문 위치는 추정이다. 사진 상단 반사부는 회사 글자로 재현하지 않았다.",
+    "otherViews": [
+      [
+        "가온아이 제공 D동과 오른쪽 E동 사진",
+        "2024-10-16 게재",
+        "https://www.mt.co.kr/future/2024/10/16/2024101517184088910"
+      ],
+      [
+        "가온아이 입주 보도와 제공 사진",
+        "2024-10-16 게재",
+        "https://zdnet.co.kr/view/?no=20241016091705"
+      ],
+      [
+        "시행사 동별 배치와 기준층",
+        "설계 자료",
+        "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14"
+      ],
+      [
+        "D동 기준층 도면",
+        "설계 자료",
+        "https://gtocnd.com/assets/images/sub/drawing_D.jpg"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "GTO C&D 과천펜타원 배치도와 기준층 도면",
+        "url": "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14",
+        "use": "그림 상단이 동쪽, 왼쪽이 북쪽인 배치로 건물 외곽과 각 동을 대조했다. 서쪽 중앙 공조실과 외곽 기둥 4·5개 축을 확인했다. 지상층의 위치와 크기는 사진 비례로 조정했다."
+      },
+      {
+        "title": "건원건축 과천 펜타원",
+        "url": "https://www.kunwon.com/board/perform.read.php?BBS_GUBUN=1&BBS_IDX=535&SC_LOCAL=&SC_LP=&SC_SUPPLY=&SC_YEAR=&SC_word=&page=1",
+        "use": "설계 설명의 지식산업센터 6개 동과 기숙사 4개 동을 구분했다."
+      },
+      {
+        "title": "과천시 지식10 입주기업 현황",
+        "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+        "use": "과천대로12길 117을 확인했다. 입주사 목록으로 간판을 추정하지 않았다."
+      },
+      {
+        "title": "삼구아이앤씨 2024년 4월호 26~27쪽",
+        "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+        "use": "2024년 2월 사용승인 이후 마당과 저층의 창, 금속 띠, 환기구를 대조했다."
+      }
+    ],
+    "obstacles": []
+  },
+  "B_12396": {
+    "sign": "ITCEN",
+    "scope": "visible",
+    "view": "북쪽 상부 돌출부와 동쪽 측면",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211729511&pan=173&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+    "planUnit": "E동",
+    "planFloors": 15,
+    "note": "과천 펜타원 E동. 북측에서 왼쪽 약 45% 구간의 상부에만 유리 상자를 돌출시키고, 하단의 짙은 틈을 뒀다. 오른쪽과 하층은 층별 수평선이 이어진다. 왼쪽 위 흰 로고와 ITCEN 문자를 두 지점에서 확인했다. D동 사진 오른쪽에 보이는 동남 모서리 유리도 대조했다.",
+    "limits": "로고 윤곽, 돌출부 깊이와 시작 높이는 추정이다. 북면 단차를 넘어 서쪽까지 돌출시키지 않았다. 서측 뒤편과 남측 일부, 그릴의 폭, 출입문과 금속판의 실제 재질은 미확인이다.",
+    "otherViews": [
+      [
+        "북면 상부와 하부 리본창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729511&pan=173&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 ITCEN 확대 대조",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729511&pan=196&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 로고 재확인",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729493&pan=173&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "가온아이 제공 D동과 오른쪽 E동 사진",
+        "2024-10-16 게재",
+        "https://www.mt.co.kr/future/2024/10/16/2024101517184088910"
+      ],
+      [
+        "아이티센 E동 입주 보도",
+        "2024-11-05 게재",
+        "https://zdnet.co.kr/view/?no=20241105123649"
+      ],
+      [
+        "시행사 동별 배치와 기준층",
+        "설계 자료",
+        "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14"
+      ],
+      [
+        "E동 기준층 도면",
+        "설계 자료",
+        "https://gtocnd.com/assets/images/sub/drawing_E.jpg"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "GTO C&D 과천펜타원 배치도와 기준층 도면",
+        "url": "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14",
+        "use": "그림 상단이 동쪽, 왼쪽이 북쪽인 배치로 건물 외곽과 각 동을 대조했다. 평면도 오른쪽 아래 계단과 공조실은 서남측에 있다. 북쪽 두 구간의 길이와 단차는 공공 건물 외곽을 따른다."
+      },
+      {
+        "title": "건원건축 과천 펜타원",
+        "url": "https://www.kunwon.com/board/perform.read.php?BBS_GUBUN=1&BBS_IDX=535&SC_LOCAL=&SC_LP=&SC_SUPPLY=&SC_YEAR=&SC_word=&page=1",
+        "use": "설계 설명의 지식산업센터 6개 동과 기숙사 4개 동을 구분했다."
+      },
+      {
+        "title": "과천시 지식10 입주기업 현황",
+        "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+        "use": "과천대로12길 117을 확인했다. 입주사 목록으로 간판을 추정하지 않았다."
+      },
+      {
+        "title": "삼구아이앤씨 2024년 4월호 26~27쪽",
+        "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+        "use": "2024년 2월 사용승인 이후 마당과 저층의 창, 금속 띠, 환기구를 대조했다."
+      }
+    ],
+    "obstacles": []
+  },
+  "B_12397": {
+    "sign": "",
+    "scope": "visible",
+    "view": "남쪽 전면과 서쪽 저층, A동 사이",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805753&pan=0&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+    "planUnit": "G동",
+    "planFloors": 15,
+    "note": "과천 펜타원 G동. 남측의 가는 흰 수직 핀과 우측 7개 안팎의 더 굵은 핀을 구분했다. 남면을 감싸는 큰 사각 프레임, 저층 검은 면의 작은 회백색 사각 무늬, 서쪽의 원기둥과 흰 수평보를 반영했다. 두 동 사이 유리 연결부는 A동에서 한 번만 만든다.",
+    "limits": "상부의 회사명은 판독을 보류했다. 서쪽 상부 창은 시행사 조감도를 참고한 추정이다. 북측 출입문, 공조실 외부 그릴, 동쪽 A동 사이의 가리는 부분과 개방부 깊이도 추정이다. 필로티 안으로 들어갈 수 있도록 충돌선을 열지 않았다.",
+    "otherViews": [
+      [
+        "남측 유리 외장과 사각 테두리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805753&pan=0&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남서쪽 원기둥과 수평보",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805747&pan=6&tilt=5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "A·G동 사이 유리 연결부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805762&pan=0&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "오각 A·G동 위치",
+        "운영사 안내",
+        "https://ogak.kr/about.html"
+      ],
+      [
+        "시행사 동별 배치와 기준층",
+        "설계 자료",
+        "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14"
+      ],
+      [
+        "G동 기준층 도면",
+        "설계 자료",
+        "https://gtocnd.com/assets/images/sub/drawing_G.jpg"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "GTO C&D 과천펜타원 배치도와 기준층 도면",
+        "url": "https://gtocnd.com/pages/business/businessPerformDetail.php?page=1&seq=14",
+        "use": "그림 상단이 동쪽, 왼쪽이 북쪽인 배치로 건물 외곽과 각 동을 대조했다. 기준층 두 업무공간 사이에서 공조실이 북측 중앙을 향한다. 서측과 남쪽의 기둥 간격은 거리 영상에 맞춘 추정이다."
+      },
+      {
+        "title": "건원건축 과천 펜타원",
+        "url": "https://www.kunwon.com/board/perform.read.php?BBS_GUBUN=1&BBS_IDX=535&SC_LOCAL=&SC_LP=&SC_SUPPLY=&SC_YEAR=&SC_word=&page=1",
+        "use": "설계 설명의 지식산업센터 6개 동과 기숙사 4개 동을 구분했다."
+      },
+      {
+        "title": "과천시 지식10 입주기업 현황",
+        "url": "https://www.gccity.go.kr/dept/contents.do?mId=0108020000",
+        "use": "과천대로12길 117을 확인했다. 입주사 목록으로 간판을 추정하지 않았다."
+      },
+      {
+        "title": "삼구아이앤씨 2024년 4월호 26~27쪽",
+        "url": "https://www.samkoo.com/samkoo_upload/attatch/2024/0328/240328131225713.pdf#page=27",
+        "use": "2024년 2월 사용승인 이후 마당과 저층의 창, 금속 띠, 환기구를 대조했다."
+      }
+    ],
+    "obstacles": []
+  }
+}

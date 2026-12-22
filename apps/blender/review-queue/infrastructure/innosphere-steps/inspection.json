@@ -1,0 +1,736 @@
+{
+  "buildingId": "B_13192",
+  "source": "20261216-nagil/baseline",
+  "reviewed": "2026-12-17",
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "blenderChecked": false,
+  "walkApproved": false,
+  "status": "held-for-survey",
+  "origin": [
+    198450,
+    534750
+  ],
+  "crs": "EPSG:5186",
+  "datumM": 55,
+  "groundM": 61.1019,
+  "observed": {
+    "panorama": "1211805796",
+    "query": [
+      768.5,
+      258.5
+    ],
+    "cameraXY": [
+      769.6,
+      256.8
+    ],
+    "bandsByThreshold": {
+      "80": [
+        [
+          409,
+          412
+        ],
+        [
+          415,
+          418
+        ],
+        [
+          421,
+          424
+        ],
+        [
+          431,
+          436
+        ],
+        [
+          439,
+          444
+        ],
+        [
+          448,
+          453
+        ],
+        [
+          457,
+          462
+        ],
+        [
+          467,
+          472
+        ],
+        [
+          477,
+          483
+        ],
+        [
+          489,
+          494
+        ],
+        [
+          501,
+          507
+        ],
+        [
+          515,
+          519
+        ]
+      ],
+      "90": [
+        [
+          409,
+          412
+        ],
+        [
+          415,
+          418
+        ],
+        [
+          421,
+          424
+        ],
+        [
+          431,
+          436
+        ],
+        [
+          439,
+          444
+        ],
+        [
+          447,
+          453
+        ],
+        [
+          456,
+          462
+        ],
+        [
+          467,
+          472
+        ],
+        [
+          477,
+          483
+        ],
+        [
+          489,
+          494
+        ],
+        [
+          500,
+          507
+        ],
+        [
+          515,
+          519
+        ]
+      ],
+      "100": [
+        [
+          409,
+          412
+        ],
+        [
+          414,
+          418
+        ],
+        [
+          420,
+          424
+        ],
+        [
+          431,
+          436
+        ],
+        [
+          439,
+          444
+        ],
+        [
+          447,
+          453
+        ],
+        [
+          456,
+          462
+        ],
+        [
+          466,
+          472
+        ],
+        [
+          477,
+          483
+        ],
+        [
+          489,
+          494
+        ],
+        [
+          500,
+          507
+        ],
+        [
+          515,
+          519
+        ]
+      ],
+      "110": [
+        [
+          409,
+          412
+        ],
+        [
+          414,
+          418
+        ],
+        [
+          420,
+          424
+        ],
+        [
+          431,
+          436
+        ],
+        [
+          439,
+          444
+        ],
+        [
+          447,
+          453
+        ],
+        [
+          456,
+          462
+        ],
+        [
+          466,
+          472
+        ],
+        [
+          477,
+          483
+        ],
+        [
+          489,
+          495
+        ],
+        [
+          500,
+          508
+        ],
+        [
+          514,
+          519
+        ]
+      ]
+    },
+    "upperBands": 3,
+    "lowerBands": 9,
+    "railLines": 4,
+    "focalPixels": {
+      "zoom0": 362.0,
+      "zoom1": 424.5
+    },
+    "angularFitRmsDeg": 0.6608821,
+    "depthRatio": 1.5588367,
+    "widthPerDepth": 1.0469926,
+    "risePerDepth": 0.2687412
+  },
+  "existing": {
+    "groundRelativeM": [
+      -0.2754529,
+      -0.2848958,
+      -0.2761037,
+      -0.2672952
+    ],
+    "treadLevels": [
+      -0.117,
+      -0.088,
+      0.022,
+      0.051
+    ],
+    "stairRing": [
+      [
+        749.82698,
+        256.82956
+      ],
+      [
+        749.82936,
+        260.10956
+      ],
+      [
+        751.37136,
+        260.10844
+      ],
+      [
+        751.36898,
+        256.82844
+      ]
+    ],
+    "stairWallHausdorffM": 0.0005685,
+    "start": [
+      780.5,
+      224.5,
+      297.7
+    ],
+    "goal": [
+      780.5,
+      224.5
+    ],
+    "planterBounds": [
+      754.195,
+      243.669,
+      759.595,
+      256.369
+    ],
+    "pedestrianLane": [
+      [
+        758.249,
+        298.483
+      ],
+      [
+        759.921,
+        257.785
+      ]
+    ],
+    "sectionN": 256.8,
+    "roadEdgeE": 760.4816082,
+    "plazaEndE": 752.7330583,
+    "gardenWalkStartE": 758.279507,
+    "gapFromOldStairToWalkM": 6.908147,
+    "nearestActiveControl": [
+      20150116,
+      797.844,
+      638.933,
+      57.6500015,
+      "20090701"
+    ],
+    "controlDistanceM": 381.6644515,
+    "surfaceProfile": [
+      {
+        "e": 749.5,
+        "visibleM": 60.8263596,
+        "walkBaseM": 60.88847,
+        "gridCost": 0
+      },
+      {
+        "e": 750.0,
+        "visibleM": 60.826588,
+        "walkBaseM": 60.88872,
+        "gridCost": 0
+      },
+      {
+        "e": 750.5,
+        "visibleM": 60.8295376,
+        "walkBaseM": 60.89167,
+        "gridCost": 0
+      },
+      {
+        "e": 751.0,
+        "visibleM": 60.8324872,
+        "walkBaseM": 60.89462,
+        "gridCost": 0
+      },
+      {
+        "e": 751.5,
+        "visibleM": 60.8354373,
+        "walkBaseM": 60.89757,
+        "gridCost": 0
+      },
+      {
+        "e": 752.0,
+        "visibleM": 60.8383876,
+        "walkBaseM": 60.90052,
+        "gridCost": 3
+      },
+      {
+        "e": 752.5,
+        "visibleM": 60.8413379,
+        "walkBaseM": 60.90347,
+        "gridCost": 3
+      },
+      {
+        "e": 753.0,
+        "visibleM": 60.8072878,
+        "walkBaseM": 60.90642,
+        "gridCost": 0
+      },
+      {
+        "e": 753.5,
+        "visibleM": 60.8102377,
+        "walkBaseM": 60.90937,
+        "gridCost": 0
+      },
+      {
+        "e": 754.0,
+        "visibleM": 60.8131876,
+        "walkBaseM": 60.91232,
+        "gridCost": 0
+      },
+      {
+        "e": 754.5,
+        "visibleM": 60.8161375,
+        "walkBaseM": 60.91527,
+        "gridCost": 0
+      },
+      {
+        "e": 755.0,
+        "visibleM": 60.8190874,
+        "walkBaseM": 60.91822,
+        "gridCost": 0
+      },
+      {
+        "e": 755.5,
+        "visibleM": 60.8220372,
+        "walkBaseM": 60.92117,
+        "gridCost": 0
+      },
+      {
+        "e": 756.0,
+        "visibleM": 60.8249871,
+        "walkBaseM": 60.92412,
+        "gridCost": 0
+      },
+      {
+        "e": 756.5,
+        "visibleM": 60.827937,
+        "walkBaseM": 60.92707,
+        "gridCost": 0
+      },
+      {
+        "e": 757.0,
+        "visibleM": 60.8344748,
+        "walkBaseM": 60.9336,
+        "gridCost": 0
+      },
+      {
+        "e": 757.5,
+        "visibleM": 60.846395,
+        "walkBaseM": 60.9455,
+        "gridCost": 0
+      },
+      {
+        "e": 758.0,
+        "visibleM": 60.8583152,
+        "walkBaseM": 60.9574,
+        "gridCost": 0
+      },
+      {
+        "e": 758.5,
+        "visibleM": 60.917234,
+        "walkBaseM": 60.9693,
+        "gridCost": 0
+      },
+      {
+        "e": 759.0,
+        "visibleM": 60.9291546,
+        "walkBaseM": 60.9812,
+        "gridCost": 0
+      },
+      {
+        "e": 759.5,
+        "visibleM": 60.9410752,
+        "walkBaseM": 60.9931,
+        "gridCost": 0
+      },
+      {
+        "e": 760.0,
+        "visibleM": 60.9529959,
+        "walkBaseM": 61.005,
+        "gridCost": 0
+      },
+      {
+        "e": 760.5,
+        "visibleM": 61.0086398,
+        "walkBaseM": 61.01765,
+        "gridCost": 0
+      },
+      {
+        "e": 761.0,
+        "visibleM": 61.0002871,
+        "walkBaseM": 61.0303,
+        "gridCost": 48
+      },
+      {
+        "e": 761.5,
+        "visibleM": 61.0129318,
+        "walkBaseM": 61.04295,
+        "gridCost": 48
+      },
+      {
+        "e": 762.0,
+        "visibleM": 61.0255766,
+        "walkBaseM": 61.0556,
+        "gridCost": 48
+      },
+      {
+        "e": 762.5,
+        "visibleM": 61.0382213,
+        "walkBaseM": 61.06825,
+        "gridCost": 48
+      },
+      {
+        "e": 763.0,
+        "visibleM": 61.0508661,
+        "walkBaseM": 61.0809,
+        "gridCost": 48
+      },
+      {
+        "e": 763.5,
+        "visibleM": 61.0635108,
+        "walkBaseM": 61.09355,
+        "gridCost": 48
+      },
+      {
+        "e": 764.0,
+        "visibleM": 61.0761556,
+        "walkBaseM": 61.1062,
+        "gridCost": 48
+      },
+      {
+        "e": 764.5,
+        "visibleM": 61.0888003,
+        "walkBaseM": 61.11885,
+        "gridCost": 48
+      },
+      {
+        "e": 765.0,
+        "visibleM": 61.101445,
+        "walkBaseM": 61.1315,
+        "gridCost": 48
+      },
+      {
+        "e": 765.5,
+        "visibleM": 61.1140898,
+        "walkBaseM": 61.14415,
+        "gridCost": 48
+      },
+      {
+        "e": 766.0,
+        "visibleM": 61.1267345,
+        "walkBaseM": 61.1568,
+        "gridCost": 48
+      },
+      {
+        "e": 766.5,
+        "visibleM": 61.1393793,
+        "walkBaseM": 61.16945,
+        "gridCost": 48
+      },
+      {
+        "e": 767.0,
+        "visibleM": 61.1525022,
+        "walkBaseM": 61.18258,
+        "gridCost": 48
+      },
+      {
+        "e": 767.5,
+        "visibleM": 61.1663425,
+        "walkBaseM": 61.19643,
+        "gridCost": 48
+      },
+      {
+        "e": 768.0,
+        "visibleM": 61.1801828,
+        "walkBaseM": 61.21028,
+        "gridCost": 0
+      },
+      {
+        "e": 768.5,
+        "visibleM": 61.194023,
+        "walkBaseM": 61.22413,
+        "gridCost": 0
+      },
+      {
+        "e": 769.0,
+        "visibleM": 61.2108621,
+        "walkBaseM": 61.23798,
+        "gridCost": 0
+      },
+      {
+        "e": 769.5,
+        "visibleM": 61.2217036,
+        "walkBaseM": 61.25183,
+        "gridCost": 0
+      },
+      {
+        "e": 770.0,
+        "visibleM": 61.2355438,
+        "walkBaseM": 61.26568,
+        "gridCost": 48
+      },
+      {
+        "e": 770.5,
+        "visibleM": 61.2498938,
+        "walkBaseM": 61.28003,
+        "gridCost": 48
+      }
+    ]
+  },
+  "scenarios": {
+    "gardenWalkInnerEdge": {
+      "footE": 758.279507,
+      "topE": 751.9532005,
+      "northBounds": [
+        250.7308566,
+        262.5833292
+      ],
+      "widthM": 11.8524725,
+      "runM": 6.3263065,
+      "impliedRiseM": 3.0422823,
+      "risePerBandM": 0.2535235,
+      "relativeGroundM": [
+        -0.1153562,
+        -0.1899227,
+        -0.2754646
+      ],
+      "availableToExistingTopM": 0.2409227,
+      "deltaToExistingTopM": 2.8013596,
+      "planterOverlapM2": 23.0290361,
+      "roadOverlapM2": 0.0,
+      "gardenWalkOverlapM2": 0.6868506,
+      "oldStairOverlapM2": 0.0,
+      "intersectsPedestrianLane": false,
+      "nearestLaneGapM": 1.4431454,
+      "walkableCentres": 42,
+      "proposedClosures094M": 63,
+      "goalDistanceM": 34.3774366
+    },
+    "carriagewayEdge": {
+      "footE": 760.4816082,
+      "topE": 755.3859166,
+      "northBounds": [
+        251.9114472,
+        261.4583361
+      ],
+      "widthM": 9.5468889,
+      "runM": 5.0956916,
+      "impliedRiseM": 2.4504871,
+      "risePerBandM": 0.2042073,
+      "relativeGroundM": [
+        -0.0388033,
+        -0.0937255,
+        -0.1879317
+      ],
+      "availableToExistingTopM": 0.1447255,
+      "deltaToExistingTopM": 2.3057617,
+      "planterOverlapM2": 18.7622115,
+      "roadOverlapM2": 0.4456411,
+      "gardenWalkOverlapM2": 20.5336319,
+      "oldStairOverlapM2": 0.0,
+      "intersectsPedestrianLane": true,
+      "nearestLaneGapM": 0.0,
+      "walkableCentres": 20,
+      "proposedClosures094M": 35,
+      "goalDistanceM": 33.9429441
+    },
+    "plazaOuterEdgeAtTop": {
+      "footE": 758.7797889,
+      "topE": 752.7330583,
+      "northBounds": [
+        250.9990678,
+        262.3277489
+      ],
+      "widthM": 11.3286811,
+      "runM": 6.0467306,
+      "impliedRiseM": 2.907836,
+      "risePerBandM": 0.2423197,
+      "relativeGroundM": [
+        -0.0618022,
+        -0.1779955,
+        -0.2673368
+      ],
+      "availableToExistingTopM": 0.2289955,
+      "deltaToExistingTopM": 2.6788405,
+      "planterOverlapM2": 24.6200056,
+      "roadOverlapM2": 0.0,
+      "gardenWalkOverlapM2": 5.6039803,
+      "oldStairOverlapM2": 0.0,
+      "intersectsPedestrianLane": false,
+      "nearestLaneGapM": 0.9537763,
+      "walkableCentres": 30,
+      "proposedClosures094M": 55,
+      "goalDistanceM": 34.2632188
+    },
+    "matchOldWidth": {
+      "footE": 766.4672176,
+      "topE": 764.716504,
+      "northBounds": [
+        255.1204525,
+        258.4004525
+      ],
+      "widthM": 3.28,
+      "runM": 1.7507136,
+      "impliedRiseM": 0.8419075,
+      "risePerBandM": 0.070159,
+      "relativeGroundM": [
+        0.07351,
+        0.0366502,
+        0.0045948
+      ],
+      "availableToExistingTopM": 0.0143498,
+      "deltaToExistingTopM": 0.8275578,
+      "planterOverlapM2": 0.0,
+      "roadOverlapM2": 5.7423407,
+      "gardenWalkOverlapM2": 0.0,
+      "oldStairOverlapM2": 0.0,
+      "intersectsPedestrianLane": false,
+      "nearestLaneGapM": 4.795504,
+      "walkableCentres": 3,
+      "proposedClosures094M": 15,
+      "goalDistanceM": 33.6828012
+    }
+  },
+  "sensitivity": {
+    "footE": 758.279507,
+    "cases": 81,
+    "ranges": {
+      "apparentRiseM": [
+        2.3998363,
+        3.783125
+      ],
+      "widthM": [
+        9.760165,
+        14.4760031
+      ],
+      "runM": [
+        5.5432164,
+        7.1114018
+      ],
+      "planterOverlapM2": [
+        14.5611466,
+        32.614119
+      ],
+      "blockedFreeCentres": [
+        40.0,
+        86.0
+      ]
+    }
+  },
+  "inputsSHA256": {
+    "apps/blender/review-queue/20261216-nagil/baseline/Gwacheon.glb": "67a541ce57b3bce5bfaa3e1428f5a8814877e23c6916842a50b0c7ceabd18273",
+    "apps/blender/review-queue/20261216-nagil/baseline/map.json": "0296fe2f765824a7a8dfc63f725fe8d3233ee63976d3749ddc523c91bee53a78",
+    "apps/blender/review-queue/20261216-nagil/baseline/walk-grid.bin": "039cd93fb68607d693c28d9e7b9754754f751e5ebe8c02685d13bb343e2d872d",
+    "apps/blender/review-queue/20261216-nagil/baseline/walk.json": "a996be2aec586728f2d329f86a3fb6ec50c7b9bbdc66b9bff35c8553a8f3412f",
+    "apps/blender/review-queue/20261216-nagil/baseline/stops.json": "99d838a3f871742b9886deb630842e2c426cf75c88cb515793bac928c657aa22",
+    "apps/blender/review-queue/20261216-nagil/baseline/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "apps/blender/review-queue/20261216-nagil/baseline/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "apps/blender/review-queue/20261216-nagil/baseline/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "apps/blender/review-queue/20261216-nagil/baseline/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "apps/blender/review-queue/20261216-avenue/r2/decisions/B_13192.json": "7ec94608a5573f377969210c2c000d6468359141d5991412bc2b68e4d1817836",
+    "apps/blender/review-queue/20261216-avenue/r2/sources/innosphere-details-review.json": "11846acf7f07fe12c4ff4ed076dcdd2f05a05514fe4f431c13979d1e2c5cbf36",
+    "apps/blender/review-queue/20261216-avenue/r2/renders/B_13192/inno-stair.png": "5b2422bb4fa8828970c31ff84c0a8374785cbeb9bec81f5f955c609c3e8c958e",
+    "apps/blender/review-queue/20261216-avenue/r2/sources/innosphere_front.py": "c9328843161ae693f4700596071b220ed209f35ded1e6178b88f7b7ab1f68909",
+    "packages/gis/innosphere-crossing-review.json": "e87877bddb6103e13d45d2f20a7b3268d6bd7bd00cbfcb87805b19258ae10d8b",
+    "packages/gis/source/terrain.json": "cb7e761f2f1d71542672d89ad5383fbed7ebfd850f6bedaa0b9c79a6d0fa5b6d",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/walk.py": "90295958b0918213c803182fb892b99e6bfcc6c6fddfb76d8940b781e1427f1c",
+    "packages/gis/navigation.py": "37cfb5e6d37e0b293b01cbdd833d958ae027e76aa97dfb8d88e1c1ea899551a8",
+    "packages/gis/terrain.py": "dc648ba8d48ae4d18fbf54ba036238e7559064b1ca4a86ed577d797974392912",
+    "apps/blender/review-queue/infrastructure/innosphere-steps/observations.json": "b5d98717cded85011775a7409243b1f72988d16ed9a3ff154a537ac6d5239db5",
+    "apps/blender/review-queue/infrastructure/innosphere-steps/check.py": "d8ddf719c40b4842c9e91160299c08583f4e95c00714b62df0263411bbf27efa"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "B_13275": {
+    "view": "북동쪽 미색 긴 벽돌과 필로티 측 아치, 남서쪽 붉은 벽돌·비블리오필 유리 점포와 차양",
+    "date": "2026-04 네이버 · 2026-06 카카오 · 2026-09·11 공개 사진",
+    "scope": "visible",
+    "url": "https://blog.naver.com/gccity_blog/224498497962",
+    "addressSource": "https://findby.co.kr/details/13824-412904860662-st-6757879426a40001018b782e",
+    "sign": "155 · BIBLIOPHILE · BOOK STORE & CAFE",
+    "note": "과천시가 11월 공개한 155 표지와 녹색 차양, 9월 인접 점포가 보이는 사진을 대조했다. 지도상 841-4를 오른쪽에 두는 긴 면이 남서쪽임을 확인해 북동쪽 흰 벽돌과 남서쪽 붉은 벽돌을 분리했다. 두 점포 면의 길이는 지도에서 약 7.89m와 9.76m다. 검은 격자창 4칸과 손잡이, 아치 곡선·벽부등과 상층 비대칭 창을 보완했다.",
+    "limits": "흰 벽의 155는 거리 기록, 붉은 벽의 155는 11월 사진을 따랐다. 점포 차양과 실외 진열은 촬영 시점에 따라 달라져 최근 사진의 차양만 표현했다. 이웃과 겹친 1211808032 시야는 보류했다. 박공은 처마선과 창으로만 표현하고 대장상 철근콘크리트 지붕의 실제 경사와 형태는 미확인이다. 형상과 창 높이·차양 깊이·마감 색 및 서체는 추정이다. 실내와 실제 영업 여부, 진출입 가능성은 확인하지 않았다.",
+    "rearEvidence": "남서쪽 1층과 상층 전면 일부는 과천시 기자단 사진을 대조했다. 좌우 측벽과 가려진 후면의 개구부는 기존 추정이다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "대장 높이와 기존 기단을 유지하고 창과 문틀 하부를 15cm 이하로 나눠 표면 높이를 구했다.",
+      "limits": "기준 표고 55m의 추정 삼각망을 사용했다. 실제 문턱 표고와 시공 치수는 미확인이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "estimatesM": {
+      "doorHead": 2.336,
+      "awningOut": 0.49,
+      "shopArchRadius": 0.906,
+      "streetArchRadius": 1.053
+    },
+    "otherViews": [
+      [
+        "기존 네이버 거리뷰 북동면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=eC658hJqoZ8zh1hxqA1mXQ,208,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 도로면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=207&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 상층부와 박공",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808036&pan=207&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "새주소건물 외곽과 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도 갈현동 841-3",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 기자단의 155번지 카페 전면, 상부 붉은 벽돌, 왼쪽 유리 아치와 오른쪽 점포",
+        "2026. 11. 30. 게시",
+        "https://blog.naver.com/gccity_blog/224498497962"
+      ],
+      [
+        "청록 차양과 상호, 유리 격자, 우측 155 번호",
+        "2026. 11. 30. 게시",
+        "https://blog.naver.com/gccity_blog/224498497962"
+      ],
+      [
+        "쇼윈도 왼쪽 아치·벽등과 오른쪽 이웃의 FIND U, 당시에는 차양이 보이지 않음",
+        "2026. 9. 1. 게시",
+        "https://blog.naver.com/mklmkl1/224395978846"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://blog.naver.com/gccity_blog/224498497962",
+        "published": "2026. 11. 30.",
+        "imageNumber": 3,
+        "observed": "과천시 기자단의 155번지 카페 전면, 상부 붉은 벽돌, 왼쪽 유리 아치와 오른쪽 점포",
+        "bytes": 69213,
+        "sha256": "9eb13368c2c5a8905060945d2d9912e779e987d0fdfa41cfe8584b9141e43052"
+      },
+      {
+        "url": "https://blog.naver.com/gccity_blog/224498497962",
+        "published": "2026. 11. 30.",
+        "imageNumber": 4,
+        "observed": "청록 차양과 상호, 유리 격자, 우측 155 번호",
+        "bytes": 141566,
+        "sha256": "71e5de5596a3cf85eab968b28c7006be5a1c9c2f27389c430bac194bdd1e80c6"
+      },
+      {
+        "url": "https://blog.naver.com/mklmkl1/224395978846",
+        "published": "2026. 9. 1.",
+        "imageNumber": 1,
+        "observed": "쇼윈도 왼쪽 아치·벽등과 오른쪽 이웃의 FIND U, 당시에는 차양이 보이지 않음",
+        "bytes": 224304,
+        "sha256": "f54a6eb408f8e3a7a41b0f7c783a56ee7dfcfb991b12c17126e8d9f592671122"
+      }
+    ],
+    "obstacles": [],
+    "parcel": {
+      "pnu": "4129010300108410003",
+      "register": "1000000000000004921413",
+      "heightM": 16.3,
+      "groundM": 51.0956
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "rossa-ne",
+          "Ground",
+          [
+            124.31,
+            -167.62,
+            1.17
+          ],
+          [
+            121.731,
+            -173.29,
+            0.05
+          ],
+          17,
+          [
+            0.41,
+            0.87,
+            1.26
+          ]
+        ],
+        [
+          "rossa-sw",
+          "Ground",
+          [
+            108.4,
+            -196.07,
+            -0.12
+          ],
+          [
+            112.22,
+            -188.95,
+            0.46
+          ],
+          20,
+          [
+            -0.511,
+            -0.856,
+            1.41
+          ]
+        ],
+        [
+          "rossa-awning",
+          "Ground",
+          [
+            110.04,
+            -193.31,
+            -2.21
+          ],
+          [
+            112.91,
+            -189.22,
+            -1.92
+          ],
+          20,
+          [
+            -0.48,
+            -0.92,
+            1.32
+          ]
+        ]
+      ],
+      "check": [
+        "북동면 아치와 155 표지, 상부 막힘 구간과 작은 창",
+        "남서면 155, 녹색 차양과 양쪽 글자, 점포문·벽등과 지면 접촉",
+        "상층 박공선이 기존 평지붕을 넘지 않는지 점검"
+      ]
+    }
+  },
+  "B_13071": {
+    "view": "북동쪽 차콜·흰색 벽돌과 박공 아래 작은 창, 남서쪽 1층 인접 점포와 돌출 간판",
+    "date": "2026-04 네이버 · 2026-06 카카오 · 2026-02·09 방문 사진",
+    "scope": "visible",
+    "url": "https://blog.naver.com/tytywr/224172439678",
+    "addressSource": "https://findby.co.kr/details/13824-412904860662-st-67049fb46ef91393292f4f08",
+    "sign": "CENTAURI · FIND U · HAIR · Doremi Cat",
+    "note": "6월에 보이는 CENTAURI와 자주갈색 차양 아래의 점포·필로티를 북동쪽으로, 남서쪽을 파인드유와 도레미캣으로 구분했다. 남서측 약 10.11m의 지도상 벽에 상가 2개와 양쪽 창·출입문, 색이 다른 벽돌·전선관·돌출 간판을 맞췄다. 평면을 분리한 기단의 43.8cm 꺾임과 최고점 14.6m는 유지했다. 기존 북동쪽 출발점에서는 B_13311이 가로막아 남서쪽 두 점포가 보이는 보행 칸으로 시점을 옮겼다. 2026년 4월 네이버에서 북동측 어두운 차양 위 밝은 Do:remiCat 계열 표식과 왼쪽 기둥의 153을 확인했다. 추가 글꼴과 구두점은 보류했다. 2026년 4월 네이버 dE05TVRivQTGOpA-7I_djw와 6월 카카오 1211808038에서 확인한 어두운 회색 가로줄 외장, 북동측 3층 밝은 띠, 갈색 차양과 앞쪽 늘어진 부분의 CENTAURI 글자 위치를 재대조했다. 9월 방문 사진의 남서쪽 미용실 출입문 위 얇은 차양과 대각 지지선, 그 위 흰 배관을 구분했다.",
+    "limits": "북동면 왼쪽의 흐린 영문은 생략했다. 남서면의 FIND U HAIR는 방문 사진을, 도레미캣은 인접 점포의 글자·주소를 참고했다. 글자 대소문자와 자간·음영은 근사했다. 지붕은 기존 단면을 유지하며 외장 상단이 생성된 경사면을 따라간다. 형상과 창 높이·차양 깊이·마감 색 및 서체는 추정이다. 실내와 실제 영업 여부, 진출입 가능성은 확인하지 않았다. 이쪽 저쪽 사진에 차양 유무와 계절 차이가 있다. 남서측은 9월 사진을 택했다. 갈색 천의 정확한 명도와 금속선의 굵기는 추정이다.",
+    "rearEvidence": "남서면과 측면 일부만 방문 사진에서 관찰했다. 네 번째 층의 뒤쪽, 지붕 상세, 나머지 측면 창은 추정이다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "대장 높이와 기존 기단을 유지하고 창과 문틀 하부를 15cm 이하로 나눠 표면 높이를 구했다.",
+      "limits": "기준 표고 55m의 추정 삼각망을 사용했다. 실제 문턱 표고와 시공 치수는 미확인이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "estimatesM": {
+      "doorHead": 2.336,
+      "awningOut": 0.697,
+      "bladeDepth": 1.017,
+      "storefrontCanopyM": 0.906,
+      "letteringFrontM": 0.714
+    },
+    "otherViews": [
+      [
+        "기존 네이버 거리뷰 북동면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=dE05TVRivQTGOpA-7I_djw,208,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 도로면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=198&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 상층부와 박공",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808038&pan=198&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "새주소건물 외곽과 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도 갈현동 841-4",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "도레미캣 과천점 주소",
+        "2026-12-16 확인",
+        "https://www.doremicat.co.kr/sub05/sub01.php"
+      ],
+      [
+        "파인드유 102호 주소",
+        "2026-12-16 확인",
+        "https://www.onkorea.co.kr/hscity/o7ClX1I04Qfq"
+      ],
+      [
+        "파인드유 돌출 간판, 출입문·노출 전선관, 옆 점포의 밝은 바탕과 글자",
+        "2026. 2. 5. 게시",
+        "https://blog.naver.com/tytywr/224172439678"
+      ],
+      [
+        "검정 긴 벽돌과 밝은 벽돌의 경계, 점포 상단·창틀, FIND U HAIR 및 도레미캣 표기",
+        "2026. 9. 7. 게시",
+        "https://blog.naver.com/song950123/224403830424"
+      ],
+      [
+        "과천대로6나길 153 1층 102호와 도레미캣 옆이라는 위치 설명",
+        "2026. 9. 8. 게시",
+        "https://blog.naver.com/dawoooony_/224405190151"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://blog.naver.com/tytywr/224172439678",
+        "published": "2026. 2. 5.",
+        "imageNumber": 1,
+        "observed": "파인드유 돌출 간판, 출입문·노출 전선관, 옆 점포의 밝은 바탕과 글자",
+        "bytes": 215537,
+        "sha256": "5c70d2c2fdfb895d12e74d08426baf7f71e65e4ca3626d0ba70eecd83749cd3a"
+      },
+      {
+        "url": "https://blog.naver.com/song950123/224403830424",
+        "published": "2026. 9. 7.",
+        "imageNumber": 1,
+        "observed": "검정 긴 벽돌과 밝은 벽돌의 경계, 점포 상단·창틀, FIND U HAIR 및 도레미캣 표기",
+        "bytes": 196914,
+        "sha256": "42de4c11ba474de998996f78980912cf2731e2bce22d4fe0f058f97ff80acbc4"
+      },
+      {
+        "url": "https://blog.naver.com/dawoooony_/224405190151",
+        "published": "2026. 9. 8.",
+        "imageNumber": 1,
+        "observed": "과천대로6나길 153 1층 102호와 도레미캣 옆이라는 위치 설명",
+        "bytes": 97596,
+        "sha256": "ef86692cd8e1ea1d435d26d7d988fe1a4d24e5a658051ffa27ddafd7494707a6"
+      }
+    ],
+    "obstacles": [],
+    "parcel": {
+      "pnu": "4129010300108410004",
+      "register": "1000000000000004629173",
+      "heightM": 14.6,
+      "groundM": 51.0444
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "centauri-ne",
+          "Ground",
+          [
+            135.01,
+            -173.33,
+            1.522
+          ],
+          [
+            131.56,
+            -179.33,
+            1.91
+          ],
+          18,
+          [
+            0.48,
+            0.82,
+            1.27
+          ]
+        ],
+        [
+          "centauri-sw",
+          "Ground",
+          [
+            119.59,
+            -201.72,
+            -0.591
+          ],
+          [
+            123.33,
+            -194.626,
+            -0.127
+          ],
+          20,
+          [
+            -0.53,
+            -0.896,
+            1.27
+          ]
+        ],
+        [
+          "centauri-shops",
+          "Ground",
+          [
+            119.95,
+            -198.593,
+            -2.185
+          ],
+          [
+            122.118,
+            -194.18,
+            -1.614
+          ],
+          21,
+          [
+            -0.31,
+            -0.86,
+            1.42
+          ]
+        ],
+        [
+          "centauri-walk",
+          "Ground",
+          [
+            120.5,
+            -200.5,
+            -2.601
+          ],
+          [
+            123.3309,
+            -194.6257,
+            -1.541
+          ],
+          17,
+          [
+            -0.5,
+            -0.9,
+            1.27
+          ]
+        ],
+        [
+          "centauri-fabric",
+          "Ground",
+          [
+            134.213,
+            -175.593,
+            -2.051
+          ],
+          [
+            129.803,
+            -177.906,
+            -0.953
+          ],
+          24,
+          [
+            0.62,
+            0.91,
+            1.25
+          ]
+        ]
+      ],
+      "check": [
+        "북동면 2색 벽돌, 상가 앞 차양·CENTAURI와 43.8cm 단차",
+        "남서면 FIND U 두 방향과 점포 진입문·쇼윈도, 도레미캣 문자",
+        "맞배 상단과 다락창, 4층 상부가 양쪽 경사를 넘지 않는지 확인",
+        "붉은색이 남은 이전 차양과 대비해 갈색 앞면 글자 가림, 차콜색 긴 벽돌 및 3층 흰 테두리, 유리 차양의 지지선 확인"
+      ]
+    },
+    "viewStart": [
+      120.5,
+      -200.5,
+      25.73
+    ],
+    "viewStartBasis": {
+      "previous": [
+        151.5,
+        -158.5,
+        223.36
+      ],
+      "occludedBy": "B_13311",
+      "toward": [
+        123.3309,
+        -194.6257
+      ],
+      "purpose": "남서측 외부 점포 관찰. 실측 출입구는 아니다."
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-16",
+  "applied": false,
+  "approved": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "sources": {
+    "packages/gis/lane12-panels-review.json": "814e29d61c1d87172f9b1d72e74e7756c171e15d80f02a0355307d6f7c159afd",
+    "apps/blender/lane12_panels.py": "309a87200eac333286ac8c08ea14d2fef63f75a75643288f28e472e1f5cbe17c",
+    "panels/lane12_panels.py": "021a859a39d574b831ae05b34fd79ce606e37a624c6639a6d449424faea09e42",
+    "panels/lane12-panels-review.json": "b932e933cfc6d9a83f49490fdfc22fb4731525d0bd613a110b3fe6bceb6c9b79",
+    "panels/rays.json": "6e874174186aa131b208529238dfa69246ffe818897e800899bbf36b20c8f49e",
+    "panels/test.log": "2dbbd98b1d8d80f38a6ce0280e11e784f1649547b6f86b3919b3f868b24db7fc"
+  },
+  "summary": "카카오 추가 실화면 5곳의 관측 범위만 보완했다. 공식 시공사진과 입면 도면을 확인하지 못했고, 입점 자료는 간판 근거가 아니다. 사진 시점과 대장 지붕·높이·준공일을 구분한다.",
+  "cameras": {
+    "B_14034": {
+      "confirmed": [
+        {
+          "panoId": "1211808559",
+          "month": "2026-06",
+          "pan": 296,
+          "tilt": -19,
+          "url": "https://map.kakao.com/?panoid=1211808559&pan=296&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "note": "동면 상층의 검은 창 세 군과 흰 배수관 둘, 수평띠 일부. 남면은 짙은 저층과 밝은 두 층, 층별 창 두 열과 짧은 경사 상단."
+        },
+        {
+          "panoId": "1211808514",
+          "month": "2026-06",
+          "pan": 204,
+          "tilt": -31,
+          "url": "https://map.kakao.com/?panoid=1211808514&pan=204&tilt=-31&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "note": "북면 오른쪽 큰 벽의 4층 창과 다락 가로창, 모따기쪽은 2·3층 작은 가로창만 보임."
+        },
+        {
+          "panoId": "1211808516",
+          "month": "2026-06",
+          "pan": 228,
+          "tilt": -20,
+          "url": "https://map.kakao.com/?panoid=1211808516&pan=228&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "note": "북동 사선에서 돌아가는 흰 줄눈과 1층 유리, 2·3층 작은 가로창 각 하나. 4층은 회색 벽과 줄무늬만 보임."
+        }
+      ],
+      "naver": [
+        "네이버 거리뷰 북측",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=7PiJxYFjWKyJRqmwMiMQAA,181,14,90,0,0,Float"
+      ],
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14136211.427,4497217.876,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=497288&urlY=1087887&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_14031": {
+      "confirmed": [
+        {
+          "panoId": "1211805682",
+          "month": "2026-06",
+          "pan": 3,
+          "tilt": -24,
+          "url": "https://map.kakao.com/?panoid=1211805682&pan=3&tilt=-24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "note": "비대칭 박공 아래 가로 2칸 다락창, 차콜색 4층 돌출면의 좌 2칸·가운데 세로창·우측 3분할창."
+        },
+        {
+          "panoId": "1211805679",
+          "month": "2026-06",
+          "pan": 16,
+          "tilt": -14,
+          "url": "https://map.kakao.com/?panoid=1211805679&pan=16&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "note": "서면은 이웃 건물에 가림. 남면 저층 왼쪽 2칸과 돌기둥, 오른쪽 5칸의 검정 테두리 유리와 위층 중앙 큰 두 짝·양 끝 작은 창."
+        }
+      ],
+      "naver": [
+        "네이버 거리뷰 북측",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=dbLfcmFGUTjBf4M_9OiUgg,179,14,90,0,0,Float"
+      ],
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14136223.733,4497161.251,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=497313&urlY=1087775&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    }
+  },
+  "public": [
+    {
+      "buildingId": "B_14034",
+      "url": "https://heyzip.kr/building/4129010300108200005",
+      "key": "address",
+      "status": "200",
+      "retrieved": "2026-12-16",
+      "file": "panels/B_14034-address.html",
+      "sha256": "c1c65e9a13f7b05f6ccf9d36975240f78eef841af5ceeeb113273a6a47035eae",
+      "bytes": 66865,
+      "title": "경기 과천시 갈현동 820-5 (과천대로12나길 9) 상가주택 · 대지 73평·4층 | 헤이집",
+      "imageCount": 3,
+      "matches": {
+        "옥탑4층": "도장) 99.0㎡ 옥탑4층 다락 (대장 용도 코드: 다가구주택) (옥탑 · 연면적 제외) 128.0㎡ 개별공시지"
+      }
+    },
+    {
+      "buildingId": "B_14034",
+      "url": "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-820-5/rt9b10",
+      "key": "title",
+      "status": "403",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "buildingId": "B_14034",
+      "url": "https://db114.kr/place/life/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EC%B2%B4%EC%9C%A1%EB%8F%84%EC%9E%A5%EC%97%85",
+      "key": "previousLicense",
+      "status": "200",
+      "retrieved": "2026-12-16",
+      "file": "panels/B_14034-previousLicense.html",
+      "sha256": "6857fa0ead7263da218183dde83615586190deeca62a97aeb86103ac48728d51",
+      "bytes": 166196,
+      "title": "경기 과천시 체육도장업 인허가 목록 - 생활·쇼핑 - DB114",
+      "imageCount": 1,
+      "matches": {
+        "갈현이룸태권도": "육도장업] \r \r 갈현이룸태권도 \r \r \r 영업중 \r \r \r \r \r 📍 경기도 과천시 과천대로12나길 9, 10",
+        "2026-10-07": " \r 📅 인허가: 2026-10-07 \r \r 상세 리포트 보기 › \r \r \r \r \r \r \r \r [체육도장업] \r"
+      }
+    },
+    {
+      "buildingId": "B_14034",
+      "url": "https://fgy.purpleo.co.kr/view/17054",
+      "key": "october",
+      "status": "200",
+      "retrieved": "2026-12-16",
+      "file": "panels/B_14034-october.html",
+      "sha256": "1f012daf695e43bb30db5f90452386f6eabbd3d6dac5fcebfe9156d0f5c39b95",
+      "bytes": 350844,
+      "title": "갈현이룸태권도 - 경기도 과천시 과천대로12나길 9 101호 (갈현동) | 전국 체육도장 지도 | 전국테마지도",
+      "imageCount": 5,
+      "matches": {
+        "사무소": "지도 전국 건축사 사무소 지도 전국 게임물 배급업 지도 전국 게임물 제작업 지도 전국 견인 차량 보관소 지도 전",
+        "갈현이룸태권도": " 갈현이룸태권도 - 경기도 과천시 과천대로12나길 9 101호 (갈현동) | 전국 체육도장 지도",
+        "2026-10-07": " 보기 인허가일자 2026-10-07 영업상태명 영업/정상 상세영업상태명 영업중 업태구분명 태권도 문화체육업종명"
+      }
+    },
+    {
+      "buildingId": "B_14034",
+      "url": "https://ijabaro.com/place/3970000-cdfh3301022026000003",
+      "key": "district",
+      "status": "200",
+      "retrieved": "2026-12-16",
+      "file": "panels/B_14034-district.html",
+      "sha256": "b1ce566dc23a4c52355abb34873528afa86769931af53886c8f2ee7958b004af",
+      "bytes": 83184,
+      "title": "갈현이룸태권도 - 과천시 갈현동 | 운동할곳",
+      "imageCount": 3,
+      "matches": {
+        "갈현이룸태권도": " 갈현이룸태권도 - 과천시 갈현동 | 운동할곳 본문 바로가기 운동 할곳 상호, 종목, 지역으로 "
+      }
+    },
+    {
+      "buildingId": "B_14031",
+      "url": "https://heyzip.kr/building/4129010300108210003",
+      "key": "address",
+      "status": "200",
+      "retrieved": "2026-12-16",
+      "file": "panels/B_14031-address.html",
+      "sha256": "f2aed5811df6adf51ef4925b3360a50cfdae362c32e8fd2ad524f2beadec87d4",
+      "bytes": 66591,
+      "title": "경기 과천시 갈현동 821-3 (과천대로12다길 11) 상가주택 · 대지 82평·4층 | 헤이집",
+      "imageCount": 3,
+      "matches": {
+        "사무소": "제2종근린생활시설(사무소) 88.5㎡ 개별공시지가(2026년) ㎡당 4,154,000원입니다(국토교통부 개별공시"
+      }
+    },
+    {
+      "buildingId": "B_14031",
+      "url": "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-821-3/t9j4rl",
+      "key": "title",
+      "status": "403",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "rays": "rays.json은 각 면의 균등 분할 아홉 점을 향한 시선과 이웃 도형 평면 교차 검사다. 직접 판독한 구도는 cameras 표에만 있다. 초목, 차량, 펜스, 공사 및 촬영각으로 실제 가시성이 다를 수 있다."
+}

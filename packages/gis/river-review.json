@@ -1,0 +1,571 @@
+{
+  "reviewedOn": "2026-12-15",
+  "scope": "과천지식정보타운 추출창 내 갈현천과 제비울천의 정비 자료 대조. 이 기록은 준공 수로 도형이나 실측 단면이 아니다.",
+  "crs": "EPSG:5186",
+  "axis": [
+    "easting_m",
+    "northing_m"
+  ],
+  "origin": [
+    198450,
+    534750
+  ],
+  "bounds": [
+    197600,
+    533950,
+    199300,
+    535500
+  ],
+  "sourceFiles": {
+    "parcels": {
+      "title": "경기도 과천시 연속지적도",
+      "date": "2026-07-27",
+      "layer": "LP_PA_BBND",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do",
+      "zipSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "use": "PNU·JIBUN과 면 경계. 지목 천은 법정 하천 필지, 구는 구거 필지다. 두 지목 모두 현재 수면, 호안, 산책로의 경계를 뜻하지 않는다."
+    },
+    "bridges": {
+      "title": "경기도 과천시 공간정보(도로시설물)",
+      "date": "2026-01-14",
+      "layer": "RDL_BRDG_AS",
+      "url": "https://www.data.go.kr/data/15129902/fileData.do",
+      "zipSha256": "92f0bf5338faafe8d7bb208f8275fa1af28029653d735a786cb3c5ed005aec24",
+      "use": "정비 전 교량 도형. FTR_IDN은 원자료 시설물 번호, RIV_NAM은 하천명이다. BRG_NAM이 비어 있는 행에 현재 교량명을 부여하지 않았다."
+    },
+    "roadAreas": {
+      "title": "경기도 과천시 새주소실폭도로",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_RW",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do",
+      "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "use": "교량과 겹치는 도로의 RW_SN, 교차 면적. 실폭도로에는 갱신 전 구간과 고가 구간도 있다."
+    },
+    "roadNames": {
+      "title": "경기도 과천시 새주소도로구간",
+      "date": "2026-08-06",
+      "layer": "TL_SPRD_MANAGE",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "zipSha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "use": "교량 중심점과 가장 가까운 도로명과 최단거리. 해당 도로의 부속 교량이라는 뜻은 아니다."
+    },
+    "buildings": {
+      "title": "경기도 과천시 새주소건물",
+      "date": "2026-08-06",
+      "layer": "TL_SPBD_BULD",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do",
+      "zipSha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "use": "새주소건물과 구거의 중복 및 사진 내 단지 번호 대조."
+    }
+  },
+  "publicRecords": [
+    {
+      "title": "과천시 제비울천 수질 합동 점검",
+      "date": "2026-11-19",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2581&mId=0301140000",
+      "pageSnapshotSha256": "1d52097c17786b0b14812d8d883882595c5f344409b3246ef8d6626c39391fb1",
+      "attachments": [
+        {
+          "file": "2581_1.jpg",
+          "sha256": "f7781f94af86b798e73d65cd34fb384369d5c9a2b3109897a10dde7c869dcf2d"
+        },
+        {
+          "file": "2581_2.jpg",
+          "sha256": "9b2724a3fde45fd4a2df4ce37cfd00cdc4713bdb4d24ead639e363a8aa89fa4e"
+        },
+        {
+          "file": "2581_3.jpg",
+          "sha256": "0d2a049657dcaad648dcb2c283548294cb9f28536aa15ba3d7c80c4eb1fc2d8b"
+        }
+      ],
+      "finding": "11월 18일 현장. 사진 2에서 밝은 사각 디딤돌, 사진 3에서 회색 자연석 호안, 바위와 풀 사이의 좁은 물길, 어두운 각주와 가로대 세 줄 난간, 베이지색 길을 확인했다. 사진의 위치와 각 시설의 수량·간격은 미확인이다."
+    },
+    {
+      "title": "과천시의회 제303회 제5차 본회의 회의록",
+      "date": "2026-11-03",
+      "url": "https://www.gccouncil.go.kr/viewer/minutes.do?uid=8442",
+      "pageSnapshotSha256": "a70237bf54ac51c0bed218167a28f39a3ec39387ab231ad6e4e992ba9aed14df",
+      "finding": "갈현천·제비울천의 건천 상태, 유지용수 공급 검토 및 제비울천 이용을 언급했다. 상시 만수위나 고정된 물길 폭의 근거로 쓸 수 없다."
+    },
+    {
+      "title": "과천시 갈현천·제비울천 조성공사 추진현황 3월 말 기준",
+      "date": "2026-04-03",
+      "url": "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=191321&mId=0301010000&ptIdx=111",
+      "pageSnapshotSha256": "11724b53e13c8335559ba77bcdffb39dcc41e813eca0a35b55633e83e40c34f9",
+      "attachments": [
+        {
+          "file": "191321_0.png",
+          "sha256": "1b2fdf3c45ebec714e86ba71ca666829d8c4730d05609eb83a7ada4462fc316e"
+        }
+      ],
+      "finding": "갈현천 공정률 97%, 제비울천 99%. 제비울천 산책로 3월 31일 개방과 잔여 구간 4월 15일 추가 개방, 갈현천 신설 보도교와 잔여 난간 4~6월 설치 일정이 기재됐다. 갈현천 사진에서 노출된 돌붙임 사면과 하부 보행로, 얕은 물길을 확인했다. 일정은 준공 확인서와 구분한다."
+    },
+    {
+      "title": "과천시 제비울천 산책로 현장점검",
+      "date": "2026-03-20",
+      "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1933&mId=0301140000",
+      "pageSnapshotSha256": "91f833010195821d8d25e7a92d57fb9102778b2e3e04a617276bd5384871be7c",
+      "attachments": [
+        {
+          "file": "1933_1.jpg",
+          "sha256": "3f949e467afaf8b153620b0c376b2bd86788d5ae3442538dab2a3dd14a7df88b"
+        },
+        {
+          "file": "1933_2.jpg",
+          "sha256": "33a0f3b83cf045ecf2440a0207692b290410242af1e85bf59400e12d184bded3"
+        },
+        {
+          "file": "1933_3.jpg",
+          "sha256": "6998b61ecd93005d37cc2dbd22e132b4dc056d532e6d77419f4f3db2820b0513"
+        }
+      ],
+      "finding": "3월 19일 현장 사진 3에서 양측 밝은 포장, 어두운 세 줄 난간, 천연석, 아파트 쪽 낮은 회색 옹벽과 맞은편 숲이 보인다. 702동 표기는 추출창 안의 과천 그랑레브 데시앙 B_11955와 부합한다. 촬영 좌표 및 접속부 위치는 확정하지 않았다."
+    },
+    {
+      "title": "과천시 갈현천·제비울천 조성공사 추진현황 2월 말 기준",
+      "date": "2026-03-05",
+      "url": "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=190458&mId=0301010000&ptIdx=111",
+      "pageSnapshotSha256": "fea07f990d3f9be7353c067cda259f69bd9985d13eb0c4262b34fa51f295c199",
+      "attachments": [
+        {
+          "file": "190458_0.png",
+          "sha256": "9abe48cfcf2f11ac79c4de89c8d56cb96a001ad559579017accee603d804f4b3"
+        }
+      ],
+      "finding": "갈현천과 제비울천의 서로 다른 산책로·호안 정비 중 모습을 구분했다. 공사 중 사진으로 보완 부분의 최종 형상을 판단하지 않았다."
+    },
+    {
+      "title": "과천시 게시 경기도 공고 제2025-6248호 갈현천 하천구역 지정안 지형도면 주민 공람",
+      "date": "2025-12-03",
+      "url": "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=188279&mId=0301010000&ptIdx=111",
+      "pageSnapshotSha256": "be56e7caf557d17e20ca3e09299fc0be9e55c6a28e00dbf25221c6d0a7638488",
+      "attachments": [
+        {
+          "file": "188279_1.pdf",
+          "sha256": "d72ab757c87144eff6f466c65fe28bb6c253d467bf7ac1a4036346de71c2c90e"
+        },
+        {
+          "file": "188279_2.pdf",
+          "sha256": "b4c195d9bd8b69797ea707fcf8b0d382de1a025953b6ce431ecb59489a2c65ce"
+        }
+      ],
+      "finding": "2025년 10월 갈현천 하천기본계획 변경 공람도서의 평면도와 지적도를 위치 및 교량 이름 대조에 사용했다. 하천구역안은 제방과 산책로 등이 포함될 수 있어 수로 경계로 사용하지 않는다."
+    },
+    {
+      "title": "RIMGIS 갈현천 하천기본계획(변경)",
+      "date": "2026-11-19",
+      "url": "https://www.river.go.kr/basicPlan/basicPlan_detail.do?pjtCode=1025450202610&rmpcd=1025450202610",
+      "listing": "https://www.river.go.kr/index.do",
+      "finding": "목록 등록만 확인했다. 준공 도형이나 횡단면 성과품은 확보하지 못했다."
+    }
+  ],
+  "useLimits": {
+    "policy": "https://www.gccity.go.kr/portal/contents.do?mId=0704000000",
+    "policySnapshotSha256": "1a858a23440f4b585229202337e3ea5a987d32bd846164303a494bf89d804b7e",
+    "note": "과천시 게시 사진과 공람도서의 개별 공공누리 표시는 확인하지 못했다. 원본·도면에서 추출한 벡터·사진은 배포 자료에서 제외한다. 페이지 해시는 열람 시 받은 HTML 본문 기준으로 동적 게시판 내용에 따라 달라질 수 있다. 첨부 파일은 게시물별 순번과 SHA-256으로 대조한다."
+  },
+  "baseline": {
+    "stage": "하천 재검토 전 지도",
+    "meshesSha256": "a158d11207090bf9adff6b779d2ee58b3a225b23cf55866f572fd96641d12daa",
+    "cheonLots": 24,
+    "cheonAreaM2": 6179.6,
+    "waterAreaM2": 4930.1,
+    "waterParts": 6,
+    "bridgeCount": 12,
+    "namedRiverBridgeCount": 9,
+    "namedRiverBridgesOverWater": 0,
+    "note": "이전 Water는 지목 천 필지에서 다른 레이어와 겹치는 부분을 뺀 결과다. 1월 원자료 중 하천명이 있는 교량 9개와 겹치는 도형이 없었다. 정비 중 이동·철거가 있으므로 이 수치를 실제 교량 누락 개수로 해석하지 않는다."
+  },
+  "evidence": {
+    "galhyeon": {
+      "lotGroup": "갈현동 622 계열 구거의 본류 검토 후보",
+      "guSubNumbers": [
+        2,
+        11,
+        12,
+        13,
+        42,
+        43,
+        44,
+        45,
+        46,
+        64,
+        65,
+        66,
+        67
+      ],
+      "siteNotes": [
+        "갈현천으로 표기된 기존 교량 6개가 모두 622 계열 구거와 일부 이상 겹친다. 622-49는 B_11273 등 건물과 겹쳐 본류 후보에서 제외했다. 622-43은 여러 갈래를 포함한다.",
+        "제2경인고속도로 부근의 북향 좌표 534600m와 534650m에서 동서로 절단했을 때 구거 중앙과 변경안 하천구역 중앙 사이에 약 25m 차이가 있었다. 구거를 따라 임의의 일정 폭을 줄 수 없다.",
+        "과천대로1길 실폭도로 658, 제2경인고속도로 581, 삼현로와 과천대로7길 부근을 구별해 비교한다. 도로면과 하천의 수평 중첩은 층위 확인 대상이다."
+      ],
+      "planChecks": {
+        "document": "188279_2.pdf",
+        "pages": [
+          8,
+          9,
+          10,
+          11,
+          17,
+          18,
+          19,
+          20
+        ],
+        "crossings": [
+          "갈현교 No.0+962",
+          "갈현3교 No.1+185",
+          "갈현2교 No.1+670",
+          "갈현1교 No.1+959"
+        ],
+        "notes": "도면상 신설 계획 명칭과 측점이다. 기존 무명교 1~4 철거, 5·6 재가설 표기는 계획 단계의 조치이다. 1월 교량 ID에 이 이름과 공사 상태를 직접 부여하지 않았다.",
+        "georeferencing": "PDF 도곽에 인쇄된 좌표로 환산한 뒤 EPSG:5174에서 EPSG:5186으로 변환해 검토했다. 좌표계는 필지 대조로 판별했다. 도엽별로 추출창 경계 2m 이내를 제외하고 고유 지적 꼭짓점과 2026년 연속지적도 최인접 꼭짓점의 거리를 비교했다.",
+        "checkPages": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "sourceCorners": [
+          1618,
+          2682,
+          2085,
+          1324
+        ],
+        "withinHalfMetre": [
+          1310,
+          2582,
+          1988,
+          1287
+        ],
+        "medianM": [
+          0.04,
+          0.04,
+          0.04,
+          0.04
+        ],
+        "limit": "검사는 지적도 도곽 정합성만 확인하며 공사 후 수로의 위치 정확도를 나타내지 않는다."
+      }
+    },
+    "jebiul": {
+      "lotGroup": "갈현동 610 계열 구거 검토 후보 16개",
+      "siteNotes": [
+        "제비울천으로 기록된 1160은 610-21구와 일부 겹치지만 1157과 1164는 도로 또는 대지 위에 놓인다. 610 구거는 구간별로 단절되어 있으며 연결부의 하상 위치를 확정할 수 없다.",
+        "동쪽 그랑레브 데시앙 부근은 3월 현장 사진에 보이는 702동 번호와 GIS의 B_11955 위치를 보조 대조한다. 촬영 좌표는 확인되지 않았다. 갈현천과 샛말로 측 지형을 혼용하지 않는다."
+      ]
+    }
+  },
+  "surveyedBridgeSnapshot": [
+    {
+      "ftrId": 144,
+      "river": "갈현천",
+      "centerXY": [
+        197713.32,
+        535384.25
+      ],
+      "nearestRoad": "벌말로",
+      "distanceToRoadLineM": 11.23,
+      "overlappingRoads": [],
+      "intersectedLots": [
+        "622-11구",
+        "532-1임"
+      ],
+      "previousWaterDistanceM": 1052.5
+    },
+    {
+      "ftrId": 1140,
+      "river": "갈현천",
+      "centerXY": [
+        197827.76,
+        535192.16
+      ],
+      "nearestRoad": "삼현로",
+      "distanceToRoadLineM": 8.06,
+      "overlappingRoads": [
+        {
+          "id": 339,
+          "areaM2": 97.31
+        },
+        {
+          "id": 336,
+          "areaM2": 0.59
+        }
+      ],
+      "intersectedLots": [
+        "622-13구",
+        "455-1도",
+        "622-2구"
+      ],
+      "previousWaterDistanceM": 824.42
+    },
+    {
+      "ftrId": 1144,
+      "river": "갈현천",
+      "centerXY": [
+        197956.35,
+        535015.53
+      ],
+      "nearestRoad": "삼현로",
+      "distanceToRoadLineM": 6.02,
+      "overlappingRoads": [],
+      "intersectedLots": [
+        "622-43구"
+      ],
+      "previousWaterDistanceM": 618.09
+    },
+    {
+      "ftrId": 1149,
+      "river": "갈현천",
+      "centerXY": [
+        198069.61,
+        534911.89
+      ],
+      "nearestRoad": "삼현로",
+      "distanceToRoadLineM": 6.08,
+      "overlappingRoads": [],
+      "intersectedLots": [
+        "622-43구"
+      ],
+      "previousWaterDistanceM": 486.41
+    },
+    {
+      "ftrId": 1150,
+      "river": "갈현천",
+      "centerXY": [
+        198124.31,
+        534740.78
+      ],
+      "nearestRoad": "삼현로",
+      "distanceToRoadLineM": 5.69,
+      "overlappingRoads": [],
+      "intersectedLots": [
+        "622-43구"
+      ],
+      "previousWaterDistanceM": 307.69
+    },
+    {
+      "ftrId": 1155,
+      "river": "갈현천",
+      "centerXY": [
+        198133.45,
+        534551.81
+      ],
+      "nearestRoad": "삼현로",
+      "distanceToRoadLineM": 0.68,
+      "overlappingRoads": [
+        {
+          "id": 351,
+          "areaM2": 65.92
+        },
+        {
+          "id": 568,
+          "areaM2": 4.28
+        },
+        {
+          "id": 570,
+          "areaM2": 27.78
+        }
+      ],
+      "intersectedLots": [
+        "622-46구",
+        "622-64 구"
+      ],
+      "previousWaterDistanceM": 115.69
+    },
+    {
+      "ftrId": 1157,
+      "river": "제비울천",
+      "centerXY": [
+        198685.47,
+        534515.9
+      ],
+      "nearestRoad": "과천대로6나길",
+      "distanceToRoadLineM": 6.28,
+      "overlappingRoads": [
+        {
+          "id": 369,
+          "areaM2": 22.37
+        },
+        {
+          "id": 664,
+          "areaM2": 14.88
+        }
+      ],
+      "intersectedLots": [
+        "836-12 도",
+        "835-5 대",
+        "835-4 대"
+      ],
+      "previousWaterDistanceM": 515.17
+    },
+    {
+      "ftrId": 1160,
+      "river": "제비울천",
+      "centerXY": [
+        199081.71,
+        534395.79
+      ],
+      "nearestRoad": "구리안로",
+      "distanceToRoadLineM": 108.16,
+      "overlappingRoads": [],
+      "intersectedLots": [
+        "610-21구",
+        "211전"
+      ],
+      "previousWaterDistanceM": 904.61
+    },
+    {
+      "ftrId": 1164,
+      "river": "제비울천",
+      "centerXY": [
+        198341.15,
+        534260.8
+      ],
+      "nearestRoad": "과천대로2길",
+      "distanceToRoadLineM": 57.28,
+      "overlappingRoads": [],
+      "intersectedLots": [
+        "856 대"
+      ],
+      "previousWaterDistanceM": 181.85
+    }
+  ],
+  "exclusions": [
+    "두 하천의 정확한 준공 하상선, 갈수기 수면 폭, 하상고·종단 경사·호안 기울기, 양안 산책로와 램프의 턱 및 폭, 교량별 상판고와 하부 여유고는 보류한다.",
+    "정비 후 관측 사진·지도에 의존한 모델 치수와 수면 상태는 추정으로 표시한다. 필지와 정비 전 교량만으로 새 연결을 확정하지 않는다."
+  ],
+  "otherChecks": {
+    "method": "기후에너지환경부 하천정보관리 SHP. 추출창을 EPSG:3857로 변환하고 SHP 도형 경계 상자로 검색했다. 네 파일 모두 해당 범위 도형 0건으로 사용하지 않았다.",
+    "files": [
+      {
+        "title": "하천구역",
+        "url": "https://www.data.go.kr/data/15165008/fileData.do",
+        "zipSha256": "e9aec0ff0198fe225b9cafd1f7f3203de77a3b3c8e3f36db539dd4f7fa1dd3fd"
+      },
+      {
+        "title": "횡단측선",
+        "url": "https://www.data.go.kr/data/15164972/fileData.do",
+        "zipSha256": "bd7c7dfa5b1f4d7c9c0aeb2468d7b448ce70e6348397699748bd1ba995d356ea"
+      },
+      {
+        "title": "호안",
+        "url": "https://www.data.go.kr/data/15165000/fileData.do",
+        "zipSha256": "c54701560f2dc11b654b59fc13b7c60e9409855e6ac4e238e0f37ec0b7d1b19d"
+      },
+      {
+        "title": "제방",
+        "url": "https://www.data.go.kr/data/15165016/fileData.do",
+        "zipSha256": "1e66ed14ba2fd367272e67b683b17391ef035ccc114f75def059f3121200942a"
+      }
+    ]
+  },
+  "comparisonOnly": {
+    "note": "현장 대조용 분리 자료의 해시다. 배포 파일에 포함하지 않는다. 원도형은 공공데이터포털의 연속지적도와 도로시설물에서 가져왔다. EPSG:5186 원좌표를 유지했다. CSV의 5m 간격은 지도상의 절단 간격이며 횡단면 실측값과 다르다.",
+    "files": [
+      {
+        "file": "bridges-20260114.geojson",
+        "sha256": "1ad1a20335fdd64fc925e8e500206883c59990999bf29c68eea9fde54e02d38d"
+      },
+      {
+        "file": "parcels-20260727.geojson",
+        "sha256": "96c73818dce35059c8d3acad3c74b8f3b2d38369426ebe380826a1eb6eb516c7"
+      },
+      {
+        "file": "galhyeon-parcel-sections.csv",
+        "sha256": "be5be535467d3638d70f6a327732fc2db9ea4cfda8a28649a55f2b495959f0c3"
+      },
+      {
+        "file": "jebiul-parcel-sections.csv",
+        "sha256": "8231c9ba2c9410ea298890c9f7583957dd733bb89c4ec46fbdbb3f579534808b"
+      }
+    ]
+  },
+  "chronologicalReview": {
+    "reviewedOn": "2026-12-16",
+    "scope": "과천시 공지와 사진, 국토교통부 2단계 준공 공고를 대조했다. 사업 준공일과 개별 산책로 개방일 및 현장 잔여 공정은 구분한다.",
+    "records": [
+      {
+        "published": "2026-03-31",
+        "url": "https://www.gccity.go.kr/portal/newsList/view.do?mId=0301140100&idx=1966",
+        "pageSnapshotSha256": "04ca107921e94859f1277b4ea6328cc969610065d8d3804c9629a6f9877b0a95",
+        "attachments": [
+          {
+            "file": "과천시  제비울천 산책로 31일 조기개방…여가와 휴식의 공간을 시민 품으로.pdf",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=148c15d19a358e7fd81799db36f4771ce8214b6e1cb015fef0c05bce4db29b56&fileSn=f9a1967c526603d17ab488b9d2747cda",
+            "sha256": "1d546b5ea49439aa46a3953b5263d90edede73c0639cb898e05099140c01973a"
+          },
+          {
+            "file": "5-1 과천시 제비울천 산책로 조성 모습.jpg",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=148c15d19a358e7fd81799db36f4771ce8214b6e1cb015fef0c05bce4db29b56&fileSn=3743fa93046d4584eb9e93f9fe62c66e",
+            "sha256": "139cc708119d44db2ace1fc121cfee73650f9b7ae5965ddb67ec5ede2d45888d"
+          },
+          {
+            "file": "5-2 과천시 제비울천 산책로 조성 모습.jpg",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=148c15d19a358e7fd81799db36f4771ce8214b6e1cb015fef0c05bce4db29b56&fileSn=c30044f361fa6d122d6b3ca447a95ac9",
+            "sha256": "bb3d12846106595937e089a075bc156520ca6e1fa2958b358c51a56291d0b743"
+          },
+          {
+            "file": "5-3 과천시 제비울천 산책로 조성 모습.jpg",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=148c15d19a358e7fd81799db36f4771ce8214b6e1cb015fef0c05bce4db29b56&fileSn=ee4f816e83cce500dc32ac758b27d2f0",
+            "sha256": "5b6450bebdb9180bf7ec3496a85ce397f8bf609d1d41a9a15a634025e0effef3"
+          }
+        ],
+        "finding": "과천시는 제비울천 산책로 조기 개방을 발표했다. 첨부 현장 사진 1~3에서 완만하게 휜 밝은 길과 하천 쪽 어두운 가로대 3줄, 자연석 호안과 얕은 물길, 육지 쪽 높이가 다른 블록 옹벽을 확인했다. 잔여 구간의 4월 개방 일정은 기존 3월 말 보고를 참고한다."
+      },
+      {
+        "published": "2026-09-04",
+        "url": "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=195007&mId=0301010000&ptIdx=111",
+        "pageSnapshotSha256": "1ff14d93e2427a221592349bb79d19ff2ccc2c682700fa13f34057c7357adc40",
+        "attachments": [
+          {
+            "file": "공사현황 자료(26.08월말 기준).png",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=148c15d19a358e7fd81799db36f4771c053617e631618fcd62db9cb1b4dced67&fileSn=f9a1967c526603d17ab488b9d2747cda",
+            "sha256": "1425e0c54ed365e28825a4298e7772f6433a3bc0b822ed24dd3d6f3946222f9f"
+          }
+        ],
+        "finding": "8월 말 현황 사진에서 갈현천 양안에 풀이 자라고 밝은 보행로 옆으로 좁은 물길이 보인다. 제비울천은 두 길과 어두운 난간 사이로 식생이 자연석 일부를 덮는다. 갈현천 공정률 97%, 제비울천은 해당 기간 작업 없음, 세곡천은 88%로 기록했다. 9~11월 갈현천 보행교·보도육교 설치와 교량 주변 산책로 마감은 예정 공정이다."
+      },
+      {
+        "published": "2026-10-06",
+        "url": "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=195714&mId=0301010000&ptIdx=111",
+        "pageSnapshotSha256": "26a33141a61d465c286aa4a989e75d77adc190e807079a08571919497a249a0c",
+        "attachments": [
+          {
+            "file": "고시 1.png",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=5f47e9c13da634db146bd4c5f8b35f40d3f98b0d1bc2fd3bc5b7f5038b6109d9&fileSn=f9a1967c526603d17ab488b9d2747cda",
+            "sha256": "fc821b5a9c2e69bc783abe18f44a749a3dee80aec4fa7cd6d7d5bb00d3691046"
+          },
+          {
+            "file": "고시 2.png",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=5f47e9c13da634db146bd4c5f8b35f40d3f98b0d1bc2fd3bc5b7f5038b6109d9&fileSn=3743fa93046d4584eb9e93f9fe62c66e",
+            "sha256": "9319a59838f955a849e82dcb6e4cc96e414a7d49a9d12b9f7a150e3dc00e841c"
+          },
+          {
+            "file": "고시 3.png",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=5f47e9c13da634db146bd4c5f8b35f40d3f98b0d1bc2fd3bc5b7f5038b6109d9&fileSn=c30044f361fa6d122d6b3ca447a95ac9",
+            "sha256": "1f36a78e55735e839d46ab51d840ed0b9f5dfc05b30f3eaf21efa4a016e5740d"
+          },
+          {
+            "file": "(붙임)국토교통부공고제2026-1149호(과천지식정보타운 공공주택지구 조성사업(2단계) 준공).pdf",
+            "download": "https://www.gccity.go.kr/cmm/fms/FileDown.do?atchFileId=5f47e9c13da634db146bd4c5f8b35f40d3f98b0d1bc2fd3bc5b7f5038b6109d9&fileSn=ee4f816e83cce500dc32ac758b27d2f0",
+            "sha256": "06c15b4a8f56b3f8faaface54b25d50b6ddbbdf73de66788a8f695d437f90c87"
+          }
+        ],
+        "finding": "과천시는 갈현천과 제비울천 준공 고시에 2단계 준공 공고를 첨부했다. 국토교통부는 16차 변경계획에 따른 2단계 사업 준공일을 6월 30일로 기재했다. 하천 3개소의 합계면적이므로 두 물길의 개별 수면 면적이나 수로 폭으로 환산하지 않는다."
+      }
+    ],
+    "completionNotice": {
+      "record": "과천시 bIdx=195714 첨부 PDF 1~3쪽",
+      "notice": "국토교통부공고 제2026-1149호",
+      "plan": "국토교통부고시 제2026-338호 제16차 변경계획",
+      "published": "2026-09-10",
+      "phase": 2,
+      "phaseCompletedOn": "2026-06-30",
+      "areaM2": 672194.0,
+      "riverCount": 3,
+      "riverAreaExcludingRoadOverlapM2": 50199.3,
+      "parkCount": 3,
+      "parkAreaIncludingRetentionOverlapM2": 69357.0
+    },
+    "limits": "첨부의 촬영일과 개별 사진의 정확한 위치는 미확인이다. 6월 말 2단계 준공 이후의 8월 공정 및 11월 수질 점검을 별도로 보아야 한다. 개별 교량 최종 설치일, 준공 단면·하상고와 계절별 수위 자료는 확보하지 못했다. 원문과 사진은 해시 및 공개 링크만 보존한다."
+  }
+}

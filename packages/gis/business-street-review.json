@@ -1,0 +1,277 @@
+{
+  "B_13591": {
+    "sign": "과천바른성모정형외과의원 · YOU&I 유앤아이의원 · 아라한의원 · 과천드림이비인후과 · save 연세세이브치과 · OUT P IN",
+    "scope": "visible",
+    "view": "과천대로 남동면과 7길 북동면, 5길 북서쪽 출입구와 주차장",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211729190&pan=296&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/ghc/hospitalInfo/list.do?mId=0702000000",
+    "note": "과천대로 111 렉서. 1~3층 유리 상가와 4~7층 회갈색 외벽, 8~15층 흰색 창틀을 두 단으로 후퇴시켰다. 대로 쪽 큰 세 칸 위로 일곱 열의 창과 유리 난간, 정형외과의 작은 ‘의원’ 글자와 노란 띠, 유앤아이의원 하늘색 표지를 구분했다. 7길 쪽은 아라한의원 오른쪽의 흰색·금색 과천드림이비인후과와 치과의 파란 치아 표식, 하부의 청색 가림막과 흰 띠를 반영했다. 5길 쪽은 높은 가로창, 중앙 네 칸 유리와 양문, OUT P IN 주차구와 두 차단기, 위쪽 개구와 유리 난간을 대조했다.",
+    "limits": "공고와 단면도는 분양 당시의 설계 자료다. 4~15층 층고 간격을 참고했고 최고 높이는 대장 58.4m를 유지했다. 상가 층고, 상층 후퇴 폭과 창 모듈, 간판 크기와 재질은 추정이다. 인접 건물에 가려진 남서면과 북북서 모서리의 창은 종전 추정대로 보존했다.",
+    "estimatesM": {
+      "retailTop": 14.6,
+      "middleTop": 26.8,
+      "officeTop": 54.8
+    },
+    "drawingLevelsM": {
+      "floors4to6": 3,
+      "floor7": 3.2,
+      "floors8to11": 3,
+      "floors12to15": 4
+    },
+    "otherViews": [
+      [
+        "남동면 네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=5wvDt-bgfPyIpK14nGTCWA,296,28,78,0,0,Float"
+      ],
+      [
+        "대로 쪽 상가 카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729190&pan=296&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동쪽 상호 카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805004&pan=209&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "렉서 분양 공고 층별 용도",
+        "2022년 공고",
+        "https://image.ebunyang.co.kr/files/bunyang/pdf/uploadfile_202206223415561.pdf#page=1"
+      ],
+      [
+        "렉서 단면 · 층고표",
+        "2022년 자료",
+        "https://kyconsulting.tistory.com/67"
+      ],
+      [
+        "연세세이브치과",
+        "주소 대조",
+        "https://yssavedental.com/"
+      ],
+      [
+        "대로 저층 보도와 문턱",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211729190&pan=296&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "7길 저층 가림막과 유리 하부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805004&pan=209&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "7길 이비인후과와 치과 확대 판독",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805004&pan=220&tilt=-9&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "5길 중앙 유리 출입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804039&pan=115&tilt=3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "5길 주차장과 상부 난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211804039&pan=146&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "과천 렉서 오피스텔 분양 공고",
+        "url": "https://image.ebunyang.co.kr/files/bunyang/pdf/uploadfile_202206223415561.pdf#page=1",
+        "use": "상업 1-1BL과 1~3층 상업 시설, 4~7층 숙박 시설, 8~15층 오피스텔의 구성을 확인했다."
+      },
+      {
+        "title": "분양자료 전재 · 건물 배치도 위의 종단면과 층고표",
+        "url": "https://kyconsulting.tistory.com/67",
+        "use": "단면도에서 4~6층 3m, 7층 3.2m, 8~11층 3m, 12~15층 4m 구분 및 8층의 후퇴를 대조했다. 대장과 다른 옥상 총높이는 적용하지 않았다."
+      },
+      {
+        "title": "땅집고 · 과천 렉서 분양 투시도",
+        "url": "https://realty.chosun.com/site/data/html_dir/2026/05/01/2026050100985.html",
+        "image": "https://image.chosun.com/sitedata/image/202605/01/2026050100979_0.jpg",
+        "sha256": "07c82b9ff00c0d6be0488d38fe959e9cf22d5e849f20167a84af0e3eebbd903a",
+        "use": "당시 명암과 전면 상가 3개 층의 구분을 확인했다. 분양 간판은 복제하지 않고 거리 영상에서 확인한 상호를 적용했다."
+      },
+      {
+        "title": "과천시 보건소 의료기관 목록",
+        "url": "https://www.gccity.go.kr/ghc/hospitalInfo/list.do?mId=0702000000",
+        "use": "과천대로 111에 입점한 과천바른성모정형외과와 아라한의원은 3층, 유앤아이의원은 2층에 있다."
+      },
+      {
+        "title": "과천 연세세이브치과",
+        "url": "https://yssavedental.com/",
+        "use": "거리에서 부분 판독한 상호를 의원 공식 홈페이지의 과천대로 111 주소와 대조했다."
+      },
+      {
+        "title": "과천시 보건소 예방접종 의료기관 안내",
+        "url": "https://www.gccity.go.kr/ghc/contents.do?mId=0410000000",
+        "use": "과천드림이비인후과의 렉서 308호 입점 주소를 7길 거리 영상과 대조했다."
+      }
+    ],
+    "groundFit": {
+      "estimated": true,
+      "basis": "2026년 6월 카카오 로드뷰에서 남동측 세 칸의 낮은 화단과 보도, 북동측 유리 하부, 북서측 중앙 출입문과 주차장의 접점을 대조했다. 각 유리창과 문턱 바로 앞 포장면을 여러 지점에서 표본 추출해 수평 문턱과 손잡이를 함께 내렸다. 건물 위치·기단·대장 높이는 유지했다.",
+      "limits": "모델 지표를 이용한 상대 높이 보정이다. 현장 측량값과 실제 출입선은 미확인이다. 북동측은 차량과 화단 뒤의 문 위치·수량을 추정했다. 북서쪽 왼쪽 높은 창 아래의 단은 검은 벽체의 가로 분할로 표현했고 돌출 계단은 만들지 않았다. 주차장 진입부는 외관만 표현했으며 내부 경사와 통행은 구현하지 않았다. 남서면의 높게 남은 추정 창은 출입구로 보지 않았다.",
+      "northwestDoorRatio": 0.42
+    }
+  },
+  "B_12832": {
+    "sign": "Kumkang Kind",
+    "scope": "visible",
+    "view": "남측 입구와 서측 금속 패널, 동측 하부",
+    "date": "2026-06",
+    "url": "https://luxteel.com/projects/case-593",
+    "addressSource": "https://www.kumkangkind.com/company/contactus.asp",
+    "note": "과천대로7다길 60 금강공업 과천사옥. 제조사 시공 사진의 세 가지 회색 도장 강판과 유리 벽, 수직 날개와 층 사이 끊기는 수평 띠, 상부 검은 환기창을 반영했다. 남쪽 입구 차양과 상부의 푸른 원형 표지에 Kumkang Kind를 구분했다.",
+    "limits": "삼우CM의 공개 현장 소개에는 지상 14층, 건축물대장에는 15층으로 기록돼 있다. 모델은 대장의 15층·70.86m를 유지하고 최상단을 금속 스크린으로 표현했다. 가려진 북측·인접 건물 사이와 창 분할·금속판의 실제 색 차·돌출 깊이·저층 출입문과 벤치 치수는 추정이다. 주차 안내판의 작은 글자는 생략했다.",
+    "estimatesM": {
+      "lobby": 7.25,
+      "finProjection": 0.447
+    },
+    "otherViews": [
+      [
+        "남측 네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=GgCIVktoBawvh3tmwP-rkQ,20,35,80,0,0,Float"
+      ],
+      [
+        "남측 카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802821&pan=16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "측면 금속 외장",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805176&pan=99&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "외장재 시공 사진",
+        "촬영일 미상",
+        "https://luxteel.com/projects/case-593"
+      ],
+      [
+        "삼우CM 준공 갤러리",
+        "2024-07 준공",
+        "https://www.samoocm-pi.com/jeongunoitgyoyanggwan/%EA%B8%88%EA%B0%95%EA%B3%B5%EC%97%85%28%EC%A3%BC%29-%EA%B3%BC%EC%B2%9C%EC%82%AC%EC%98%A5-%EC%8B%A0%EC%B6%95%EA%B3%B5%EC%82%AC-cm%ED%98%84%EC%9E%A5"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "금강공업 본사 안내",
+        "url": "https://www.kumkangkind.com/company/contactus.asp",
+        "use": "과천대로7다길 60 본사 주소를 대조했다."
+      },
+      {
+        "title": "삼우CM 준공 사진",
+        "url": "https://www.samoocm-pi.com/jeongunoitgyoyanggwan/%EA%B8%88%EA%B0%95%EA%B3%B5%EC%97%85%28%EC%A3%BC%29-%EA%B3%BC%EC%B2%9C%EC%82%AC%EC%98%A5-%EC%8B%A0%EC%B6%95%EA%B3%B5%EC%82%AC-cm%ED%98%84%EC%9E%A5",
+        "use": "2024년 7월 준공 및 도로명 주소를 확인했다. 회사 자료와 대장의 층수 차이는 추정으로 해소하지 않았다."
+      },
+      {
+        "title": "동국씨엠 럭스틸 · 금강공업 외관",
+        "url": "https://luxteel.com/projects/case-593",
+        "image": "https://luxteel.com/projects/case-593/images/5388/thumbnail",
+        "sha256": "086ea9faeb4be9cfacac942590176950fce96912d6dc08c38df0e93d00ce1c9b",
+        "use": "제조사의 MA570·MA580·MA590 세 가지 회색 강판과 세로줄·푸른 유리를 확인했다."
+      },
+      {
+        "title": "동국씨엠 럭스틸 · 금강공업 측면",
+        "url": "https://luxteel.com/projects/case-593",
+        "image": "https://luxteel.com/projects/case-593/images/5389/thumbnail",
+        "sha256": "0b94a9e8bf3a563bbda4372ba64b981eb6be9a208ecaa9905f98107d42e8681d",
+        "use": "층별로 높이가 다른 세로 핀과 어두운 수평 환기 띠, 파란색 상부 표지를 확인했다."
+      },
+      {
+        "title": "동국씨엠 럭스틸 · 금강공업 하부 판재",
+        "url": "https://luxteel.com/projects/case-593",
+        "image": "https://luxteel.com/projects/case-593/images/5391/thumbnail",
+        "sha256": "cd6e6fc2817c7d5f7076d5d3a2d8de6cf1dc4e9ec2de90a21e4c2e8c1bf03620",
+        "use": "세로 판재에 섞인 진한 강판과 돌출부 하단의 마감을 비교했다."
+      },
+      {
+        "title": "동국씨엠 럭스틸 · 입면 상세",
+        "url": "https://luxteel.com/projects/case-593",
+        "image": "https://luxteel.com/projects/case-593/images/5393/thumbnail",
+        "sha256": "49d292ae3a06b0fd99dd2564a3c95a1419cfd162a430a92899ec730ecd76d8b3",
+        "use": "판재의 세로 줄눈, 차양 하부와 창 위 유리 난간을 비교했다."
+      },
+      {
+        "title": "동국씨엠 럭스틸 · 두 동의 대조",
+        "url": "https://luxteel.com/projects/case-593",
+        "image": "https://luxteel.com/projects/case-593/images/5394/thumbnail",
+        "sha256": "e37682945a4cfffb4a058e879e90280cd8153929cd2c15fc799ecaf54afd3acb",
+        "use": "표지가 있는 좌측 금강공업과 우측 광동제약의 마감과 간격을 구별했다."
+      }
+    ]
+  },
+  "B_12811": {
+    "sign": "Kwangdong",
+    "scope": "visible",
+    "view": "남쪽 입구와 중앙 세로 홈, 동측 핀",
+    "date": "2026-06",
+    "url": "https://www.hanmiglobal.com/kr/report/view.asp?seq=97",
+    "note": "광동과천타워. 준공 전경에서 흰 세로 핀이 중앙의 후퇴한 면을 따라 꺾이고 세 개의 유리 상자가 돌출되는 부분을 대조했다. 저층에 왼쪽 주차장 차양과 흰 문틀·하부 유리창을 반영했다. 기존에 광동제약으로 적은 표지를 확대 대조한 뒤, 붉은 표지 옆에 현장에서 확인되는 Kwangdong 영문만 배치했다.",
+    "limits": "전체 외곽과 대장 75.62m를 유지했다. 주차장 상부와 출입구 돌출부 및 창의 깊이, 상부 세로 핀 개수, 중앙 유리 상자의 치수·경사와 간격은 추정이다. 서쪽 인접 벽과 북쪽 후면은 부분적으로 가려져 전면 마감과 대조해 보완했다. 지하 공간은 구현하지 않았다.",
+    "estimatesM": {
+      "lobbyTop": 7.65,
+      "rampTop": 3.24,
+      "centralReturnDepth": 2,
+      "boxProjection": [
+        1.922,
+        2.392,
+        2.347
+      ]
+    },
+    "otherViews": [
+      [
+        "남측 네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IpVKrXzC2WQAGxd5bk5JeA,10,38,80,0,0,Float"
+      ],
+      [
+        "남측 로비와 표지 카카오 로드뷰",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802834&pan=16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "한미글로벌 현장 사진",
+        "준공 후 공개",
+        "https://www.hanmiglobal.com/kr/report/view.asp?seq=97"
+      ],
+      [
+        "인접 건물에서 본 유리 상자",
+        "촬영일 미상",
+        "https://luxteel.com/projects/case-593"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "한미글로벌 · 광동제약 신사옥 준공 후 전경",
+        "url": "https://www.hanmiglobal.com/kr/report/view.asp?seq=97",
+        "image": "https://www.hanmiglobal.com/uploads/report2/01(79).jpg",
+        "sha256": "a10b512c6c4f38084f9c9fac98be499c8b6cf660af19443f6803531321dcdf57",
+        "use": "지상 15층, 붉은 표지 옆 영문, 흰색 입구 캐노피, 층별로 드러나는 홈과 돌출 경사면 및 동측 수직선을 확인했다."
+      },
+      {
+        "title": "동국씨엠 럭스틸 · 인접 사옥과의 대조",
+        "url": "https://luxteel.com/projects/case-593",
+        "image": "https://luxteel.com/projects/case-593/images/5394/thumbnail",
+        "sha256": "e37682945a4cfffb4a058e879e90280cd8153929cd2c15fc799ecaf54afd3acb",
+        "use": "오른쪽 광동타워에서 옅은 수직판이 아래로 접히는 모양을 대조했다."
+      },
+      {
+        "title": "메디파나뉴스 · 2024년 10월 이전 자료",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=332420",
+        "image": "https://cdn.medipana.com/news/photo/202410/332420_2_350.jpg",
+        "sha256": "a256c12d3cae69164d253cd9d47e50e93c0004ad054792e864d230ead5c4a5ea",
+        "use": "보도자료에 실린 투시도와 준공사진의 차이를 비교했다. 확정 근거는 한미글로벌 실물 전경과 거리 영상이다."
+      },
+      {
+        "title": "비즈워치 · 광동제약 신사옥 이전",
+        "url": "https://news.bizwatch.co.kr/article/mobile/2024/10/15/0020",
+        "use": "개방된 1~3층 로비와 1~4층 소통 공간의 용도를 참고했다."
+      }
+    ]
+  }
+}

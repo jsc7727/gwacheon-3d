@@ -1,0 +1,110 @@
+{
+  "B_8309": {
+    "view": {
+      "solheim-8309-back": [
+        "B_8309",
+        [
+          -9.7991,
+          23.0852,
+          19.8002
+        ],
+        [
+          -1.7354,
+          4.0884,
+          7.4
+        ],
+        25.0,
+        [
+          -0.391,
+          0.921,
+          1.32
+        ]
+      ]
+    },
+    "numerics": {
+      "front": 130.07448448061018,
+      "source": "reviewQueue.views/solheim-a-se",
+      "sourceFile": "solheim-review.json",
+      "existingAngles": [
+        130.1,
+        173.6,
+        164.8,
+        154.0,
+        81.4,
+        123.0
+      ],
+      "views": {
+        "solheim-8309-back": {
+          "probes": 24,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -194.28710000001212,
+            563.7102,
+            27.576200000000004
+          ],
+          "focusENU": [
+            -186.2234000000121,
+            544.7134,
+            15.176000000000004
+          ],
+          "buildingGap": 14.15
+        }
+      }
+    }
+  },
+  "B_8308": {
+    "view": {
+      "solheim-8308-back": [
+        "B_8308",
+        [
+          11.0598,
+          16.3968,
+          17.0803
+        ],
+        [
+          2.1438,
+          3.1784,
+          7.5
+        ],
+        20.6,
+        [
+          0.559,
+          0.829,
+          1.32
+        ]
+      ]
+    },
+    "numerics": {
+      "front": 253.41266144307284,
+      "source": "reviewQueue.views/solheim-b-west",
+      "sourceFile": "solheim-review.json",
+      "existingAngles": [
+        253.4,
+        180.3,
+        199.1,
+        238.3,
+        287.6,
+        240.6
+      ],
+      "views": {
+        "solheim-8308-back": {
+          "probes": 27,
+          "blockedBuildings": 0,
+          "blockedVegetation": 0,
+          "eyeENU": [
+            -186.09420000000955,
+            557.6877999999683,
+            25.1252
+          ],
+          "focusENU": [
+            -195.01020000000955,
+            544.4693999999683,
+            15.544899999999998
+          ],
+          "buildingGap": 7.095
+        }
+      }
+    }
+  }
+}

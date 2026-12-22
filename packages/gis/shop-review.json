@@ -1,0 +1,19 @@
+{
+  "B_13673": {
+    "sign": "AEHO · 26",
+    "addressSource": "https://aeho.imweb.me/about",
+    "note": "1층 애호의 공식 주소와 26번 표지로 식별했다. 남동쪽 흰색과 적갈색 분할, 둥근 모서리 뒤쪽 북측만 별도 반영했다. 유리블록 수와 주차층 깊이는 추정이다.",
+    "otherViews": [
+      ["애호 공식 주소", "확인 2026-12", "https://aeho.imweb.me/about"],
+      ["북측", "2026-06", "https://map.kakao.com/?panoid=1211807994&pan=186&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"]
+    ]
+  },
+  "B_3114": {
+    "sign": "만보성",
+    "addressSource": "https://dining.ayo.pe.kr/restaurant/34fba6122b2972a9a28d72d9e06c4445",
+    "note": "과천대로 155 1층 사업장 주소와 남동쪽 상부의 상호를 대조했다. 간판 크기·창 개수와 기단은 추정이며 6월 이후 영업 여부는 미확인이다.",
+    "otherViews": [
+      ["영업장 주소 대조", "확인 2026-12", "https://dining.ayo.pe.kr/restaurant/34fba6122b2972a9a28d72d9e06c4445"]
+    ]
+  }
+}

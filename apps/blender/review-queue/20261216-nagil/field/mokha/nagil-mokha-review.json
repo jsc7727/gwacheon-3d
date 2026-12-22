@@ -1,0 +1,719 @@
+{
+  "B_12473": {
+    "scope": "visible",
+    "view": "149 목하의 북동측 점포와 주차면, 남동측 긴 유리·두 층의 장단창·상부 아치",
+    "sign": "Nice to CU · CU",
+    "keep": [
+      "B_12473_Sign_Frame",
+      "B_12473_Detail_Violet"
+    ],
+    "note": "북동측 두 층 창문 사이 간격을 줄이고 세로창과 중앙 난간, 윗층 가로 슬릿·아치창·오른쪽 넓은 창을 맞췄다. 남동 긴 면은 창 위 짧은 보라색 간판과 교차로 쪽 돌출 양면 표지를 분리했다. 상층의 긴 창 네 열과 짧은 창 세 열, 그 위 큰 아치와 작은 아치·긴 슬릿을 구별했다. 기존 북동측 Nice to CU와 보라색 받침 두 메시는 유지한다.",
+    "limits": "점포 띠의 길이·짧은 창의 폭·윗층 박공의 깊이·난간 두께는 화면 비례 추정이다. 광원에 가린 옥상 기기와 지점명은 확정하지 않았다. 서측 끝의 원본 건물과 필지 차이 약 0.043㎡는 유지한다. 기단·외곽과 기존 충돌선은 유지했다. 실내나 주차 동선을 열지 않는다.",
+    "roofPhoto": "북동측 수평 두겁 위 작은 회색 박공이 보이며 남동측은 큰 삼각 윤곽이다. 작은 상부 아치와 박공형 금속 마감을 기존 대장 18.64m 안의 외장으로만 만들었다. 원래 평지붕과 설비를 유지한 후보이므로 실물 지붕 경사와 다를 수 있다.",
+    "rearEvidence": "긴 남동면은 카카오 1211808045의 249° 시야에서 다시 확인했다. 인접 151번지의 흰 벽과 나무무늬는 제외했다. 남서쪽 후면과 북서쪽은 가림으로 보류했다.",
+    "estimatesM": {
+      "storeTransom": 2.973,
+      "sideSignTop": 4.971,
+      "bladeOuterDepth": 0.936,
+      "archCentreFromLeft": 6.22,
+      "upperRakeTop": 18.371,
+      "lowerWindowBases": [
+        5.402,
+        9.196
+      ]
+    },
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808043&pan=221&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000",
+    "referencesSha256": {
+      "https://heyzip.kr/building/4129010300108410006": "c92965c29fd0277a4e9af2a04170a518a0e565692a5114df2b687760e29001ae",
+      "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000": "4368956bab28669eef81e1bd97e3849c5bdc4bb49d9216ebd092670841d2937d"
+    },
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "register": "1000000000000003436861",
+      "lot": "갈현동 841-6",
+      "pnu": "4129010300108410006",
+      "centroid": [
+        198598.023,
+        534550.717
+      ],
+      "registeredLotM2": 252,
+      "cadastralLotM2": 251.96973,
+      "insideLotRatio": 0.9997521,
+      "areaM2": 171.897,
+      "height": 18.64,
+      "floors": 4,
+      "groundM": 50.8693,
+      "completionYearFromAddressPage": 2024,
+      "sourceEdges": [
+        [
+          7,
+          5
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "주차 음영, 기둥과 상가 유리 하단을 위치별 지표 삼각망 높이에 맞췄다. 대장 높이와 기단은 유지했다.",
+      "limits": "현장 문턱 및 대지 경사는 미측량이다. 출입 가능한 실내와 차량 진입 동선을 지정하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "relativeRangeM": [
+        -0.166326,
+        -0.06101
+      ]
+    },
+    "sight": {
+      "eyeLocal": [
+        155.92,
+        -184.5
+      ],
+      "heading": 221,
+      "firstHit": "B_12473",
+      "distanceM": 9.22,
+      "limits": "도로 기준 조사점과 건물 도형의 평면 교차다. 실제 카메라 실측점은 미확인이다."
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,208,12,90,0,0,Float"
+      ],
+      [
+        "북동측 점포·필로티",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=221&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상부 난간과 아치창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=208&tilt=-39&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "긴 측면과 편의점 모서리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808045&pan=249&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 편의점 목록",
+        "2026-12-16 조회",
+        "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000"
+      ],
+      [
+        "대장 재게시 주소와 규모",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300108410006"
+      ],
+      [
+        "새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135812.477,4496455.119,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496495&urlY=1086377&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "주소와 사용승인일 재게시",
+        "2026-12-17 대조",
+        "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/149"
+      ],
+      [
+        "트인 주차면과 점포·보존 간판",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=221&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상층 아치와 수평 두겁 위 돌출부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=208&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "교차로에서 본 큰 아치와 짧은 보라색 띠",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808045&pan=249&tilt=-24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 정면 외장 보완",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,-152,12,80,Float"
+      ]
+    ],
+    "obstacles": [],
+    "obstacleBasis": "입면 부착물로 한정했다. 외부 계단·독립 기둥·바닥 장애물은 추가하지 않았다.",
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "보존 간판의 위치와 보라색 띠, 통유리 고창과 흰 기둥 하부",
+        "세로창 세 열과 중앙 난간, 최상층 아치창과 가로 슬릿",
+        "교차로 측 긴 입면의 창과 아치, 측면 CU와 모서리 표지의 간섭 여부",
+        "트인 주차면과 점포·보존 간판",
+        "상층 아치와 수평 두겁 위 돌출부",
+        "교차로에서 본 큰 아치와 짧은 보라색 띠"
+      ],
+      "views": [
+        [
+          "mokha-cu",
+          "Ground",
+          [
+            155.92,
+            -184.5,
+            -2.3429
+          ],
+          [
+            152.681,
+            -192.903,
+            -1.1597
+          ],
+          23,
+          [
+            0.55,
+            0.94,
+            1.21
+          ]
+        ],
+        [
+          "mokha-arch",
+          "Ground",
+          [
+            154.764,
+            -181.508,
+            7.443
+          ],
+          [
+            151.81,
+            -192.449,
+            8.2933
+          ],
+          18,
+          [
+            0.46,
+            0.71,
+            1.23
+          ]
+        ],
+        [
+          "mokha-sign",
+          "Ground",
+          [
+            162.775,
+            -192.101,
+            -2.4691
+          ],
+          [
+            156.398,
+            -195.835,
+            -0.1477
+          ],
+          23,
+          [
+            1,
+            0.22,
+            1.21
+          ]
+        ],
+        [
+          "mokha-east",
+          "Ground",
+          [
+            160.4,
+            -206.8,
+            6.712
+          ],
+          [
+            153.1803,
+            -201.8197,
+            7.0903
+          ],
+          18,
+          [
+            0.86,
+            -0.41,
+            1.34
+          ]
+        ]
+      ]
+    },
+    "candidateCheck": {
+      "lotOutsideM2": 0.0,
+      "lotClearanceM": 0.07361,
+      "guardedBasePoints": 4,
+      "centroidEPSG5186": [
+        198598.023,
+        534550.717
+      ],
+      "titleHeightM": 18.64,
+      "estimatedGradeM": 50.8693,
+      "emittedTopM": 18.419,
+      "numericTrianglesWithoutText": 24465,
+      "requestedLetters": [
+        [
+          "CU",
+          "PearlWhite"
+        ],
+        [
+          "CU",
+          "PearlWhite"
+        ],
+        [
+          "CU",
+          "PearlWhite"
+        ]
+      ],
+      "profile": "nagil_mokha_shop_arch",
+      "unchangedGroups": [
+        "Detail_Violet",
+        "Equipment_Concrete",
+        "Equipment_Frame",
+        "Equipment_Shade",
+        "Equipment_Steel",
+        "Foundation_Stone",
+        "Roof_Roof2",
+        "Sign_Frame"
+      ],
+      "terrainSamples": 517,
+      "relativeGroundRangeM": [
+        -0.166326,
+        -0.06101
+      ],
+      "newProjectionStreetGapM": 1.6834,
+      "intersectingBuildings": [],
+      "sourceSHA256": "cd276cbf284a1139c79969c7eebe17a90e6ce5e13ef10db0ee0eeb09ee0edd27"
+    },
+    "referenceUpdate": {
+      "checked": "2026-12-17",
+      "usageApprovalReported": "2024-03-18",
+      "repostedAreas432M2": [
+        118.3,
+        121.6,
+        121.6
+      ],
+      "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+      "publicPages": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108410006",
+          "sha256": "5404919ad6f241cce0c06be4671bc64b20bfc64f9bfaa75d11459fea278759b9",
+          "bytes": 69321
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/149",
+          "sha256": "a059ab145838e6028c6b8c4f7e3723bb0aa55012967206393f55d8d226312be1",
+          "bytes": 145028
+        },
+        {
+          "url": "https://www.gccity.go.kr/ghc/convenience/list.do?mId=0721000000",
+          "sha256": "4368956bab28669eef81e1bd97e3849c5bdc4bb49d9216ebd092670841d2937d",
+          "bytes": 190259
+        }
+      ],
+      "street": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211808043&pan=221&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "트인 주차면과 점포·보존 간판",
+          "sha256": "522ba3c85a9c20dd1eb04ee4e26f27cbefeba21f311c76412558924af826d5df"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808043&pan=208&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "상층 아치와 수평 두겁 위 돌출부",
+          "sha256": "449b6255199056ede1f9ea956bc22b4a97d06a4d0c23af5ba62fefb41d897dad"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808045&pan=249&tilt=-24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "교차로에서 본 큰 아치와 짧은 보라색 띠",
+          "sha256": "d02d9e5459242b0a8079e2e01534826eb702300fbce950474af9ef9e79cac49a"
+        },
+        {
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,-152,12,80,Float",
+          "month": "2026-04",
+          "scope": "정면 비례와 저층 기둥",
+          "sha256": "2fe9ff8c16082ab4fd5f5a3977abe8bea158fcea87064d45348fb5eea62eb932"
+        }
+      ]
+    }
+  },
+  "B_13151": {
+    "scope": "visible",
+    "view": "150번지 주차 기둥과 우편함, 세로 핀, 모따기와 남동측 유리벽",
+    "sign": "150",
+    "keep": [],
+    "note": "주소판 150과 조명 아래의 우편함 다섯 줄, 좌측 주차 기둥의 검정·노랑 모서리 띠, 사각창의 돌출 테두리·유리 난간을 반영했다. 오른쪽 두 층 연속 핀의 폭을 늘렸다. 남동측 1층에는 모따기에서 이어지는 검은 틀의 긴 유리면이 보여 r1의 막힌 회색 벽을 교체했다. 상단과 하단의 벽돌 줄눈 방향은 모두 세로로 유지했다.",
+    "limits": "핀의 수·폭, 유리 난간의 깊이·투명도, 금속 경사면의 단차, 유리창 칸과 출입구 위치는 추정이다. 판독한 150 외의 우편 정보나 업소명은 넣지 않았다. 기단·외곽과 기존 충돌선은 유지했다. 실내나 주차 동선을 열지 않는다.",
+    "roofPhoto": "어두운 상층 벽과 가는 가로창, 모따기 위 금속 경사부와 판금 돌출창을 지상 시야로 확인했다. 기존 평지붕·설비와 15.14m 본체를 유지한 채 입면 부품을 붙였다. 지붕 전체 형상과 안쪽 구조는 미확인이다.",
+    "rearEvidence": "1211808045의 344° 시야에서 남동측 지면부터 상층까지 대조했다. 북쪽과 서측의 깊은 후퇴부는 기존 추정을 유지했다. 서측 1211808039의 68° 방향은 이웃 B_13871이 먼저 걸려 사용하지 않았다.",
+    "estimatesM": {
+      "lightTop": 2.559,
+      "shopTransom": 2.6,
+      "louvreDepth": 0.369,
+      "upperWallTransition": 10.814,
+      "metalBayProjection": 0.562,
+      "louvreSpan": 1.807
+    },
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808043&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/dept/contents.do?mId=0210040100",
+    "referencesSha256": {
+      "https://heyzip.kr/building/4129010300108370007": "bf9a46891c8db3c4882036a0c6cc332115b7b40fabe868adfc8b68e98f098d7e",
+      "https://www.gccity.go.kr/dept/contents.do?mId=0210040100": "10cb24695fedcdf39cb97b73b8014ab9e24c75447516ec123ac7bb71d0f9f976"
+    },
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "register": "1000000000000004677846",
+      "lot": "갈현동 837-7",
+      "pnu": "4129010300108370007",
+      "centroid": [
+        198612.928,
+        534577.782
+      ],
+      "registeredLotM2": 220,
+      "cadastralLotM2": 219.95605,
+      "insideLotRatio": 1.0,
+      "areaM2": 147.882,
+      "height": 15.14,
+      "floors": 4,
+      "groundM": 51.3432,
+      "completionYearFromAddressPage": 2024,
+      "sourceEdges": [
+        [
+          18,
+          15,
+          14
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          13,
+          9
+        ]
+      ],
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "주차 음영, 기둥과 상가 유리 하단을 위치별 지표 삼각망 높이에 맞췄다. 대장 높이와 기단은 유지했다.",
+      "limits": "현장 문턱 및 대지 경사는 미측량이다. 출입 가능한 실내와 차량 진입 동선을 지정하지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "relativeRangeM": [
+        -0.229378,
+        -0.138828
+      ]
+    },
+    "sight": {
+      "eyeLocal": [
+        156.27,
+        -184.69
+      ],
+      "heading": 15,
+      "firstHit": "B_13151",
+      "distanceM": 6.22,
+      "limits": "도로 기준 조사점과 건물 도형의 평면 교차다. 실제 카메라 실측점은 미확인이다."
+    },
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,28,14,90,0,0,Float"
+      ],
+      [
+        "남서쪽 주차 입면 및 150 표지",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상부 핀과 슬릿",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=28&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "모따기와 긴 측면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808045&pan=344&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 노인복지시설 목록의 1층 주소, 상호는 보류",
+        "2026-12-16 조회",
+        "https://www.gccity.go.kr/dept/contents.do?mId=0210040100"
+      ],
+      [
+        "대장 재게시 주소와 규모",
+        "2026-12-16 조회",
+        "https://heyzip.kr/building/4129010300108370007"
+      ],
+      [
+        "새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135831.213,4496489.299,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496532&urlY=1086444&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "주소와 사용승인일 재게시",
+        "2026-12-17 대조",
+        "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/150"
+      ],
+      [
+        "주차 기둥과 상가 유리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=15&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "핀과 최상단 짧은 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808043&pan=28&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "모따기와 1층 유리 전면·윗층 돌출부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808045&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 정면 외장 보완",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,28,14,80,Float"
+      ]
+    ],
+    "obstacles": [],
+    "obstacleBasis": "입면 부착물로 한정했다. 외부 계단·독립 기둥·바닥 장애물은 추가하지 않았다.",
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "주차 음영과 출입 유리·작은 조명·150 표찰의 위치",
+        "세로 핀 11줄의 깊이, 사각창과 가로창의 상하 관계",
+        "모따기 가로창과 긴 면 혼합창 세 열, 최상층 판금 돌출부",
+        "주차 기둥과 상가 유리",
+        "핀과 최상단 짧은 창",
+        "모따기와 1층 유리 전면·윗층 돌출부"
+      ],
+      "views": [
+        [
+          "n150-entry",
+          "Ground",
+          [
+            156.27,
+            -184.69,
+            -2.3453
+          ],
+          [
+            158.1287,
+            -179.1967,
+            -1.8018
+          ],
+          19,
+          [
+            -0.4,
+            -0.79,
+            1.29
+          ]
+        ],
+        [
+          "n150-fins",
+          "Ground",
+          [
+            155.92,
+            -184.5,
+            4.167
+          ],
+          [
+            159.3719,
+            -179.8853,
+            6.1352
+          ],
+          15,
+          [
+            -0.3,
+            -0.84,
+            1.34
+          ]
+        ],
+        [
+          "n150-corner",
+          "Ground",
+          [
+            168,
+            -191.6,
+            -2.421
+          ],
+          [
+            163.114,
+            -179.945,
+            1.8072
+          ],
+          19,
+          [
+            0.43,
+            -0.92,
+            1.41
+          ]
+        ],
+        [
+          "n150-metal",
+          "Ground",
+          [
+            174,
+            -180,
+            5.674
+          ],
+          [
+            167.93,
+            -173.61,
+            7.0592
+          ],
+          20,
+          [
+            0.89,
+            -0.39,
+            1.34
+          ]
+        ]
+      ]
+    },
+    "candidateCheck": {
+      "lotOutsideM2": 0.0,
+      "lotClearanceM": 0.70428,
+      "guardedBasePoints": 10,
+      "centroidEPSG5186": [
+        198612.928,
+        534577.782
+      ],
+      "titleHeightM": 15.14,
+      "estimatedGradeM": 51.3432,
+      "emittedTopM": 14.919,
+      "numericTrianglesWithoutText": 12560,
+      "requestedLetters": [
+        [
+          "150",
+          "Frame"
+        ]
+      ],
+      "profile": "nagil_150_bevel",
+      "unchangedGroups": [
+        "Equipment_Concrete",
+        "Equipment_Frame",
+        "Equipment_Shade",
+        "Equipment_Steel",
+        "Foundation_Stone",
+        "Roof_Roof2"
+      ],
+      "terrainSamples": 496,
+      "relativeGroundRangeM": [
+        -0.229378,
+        -0.138828
+      ],
+      "newProjectionStreetGapM": 0.6497,
+      "intersectingBuildings": [],
+      "sourceSHA256": "cd276cbf284a1139c79969c7eebe17a90e6ce5e13ef10db0ee0eeb09ee0edd27"
+    },
+    "referenceUpdate": {
+      "checked": "2026-12-17",
+      "usageApprovalReported": "2024-11-15",
+      "repostedAreas432M2": [
+        92.8,
+        100.5,
+        124.3
+      ],
+      "limits": "주소·대장 재게시 자료의 4·3·2층 면적과 사용승인일이다. 외장 비율이나 경사 결정에는 사용하지 않았다.",
+      "publicPages": [
+        {
+          "url": "https://heyzip.kr/building/4129010300108370007",
+          "sha256": "35941cc30e8e51bfd66b980fcb3aa44ba488bc2170b16e2664a4b47e6e536f57",
+          "bytes": 67286
+        },
+        {
+          "url": "https://juso.zzxxccvv.com/a/%EA%B2%BD%EA%B8%B0/%EA%B3%BC%EC%B2%9C%EC%8B%9C/%EA%B3%BC%EC%B2%9C%EB%8C%80%EB%A1%9C6%EB%82%98%EA%B8%B8/150",
+          "sha256": "25f65a13f6c3d7ce635f01d58b7d2e39f70d5873f41f9433376fb79acfa76b39",
+          "bytes": 140559
+        },
+        {
+          "url": "https://www.gccity.go.kr/dept/contents.do?mId=0210040100",
+          "sha256": "10cb24695fedcdf39cb97b73b8014ab9e24c75447516ec123ac7bb71d0f9f976",
+          "bytes": 354507
+        }
+      ],
+      "street": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211808043&pan=15&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "주차 기둥과 상가 유리",
+          "sha256": "d1c2342e2d2982b53d35bf1055094222fcccd6093d9c7355f105c363b97bd04b"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808043&pan=28&tilt=-38&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "핀과 최상단 짧은 창",
+          "sha256": "ec09eec2ae1e553ae18a57f3ccd0f6d18c0a17be425b2f3c40b7c93486d031a2"
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211808045&pan=344&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "scope": "모따기와 1층 유리 전면·윗층 돌출부",
+          "sha256": "b874757cf9e9df635dc0fdebd0d7621735c68f53fc723099129c586ecc0c14dc"
+        },
+        {
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=wVIlip070frnnSxd3hlhvg,28,14,80,Float",
+          "month": "2026-04",
+          "scope": "정면 비례와 저층 기둥",
+          "sha256": "a795e80c37d418906abb3e9f806806d03b90a3ef2b188e199e4fc93cfae7c87a"
+        }
+      ]
+    }
+  }
+}

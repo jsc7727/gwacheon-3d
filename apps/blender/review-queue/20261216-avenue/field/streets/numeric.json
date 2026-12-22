@@ -1,0 +1,160 @@
+{
+  "B_13611": {
+    "address": "과천대로12다길 23",
+    "register": "1000000000000006494841",
+    "height": 17.725,
+    "floors": 4,
+    "groundM": 69.3717,
+    "labels": 1,
+    "moved": [],
+    "r1": 5217,
+    "candidate": {
+      "sourcePolygons": 9778,
+      "layers": {
+        "Facade": 3181,
+        "Detail": 6380,
+        "Glazing": 217
+      },
+      "oldTrianglesRemaining": {},
+      "protected": [
+        "B_13611_Foundation_Stone",
+        "B_13611_Roof_Zinc"
+      ],
+      "maxZ": 17.716
+    },
+    "obstacles": 1,
+    "groundSamples": 764,
+    "maxGradeDeltaM": 0.0,
+    "moduleSHA256": "a27836840e9ffe2d2f6caca792d1a86489626403bfc7d2c702ce6481de5beaea"
+  },
+  "B_447": {
+    "address": "가일로 8",
+    "register": "11081100172565",
+    "height": 6.35,
+    "floors": 2,
+    "groundM": 62.0231,
+    "labels": 2,
+    "moved": [
+      {
+        "before": {
+          "text": "8",
+          "material": "PearlWhite",
+          "size": [
+            0.122,
+            0.128
+          ],
+          "wall": [
+            14.467833949038274,
+            0.536,
+            0.9248158814035459
+          ],
+          "enu": [
+            125.42240765297308,
+            457.06836842816966,
+            0.9248158814035459
+          ]
+        },
+        "after": {
+          "text": "8",
+          "material": "PearlWhite",
+          "size": [
+            0.122,
+            0.128
+          ],
+          "wall": [
+            0.081,
+            1.188,
+            1.3588358347871936
+          ],
+          "enu": [
+            111.10242168310549,
+            458.5994128102813,
+            1.3588358347871936
+          ]
+        },
+        "delta": [
+          -14.319985969867588,
+          1.531044382111645,
+          0.43401995338364774
+        ]
+      }
+    ],
+    "r1": 3822,
+    "candidate": {
+      "sourcePolygons": 3950,
+      "layers": {
+        "Facade": 313,
+        "Detail": 3624,
+        "Glazing": 4,
+        "Trim": 9
+      },
+      "oldTrianglesRemaining": {
+        "Facade_Pane0": 8,
+        "Facade_Pane1": 16,
+        "Facade_Pane2": 8,
+        "Facade_Pane3": 6,
+        "Glazing_Blind": 6,
+        "Glazing_Smoked": 6,
+        "Glazing_Steel": 12,
+        "Trim_Alu": 114,
+        "Trim_Steel": 228
+      },
+      "protected": [
+        "B_447_Detail_Aqua",
+        "B_447_Detail_Frame",
+        "B_447_Foundation_Stone",
+        "B_447_Roof_Zinc",
+        "B_447_Sign_Navy"
+      ],
+      "maxZ": 4.9995,
+      "curveToOriginalTextGapM": 0.061689
+    },
+    "obstacles": 4,
+    "groundSamples": 441,
+    "maxGradeDeltaM": 0.0,
+    "moduleSHA256": "3cc9f6787776aae6f5bcfc05b0d375738362c01c3702ef6ae074e3c91235df9d"
+  },
+  "B_3113": {
+    "address": "과천대로 157",
+    "register": "11081100191920",
+    "height": 11.08,
+    "floors": 2,
+    "groundM": 60.7485,
+    "labels": 14,
+    "moved": [],
+    "r1": 10141,
+    "candidate": {
+      "sourcePolygons": 9670,
+      "layers": {
+        "Facade": 380,
+        "Detail": 4120,
+        "Trim": 5160,
+        "Glazing": 10
+      },
+      "oldTrianglesRemaining": {
+        "Facade_Pane0": 2,
+        "Facade_Pane1": 12,
+        "Facade_Pane2": 6,
+        "Facade_Pane3": 10,
+        "Glazing_Blind": 2,
+        "Glazing_Smoked": 4,
+        "Glazing_Steel": 6,
+        "Trim_Alu": 120,
+        "Trim_Steel": 166
+      },
+      "protected": [
+        "B_3113_Detail_Obsidian",
+        "B_3113_Detail_Ochre",
+        "B_3113_Foundation_Stone",
+        "B_3113_Roof_Zinc",
+        "B_3113_Sign_Alu",
+        "B_3113_Sign_Brass"
+      ],
+      "maxZ": 11.052
+    },
+    "obstacles": 6,
+    "groundSamples": 749,
+    "maxGradeDeltaM": 0.0,
+    "moduleSHA256": "7c1c6d10a1a00d590d0c2b55a7f3163002e9aa241a68487f125d9ad58b768927"
+  }
+}

@@ -1,0 +1,928 @@
+{
+  "crs": "EPSG:5186",
+  "bounds": [
+    197600.0,
+    533950.0,
+    199300.0,
+    535500.0
+  ],
+  "origin": [
+    198450,
+    534750
+  ],
+  "sources": [
+    {
+      "id": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "id": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "id": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "id": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "id": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "status": "과천시 도로부속물 차도면과 새주소도로구간·실폭도로의 교차 검토를 통과한 가일로, 찬우물로, 중앙로 및 접속부다.",
+  "basis": [
+    "2026-01-14 도로부속물과 2026-08-06 새주소도로 자료를 대조했다. 개별 LOD_YMD는 자료의 날짜 필드로 개통일이나 측량일을 뜻하지 않는다.",
+    "추가 면은 실제 차도면 폴리곤을 사용한다. 10개 도로 중심선의 비어 있는 부분 또는 5개 횡단보도와의 교차를 따라 대상 차도면만 선별했다. 임의의 중심선 폭을 도로로 만들지 않는다.",
+    "LOD_YMD가 20230217인 차도면 29건과 별도 검토한 날짜 미상 4건을 사용했다. 100620과 100472는 도로명 중심선과 겹치며 기존 실폭도로 333이 면적의 90% 이상을 지지한다. 100465와 25010009는 날짜가 없어 RW 333과 일치하는 연결부만 유지했다.",
+    "RW 333 전체는 2013년 기록이고 신축 건물과 겹쳐 여전히 제외한다. 1mm 정밀도에서 생기는 미세한 틈도 차도면 사이의 RW 333 실제 면 안에서만 이었다.",
+    "기존 도로·도로폭 보완·시 건물·보도·중앙분리대·RW 581 덮개와 겹치는 면은 제외했다. 길이와 면적은 원자료 평면 기준이며 GLB에서는 좌표 정밀도에 따라 차이가 날 수 있다.",
+    "변경 전 현행 도형은 15145195의 실폭도로와 15145144의 별도 폭 보완 면을 합친 값이다. 수치는 EPSG:5186의 m·㎡ 단위이고 bounds는 서·남·동·북 순이다.",
+    "가일로의 포장은 2026년 4월 네이버 거리뷰와 6월 카카오 로드뷰를 통해 대조했다. 아래 링크는 인근 지점을 표시하며 도로 경계 치수의 원전은 도로부속물 지도다. 보도 주변의 턱과 진행 방향별 통행 허용 여부는 확인하지 않았다.",
+    "삼현로의 기존 선·건물 충돌 구간, 벌말로 고속도로 분기와 샛말로의 시점 차이, 개통 여부가 확인되지 않은 도로는 이번 보완에서 제외했다."
+  ],
+  "summary": {
+    "sources": [
+      "15129912/RDL_RDAR_AS",
+      "15145195/TL_SPRD_RW/333"
+    ],
+    "addedAreaM2": 10540.3455,
+    "addedParts": 5,
+    "roadRecords": 33,
+    "datedRecords": 29,
+    "undatedRecords": [
+      100465,
+      100472,
+      100620,
+      25010009
+    ],
+    "restoredAxisM": 919.257,
+    "restoredJunctions": [
+      [
+        30,
+        60
+      ],
+      [
+        30,
+        61
+      ],
+      [
+        30,
+        191
+      ],
+      [
+        30,
+        192
+      ],
+      [
+        192,
+        225
+      ]
+    ],
+    "crossingIDs": [
+      100418,
+      100419,
+      100421,
+      100422,
+      100425
+    ],
+    "centrelineIDs": [
+      28,
+      30,
+      60,
+      61,
+      191,
+      192,
+      200,
+      224,
+      225,
+      243
+    ],
+    "widthSeamsM2": 0.009887
+  },
+  "roads": [
+    {
+      "id": 28,
+      "name": "가일1로",
+      "lengthM": 387.6228,
+      "gapBeforeM": 7.0178,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 30,
+      "name": "가일로",
+      "lengthM": 604.6244,
+      "gapBeforeM": 546.4741,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 60,
+      "name": "가일로",
+      "lengthM": 210.113,
+      "gapBeforeM": 5.5143,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 61,
+      "name": "김영철길",
+      "lengthM": 232.5484,
+      "gapBeforeM": 6.7803,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 191,
+      "name": "가일로",
+      "lengthM": 99.8692,
+      "gapBeforeM": 6.0087,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 192,
+      "name": "찬우물로",
+      "lengthM": 403.1667,
+      "gapBeforeM": 133.3857,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 200,
+      "name": "중앙로",
+      "lengthM": 184.3595,
+      "gapBeforeM": 146.1511,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 224,
+      "name": "찬우물로",
+      "lengthM": 133.5952,
+      "gapBeforeM": 62.2749,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 225,
+      "name": "찬우물로",
+      "lengthM": 152.3713,
+      "gapBeforeM": 2.1029,
+      "gapAfterM": 0.0
+    },
+    {
+      "id": 243,
+      "name": "가일로",
+      "lengthM": 226.5938,
+      "gapBeforeM": 3.5475,
+      "gapAfterM": 0.0
+    }
+  ],
+  "junctions": [
+    {
+      "ids": [
+        30,
+        60
+      ],
+      "xy": [
+        198509.05,
+        535203.88
+      ],
+      "gapToOldStreetM": 5.0584,
+      "inside": true
+    },
+    {
+      "ids": [
+        30,
+        61
+      ],
+      "xy": [
+        198407.63,
+        535271.03
+      ],
+      "gapToOldStreetM": 6.6246,
+      "inside": true
+    },
+    {
+      "ids": [
+        30,
+        191
+      ],
+      "xy": [
+        198486.46,
+        535202.9
+      ],
+      "gapToOldStreetM": 4.7793,
+      "inside": true
+    },
+    {
+      "ids": [
+        30,
+        192
+      ],
+      "xy": [
+        198588.68,
+        535189.77
+      ],
+      "gapToOldStreetM": 37.1189,
+      "inside": true
+    },
+    {
+      "ids": [
+        192,
+        225
+      ],
+      "xy": [
+        198669.37,
+        535293.49
+      ],
+      "gapToOldStreetM": 0.7313,
+      "inside": true
+    }
+  ],
+  "crossings": [
+    {
+      "id": 100418,
+      "xy": [
+        198904.26,
+        535411.01
+      ],
+      "shareBefore": 0.2342,
+      "shareAfter": 1.0
+    },
+    {
+      "id": 100419,
+      "xy": [
+        198864.26,
+        535394.02
+      ],
+      "shareBefore": 0.3873,
+      "shareAfter": 1.0
+    },
+    {
+      "id": 100421,
+      "xy": [
+        198547.82,
+        535202.85
+      ],
+      "shareBefore": 0.0,
+      "shareAfter": 1.0
+    },
+    {
+      "id": 100422,
+      "xy": [
+        198592.08,
+        535194.35
+      ],
+      "shareBefore": 0.0,
+      "shareAfter": 1.0
+    },
+    {
+      "id": 100425,
+      "xy": [
+        198266.32,
+        535193.78
+      ],
+      "shareBefore": 0.0,
+      "shareAfter": 1.0
+    }
+  ],
+  "carriageways": [
+    {
+      "id": 33,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 14124.5808,
+      "addedM2": 158.8167,
+      "addedBounds": [
+        198898.11,
+        535395.15,
+        198916.22,
+        535413.31
+      ],
+      "roadSegments": [],
+      "crosswalks": [
+        100418
+      ]
+    },
+    {
+      "id": 37,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 45.5333,
+      "addedM2": 16.909,
+      "addedBounds": [
+        198666.26,
+        535286.24,
+        198672.51,
+        535302.45
+      ],
+      "roadSegments": [
+        192,
+        225
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 40,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 1275.8819,
+      "addedM2": 8.6532,
+      "addedBounds": [
+        198613.49,
+        535162.0,
+        198630.02,
+        535179.79
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": [
+        100423
+      ]
+    },
+    {
+      "id": 42,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 947.6099,
+      "addedM2": 947.6099,
+      "addedBounds": [
+        198585.52,
+        535191.66,
+        198672.37,
+        535295.58
+      ],
+      "roadSegments": [
+        192
+      ],
+      "crosswalks": [
+        100422
+      ]
+    },
+    {
+      "id": 1192,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 4298.82,
+      "addedM2": 3251.1076,
+      "addedBounds": [
+        198821.94,
+        535380.9,
+        198979.01,
+        535500.0
+      ],
+      "roadSegments": [
+        200
+      ],
+      "crosswalks": [
+        100419
+      ]
+    },
+    {
+      "id": 1203,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 39.2704,
+      "addedM2": 23.7638,
+      "addedBounds": [
+        198708.07,
+        535429.66,
+        198717.05,
+        535435.78
+      ],
+      "roadSegments": [
+        224
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1206,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 4252.7621,
+      "addedM2": 714.5443,
+      "addedBounds": [
+        198820.66,
+        535379.89,
+        198908.3,
+        535421.21
+      ],
+      "roadSegments": [
+        200
+      ],
+      "crosswalks": [
+        100418,
+        100419,
+        100420
+      ]
+    },
+    {
+      "id": 1207,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 49.3469,
+      "addedM2": 49.3469,
+      "addedBounds": [
+        198695.77,
+        535491.03,
+        198707.51,
+        535500.0
+      ],
+      "roadSegments": [
+        224
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1208,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 249.8518,
+      "addedM2": 249.8518,
+      "addedBounds": [
+        198702.18,
+        535433.48,
+        198713.1,
+        535491.91
+      ],
+      "roadSegments": [
+        224
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1220,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 506.9839,
+      "addedM2": 506.9839,
+      "addedBounds": [
+        198437.15,
+        535202.79,
+        198479.26,
+        535249.16
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1221,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 421.2377,
+      "addedM2": 421.2377,
+      "addedBounds": [
+        198409.38,
+        535242.97,
+        198444.91,
+        535276.27
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1222,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 185.9876,
+      "addedM2": 31.7275,
+      "addedBounds": [
+        198488.13,
+        535206.75,
+        198511.75,
+        535245.1
+      ],
+      "roadSegments": [
+        60
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1230,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 531.8916,
+      "addedM2": 531.8916,
+      "addedBounds": [
+        198270.24,
+        535195.17,
+        198316.99,
+        535259.79
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1231,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 362.8265,
+      "addedM2": 362.8265,
+      "addedBounds": [
+        198229.51,
+        535172.59,
+        198274.47,
+        535201.78
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": [
+        100425
+      ]
+    },
+    {
+      "id": 1247,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 210.618,
+      "addedM2": 186.7344,
+      "addedBounds": [
+        198605.28,
+        535158.46,
+        198620.73,
+        535183.35
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1248,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 219.5019,
+      "addedM2": 145.4896,
+      "addedBounds": [
+        198590.57,
+        535173.56,
+        198610.75,
+        535191.66
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": [
+        100422
+      ]
+    },
+    {
+      "id": 1249,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 125.4034,
+      "addedM2": 105.6053,
+      "addedBounds": [
+        198581.96,
+        535185.9,
+        198598.48,
+        535198.18
+      ],
+      "roadSegments": [
+        30,
+        192
+      ],
+      "crosswalks": [
+        100422
+      ]
+    },
+    {
+      "id": 1250,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 50.2417,
+      "addedM2": 35.0812,
+      "addedBounds": [
+        198547.25,
+        535198.76,
+        198552.62,
+        535206.46
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": [
+        100421
+      ]
+    },
+    {
+      "id": 1251,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 340.0604,
+      "addedM2": 239.623,
+      "addedBounds": [
+        198551.34,
+        535189.72,
+        198585.52,
+        535206.23
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1255,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 189.5648,
+      "addedM2": 189.5644,
+      "addedBounds": [
+        198488.07,
+        535196.56,
+        198505.7,
+        535209.18
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1256,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 89.469,
+      "addedM2": 89.469,
+      "addedBounds": [
+        198503.56,
+        535197.43,
+        198515.46,
+        535209.18
+      ],
+      "roadSegments": [
+        30,
+        60
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1257,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 134.2532,
+      "addedM2": 133.8404,
+      "addedBounds": [
+        198474.55,
+        535196.56,
+        198489.69,
+        535211.52
+      ],
+      "roadSegments": [
+        30,
+        191
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1258,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 162.8162,
+      "addedM2": 23.0697,
+      "addedBounds": [
+        198289.69,
+        535259.79,
+        198323.16,
+        535275.28
+      ],
+      "roadSegments": [
+        243
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1260,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 105.0818,
+      "addedM2": 44.2002,
+      "addedBounds": [
+        198315.92,
+        535251.07,
+        198323.35,
+        535264.77
+      ],
+      "roadSegments": [
+        30,
+        243
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1263,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 818.7519,
+      "addedM2": 608.1265,
+      "addedBounds": [
+        198333.41,
+        535262.4,
+        198405.33,
+        535281.49
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1264,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 59.9514,
+      "addedM2": 59.9479,
+      "addedBounds": [
+        198403.8,
+        535266.48,
+        198410.48,
+        535279.21
+      ],
+      "roadSegments": [
+        30,
+        61
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1270,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 129.2687,
+      "addedM2": 32.1891,
+      "addedBounds": [
+        198405.33,
+        535276.27,
+        198411.84,
+        535312.95
+      ],
+      "roadSegments": [
+        61
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 1278,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 328.9707,
+      "addedM2": 247.0284,
+      "addedBounds": [
+        198511.75,
+        535197.93,
+        198547.5,
+        535206.75
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": [
+        100421
+      ]
+    },
+    {
+      "id": 1281,
+      "route": 0,
+      "lodYmd": "20230217",
+      "areaM2": 101.8548,
+      "addedM2": 91.336,
+      "addedBounds": [
+        198609.15,
+        535157.93,
+        198629.38,
+        535179.79
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": []
+    },
+    {
+      "id": 100465,
+      "route": 200427,
+      "lodYmd": null,
+      "areaM2": 1599.7933,
+      "addedM2": 0.8992,
+      "addedBounds": [
+        198131.91,
+        535217.72,
+        198138.89,
+        535223.07
+      ],
+      "roadSegments": [
+        28
+      ],
+      "crosswalks": [],
+      "oldWidthCode": 333,
+      "oldWidthShare": 0.0006,
+      "narrowJoinOnly": true
+    },
+    {
+      "id": 100472,
+      "route": 200434,
+      "lodYmd": null,
+      "areaM2": 126.6089,
+      "addedM2": 122.7336,
+      "addedBounds": [
+        198126.82,
+        535208.82,
+        198142.28,
+        535224.13
+      ],
+      "roadSegments": [
+        28,
+        30
+      ],
+      "crosswalks": [],
+      "oldWidthCode": 333,
+      "oldWidthShare": 0.9038,
+      "narrowJoinOnly": false
+    },
+    {
+      "id": 100620,
+      "route": 200476,
+      "lodYmd": null,
+      "areaM2": 902.0855,
+      "addedM2": 902.0855,
+      "addedBounds": [
+        198132.66,
+        535163.49,
+        198229.51,
+        535215.13
+      ],
+      "roadSegments": [
+        30
+      ],
+      "crosswalks": [],
+      "oldWidthCode": 333,
+      "oldWidthShare": 0.9676,
+      "narrowJoinOnly": false
+    },
+    {
+      "id": 25010009,
+      "route": 25010011,
+      "lodYmd": null,
+      "areaM2": 560.4691,
+      "addedM2": 8.0436,
+      "addedBounds": [
+        198474.55,
+        535198.79,
+        198482.6,
+        535202.79
+      ],
+      "roadSegments": [
+        191
+      ],
+      "crosswalks": [],
+      "oldWidthCode": 333,
+      "oldWidthShare": 0.0144,
+      "narrowJoinOnly": true
+    }
+  ],
+  "views": [
+    {
+      "id": "B_494",
+      "naver": "https://map.naver.com/p?c=19.00,0,0,1,adh&p=KVMRtkuKct0qo-DPBqzKWg,-167,14,80,Float",
+      "naverMonth": "2026-04",
+      "kakao": "https://map.kakao.com/?panoid=1211805544&pan=211&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "kakaoMonth": "2026-06"
+    },
+    {
+      "id": "B_459",
+      "naver": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ZNZh6AANUvaEGk50I74jAQ,52,14,90,0,0,Float",
+      "naverMonth": "2026-04",
+      "kakao": "https://map.kakao.com/?panoid=1211805504&pan=70&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "kakaoMonth": "2026-06"
+    },
+    {
+      "id": "B_462",
+      "naver": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=N3K44mY0CwyVhDVU-llBpg,315,14,90,0,0,Float",
+      "naverMonth": "2026-04",
+      "kakao": "https://map.kakao.com/?panoid=1211805454&pan=276&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "kakaoMonth": "2026-06"
+    },
+    {
+      "id": "B_12411",
+      "naver": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=9admbtnKbl5_fkWItX3bUw,32,14,90,0,0,Float",
+      "naverMonth": "2026-04",
+      "kakao": "https://map.kakao.com/?panoid=1211805397&pan=42&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "kakaoMonth": "2026-06"
+    }
+  ]
+}

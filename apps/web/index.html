@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ko" class="staticEntry">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>과천지식정보타운 3D 지도 | 거리뷰와 도시 탐색</title>
+  <meta name="google-site-verification" content="yiaSjfZfAeR4f0vJnbOBkg6493PKvVfccKA-JJFT8cA">
+  <meta name="naver-site-verification" content="fb94d62d2b14e16d93a65702d7169f5a5869e9b6" />
+  <script>
+    document.documentElement.classList.remove('staticEntry')
+    const sceneParams=new URLSearchParams(location.search)
+    if(!['map','overview','walk','building','bridge','follow','citizen','turn','season','time','weather'].some(key=>sceneParams.has(key))){
+      document.documentElement.classList.add('atEntry')
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?no-inline">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/intro/intro.css">
+</head>
+<body>
+  <section id="entry" aria-label="과천지식정보타운 첫 화면" data-period="dusk">
+    <div class="scenery" aria-hidden="true">
+      <video id="entryFilm" muted playsinline loop preload="none" tabindex="-1" disablepictureinpicture></video>
+    </div>
+    <div class="entryInner">
+      <div class="entryBar">
+        <div class="entryLogo"><i data-lucide="layers"></i> GWACHEON <span>3D</span></div>
+        <button id="filmToggle" aria-label="배너 영상 재생" aria-controls="entryFilm">
+          <span class="filmIcon" aria-hidden="true"><i data-lucide="play"></i><i data-lucide="pause"></i></span><span id="filmScene">영상 보기</span>
+        </button>
+        <button id="aboutOpen" aria-controls="entryInfo" aria-haspopup="dialog"><i data-lucide="info"></i> 지도 정보</button>
+      </div>
+      <div class="entryCenter">
+        <div class="entryHero">
+          <div class="entryPlace"><i data-lucide="map-pin"></i> 경기도 과천시 갈현동</div>
+          <h1>과천지식정보타운<span class="entrySuffix"> 3D 지도</span></h1>
+          <p>건물을 검색하고, 보도를 확대해<br class="entryBreak"> 3D 거리뷰로 걸어보세요.</p>
+          <noscript>
+            <p>경기도 과천시 과천지식정보타운의 건물 도형 435개와 주변 도로, 하천을 담았습니다. 371개는 건축물대장 높이를 반영했고 64개는 평면으로 표시합니다.</p>
+            <p>지도를 직접 움직이려면 자바스크립트를 켜세요. 아래 자료와 영상은 바로 열 수 있습니다.</p>
+            <ul>
+              <li><a href="/guide">지도 이용 안내와 자료 출처</a></li>
+              <li><a href="/seasons">과천지식정보타운 사계절 4K 영상</a></li>
+              <li><a href="/survey">건물 외관 대조표</a></li>
+              <li><a href="/road-review">도로·교차로 검토</a></li>
+            </ul>
+          </noscript>
+          <div class="entryActions">
+            <a href="/?map=1" class="entryMain" data-enter="map"><i data-lucide="map"></i> 전체 지도 열기</a>
+            <button id="entryKeys" aria-controls="entryInfo" aria-haspopup="dialog"><i data-lucide="keyboard"></i> 조작법</button>
+          </div>
+        </div>
+        <div class="entryPeriod" role="group" aria-label="첫 화면 시간대">
+          <button data-light="day" aria-pressed="false"><i data-lucide="sun"></i>낮</button>
+          <button data-light="dusk" aria-pressed="true"><i data-lucide="sunset"></i>노을</button>
+          <button data-light="night" aria-pressed="false"><i data-lucide="moon-star"></i>밤</button>
+        </div>
+      </div>
+      <div class="entryLower">
+        <div class="entryRow"><div class="entryRelated"><strong>추천 장면</strong><a href="/guide">이용 안내 ↗</a><a href="/seasons">4K 영상 ↗</a></div><div id="entryProgress"><span id="entryProgressText" role="status">지도 준비 중</span><progress aria-label="지도 불러오기" max="100"></progress></div></div>
+        <div class="entryShots">
+          <a href="/?bridge=galhyeon&amp;section=middle" data-enter="bridge"><img src="/intro/bridge.webp" alt=""><span><b>갈현고가교</b><small>고가도로와 지상 도로</small></span></a>
+          <a href="/?turn=J27-R" data-enter="turn"><img src="/intro/crossing.webp" alt=""><span><b>갈현초 사거리</b><small>좌회전과 우회전</small></span></a>
+          <a href="/?follow=R1664-23&amp;time=08%3A00" data-enter="bus"><img src="/intro/bus.webp" alt=""><span><b>아침 출근길</b><small>버스 따라가기</small></span></a>
+        </div>
+      </div>
+    </div>
+    <dialog id="entryInfo" aria-labelledby="entryTitle">
+      <form method="dialog"><button aria-label="안내 닫기"><i data-lucide="x"></i></button></form>
+      <h3 id="entryTitle">지도 정보</h3>
+      <div id="entryAbout">
+        <p>과천시 공간정보와 건축물대장을 바탕으로 건물 도형 435개와 주변 도로·산책로를 표현했습니다. 높이를 확인한 건물 371개는 입체로, 나머지 64개는 평면으로 표시합니다.</p>
+        <p>교량 높이와 사면, 상가 내부는 일부 추정했습니다. 차량·버스 운행, 신호와 시민의 일과는 관찰용 예시입니다.</p>
+        <div><a href="/survey">건물 대조표</a><a href="/road-review">교차로 검토</a><a href="/galhyeon">교량 모형</a></div>
+        <div><a href="/guide">이용 안내와 자료 출처</a><a href="/seasons">사계절 4K 영상</a></div>
+      </div>
+      <div id="entryHelp" hidden>
+        <dl>
+          <dt>이동</dt><dd>W A S D · 방향키 · 오른쪽 드래그</dd>
+          <dt>회전</dt><dd>Q E · 왼쪽 드래그</dd>
+          <dt>기울기</dt><dd>R F</dd>
+          <dt>확대·축소</dt><dd>휠 · 두 손가락 · Z X · ＋ －</dd>
+          <dt>거리뷰</dt><dd>보도 근처를 계속 확대</dd>
+          <dt>점프·시점</dt><dd>Space · V</dd>
+          <dt>인물·길찾기</dt><dd>C · G</dd>
+          <dt>지도 복귀</dt><dd>Esc · 휠로 축소</dd>
+        </dl>
+        <p>지도에서 H를 누르면 조작법을 다시 볼 수 있습니다.</p>
+      </div>
+    </dialog>
+    
+  </section>
+  <main id="map" aria-label="과천지식정보타운 3D 지도"></main>
+  <div id="streetNotice" role="status" hidden></div>
+  <header>
+    <div class="card mapBrand" role="heading" aria-level="1"><button id="entryBack" title="첫 화면" aria-label="과천지식정보타운 3D 첫 화면"><i data-lucide="layers"></i>과천지식정보타운 <span>3D</span></button></div>
+    <section class="search card">
+      <label><i data-lucide="search"></i><input id="find" type="search" disabled autocomplete="off" placeholder="건물, 간판, 도로명 또는 하천" aria-label="건물 검색"></label>
+      <div id="results" hidden></div>
+    </section>
+  </header>
+  <aside id="info" class="card" hidden>
+    <button id="close" title="선택 해제"><i data-lucide="x"></i></button>
+    <h2></h2><p></p>
+    <div id="scope"></div>
+    <div id="numberEvidence" hidden></div>
+    <div id="elevations" hidden>
+      <button data-angle="front">정면</button><button data-angle="back">후면</button><button data-angle="roof">옥상</button><button id="court" data-angle="court" hidden>중정</button><button id="recorded" data-angle="recorded" hidden>관찰면</button>
+    </div>
+    <div id="switch" hidden><button id="previous">이전 건물</button><button id="next">다음 건물</button></div>
+    <button id="walkHere"><i data-lucide="footprints"></i>이 건물 앞에서 걷기</button>
+    <button id="solo" aria-pressed="false">이 건물만 자세히</button>
+    <dl></dl>
+    <details id="proof">
+      <summary>관찰 범위와 출처</summary>
+      <div id="basis"></div><div id="roofBasis" hidden></div><div id="otherViews"></div>
+      <div id="roads" hidden><a id="roadnav" target="_blank" rel="noopener noreferrer"></a><a id="roadkak" target="_blank" rel="noopener noreferrer"></a></div>
+      <div id="sources">
+        <a id="naver" target="_blank" rel="noopener noreferrer">네이버 위성</a>
+        <a id="kakao" target="_blank" rel="noopener noreferrer">카카오 스카이뷰</a>
+        <a id="ref" target="_blank" rel="noopener noreferrer">외관 자료</a>
+      </div>
+    </details>
+    <button id="blend" hidden>Blender 파일과 재질 받기</button>
+  </aside>
+  <div id="tools">
+    <button class="card" id="climateToggle" aria-label="계절과 시간" aria-controls="climatePanel" aria-expanded="false" hidden>
+      <i data-lucide="sunrise"></i><i data-lucide="sun"></i><i data-lucide="sunset"></i><i data-lucide="moon-star"></i>
+      <span id="skyLabel"></span><span id="skyClock"></span>
+    </button>
+    <section class="card" id="climatePanel" aria-label="계절과 시간 설정" hidden>
+      <div class="climateHead"><strong>계절 · 날씨 · 시간</strong><button id="climateClose" aria-label="설정 닫기"><i data-lucide="x"></i></button></div>
+      <div class="seasonRow" role="group" aria-label="계절 선택">
+        <button data-season="spring"><i data-lucide="flower"></i>봄</button>
+        <button data-season="summer"><i data-lucide="tree-deciduous"></i>여름</button>
+        <button data-season="autumn"><i data-lucide="leaf"></i>가을</button>
+        <button data-season="winter"><i data-lucide="snowflake"></i>겨울</button>
+      </div>
+      <div id="weatherRow" role="group" aria-label="날씨 선택">
+        <button data-weather="clear"><i data-lucide="sun"></i>맑음</button>
+        <button data-weather="rain"><i data-lucide="cloud-rain"></i>비</button>
+        <button data-weather="snow"><i data-lucide="cloud-snow"></i>눈</button>
+        <button data-weather="fog"><i data-lucide="cloud-fog"></i>안개</button>
+      </div>
+      <div class="climateFace"><span id="skySeason"></span><output id="skyReadout" for="skyHour"></output></div>
+      <input id="skyHour" type="range" min="0" max="1439" step="1" value="780" aria-label="하루 중 시각">
+      <div class="timeRow" role="group" aria-label="시간 선택">
+        <button data-hour="6">새벽</button><button data-hour="13">낮</button>
+        <button data-hour="18">노을</button><button data-hour="22">밤</button>
+      </div>
+      <div class="activityHead"><strong>모의 교통량</strong><output id="activityCount" aria-live="off"></output></div>
+      <div id="dailyPresets" role="group" aria-label="시간대별 모의 교통">
+        <button data-clock="8">출근<small>08:00</small></button>
+        <button data-clock="12">점심<small>12:00</small></button>
+        <button data-clock="18">퇴근<small>18:00</small></button>
+        <button data-clock="23">심야<small>23:00</small></button>
+      </div>
+      <div id="activitySpots" role="group" aria-label="도시 활동 관찰 장소">
+        <button data-activity="crossing">횡단보도</button>
+        <button data-activity="platform">버스 정차</button>
+        <button data-activity="seat">벤치</button>
+        <button data-activity="sign">정류장</button>
+      </div>
+      <p id="activityNote">시간을 바꾸면 모의 교통량이 차례로 변합니다.</p>
+      <label><span>계절 자동 전환 <small>12초마다</small></span><input id="yearCycle" role="switch" type="checkbox"></label>
+      <label><span>시간 자동 전환 <small>1분에 하루</small></span><input id="dayCycle" role="switch" type="checkbox"></label>
+      <div class="climateFoot"><small>모의 수치는 지도 전체 기준</small><button id="climateReset">기본값</button></div>
+    </section>
+    <button class="card" id="bridgeFocus" aria-label="갈현고가교로 이동" title="갈현고가교로 이동" aria-controls="bridgeCard" aria-expanded="false" disabled>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h20M2 13h20M5 17v-4m14 4v-4m-10 4v-4m6 4v-4M3 9V6h18v3M7 6v3m5-3v3m5-3v3M2 20h20"/></svg>
+      <span>갈현고가교</span>
+    </button>
+    <button class="card" id="keysToggle" title="키보드 조작법 (H)" aria-label="키보드 조작법" aria-expanded="false" aria-controls="keysPanel"><i data-lucide="keyboard"></i><span>조작법</span></button>
+    <section class="card" id="keysPanel" aria-label="지도 조작법" hidden>
+      <strong>기본 조작키</strong>
+      <button id="keysClose" title="조작법 닫기" aria-label="조작법 닫기"><i data-lucide="x"></i></button>
+      <div id="mapKeyLayout" aria-label="화면 기준 이동과 시점 조절">
+        <div><kbd>Q</kbd><span>시계 방향</span></div>
+        <div><kbd>W</kbd><span>위로 이동</span></div>
+        <div><kbd>E</kbd><span>반시계 방향</span></div>
+        <div><kbd>R</kbd><span>시점 높이기</span></div>
+        <div><kbd>A</kbd><span>왼쪽 이동</span></div>
+        <div><kbd>S</kbd><span>아래로 이동</span></div>
+        <div><kbd>D</kbd><span>오른쪽 이동</span></div>
+        <div><kbd>F</kbd><span>시점 낮추기</span></div>
+      </div>
+      <div class="streetKeys">
+        <div><i data-lucide="footprints" aria-hidden="true"></i><span id="streetDescription"><span class="deskZoom">3D 지도에서 길을 계속 확대하면</span><span class="touchZoom">길 위에서 두 손가락을 벌리면</span> <b>거리뷰</b>가 열립니다.<span class="zoomBack"> 축소하면 지도로 돌아옵니다.</span></span></div>
+        <div><i data-lucide="bus-front" aria-hidden="true"></i><span>시민이나 버스를 누르면 따라갑니다. 회전에서 교차로 신호를 살펴보세요.</span></div>
+      </div>
+      <details id="moreKeys">
+        <summary>다른 조작키 <span><kbd>H</kbd> 조작법 열기·닫기</span></summary>
+        <dl>
+          <dt>화면 이동</dt><dd>방향키</dd>
+          <dt>확대·축소</dt><dd><kbd>+</kbd> <kbd>−</kbd> 또는 <kbd>Z</kbd> <kbd>X</kbd></dd>
+          <dt>빠르게 조작</dt><dd><kbd>Shift</kbd> 누른 채</dd>
+          <dt>평면·입체 전환</dt><dd><kbd>M</kbd></dd>
+          <dt>전체 보기</dt><dd><kbd>Home</kbd> 또는 <kbd>0</kbd></dd>
+        </dl>
+        <p>휠을 위로 굴리거나 두 손가락을 벌리면 확대합니다. 화면을 기준으로 지도를 이동합니다. R과 F는 3D에서 시점 각도를 바꿉니다. 마우스는 왼쪽 드래그로 회전하고 오른쪽 드래그로 이동합니다.</p>
+        <p>거리뷰에서는 Q와 E로 방향을 돌리고 I와 K로 위아래를 봅니다. Space로 점프하고 C로 인물을 바꿉니다.</p>
+      </details>
+    </section>
+    <button class="card" id="toggle" title="지도 레이어" aria-expanded="false"><i data-lucide="layers-2"></i></button>
+    <section id="menu" class="card" hidden>
+      <strong>지도 레이어</strong>
+      <label><input type="checkbox" checked value="Vehicles">차량 이동 예시</label>
+      <label><input type="checkbox" checked value="People">보행자 이동 예시</label>
+      <p class="movementNote">시간에 따라 시민과 차량이 달라집니다. 통행량과 신호 주기, 버스 운행은 모의 동작입니다. 일부 보행로는 추정 포장면을 따릅니다.</p>
+      <label><input type="checkbox" checked value="Detail">도시 세부 표현</label>
+      <label><input type="checkbox" value="Fixtures">예시 출입구 · 옥상 설비</label>
+      <label><input type="checkbox" checked value="Garden">일반 조경</label>
+      <label><input type="checkbox" checked value="GardenGround GardenParts Grove">단지 조경 · 공원 계획</label>
+
+      <label><input type="checkbox" checked value="Trees Lamps">가로수 · 가로등</label>
+      <label><input type="checkbox" checked value="Building">대장 높이 적용</label>
+      <label><input type="checkbox" checked value="Footprint">높이 미확인 외곽선</label>
+      <label><input type="checkbox" checked value="Road">실폭도로</label>
+      <label><input type="checkbox" checked value="Highway">제2경인고속도로</label>
+      <label><input type="checkbox" checked value="Viaduct">갈현고가교 입체 표시</label>
+      <p><a href="/galhyeon" target="_blank" rel="noopener">기존 교량과 25m 접속부 보기</a></p>
+      <label><input type="checkbox" checked value="Width">구간 폭으로 보완한 도로</label>
+      <label><input type="checkbox" checked value="Signals">차량 · 보행자 신호등</label>
+      <label><input type="checkbox" checked value="Water Riverside">물길 · 호안석 · 난간</label>
+      <label><input type="checkbox" checked value="Park Forest">공원 · 임야</label>
+      <div id="walkSpots">
+        <strong>현장 둘러보기</strong>
+        <button data-place="greenplaza">그린프라자</button><button data-place="grandrev">그랑레브 광장</button>
+        <button data-place="planet">행성 놀이터</button><button data-place="forestplay">숲 놀이터</button>
+        <button data-place="galhyeon">갈현천</button><button data-place="jebiul">제비울천</button>
+        <button data-place="J14">7다길 신호등</button><button data-place="J27">8길 교차로</button>
+      </div>
+      <p><a href="/road-review" target="_blank" rel="noopener">도로·신호등 점검 지도 ↗</a></p>
+      <p><a href="/survey" target="_blank">거리 외관 대조표 <span id="reviewTotal"></span></a></p><p class="note">차량·보행 신호는 횡단 거리와 도로 방향에 따라 바뀝니다. 현장 주기는 미확인입니다. 하천 중심선과 조성고, 교차로 시설 위치 일부는 추정입니다. 갈현고가교의 높이와 접속부는 추정이며 나머지 고속도로는 평면으로 표시합니다. 길 안내는 지상 기준입니다.</p>
+      <details><summary>지면 색상 · 조경 근거</summary>
+        <p class="note">3D 전체 지도는 <a href="https://www.data.go.kr/data/15144894/fileData.do" target="_blank" rel="noopener">과천시 지적도</a>와 LH 계획을 참고해 지면 색을 구분합니다. 실제 식생이나 포장 상태는 다를 수 있습니다. 경사면의 선은 모형 표고 5m 간격입니다.</p>
+        <p class="note"><a target="_blank" rel="noopener" href="https://weki.tistory.com/146">르센토 배치도</a>와 <a target="_blank" rel="noopener" href="https://thephilheim.tistory.com/90?category=1120707">단지 사진</a>, <a target="_blank" rel="noopener" href="https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&amp;ccrCnntSysDsCd=02&amp;mi=1027&amp;panId=0000060891&amp;uppAisTpCd=39">그랑레브 배치도</a>를 참고했습니다. 식재·포장 폭·설비 치수와 연못 수위는 추정입니다.</p>
+        <p class="note"><a target="_blank" rel="noopener" href="https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&amp;ccrCnntSysDsCd=01&amp;mi=1062&amp;panId=BN-0007445&amp;uppAisTpCd=01">LH 토지이용계획도</a>에서 공원·녹지와 보행자도로의 계획 경계를 옮겼습니다. 현행 개방 여부는 미확인입니다.</p>
+      </details>
+      <details><summary>수관과 교통 자료</summary>
+        <p class="note">외곽은 <a href="https://esa-worldcover.org/en/data-access" target="_blank" rel="noopener">ESA WorldCover 2021</a> 수목 피복과 2026년 6월·10월의 <a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/" target="_blank" rel="noopener">Sentinel-2</a> 식생 관측을 대조했습니다. 나무 개별 위치·종류·높이와 숲 경계는 추정입니다. © ESA WorldCover project 2021 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>). Contains modified Copernicus Sentinel data (2021, 2026).</p>
+        <p class="note">과천시 도로·보도·교통시설물과 지형을 바탕으로 경로를 구성했습니다. 건물과 고가교, 하천의 통행 제한을 반영한 표시용 예시입니다.</p>
+      </details>
+      <details><summary>고도 · 표면 자료</summary><p class="note"><a href="https://polyhaven.com/license" target="_blank" rel="noopener">Poly Haven CC0</a> · <a href="https://www.data.go.kr/data/15129913/fileData.do" target="_blank" rel="noopener">과천시 도시기준점</a></p><p class="note" id="copernicus"></p></details>
+    </section>
+  </div>
+  <nav>
+    <button class="card" id="plan" title="평면 보기">2D</button>
+    <div class="card" id="zoomPair">
+      <div id="zoomHint" role="status" aria-atomic="true" hidden>
+        <i data-lucide="footprints" aria-hidden="true"></i><span></span>
+        <div aria-hidden="true"></div>
+      </div>
+      <button id="plus" title="확대" aria-label="확대"><i data-lucide="plus"></i></button>
+      <button id="minus" title="축소" aria-label="축소"><i data-lucide="minus"></i></button>
+    </div>
+    <button class="card" id="home" title="전체 보기"><i data-lucide="scan"></i></button>
+  </nav>
+  <div id="busPins" hidden></div>
+  <section class="card" id="busGuide" aria-label="경기버스 조회" hidden>
+    <button type="button" id="busClose" aria-label="버스 정보 닫기"><i data-lucide="x"></i></button>
+    <button type="button" id="busBack" hidden><i data-lucide="chevron-left"></i>뒤로</button>
+    <h2 id="busHeading"></h2><span id="busDesc"></span>
+    <input id="busFilter" type="search" aria-label="노선 또는 정류장 검색" placeholder="노선 번호, 정류장 이름 또는 번호" autocomplete="off">
+    <button id="busFollow" type="button"><i data-lucide="bus-front"></i>가까운 버스 따라가기</button>
+    <div class="rideOptions" role="group" aria-label="민지와 6번 버스 타기">
+      <button id="rideExample">6번 · 출근</button>
+      <button id="rideHome">6번 · 귀가</button>
+    </div>
+    <div id="busList"></div>
+    <p><a href="https://www.gbis.go.kr/" target="_blank" rel="noopener">경기버스정보</a> · <span id="busDate"></span><br>경기버스 자료에 등록된 지도 내 정류장만 표시합니다. 움직이는 버스는 운행 예시입니다.</p>
+  </section>
+  <div id="districtTools" class="card" role="group" aria-label="전체 지도 둘러보기" hidden>
+    <button data-district="forest" title="외곽 산림"><i data-lucide="trees"></i>산림</button>
+    <button data-district="roofs" title="업무시설 옥상"><i data-lucide="building-2"></i>옥상</button>
+    <button data-district="garden" title="르센토 단지 조경"><i data-lucide="flower-2"></i>단지</button>
+    <button data-district="street" title="과천대로8길 차도와 보도"><i data-lucide="car-front"></i>거리</button>
+    <button id="turnOpen" title="지상 교차로 좌우회전 보기" aria-controls="turnPanel"><i data-lucide="corner-up-right"></i>회전</button>
+    <button id="citizenOpen" title="시민의 하루 보기" aria-controls="citizenCard"><i data-lucide="users-round"></i>시민</button>
+    <button data-district="bus" aria-controls="busGuide" title="경기버스 노선과 정류장"><i data-lucide="bus-front"></i>버스</button>
+    <button id="moveToggle"><i data-lucide="pause"></i><i data-lucide="play"></i><span>교통 예시</span></button>
+  </div>
+  <footer class="card"><span id="scale"></span><a href="https://www.data.go.kr/data/15146680/fileData.do" target="_blank" rel="noopener">과천시 공간정보</a><a href="https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do" target="_blank" rel="noopener">건축물대장</a><span id="count"></span></footer>
+  <div class="card" id="loading" data-boot>
+    <span id="loadStatus" role="status">지도 불러오는 중…</span>
+    <progress id="loadProgress" max="100" aria-label="도시 모델 다운로드"></progress>
+    <a id="retryMap" href="" hidden>다시 불러오기</a>
+  </div>
+  <script>
+    // Keep a way back even if the entry module never arrives.
+    setTimeout(() => {
+      if (document.querySelector('#loading[data-boot]')) {
+        document.getElementById('retryMap').hidden = false
+        document.documentElement.classList.remove('atEntry')
+      }
+    }, 30000)
+  </script>
+  <section class="card" id="bridgeCard" aria-label="갈현고가교" hidden>
+    <div class="spanHead">
+      <strong>갈현고가교</strong>
+      <small id="bridgeStatus" role="status">입체 모형을 불러오는 중…</small>
+      <button id="bridgeRetry" hidden>다시 시도</button>
+      <button id="closeBridge" aria-label="고가교 안내 닫기"><i data-lucide="x"></i></button>
+    </div>
+    <div class="spanViews" role="group" aria-label="고속도로 보기">
+      <button data-span="all">전체</button>
+      <button data-span="A1">안양 쪽</button>
+      <button data-span="middle">교량</button>
+      <button data-span="A2">성남 쪽</button>
+      <button data-span="lanes">차로 확대</button>
+    </div>
+    <div class="spanActions">
+      <button id="bridgeRoof">지붕 열기</button>
+      <button id="bridgeOnly">도로만 보기</button>
+      <button id="bridgePlay">차량 정지</button>
+      <button id="bridgeWalk">아래에서 걷기</button>
+      <a href="/galhyeon" target="_blank" rel="noopener">교량 원본</a>
+    </div>
+  </section>
+  <section id="walking" aria-label="도보 탐색" hidden>
+    <div class="walk-location">
+      <i data-lucide="footprints"></i>
+      <div><span>출발 지점</span><select id="walkPlace" aria-label="출발 지점"></select></div>
+      <i data-lucide="chevron-down"></i>
+    </div>
+    <div class="walk-actions">
+      <button id="streetSound" aria-pressed="false" title="발소리와 주변 버스 소리" aria-label="발소리와 주변 버스 소리"><i data-lucide="volume-x"></i><i data-lucide="volume-2"></i></button>
+      <button id="routeOpen" aria-label="길찾기" title="길찾기 (G)" aria-controls="routePicker" aria-expanded="false"><i data-lucide="route"></i><span>길찾기</span></button>
+      <button id="perspective" aria-pressed="false" title="시점 전환 (V)"><i data-lucide="view"></i><span id="viewLabel">1인칭</span></button>
+      <button id="leaveWalk" title="지도로 돌아가기 (Esc)"><i data-lucide="map"></i>지도</button>
+    </div>
+    <button id="quality" aria-pressed="true" title="유리 반사와 그림자 품질 변경">울트라</button>
+    <div id="streetTimes" hidden>
+      <button id="streetClock" aria-controls="streetPeriods" aria-expanded="false" title="거리 시간대"><i data-lucide="sun"></i><i data-lucide="moon-star"></i><span></span></button>
+      <div id="streetPeriods" role="group" aria-label="거리 시간대" hidden></div>
+    </div>
+    <div id="wardrobe">
+      <button id="chooseOutfit" aria-expanded="false" aria-controls="outfits"><i></i>인물</button>
+      <section id="outfits" aria-label="거리뷰 인물 선택" hidden>
+        <strong>인물 선택<button id="outfitClose" aria-label="인물 선택 닫기">×</button></strong>
+        <div>
+          <button data-suit="E"><i></i><b>E</b> 데님 셔츠</button>
+          <button data-suit="F"><i></i><b>F</b> 레몬 카디건</button>
+          <button data-suit="G"><i></i><b>G</b> 스트라이프</button>
+        </div>
+        <section class="fabricRow" aria-label="의상 시뮬레이션">
+          <span id="clothMaterial"></span>
+          <button id="clothPhysics" aria-pressed="true">옷감 물리 켜짐</button>
+        </section>
+      </section>
+    </div>
+    <section id="routePicker" aria-label="목적지 선택" hidden>
+      <div class="route-heading"><strong>어디로 갈까요?</strong><button id="routeClose" aria-label="길찾기 닫기"><i data-lucide="x"></i></button></div>
+      <label class="route-search"><i data-lucide="search"></i><input id="routeQuery" type="search" aria-label="목적지 검색" autocomplete="off" placeholder="건물명, 상호 또는 도로명 주소"></label>
+      <div id="routeResults"></div>
+      <p>주황색은 모형에서 차도로 분류한 구간입니다. 실제 보행 안내로 사용하지 마세요.</p>
+    </section>
+    <section id="guidance" hidden aria-label="경로 안내">
+      <button class="directionIcon" id="faceRoute" title="경로 방향 보기" aria-label="경로 방향 보기"><i id="routeArrow" data-lucide="arrow-up"></i></button>
+      <div><strong id="routeLine"></strong><span id="routeName"></span><span id="roadNote" hidden></span></div>
+      <button id="routeStop" aria-label="안내 종료" title="안내 종료"><i data-lucide="x"></i></button>
+    </section>
+    <div id="stick" aria-label="드래그로 걷기"><div id="knob"></div></div>
+    <button id="jump" title="점프 (Space)"><i data-lucide="arrow-up"></i>점프</button>
+    <button id="run" title="달리기 전환" aria-pressed="false"><i data-lucide="chevrons-up"></i>달리기</button>
+    <div class="streetHint"><b>W A S D</b> 이동　<b>드래그</b> 둘러보기　<b>Shift</b> 달리기　<b>Space</b> 점프　<b>축소</b> 지도</div>
+    <div class="walk-guide">
+      <span><kbd>W A S D</kbd> 이동</span><span><kbd>Q E</kbd> 좌우</span><span><kbd>I K</kbd> 상하</span>
+      <span><kbd>Shift</kbd> 달리기</span><span><kbd>Space</kbd> 점프</span><span><kbd>V</kbd> 시점</span>
+      <span><kbd>G</kbd> 길찾기</span><span><kbd>M</kbd> 경로</span><span><kbd>Esc</kbd> 지도</span>
+    </div>
+    <div class="walk-radar" id="radar">
+      <button id="expandRadar" title="전체 경로 보기 (M)" aria-label="전체 경로 보기" aria-expanded="false"></button>
+      <canvas id="mini" width="320" height="320" aria-label="주변 건물과 현재 방향"></canvas>
+      <b>N</b><span id="radarHelp">눌러서 축소</span><output id="metres">0 m</output>
+    </div>
+  </section>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

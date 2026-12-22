@@ -1,0 +1,657 @@
+{
+  "reviewedOn": "2026-12-16",
+  "applied": false,
+  "scope": "과천대로12길 리오포레 데시앙 B_12460·B_12459 및 RFHIC B_12307에서 이노스피어 B_13192로 가는 보행 경로와 도로 시설물 대조",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "coordinates": "별도 EPSG5186 표기를 제외하고 원점 기준 동·북 방향 m이다. 촬영점과 실선 위치는 구분한다.",
+  "sources": {
+    "15129910": {
+      "filename": "15129910.zip",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do",
+      "name": "경기도 과천시_공간정보(교통시설물)",
+      "snapshotDate": "2026-02-04",
+      "portalModified": "2026-02-04"
+    },
+    "15129912": {
+      "filename": "15129912.zip",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do",
+      "name": "경기도 과천시_공간정보(도로부속물)",
+      "snapshotDate": "2026-01-14",
+      "portalModified": "2026-01-21"
+    },
+    "15145144": {
+      "filename": "15145144.zip",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "name": "경기도 과천시_공간정보(새주소도로구간)",
+      "snapshotDate": "2026-08-06",
+      "portalModified": "2026-08-06"
+    },
+    "15145195": {
+      "filename": "15145195.zip",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do",
+      "name": "경기도 과천시_공간정보(새주소실폭도로)",
+      "snapshotDate": "2026-08-06",
+      "portalModified": "2026-08-06"
+    }
+  },
+  "finding": "두 기존 보행 안내선은 과천대로12길 남북 본선을 동서로 바로 가로질렀다. 조사 구역에서는 대장에 있는 횡단보도나 보도가 생성 과정에서 빠진 증거가 없다. 6월 영상의 서쪽 지선 줄무늬, 굴곡부 보도와 분리대, J68 통로 앞 횡단보도는 공공 원자료에서 같은 도형을 찾지 못했다. 본선 횡단 위치로 바꾸지 않는다.",
+  "corridor": {
+    "bounds": [
+      740.0,
+      170.0,
+      797.0,
+      348.0
+    ],
+    "registered": {
+      "TRL_TRSN_PS": [],
+      "TRL_PDCR_AS": [],
+      "TRL_SICT_PS": [],
+      "RDL_SWAR_AS": [],
+      "RDL_RDAR_AS": [],
+      "RDL_MDST_AS": [],
+      "TL_SPRD_MANAGE": [
+        1666
+      ],
+      "TL_SPRD_RW": [
+        643,
+        666
+      ]
+    },
+    "modelAreasM2": {
+      "Road_Paving": 0.0,
+      "Road_Stripe": 32.35,
+      "Width_Stripe": 0.0,
+      "Road_Concrete": 0.0,
+      "Road_Cross": 0.0,
+      "Width_Cross": 0.0,
+      "Road_Yellow": 0.0,
+      "Garden_Walk": 711.79,
+      "Roads": 3302.18,
+      "RoadWidths": 0.0
+    },
+    "originalSidewalkAreaM2": 0.0,
+    "unmappedSidewalkAreaM2": 0.0,
+    "notes": "도로구간 1666, 실폭 643·666을 대조했다. Garden_Walk은 조경 보행면이며 시 보도 원도형이 아니다. Road_Stripe는 도로 기반 생성 표시이고 분리대 실측 도형이 아니다."
+  },
+  "adjacent": {
+    "j68": {
+      "bounds": [
+        752.0,
+        53.0,
+        814.0,
+        100.0
+      ],
+      "sources": {
+        "TRL_TRSN_PS": [],
+        "TRL_PDCR_AS": [],
+        "TRL_SICT_PS": [],
+        "RDL_SWAR_AS": [],
+        "RDL_RDAR_AS": [
+          1065,
+          1074,
+          1075,
+          1077
+        ],
+        "RDL_MDST_AS": [],
+        "TL_SPRD_MANAGE": [
+          33,
+          188,
+          1666
+        ],
+        "TL_SPRD_RW": [
+          246,
+          335,
+          348,
+          643,
+          666
+        ]
+      },
+      "areas": {
+        "Road_Paving": 0.0,
+        "Road_Stripe": 7.66,
+        "Width_Stripe": 0.0,
+        "Road_Concrete": 0.0,
+        "Road_Cross": 0.0,
+        "Width_Cross": 0.0,
+        "Road_Yellow": 0.0,
+        "Garden_Walk": 345.53,
+        "Roads": 1029.9,
+        "RoadWidths": 0.0
+      }
+    },
+    "north": {
+      "bounds": [
+        680.0,
+        323.0,
+        782.0,
+        354.0
+      ],
+      "sources": {
+        "TRL_TRSN_PS": [],
+        "TRL_PDCR_AS": [],
+        "TRL_SICT_PS": [],
+        "RDL_SWAR_AS": [],
+        "RDL_RDAR_AS": [],
+        "RDL_MDST_AS": [],
+        "TL_SPRD_MANAGE": [
+          1666
+        ],
+        "TL_SPRD_RW": [
+          643,
+          666
+        ]
+      },
+      "areas": {
+        "Road_Paving": 0.0,
+        "Road_Stripe": 15.37,
+        "Width_Stripe": 0.0,
+        "Road_Concrete": 0.0,
+        "Road_Cross": 0.0,
+        "Width_Cross": 0.0,
+        "Road_Yellow": 0.0,
+        "Garden_Walk": 401.74,
+        "Roads": 1731.28,
+        "RoadWidths": 0.0
+      }
+    }
+  },
+  "observations": [
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805804",
+      "query": [
+        770.5,
+        223.5
+      ],
+      "roadview": "https://map.kakao.com/link/roadview/37.41412755,126.99119474",
+      "redirectLocal": [
+        770.8,
+        227.2
+      ],
+      "views": [
+        {
+          "pan": 179,
+          "tilt": 15,
+          "url": "https://map.kakao.com/?panoid=1211805804&pan=179&tilt=15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "오른쪽 서측 지선에만 흰 횡단보도 줄무늬가 보인다. 남북도로 남쪽에는 신호 앞 흰 정지선과 화살표·흰 점선이 보이지만 본선을 동서로 잇는 횡단보도는 보이지 않는다."
+    },
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805799",
+      "views": [
+        {
+          "pan": 355,
+          "tilt": 11,
+          "url": "https://map.kakao.com/?panoid=1211805799&pan=355&tilt=11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 176,
+          "tilt": 11,
+          "url": "https://map.kakao.com/?panoid=1211805799&pan=176&tilt=11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "남북축의 황색 중앙선과 서쪽 지선 진입부 쪽 점선·정지 표기와 정지선을 대조했다. 동측은 옹벽 옆 흙길이다."
+    },
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805796",
+      "query": [
+        768.5,
+        258.5
+      ],
+      "roadview": "https://map.kakao.com/link/roadview/37.41444290,126.99117211",
+      "redirectLocal": [
+        769.6,
+        256.8
+      ],
+      "views": [
+        {
+          "pan": 355,
+          "tilt": 11,
+          "url": "https://map.kakao.com/?panoid=1211805796&pan=355&tilt=11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 176,
+          "tilt": 11,
+          "url": "https://map.kakao.com/?panoid=1211805796&pan=176&tilt=11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "황색 중앙선과 서측 지선 진입부의 정지선, 동측 옹벽과 흙길을 함께 확인했다. 동서 횡단 위치는 확인할 수 없다."
+    },
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805790",
+      "query": [
+        767.5,
+        280.5
+      ],
+      "roadview": "https://map.kakao.com/link/roadview/37.41464112,126.99116079",
+      "redirectLocal": [
+        766.4,
+        276.8
+      ],
+      "views": [
+        {
+          "pan": 357,
+          "tilt": 15,
+          "url": "https://map.kakao.com/?panoid=1211805790&pan=357&tilt=15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "실선과 적백 이동식 방호벽이 보인다. 영구 분리대 위치로 쓰지 않는다."
+    },
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805771",
+      "query": [
+        765.5,
+        331.5
+      ],
+      "roadview": "https://map.kakao.com/link/roadview/37.41510064,126.99113814",
+      "redirectLocal": [
+        764.4,
+        335.6
+      ],
+      "views": [
+        {
+          "pan": 177,
+          "tilt": 14,
+          "url": "https://map.kakao.com/?panoid=1211805771&pan=177&tilt=14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 267,
+          "tilt": 12,
+          "url": "https://map.kakao.com/?panoid=1211805771&pan=267&tilt=12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "굴곡부 서측 인도와 자전거도로, 흰 정지선과 중앙선, 서쪽으로 이어지는 금속 중앙분리대가 보인다. 횡단보도 줄무늬는 보이지 않는다."
+    },
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805753",
+      "views": [
+        {
+          "pan": 95,
+          "tilt": 10,
+          "url": "https://map.kakao.com/?panoid=1211805753&pan=95&tilt=10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "RFHIC 앞 동쪽 도로에 금속 분리대가 이어진다. 정확한 시종점은 판독 보류다."
+    },
+    {
+      "provider": "카카오 로드뷰",
+      "month": "2026-06",
+      "panoId": "1211805838",
+      "query": [
+        778.3,
+        69.98
+      ],
+      "roadview": "https://map.kakao.com/link/roadview/37.41274431,126.99128301",
+      "redirectLocal": [
+        777.2,
+        71.6
+      ],
+      "views": [
+        {
+          "pan": 357,
+          "tilt": 6,
+          "url": "https://map.kakao.com/?panoid=1211805838&pan=357&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ],
+      "observed": "J68 동측 지하 통로 입구 앞 흰색 횡단보도 줄무늬가 보인다. 공사용 바리케이드와 미완성 인도로 실제 보행 연결은 보류한다."
+    }
+  ],
+  "junctions": [
+    {
+      "id": "J16",
+      "xy": [
+        505.566,
+        341.446
+      ],
+      "roads": [
+        "과천대로8가길",
+        "과천대로12가길",
+        "과천대로12길"
+      ],
+      "roadIds": [
+        1665,
+        1667,
+        1666
+      ],
+      "kind": "major",
+      "status": "reviewed",
+      "roadview": "https://map.kakao.com/link/roadview/37.41519000,126.98820187"
+    },
+    {
+      "id": "J68",
+      "xy": [
+        778.315,
+        69.986
+      ],
+      "roads": [
+        "과천대로12길",
+        "구리안로"
+      ],
+      "roadIds": [
+        1666,
+        188
+      ],
+      "kind": "local",
+      "status": "unreviewed",
+      "roadview": "https://map.kakao.com/link/roadview/37.41274436,126.99128318"
+    }
+  ],
+  "j16Evidence": {
+    "source": "카카오 로드뷰",
+    "month": "2026-06",
+    "panoId": "1211888028",
+    "pan": 4.9,
+    "url": "https://map.kakao.com/?panoid=1211888028&pan=4.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "observed": "노란 횡단보도·기둥, 4구 차량등과 보행 표시.",
+    "color": "yellow",
+    "lenses": 4,
+    "walk": true,
+    "approaches": [
+      [
+        1667,
+        0,
+        14
+      ],
+      [
+        1665,
+        181,
+        14
+      ],
+      [
+        1666,
+        90,
+        15
+      ],
+      [
+        1666,
+        270,
+        15
+      ]
+    ]
+  },
+  "registeredCrossings": [
+    {
+      "id": 100085,
+      "xy": [
+        605.286,
+        204.57
+      ],
+      "roadOverlap": 1.0,
+      "lod": null,
+      "status": "road-match"
+    },
+    {
+      "id": 100086,
+      "xy": [
+        518.51,
+        112.6
+      ],
+      "roadOverlap": 1.0,
+      "lod": null,
+      "status": "road-match"
+    },
+    {
+      "id": 100312,
+      "xy": [
+        607.359,
+        226.857
+      ],
+      "roadOverlap": 0.0,
+      "lod": null,
+      "status": "hold"
+    }
+  ],
+  "scenarios": {
+    "base": "기존 공용 격자, 차도 12·고속도로 덮개 32",
+    "penalty12": "덮개와 생성 황색 실선에 닿는 셀을 막고 차도 12 유지",
+    "new": "같은 차단 조건에 차도 48인 검토 격자. 경로 재현은 본문 입력 해시를 기준으로 한다."
+  },
+  "inputGridHashes": {
+    "base": "61ae2acca34bbef6129d663cb5d748489b5313adc43ebcda21bb7a46f3e2dcd3",
+    "new": "232dcc23a8086b54a5959623e336493a7daa46e047d09ffdecd6c8fa5f08f3c6"
+  },
+  "routes": {
+    "B_12460": {
+      "sampleLocal": [
+        770.5,
+        223.5
+      ],
+      "sampleEPSG5186": [
+        199220.5,
+        534973.5
+      ],
+      "northingSectionRoadX": [
+        761.849,
+        778.863
+      ],
+      "yellowStripeX": [
+        770.265,
+        770.447
+      ],
+      "roadSectionM": 17.014,
+      "rawWidthIds": [
+        643,
+        666
+      ],
+      "nearby": {
+        "TRL_TRSN_PS": [
+          100354,
+          112.667
+        ],
+        "TRL_PDCR_AS": [
+          100312,
+          158.082
+        ],
+        "RDL_SWAR_AS": [
+          20150026,
+          404.254
+        ],
+        "RDL_MDST_AS": [
+          12,
+          395.415
+        ]
+      },
+      "paths": {
+        "base": {
+          "cellPathM": 172.598,
+          "smoothedM": 163.158,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.187,
+          "carriagewayOverlapIncludingCrossingsM": 17.405
+        },
+        "penalty12": {
+          "cellPathM": 368.439,
+          "smoothedM": 361.874,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.0,
+          "carriagewayOverlapIncludingCrossingsM": 17.845
+        },
+        "new": {
+          "cellPathM": 636.782,
+          "smoothedM": 627.423,
+          "crossingIds": [
+            100085
+          ],
+          "estimatedJunctionHits": [
+            "J16",
+            "J16"
+          ],
+          "yellowCenterlineOverlapM": 0.0,
+          "carriagewayOverlapIncludingCrossingsM": 34.196
+        }
+      }
+    },
+    "B_12459": {
+      "sampleLocal": [
+        768.5,
+        258.5
+      ],
+      "sampleEPSG5186": [
+        199218.5,
+        535008.5
+      ],
+      "northingSectionRoadX": [
+        760.412,
+        777.426
+      ],
+      "yellowStripeX": [
+        768.827,
+        769.01
+      ],
+      "roadSectionM": 17.014,
+      "rawWidthIds": [
+        643,
+        666
+      ],
+      "nearby": {
+        "TRL_TRSN_PS": [
+          100354,
+          110.507
+        ],
+        "TRL_PDCR_AS": [
+          100312,
+          159.16
+        ],
+        "RDL_SWAR_AS": [
+          20150026,
+          369.269
+        ],
+        "RDL_MDST_AS": [
+          63,
+          372.24
+        ]
+      },
+      "paths": {
+        "base": {
+          "cellPathM": 177.556,
+          "smoothedM": 174.017,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.187,
+          "carriagewayOverlapIncludingCrossingsM": 17.436
+        },
+        "penalty12": {
+          "cellPathM": 297.054,
+          "smoothedM": 295.093,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.0,
+          "carriagewayOverlapIncludingCrossingsM": 17.845
+        },
+        "new": {
+          "cellPathM": 544.652,
+          "smoothedM": 539.89,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.0,
+          "carriagewayOverlapIncludingCrossingsM": 17.417
+        }
+      }
+    },
+    "B_12307": {
+      "sampleLocal": [
+        767.5,
+        280.5
+      ],
+      "sampleEPSG5186": [
+        199217.5,
+        535030.5
+      ],
+      "northingSectionRoadX": [
+        759.508,
+        776.522
+      ],
+      "yellowStripeX": [
+        767.924,
+        768.106
+      ],
+      "roadSectionM": 17.014,
+      "rawWidthIds": [
+        643,
+        666
+      ],
+      "nearby": {
+        "TRL_TRSN_PS": [
+          100354,
+          114.497
+        ],
+        "TRL_PDCR_AS": [
+          100312,
+          163.966
+        ],
+        "RDL_SWAR_AS": [
+          20150026,
+          347.31
+        ],
+        "RDL_MDST_AS": [
+          63,
+          350.329
+        ]
+      },
+      "paths": {
+        "base": {
+          "cellPathM": 188.728,
+          "smoothedM": 187.151,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.182,
+          "carriagewayOverlapIncludingCrossingsM": 17.001
+        },
+        "penalty12": {
+          "cellPathM": 190.971,
+          "smoothedM": 189.413,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.0,
+          "carriagewayOverlapIncludingCrossingsM": 17.845
+        },
+        "new": {
+          "cellPathM": 562.87,
+          "smoothedM": 560.758,
+          "crossingIds": [],
+          "estimatedJunctionHits": [],
+          "yellowCenterlineOverlapM": 0.0,
+          "carriagewayOverlapIncludingCrossingsM": 17.417
+        }
+      }
+    }
+  },
+  "alternative": {
+    "j16EastExtent": [
+      518.729,
+      332.849,
+      522.402,
+      349.87
+    ],
+    "notes": "B_12460의 후보선은 100085와 J16 두 추정 구간을 지난다. B_12459와 B_12307은 J16 동측 황색 횡단보도 바깥 x=522.5를 따른다. y=333.5~348.5에서 원형과 약 0.10~0.20m 떨어져 있어 도색 틈새용 0.72m 버퍼에 들어간다. 1m 격자상 허용과 실제 도색 안쪽을 구분한다. 100312는 현재 차도 중첩률 0으로 보류하고 100085·100086을 동측 본선에 옮기지 않는다."
+  },
+  "limits": "nearby는 대상 셀 중심에서 원자료 공간 객체까지의 최단 거리와 식별자를 [ID, m]로 기록한다. 가장 가까운 신호등 100354는 로컬 (878.921,254.140)로 사업지 추출 동측 경계 x=850 밖이다. 인접 폴리곤과 촬영점의 위치 관계만 대조했으며 현행 신호 주기·통행 허가·지하 통로 개통을 확인하지 않았다. 이번 거리 관찰에서 추가로 보이는 시설은 원본 GIS에 그리지 않았다.",
+  "navigationUpdate": {
+    "version": 15,
+    "applied": true,
+    "scope": "덮개와 황색 중앙 실선을 경로에서 제외하고 차도 가중치 48을 반영했다. 새 횡단보도나 도로 도형은 추가하지 않았다.",
+    "gridSha256": "232dcc23a8086b54a5959623e336493a7daa46e047d09ffdecd6c8fa5f08f3c6"
+  }
+}

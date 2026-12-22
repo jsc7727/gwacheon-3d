@@ -1,0 +1,537 @@
+{
+  "batch": "20261216-foothills",
+  "sourceRevision": "r1",
+  "scope": "추가 거리 화면 대조와 검수 시점 후보. 입면 수정 및 이관 판정 전이다.",
+  "status": "pending",
+  "approved": false,
+  "blenderChecked": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "method": "2D 도형 수평 가시성은 시점 선택용이다. 촬영·통행·수목 차폐·지붕 설비의 근거가 아니다. 카카오 촬영점은 도로 좌표 질의의 공식 리디렉션에서 변환한 0.4m 단위 좌표다. 네이버는 같은 촬영점이 아니라 기존 survey.json 도로 투영점 근사라 오차가 더 크다.",
+  "sources": [
+    {
+      "file": "apps/blender/review-queue/20261216-foothills/r1/queue.json",
+      "sha256": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce"
+    },
+    {
+      "file": "apps/blender/review-queue/20261216-foothills/r1/sources/gail_blue.py",
+      "sha256": "3c2ae752cdc09770c652aa918b4a76eb155d9c2a7e107fc43ee80c3287c316dd"
+    },
+    {
+      "file": "apps/blender/review-queue/20261216-foothills/r1/sources/gail-blue-review.json",
+      "sha256": "84e5f7fb145a15cb166ef0e5d6b41de751513440f94ef1869139c0db274a5157"
+    },
+    {
+      "file": "packages/gis/generated/meshes.json",
+      "sha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+    },
+    {
+      "file": "packages/gis/survey.json",
+      "sha256": "1d7f3eeb43f13e0b10c87082a9e56215a93b968d6a52618e5975a4fa530b079a"
+    },
+    {
+      "file": "packages/gis/street-review.json",
+      "sha256": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450"
+    },
+    {
+      "file": "packages/gis/source/15146680.zip",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+    },
+    {
+      "file": "packages/gis/source/15145144.zip",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+    },
+    {
+      "file": "packages/gis/source/15144894.zip",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    {
+      "file": "packages/gis/source/register.csv",
+      "sha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    }
+  ],
+  "cityGLBSHA256AtCheck": "7644ae09d8324040791174025289e448c715f54b458f0c42782f993b37c39bef",
+  "buildings": {
+    "B_458": {
+      "id": "B_458",
+      "address": "가일로 24",
+      "assembly": {
+        "file": "apps/blender/review-queue/20261216-foothills/r1/B_458.blend",
+        "sha256": "a09d4435f9312c70129e25c514e12f806ee039a9b8a075fab7bb06abc39b65dd"
+      },
+      "footprintXY": [
+        [
+          -15.118,
+          514.616
+        ],
+        [
+          -15.63,
+          514.383
+        ],
+        [
+          -16.668,
+          516.664
+        ],
+        [
+          -17.863,
+          516.12
+        ],
+        [
+          -18.767,
+          515.709
+        ],
+        [
+          -22.597,
+          524.122
+        ],
+        [
+          -21.693,
+          524.533
+        ],
+        [
+          -22.241,
+          525.737
+        ],
+        [
+          -14.267,
+          529.367
+        ],
+        [
+          -8.851,
+          517.468
+        ],
+        [
+          -15.118,
+          514.616
+        ]
+      ],
+      "originalPano": "https://map.kakao.com/?panoid=1211805494&pan=45&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "extraRenderViews": [
+        "blue24-name",
+        "blue24-lip",
+        "blue24-northeast",
+        "blue24-north"
+      ],
+      "screenIDs": [
+        "https://map.kakao.com/?panoid=1211805491&pan=76&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "https://map.kakao.com/?panoid=1211802028&pan=224&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "https://map.kakao.com/?panoid=1211802032&pan=220&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      "planVisibility": [
+        {
+          "edge": [
+            3,
+            19
+          ],
+          "face": "동측 후면",
+          "source": "kakao",
+          "panoId": "1211802028",
+          "xy": [
+            5.2,
+            540.8
+          ],
+          "pan": 224,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802028&pan=224&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": "2026-06",
+          "screenChecked": true,
+          "scope": "occluded"
+        },
+        {
+          "edge": [
+            19,
+            18
+          ],
+          "face": "북쪽",
+          "source": "kakao",
+          "panoId": "1211802032",
+          "xy": [
+            0.4,
+            549.6
+          ],
+          "pan": 220,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802032&pan=220&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": "2026-06",
+          "screenChecked": true,
+          "scope": "occluded"
+        },
+        {
+          "edge": [
+            19,
+            18
+          ],
+          "face": "북쪽 보조",
+          "source": "kakao",
+          "panoId": "1211802036",
+          "xy": [
+            -4.0,
+            558.8
+          ],
+          "pan": 204,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802036&pan=204&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 18,
+          "samples": 21,
+          "blockedBy": {
+            "B_455": 3
+          },
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "face": "남동쪽",
+          "source": "kakao",
+          "panoId": "1211805500",
+          "xy": [
+            -12.8,
+            496.8
+          ],
+          "pan": 2,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805500&pan=2&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            5,
+            7
+          ],
+          "face": "출입구",
+          "source": "kakao",
+          "panoId": "1211805497",
+          "xy": [
+            -19.2,
+            504.4
+          ],
+          "pan": 15,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805497&pan=15&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            3,
+            19
+          ],
+          "face": "동측 후면",
+          "source": "naver",
+          "panoId": "P1_drVT3w8gQCTjclTLl5w",
+          "xy": [
+            10.9,
+            529.59
+          ],
+          "pan": 255,
+          "tilt": 8,
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P1_drVT3w8gQCTjclTLl5w,255,8,90,0,0,Float",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            19,
+            18
+          ],
+          "face": "북쪽",
+          "source": "naver",
+          "panoId": "UKry9brnFL_cEJI9wzSHfw",
+          "xy": [
+            0.09,
+            550.25
+          ],
+          "pan": 219,
+          "tilt": 8,
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UKry9brnFL_cEJI9wzSHfw,219,8,90,0,0,Float",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "face": "남동쪽",
+          "source": "naver",
+          "panoId": "rs1CU8BRes6c2alSMakHCw",
+          "xy": [
+            -13.89,
+            500.08
+          ],
+          "pan": 7,
+          "tilt": 8,
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rs1CU8BRes6c2alSMakHCw,7,8,90,0,0,Float",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        }
+      ]
+    },
+    "B_456": {
+      "id": "B_456",
+      "address": "가일로 26",
+      "assembly": {
+        "file": "apps/blender/review-queue/20261216-foothills/r1/B_456.blend",
+        "sha256": "0d01fe46a7b3353565e40667caabceef393104a1320d588648086a27fb764592"
+      },
+      "footprintXY": [
+        [
+          -33.35,
+          527.526
+        ],
+        [
+          -37.339,
+          537.391
+        ],
+        [
+          -25.717,
+          542.423
+        ],
+        [
+          -21.606,
+          532.723
+        ],
+        [
+          -33.35,
+          527.526
+        ]
+      ],
+      "originalPano": "https://map.kakao.com/?panoid=1211805491&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "extraRenderViews": [
+        "blue26-north",
+        "blue26-tile-corner",
+        "blue26-gable"
+      ],
+      "screenIDs": [],
+      "planVisibility": [
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "face": "북쪽",
+          "source": "kakao",
+          "panoId": "1211802066",
+          "xy": [
+            -40.0,
+            544.0
+          ],
+          "pan": 122,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802066&pan=122&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 17,
+          "samples": 21,
+          "blockedBy": {
+            "B_898": 4
+          },
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "face": "북쪽 보조",
+          "source": "kakao",
+          "panoId": "1211802070",
+          "xy": [
+            -41.2,
+            554.0
+          ],
+          "pan": 155,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211802070&pan=155&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 12,
+          "samples": 21,
+          "blockedBy": {
+            "B_898": 9
+          },
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            3,
+            7
+          ],
+          "face": "서쪽",
+          "source": "kakao",
+          "panoId": "1211805485",
+          "xy": [
+            -53.6,
+            522.0
+          ],
+          "pan": 60,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805485&pan=60&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            3,
+            7
+          ],
+          "face": "서쪽 보조",
+          "source": "kakao",
+          "panoId": "1211805488",
+          "xy": [
+            -44.0,
+            520.0
+          ],
+          "pan": 35,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805488&pan=35&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            7,
+            5
+          ],
+          "face": "남쪽 도로면",
+          "source": "kakao",
+          "panoId": "1211805494",
+          "xy": [
+            -26.0,
+            511.6
+          ],
+          "pan": 355,
+          "tilt": -8,
+          "url": "https://map.kakao.com/?panoid=1211805494&pan=355&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "face": "북쪽",
+          "source": "naver",
+          "panoId": "Z0y8POoUjhnQ6OjOkxDTPw",
+          "xy": [
+            -40.8,
+            549.24
+          ],
+          "pan": 145,
+          "tilt": 8,
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Z0y8POoUjhnQ6OjOkxDTPw,145,8,90,0,0,Float",
+          "clear": 14,
+          "samples": 21,
+          "blockedBy": {
+            "B_898": 7
+          },
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        },
+        {
+          "edge": [
+            7,
+            5
+          ],
+          "face": "남쪽 도로면",
+          "source": "naver",
+          "panoId": "ek7IGNcPWrzcU1icUnwpAg",
+          "xy": [
+            -25.28,
+            513.58
+          ],
+          "pan": 352,
+          "tilt": 8,
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ek7IGNcPWrzcU1icUnwpAg,352,8,90,0,0,Float",
+          "clear": 21,
+          "samples": 21,
+          "blockedBy": {},
+          "date": null,
+          "screenChecked": false,
+          "scope": "candidate"
+        }
+      ]
+    }
+  },
+  "publicSources": [
+    {
+      "url": "https://www.gienkorea.co.kr/company",
+      "sha256": "47fe7b7b6c78ab1eb0443c8dd88e4e8a9fe60c5659280a038a6e328beebb7335",
+      "bytes": 600169,
+      "checked": "2026-12-16"
+    },
+    {
+      "url": "https://www.gienkorea.co.kr/store",
+      "sha256": "29f62c7bbcd36a135fefe9d36745c9c74fe4df88383b61c6c7a9952ddcfa7c0e",
+      "bytes": 358982,
+      "checked": "2026-12-16"
+    },
+    {
+      "url": "https://heyzip.kr/building/4129010300103570006",
+      "sha256": "b592726ea8d95dd4dd247f5a1dd030ee73bc069557bfb6e0e311e28375cc8582",
+      "bytes": 67445,
+      "checked": "2026-12-16"
+    },
+    {
+      "url": "https://heyzip.kr/building/4129010300103570005",
+      "sha256": "0246b5dd044e6bd3a6da4f45f66c4626d41c4b4333304d0ed70bac57a36bb2b0",
+      "bytes": 66509,
+      "checked": "2026-12-16"
+    },
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/48677540",
+      "sha256": "251c992ba61f10179be85de6e5f7345ff08d6862ddb638aa9922f5f67ade7826",
+      "bytes": 95579,
+      "checked": "2026-12-16"
+    }
+  ],
+  "publicScope": "주소와 상호의 확인에만 한정한다. 채용 자료의 근무지 주소와 지앙 판매처 목록만으로 과천의 현행 매장 운영 여부나 파사드 문자를 확정할 수 없다."
+}

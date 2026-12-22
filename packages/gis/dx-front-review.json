@@ -1,0 +1,293 @@
+{
+  "B_12851": {
+    "view": "북측 1·2층 상가와 동측 1~4층 입면 및 출입구 및 남동측에서 본 남면의 흰 격자·청색 수평 유리띠와 서단 수직핀",
+    "scope": "visible",
+    "date": "2024-12-24 보도 사진 게시 · 2026-06 카카오",
+    "url": "https://www.ddaily.co.kr/page/view/2024122411533615706",
+    "addressSource": "https://www.softcamp.co.kr/directions/",
+    "sign": "거북재한의원 · DXTOWER",
+    "note": "소프트캠프 공식 주소와 디지털데일리 기사 중 세 번째 과천 신사옥 사진을 대조했다. 동측과 남동측 로드뷰에서 왼쪽 사분점 무렵의 밝은 차양과 기둥, 유리 자동문과 앞쪽 세 단 이상의 계단 및 2~4층의 흰 돌출 기둥과 유리 배열을 확인했다. 보도 사진의 밝은 차양, 두 지주와 DXTOWER 표지를 이 위치에 맞춰 표현했다. 북측은 상가 유리와 그 위 밝은 띠, 2층 흰 기둥과 오른쪽 두 차양을 보강했다. 거북재한의원 글자와 검정 바탕의 기존 부품은 보존했다. 남동측에서 저층의 크림색 돌출 격자창이 남면까지 이어지는 모습과 5층부터 위쪽의 푸른 가로 유리띠, 서쪽 끝의 흰 세로핀을 확인했다. 남동 모서리의 짧은 유리 꺾임은 두 면의 기존 모서리를 따라 표현했다.",
+    "limits": "동측 위치는 사진 구도와 가려진 저층부를 대조한 해석으로 확정하지 않았다. 출입문 간격, 캐노피와 기둥의 깊이, 금속 마감, 앞 계단 단수와 높이, 유리 반사색 및 북측 2층 기둥 수 등은 추정이다. 나뭇잎에 가려진 세부 구조와 동측 오른쪽 계단의 내부 동선은 재현하지 않았다. 기존 북·동측 모델과 옥상 다섯 관찰 구역을 보존했다. 남측 18칸 분할·층고·돌출 깊이와 서쪽 핀 6개의 수량·높이는 사진과 동측 비례에서 추정했다. 남동쪽에서 상부 표지가 보이지만 지붕 모서리의 정확한 설치면과 위치는 확정하지 않아 별도 글자를 추가하지 않았다. 옆 건물 JW 주차장 표지는 제외했다. 현재 입점 상태는 미확인이다.",
+    "rearEvidence": "남동쪽 로드뷰에서 남쪽 2~4층 흰 격자, 5층 이상 유리띠와 서단 핀 일부를 확인했다. 남쪽 1층과 가려진 서측 창 구획은 기존 추정이며 하단을 지표에 이었다.",
+    "estimatesM": {
+      "canopyWidth": 7.76,
+      "canopyProjection": 3.448,
+      "canopyFloorM": 3.364,
+      "entryOffsetFromSouth": 7.82,
+      "treadDepth": 0.384,
+      "stepRise": 0.139,
+      "northUpperColumnWidth": 0.488,
+      "eastUpperColumnWidth": 0.442,
+      "southPodiumPierWidth": 0.442,
+      "southPodiumProjection": 0.807,
+      "southUpperFinWidth": 0.158,
+      "southUpperFinProjection": 0.692
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기단 표고를 고정하고 상가 유리와 문틀 하단에 인접 보행면의 최고 지표를 사용했다. 사면의 기존 유리 하단도 기단과 만나는 부분만 연장했다. 동측 계단과 차양 지주 두 곳의 추정 점유 면을 분리했다.",
+      "limits": "기존 삼각망 위의 높이로 현장 실측 문턱과 보행 가능 구역을 나타내지 않는다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.021
+    },
+    "otherViews": [
+      [
+        "북측 거북재한의원·상가 유리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802847&pan=178&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북측 서쪽 차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802847&pan=175&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 로비 및 흰 수직 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803338&pan=247&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "소프트캠프 신사옥 출입구 사진",
+        "2024-12-24 게시",
+        "https://www.ddaily.co.kr/photos/2024/12/24/2024122411284428166_l.jpg"
+      ],
+      [
+        "소프트캠프 공식 본사 주소",
+        "열람일 2026-12-16",
+        "https://www.softcamp.co.kr/directions/"
+      ],
+      [
+        "기존 한의원 주소 근거",
+        "조회 기준일 미확인",
+        "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDU4MTI3MSM1MSMkMSMkMCMkMTMkNDgxOTYxIzExIyQxIyQzIyQxMyQyNjEyMjIjNjEjJDEjJDQjJDgz"
+      ],
+      [
+        "기존 네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135131.838,4497134.650,18,0,0,1,dh"
+      ],
+      [
+        "기존 카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495142&urlY=1087722&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "남동쪽 원경의 남면 고층 유리띠·서쪽 수직핀",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803315&pan=313&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남동 모서리와 동측 출입구 계단·차양",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803315&pan=323&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photoSource": {
+      "publisher": "디지털데일리",
+      "article": "https://www.ddaily.co.kr/page/view/2024122411533615706",
+      "url": "https://www.ddaily.co.kr/photos/2024/12/24/2024122411284428166_l.jpg",
+      "published": "2024-12-24",
+      "sha256": "a39121a6fe935c0aa6a2eb7ae11f061ffeb5982290e45e9eb1b721540331b1ae",
+      "use": "3번째 사진으로 차양과 유리창 구획 대조. 첫 사진의 아이티센타워는 제외했다."
+    },
+    "edgeTrace": {
+      "source": "generated/meshes.json",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "north": [
+        9,
+        8
+      ],
+      "east": [
+        3,
+        5,
+        9
+      ],
+      "northLengthM": 47.933026,
+      "eastLengthM": 29.652907,
+      "buildingSource": "https://www.data.go.kr/data/15146680/fileData.do",
+      "date": "2026-08-06",
+      "zipSha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "south": [
+        4,
+        3
+      ],
+      "southLengthM": 47.893467
+    },
+    "obstacles": [
+      [
+        [
+          -372.8341,
+          322.2064
+        ],
+        [
+          -370.8971,
+          329.037
+        ],
+        [
+          -368.9883,
+          328.4957
+        ],
+        [
+          -370.9254,
+          321.6651
+        ]
+      ],
+      [
+        [
+          -370.3041,
+          321.8766
+        ],
+        [
+          -370.2348,
+          322.121
+        ],
+        [
+          -369.9904,
+          322.0517
+        ],
+        [
+          -370.0597,
+          321.8073
+        ]
+      ],
+      [
+        [
+          -368.6399,
+          327.7452
+        ],
+        [
+          -368.5706,
+          327.9896
+        ],
+        [
+          -368.3262,
+          327.9203
+        ],
+        [
+          -368.3955,
+          327.6759
+        ]
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "북측 한의원 글자·검은 배경과 흰 띠의 간섭",
+        "동측 두 지주·출입구·세 단 및 보행 출발점의 충돌 여부",
+        "동측 의도한 유리 노출과 기존 상부 접합",
+        "후면 유리 하부 보정과 원래 5개 옥상 구역 유지",
+        "남측 저층 흰 격자와 동측 모서리 접합, 기존 가로틀의 노출 여부",
+        "고층 수평 유리띠·서쪽 끝 세로핀과 기존 지붕 경계"
+      ],
+      "views": [
+        [
+          "dx-entrance",
+          "Ground",
+          [
+            -361.7481,
+            324.4988,
+            0.4747
+          ],
+          [
+            -371.8464,
+            325.6162,
+            1.5447
+          ],
+          21,
+          [
+            0.9621,
+            -0.2728,
+            1.32
+          ]
+        ],
+        [
+          "dx-retail",
+          "Ground",
+          [
+            -379.3592,
+            360.2627,
+            0.6247
+          ],
+          [
+            -382.8501,
+            351.6171,
+            2.5947
+          ],
+          21,
+          [
+            0.2728,
+            0.9621,
+            1.32
+          ]
+        ],
+        [
+          "dx-arcade",
+          "Ground",
+          [
+            -393.5635,
+            367.7205,
+            1.1547
+          ],
+          [
+            -399.1399,
+            356.4856,
+            3.0547
+          ],
+          22,
+          [
+            0.2728,
+            0.9621,
+            1.32
+          ]
+        ],
+        [
+          "dx-southeast",
+          "Ground",
+          [
+            -351.9,
+            301.5,
+            14.2
+          ],
+          [
+            -393.02,
+            325.8,
+            22.1
+          ],
+          19,
+          [
+            0.58,
+            -0.94,
+            1.25
+          ]
+        ],
+        [
+          "dx-west-fins",
+          "Ground",
+          [
+            -415.7,
+            318.64,
+            33.21
+          ],
+          [
+            -415.8,
+            330.0,
+            36.29
+          ],
+          24,
+          [
+            -0.44,
+            -0.98,
+            1.34
+          ]
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "gwacheon",
+  "private": true,
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "dev": "turbo run dev --filter=@gc/web",
+    "map:export": "node apps/blender/blender.mjs export-map",
+    "map:report": "python3 packages/gis/detail_report.py --map-only",
+    "map:build": "pnpm --filter @gc/assets exec node pack.mjs --map-only && pnpm --filter @gc/web build",
+    "map:check": "pnpm --filter @gc/assets exec node check.mjs --map-only && pnpm --filter @gc/web check:map && pnpm --filter @gc/web test:worker",
+    "map:buses": "packages/gis/.venv/bin/python -B apps/web/update-buses.py",
+    "map:dev": "pnpm --filter @gc/web dev",
+    "build": "turbo run build",
+    "check": "turbo run check",
+    "gis": "turbo run gis",
+    "navigation": "pnpm --filter @gc/gis navigation",
+    "model": "turbo run model",
+    "export": "turbo run export",
+    "unreal": "turbo run unreal --filter=@gc/unreal",
+    "daylight": "turbo run daylight",
+    "buildings": "turbo run buildings --filter=@gc/blender",
+    "realism": "pnpm gis && pnpm --filter @gc/gis terrain && pnpm --filter @gc/blender realism",
+    "map:restore": "node packages/assets/restore-map.mjs",
+    "map:restore:all": "node packages/assets/restore-map.mjs --all"
+  },
+  "devDependencies": {
+    "turbo": "2.11.14"
+  }
+}

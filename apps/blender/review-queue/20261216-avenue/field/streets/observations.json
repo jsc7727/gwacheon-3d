@@ -1,0 +1,439 @@
+{
+  "observedOn": "2026-12-17",
+  "scope": "기존 화면 재대조. 사진은 사본에 포함하지 않음.",
+  "axes": "EPSG:5186 원점 198450,534750 기준 동·북 m. xy는 전환 URL에서 계산한 근사점. panDeg·tiltDeg는 실제 요청 URL 값이다. sightEstimate는 평면 시선 후보이며 판독 증거로 단독 사용하지 않음.",
+  "inputs": {
+    "/tmp/gc30/streets/loc.py": "e4ca28cd93e41d65b8a548e79adf7ef42186584f7c36e3ec5e76cb7140da93b0",
+    "/tmp/gc30/streets/loc.json": "dc37b862d2c239368c66b921f506b0c6694b7742d59a54542b0efa622099d327",
+    "/tmp/gc30/streets/cameras.json": "52a35f7b07d3495ba349c6cb2680a25938a165da79b3dafa205a3d4871149714",
+    "/tmp/gc29/av4.log": "d71a0d350607a0501769d897ad8394e6a237473c310a5fc66582b06ac4e44cb2",
+    "/tmp/gc29/av5.log": "05e27b4f3c13142074021d0490743d022aaa37501211c47a147678209a95127e"
+  },
+  "views": [
+    {
+      "id": "rear23",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "PNG 및 state",
+      "panoId": "1211805661",
+      "panDeg": 8.0,
+      "tiltDeg": -10.0,
+      "zoom": 1,
+      "url": "https://map.kakao.com/?panoid=1211805661&pan=8&tilt=-10&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "rear23.png",
+      "bytes": 1232620,
+      "sha256": "48f792539c2d0ec98bb710e0872383e61adbb3098d46aff7fe3f732149a4e3ce",
+      "observed": "남면 전체, 1층 검은 창틀 두 구간과 중간 기둥, 2층 짙은 세로 마감 및 상층 창 크기",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41518587,126.98708845",
+        "redirectURL": "/?panoid=1211805661&pan=89.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497138.0&urlY=1087718.0",
+        "redirectSHA256": "1484997e04d54dbbadabad42343e5ec163ba393e7d5e46a41c01c3f10cb8ad8d",
+        "xy": [
+          405.2,
+          337.2
+        ],
+        "sightEstimate": {
+          "B_13611_12-9": {
+            "open": 21,
+            "pan": 8,
+            "length": 14.591
+          }
+        }
+      }
+    },
+    {
+      "id": "rear23e",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "PNG 및 state",
+      "panoId": "1211805664",
+      "panDeg": 341.0,
+      "tiltDeg": -13.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805664&pan=341&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "rear23e.png",
+      "bytes": 1216090,
+      "sha256": "455001dc702637b24dec27e2e645e50f44d76724eb7cabfe4b19f995b0e04974",
+      "observed": "남동 사선. 19번 아치와 23번 직선 유리창, 4층 오른쪽 세 칸 창 분리",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41518588,126.98720141",
+        "redirectURL": "/?panoid=1211805664&pan=88.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497163.0&urlY=1087718.0",
+        "redirectSHA256": "1169ff1e188152a0dc0cdc2d9844c6da33dd8308fe4637c538643137ef08ce0c",
+        "xy": [
+          415.2,
+          337.2
+        ],
+        "sightEstimate": {
+          "B_13611_12-9": {
+            "open": 21,
+            "pan": 331,
+            "length": 16.546
+          },
+          "B_13611_9-8": {
+            "open": 21,
+            "pan": 354,
+            "length": 22.264
+          }
+        }
+      }
+    },
+    {
+      "id": "rear23w",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "PNG 및 state",
+      "panoId": "1211805658",
+      "panDeg": 30.0,
+      "tiltDeg": -13.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805658&pan=30&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "rear23w.png",
+      "bytes": 1194240,
+      "sha256": "29d12180c4a369fe8c4530dbeedc7e4367d48b651e578d789c850ab395219bb7",
+      "observed": "남서 사선. 서쪽 밝은 장벽과 저층 세로창, 상층 작은 창, 배수관 확인",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41518585,126.98697548",
+        "redirectURL": "/?panoid=1211805658&pan=90.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497113.0&urlY=1087718.0",
+        "redirectSHA256": "46eeb4ad214f3aab2381db979bb63508b98e862ceb0b0c6ba67bc1584d3426a5",
+        "xy": [
+          395.2,
+          337.2
+        ],
+        "sightEstimate": {
+          "B_13611_12-9": {
+            "open": 21,
+            "pan": 40,
+            "length": 18.761
+          },
+          "B_13611_13-12": {
+            "open": 21,
+            "pan": 17,
+            "length": 21.358
+          }
+        }
+      }
+    },
+    {
+      "id": "front23w",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "PNG 좌측 상단 직접 판독",
+      "panoId": "1211808539",
+      "panDeg": 120.0,
+      "tiltDeg": -11.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211808539&pan=120&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "front23w.png",
+      "bytes": 1032668,
+      "sha256": "eb1a3f139bc4362f989154e2abded7856fae004545c0d379bda86aa67acf68e7",
+      "observed": "북서 사선. 계단실 짙은 돌출부와 유리, 후퇴면 가로창, 북면 4층 양옆 반창과 박공 상부 가로창",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41548319,126.98698673",
+        "redirectURL": "/?panoid=1211808539&pan=92.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497108.0&urlY=1087810.0",
+        "redirectSHA256": "a06dc74b42b813aa4e9fc6ea9bc071d12b6a3a37fe7f7391b94c8c08a1e031f8",
+        "xy": [
+          393.2,
+          374.0
+        ],
+        "sightEstimate": {
+          "B_13611_13-12": {
+            "open": 21,
+            "pan": 153,
+            "length": 18.368
+          },
+          "B_13611_8-3": {
+            "open": 21,
+            "pan": 115,
+            "length": 16.278
+          }
+        }
+      }
+    },
+    {
+      "id": "front23",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "PNG 및 state",
+      "panoId": "1211808541",
+      "panDeg": 165.0,
+      "tiltDeg": -6.0,
+      "zoom": 1,
+      "url": "https://map.kakao.com/?panoid=1211808541&pan=165&tilt=-6&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "front23.png",
+      "bytes": 1043449,
+      "sha256": "ebd010be5e5469f3e8cb2d1b3af07a55c228345801ef6f6fff185cd4668ddc9e",
+      "observed": "북면 근접. 검은 좌우 난간과 네 단, 23 표찰, 차양 분할 및 실외기 네 대"
+    },
+    {
+      "id": "av4-0",
+      "buildingId": "B_447",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211805544",
+      "panDeg": 39.0,
+      "tiltDeg": -5.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805544&pan=39&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-0.jpg",
+      "bytes": 367755,
+      "sha256": "e0dacdc162fc8714c0c1f26f61ff0dd478127d0d332b7abcf855bc0a894716a2",
+      "observed": "남서 사선. 파란 주소판은 돌출한 왼쪽 기둥, 발판 윗부분 노랑과 앞쪽 어두운 부분 구분",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41618557,126.98366548",
+        "redirectURL": "/?panoid=1211805544&pan=101.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496394.0&urlY=1087997.0",
+        "redirectSHA256": "b110fae4d2194070afe0dc8deee043bbf44a63e688d04c62812fa5362a0a49ff",
+        "xy": [
+          107.6,
+          448.8
+        ],
+        "sightEstimate": {
+          "B_447_3-11": {
+            "open": 21,
+            "pan": 48,
+            "length": 14.651
+          },
+          "B_447_4-3": {
+            "open": 21,
+            "pan": 16,
+            "length": 14.431
+          }
+        }
+      }
+    },
+    {
+      "id": "av4-1",
+      "buildingId": "B_447",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211805547",
+      "panDeg": 8.0,
+      "tiltDeg": -3.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805547&pan=8&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-1.jpg",
+      "bytes": 358286,
+      "sha256": "851329b3ae910f37cf56add66cbee60ce30f704436fcb246db3b1d120189decc",
+      "observed": "남면. 왼쪽 기둥의 주소판, 간판 오른쪽 청록 곡선, 중앙 정비구 푸른 기둥·노란 띠·격자와 작은 직사각 판",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41639284,126.98390266",
+        "redirectURL": "/?panoid=1211805547&pan=107.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496418.0&urlY=1087990.0",
+        "redirectSHA256": "4ca710ccb5a6a6104157bca2a777ed88bc98c95c579eddb05dda6709a16767bc",
+        "xy": [
+          117.2,
+          446.0
+        ],
+        "sightEstimate": {
+          "B_447_3-11": {
+            "open": 21,
+            "pan": 5,
+            "length": 12.741
+          }
+        }
+      }
+    },
+    {
+      "id": "av4-2",
+      "buildingId": "B_447",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211805553",
+      "panDeg": 316.0,
+      "tiltDeg": -4.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805553&pan=316&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-2.jpg",
+      "bytes": 398447,
+      "sha256": "c77c1fd116c0964aa4abd723a2b9c3f52f379a53f504b013a08fccd8fb284ad3",
+      "observed": "남동 사선. 동쪽 저층 회색 벽과 차양, 높은 정면 간판 구별. 낮은 구역은 정류장에 가림",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41606850,126.98407217",
+        "redirectURL": "/?panoid=1211805553&pan=115.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496464.0&urlY=1087972.0",
+        "redirectSHA256": "a9778143f5a01e1eaaa3b0982d0f15cb0dadcfcb487dfa1472f1e27860ed718d",
+        "xy": [
+          135.6,
+          438.8
+        ],
+        "sightEstimate": {
+          "B_447_3-11": {
+            "open": 21,
+            "pan": 319,
+            "length": 26.28
+          },
+          "B_447_11-9": {
+            "open": 11,
+            "pan": 338,
+            "length": 25.302
+          }
+        }
+      }
+    },
+    {
+      "id": "av4-3",
+      "buildingId": "B_3113",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211805556",
+      "panDeg": 217.0,
+      "tiltDeg": -7.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-3.jpg",
+      "bytes": 352334,
+      "sha256": "f779dfde9c09ea3a486a7a5a16d91a2986671c58b04a00f57446b3c3291c1886",
+      "observed": "북동쪽 정면. 큰 판재, 겹쳐진 박공선, 창 다섯 칸, 검정 간판과 허리띠 가운데 밝은 덮개",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41603247,126.98416255",
+        "redirectURL": "/?panoid=1211805556&pan=119.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496486.0&urlY=1087960.0",
+        "redirectSHA256": "5b1818cb61be3c764fb41311cd55b0a6c5af9f6b96b4bea31fb1df98a8737b69",
+        "xy": [
+          144.4,
+          434.0
+        ],
+        "sightEstimate": {
+          "B_3113_10-9": {
+            "open": 21,
+            "pan": 234,
+            "length": 5.349
+          }
+        }
+      }
+    },
+    {
+      "id": "av4-4",
+      "buildingId": "B_3113",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211805556",
+      "panDeg": 217.0,
+      "tiltDeg": 8.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805556&pan=217&tilt=8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-4.jpg",
+      "bytes": 402045,
+      "sha256": "09342b77b9bb3b04baeb95acbf8813df5296556b9673a9fe701fe8d5a7382fb7",
+      "observed": "북동쪽 하부. 차양 양단과 왼쪽 사선 지지대, 타이어와 오른쪽 경사판 두 줄. 운영 시간은 보류",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41603247,126.98416255",
+        "redirectURL": "/?panoid=1211805556&pan=119.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496486.0&urlY=1087960.0",
+        "redirectSHA256": "5b1818cb61be3c764fb41311cd55b0a6c5af9f6b96b4bea31fb1df98a8737b69",
+        "xy": [
+          144.4,
+          434.0
+        ],
+        "sightEstimate": {
+          "B_3113_10-9": {
+            "open": 21,
+            "pan": 234,
+            "length": 5.349
+          }
+        }
+      }
+    },
+    {
+      "id": "av4-5",
+      "buildingId": "B_3113",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211729322",
+      "panDeg": 313.0,
+      "tiltDeg": -4.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211729322&pan=313&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-5.jpg",
+      "bytes": 327811,
+      "sha256": "956ae4f8cf41b89768219fe4c74bf775bce516ed0cb815d8803054ecb9283318",
+      "observed": "남동쪽 먼 시점. 검은 광고에서 두드러진 큰 은색 휠과 왼쪽 어두운 군집, 아래 밝은 띠와 주황 구간. 문자·수량은 미확인"
+    },
+    {
+      "id": "av4-6",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211808541",
+      "panDeg": 165.0,
+      "tiltDeg": -14.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211808541&pan=165&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-6.jpg",
+      "bytes": 283144,
+      "sha256": "60a0ac945380fac8d8c8f87280bcf6dd9223f3da639b10c1995333ca172f2ed6",
+      "observed": "북면. 미색 판재와 필로티, 양쪽 난간"
+    },
+    {
+      "id": "av4-7",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211808541",
+      "panDeg": 165.0,
+      "tiltDeg": -2.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211808541&pan=165&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-7.jpg",
+      "bytes": 302295,
+      "sha256": "e8b121cce82d1ab2d336d3e8b65c4af66c4a95cb257e44bb1ad0a49d111416cb",
+      "observed": "북면 23 표찰과 주차부, 계단과 차양"
+    },
+    {
+      "id": "av4-8",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av4.log 2행 및 JPEG",
+      "panoId": "1211808545",
+      "panDeg": 227.0,
+      "tiltDeg": -12.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211808545&pan=227&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av4-8.jpg",
+      "bytes": 237527,
+      "sha256": "fa6aabd3cc16b8cc9bbbe3c4acc58ec252aaf0752a07d6e0a3a10c28d7c826c5",
+      "observed": "북동쪽. 19번 아치와 23번 모서리 구별, 4층 창과 박공 안 가로창"
+    },
+    {
+      "id": "av5-11",
+      "buildingId": "B_13611",
+      "provider": "카카오 로드뷰",
+      "captureMonth": "2026-06",
+      "dateSource": "av5.log 2행 및 JPEG",
+      "panoId": "1211805661",
+      "panDeg": 8.0,
+      "tiltDeg": -16.0,
+      "zoom": 0,
+      "url": "https://map.kakao.com/?panoid=1211805661&pan=8&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "file": "av5-11.jpg",
+      "bytes": 314605,
+      "sha256": "5e50473fffc6fe0e910d6517e2c754b4b804b6cbc36c99821fa16c89079b64b3",
+      "observed": "남면 전체. 이웃 19번 아치와 구분하고 서쪽 밝은 석판 및 짙은 세로 마감, 수평 옥상 가림판 확인",
+      "position": {
+        "queryURL": "https://map.kakao.com/link/roadview/37.41518587,126.98708845",
+        "redirectURL": "/?panoid=1211805661&pan=89.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497138.0&urlY=1087718.0",
+        "redirectSHA256": "1484997e04d54dbbadabad42343e5ec163ba393e7d5e46a41c01c3f10cb8ad8d",
+        "xy": [
+          405.2,
+          337.2
+        ],
+        "sightEstimate": {
+          "B_13611_12-9": {
+            "open": 21,
+            "pan": 8,
+            "length": 14.591
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>도로·교차로 검토 | 과천지식정보타운 3D</title>
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?no-inline">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e40;--info:#526b7e;--edge:#d8e2e7;--green:#006b5b;--red:#af332e;--tint:#def2eb}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.5 -apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+main{max-width:1320px;margin:auto;padding:20px 32px 46px}
+header,.line,nav,.legend,.controls,.refs{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+header{padding-bottom:16px;border-bottom:1px solid var(--edge)}
+a{color:#20527b;text-decoration:none}a:hover{text-decoration:underline}
+header a:first-child{font-weight:720;color:var(--ink)}
+h1,h2,h3,p{margin:0}
+h1{font-size:31px;letter-spacing:-1px;line-height:1.25}
+h2{font-size:20px}h3{font-size:17px}
+small,.muted{font-size:13px;color:var(--info)}
+#intro{margin:23px 0 16px}
+#intro small{display:block;margin-top:5px}
+nav a,.refs a{background:white;border:1px solid var(--edge);border-radius:8px;padding:7px 11px;font-size:14px;font-weight:600}
+nav a:hover,.refs a:hover{background:#eef8f5;color:var(--green);text-decoration:none}
+nav a:first-child{background:var(--green);color:white;border-color:var(--green)}
+.box{border:1px solid var(--edge);border-radius:14px;background:white;min-width:0;overflow:hidden}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);padding:17px 0}
+#stats div{padding:0 22px;border-left:1px solid var(--edge)}
+#stats div:first-child{border:none}
+#stats b{display:block;letter-spacing:-.5px;font-size:26px;line-height:1.38}
+#stats span{font-size:14px;font-weight:610;color:var(--info)}
+.board{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(384px,1fr);gap:18px;margin:18px 0}
+.map{display:flex;flex-direction:column}
+.bar{padding:14px 17px}
+button,input,select{font:inherit;color:inherit;border-radius:8px;border:1px solid var(--edge);background:white;padding:8px 12px;min-width:0}
+button,select{cursor:pointer}button:hover{background:#edf5f5}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #3b7ddd;outline-offset:-2px}
+.controls{gap:4px}
+.controls button{padding:6px 11px;font-weight:650;font-size:14px}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#map{position:relative;display:grid;place-items:center;overflow:hidden;background:#edf1f2;isolation:isolate;border-block:1px solid var(--edge);flex:1;min-height:380px}
+#map svg{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:pan-y}
+#map[data-mode=v7] .v6,#map[data-mode=v6] .v7{display:none}
+#map .gap{pointer-events:none}
+#map[data-mode=v7] .fixed{stroke:#05856e;stroke-width:7}
+#map .axis,.hit{cursor:pointer}
+#map .hit{stroke:transparent;stroke-width:13;vector-effect:non-scaling-stroke;fill:none}
+#map .active{stroke:#1954cd;stroke-width:4;vector-effect:non-scaling-stroke;fill:none;pointer-events:none}
+#map .focus{pointer-events:none;fill:white;stroke:#1954cd;stroke-width:2;vector-effect:non-scaling-stroke}
+#map .pin{fill:#163954;stroke:white;stroke-width:3;cursor:pointer}
+#map .pin:hover{fill:#145cee}
+#map .pin-label{fill:#163954;font-weight:800;font-size:28px;stroke:#fff;stroke-width:7;paint-order:stroke;pointer-events:none}
+.north{position:absolute;right:15px;top:15px;background:#fff;border-radius:50%;padding:9px;font-weight:720;font-size:13px;z-index:1}
+.legend{padding:11px 16px;gap:6px 14px;color:var(--info);font-size:13px}
+.legend i{display:inline-block;width:12px;height:7px;border-radius:4px;margin-right:5px;vertical-align:middle;background:var(--swatch)}
+.map p{padding:0 16px 14px}
+.list-head{padding:14px 16px 10px}
+.search{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,auto);gap:7px;margin-top:10px}
+#results{height:345px;overflow:auto;overscroll-behavior:contain;border-top:1px solid var(--edge)}
+.row{display:grid;width:100%;grid-template-columns:minmax(0,1fr) auto;gap:5px;padding:11px 15px;border:0;border-bottom:1px solid #e6edf0;border-radius:0;text-align:left}
+.row>span:last-child{text-align:right}.row b{font-weight:660}
+.row small{display:block;margin-top:1px}.row[aria-current=true]{box-shadow:inset 4px 0 #1b56c9;background:#eff5ff}
+.red{color:var(--red)}.green{color:var(--green)}
+#detail{padding:15px 16px;min-height:155px;border-top:1px solid var(--edge);background:#f8fbfc}
+#detail p{margin-top:6px;font-size:14px}.refs{gap:6px;margin-top:9px}.refs a{font-size:13px;padding:5px 8px}
+#detail a{display:inline-block}.empty{padding:20px 16px}
+#signals{padding:18px 20px;margin-top:17px}
+#signals>p{margin-top:7px}
+details{border-top:1px solid var(--edge);padding-block:11px}
+summary{cursor:pointer;list-style-position:inside;font-weight:650}
+summary small{margin-left:10px}
+details p{margin:9px 0;color:var(--info)}
+#evidence{margin-top:15px}
+#sources{margin:20px 0 0}#sources p{margin-block:6px}
+footer{margin-top:20px;border-top:1px solid var(--edge);padding-top:12px;font-size:13px;color:var(--info)}
+@media(max-width:900px){
+ main{padding:14px 17px 32px}.board{grid-template-columns:1fr;gap:12px}
+ #map{height:min(65vw,480px);min-height:280px;flex:none}
+ #stats{grid-template-columns:repeat(2,1fr);gap:17px 0}#stats div:nth-child(3){border:none}
+ #results{height:310px}.map p{font-size:12px}
+}
+@media(max-width:550px){
+ main{padding-inline:11px}h1{font-size:25px}h2{font-size:18px}
+ #stats div{padding-inline:12px}#stats b{font-size:22px}#stats small{font-size:12px}
+ #intro{margin:16px 0 11px}nav{gap:6px}nav a{font-size:13px;padding:7px 9px}
+ .board{margin:11px 0}.bar,#signals,.list-head{padding:12px}
+ .controls button{padding:7px 8px;font-size:13px}
+ #results{height:243px}.legend{font-size:12px;gap:6px 9px;padding-inline:10px}
+ .search{grid-template-columns:minmax(0,1fr) 111px}.search select{padding:8px 6px;font-size:14px}
+ input{font-size:16px}summary small{display:block;margin-left:17px}
+}
+.board:not(.live){display:block}
+.board:not(.live) :is(.map,.search){display:none}
+.board:not(.live) #results{height:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
+#results article{padding:15px;border:1px solid var(--edge)}
+#results article p{font-size:14px;margin-top:5px}
+</style>
+</head>
+<body>
+<main>
+<header><a href="/">← 과천지식정보타운 3D</a><a href="/guide">이용 안내</a><a href="/survey">건물 외관 대조표 ↗</a></header>
+<section id="intro" class="line">
+  <div><h1>과천지식정보타운 도로·교차로 검토</h1><small id="asof"><!--review-asof--></small></div>
+  <nav aria-label="바로 걷기">
+    <a href="/?walk=J14">7다길 신호등에서 걷기</a>
+    <a href="/?walk=J27">8길 교차로</a><a href="/?walk=galhyeon">갈현천</a><a href="/?walk=jebiul">제비울천</a>
+  </nav>
+</section>
+<section class="box" id="stats" aria-label="도로 검토 결과"><!--review-stats--></section>
+<div class="board">
+  <section class="box map">
+    <div class="bar line"><h2 id="mapTitle">도로 비교 지도</h2>
+      <div class="controls">
+        <button id="old" aria-pressed="false">이전</button><button id="today" aria-pressed="true">현재</button>
+        <button id="reset">전체 보기</button>
+      </div>
+    </div>
+    <div id="map" data-mode="v7"><span class="north">↑ N</span></div>
+    <div class="legend">
+      <span><i style="--swatch:#6d869c"></i>차도</span>
+      <span><i style="--swatch:#547db2"></i>폭 보완</span>
+      <span><i style="--swatch:#887aa6"></i>고속도로 덮개</span>
+      <span id="repaired"><i style="--swatch:#05856e"></i>개선된 구간</span>
+      <span><i style="--swatch:#cc4b45"></i>공백</span>
+      <span><i style="--swatch:#1954cd"></i>선택 도로</span>
+    </div>
+    <p class="muted">도로를 선택하면 해당 구간이 확대됩니다. 지도 위 점을 누르면 교차로별 근거를 볼 수 있습니다.</p>
+  </section>
+  <section class="box">
+    <div class="list-head">
+      <div class="line"><h2>구간별 점검</h2><output id="count" aria-live="polite"></output></div>
+      <div class="search">
+        <input id="query" aria-label="도로명 또는 구간 번호" type="search" placeholder="도로명, 구간 번호">
+        <select id="filter" aria-label="검토 상태">
+          <option value="all">전체</option><option value="gap">공백 남음</option>
+          <option value="fixed">공백 개선</option><option value="conflict">건물 중첩</option>
+          <option value="width">폭 보완</option><option value="linked">연결됨</option>
+        </select>
+      </div>
+    </div>
+    <div id="results"><!--review-results--></div>
+    <div id="detail" aria-live="polite"><p><!--review-summary--></p></div>
+  </section>
+</div>
+<section class="box" id="signals">
+  <div class="line"><h2>교차로 관찰 근거</h2><small id="junctionCount"><!--review-junctionCount--></small></div>
+  <p class="muted" id="signalSummary"><!--review-signalSummary--></p>
+  <div id="evidence"><!--review-evidence--></div>
+</section>
+<section id="sources">
+  <h2>수치 읽는 법</h2>
+  <p>반영률은 전체 도로 중심선 길이 중 모형의 도로면이나 고속도로 덮개에 들어가는 비율입니다. 경계에서 10cm 이내의 오차를 허용했습니다.</p>
+  <p id="interpretation"><!--review-interpretation--></p><p id="fixtures"><!--review-fixtures--></p>
+  <div class="refs" id="links"><!--review-links--></div>
+</section>
+<footer>교차로 위치, 차선, 신호등 배치에는 추정이 포함됩니다. 신호 표시는 고정된 예시입니다. 실제 운전이나 보행 길 안내에는 사용하지 마세요.</footer>
+</main>
+<script type="module">
+import audit from '../../packages/gis/road-audit.json'
+import signals from '../../packages/gis/signal-review.json'
+import mapSource from './road-review-map.svg?raw'
+
+const $=id=>document.getElementById(id)
+const {current}=audit
+const roads=current.centrelineSegments
+const fmt=(n,f=0)=>n.toLocaleString('ko-KR',{minimumFractionDigits:f,maximumFractionDigits:f})
+const dist=n=>fmt(n, n>0&&n<10?2:1)+'m'
+const changed=r=>r.priorMissingM>r.missingM
+const add=(parent,tag,text,cls)=>{
+  const el=document.createElement(tag)
+  if(text!=null)el.textContent=text
+  if(cls)el.className=cls
+  parent.append(el)
+  return el
+}
+function link(parent,name,url){
+  const a=add(parent,'a',name)
+  a.href=url
+  if(url.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer'}
+  return a
+}
+const compare=$('map')
+compare.insertAdjacentHTML('beforeend',mapSource)
+const svg=compare.querySelector('svg')
+const full=svg.getAttribute('viewBox')
+const [west,south,east,north]=audit.bounds
+const scale=1680/(east-west)
+const position=([x,y])=>[(x+audit.origin[0]-west)*scale,(north-y-audit.origin[1])*scale]
+const routes=new Map(roads.map(r=>[r.id,r]))
+const controls=new Map()
+let selected,selectedShape
+for(const a of document.querySelectorAll('.refs a[href^="https://"]')){
+  a.target='_blank'
+  a.rel='noopener noreferrer'
+}
+function version(mode){
+  compare.dataset.mode=mode
+  $('old').setAttribute('aria-pressed',mode==='v6')
+  $('today').setAttribute('aria-pressed',mode==='v7')
+  $('repaired').hidden=mode==='v6'
+  $('mapTitle').textContent=mode==='v6'?'이전 도로망':'현재 도로망'
+}
+$('old').onclick=()=>version('v6')
+$('today').onclick=()=>version('v7')
+function reset(){
+  selectedShape?.remove()
+  selected=null
+  svg.setAttribute('viewBox',full)
+  draw()
+}
+$('reset').onclick=()=>{
+  $('filter').value='all';$('query').value='';reset()
+}
+const criteria={
+  all:()=>true,gap:r=>r.missingM>0,fixed:changed,
+  conflict:r=>r.buildingConflictM>0,width:r=>r.fillM>1,linked:r=>!r.missingM
+}
+const clean=v=>v.replaceAll(/\s|#/g,'')
+function draw(){
+  const q=clean($('query').value)
+  const list=roads.filter(r=>criteria[$('filter').value](r)&&(!q||clean(r.name).includes(q)||String(r.id)===q))
+    .sort((a,b)=>b.missingM-a.missingM||b.priorMissingM-a.priorMissingM||a.name.localeCompare(b.name,'ko',{numeric:true})||a.id-b.id)
+  const pane=$('results')
+  $('count').textContent=list.length+' / '+roads.length+'개'
+  pane.replaceChildren()
+  for(const r of list){
+    const active=r===selected
+    const row=add(pane,'button',null,'row')
+    row.dataset.key=r.id
+    row.setAttribute('aria-current',String(active))
+    const title=add(row,'span'),metric=add(row,'span')
+    add(title,'b',r.name+' · '+r.id)
+    add(title,'small','길이 '+dist(r.lengthM)+' · 폭 '+(r.widthM?fmt(r.widthM,1)+'m':'미확인'))
+    const status=r.missingM?'공백 '+dist(r.missingM):changed(r)?'공백 해소':r.grade
+    add(metric,'b',status,r.missingM?'red':'green')
+    add(metric,'small',r.priorMissingM?'이전 공백 '+dist(r.priorMissingM):'공백 없음')
+    row.onclick=()=>select(r,false)
+  }
+  if(!list.length)add(pane,'p','일치하는 도로가 없습니다. 다른 도로명이나 구간 번호를 입력하세요.','empty')
+  const detail=$('detail')
+  detail.replaceChildren()
+  if(!selected){
+    add(detail,'h3','현재 도로망')
+    add(detail,'p','공백이 큰 구간부터 정렬했습니다. 도로명 옆 숫자는 과천시 도로구간 관리번호입니다.')
+    add(detail,'p','실폭도로 '+current.roadsUsed.length+'건 적용 · 별도 검토 '+current.roadsIsolated.length+'건 · 차도면 '+current.carriageways.length+'건 대조','muted')
+    return
+  }
+  const r=selected
+  add(detail,'h3',r.name+' · '+r.id)
+  add(detail,'p','이전 공백 '+dist(r.priorMissingM)+' → 현재 '+dist(r.missingM)+' · 보도 중첩 '+dist(r.sidewalkM))
+  if(r.buildingConflictM)add(detail,'p','비어 있는 중심선 중 '+dist(r.buildingConflictM)+'가 건물과 겹칩니다. 해당 구간은 추가 확인이 필요합니다.','red')
+  else add(detail,'p','도로명코드 '+r.code+' · 실폭도로 대조 '+r.realWidthIDs.length+'건 · 차도면 대조 '+r.carriagewayIDs.length+'건','muted')
+  const refs=add(detail,'div',null,'refs')
+  for(const [id,j] of controls){
+    if(j.ids.includes(r.id))link(refs,id+' 근거','#'+id).onclick=e=>{e.preventDefault();showJunction(id)}
+  }
+}
+function select(road,fromMap){
+  if(fromMap){$('filter').value='all';$('query').value=''}
+  selected=road
+  selectedShape?.remove()
+  const line=svg.querySelector('[data-segment="'+road.id+'"]')
+  if(!line||!svg.isConnected){draw();return}
+  const {x,y,width,height}=line.getBBox()
+  selectedShape=line.cloneNode()
+  selectedShape.removeAttribute('data-segment')
+  selectedShape.setAttribute('class','active')
+  svg.append(selectedShape)
+  const size=Math.max(225,Math.max(width,height)*1.22)
+  svg.setAttribute('viewBox',[x+width/2-size/2,y+height/2-size/2,size,size].join(' '))
+  draw()
+  const row=$('results').querySelector('[data-key="'+road.id+'"]')
+  if(row){
+    if(fromMap)$('results').scrollTop+=row.getBoundingClientRect().top-$('results').getBoundingClientRect().top
+    else row.focus({preventScroll:true})
+  }
+}
+for(const line of svg.querySelectorAll('[data-segment]')){
+  const hit=line.cloneNode()
+  hit.setAttribute('class','hit')
+  hit.removeAttribute('data-segment')
+  hit.onclick=()=>select(routes.get(Number(line.dataset.segment)),true)
+  svg.append(hit)
+}
+function showJunction(id){
+  const j=controls.get(id).details
+  j.open=true
+  j.scrollIntoView({block:'center'})
+}
+for(const [id,source] of Object.entries(signals.reviews)){
+  const point=signals.junctions.find(j=>j.id===id)
+  const el=$(id)
+  const ids=point?.roadIds||source.approaches.map(a=>a[0])
+  controls.set(id,{details:el,ids})
+  const mark=document.createElementNS(svg.namespaceURI,'g')
+  const [u,v]=position(source.center||point.xy)
+  mark.setAttribute('transform','translate('+u+' '+v+')')
+  mark.innerHTML='<circle class="pin" r="13"/><text class="pin-label" x="17" y="-10">'+id+'</text>'
+  mark.onclick=()=>showJunction(id)
+  svg.append(mark)
+}
+$('query').oninput=$('filter').onchange=()=>{$('results').scrollTop=0;reset()}
+const signature=['Roads','RoadWidths','Highway_Cover','Road_Paving'].map(n=>current.layers[n].projectedM2).join(';')
+draw()
+compare.closest('.board').classList.add('live')
+if(svg.dataset.sha!==current.glbSha256&&svg.dataset.roadKey!==signature){
+  compare.replaceChildren()
+  add(compare,'p','지도와 도로 검토 자료의 버전이 다릅니다. 목록의 수치를 참고하세요.','empty')
+}else{
+  version('v7')
+  const key=location.hash.slice(1)
+  if(controls.has(key))showJunction(key)
+  else if(routes.has(Number(key)))select(routes.get(Number(key)),true)
+}
+</script>
+</body>
+</html>

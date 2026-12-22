@@ -1,0 +1,259 @@
+{
+  "B_9110": {
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1208328032&pan=196&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "네이버·카카오 2026-04",
+    "sign": "",
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=Nb5u3DayIG93Te4GihAecw,203,1,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-04",
+        "https://map.kakao.com/?panoid=1208328032&pan=196&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "유리 하단과 경사면 오른쪽",
+        "2026-04",
+        "https://map.kakao.com/?panoid=1208328032&pan=224&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "checkLinks": {
+      "naver": "https://map.naver.com/p?c=14134578.746,4497360.805,18,0,0,1,dh",
+      "kakao": "https://map.kakao.com/?urlX=494043&urlY=1088170&map_type=TYPE_SKYVIEW&map_level=2"
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기준 표고 55m와 주변 지표에서 계산된 기존 기단 높이를 유지했다. 유리문과 노출 기단의 하부를 실제 모형의 지표 삼각형에 맞춘다.",
+      "limits": "지반 표고와 단차는 모형용 추정이다. 외부 도로의 지표 관찰로 실내 바닥 높이와 출입 가능 여부는 알 수 없다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.018
+    },
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "centroid": [
+        197617.056,
+        535268.14
+      ],
+      "register": "11081100189025",
+      "floors": 1,
+      "height": 6.7,
+      "groundM": 63.3637,
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+    },
+    "view": "삼현로 쪽 녹색 유리 온실과 북북동쪽 지붕 경사면",
+    "note": "카카오 196도와 224도에서 검은 세로대와 녹색 유리 3단, 중단의 은색 미닫이 세 쌍과 두 쌍, 사이 고정창과 콘크리트 기단을 확인했다. 처마와 나란한 가로 레일, 유리 경사면 4단과 돌출 환기창 세 곳을 표현했다. 이전 모형의 평지붕 위에 임의로 놓인 숨김 설비 4개 부품은 근거가 없어 검토 사본에서 제외했다.",
+    "limits": "도로에서 출입구와 후면은 확인되지 않아 정면에 출입문·상호를 넣지 않았다. 측면과 후면 창 분할, 경사각과 용마루의 정확한 위치, 뒤쪽 낮은 지붕의 형상은 추정이다. 대장상 일반철골구조 및 기타지붕 기록을 유지한다. 환기창과 레일은 부착물이다.",
+    "estimatesM": {
+      "eave": 4.02,
+      "ridgeOffset": 6.31,
+      "rearSlopeEnd": 12.51,
+      "exposedPlinth": 0.456
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "북면 미닫이 3쌍과 2쌍",
+        "경사면 4단과 환기창 3개",
+        "지붕 지지와 후면 꺾임부",
+        "노출 기단 뒤 유리 하단의 국소 지표 침투"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            -823,
+            540,
+            10.6
+          ],
+          [
+            -830,
+            534,
+            11.3
+          ],
+          19,
+          [
+            -0.1,
+            0.88,
+            1.43
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -815,
+            548,
+            27
+          ],
+          [
+            -831,
+            524,
+            11
+          ],
+          24,
+          [
+            0.5,
+            0.7,
+            1.38
+          ]
+        ]
+      ]
+    }
+  },
+  "B_3552": {
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1208328010&pan=221&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "date": "네이버·카카오 2026-04 · 공개 방문기 2026-01-24, 2026-05-12",
+    "sign": "점심특선 · 코다리명가",
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=a6WIX_IGbLG3q77MLOGAOw,212,2,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰",
+        "2026-04",
+        "https://map.kakao.com/?panoid=1208328010&pan=221&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "본관 상부 간판 지주와 유리문·붉은 차양",
+        "2026-01-24",
+        "https://blog.naver.com/todaydamda/224158538344"
+      ],
+      [
+        "박공 아래 아치창·표지, 상부 간판과 화단",
+        "2026-05-12",
+        "https://blog.naver.com/kkomokkomo486/224283236679"
+      ]
+    ],
+    "checkLinks": {
+      "naver": "https://map.naver.com/p?c=14134807.753,4497240.712,18,0,0,1,dh",
+      "kakao": "https://map.kakao.com/?urlX=494498&urlY=1087932&map_type=TYPE_SKYVIEW&map_level=2"
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기준 표고 55m와 주변 지표에서 계산된 기존 기단 높이를 유지했다. 유리문과 노출 기단의 하부를 실제 모형의 지표 삼각형에 맞춘다.",
+      "limits": "지반 표고와 단차는 모형용 추정이다. 외부 도로의 지표 관찰로 실내 바닥 높이와 출입 가능 여부는 알 수 없다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.018
+    },
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "centroid": [
+        197799.142,
+        535172.994
+      ],
+      "register": "110811132",
+      "floors": 2,
+      "height": 9.1,
+      "groundM": 59.8709,
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+    },
+    "view": "삼현로 식당 북동쪽 돌출 박공과 동쪽 본관 저층·차양·상부 간판",
+    "note": "본관과 같은 주소의 별동 B_3553을 구분했다. 정면 돌출 박공에 검은 반원형 아치창과 흰 점심특선 표지, 창 아래 가는 화단이 있다. 진한 창틀과 유리문, 붉은 천 차양, 미색 벽돌과 상부 검은 처마를 반영했다. 공개 사진 두 건의 간판 지지대와 청색·적색 글자를 대조했다. 기존 점심특선 표지를 보존했다.",
+    "limits": "출입부의 세부 폭과 유리문의 실제 작동 방식, 차양 돌출량 및 원형 표지 치수는 추정이다. 현수막 가격은 4월과 5월에 다르게 보여 생략했다. 로고·전화번호와 옆 건물 문구를 옮기지 않았다. 외벽에서 보이는 박공 테두리를 표현하고 기존 본체·지붕을 유지했다. 두 박공 사이의 실제 지붕 접합, 비가시 측면·후면 및 내부는 확인되지 않았다.",
+    "estimatesM": {
+      "fanlightRadius": 0.431,
+      "projectingFasciaTop": 9.118,
+      "awningProjection": 1.075,
+      "planterDepth": 0.369
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "박공 아치창과 기존 점심특선 표지",
+        "본관 상호 색과 지지대",
+        "기존 옥상과 돌출 박공의 접합",
+        "유리문 단차와 화단"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            -639,
+            443,
+            6.5
+          ],
+          [
+            -648,
+            428,
+            9.3
+          ],
+          31,
+          [
+            0.46,
+            0.77,
+            1.2
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -633,
+            416,
+            7.1
+          ],
+          [
+            -646,
+            421,
+            8.7
+          ],
+          24,
+          [
+            0.95,
+            -0.1,
+            1.34
+          ]
+        ]
+      ]
+    },
+    "photos": [
+      {
+        "article": "https://blog.naver.com/todaydamda/224158538344",
+        "published": "2026-01-24",
+        "scope": "본관 상부 간판 지주와 유리문·붉은 차양",
+        "reference": "https://mblogthumb-phinf.pstatic.net/MjAyNjAxMjRfMTkz/MDAxNzY5MjU5NjA0Njc1.UW1O4DsU7NF71JLVpzr0XnwqJHx9G9a5Qd4g6hIyET4g.6dX2rpXibsfIQBPYygvpSOpOmZQCrEskE-YhOhiQMX0g.JPEG/SE-92a8a222-f920-11f0-a12a-6364e7823745.jpg?type=w800",
+        "sha256": "4bc721eab89d4b5dac0583bca8919617f3ffd72c41a64dca17d5696e07bd26f9"
+      },
+      {
+        "article": "https://blog.naver.com/todaydamda/224158538344",
+        "published": "2026-01-24",
+        "scope": "본관 상부 간판 지주와 유리문·붉은 차양",
+        "reference": "https://mblogthumb-phinf.pstatic.net/MjAyNjAxMjRfMjMy/MDAxNzY5MjU5NjMzNzcz.dtzLAlbLXcgOVjCyIFLdeQew00NiMVgaXfXslLXRAC0g.ceOUCKDpFcwht9BF3nY1mpnZMMsbE2AYHwQsJL7r_1cg.JPEG/SE-7db1a830-f920-11f0-a12a-21fffb59a4ac.jpg?type=w800",
+        "sha256": "85004cc4cb184acbb65d8f80c9b3c5c3b3a34e87d6cd35f7ab95063908815b7d"
+      },
+      {
+        "article": "https://blog.naver.com/kkomokkomo486/224283236679",
+        "published": "2026-05-12",
+        "scope": "박공 아래 아치창·표지, 상부 간판과 화단",
+        "reference": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTJfMTgy/MDAxNzc4NTc3NjM2ODcw.gIx49eyJ6tg1fGhRjOnW9n43naGinhIHmsSrKap67tcg.0X1ahQyiVscMVFvif7u2X-FxCxraq9w9CazyEub_l20g.JPEG/900_20260512_123631.jpg?type=w800",
+        "sha256": "c3593f3bddd5567026b62156fee614689aa7588d9dfec3eade3474342bc0b94f"
+      },
+      {
+        "article": "https://blog.naver.com/kkomokkomo486/224283236679",
+        "published": "2026-05-12",
+        "scope": "박공 아래 아치창·표지, 상부 간판과 화단",
+        "reference": "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTJfMjI0/MDAxNzc4NTc3Nzg2Mzk4.2sQeXFO38V0-gi1jZ5--k-MA4I-mh190w8soTUyG_G8g.p2GlTp7EhHLXaH8nC2kPx8xfYaHGmE_Cz4Ij-H2sS7wg.JPEG/900_20260512_123609.jpg?type=w800",
+        "sha256": "9c62cfcc17d27ac7a809d90640abf53fcacad99ab84b4f38c965de940899964b"
+      }
+    ]
+  }
+}

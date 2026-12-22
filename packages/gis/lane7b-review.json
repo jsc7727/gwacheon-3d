@@ -1,0 +1,364 @@
+{
+  "B_13291": {
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211802986&pan=2&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://findby.co.kr/details/13840-412904860655-st-6757879426a40001018b7eca",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "sign": "CAFE DONGNAE · TAKE OUT · coffee",
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=TIVIyC6JdkFML6FoY2OPaw,19,7,90,0,0,Float"
+      ],
+      [
+        "7라길에서 본 남측 입면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802986&pan=2&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카페 정면과 문",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802986&pan=2&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "7바길 코너·필로티",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803204&pan=95&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "상가자료의 지번·도로명과 1층 대조",
+        "기준일 미확인",
+        "https://bizsurfing.com/p/1486848/%EC%B9%B4%ED%8E%98%EB%8F%99%EB%84%A4%EA%B3%BC%EC%B2%9C%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4%EC%A0%90"
+      ],
+      [
+        "2026-04-22 브리크매거진 과천다층. 설계 오후건축사사무소, 사진 윤준환",
+        "2026-04-22 공개",
+        "https://magazine.brique.co/project/ohoo-architects-gwacheon-layers/"
+      ],
+      [
+        "1층 카페와 필로티·모따기 대지 경계",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-plan-scaled.jpg"
+      ],
+      [
+        "2층 외부 발코니와 두 세대",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-plan-4-scaled.jpg"
+      ],
+      [
+        "3층 곡면창과 두 세대",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-plan-3-scaled.jpg"
+      ],
+      [
+        "4층 긴 전면부와 후면 테라스",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-plan-2-scaled.jpg"
+      ],
+      [
+        "옥상조경 상세",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-plan-5-scaled.jpg"
+      ],
+      [
+        "2층 테라스 난간 상세",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-plan-6-scaled.jpg"
+      ],
+      [
+        "남남서쪽 정면과 오른쪽 이웃 외벽",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-8-scaled.jpg"
+      ],
+      [
+        "둥근 모서리·원형 기둥과 2층 난간",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-10-scaled.jpg"
+      ],
+      [
+        "모서리 2·3층 이음과 옆벽",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-7-scaled.jpg"
+      ],
+      [
+        "서남측 입면과 차양",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-14-scaled.jpg"
+      ],
+      [
+        "북동측 후면 창과 실외기·후퇴 테라스",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-13-scaled.jpg"
+      ],
+      [
+        "지붕 돌출창 및 금속 이음부",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-6-scaled.jpg"
+      ],
+      [
+        "서측 경사지붕과 필로티",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-scaled.jpg"
+      ],
+      [
+        "후면 테라스와 식재·난간",
+        "2026-04-22 공개",
+        "https://media.brique.co/2026/04/gwacheon-layers-9-scaled.jpg"
+      ]
+    ],
+    "checkLinks": {
+      "naver": "https://map.naver.com/p?c=14135540.720,4497088.182,18,0,0,1,dh",
+      "kakao": "https://map.kakao.com/?urlX=495955&urlY=1087630&map_type=TYPE_SKYVIEW&map_level=2"
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기준 표고 55m와 기존 보행면의 삼각형을 사용했다. 저층 유리문과 창틀의 하단을 지표의 국소 경사에 맞추고 기존 기단·지도 원점과 대장 높이를 유지했다.",
+      "limits": "모형상의 접지이며 실제 지반과 문턱 높이, 상가 내부 및 출입 동선은 미확인이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.019
+    },
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "centroid": [
+        198381.995,
+        535052.077
+      ],
+      "register": "1000000000000005637153",
+      "floors": 4,
+      "height": 16.01,
+      "groundM": 60.2956,
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "parcelSource": "15144894 LP_PA_BBND",
+      "parcelDate": "2026-07-27",
+      "parcelSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "pnu": "4129010300108130006",
+      "parcelAreaM2": 229.28565
+    },
+    "view": "7라길 쪽 카페 전면과 7바길 쪽 둥근 모서리·필로티 및 상층 난간",
+    "note": "갈현동 813-6 필지와 건물 도형을 대조했다. 남쪽 상가의 차콜 띠 위에 흰 영문과 작은 집 모양, 왼쪽 포장 창과 오른쪽 자주색 차양 및 노란색 문틀을 반영했다. 2층의 세로 무늬와 적갈색 채움판, 3층의 밝은 바탕, 4층의 긴 창을 구분했다. 서쪽 코너는 원본의 연속된 여덟 짧은 변을 따라 그늘진 하부와 2층 난간, 3층 곡면창을 이었다. 오후건축사사무소의 과천다층 층별 도면과 윤준환 준공 사진에서 후면의 계단부와 창 배열, 실외기 두 대, 옥상 테라스, 금속 경사지붕과 천창·돌출창을 대조했다. 후보 대조와 원본 해시는 layers-identification.json에 있다.",
+    "limits": "카페의 상호는 거리 영상에서 판독한 글자만 썼다. 영업 여부·실내는 미확인이다. 창과 차양의 색·돌출량, 층별 높이와 문 배치는 추정이다. 곡면의 후퇴 발코니와 필로티는 원본 외곽을 유지한 채 그늘·깊이·기둥과 난간을 외장으로 표현했다. 동쪽의 가려진 창과 뒤쪽 계단실 깊이, 경사지붕 기울기와 높이, 내부 동선은 미확인이다. 기사 연면적과 대장 재게시 연면적이 조금 다르다.",
+    "estimatesM": {
+      "fasciaTop": 3.894,
+      "awningProjection": 0.913,
+      "balconyRailDepth": 0.338,
+      "balconyFloor": 4.121,
+      "terraceLevel": 11.13,
+      "frontEave": 14.27,
+      "ridgeFromFront": 3.74
+    },
+    "rearEvidence": "준공 사진에서 북동쪽 1층 유리와 실외기, 갈색 패널 사이 창과 상층 테라스·금속 지붕을 대조했다. 세부 개방 범위는 추정이다.",
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "남측 카페의 영문 4그룹과 작은 집 모양",
+        "자주색 천 차양과 노란 문틀",
+        "GIS 코너 여덟 면의 연속 난간·창·차콜 띠",
+        "서측 필로티와 뒤쪽 기단",
+        "금속 지붕의 16.01m 최고점, 뒤쪽 테라스·난간 및 돌출창과 처마 이음",
+        "후면 갈색 패널과 상점 통창, 양쪽 실외기, 2층 코너와 3층 곡면창"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            -72,
+            290,
+            7.55
+          ],
+          [
+            -68,
+            301,
+            11.97
+          ],
+          15,
+          [
+            0.12,
+            -0.98,
+            1.28
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -81,
+            305,
+            8.08
+          ],
+          [
+            -75,
+            303,
+            10.62
+          ],
+          14,
+          [
+            -0.76,
+            -0.4,
+            1.39
+          ]
+        ],
+        [
+          "B_13291",
+          [
+            6,
+            19,
+            9
+          ],
+          [
+            0,
+            0,
+            9
+          ],
+          23,
+          [
+            0.342,
+            0.94,
+            1.24
+          ]
+        ],
+        [
+          "B_13291",
+          [
+            -17,
+            -17,
+            27
+          ],
+          [
+            0,
+            0,
+            11
+          ],
+          29,
+          [
+            -0.57,
+            -0.83,
+            1.2
+          ]
+        ]
+      ]
+    }
+  },
+  "B_13511": {
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211803228&pan=133&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://findby.co.kr/details/13840-412904860655-st-67aa239a62c51c57290f95d0",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "sign": "",
+    "otherViews": [
+      [
+        "네이버 거리뷰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=A5jjiJSnqn-LDyUPggUTlQ,110,14,90,0,0,Float"
+      ],
+      [
+        "북서 모서리와 상부 유리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803228&pan=133&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "서측 저층 상가 유리와 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803228&pan=110&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "checkLinks": {
+      "naver": "https://map.naver.com/p?c=14135561.380,4497149.083,18,0,0,1,dh",
+      "kakao": "https://map.kakao.com/?urlX=495996&urlY=1087751&map_type=TYPE_SKYVIEW&map_level=2"
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기준 표고 55m와 기존 보행면의 삼각형을 사용했다. 저층 유리문과 창틀의 하단을 지표의 국소 경사에 맞추고 기존 기단·지도 원점과 대장 높이를 유지했다.",
+      "limits": "모형상의 접지이며 실제 지반과 문턱 높이, 상가 내부 및 출입 동선은 미확인이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.019
+    },
+    "gis": {
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "centroid": [
+        198398.434,
+        535100.299
+      ],
+      "register": "1000000000000005637650",
+      "floors": 4,
+      "height": 17.29,
+      "groundM": 59.5612,
+      "meshSha256": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+      "parcelSource": "15144894 LP_PA_BBND",
+      "parcelDate": "2026-07-27",
+      "parcelSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "pnu": "4129010300108130000",
+      "parcelAreaM2": 229.06845
+    },
+    "view": "북서 모따기와 서측 상가, 북측 모서리 유리창 및 4층 수평창",
+    "note": "갈현동 813 필지에 포함된 실제 10변 도형을 사용했다. 1층에는 검은 틀의 네 칸과 세 칸 유리 및 흰 사각 기둥, 상층은 흰색 세로 무늬와 검은 창틀을 표현했다. 2~3층의 작은 창, 좁은 환기창과 유리가 돌아가는 모서리, 4층의 더 긴 가로창을 구분했다.",
+    "limits": "임대 안내 문구와 상호는 생략했다. 북서 모서리에서 판독한 4칸·3칸 창의 정확한 간격과 문짝 위치, 환기창 크기·재질 및 층별 높이는 추정이다. 기존 옥상과 기단을 유지했으며 동측과 남측 후면의 창 위치와 분할은 추정이다.",
+    "estimatesM": {
+      "fasciaTop": 3.899,
+      "cornerGlassHeight": 2.113,
+      "verticalPitch": 0.106
+    },
+    "rearEvidence": "동·남측 후면의 창 위치·분할과 세부 재질은 추정",
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "북서 모따기와 양쪽 코너창 경계",
+        "4칸 및 3칸 저층 창과 사각 기둥",
+        "4층 수평창 폭과 기단 하부"
+      ],
+      "views": [
+        [
+          "Ground",
+          [
+            -65.5,
+            359.5,
+            6.49
+          ],
+          [
+            -54,
+            352,
+            11.95
+          ],
+          17,
+          [
+            -0.94,
+            0.59,
+            1.44
+          ]
+        ],
+        [
+          "Ground",
+          [
+            -64,
+            354,
+            5.91
+          ],
+          [
+            -57,
+            352,
+            7.12
+          ],
+          16,
+          [
+            -0.86,
+            0.44,
+            1.28
+          ]
+        ]
+      ]
+    }
+  }
+}

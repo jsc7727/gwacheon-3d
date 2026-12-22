@@ -1,0 +1,815 @@
+{
+  "asOf": "2026-12-21",
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "verifiedElevation": false,
+  "navigable": false,
+  "realTime": false,
+  "design": {
+    "title": "갈현고가교 방음터널 설치공사 통신분야 설계도면",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=13&fileType=&prcmBsneSeCd=07#page=24",
+    "sha256": "ea79779c985bb3af02da61f7d29d96e02700ff9b6b118a6a56397d6cfe0a9f8d",
+    "alignment": {
+      "pages": [
+        5,
+        32,
+        33
+      ],
+      "sheets": [
+        "SYS-001",
+        "EC-001",
+        "EC-002"
+      ],
+      "stationDirection": "안양 쪽에서 성남 쪽으로 증가",
+      "noiseTunnelStart": "6+940",
+      "noiseTunnelEnd": "7+785",
+      "stationDifferenceM": 845,
+      "note": "32·33쪽의 방음터널 시종점 표기를 읽고 측점 숫자를 뺐다. 측점 보정이나 준공 실측 연장은 확인하지 못했다. 5쪽은 과천영업소와 인덕원IC 사이 교량부를 사선으로 구분한다. 교대의 정확한 측점은 읽을 수 없다."
+    },
+    "crossSection": {
+      "page": 24,
+      "sheet": "LCS-003",
+      "scale": "NONE",
+      "lanesPerDirection": 3,
+      "frameAxisWidthsMm": [
+        15690,
+        15690
+      ],
+      "overallAxisWidthMm": 31380,
+      "laneIndicatorCenterSpacingMm": 3600,
+      "roadToIndicatorUndersideMm": 5300,
+      "profile": "성남 방향을 바라본 단면에서 왼쪽은 안양행, 오른쪽은 성남행이다. 중앙 지주에서 분리되는 쌍아치와 양쪽 외곽 및 중앙 사재, 중앙에서 바깥쪽으로 낮아지는 노면을 표시했다.",
+      "limits": "치수선의 값만 기록했다. 골조 축 사이 거리는 교량의 총폭과 다르다. 표시판 간격만으로 노면 차로 폭을 확정할 수 없다. 표시판 하단까지의 치수는 아치 정점 높이나 교량 하부의 통과 높이가 아니다."
+    }
+  },
+  "roadSource": {
+    "date": "2026-08-06",
+    "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "url": "https://www.data.go.kr/data/15145144/fileData.do"
+  },
+  "inputs": {
+    "packages/gis/galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+    "packages/gis/galhyeon-widths.json": "aa4a32e07d8280b532dfe45e019bf35e1ad9f6a71cc2f580f8645ee6d5ab782b",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/metadata.json": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/geometry.json": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/audit.json": "ce8a60d9bb1ab89f3048efad26f4981d6bced825314e29a6c9e998d1a8c3e502",
+    "packages/gis/galhyeon-extensions.json": "8bed598f8052c379b24488a5043af00c11c4f0b71ea4da6d1760bae3d6c8e323",
+    "apps/blender/review-queue/infrastructure/galhyeon-extensions/r1/geometry.json": "0bb110d2154783f77208880ede5acec9b9e94a32d4a670aba4ac430870229570",
+    "apps/web/viaduct-cut.png": "d2eee9b30320420e74cc5bac8c6610bda9ddd37cf4229262c6e6da1b9ad982cb",
+    "apps/web/overview-car-paths.json": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+    "apps/web/overview-person-paths.json": "5bcf23c4a380abaf133341b8c9e7972cfc8b72a0bf73b2ffe2e8beffaeaa29b7",
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a"
+  },
+  "viewer": {
+    "carLengthWidthM": [
+      4.6,
+      1.86
+    ],
+    "planPaddingM": 0.16,
+    "endMarginM": 4.0,
+    "crossfall": 0.02,
+    "pitchM": 3.6,
+    "medianEdgeToFirstM": 2.87,
+    "outerCurbInsetM": 0.77
+  },
+  "summary": {
+    "spans": 13,
+    "abutments": [
+      "A1",
+      "A2"
+    ],
+    "fixedApproachM": [
+      25,
+      25
+    ],
+    "lanes": 6,
+    "modelLengthsM": [
+      1368.368,
+      1368.801,
+      1369.235,
+      1369.762,
+      1369.331,
+      1368.9
+    ],
+    "sampleCount": 34161,
+    "cutSamples": 175923,
+    "coveredByCut": 44886,
+    "minGroundActorGapM": 12.3954,
+    "minBodyGapM": 1.0192,
+    "maxRoadErrorM": 0.01402
+  },
+  "routes": {
+    "Viaduct-Seongnam-1": {
+      "turnMaxDeg": 2.77997,
+      "gradeMax": 0.0454,
+      "laneMarginM": 0.39024,
+      "wallMarginM": 1.5205,
+      "paintGapM": 0.39024,
+      "wallGapM": 1.53467,
+      "extPaintGapM": 0.55199,
+      "extWallGapM": 1.69796,
+      "probes": 5705,
+      "maxRoadErrorM": 0.01401,
+      "minCrossfall": 0.01945,
+      "maxCrossfall": 0.02438,
+      "slabCoverMinM": 0.09427,
+      "slabCoverMaxM": 0.09632,
+      "minAboveOriginalTerrainM": -9.0455,
+      "position": [
+        -683.819,
+        130.088
+      ],
+      "minOutsideCutWindowsM": 10.4558,
+      "cutSamples": 29191,
+      "coveredByCut": 10061,
+      "cutVerticalErrorM": 0.005,
+      "buildingGapM": 47.2455
+    },
+    "Viaduct-Seongnam-2": {
+      "turnMaxDeg": 2.69859,
+      "gradeMax": 0.04561,
+      "laneMarginM": 0.39772,
+      "wallMarginM": 1.52066,
+      "paintGapM": 0.41099,
+      "wallGapM": 5.14035,
+      "extPaintGapM": 0.55232,
+      "extWallGapM": 5.29597,
+      "probes": 5708,
+      "maxRoadErrorM": 0.01401,
+      "minCrossfall": 0.01945,
+      "maxCrossfall": 0.02439,
+      "slabCoverMinM": 0.09368,
+      "slabCoverMaxM": 0.09736,
+      "minAboveOriginalTerrainM": -9.1994,
+      "position": [
+        -688.991,
+        129.843
+      ],
+      "minOutsideCutWindowsM": 9.8013,
+      "cutSamples": 28816,
+      "coveredByCut": 10237,
+      "cutVerticalErrorM": 0.005,
+      "buildingGapM": 46.6822
+    },
+    "Viaduct-Seongnam-3": {
+      "turnMaxDeg": 2.62037,
+      "gradeMax": 0.04586,
+      "laneMarginM": 0.40485,
+      "wallMarginM": 1.52075,
+      "paintGapM": 0.40932,
+      "wallGapM": 3.2519,
+      "extPaintGapM": 0.55251,
+      "extWallGapM": 3.55013,
+      "probes": 5689,
+      "maxRoadErrorM": 0.00208,
+      "minCrossfall": 0.01946,
+      "maxCrossfall": 0.02447,
+      "slabCoverMinM": 0.09374,
+      "slabCoverMaxM": 0.09727,
+      "minAboveOriginalTerrainM": -9.2655,
+      "position": [
+        -690.068,
+        126.016
+      ],
+      "minOutsideCutWindowsM": 9.015,
+      "cutSamples": 28441,
+      "coveredByCut": 10402,
+      "cutVerticalErrorM": 0.005,
+      "buildingGapM": 43.0806
+    },
+    "Viaduct-Anyang-1": {
+      "turnMaxDeg": 2.92349,
+      "gradeMax": 0.04461,
+      "laneMarginM": 0.37702,
+      "wallMarginM": 1.51691,
+      "paintGapM": 0.39126,
+      "wallGapM": 1.544,
+      "extPaintGapM": 0.5038,
+      "extWallGapM": 1.65659,
+      "probes": 5690,
+      "maxRoadErrorM": 0.01402,
+      "minCrossfall": 0.01775,
+      "maxCrossfall": 0.02433,
+      "slabCoverMinM": 0.0941,
+      "slabCoverMaxM": 0.09556,
+      "minAboveOriginalTerrainM": -6.3937,
+      "position": [
+        -729.738,
+        247.155
+      ],
+      "minOutsideCutWindowsM": 11.2666,
+      "cutSamples": 30148,
+      "coveredByCut": 4685,
+      "cutVerticalErrorM": 0.005,
+      "buildingGapM": 37.5081
+    },
+    "Viaduct-Anyang-2": {
+      "turnMaxDeg": 3.00483,
+      "gradeMax": 0.0447,
+      "laneMarginM": 0.36943,
+      "wallMarginM": 1.51701,
+      "paintGapM": 0.38414,
+      "wallGapM": 5.12253,
+      "extPaintGapM": 0.49747,
+      "extWallGapM": 5.25442,
+      "probes": 5689,
+      "maxRoadErrorM": 0.01402,
+      "minCrossfall": 0.01775,
+      "maxCrossfall": 0.02433,
+      "slabCoverMinM": 0.09337,
+      "slabCoverMaxM": 0.09602,
+      "minAboveOriginalTerrainM": -6.1143,
+      "position": [
+        -727.434,
+        249.921
+      ],
+      "minOutsideCutWindowsM": 10.9287,
+      "cutSamples": 29899,
+      "coveredByCut": 4293,
+      "cutVerticalErrorM": 0.005,
+      "buildingGapM": 33.9146
+    },
+    "Viaduct-Anyang-3": {
+      "turnMaxDeg": 3.08358,
+      "gradeMax": 0.04474,
+      "laneMarginM": 0.3622,
+      "wallMarginM": 1.51697,
+      "paintGapM": 0.36219,
+      "wallGapM": 3.21411,
+      "extPaintGapM": 0.49094,
+      "extWallGapM": 3.48355,
+      "probes": 5680,
+      "maxRoadErrorM": 0.00204,
+      "minCrossfall": 0.01774,
+      "maxCrossfall": 0.02455,
+      "slabCoverMinM": 0.09341,
+      "slabCoverMaxM": 0.09598,
+      "minAboveOriginalTerrainM": -5.8301,
+      "position": [
+        -721.992,
+        250.008
+      ],
+      "minOutsideCutWindowsM": 10.4812,
+      "cutSamples": 29428,
+      "coveredByCut": 5208,
+      "cutVerticalErrorM": 0.005,
+      "buildingGapM": 30.3199
+    }
+  },
+  "comparisons": [
+    {
+      "a": "Viaduct-Seongnam-2",
+      "b": "Viaduct-Seongnam-1",
+      "opposed": false,
+      "planGapM": 1.0616,
+      "axisGapM": 3.5813
+    },
+    {
+      "a": "Viaduct-Seongnam-3",
+      "b": "Viaduct-Seongnam-1",
+      "opposed": false,
+      "planGapM": 4.6597,
+      "axisGapM": 7.1629
+    },
+    {
+      "a": "Viaduct-Seongnam-3",
+      "b": "Viaduct-Seongnam-2",
+      "opposed": false,
+      "planGapM": 1.0725,
+      "axisGapM": 3.5814
+    },
+    {
+      "a": "Viaduct-Anyang-1",
+      "b": "Viaduct-Seongnam-1",
+      "opposed": true,
+      "planGapM": 4.0455,
+      "axisGapM": 6.5646
+    },
+    {
+      "a": "Viaduct-Anyang-1",
+      "b": "Viaduct-Seongnam-2",
+      "opposed": true,
+      "planGapM": 7.642,
+      "axisGapM": 10.1469
+    },
+    {
+      "a": "Viaduct-Anyang-1",
+      "b": "Viaduct-Seongnam-3",
+      "opposed": true,
+      "planGapM": 11.2276,
+      "axisGapM": 13.7303
+    },
+    {
+      "a": "Viaduct-Anyang-2",
+      "b": "Viaduct-Seongnam-1",
+      "opposed": true,
+      "planGapM": 7.6387,
+      "axisGapM": 10.1453
+    },
+    {
+      "a": "Viaduct-Anyang-2",
+      "b": "Viaduct-Seongnam-2",
+      "opposed": true,
+      "planGapM": 11.224,
+      "axisGapM": 13.7282
+    },
+    {
+      "a": "Viaduct-Anyang-2",
+      "b": "Viaduct-Seongnam-3",
+      "opposed": true,
+      "planGapM": 14.8134,
+      "axisGapM": 17.3122
+    },
+    {
+      "a": "Viaduct-Anyang-2",
+      "b": "Viaduct-Anyang-1",
+      "opposed": false,
+      "planGapM": 1.0305,
+      "axisGapM": 3.5567
+    },
+    {
+      "a": "Viaduct-Anyang-3",
+      "b": "Viaduct-Seongnam-1",
+      "opposed": true,
+      "planGapM": 11.2203,
+      "axisGapM": 13.726
+    },
+    {
+      "a": "Viaduct-Anyang-3",
+      "b": "Viaduct-Seongnam-2",
+      "opposed": true,
+      "planGapM": 14.8099,
+      "axisGapM": 17.3094
+    },
+    {
+      "a": "Viaduct-Anyang-3",
+      "b": "Viaduct-Seongnam-3",
+      "opposed": true,
+      "planGapM": 18.4254,
+      "axisGapM": 20.894
+    },
+    {
+      "a": "Viaduct-Anyang-3",
+      "b": "Viaduct-Anyang-1",
+      "opposed": false,
+      "planGapM": 4.6236,
+      "axisGapM": 7.1133
+    },
+    {
+      "a": "Viaduct-Anyang-3",
+      "b": "Viaduct-Anyang-2",
+      "opposed": false,
+      "planGapM": 1.0192,
+      "axisGapM": 3.5543
+    }
+  ],
+  "projectedJunctions": {
+    "J100": {
+      "road": "삼현로",
+      "axisId": 247,
+      "localEN": [
+        -508.743,
+        1.978
+      ],
+      "contacts": [
+        {
+          "id": "Viaduct-Seongnam-1",
+          "xy": [
+            -508.3214,
+            -10.335
+          ],
+          "topM": 8.3155,
+          "terrainM": -2.5202,
+          "differenceM": 10.8357
+        },
+        {
+          "id": "Viaduct-Seongnam-2",
+          "xy": [
+            -508.3036,
+            -14.7545
+          ],
+          "topM": 8.1317,
+          "terrainM": -2.1658,
+          "differenceM": 10.2975
+        },
+        {
+          "id": "Viaduct-Seongnam-3",
+          "xy": [
+            -508.3298,
+            -19.1376
+          ],
+          "topM": 7.9539,
+          "terrainM": -1.8349,
+          "differenceM": 9.7888
+        },
+        {
+          "id": "Viaduct-Anyang-1",
+          "xy": [
+            -511.4092,
+            13.5733
+          ],
+          "topM": 9.0564,
+          "terrainM": -3.4244,
+          "differenceM": 12.4809
+        },
+        {
+          "id": "Viaduct-Anyang-2",
+          "xy": [
+            -512.6319,
+            19.446
+          ],
+          "topM": 9.1876,
+          "terrainM": -3.5051,
+          "differenceM": 12.6927
+        },
+        {
+          "id": "Viaduct-Anyang-3",
+          "xy": [
+            -512.777,
+            24.4079
+          ],
+          "topM": 9.2582,
+          "terrainM": -3.564,
+          "differenceM": 12.8222
+        }
+      ],
+      "connected": false
+    },
+    "J101": {
+      "road": "삼현로",
+      "axisId": 361,
+      "localEN": [
+        -376.224,
+        -94.218
+      ],
+      "contacts": [
+        {
+          "id": "Viaduct-Seongnam-1",
+          "xy": [
+            -377.7594,
+            -96.1406
+          ],
+          "topM": 7.7608,
+          "terrainM": -6.569,
+          "differenceM": 14.3298
+        },
+        {
+          "id": "Viaduct-Seongnam-2",
+          "xy": [
+            -380.0277,
+            -98.9807
+          ],
+          "topM": 7.6801,
+          "terrainM": -6.5681,
+          "differenceM": 14.2482
+        },
+        {
+          "id": "Viaduct-Seongnam-3",
+          "xy": [
+            -382.2793,
+            -101.8299
+          ],
+          "topM": 7.5988,
+          "terrainM": -6.575,
+          "differenceM": 14.1738
+        },
+        {
+          "id": "Viaduct-Anyang-1",
+          "xy": [
+            -373.5371,
+            -90.9697
+          ],
+          "topM": 7.7773,
+          "terrainM": -6.5721,
+          "differenceM": 14.3493
+        },
+        {
+          "id": "Viaduct-Anyang-2",
+          "xy": [
+            -371.2082,
+            -88.1633
+          ],
+          "topM": 7.7147,
+          "terrainM": -6.5775,
+          "differenceM": 14.2921
+        },
+        {
+          "id": "Viaduct-Anyang-3",
+          "xy": [
+            -368.8782,
+            -85.3557
+          ],
+          "topM": 7.6522,
+          "terrainM": -6.5834,
+          "differenceM": 14.2356
+        }
+      ],
+      "connected": false
+    },
+    "J102": {
+      "road": "삼현로",
+      "axisId": 343,
+      "localEN": [
+        -292.077,
+        -150.065
+      ],
+      "contacts": [
+        {
+          "id": "Viaduct-Seongnam-1",
+          "xy": [
+            -292.243,
+            -152.4286
+          ],
+          "topM": 8.7411,
+          "terrainM": -7.3675,
+          "differenceM": 16.1086
+        },
+        {
+          "id": "Viaduct-Seongnam-2",
+          "xy": [
+            -292.5296,
+            -156.5193
+          ],
+          "topM": 8.6823,
+          "terrainM": -7.4329,
+          "differenceM": 16.1152
+        },
+        {
+          "id": "Viaduct-Seongnam-3",
+          "xy": [
+            -292.8162,
+            -160.6104
+          ],
+          "topM": 8.6234,
+          "terrainM": -7.4975,
+          "differenceM": 16.1208
+        },
+        {
+          "id": "Viaduct-Anyang-1",
+          "xy": [
+            -291.6835,
+            -144.9521
+          ],
+          "topM": 8.7176,
+          "terrainM": -7.2462,
+          "differenceM": 15.9637
+        },
+        {
+          "id": "Viaduct-Anyang-2",
+          "xy": [
+            -290.8559,
+            -141.207
+          ],
+          "topM": 8.6387,
+          "terrainM": -7.1718,
+          "differenceM": 15.8105
+        },
+        {
+          "id": "Viaduct-Anyang-3",
+          "xy": [
+            -290.0285,
+            -137.4623
+          ],
+          "topM": 8.5601,
+          "terrainM": -7.097,
+          "differenceM": 15.6571
+        }
+      ],
+      "connected": false
+    },
+    "J103": {
+      "road": "삼현로",
+      "axisId": 246,
+      "localEN": [
+        -274.069,
+        -161.933
+      ],
+      "contacts": [
+        {
+          "id": "Viaduct-Seongnam-1",
+          "xy": [
+            -275.2842,
+            -163.2898
+          ],
+          "topM": 8.9341,
+          "terrainM": -7.1879,
+          "differenceM": 16.122
+        },
+        {
+          "id": "Viaduct-Seongnam-2",
+          "xy": [
+            -277.9759,
+            -165.8154
+          ],
+          "topM": 8.8477,
+          "terrainM": -7.308,
+          "differenceM": 16.1558
+        },
+        {
+          "id": "Viaduct-Seongnam-3",
+          "xy": [
+            -280.6756,
+            -168.3485
+          ],
+          "topM": 8.7613,
+          "terrainM": -7.4251,
+          "differenceM": 16.1864
+        },
+        {
+          "id": "Viaduct-Anyang-1",
+          "xy": [
+            -271.1241,
+            -158.1442
+          ],
+          "topM": 8.9514,
+          "terrainM": -6.9837,
+          "differenceM": 15.9351
+        },
+        {
+          "id": "Viaduct-Anyang-2",
+          "xy": [
+            -268.913,
+            -155.2991
+          ],
+          "topM": 8.8882,
+          "terrainM": -6.8697,
+          "differenceM": 15.7579
+        },
+        {
+          "id": "Viaduct-Anyang-3",
+          "xy": [
+            -266.7019,
+            -152.4541
+          ],
+          "topM": 8.825,
+          "terrainM": -6.7522,
+          "differenceM": 15.5772
+        }
+      ],
+      "connected": false
+    },
+    "J104": {
+      "road": "과천대로",
+      "axisId": 199,
+      "localEN": [
+        -211.273,
+        -203.32
+      ],
+      "contacts": [
+        {
+          "id": "Viaduct-Seongnam-1",
+          "xy": [
+            -211.7493,
+            -204.9663
+          ],
+          "topM": 9.6623,
+          "terrainM": -5.6688,
+          "differenceM": 15.3311
+        },
+        {
+          "id": "Viaduct-Seongnam-2",
+          "xy": [
+            -212.6606,
+            -208.6609
+          ],
+          "topM": 9.5966,
+          "terrainM": -5.7883,
+          "differenceM": 15.385
+        },
+        {
+          "id": "Viaduct-Seongnam-3",
+          "xy": [
+            -213.4572,
+            -212.4295
+          ],
+          "topM": 9.5322,
+          "terrainM": -5.9026,
+          "differenceM": 15.4348
+        },
+        {
+          "id": "Viaduct-Anyang-1",
+          "xy": [
+            -209.8338,
+            -198.3501
+          ],
+          "topM": 9.6536,
+          "terrainM": -5.4448,
+          "differenceM": 15.0984
+        },
+        {
+          "id": "Viaduct-Anyang-2",
+          "xy": [
+            -208.7889,
+            -194.7414
+          ],
+          "topM": 9.5769,
+          "terrainM": -5.3168,
+          "differenceM": 14.8936
+        },
+        {
+          "id": "Viaduct-Anyang-3",
+          "xy": [
+            -207.7441,
+            -191.1326
+          ],
+          "topM": 9.5001,
+          "terrainM": -5.1887,
+          "differenceM": 14.6888
+        }
+      ],
+      "connected": false
+    },
+    "J105": {
+      "road": "과천대로2길",
+      "axisId": 1634,
+      "localEN": [
+        166.916,
+        -449.398
+      ],
+      "contacts": [
+        {
+          "id": "Viaduct-Seongnam-1",
+          "xy": [
+            165.9535,
+            -451.1965
+          ],
+          "topM": 15.6174,
+          "terrainM": 5.2847,
+          "differenceM": 10.3327
+        },
+        {
+          "id": "Viaduct-Seongnam-2",
+          "xy": [
+            164.2487,
+            -454.381
+          ],
+          "topM": 15.5541,
+          "terrainM": 5.1756,
+          "differenceM": 10.3785
+        },
+        {
+          "id": "Viaduct-Seongnam-3",
+          "xy": [
+            162.5439,
+            -457.5655
+          ],
+          "topM": 15.4908,
+          "terrainM": 5.0679,
+          "differenceM": 10.4229
+        },
+        {
+          "id": "Viaduct-Anyang-1",
+          "xy": [
+            169.0789,
+            -445.3582
+          ],
+          "topM": 15.6016,
+          "terrainM": 5.4446,
+          "differenceM": 10.157
+        },
+        {
+          "id": "Viaduct-Anyang-2",
+          "xy": [
+            170.7837,
+            -442.1736
+          ],
+          "topM": 15.521,
+          "terrainM": 5.5275,
+          "differenceM": 9.9935
+        },
+        {
+          "id": "Viaduct-Anyang-3",
+          "xy": [
+            172.4885,
+            -438.9891
+          ],
+          "topM": 15.4405,
+          "terrainM": 5.5859,
+          "differenceM": 9.8546
+        }
+      ],
+      "connected": false
+    }
+  },
+  "limits": [
+    "LCS-003 표시판 중심 간격 3.6m와 기존 단면 도장을 따른 추정 차로다. 실측 차로 폭과 다를 수 있다.",
+    "성남행은 A1에서 A2, 안양행은 반대다. 통행량·현시·차속을 나타내지 않는다. 영업소 추가 차로와 진출입로는 보류한다.",
+    "A1 안양행 약 399~457m 구간의 영업소 통행 위치는 판독 보류 상태다. 이 구간도 예시 본선 3개만 연속 표시한다.",
+    "본교는 GLB 상판·포장·신축이음, 양쪽 25m는 r1 포장, 외곽은 추정 연장 단면의 표시용 상단 삼각형을 기준으로 한다.",
+    "차체의 전후·좌우와 회전 및 여유폭을 더한 이동면끼리 대조했다. 현재 재생기와 같이 선분을 곧게 보간하고 양끝 4m는 비운다.",
+    "기존 지형과 겹치는 구간은 웹 표시에서만 절개한다. 원본 지형보다 낮은 표고는 차체 이동 영역의 절개 화소를 함께 확인한다.",
+    "J100~J105의 높이 차는 기존 지형과 모델 주행면 간격이다. 교량 아래 유효 통과고나 교통 연결 근거가 아니다.",
+    "기존 지상 보행·차량·길찾기와 별도인 전체 지도 시각화 전용이다. 구조 및 보행 승인 상태는 바꾸지 않는다."
+  ],
+  "output": "apps/web/galhyeon-car-paths.json",
+  "sha256": "46efd3dfb1cba226ac2ad90323032989eabe943f31ff1d4f4f96f4ab7f740f91",
+  "bytes": 66693
+}

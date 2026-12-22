@@ -1,0 +1,778 @@
+{
+  "asOf": "2026-12-16",
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "modifiedGeometry": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "scope": "갈현고가교 A2 좌측 r1 기존 옹벽과 접속부 r1 사면의 상대 시야",
+  "inputs": {
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/Galhyeon-A1-A2.glb": "3b5d11d404469a2e899875408edaca4db915bfbb18070809f1b2a2672b27dbd3",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/metadata.json": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/geometry.json": "9b967f9afb3582fd99362d1cf88cc6229473b595ab811794a4941cd5f9a793b2",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/city/context.json": "63479ca320e150993e0b59bd9cbbc01722bcda60ae175dac19a9467492a96c1b",
+    "apps/blender/review-queue/infrastructure/galhyeon-approach/r1/sources/galhyeon-east-bank-review.json": "2038db80b11731fabf8c461d6dbe96f0a6b8212f1f08308ebcb4f0fb9b6e5d17",
+    "packages/gis/galhyeon-abutment-review.json": "efacfa40f22ecd4ab57232d0bee4be5e8a76dd40940c1978bb243ce9a6935f59",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab"
+  },
+  "frontY": -4.067,
+  "frontAreaM2": {
+    "redBand": 2.446168157,
+    "lozenge": 0.933318889,
+    "grey": 18.849439765
+  },
+  "planeSectionMinLocalDistanceM": {
+    "BankCool": {
+      "redBand": 1.365693977,
+      "lozenge": 0.243,
+      "grey": 0.0279999
+    },
+    "BankStone": {
+      "redBand": 1.397686591,
+      "lozenge": 0.243,
+      "grey": 0.0279999
+    },
+    "BankPale": {
+      "redBand": 1.412337843,
+      "lozenge": 0.252334017,
+      "grey": 0.0279999
+    },
+    "BankSoil": {
+      "redBand": 0.098416293,
+      "lozenge": 3.101124785,
+      "grey": 0.062436223
+    },
+    "BankGrass": {
+      "redBand": 0.879093719,
+      "lozenge": 6.099041825,
+      "grey": 0.751542525
+    },
+    "BankMoss": {
+      "redBand": 4.692966983,
+      "lozenge": 9.232407468,
+      "grey": 3.864008689
+    }
+  },
+  "sitePhoto": {
+    "key": "2046-1",
+    "date": "2026-04-20",
+    "publisher": "과천시",
+    "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2046&mId=0301140000",
+    "sha256": "8fb77c1f4cd9cc4beada451086027e6da4735bf59cbab9d319dd5896a66a7619",
+    "observed": "평행한 밝은 보 끝과 받침부, 줄무늬 경사면, 계단식 두겁과 회색 블록 위 적갈색 띠·마름모 무늬"
+  },
+  "currentRenders": {
+    "south-bank": {
+      "view": [
+        "Ground",
+        [
+          50.8,
+          -283.2,
+          -2.77
+        ],
+        [
+          46.39,
+          -349.21,
+          2.75
+        ],
+        40,
+        [
+          -0.37,
+          0.85,
+          1.27
+        ]
+      ],
+      "file": "south-bank.png",
+      "sha256": "393b3f0bbb63e3fcbc0aa10868efe582452cdaca2ee212c3e9aeb6ea48137501",
+      "city": "97b62c0ada9ed621fb92c475cdb038a7891e22383dd52a56597d277a9dd3a456",
+      "computedWithAddedBank": {
+        "eye": [
+          50.8,
+          -283.2,
+          -2.77
+        ],
+        "a2LocalEye": [
+          -74.355513911,
+          -16.749748811,
+          -15.290783539
+        ],
+        "heightAboveModelGroundM": 3.291549533,
+        "side": "inFront",
+        "occludedPercent": {
+          "redBand": 4.875462961,
+          "lozenge": 23.801525376,
+          "grey": 33.33485367
+        }
+      }
+    },
+    "south-above": {
+      "view": [
+        "Ground",
+        [
+          96.3,
+          -319.8,
+          37.68
+        ],
+        [
+          38.6,
+          -361.43,
+          5.95
+        ],
+        28,
+        [
+          -0.37,
+          0.85,
+          1.27
+        ]
+      ],
+      "file": "south-above.png",
+      "sha256": "26387b95558837b3c231cbdebc1a86626fa2a459f473702a2bc23fcbee8b6df3",
+      "city": "97b62c0ada9ed621fb92c475cdb038a7891e22383dd52a56597d277a9dd3a456",
+      "computedWithAddedBank": {
+        "eye": [
+          96.3,
+          -319.8,
+          37.68
+        ],
+        "a2LocalEye": [
+          -68.82677036,
+          40.353117617,
+          25.159216461
+        ],
+        "heightAboveModelGroundM": 40.768456006,
+        "side": "behindFacing",
+        "occludedPercent": null
+      }
+    }
+  },
+  "priorRenders": {
+    "a2-blocks": {
+      "view": [
+        "Ground",
+        [
+          26.95,
+          -328.61,
+          5.29
+        ],
+        [
+          39.19,
+          -351.11,
+          7.56
+        ],
+        53,
+        [
+          -0.37,
+          0.85,
+          1.27
+        ]
+      ],
+      "file": "a2-blocks.png",
+      "sha256": "a3b98f10b27d52b25983831238f7130e41db769ec42855ed1cacacc4d008acbf",
+      "city": "e6a59239067c50bbfcf686a4d74b37149596bb31555974ef3fa4fe1ad5b8044d",
+      "computedWithAddedBank": {
+        "eye": [
+          26.95,
+          -328.61,
+          5.29
+        ],
+        "a2LocalEye": [
+          -23.314343784,
+          -21.175325602,
+          -7.230783539
+        ],
+        "heightAboveModelGroundM": 11.727732312,
+        "side": "inFront",
+        "occludedPercent": {
+          "redBand": 0.0,
+          "lozenge": 0.0,
+          "grey": 0.0
+        }
+      }
+    },
+    "a2-bearing": {
+      "view": [
+        "Ground",
+        [
+          11.6,
+          -338.4,
+          7.26
+        ],
+        [
+          40.18,
+          -349.19,
+          9.33
+        ],
+        21,
+        [
+          -0.37,
+          0.85,
+          1.27
+        ]
+      ],
+      "file": "a2-bearing.png",
+      "sha256": "e3566f64bb22cb513342a6a75ca64a25b7ea5fcad1296758948edec8e0346fe6",
+      "city": "e6a59239067c50bbfcf686a4d74b37149596bb31555974ef3fa4fe1ad5b8044d",
+      "computedWithAddedBank": {
+        "eye": [
+          11.6,
+          -338.4,
+          7.26
+        ],
+        "a2LocalEye": [
+          -6.693883302,
+          -31.698343054,
+          -5.260783539
+        ],
+        "heightAboveModelGroundM": 15.050528679,
+        "side": "inFront",
+        "occludedPercent": {
+          "redBand": 0.0,
+          "lozenge": 0.0,
+          "grey": 0.0
+        }
+      }
+    }
+  },
+  "roadviewChecks": {
+    "1211808401": {
+      "pan": 152,
+      "tilt": 0,
+      "date": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211808401&pan=152&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "gridZ": -6.954976,
+      "assumedEyeLevels": [
+        {
+          "eye": [
+            5.6,
+            -284.8,
+            -5.304976
+          ],
+          "a2LocalEye": [
+            -48.150826521,
+            -58.487484261,
+            -17.825759539
+          ],
+          "heightAboveModelGroundM": 1.680000006,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.486198936
+          }
+        },
+        {
+          "eye": [
+            5.6,
+            -284.8,
+            -4.504976
+          ],
+          "a2LocalEye": [
+            -48.150826521,
+            -58.487484261,
+            -17.025759539
+          ],
+          "heightAboveModelGroundM": 2.480000006,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.47295875
+          }
+        },
+        {
+          "eye": [
+            5.6,
+            -284.8,
+            -3.704976
+          ],
+          "a2LocalEye": [
+            -48.150826521,
+            -58.487484261,
+            -16.225759539
+          ],
+          "heightAboveModelGroundM": 3.280000006,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.460234871
+          }
+        }
+      ]
+    },
+    "1211808405": {
+      "pan": 139,
+      "tilt": 0,
+      "date": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211808405&pan=139&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "gridZ": -7.247156,
+      "assumedEyeLevels": [
+        {
+          "eye": [
+            -10.4,
+            -290.8,
+            -5.597156
+          ],
+          "a2LocalEye": [
+            -34.337539656,
+            -71.11634367,
+            -18.117939539
+          ],
+          "heightAboveModelGroundM": 1.680000067,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.0
+          }
+        },
+        {
+          "eye": [
+            -10.4,
+            -290.8,
+            -4.797156
+          ],
+          "a2LocalEye": [
+            -34.337539656,
+            -71.11634367,
+            -17.317939539
+          ],
+          "heightAboveModelGroundM": 2.480000067,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.0
+          }
+        },
+        {
+          "eye": [
+            -10.4,
+            -290.8,
+            -3.997156
+          ],
+          "a2LocalEye": [
+            -34.337539656,
+            -71.11634367,
+            -16.517939539
+          ],
+          "heightAboveModelGroundM": 3.280000067,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.0
+          }
+        }
+      ]
+    },
+    "1211808411": {
+      "pan": 140,
+      "tilt": 0,
+      "date": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211808411&pan=140&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "gridZ": -7.2972,
+      "assumedEyeLevels": [
+        {
+          "eye": [
+            -35.6,
+            -274.8,
+            -5.6472
+          ],
+          "a2LocalEye": [
+            -33.83335432,
+            -101.056161012,
+            -18.167983539
+          ],
+          "heightAboveModelGroundM": 1.680000108,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.0
+          }
+        },
+        {
+          "eye": [
+            -35.6,
+            -274.8,
+            -4.8472
+          ],
+          "a2LocalEye": [
+            -33.83335432,
+            -101.056161012,
+            -17.367983539
+          ],
+          "heightAboveModelGroundM": 2.480000108,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.0
+          }
+        },
+        {
+          "eye": [
+            -35.6,
+            -274.8,
+            -4.0472
+          ],
+          "a2LocalEye": [
+            -33.83335432,
+            -101.056161012,
+            -16.567983539
+          ],
+          "heightAboveModelGroundM": 3.280000108,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 0.0,
+            "lozenge": 0.0,
+            "grey": 0.0
+          }
+        }
+      ]
+    },
+    "1211807974": {
+      "pan": 191,
+      "tilt": 0,
+      "date": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211807974&pan=191&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "gridZ": -6.031552,
+      "assumedEyeLevels": [
+        {
+          "eye": [
+            50.8,
+            -283.2,
+            -4.381552
+          ],
+          "a2LocalEye": [
+            -74.355513911,
+            -16.749748811,
+            -16.902335539
+          ],
+          "heightAboveModelGroundM": 1.679997533,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 6.547354513,
+            "lozenge": 47.311179902,
+            "grey": 43.46052172
+          }
+        },
+        {
+          "eye": [
+            50.8,
+            -283.2,
+            -3.581552
+          ],
+          "a2LocalEye": [
+            -74.355513911,
+            -16.749748811,
+            -16.102335539
+          ],
+          "heightAboveModelGroundM": 2.479997533,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 5.618974625,
+            "lozenge": 36.584755875,
+            "grey": 37.689694046
+          }
+        },
+        {
+          "eye": [
+            50.8,
+            -283.2,
+            -2.781552
+          ],
+          "a2LocalEye": [
+            -74.355513911,
+            -16.749748811,
+            -15.302335539
+          ],
+          "heightAboveModelGroundM": 3.279997533,
+          "side": "inFront",
+          "occludedPercent": {
+            "redBand": 4.88484622,
+            "lozenge": 23.952562368,
+            "grey": 33.386597048
+          }
+        }
+      ]
+    },
+    "1211807885": {
+      "pan": 234,
+      "tilt": 0,
+      "date": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211807885&pan=234&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "gridZ": -3.136628,
+      "assumedEyeLevels": [
+        {
+          "eye": [
+            105.199999999,
+            -312.8,
+            -1.486628
+          ],
+          "a2LocalEye": [
+            -79.56874136,
+            45.931720473,
+            -14.007411539
+          ],
+          "heightAboveModelGroundM": 1.680000003,
+          "side": "behindFacing",
+          "occludedPercent": null
+        },
+        {
+          "eye": [
+            105.199999999,
+            -312.8,
+            -0.686628
+          ],
+          "a2LocalEye": [
+            -79.56874136,
+            45.931720473,
+            -13.207411539
+          ],
+          "heightAboveModelGroundM": 2.480000003,
+          "side": "behindFacing",
+          "occludedPercent": null
+        },
+        {
+          "eye": [
+            105.199999999,
+            -312.8,
+            0.113372
+          ],
+          "a2LocalEye": [
+            -79.56874136,
+            45.931720473,
+            -12.407411539
+          ],
+          "heightAboveModelGroundM": 3.280000003,
+          "side": "behindFacing",
+          "occludedPercent": null
+        }
+      ]
+    }
+  },
+  "suggestedView": {
+    "view": [
+      "Ground",
+      [
+        16.808889422,
+        -344.492160868,
+        -4.659221417
+      ],
+      [
+        35.240322927,
+        -352.25632592,
+        5.520783539
+      ],
+      29,
+      [
+        -0.8,
+        0.4,
+        1.05
+      ]
+    ],
+    "estimated": true,
+    "rendered": false,
+    "diagnosticOnly": true,
+    "coverage": {
+      "eye": [
+        16.808889422,
+        -344.492160868,
+        -4.659221417
+      ],
+      "a2LocalEye": [
+        -4.472574781,
+        -24.41004749,
+        -17.180004956
+      ],
+      "heightAboveModelGroundM": 1.65,
+      "side": "inFront",
+      "occludedPercent": {
+        "redBand": 0.0,
+        "lozenge": 0.0,
+        "grey": 0.0
+      }
+    }
+  },
+  "sections": [
+    {
+      "distanceM": 0,
+      "crest": [
+        41.684799192,
+        -347.257387515,
+        11.587783539
+      ],
+      "toe": [
+        46.800904461,
+        -335.112211125,
+        -5.413574373
+      ],
+      "mossFrom": [
+        43.420772621,
+        -343.136341837,
+        5.803548871
+      ],
+      "mossTo": [
+        44.202908016,
+        -341.279622354,
+        3.201648482
+      ],
+      "mossWidthM": 3.290868837,
+      "horizontalM": 13.178764838,
+      "inclinationDeg": 52.192480588
+    },
+    {
+      "distanceM": 5,
+      "crest": [
+        46.291552753,
+        -349.864228139,
+        11.62850368
+      ],
+      "toe": [
+        50.890634795,
+        -339.553596855,
+        -5.03014084
+      ],
+      "mossFrom": [
+        47.855622969,
+        -346.35775638,
+        5.991301075
+      ],
+      "mossTo": [
+        48.550086644,
+        -344.80084593,
+        3.533556117
+      ],
+      "mossWidthM": 2.991146946,
+      "horizontalM": 11.289848233,
+      "inclinationDeg": 55.848261629
+    },
+    {
+      "distanceM": 10,
+      "crest": [
+        51.395769518,
+        -352.371605806,
+        11.661872825
+      ],
+      "toe": [
+        57.682529294,
+        -339.796029785,
+        -4.639996108
+      ],
+      "mossFrom": [
+        53.552390922,
+        -348.057657543,
+        6.051147902
+      ],
+      "mossTo": [
+        54.456226978,
+        -346.249689778,
+        3.717183247
+      ],
+      "mossWidthM": 3.087743265,
+      "horizontalM": 14.059461609,
+      "inclinationDeg": 49.196216843
+    },
+    {
+      "distanceM": 15,
+      "crest": [
+        56.741499416,
+        -354.863582127,
+        11.692522099
+      ],
+      "toe": [
+        62.254509675,
+        -345.140533045,
+        -4.117390256
+      ],
+      "mossFrom": [
+        58.610226493,
+        -351.567791943,
+        6.386762343
+      ],
+      "mossTo": [
+        59.457738622,
+        -350.07307279,
+        3.97796635
+      ],
+      "mossWidthM": 2.958939548,
+      "horizontalM": 11.177252147,
+      "inclinationDeg": 54.713198173
+    },
+    {
+      "distanceM": 20,
+      "crest": [
+        61.990642956,
+        -357.375719127,
+        11.724880146
+      ],
+      "toe": [
+        66.548172033,
+        -350.101757225,
+        -3.610083524
+      ],
+      "mossFrom": [
+        63.544039071,
+        -354.896449337,
+        6.506730487
+      ],
+      "mossTo": [
+        64.2237769,
+        -353.811566062,
+        4.170943583
+      ],
+      "mossWidthM": 2.663649856,
+      "horizontalM": 8.583798287,
+      "inclinationDeg": 60.736430774
+    },
+    {
+      "distanceM": 25,
+      "crest": [
+        66.719045438,
+        -359.891695847,
+        11.763223745
+      ],
+      "toe": [
+        70.276282467,
+        -354.435440763,
+        -3.185225662
+      ],
+      "mossFrom": [
+        67.934173733,
+        -358.02787573,
+        6.656978785
+      ],
+      "mossTo": [
+        68.458186757,
+        -357.224120258,
+        4.517667907
+      ],
+      "mossWidthM": 2.344624449,
+      "horizontalM": 6.51342113,
+      "inclinationDeg": 66.433535495
+    }
+  ],
+  "observations": [
+    "원래 a2-blocks와 a2-bearing에는 적갈색 띠와 마름모 1개가 보인다. 당시에는 원래 9단 아래가 비어 있었다.",
+    "새 south-bank에서 북동 사면이 화면을 채우고 옹벽의 붉은 가로띠 일부만 오른쪽 상단에 비스듬히 보인다. south-above는 옹벽의 뒤쪽이다.",
+    "두 화면에서 사면 중앙 짙은 녹색 띠와 위·아래 가는 흙색 띠가 이어진다. 이는 색이 다른 삼각망 경계다."
+  ],
+  "method": [
+    "기존 GLB의 A2_Left_Facing 정면을 두겁 높이별 단으로 나눴다. 2번째 적색 단은 가로띠이며 아래 적색 단은 마름모다. 모서리 면과 줄눈은 제외한다.",
+    "추가 사면과 하부 블록 삼각형을 기존 벽 앞면에서 잘라 시점별로 앞면에 투영하고 합집합과 실색 영역이 겹친 면적의 비율을 계산했다. 화면 픽셀 점유율이 아니다.",
+    "시점이 앞면 뒤에 있으면 판독을 보류했다. 기존 벽 평면을 지나는 단면은 정면과 직접 교차하지 않아야 한다. 단면 최단거리는 국소 x·z 좌표 기준이다.",
+    "기존 렌더와 새 렌더의 실제 구도를 구분했다. 각 수치에는 추가한 사면을 포함했다. 원래 사진과 렌더에 없는 임의 카메라는 제안으로만 표시했다."
+  ],
+  "limits": [
+    "로드뷰 평면 좌표와 2026년 6월의 영상 판독은 기록된 근거를 사용했다. 높이는 기존 추정 격자에 1.65m·2.45m·3.25m를 더한 가정이다. 실제 촬영 위치의 수직 보정은 미상이다.",
+    "추가 사면에 의한 가림만 계산했다. 거더·교각·다른 건물·수목과 카메라 화각, 그림자, 픽셀 해상도는 별도다. 추천 시점은 보행 지점이나 현장 측량점이 아니다.",
+    "단면의 짙은 띠는 BankMoss의 재질 구분이다. 실제 풀 군락의 높이·폭·경계는 확인되지 않았다. 25m 단면 이후는 미연결이며 형상과 재질은 바꾸지 않았다."
+  ]
+}

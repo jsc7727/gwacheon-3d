@@ -1,0 +1,1169 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "approved": false,
+  "estimate": true,
+  "accessVerified": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "axis": [
+    "eastM",
+    "northM"
+  ],
+  "datumM": 55,
+  "section": "J104 · 갈현고가교 P6 왼쪽 (성남 방향 기준)과 과천대로 서측 지상 보행면",
+  "decision": [
+    "P6 왼쪽 기둥 주위는 두 촬영월 모두 흙과 풀로 보인다. 과천대로 서편 지상 보행면은 기둥에서 차도 쪽이다. 보도 100796에서 과천대로5길 쪽으로 등록 횡단보도 100092를 건너 100797에 이르는 방향과 부합한다. 고가 상판으로 올라가는 연결선은 없다.",
+    "Garden_Walk는 street.py가 도로 경계 바깥 2.2m 이내에 만든 보완면이다. 다음 검토 사본에서만 P6 왼쪽 기단 64각 투영과 겹치는 Garden_Walk 삼각형을 자를 수 있다. r3의 32개 절단면은 기둥 반경을 기준으로 하므로 기단과의 중첩이 일부 남는다. 절단된 경사면적과 수평 투영면적을 구별한다.",
+    "주변 행인 왕복선은 walk.lanes의 0부터 센 136번이다. 기단과 인체 반경을 제외하면 15m를 유지하는 조각이 없다. 사본에서는 이 선을 보류한다. 보도 안 평행 이동 시험은 구조물 배치 가능성만 나타내며 가설 펜스와 공사 동선이 미확정이다.",
+    "RDL_SWAR_AS 보도, 등록 횡단면, 차도, 대지, 계획 녹지를 옮기거나 파지 않는다. 계획 1BD870A 경관녹지와 지적 313-17도 및 313-14도가 중첩한다. 도로 지목은 포장 범위를 보증하지 않는다. 등록 보도와의 간격보다 별도 시점의 위치 잔차가 크다.",
+    "가로수 33개는 시야 비교를 위해 r3 도시 사본에서만 가렸다. 검토 모형의 P6 왼쪽 기단과 겹치는 줄기는 없고 5길 쪽 펜스 밖 식재도 관찰된다. 각 가로수 원위치와 표시, 보행 장애물은 함께 보존한다. 근접한 나무의 존치 여부는 준공 후 좌표로 다시 확인한다.",
+    "가로수 33개 중 서편 격자 후보를 막는 나무는 6그루다. 33개 제약을 무시한 모의 경로 중 B_12675에서 B_13171 쪽으로 갈 때 기존 104236의 충돌 원 바깥과 안내선 사이가 0.143m로 좁아진다. 인체 여유 0.355m보다 작다. 위치를 보존한 시험에서는 이 충돌이 없다.",
+    "현행 Highway_Cover가 지상 경로도 막는다. 비용 1의 횡단보도 완충 범위를 허용하면 거리값이 줄지만 실제 등록 횡단면을 벗어난다. 준공 측량·연석 진입부·교각 기단·펜스 철거와 개방, 볼라드·가로수·신호대 위치를 확인하기 전에는 평면 차단을 해제하지 않는다. 상판과 하부의 충돌 및 안내를 분리해 비교해야 한다."
+  ],
+  "sources": {
+    "kakao": [
+      {
+        "panoId": "1211728507",
+        "pan": 231,
+        "tilt": 5,
+        "date": "2026-06",
+        "note": "P6 표찰 기둥과 흙·풀, 가설 펜스, 차도 쪽 보행면.",
+        "url": "https://map.kakao.com/?panoid=1211728507&pan=231&tilt=5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "panoId": "1211808450",
+        "pan": 249,
+        "tilt": 4,
+        "date": "2026-06",
+        "note": "기둥 가까이 가로수 열은 보이지 않는다. 5길 쪽 회색 격자 보도와 점자블록·볼라드가 보인다.",
+        "url": "https://map.kakao.com/?panoid=1211808450&pan=249&tilt=4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "panoId": "1211729099",
+        "pan": 344,
+        "tilt": 0,
+        "date": "2026-06",
+        "note": "먼 거리에서 적백 울타리와 기둥 둘, 신호대, 낮은 녹지를 확인했다.",
+        "url": "https://map.kakao.com/?panoid=1211729099&pan=344&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "panoId": "1211728510",
+        "pan": 245,
+        "tilt": 7,
+        "date": "2026-06",
+        "note": "공사 중인 하부, 회색 패턴 보도, 차도 사이의 적백 가설 펜스 및 연석 쪽 좁은 포장·흙띠.",
+        "url": "https://map.kakao.com/?panoid=1211728510&pan=245&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      {
+        "panoId": "1211728521",
+        "pan": 337,
+        "tilt": 6,
+        "date": "2026-06",
+        "note": "P6 표찰, 교각 주위 흙, 임시 펜스와 보도, 소화전 및 서 있는 보행자가 보인다.",
+        "url": "https://map.kakao.com/?panoid=1211728521&pan=337&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      }
+    ],
+    "naver": {
+      "panoId": "suObD3grhdTLIu9v3bn6bA",
+      "pan": 244,
+      "tilt": 0,
+      "date": "2026-04",
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=suObD3grhdTLIu9v3bn6bA,244,0,90,0,0,Float",
+      "note": "P6 표찰과 두 기둥, 기둥 주위 흙과 풀, 낮은 적백 임시 펜스와 교차로 회색 포장·볼라드 열, 5길 쪽 펜스 바깥 가로수."
+    },
+    "observationLimits": "주 작업자가 두 서비스의 해당 파노라마를 직접 대조했다. 시야에 보이는 포장과 임시 울타리의 배치를 기록했다. 이격거리, 펜스 안쪽 최종 포장, 가로수별 존치, 12월 개방 여부는 미확정이다.",
+    "municipal": [
+      {
+        "url": "https://www.data.go.kr/data/15129912/fileData.do",
+        "date": "2026-01-14",
+        "layers": [
+          "RDL_SWAR_AS",
+          "RDL_RDAR_AS",
+          "RDL_TREE_PS"
+        ],
+        "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15129910/fileData.do",
+        "date": "2026-02-04",
+        "layers": [
+          "TRL_PDCR_AS"
+        ],
+        "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156"
+      }
+    ],
+    "planAndCadastre": [
+      {
+        "title": "LH 과천지식정보타운 단독주택용지 공급공고 BN-0007445 별첨 02 토지이용계획(변경)도 15차",
+        "date": "2026-05-04",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+        "download": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66082821",
+        "sha256": "72a5de728150e8c292aa2ebebfdc4f3ca69a66843f78a3dd136eacd492630a63",
+        "use": "공원·완충녹지·경관녹지·연결녹지·보행자도로 HATCH 경계. 원호를 최대 현고 2mm로 분할한 뒤 검토 범위로 자르고 1cm 단위로 정리했다. 도면의 개별 handle은 대조용이다."
+      },
+      {
+        "title": "국토교통부고시 제2026-135호 과천지식정보타운 공공주택지구 지구계획 변경(15차) 승인",
+        "date": "2026-03-17",
+        "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+        "download": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66082839",
+        "sha256": "47033af1bac418a550b61017edcd6c9767cb277d929379c47e91246ab27084c9",
+        "use": "법정 변경 시점과 보행자도로 항목 확인. 도면의 폭 등급은 현장 실측값으로 사용하지 않는다."
+      },
+      {
+        "title": "경기도 과천시 연속지적도 LP_PA_BBND",
+        "date": "2026-07-27",
+        "url": "https://www.data.go.kr/data/15144894/fileData.do",
+        "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "use": "학교와 공동주택의 측지계 판별 및 독립 검사."
+      }
+    ],
+    "planLimits": "2026년 3월 변경 계획상의 면이다. 실제 포장 범위·공원 내부의 길·시설물 위치·현재 개방 여부는 미확인이다. 원도면의 18D5161은 폭 10m 이상 레이어에 있으나 형상상 폭 약 8m이므로 도형만 적용한다. 지적도와 조성·측량 시점이 다르고 교량 등 중복 결정이 있다. 도시 합성 시 기존 건물·도로·보도·하천에 우선권을 둔다. 정합 오차는 측량 정확도를 의미하지 않는다.",
+    "roadWorks": {
+      "title": "과천시 과천대로 축소공사",
+      "statusDate": "2026-07-01",
+      "url": "https://www.gccity.go.kr/portal/contents.do?mId=0305020200",
+      "pageSnapshotSha256": "59220a5501d500e246010a437cd857e5fb1a26a707b4f4b8ca47d2cd39e2c973",
+      "note": "신갈현교차로~갈현삼거리 구간 하행 공정률 65%. 하행 경계석·보도 설치는 향후 일정이다. P6 자체의 공정률이나 12월 통행 상태를 뜻하지 않는다."
+    },
+    "publicPhotos": [
+      {
+        "published": "2025-05-30",
+        "page": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1179&mId=0301140000",
+        "image": {
+          "key": "photo2",
+          "url": "https://www.gccity.go.kr/common/imgView.do?attachId=af830bcd639a3f33f9d967d4da01a81cafed4660f4d1f74ff0e5f87a21e04565&fileSn=c30044f361fa6d122d6b3ca447a95ac9&mode=origin",
+          "exifDate": "2025-05-29",
+          "sha256": "90e2b909a259b9ac7045cdc4248a4e419a3eeae33a4bcdb6afd322bf350b9a9e"
+        }
+      },
+      {
+        "published": "2026-04-21",
+        "page": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2046&mId=0301140000",
+        "image": {
+          "key": "2046-3",
+          "url": "https://www.gccity.go.kr/common/imgView.do?attachId=148c15d19a358e7fd81799db36f4771cac8fa435817fd3e93248ee4c80e45574&fileSn=db7f6125398bba1b7f84ff909b8bfc2b&mode=origin",
+          "exifDate": "2026-04-20",
+          "sha256": "5676cba3fdacdeecd3fc3739a439740dea5e3d90150695a691d2d37392f7d4be"
+        }
+      },
+      {
+        "published": "2026-04-27",
+        "page": "https://www.gccity.go.kr/portal/newsList/view.do?idx=2066&mId=0301140000",
+        "image": {
+          "key": "2066-1",
+          "url": "https://www.gccity.go.kr/common/imgView.do?attachId=148c15d19a358e7fd81799db36f4771c32c824e5c42d8ca833cafd72514d983e&fileSn=c30044f361fa6d122d6b3ca447a95ac9&mode=origin",
+          "exifDate": "2026-04-24",
+          "sha256": "80a8edfb90ddb10356c3bbcd8881966a06b359c79845bc9564e9343cb27f5544"
+        }
+      }
+    ],
+    "photoLimits": "과천시 2025년 복구 현장과 2026년 4월 하부 체육시설 사진이다. 2046-3에서 P8~P11이 보이며 P6 보도 경계를 결정할 자료는 아니다."
+  },
+  "inputsSha256": {
+    "packages/gis/galhyeon-viewpoints.json": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25",
+    "packages/gis/galhyeon-field-review.json": "b9617b8bb490cea4478116dc061e9cf8bfb3909082c95127d42115384a3473d6",
+    "packages/gis/galhyeon-span-fit.json": "9fe6f293587cb4a68ca379e6dfd332e330a5fd146f696c79b9056a97aa617583",
+    "packages/gis/source/lh-open-space.json": "f217dfccc8dcb259a51b59296716554a9724480438839b8f7fc3ccc76ecdd6d3",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/fixture-review.json": "713daf7b498fa4e2f3f8ed9375817aa938af1fb3d1ad7e0345ca984eff5bef9a",
+    "packages/gis/navigation.py": "37cfb5e6d37e0b293b01cbdd833d958ae027e76aa97dfb8d88e1c1ea899551a8",
+    "packages/gis/walk.py": "90295958b0918213c803182fb892b99e6bfcc6c6fddfb76d8940b781e1427f1c",
+    "packages/gis/street.py": "96b4bf23519e22e7225fef2a975a4decd26fac2139c2489dda82cb5c5f879d75",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/context.json": "8e470730ab11f857850d1e45e43d649599b82bad6ad333082fc0f5c5ffe54b73",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/inspection.json": "67c1daf914b4c1326546311dee90c7d80f489fb551a99430ad0446c62fef0bdb",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/metadata.json": "85b4d931322d212abad0fc11e3b2d128f509d1f81a0c63dbb1f85b003ad94db6",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/sources/galhyeon_crossing.py": "6d1a47f908601b16ffc7a94c56d3ff104978df4b8542afaafba4f6a72119e686",
+    "packages/assets/Gwacheon.glb": "1711c04a5523a8f12abc75f9246b5ab36b6b844870f95c0c88fe75cf314e009a",
+    "packages/assets/walk.json": "eb1041f72134e0e2ca1f9476d349148fd8aa506566efb4d24b18e721090ec20a",
+    "packages/assets/stops.json": "4be4910c7b04a38d076beeb6b89de3f0df37bfe4f20aad513f1b0402af6a29e0",
+    "packages/assets/walk-grid.bin": "23b7213ea54ad2cba128086b3b08bbcf09761ae08bfcf40f50820b265f84b59a",
+    "apps/web/walk/route.js": "85d3002c20f16db7e192ce55d5696f93fe8dab6f7e0b281de081cea605297555",
+    "apps/web/walk/sightline.js": "ce68e81ced9506739267c41172f1b2c08e059814d791169bf42d6a2caf1fce2d",
+    "apps/web/walk/road-spans.js": "6024a1d5fb2d9aaaba9e86b802aa7f61b809d6434eafa186be88423f046a583d",
+    "apps/web/walk/route-worker.js": "bbaf27fa5d33b0948b9f5d3ceb6a8e2510c74bde856f3e0d0a435f2fe7b8853d"
+  },
+  "glb": {
+    "trial": "apps/blender/review-queue/infrastructure/galhyeon-line/r3/Galhyeon-P2-P12.glb",
+    "sha256": "593997d7358e62b57b8444de03ae39a011530245a67e0c89d5a297b17d012c07",
+    "localXY": [
+      -235.81115,
+      -176.2179
+    ],
+    "xy5186": [
+      198214.18885,
+      534573.7821
+    ],
+    "baseAreaM2": 3.28891,
+    "baseVertices": 64,
+    "shaftRadiusM": 1.01,
+    "cityGroundLayers": {
+      "Garden_Walk": {
+        "gapM": 0.0,
+        "overlapM2": 2.42825
+      },
+      "Road_Paving": {
+        "gapM": 0.06492,
+        "overlapM2": 0.0
+      },
+      "Road_Cross": {
+        "gapM": 2.84508,
+        "overlapM2": 0.0
+      },
+      "Highway_Cover": {
+        "gapM": 0.0,
+        "overlapM2": 3.28891
+      }
+    },
+    "displaySurfaceCutInR3M2": 2.38405,
+    "cutProjectionM2": 2.38214,
+    "gardenRemainingUnderCollarM2": 0.04611
+  },
+  "positioning": {
+    "rawToModelM": 0.35693,
+    "checkPano": "1211728507",
+    "bearingResidualDeg": -3.0313,
+    "modelToCheckRayM": 1.70071,
+    "note": "별도 시점 시선과 모델의 횡방향 차이다. 측량 오차 범위나 보도 이격의 보증값으로 쓸 수 없다."
+  },
+  "baseVsGIS": {
+    "RDL_RDAR_AS 100679": {
+      "gapM": 0.82201,
+      "overlapM2": 0.0
+    },
+    "RDL_SWAR_AS 100796": {
+      "gapM": 0.06492,
+      "overlapM2": 0.0
+    },
+    "RDL_SWAR_AS 100797": {
+      "gapM": 8.70392,
+      "overlapM2": 0.0
+    },
+    "TRL_PDCR_AS 100092": {
+      "gapM": 2.66563,
+      "overlapM2": 0.0
+    },
+    "mapRoad": {
+      "gapM": 0.78348,
+      "overlapM2": 0.0
+    },
+    "roadExcludingPaving": {
+      "gapM": 1.30609,
+      "overlapM2": 0.0
+    },
+    "Garden_Walk": {
+      "gapM": 0.0,
+      "overlapM2": 2.42825
+    },
+    "LH 1BD870A": {
+      "gapM": 0.0,
+      "overlapM2": 2.88929
+    },
+    "4129010300103130014": {
+      "gapM": 0.0,
+      "overlapM2": 0.46076
+    },
+    "4129010300103130017": {
+      "gapM": 0.0,
+      "overlapM2": 2.82815
+    }
+  },
+  "groundLink": {
+    "sidewalkOrder": [
+      100796,
+      100092,
+      100797
+    ],
+    "axisToSidewalkBearingDeg": 104.21161,
+    "swSectionXY": [
+      [
+        -234.756,
+        -176.4851
+      ],
+      [
+        -230.8777,
+        -177.4673
+      ]
+    ],
+    "sectionWidthM": 4.0007,
+    "gapsFromSHPZebraM": {
+      "100796": 0.65756,
+      "100797": 0.64632
+    },
+    "crossingUnderCoverM2": 17.05545,
+    "pavingUnderCoverM2": 185.15849,
+    "nearestStartOrStopM": 117.29948,
+    "crossingTrafficMastsAtJ104": 0
+  },
+  "backgroundLanes": [
+    {
+      "index": 136,
+      "xy": [
+        -234.894,
+        -174.91,
+        -238.844,
+        -190.23
+      ],
+      "lengthM": 15.82103,
+      "probe": {
+        "applied": false,
+        "shiftAlongM": 1,
+        "stepM": 0.01,
+        "testedInwardRangeM": [
+          2.02,
+          2.08
+        ],
+        "onlyForInspectionXY": [
+          [
+            -233.15859,
+            -176.39015
+          ],
+          [
+            -237.10859,
+            -191.71015
+          ]
+        ],
+        "insidePavingMarginM": 0.78337,
+        "poleMarginM": 1.58706,
+        "pierMarginM": 1.58789,
+        "driveMarginM": 0.78337
+      },
+      "directOverlapM": 1.71041,
+      "overlapWithBodyM2": 1.15929,
+      "remainingPiecesM": [
+        0.23605,
+        13.06743
+      ]
+    }
+  ],
+  "trialTrees": {
+    "source": "RDL_TREE_PS",
+    "originalPoles": 33,
+    "bySurface": {
+      "paving": 16,
+      "westPaving": 7,
+      "plannedGreen": 4,
+      "garden": 3,
+      "roadOutsidePaving": 10
+    },
+    "onHighwayCover": 18,
+    "overlappingFoot": 0,
+    "rows": [
+      {
+        "id": 104234,
+        "xy": [
+          -232.74,
+          -182.47
+        ],
+        "toAxisM": 6.96568,
+        "poleToFootGapM": 5.7529,
+        "on": [
+          "paving",
+          "westPaving",
+          "plannedGreen"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": true
+      },
+      {
+        "id": 104235,
+        "xy": [
+          -225.3,
+          -168.25
+        ],
+        "toAxisM": 13.18983,
+        "poleToFootGapM": 11.97684,
+        "on": [
+          "paving",
+          "westPaving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": true
+      },
+      {
+        "id": 104236,
+        "xy": [
+          -235.08,
+          -190.96
+        ],
+        "toAxisM": 14.76022,
+        "poleToFootGapM": 13.5468,
+        "on": [
+          "paving",
+          "westPaving",
+          "plannedGreen"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": true
+      },
+      {
+        "id": 104194,
+        "xy": [
+          -222.32,
+          -158.48
+        ],
+        "toAxisM": 22.28552,
+        "poleToFootGapM": 21.07173,
+        "on": [
+          "paving",
+          "westPaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104188,
+        "xy": [
+          -239.46,
+          -198.52
+        ],
+        "toAxisM": 22.59862,
+        "poleToFootGapM": 21.38478,
+        "on": [
+          "garden",
+          "plannedGreen"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": true
+      },
+      {
+        "id": 105472,
+        "xy": [
+          -205.25,
+          -177.19
+        ],
+        "toAxisM": 30.57661,
+        "poleToFootGapM": 29.36384,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105474,
+        "xy": [
+          -209.75,
+          -192.9
+        ],
+        "toAxisM": 30.94311,
+        "poleToFootGapM": 29.72911,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104455,
+        "xy": [
+          -219.62,
+          -149.11
+        ],
+        "toAxisM": 31.57517,
+        "poleToFootGapM": 30.36177,
+        "on": [
+          "paving",
+          "westPaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105469,
+        "xy": [
+          -202.37,
+          -166.63
+        ],
+        "toAxisM": 34.78848,
+        "poleToFootGapM": 33.57504,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104189,
+        "xy": [
+          -241.24,
+          -210.89
+        ],
+        "toAxisM": 35.09454,
+        "poleToFootGapM": 33.88084,
+        "on": [
+          "garden",
+          "plannedGreen"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": true
+      },
+      {
+        "id": 105475,
+        "xy": [
+          -212.27,
+          -202.93
+        ],
+        "toAxisM": 35.60508,
+        "poleToFootGapM": 34.39126,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104191,
+        "xy": [
+          -237.92,
+          -216.84
+        ],
+        "toAxisM": 40.6768,
+        "poleToFootGapM": 39.46325,
+        "on": [
+          "paving",
+          "westPaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": true
+      },
+      {
+        "id": 105477,
+        "xy": [
+          -214.46,
+          -211.35
+        ],
+        "toAxisM": 41.11126,
+        "poleToFootGapM": 39.89803,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104193,
+        "xy": [
+          -243.01,
+          -221.46
+        ],
+        "toAxisM": 45.81125,
+        "poleToFootGapM": 44.59749,
+        "on": [
+          "garden"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105480,
+        "xy": [
+          -216.86,
+          -221.71
+        ],
+        "toAxisM": 49.28161,
+        "poleToFootGapM": 48.06773,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104190,
+        "xy": [
+          -240.05,
+          -226.83
+        ],
+        "toAxisM": 50.7893,
+        "poleToFootGapM": 49.5753,
+        "on": [
+          "paving",
+          "westPaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105479,
+        "xy": [
+          -187.58,
+          -193.74
+        ],
+        "toAxisM": 51.31538,
+        "poleToFootGapM": 50.10176,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105476,
+        "xy": [
+          -184.77,
+          -183.44
+        ],
+        "toAxisM": 51.54957,
+        "poleToFootGapM": 50.33635,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105478,
+        "xy": [
+          -189.92,
+          -202.56
+        ],
+        "toAxisM": 52.91412,
+        "poleToFootGapM": 51.70129,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105473,
+        "xy": [
+          -182.06,
+          -173.74
+        ],
+        "toAxisM": 53.80823,
+        "poleToFootGapM": 52.59467,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104325,
+        "xy": [
+          -181.48,
+          -190.48
+        ],
+        "toAxisM": 56.17189,
+        "poleToFootGapM": 54.95812,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105481,
+        "xy": [
+          -192.35,
+          -212.42
+        ],
+        "toAxisM": 56.5638,
+        "poleToFootGapM": 55.35011,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105482,
+        "xy": [
+          -218.92,
+          -230.4
+        ],
+        "toAxisM": 56.75395,
+        "poleToFootGapM": 55.54,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104326,
+        "xy": [
+          -183.73,
+          -199.68
+        ],
+        "toAxisM": 57.12194,
+        "poleToFootGapM": 55.90913,
+        "on": [],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104324,
+        "xy": [
+          -178.37,
+          -180.24
+        ],
+        "toAxisM": 57.58179,
+        "poleToFootGapM": 56.36786,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104327,
+        "xy": [
+          -186.74,
+          -209.91
+        ],
+        "toAxisM": 59.52424,
+        "poleToFootGapM": 58.3107,
+        "on": [],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105483,
+        "xy": [
+          -194.84,
+          -222.36
+        ],
+        "toAxisM": 61.70679,
+        "poleToFootGapM": 60.49304,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104328,
+        "xy": [
+          -189.43,
+          -218.75
+        ],
+        "toAxisM": 62.93005,
+        "poleToFootGapM": 61.7164,
+        "on": [],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 106639,
+        "xy": [
+          -220.76,
+          -240.1
+        ],
+        "toAxisM": 65.63124,
+        "poleToFootGapM": 64.41741,
+        "on": [
+          "roadOutsidePaving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 105484,
+        "xy": [
+          -197.07,
+          -231.76
+        ],
+        "toAxisM": 67.71855,
+        "poleToFootGapM": 66.50455,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 104329,
+        "xy": [
+          -191.68,
+          -229.62
+        ],
+        "toAxisM": 69.27729,
+        "poleToFootGapM": 68.06339,
+        "on": [],
+        "onHighwayCover": true,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 106794,
+        "xy": [
+          -199.33,
+          -241.93
+        ],
+        "toAxisM": 75.15953,
+        "poleToFootGapM": 73.94553,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      },
+      {
+        "id": 106795,
+        "xy": [
+          -201.09,
+          -251.76
+        ],
+        "toAxisM": 83.13944,
+        "poleToFootGapM": 81.92567,
+        "on": [
+          "paving"
+        ],
+        "onHighwayCover": false,
+        "blocksSidewalkCells": false
+      }
+    ]
+  },
+  "navigation": {
+    "method": [
+      "현행 walk-grid.bin을 복사해 웹 route.js의 역방향 A*, sightline.js의 평활화, road-spans.js의 차도 구간 계산을 순서대로 실행한다. 현재 지도 파일은 바꾸지 않는다. 남북 시험점은 보도 100796과 100797 내부의 통행 가능 셀이다. 건물은 가장 가까운 북측과 남측 출발점 및 상대편 정차점이다.",
+      "current는 현재 배포용 격자다. 다른 실험은 Highway_Cover와 닿는 1m 셀 중 보도 두 개 및 횡단보도 한 곳만 대상으로 한다. 경계 폐곡선과 실선에 걸리지 않음을 검사하고 기단 0.94m 여유와 기둥형 장애물 반경에 1.03m를 더한 영역을 제외한다.",
+      "buffered는 기존 navigation.py와 같이 보도 외곽에 0.15m, 횡단보도 흰색 막대에 0.72m를 더한 영역 안의 셀 중심에만 비용 1을 준다. strictFootway는 이 중 시 등록 보도 또는 횡단보도 안에 중심이 있는 셀만 연다. bufferedWithout33은 후보 구간에서 가로수 33개에 의한 차단만 무시한다. 그 밖의 나무·가로등과 전체 격자 나머지는 그대로다.",
+      "roadCostM은 경로 전체의 비용 48 차도 길이다. nearP6UnderCoverM은 시 보도 및 횡단 다각형 2m 이내와 평면 고속도로 표시가 겹치는 구간 길이다. unmarkedDriveM은 해당 구간 중 지도 차도 도형에서 등록 횡단면을 뺀 부분이다. 완충 판정 때문에 둘은 다를 수 있다. centreToOriginalPoleM은 모든 모의 조건에서 원래 장애물 바깥까지의 거리다.",
+      "가로수별 on은 각 점이 속한 면을 중복 집계한다. westPaving은 paving의 두 서편 보도에 한정하며 onHighwayCover는 고가도로 평면 표시다. blocksSidewalkCells는 교각과 다른 장애물을 피한 완충 후보를 가로수만 막는 경우다. 신호대 개수는 지도 내 J104 표식 수로 현장 개수와 다르다.",
+      "배경 행인선 검토는 별도다. 남쪽으로 기존 선을 따라 1m 이동한 뒤 0~5m 범위를 보도 안쪽으로 직각 이동해 1cm 단위로 검사한다. 보도 경계와 차도에서 0.52m, 기존 가로수·가로등·교각 표면에서 1.55m의 여유를 둔다. 행인선 길이와 방향은 그대로다."
+    ],
+    "pairs": {
+      "southToNorth": [
+        [
+          -245.5,
+          -243.5
+        ],
+        [
+          -219.5,
+          -142.5
+        ]
+      ],
+      "B_13171-B_12675": [
+        [
+          -268.5,
+          -62.5
+        ],
+        [
+          -197.5,
+          -321.5
+        ]
+      ],
+      "B_12675-B_13171": [
+        [
+          -197.762,
+          -321.521
+        ],
+        [
+          -268.5,
+          -62.5
+        ]
+      ]
+    },
+    "scenarios": {
+      "current": {
+        "openedCells": 0,
+        "routes": [
+          {
+            "pair": "southToNorth",
+            "cells": 2327,
+            "totalM": 2628.48086,
+            "roadCostM": 44.75839,
+            "nearP6UnderCoverM": 0.0
+          },
+          {
+            "pair": "B_13171-B_12675",
+            "cells": 2203,
+            "totalM": 2490.33499,
+            "roadCostM": 20.20305,
+            "nearP6UnderCoverM": 0.0
+          },
+          {
+            "pair": "B_12675-B_13171",
+            "cells": 2203,
+            "totalM": 2497.12712,
+            "roadCostM": 20.20305,
+            "nearP6UnderCoverM": 0.0
+          }
+        ]
+      },
+      "strictFootway": {
+        "openedCells": 190,
+        "routes": [
+          {
+            "pair": "southToNorth",
+            "cells": 2327,
+            "totalM": 2628.48086,
+            "roadCostM": 44.75839,
+            "nearP6UnderCoverM": 0.0
+          },
+          {
+            "pair": "B_13171-B_12675",
+            "cells": 2203,
+            "totalM": 2490.33499,
+            "roadCostM": 20.20305,
+            "nearP6UnderCoverM": 0.0
+          },
+          {
+            "pair": "B_12675-B_13171",
+            "cells": 2203,
+            "totalM": 2497.12712,
+            "roadCostM": 20.20305,
+            "nearP6UnderCoverM": 0.0
+          }
+        ]
+      },
+      "buffered": {
+        "openedCells": 210,
+        "routes": [
+          {
+            "pair": "southToNorth",
+            "cells": 102,
+            "totalM": 105.07691,
+            "roadCostM": 0.0,
+            "nearP6UnderCoverM": 53.25876,
+            "underCoverXY": [
+              [
+                -240.2809,
+                -214.1425
+              ],
+              [
+                -237.5,
+                -198.5
+              ],
+              [
+                -234.5,
+                -179.5
+              ],
+              [
+                -231.5,
+                -175.5
+              ],
+              [
+                -226.5,
+                -163.5
+              ],
+              [
+                -226.4571,
+                -163.3714
+              ]
+            ],
+            "centreToBaseM": 1.99454,
+            "centreToOriginalPoleM": 1.02444,
+            "nearestOriginalPoleXY": [
+              -235.08,
+              -190.96
+            ],
+            "inSHPZebraM": 5.91998,
+            "outsideFootwayAndZebraM": 1.65323,
+            "unmarkedDriveM": 1.65317
+          },
+          {
+            "pair": "B_13171-B_12675",
+            "cells": 814,
+            "totalM": 850.66453,
+            "roadCostM": 65.56596,
+            "nearP6UnderCoverM": 53.53701,
+            "underCoverXY": [
+              [
+                -226.6997,
+                -163.2115
+              ],
+              [
+                -228.5,
+                -168.5
+              ],
+              [
+                -237.5,
+                -188.5
+              ],
+              [
+                -237.5,
+                -199.5
+              ],
+              [
+                -240.0376,
+                -214.3028
+              ]
+            ],
+            "centreToBaseM": 2.47719,
+            "centreToOriginalPoleM": 1.32871,
+            "nearestOriginalPoleXY": [
+              -232.04,
+              -179.97
+            ],
+            "inSHPZebraM": 5.86378,
+            "outsideFootwayAndZebraM": 1.68395,
+            "unmarkedDriveM": 1.68389
+          },
+          {
+            "pair": "B_12675-B_13171",
+            "cells": 816,
+            "totalM": 857.52251,
+            "roadCostM": 64.27495,
+            "nearP6UnderCoverM": 53.14263,
+            "underCoverXY": [
+              [
+                -239.86,
+                -214.4199
+              ],
+              [
+                -236.5,
+                -196.5
+              ],
+              [
+                -236.5,
+                -189.5
+              ],
+              [
+                -233.5,
+                -178.5
+              ],
+              [
+                -224.5728,
+                -164.6133
+              ]
+            ],
+            "centreToBaseM": 2.15415,
+            "centreToOriginalPoleM": 1.16493,
+            "nearestOriginalPoleXY": [
+              -225.3,
+              -168.25
+            ],
+            "inSHPZebraM": 5.65374,
+            "outsideFootwayAndZebraM": 1.87077,
+            "unmarkedDriveM": 1.87072
+          }
+        ]
+      },
+      "bufferedWithout33": {
+        "openedCells": 226,
+        "routes": [
+          {
+            "pair": "southToNorth",
+            "cells": 102,
+            "totalM": 104.84617,
+            "roadCostM": 0.0,
+            "nearP6UnderCoverM": 52.94809,
+            "underCoverXY": [
+              [
+                -240.4484,
+                -214.0321
+              ],
+              [
+                -239.5,
+                -208.5
+              ],
+              [
+                -233.5,
+                -178.5
+              ],
+              [
+                -231.5,
+                -175.5
+              ],
+              [
+                -226.5,
+                -163.5
+              ],
+              [
+                -226.4571,
+                -163.3714
+              ]
+            ],
+            "centreToBaseM": 2.16501,
+            "centreToOriginalPoleM": 0.70429,
+            "nearestOriginalPoleXY": [
+              -235.08,
+              -190.96
+            ],
+            "inSHPZebraM": 5.91998,
+            "outsideFootwayAndZebraM": 1.64441,
+            "unmarkedDriveM": 1.64435
+          },
+          {
+            "pair": "B_13171-B_12675",
+            "cells": 814,
+            "totalM": 850.67909,
+            "roadCostM": 65.56596,
+            "nearP6UnderCoverM": 53.49009,
+            "underCoverXY": [
+              [
+                -226.6997,
+                -163.2115
+              ],
+              [
+                -228.5,
+                -168.5
+              ],
+              [
+                -238.5,
+                -191.5
+              ],
+              [
+                -239.5,
+                -210.5
+              ],
+              [
+                -240.1243,
+                -214.2457
+              ]
+            ],
+            "centreToBaseM": 2.60412,
+            "centreToOriginalPoleM": 0.39971,
+            "nearestOriginalPoleXY": [
+              -239.46,
+              -198.52
+            ],
+            "inSHPZebraM": 5.88852,
+            "outsideFootwayAndZebraM": 1.65525,
+            "unmarkedDriveM": 1.65519
+          },
+          {
+            "pair": "B_12675-B_13171",
+            "cells": 816,
+            "totalM": 857.46785,
+            "roadCostM": 64.27495,
+            "nearP6UnderCoverM": 53.33725,
+            "underCoverXY": [
+              [
+                -239.309,
+                -214.7831
+              ],
+              [
+                -235.5,
+                -196.5
+              ],
+              [
+                -235.5,
+                -191.5
+              ],
+              [
+                -233.5,
+                -178.5
+              ],
+              [
+                -224.5728,
+                -164.6133
+              ]
+            ],
+            "centreToBaseM": 2.15415,
+            "centreToOriginalPoleM": 0.14301,
+            "nearestOriginalPoleXY": [
+              -235.08,
+              -190.96
+            ],
+            "inSHPZebraM": 5.65374,
+            "outsideFootwayAndZebraM": 1.87077,
+            "unmarkedDriveM": 1.87072
+          }
+        ]
+      }
+    },
+    "candidateCells": 233,
+    "blockedByPiers": 3,
+    "blockedByOtherFixtures": 4,
+    "blockedOnlyBy33": 16
+  }
+}

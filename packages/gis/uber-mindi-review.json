@@ -1,0 +1,467 @@
+{
+  "B_12192": {
+    "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790128&t=board",
+    "addressSource": "https://uberhouse.co.kr/About",
+    "date": "2024-11-08 시공사 게시 · 2026-06 카카오 · 2026-04 네이버",
+    "scope": "visible",
+    "view": "6라길 34 동쪽 점포와 북측 필로티, 남측 출입구 및 2·3층 모서리창",
+    "sign": "흥미진진 NIE 논술 교습소 · 34",
+    "note": "지적도 848-1과 대장명 UBER HOUSE, 34번 번호판, 시공사 포트폴리오를 대조했다. 밝은 세로 모듈, 검정 쇼윈도와 상부 가로창, 측벽 우편함 8칸, 기둥과 박공형 채광창을 반영했다. 시공 당시 없던 녹색 반원 차양과 흥미진진 NIE 논술 교습소는 6월 거리뷰 및 102호 주소를 대조했다. 가운데 점포의 영문은 판독 보류했다.",
+    "limits": "대장 높이와 기존 기단·지붕을 유지했다. 창문·차양·표지 치수, 코너 깊이와 조명 위치는 추정이다. 박공선과 후퇴한 필로티는 외피 및 음영으로만 표현하며 실내 통행이 가능하지 않다. 상호는 촬영 당시 기준이다. 시공사 사진에서 측면 우편함과 출입문이 보인다. 인접동 사이의 서측 창과 옥상 장비 위치는 미확인이다.",
+    "rearEvidence": "시공사 사진에서 측면 우편함과 출입문이 보인다. 인접동 사이의 서측 창과 옥상 장비 위치는 미확인이다.",
+    "otherViews": [
+      [
+        "우버종합건설 준공실적에서 도로명 확인",
+        "2026-12-16 확인",
+        "https://uberhouse.co.kr/About"
+      ],
+      [
+        "시공사 외관 사진",
+        "촬영일 미확인",
+        "https://cdn.imweb.me/upload/S202411076e4c633f725ec/1f8ef20ec7466.jpg"
+      ],
+      [
+        "카카오 도로면 1층과 외장",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807980&pan=288&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성 위치 대조 링크",
+        "영상시점 미확인",
+        "https://map.naver.com/p?c=14135695.041,4496382.726,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조 링크",
+        "영상시점 미확인",
+        "https://map.kakao.com/?urlX=496262&urlY=1086234&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "네이버 정면 기존 관찰",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iV2rhJkW6DNhe7nW5Xk_tA,297,14,90,0,0,Float"
+      ],
+      [
+        "1층 102호 논술교습소 등록 주소 재게시",
+        "2026-12-16 확인",
+        "https://learns.academy/academies/BBWYZBDBI3/%ED%9D%A5%EB%AF%B8%EC%A7%84%EC%A7%84-nie-%EB%85%BC%EC%88%A0-%EA%B5%90%EC%8A%B5%EC%86%8C"
+      ],
+      [
+        "카카오 점포 저층",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807980&pan=288&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/1f8ef20ec7466.jpg",
+        "ordinal": 1,
+        "observed": "세로 판재·코너창과 필로티",
+        "sha256": "d9bfcbddc490c6a6ddb26b7c61cd0a3fa27472810c3476b334ccea2ad8139f74",
+        "bytes": 220123
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/ccbfdb5eadd40.jpg",
+        "ordinal": 2,
+        "observed": "상가 검정 격자와 측면",
+        "sha256": "0fd03c90e78aef5a39598a540f1be9976345a0c835449c90a60736136195d366",
+        "bytes": 234983
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/914e97a8d13c4.jpg",
+        "ordinal": 3,
+        "observed": "남쪽 창과 출입면",
+        "sha256": "fc29c5ed6c0ab7d62da1aa6d0c73f783f68233f3f345977d0b8dce43a915db23",
+        "bytes": 224866
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/e3b495d5a23f4.jpg",
+        "ordinal": 4,
+        "observed": "후퇴 유리문과 작은 창",
+        "sha256": "4743f48a2bbed3acb3a65f4bdeb45eaa4982f196b0dca59f12c287f0943660db",
+        "bytes": 187341
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/9a70b379d736e.jpg",
+        "ordinal": 5,
+        "observed": "도어 프레임과 차양",
+        "sha256": "4facd17edba3e0c47a10a7f17588b520dd72947f9a20ec762a91b1d1546428ac",
+        "bytes": 507551
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/0c72bb7ce73ac.jpg",
+        "ordinal": 6,
+        "observed": "우편함 여덟 칸",
+        "sha256": "2b12911dcec4ba0152301040a810e5d18be241ff0022958fc4312c06d4270d65",
+        "bytes": 171148
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/ea1c1833f92cb.jpg",
+        "ordinal": 7,
+        "observed": "기둥과 상가 경계",
+        "sha256": "90be7500d14f55558f746c280c902afe47f1a2d36f81f757fd94e67c58377423",
+        "bytes": 680281
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/05f03d3145cbf.jpg",
+        "ordinal": 8,
+        "observed": "주차열과 상층 도머형 채광창",
+        "sha256": "b4092254ea3edae9f0d8aa7ce0322485b7bf6a71279ea3b58284f1738d42e308",
+        "bytes": 240898
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/f053e5a9bbf4f.jpg",
+        "ordinal": 9,
+        "observed": "주차장 하부 기둥과 조명",
+        "sha256": "58d836ec2fbbae0e675d2ae092859f9ca281896d58ba1688bc6c921ea583905c",
+        "bytes": 258450
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/049d030d8d9d0.jpg",
+        "ordinal": 10,
+        "observed": "34 번호와 측벽",
+        "sha256": "5a3e182e3a14c7c95c7a8378563b6ec5717d25bad23e19d1c500cee94cc7a81d",
+        "bytes": 183534
+      }
+    ],
+    "obstacles": [],
+    "estimatesM": {
+      "panelPitch": 0.413,
+      "lowerOpening": 3.183
+    },
+    "groundFit": {
+      "basis": "지도 지표면에서 15cm 이하 간격으로 창 하단과 기둥을 맞췄다.",
+      "limits": "실제 포장고나 출입문 높이는 측량하지 않았다.",
+      "baseEmbedM": 0.012,
+      "sampleMaxSpacingM": 0.15
+    },
+    "gis": {
+      "register": "1000000000000003202024",
+      "height": 16.34,
+      "floors": 4,
+      "groundM": 49.1494,
+      "pnu": "4129010300108480001",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "uber-shop",
+          "Ground",
+          [
+            68,
+            -266,
+            -3.2
+          ],
+          [
+            59.7,
+            -260.6,
+            -2.5
+          ],
+          21,
+          [
+            0.87,
+            -0.46,
+            1.3
+          ]
+        ],
+        [
+          "uber-corner",
+          "Ground",
+          [
+            65,
+            -252,
+            -1.3
+          ],
+          [
+            58,
+            -256,
+            1.7
+          ],
+          17,
+          [
+            0.76,
+            0.43,
+            1.3
+          ]
+        ],
+        [
+          "uber-parking",
+          "Ground",
+          [
+            60,
+            -243,
+            0.3
+          ],
+          [
+            56,
+            -250,
+            0.4
+          ],
+          19,
+          [
+            0.42,
+            0.89,
+            1.3
+          ]
+        ],
+        [
+          "uber-open",
+          "Ground",
+          [
+            67,
+            -251,
+            -0.5
+          ],
+          [
+            62.28,
+            -255.8,
+            0
+          ],
+          21,
+          [
+            0.78,
+            0.72,
+            1.04
+          ]
+        ]
+      ],
+      "check": [
+        "34 번호와 반원 차양 및 글자 간섭",
+        "북쪽 필로티 기둥·동북 모서리 검은 창 연결",
+        "박공 채광창과 원래 지붕의 위치"
+      ]
+    }
+  },
+  "B_13174": {
+    "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=150876717&t=board",
+    "addressSource": "https://uberhouse.co.kr/About",
+    "date": "2025-02-13 시공사 게시 · 2026-06 카카오",
+    "scope": "visible",
+    "view": "6라길 33 북쪽 노출면과 서쪽, 두 벽 사이의 사선 모따기",
+    "sign": "",
+    "note": "갈현동 849와 대장명 민디모라, 시공사 주소·회색 가로 벽돌·4.726m 모따기를 대조했다. 도로에 보이는 1층 격자 유리, 얇은 처마, 밝은 절곡 홈통 두 개, 왼쪽 필로티, 2~4층 코너창과 사선부의 작은 고창을 구분했다. 최초 시점은 이웃 창과 겹쳐 대체 시점을 따랐다. 상호와 점포 문자는 판독하지 않았다.",
+    "limits": "대장 높이와 기존 기단·지붕을 유지했다. 창문·차양·표지 치수, 코너 깊이와 조명 위치는 추정이다. 박공선과 후퇴한 필로티는 외피 및 음영으로만 표현하며 실내 통행이 가능하지 않다. 상호는 촬영 당시 기준이다. 남측 후면 창과 문은 추정이다. 상부 출입부와 실외기는 위치 근거가 부족해 새로 배치하지 않았다.",
+    "rearEvidence": "남측 후면 창과 문은 추정이다. 상부 출입부와 실외기는 위치 근거가 부족해 새로 배치하지 않았다.",
+    "otherViews": [
+      [
+        "우버종합건설 준공실적에서 도로명 확인",
+        "2026-12-16 확인",
+        "https://uberhouse.co.kr/About"
+      ],
+      [
+        "시공사 외관 사진",
+        "촬영일 미확인",
+        "https://cdn.imweb.me/upload/S202411076e4c633f725ec/89f95640baf04.jpg"
+      ],
+      [
+        "카카오 도로면 1층과 외장",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807707&pan=214&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성 위치 대조 링크",
+        "영상시점 미확인",
+        "https://map.naver.com/p?c=14135724.887,4496369.123,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조 링크",
+        "영상시점 미확인",
+        "https://map.kakao.com/?urlX=496321&urlY=1086207&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "겹친 모서리 때문에 채택하지 않은 네이버 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=gv7s-lOT0Tne6uBCV3TGRQ,117,14,90,0,0,Float"
+      ],
+      [
+        "가림이 있는 카카오 최초 촬영점",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807980&pan=123&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/89f95640baf04.jpg",
+        "ordinal": 1,
+        "observed": "모따기 양면과 홈통",
+        "sha256": "aa26ee1bedbcc8ec3d89344b2fda36963f8dc4749d9a58ff288d4916224973e5",
+        "bytes": 2028071
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/8c5777d9e1640.jpg",
+        "ordinal": 2,
+        "observed": "상층 코너창·처마등",
+        "sha256": "fed5d0736021bd524d995e9a1ca9cf2abbe87d5cf6e187f1e498f7b88a2ea727",
+        "bytes": 3271024
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/9455a646c56f5.jpg",
+        "ordinal": 3,
+        "observed": "벽돌 마감과 줄눈",
+        "sha256": "0f27e73726937280e21c71255353de8929cabe459449b3373fe5736639558b05",
+        "bytes": 277004
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/e83314c583013.jpg",
+        "ordinal": 4,
+        "observed": "홈통과 세 층 코너창",
+        "sha256": "6efde88e0435e21a664ff56fbd7517dc4f1a435cbfab86a6c2c655b44451fcdf",
+        "bytes": 337220
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/d70f06cc6316d.jpg",
+        "ordinal": 6,
+        "observed": "지붕 출입부 마감 일부",
+        "sha256": "6aa983af8d6d52bd16d2ed18116f02fcfff7d43b86a00aca1cb747558c986762",
+        "bytes": 331149
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/f6d0ce9df35a4.jpg",
+        "ordinal": 7,
+        "observed": "상부 꺾인 창",
+        "sha256": "56b7298ccbdebd845d4ab97f45ab33787869935a99c796ad9a60cc7003382cbd",
+        "bytes": 1804805
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/bdab5e8d10c98.jpg",
+        "ordinal": 11,
+        "observed": "코너 고창",
+        "sha256": "680ca031b7fb92a9b8b95fe533b20e41342272442c41ce87b0e5f75b86dca3cf",
+        "bytes": 127445
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/05f098e22bea1.jpg",
+        "ordinal": 12,
+        "observed": "박공 다락창",
+        "sha256": "3b2abfba1ef00ec887ef16243f6fc23d48e0d23a12b75496cc7379e0f365dbb1",
+        "bytes": 63104
+      }
+    ],
+    "obstacles": [],
+    "estimatesM": {
+      "panelPitch": 0.093,
+      "lowerOpening": 3.636
+    },
+    "groundFit": {
+      "basis": "지도 지표면에서 15cm 이하 간격으로 창 하단과 기둥을 맞췄다.",
+      "limits": "실제 포장고나 출입문 높이는 측량하지 않았다.",
+      "baseEmbedM": 0.012,
+      "sampleMaxSpacingM": 0.15
+    },
+    "gis": {
+      "register": "1000000000000004909666",
+      "height": 17.016,
+      "floors": 4,
+      "groundM": 49.6626,
+      "pnu": "4129010300108490000",
+      "origin": [
+        198450,
+        534750
+      ],
+      "crs": "EPSG:5186",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "date": "2026-07-27",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ],
+      "registerExtractSHA256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "mindi-north",
+          "Ground",
+          [
+            82,
+            -251,
+            1.0
+          ],
+          [
+            82,
+            -263,
+            2.1
+          ],
+          22,
+          [
+            0.47,
+            0.88,
+            1.26
+          ]
+        ],
+        [
+          "mindi-bevel",
+          "Ground",
+          [
+            68,
+            -256,
+            -2.5
+          ],
+          [
+            75.2,
+            -261.7,
+            -0.61
+          ],
+          19,
+          [
+            -0.64,
+            0.71,
+            1.32
+          ]
+        ],
+        [
+          "mindi-west",
+          "Ground",
+          [
+            61,
+            -261,
+            -1.4
+          ],
+          [
+            71.1,
+            -265,
+            1
+          ],
+          21,
+          [
+            -0.93,
+            0.27,
+            1.19
+          ]
+        ]
+      ],
+      "check": [
+        "사선 코너 검정 격자창과 홈통 꺾임",
+        "서쪽 차양 끝과 도로 이격",
+        "동측 코너 창살과 박공 상단"
+      ]
+    }
+  }
+}

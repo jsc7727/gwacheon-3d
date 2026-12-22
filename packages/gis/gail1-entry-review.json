@@ -1,0 +1,742 @@
+{
+  "B_415": {
+    "view": "가일1로 4 동쪽 도형의 남면, 두 돌출창과 목제문 및 갈색 슁글 사면에 솟은 반원 지붕창 두 곳",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211805385&pan=55&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103930000",
+    "sign": "",
+    "note": "남측 두 벽 9→4(5.400m)·3→5(6.750m)의 하부 돌출창, 밝은 두 줄 턱돌, 네 칸 고창과 우측 두 칸 유리, 좌측 목제문을 보존했다. 카카오 2026년 6월 1211805385 55/−7에서 원화면을 두 번 확대해 처마 위의 반원 지붕창 두 곳을 확인했다. 이전 벽면의 잘못된 아치와 테두리를 제거해 처마 아래 벽돌을 드러냈다. 1211805382 65/−5는 수목, 1211805376은 앞동의 가림 때문에 해당 창을 확인할 수 없다.",
+    "limits": "대장 원문 110811062는 주택 및 부속사로 되어 있다. 같은 주소 두 도형에 동일하게 연계된 기존 2층·6.4m를 유지하고 어느 도형이 주동인지 새로 판정하지 않았다. 1층 목제문과 창호 위치·돌출 폭·부재의 색·줄눈과 하단 턱 높이는 거리 사진에 기초한 추정이다. 마당, 개폐와 실내는 구현하지 않았다. 헤이집 층별 개요 재게시상 A동 주택은 지상 1층 90.2㎡·2층 9.7㎡, B동 부속사는 1층 65.1㎡다. 시 새주소 도형 B_414·B_415 모두 2층이며 대응은 확정할 수 없다. 우측 큰 유리 두 칸 외 좁은 세로부의 세부 분할은 기존 추정이다. 두 지붕창의 정확한 중심·지름·처마와의 거리, 곡면의 뒤쪽 기울기와 줄눈 간격은 추정이다. 지붕 본체를 관통하지 않으며 실내 다락 구조는 확인하지 않았다.",
+    "roofPhoto": "대장 지붕은 아스팔트슁글이다. 6월 남서쪽 확대 화면에서 갈색 경사면 위에 반원형 돌출 지붕창 두 곳이 솟았다. 어두운 유리, 고동색 곡면 덮개, 측벽과 금속 테두리를 기존 지붕 삼각면 높이에 맞췄다. 남측 슁글 색 변화와 줄눈만 보완했으며 원래 처마 너비, 경사 지붕 본체와 용마루 및 서쪽 B_414는 유지했다.",
+    "rearEvidence": "카카오 2026년 6월 1211805362 157/−3에서 북쪽으로 보이는 상층 붉은 벽돌과 어두운 반원 유리를 관찰했다. 동일 주소의 주택·부속사 대응이 불명확해 후면에 반원창을 새로 배치하지 않았다. 1211802484 233/−2의 동쪽 시선은 수목으로 완전히 가렸다. 서쪽 B_414는 변경하지 않았다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰 보완 지점",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uKkapU1vuQKI9M7ad6xYGA,57,8,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 남쪽 두 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=55&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 남서쪽 원화면에서 두 번 확대 · 처마 위 반원 지붕창 두 곳",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805385&pan=55&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 남서 보조 시선 · 수목 가림으로 지붕창 미확인",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805382&pan=65&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "주소와 대장 재게시 자료",
+        "2026-12-16 대조",
+        "https://heyzip.kr/building/4129010300103930000"
+      ],
+      [
+        "과천시 새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "집품 대장 재게시 · 갈현동 393 주택과 부속사, 높이 6.4m",
+        "2026-12-16 자료 대조",
+        "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-393/9wrznd"
+      ],
+      [
+        "네이버 거리뷰 보완 시선",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=SauvXR5wvfQdx0qXi0ftwg,67,2,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 북면 상층 반원 유리, 동 귀속 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805362&pan=157&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 동면 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802484&pan=233&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 기단을 보존하고 저층 하단과 문틀은 원래 지형 삼각면 높이를 15cm 이하 간격으로 샘플링했다.",
+      "limits": "보도와 마당의 시공 표고 및 경계는 미측량이다. 기존 경사지붕과 층별 높이법은 바꾸지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "estimatesM": {
+      "headM": 3.08,
+      "shapedRevealDepth": 0.376,
+      "trimProjection": 0.493,
+      "atticRadius": 0.752,
+      "curveOuterRadius": 0.846,
+      "dormerSetback": 0.249,
+      "southShingleCourse": 0.177,
+      "southShingleWidth": 0.374
+    },
+    "obstacles": [],
+    "gis": {
+      "register": "110811062",
+      "height": 6.4,
+      "floors": 2,
+      "groundM": 58.523,
+      "pnu": "4129010300103930000",
+      "parcelCheck": "갈현동 393의 지적도 투영 약 897.15㎡와 대장 899㎡는 다르다. 기존 동측 도형 136.84㎡는 해당 필지 안쪽이다. 서쪽 건물과 대장 PK를 공유하므로 대장 건축면적 155.23㎡를 별동의 개별 면적으로 적용하지 않았다. 집품 대장 재게시 건축면적 155.22㎡와 종전 기록 155.23㎡의 0.01㎡ 차이는 미확인이다.",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "sha256": {
+        "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+        "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+        "generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8"
+      }
+    },
+    "addressRecord": {
+      "url": "https://heyzip.kr/building/4129010300103930000",
+      "bytes": 66645,
+      "sha256": "6a45a69b89ff80f91240260ee34bf80884862b76be0e309d1f791945c6b9d0dc"
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "두 창의 상부 네 칸과 하부 두 큰 창·좁은 창, 턱돌과 블라인드",
+        "벽돌 상부의 이전 아치·테두리 잔존 여부, 기존 처마 폭과 목제문·창호 및 지면 접지",
+        "서측 B_414와 기존 기단·높이·경사 지붕의 불변",
+        "북면은 위치와 가림만 확인한다. 주택과 부속사에 반원창을 대칭 복제하지 않는다.",
+        "반원창 두 곳이 처마 위로 솟고 덮개·측벽이 경사면에 닿는지, 갈색 슁글과 줄눈·금속 테두리의 가림을 확인한다."
+      ],
+      "views": [
+        [
+          "gail4-pair",
+          "Ground",
+          [
+            -289.97,
+            467.276,
+            4.287
+          ],
+          [
+            -283.87,
+            480.97,
+            6.36
+          ],
+          28,
+          [
+            -0.37,
+            -0.93,
+            1.26
+          ]
+        ],
+        [
+          "gail4-fanlight",
+          "Ground",
+          [
+            -288.232,
+            476.106,
+            4.6
+          ],
+          [
+            -287.073,
+            481.994,
+            6.18
+          ],
+          24,
+          [
+            -0.29,
+            -0.97,
+            1.43
+          ]
+        ],
+        [
+          "gail4-sill",
+          "Ground",
+          [
+            -281.993,
+            474.069,
+            4.671
+          ],
+          [
+            -280.816,
+            479.952,
+            5.27
+          ],
+          23,
+          [
+            0.2,
+            -0.94,
+            1.37
+          ]
+        ],
+        [
+          "gail4-rear-uncertain",
+          "Ground",
+          [
+            -278.56,
+            506.81,
+            5.7463
+          ],
+          [
+            -282.94,
+            491.08,
+            7.27
+          ],
+          24,
+          [
+            0.43,
+            0.9,
+            1.2
+          ]
+        ],
+        [
+          "gail4-dormers",
+          "Ground",
+          [
+            -287.72,
+            469.54,
+            7.76
+          ],
+          [
+            -283.61,
+            481.16,
+            8.94
+          ],
+          34,
+          [
+            -0.49,
+            -0.95,
+            1.35
+          ]
+        ],
+        [
+          "gail4-slope-return",
+          "Ground",
+          [
+            -291.68,
+            474.45,
+            12.79
+          ],
+          [
+            -283.56,
+            482.16,
+            9.12
+          ],
+          31,
+          [
+            -0.72,
+            -0.89,
+            1.22
+          ]
+        ]
+      ]
+    },
+    "siteDataCheck": {
+      "date": "2026-12-16",
+      "kind": "address, municipal footprint and street view",
+      "record": {
+        "address": "가일1로 4",
+        "areaM2": 136.83717,
+        "areaMapM2": 136.83936,
+        "differenceM2": 0.01168,
+        "register": "110811062",
+        "floors": 2,
+        "belowGround": 0,
+        "buildingCode": "01000",
+        "height": 6.4,
+        "groundM": 58.523,
+        "roof": "아스팔트슁글"
+      },
+      "overheadLinks": {
+        "naver": "https://map.naver.com/p?c=14135270.023,4497320.331,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495417&urlY=1088090&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "overheadOpened": false,
+      "noGeometryChange": false,
+      "newSurface": "two dormers on south roof, shingle relief on south pitch only"
+    }
+  },
+  "B_5662": {
+    "view": "가일1로 8 서측 5→23 벽의 현관·주차 음영·돌출 석재 창틀과 사다리꼴 상부, 기존 북면과 남면 23→21 유지",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "scope": "visible",
+    "url": "https://map.kakao.com/?panoid=1211805362&pan=101&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103940002",
+    "sign": "",
+    "note": "서면 길이 9.552m의 화면 왼쪽 약 20%에 회색 돌기둥 사이의 어두운 금속 현관과 가는 세로 유리를 두었다. 중앙은 짙은 분할 유리와 얇은 세로 리브·상부 음영으로 주차부 안쪽처럼 표현했다. 오른쪽 약 3/4 지점에 지지기둥을 두고 그 오른쪽 끝은 열린 필로티로 보여야 하므로 유리 분할을 넣지 않았다. 2·3층 오른쪽 돌출창 둘레와 중간 띠는 짙은 판석과 격자 줄눈으로 넓게 구분했다. 각 층 난간 여섯 줄, 왼쪽 검은 차양과 상단 네 줄 난간은 유지했다. 흰 박공 테두리는 꼭대기가 평평한 사다리꼴이며 아래에는 어두운 가로 다락창이 있다. 북측은 창 세 곳씩, 중앙부의 배수관, 하단의 금속 그릴과 주소판 바탕만 구현했다. 1211805369 69/−8과 1211805373 55/−7에서 남면을 확인해 서쪽부터 1층 왼쪽 필로티의 어두운 개구와 기둥, 오른쪽 청록·먹색 세로 유리 두 곳, 2층 앞쪽이 조금 더 넓은 가로창 네 곳, 3층 가로창과 환기구, 연회색 금속띠의 세로 이음과 작은 가로창 한 곳·좁은 세로창 두 곳을 회색 혼합 벽돌 위에 추가했다.",
+    "limits": "서쪽 창 크기와 기둥 간격, 개폐창과 지지대·배수관 치수, 색·표고·실제 시공선은 추정이다. 1층 사무소 94.7㎡·2층 95.4㎡·3층 95.7㎡는 대장 재게시 층별 면적이며 지상 지도 도형과 일치하지 않는다. 주차공간은 입면으로만 표현하고 지하 주차나 실제 보행 통과는 만들지 않았다. 이웃 건물의 상호는 제외하고 번호판 글자는 판독 보류했다. 집품 재게시 건축면적 131.53㎡와 시 도형 143.32㎡는 11.79㎡ 차이가 있다. 시 새주소의 지하 1층은 확인되나 외부 진입 위치와 실내 구조는 미확인이다. 남면의 창과 기둥 위치·폭·창틀 분할·구조와 높이·환기구 크기·금속판 이음 간격은 실화면의 상대 위치를 참고한 추정이다. 3층은 띠에 일부가 가려 가로창 3~4곳 중 구분 가능한 세 곳만 표현했다. 필로티는 기존 본체에 입면으로만 표현하고 통행을 추가하지 않았다. 1층 현관·기둥·유리의 상대 폭, 유리창 개수와 깊이, 차양 길이, 판석 규격·줄눈 두께 및 박공 폭은 거리 시점 비례에 따른 추정이다. 실제 내부를 관통하지 않고 후퇴감은 음영과 외장 깊이로 맞췄다. 15cm 이하 간격의 하단 보간은 현장 수준 측량이 아니다.",
+    "roofPhoto": "서측 평평한 정상부가 있는 박공 테두리와 어두운 가로 다락창, 남면 상부 금속띠와 개구 세 곳은 기존 입면 앞에만 표현했다. 대장 지붕은 철근콘크리트이며 실제 지붕과 설비 배치는 미확인이다. 기존 지붕·본체·옥상 경계와 대장 높이 11.1m를 유지했다.",
+    "rearEvidence": "6월 남쪽에서 1211805369와 1211805373 두 지점을 대조했다. 1211802484 260/−4에서 동측 후면은 수목으로 가려 이전 추정 입면을 유지했다. 북측은 기존 창과 배수관을 유지했다.",
+    "otherViews": [
+      [
+        "네이버 거리뷰 북서측",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=kbydRFuNX64WzogvTLBXEQ,126,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 북서 모서리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805359&pan=136&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 다른 시선 대조",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805359&pan=100&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "주소와 대장 재게시 자료",
+        "2026-12-16 대조",
+        "https://heyzip.kr/building/4129010300103940002"
+      ],
+      [
+        "과천시 새주소건물",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "과천시 연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "집품 대장 재게시 · 갈현동 394-2 건축면적 131.53㎡, 철근콘크리트 지붕",
+        "2026-12-16 자료 대조",
+        "https://zippoom.com/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B2%BD%EA%B8%B0-%EA%B3%BC%EC%B2%9C%EC%8B%9C-%EA%B0%88%ED%98%84%EB%8F%99-394-2/wv439o"
+      ],
+      [
+        "카카오 로드뷰 서측 정면 재대조",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805362&pan=101&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 남면 색상과 창호 위치 교차 대조",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805373&pan=55&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 남면 필로티·세로 유리와 상층 창·금속띠",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805369&pan=69&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 동측 후면 수목 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802484&pan=260&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 기단을 보존하고 저층 하단과 문틀은 원래 지형 삼각면 높이를 15cm 이하 간격으로 샘플링했다.",
+      "limits": "보도와 마당의 시공 표고 및 경계는 미측량이다. 기존 경사지붕과 층별 높이법은 바꾸지 않았다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "estimatesM": {
+      "boxProjection": 0.461,
+      "railProjection": 0.553,
+      "atticTop": 11.055,
+      "southSoffit": 3.134,
+      "southMetalBottom": 8.977,
+      "southMetalTop": 11.039,
+      "southProjection": 0.183,
+      "entryWidth": 1.910497,
+      "entryHead": 2.462,
+      "doorSlitWidth": 0.188,
+      "parkingPostWidth": 0.382099,
+      "rightOpeningWidth": 2.101547,
+      "stoneSideWidth": 0.518564,
+      "stoneBandHeight": 0.5,
+      "atticLightWidth": 1.754,
+      "atticLightHeight": 0.555,
+      "flatCrest": 1.643028
+    },
+    "obstacles": [],
+    "gis": {
+      "register": "11081100186614",
+      "height": 11.1,
+      "floors": 3,
+      "groundM": 59.8393,
+      "pnu": "4129010300103940002",
+      "parcelCheck": "갈현동 394-2의 대장 대지는 220㎡, 연속지적도 투영 217.16㎡다. 새주소 도형 143.318㎡ 중 135.110㎡만 해당 필지와 중첩되고 8.210㎡가 경계 밖이다. 지도를 임의로 잘라내지 않았다. 낮은 외장 일부도 지적선 바깥이며 현재 도로와는 별도다.",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "sha256": {
+        "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+        "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+        "generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8"
+      }
+    },
+    "addressRecord": {
+      "url": "https://heyzip.kr/building/4129010300103940002",
+      "bytes": 68271,
+      "sha256": "ea29cec9b156bc305f22e918bb4515acaa0a5f62bef93006f0bdcb580cde1e18"
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "서면 왼쪽 약 20% 현관과 가는 수직 유리, 가운데 창의 그늘과 얇은 리브, 우측 지지기둥과 창이 없는 주차부의 구분 및 하단 접지",
+        "오른쪽 59~97% 두 층 돌출 프레임과 폭 약 0.52m 판석·중간 띠, 층별 여섯 줄 난간과 왼쪽 차양, 정상부 40%가 평평한 사다리꼴 마감과 검은 다락창",
+        "북측 그릴·배수관·작은 방범창, 대장 높이와 기존 지붕 유지",
+        "남면 서쪽 어두운 주차 개구와 기둥, 동쪽 세로 유리창 둘의 색과 기단 접지",
+        "남면 2층 앞이 더 넓은 가로창 네 곳, 3층 가로창 세 곳과 환기구, 상단 세로이음 금속띠의 작은 창 세 곳",
+        "남·북면 기존 부품 보존과 중복 여부, 동측·기단·옥상 유지 및 서면 다락 테두리와 기존 상부의 겹침"
+      ],
+      "views": [
+        [
+          "gail8-west",
+          "Ground",
+          [
+            -304.723,
+            529.004,
+            5.795
+          ],
+          [
+            -289.962,
+            526.335,
+            10.146
+          ],
+          22,
+          [
+            -0.97,
+            0.18,
+            1.36
+          ]
+        ],
+        [
+          "gail8-door",
+          "Ground",
+          [
+            -298.425,
+            527.865,
+            5.729
+          ],
+          [
+            -289.962,
+            526.335,
+            6.473
+          ],
+          24,
+          [
+            -0.96,
+            0.24,
+            1.6
+          ]
+        ],
+        [
+          "gail8-north",
+          "Ground",
+          [
+            -281.895,
+            545.022,
+            6.557
+          ],
+          [
+            -284.412,
+            530.235,
+            10.613
+          ],
+          23,
+          [
+            0.17,
+            0.91,
+            1.32
+          ]
+        ],
+        [
+          "gail8-south",
+          "Ground",
+          [
+            -286.0,
+            501.4,
+            5.13
+          ],
+          [
+            -282.86,
+            520.285,
+            10.27
+          ],
+          28,
+          [
+            -0.54,
+            -0.95,
+            1.38
+          ]
+        ],
+        [
+          "gail8-south-strip",
+          "Ground",
+          [
+            -284.81,
+            508.04,
+            12.875
+          ],
+          [
+            -282.86,
+            520.285,
+            13.93
+          ],
+          24,
+          [
+            0.06,
+            -0.94,
+            1.11
+          ]
+        ],
+        [
+          "gail8-south-parking",
+          "Ground",
+          [
+            -293.8,
+            510.36,
+            5.2194
+          ],
+          [
+            -285.41,
+            520.72,
+            6.33
+          ],
+          25,
+          [
+            -0.71,
+            -0.92,
+            1.35
+          ]
+        ]
+      ]
+    },
+    "siteDataCheck": {
+      "date": "2026-12-16",
+      "kind": "address, municipal footprint, street view and numeric facade check",
+      "record": {
+        "address": "가일1로 8",
+        "areaM2": 143.31768,
+        "areaMapM2": 143.32,
+        "differenceM2": 0.00588,
+        "register": "11081100186614",
+        "floors": 3,
+        "belowGround": 1,
+        "buildingCode": "04402",
+        "height": 11.1,
+        "groundM": 59.8393,
+        "roof": "(철근)콘크리트"
+      },
+      "overheadLinks": {
+        "naver": "https://map.naver.com/p?c=14135270.906,4497369.444,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495419&urlY=1088187&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "overheadOpened": false,
+      "noGeometryChange": false,
+      "newSurface": "west facade only, existing r2 north and south preserved, no change to registered mass",
+      "southEdge": {
+        "indices": [
+          23,
+          21
+        ],
+        "xy": [
+          [
+            -290.812,
+            521.635
+          ],
+          [
+            -274.912,
+            518.935
+          ]
+        ],
+        "lengthM": 16.127616
+      },
+      "southNumeric": {
+        "sourceGeneratedGroups": 6391,
+        "addedGroups": 5063,
+        "preservedFrontAndNorth": true,
+        "triangles": {
+          "Facade": 10188,
+          "Detail": 1488,
+          "Glazing": 38
+        },
+        "addedTotal": 11714,
+        "boundsXYM": [
+          -290.83573568408457,
+          518.7557546615683,
+          -274.9183617585869,
+          521.5975363105437
+        ],
+        "wallLength": 16.127616,
+        "maxProjection": 0.183,
+        "maxWallZ": 11.039,
+        "minWallZ": -0.36507,
+        "gradeBase": 4.83931,
+        "baseContactPoints": 214,
+        "maxOverlapM": 0.02648,
+        "roadGapM": 6.422421,
+        "othersM": [
+          10.639596148812332,
+          "B_7650"
+        ],
+        "note": "원본 지형 삼각망에서 저층 하단 표고를 중첩 보간하고 가일1로 8의 기존 서면과 북면 생성 호출을 대조했다. 사본의 최종 Blender 렌더와 기존 메시의 삭제 범위는 별도 확인한다. r2 남면 작업 당시 기록이다. 이번 후보의 변경 범위와 검사는 westNumeric에 있다."
+      },
+      "westNumeric": {
+        "method": "공용 GLB 지형에 대한 수치 모의. 계단·문턱·부재는 서측 로컬 축에서 측정하고 차도·다른 건물과의 평면 거리는 후보 면의 볼록껍질에서 계산했다. 남·북면 생성 결과는 동일 지면과 r2 코드로 함께 대조했다.",
+        "reference": {
+          "north": {
+            "sourceGroups": 3647,
+            "candidateGroups": 3647,
+            "sourceSHA256": "136559ab9a9f65de66c8b847aa887a0c15fbe6a9924eaa6bac8bb8462d4c2052",
+            "candidateSHA256": "136559ab9a9f65de66c8b847aa887a0c15fbe6a9924eaa6bac8bb8462d4c2052"
+          },
+          "south": {
+            "sourceGroups": 5063,
+            "candidateGroups": 5063,
+            "sourceSHA256": "87ed94fb22745c4ba2798108e9ee353f3f72064daea76809deca013d5f4f97ad",
+            "candidateSHA256": "87ed94fb22745c4ba2798108e9ee353f3f72064daea76809deca013d5f4f97ad"
+          },
+          "west": {
+            "sourceGroups": 2744,
+            "candidateGroups": 2817,
+            "sourceSHA256": "c7ba7ff95837db5b46421273ec696d78b6a46fee7a4ca070c67c167c4551ecf7",
+            "candidateSHA256": "d39c79be23b365779d5cc7989d05e22a7ac15120c7088601f5f1fa81b0415852",
+            "triangles": {
+              "Facade": 5344,
+              "Detail": 2926,
+              "Glazing": 100
+            },
+            "total": 8370,
+            "minArea": 0.00012587691089316664,
+            "minZ": -0.36912351846694946,
+            "maxZ": 11.057999610900879,
+            "baseGrade": 4.8393,
+            "roadGapM": 2.17563,
+            "lowRoadGapM": 2.41352,
+            "nearest": [
+              6.5319,
+              "B_7650"
+            ],
+            "contacts": 2548,
+            "residualM": [
+              -0.022821,
+              -0.0219985
+            ],
+            "projection": [
+              0.01799,
+              0.58401
+            ],
+            "lowProjection": [
+              0.03198,
+              0.23001
+            ],
+            "dimensionsM": {
+              "width": 9.552486587271376,
+              "entry": 1.9104973174542754,
+              "shadeInside": 5.158342757126544,
+              "post": 0.38209946349085505,
+              "openRight": 2.101547049199703,
+              "stoneWidth": 3.629944903163123,
+              "stoneBorder": 0.5185635575947318,
+              "stoneCourse": 0.5,
+              "stoneOpeningWidth": 2.592817787973659,
+              "stoneOpeningHeight": 2.2584999999999997,
+              "gableWidth": 4.107569232526692,
+              "flatCrest": 1.6430276930106769
+            },
+            "existingPoleGap": 67.3062,
+            "existingStartGap": [
+              8.463117003521946,
+              "B_5662"
+            ],
+            "residentGap": 35.2191
+          }
+        },
+        "bodyModified": false,
+        "newWalkingObstacle": false,
+        "northAndSouthUnchanged": true,
+        "westEdgeXY": [
+          [
+            -289.112,
+            531.035
+          ],
+          [
+            -290.812,
+            521.635
+          ]
+        ],
+        "viewsCheckedForInterveningBuildings": 6
+      }
+    },
+    "westEvidence": {
+      "status": "관찰에 따른 보완 후보 · 렌더 전",
+      "date": "2026-12-16",
+      "views": [
+        {
+          "month": "2026-06",
+          "panoId": "1211805362",
+          "pan": 101,
+          "tilt": -17,
+          "url": "https://map.kakao.com/?panoid=1211805362&pan=101&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "month": "2026-04",
+          "panoId": "kbydRFuNX64WzogvTLBXEQ",
+          "pan": 126,
+          "tilt": 14,
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=kbydRFuNX64WzogvTLBXEQ,126,14,90,0,0,Float"
+        }
+      ],
+      "basis": "카카오·네이버 재대조. 기존 r2 gail8-west.png와의 현관 유리 면적·주차부 음영·석재 띠 폭·박공 윤곽의 차이를 보완했다.",
+      "baseSHA256": {
+        "sources/gail1_entry.py": "fdadb3cc25612eedc9acc80722e94eaaf2c3f26e418791ece44e7722976787a6",
+        "sources/gail1-entry-review.json": "81ac79e5311297cca1edbbf633194f650346072b8351dfadd4acaca44de429fc",
+        "renders/B_5662/gail8-west.png": "25fb2c7d8131ead593ff13752cee563f029902353989b6f8eb27c1bb36d8363a",
+        "renders/B_5662/gail8-door.png": "fc24303ea60adad435bfa2a685ebbb803fb53f9605b06974673a3e0f88895ae4"
+      },
+      "westFunctionFileSHA256": "ce43f35f7d0532caf079f1900d80dc71f72f61693076ecb29a2533fd6eb10c8f",
+      "estimatedFractions": {
+        "entry": [
+          0,
+          0.2
+        ],
+        "shadedGlass": [
+          0.2,
+          0.74
+        ],
+        "parkingPost": [
+          0.74,
+          0.78
+        ],
+        "rightParking": [
+          0.78,
+          1
+        ],
+        "stoneBox": [
+          0.59,
+          0.97
+        ],
+        "levelGableTop": 0.4
+      }
+    }
+  }
+}

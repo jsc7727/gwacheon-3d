@@ -1,0 +1,257 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "scope": "과천시 갈현고가교 하부공간의 공공 체육시설 및 보행 연결부 조사. 기존 2026년 4월 현장 사진과 방음터널 도면은 재수록하지 않았다.",
+  "baseline": [
+    "galhyeon-field-review.json",
+    "galhyeon-viaduct-sources.json",
+    "highway-review.json"
+  ],
+  "planningIllustration": {
+    "title": "제2경인연결고속도로 하부 체육시설 조성도",
+    "url": "https://www.gccity.go.kr/portal/img/content/03/img050111.png",
+    "sha256": "773bf58addabe4db4e62a118503236283da7176d453f6cf6d1b79f4359f81494",
+    "bytes": 683595,
+    "publisher": "과천시",
+    "published": null,
+    "parentRecord": "highway-review.json publicRecords[2]",
+    "imageSizePx": [
+      1000,
+      360
+    ],
+    "observed": "도면 왼쪽 보도 진입 표기에서 오른쪽으로 농구장·족구장·풋살장·다목적 운동장·게이트볼장 순이다. 경기장 앞뒤와 사이에 흰 원형 기호가 두 줄, 여섯 쌍으로 보인다. 맨 오른쪽 윗줄은 직사각형이 비스듬히 놓여 있다.",
+    "dimensionsAsPrintedM": {
+      "농구장": [
+        [
+          28,
+          15
+        ],
+        [
+          15.1,
+          14.2
+        ]
+      ],
+      "족구장": [
+        21,
+        6.5
+      ],
+      "풋살장": [
+        32.8,
+        22
+      ],
+      "다목적 운동장": [
+        37.8,
+        29.4
+      ],
+      "게이트볼장": [
+        20,
+        25
+      ]
+    },
+    "limits": "교각 번호와 범례, 좌표·북표시·축척이 없는 설명용 조성도다. 원형 기호와 P8~P11의 대응을 단정하지 않는다. 코트 치수를 그림의 축척으로 삼거나 위치를 역산하지 않는다."
+  },
+  "procurement": [
+    {
+      "bidNo": "R25BK01103991-000",
+      "title": "제2경인 연결고속도로 하부공간 체육시설 조성공사",
+      "issued": "2025-10-21",
+      "notice": "과천시공고 제2025-1041호",
+      "attachments": [
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R25BK01103991&bidPbancOrd=000&fileSeq=1&fileType=&prcmBsneSeCd=07",
+          "file": "공고문(제2경인 연결고속도로 하부공간 체육시설 조성공사).hwp",
+          "sha256": "e7c32122408f420974651b2be296c5dc166ef3802ede2ad78749c95db63887c5",
+          "bytes": 159232,
+          "fileSeq": 1,
+          "scope": "갈현동 74-3 일원, 체육시설 9,770㎡. 풋살 1면·족구 2면·게이트볼 1면·농구 2면 등을 기재했다. 설계서 열람 부서는 과천시 문화체육과다.",
+          "where": "1. 입찰에 부치는 사항 및 설계서 열람 안내"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R25BK01103991&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=07",
+          "file": "설계내역서(제2경인고속도로하부 체육시설조성사업_공고용).xlsx",
+          "sha256": "17627ecaaceabd989289263bb22c25cf8463c27ddc8c341a48f071abd1b10f15",
+          "bytes": 1116814,
+          "fileSeq": 2,
+          "scope": "원가계산서(조경)와 내역서 2개 시트. 인라인장 아크릴 포장재 1,042㎡, 게이트볼장 직선경계석 82m, 풋살 골대·골망 1조, 농구대 4대, 족구지주·네트 2조, 게이트볼 시설 1조. 수량을 평면 위치로 전환하지 않는다.",
+          "where": "내역서 184·204·217~220행"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R25BK01103991&bidPbancOrd=000&fileSeq=3&fileType=&prcmBsneSeCd=07",
+          "file": "심사결과서(제2경인연결고속도로 하부공간 체육시설 조성).hwpx",
+          "sha256": "7d5c4da7f0961bb593271aefab4c02c96ac96b217f00d521835723c99396a27e",
+          "bytes": 68472,
+          "fileSeq": 3,
+          "scope": "갈현동 74-3 일원과 농구장·풋살장·족구장·게이트볼장 등의 사업 범위만 확인된다.",
+          "where": "사업개요"
+        }
+      ]
+    },
+    {
+      "bidNo": "R26BK01735955-000",
+      "title": "과천갈현공공체육시설 화장실 및 음수대 설치공사",
+      "issued": "2026-09-17",
+      "notice": "과천시공고 제2026-954호",
+      "attachments": [
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01735955&bidPbancOrd=000&fileSeq=1&fileType=&prcmBsneSeCd=07",
+          "file": "공고문(과천갈현공공체육시설 화장실 및 음수대 설치공사).hwpx",
+          "sha256": "7f7bc4ff46e35a7e98fab59a23aaa89e54197c4eefee5dd06492cff2d2e18d71",
+          "bytes": 93219,
+          "fileSeq": 1,
+          "scope": "제2경인고속화도로 하부 과천갈현공공체육시설을 대상지로 명시한다.",
+          "where": "1. 견적에 부치는 사항 다. 공사위치"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01735955&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=07",
+          "file": "공고문(과천갈현공공체육시설 화장실 및 음수대 설치공사).pdf",
+          "sha256": "c5b1221cc7474fdb9c9632ea6670dbdf90a1d2779c5aca3c74e0391f74525ab0",
+          "bytes": 327215,
+          "fileSeq": 2,
+          "scope": "같은 공고의 PDF다. 설계서 열람 부서는 과천시 문화체육과다.",
+          "where": "첫 장 및 설계서 열람 안내"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01735955&bidPbancOrd=000&fileSeq=3&fileType=&prcmBsneSeCd=07",
+          "file": "설계서(공고).xlsb",
+          "sha256": "8c8a43ccd584dfc44c708ea5646c3c9c5d139a3a1fa29bdcef29094daa3ba0b0",
+          "bytes": 63711,
+          "fileSeq": 3,
+          "scope": "원가계산서·내역서 두 시트에 배치도나 교각별 좌표표는 없다.",
+          "where": "원가계산서·내역서"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01735955&bidPbancOrd=000&fileSeq=4&fileType=&prcmBsneSeCd=07",
+          "file": "시방서.hwpx",
+          "sha256": "eab3e8080734631f1e320d3b7d2d5b01e8677e272e2749d55aa12f67f49d958f",
+          "bytes": 130676,
+          "fileSeq": 4,
+          "scope": "갈현동 75-19번지 일원. 음수대 3개소와 화장실 1개소 설치 계획이다. 2026년 9월 설계서의 유일한 본문 그림은 시 상징 표식이다.",
+          "where": "Ⅰ. 현장설명서 2. 공사위치와 4. 공사개요"
+        }
+      ]
+    }
+  ],
+  "supplemental": [
+    {
+      "url": "https://www.gccity.go.kr/portal/tcm/contract/view.do?cntrctMngNo=0000002873&pbentCd=397&mId=0202070100",
+      "sha256": "59e38727fc4bbb2550480a54a1e4498d507f6984fc6463fba84d487768f9bc85",
+      "bytes": 269198,
+      "title": "과천시 맑은물사업소 신설 급수공사 갈현동 75-19(과천갈현공공체육시설)",
+      "date": "2026-09-17",
+      "scope": "계약 상세에서 후속 사업 지번과 체육시설 명칭을 교차 확인했다. 교각 위치는 없다."
+    },
+    {
+      "url": "https://www.gcuc.or.kr/fmcs/52?action=read&action-value=d7fa9985ae524eff771dc30372957e81&page=4",
+      "sha256": "2d4fab4435077e7dd7ef793a35cc822342fabf6d0f611a09312cf49064bb5fc9",
+      "bytes": 191478,
+      "title": "과천도시공사 4분기 과천갈현공공체육시설 정기대관 공고",
+      "date": "2026-08-01",
+      "scope": "갈현공공체육시설의 명칭과 대관 기록을 확인했다. 안내 본문에 교각별 측점은 없다."
+    }
+  ],
+  "spatialCheck": {
+    "crs": "EPSG:5186",
+    "axis": [
+      "easting_m",
+      "northing_m"
+    ],
+    "origin": [
+      198450,
+      534750
+    ],
+    "sourceRef": "highway-review.json sourceFiles.roadNames·roadAreas·parcels 원본 SHA-256 일치 확인",
+    "layers": {
+      "LP_PA_BBND": "4129010300100750019",
+      "TL_SPRD_RW": 581,
+      "TL_SPRD_MANAGE": 1591
+    },
+    "method": "과천시 연속지적도의 PNU로 필지를 찾고 같은 좌표계에서 새주소 실폭도로, 도로명 중심선과 각각 교차시켰다. 좌표는 지구 원점을 빼기 전 절대좌표다.",
+    "parcel": {
+      "pnu": "4129010300100750019",
+      "jibun": "75-19도",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              198323.05017,
+              534523.18925
+            ],
+            [
+              198323.2122,
+              534521.23127
+            ],
+            [
+              198287.56738,
+              534528.01065
+            ],
+            [
+              198262.08857,
+              534528.55823
+            ],
+            [
+              198264.77538,
+              534539.20619
+            ],
+            [
+              198269.74008,
+              534555.25514
+            ],
+            [
+              198273.49205,
+              534555.5282
+            ],
+            [
+              198316.34715,
+              534527.56611
+            ],
+            [
+              198323.05017,
+              534523.18925
+            ]
+          ]
+        ]
+      },
+      "areaM2": 889.29877,
+      "bounds": [
+        198262.08857,
+        534521.23127,
+        198323.2122,
+        534555.5282
+      ],
+      "centroid": [
+        198285.81386,
+        534536.46141
+      ],
+      "roadIntersectionM2": 788.66907,
+      "lineIntersectionM": 4.41245,
+      "lineSegments": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            198262.6781,
+            534530.89455
+          ],
+          [
+            198266.36235,
+            534528.46638
+          ]
+        ]
+      },
+      "distanceToCenterlineM": 0.0,
+      "scope": "75-19도 필지 경계와 제2경인고속도로 중심선의 교차 구간이다. 후속 부대시설 사업의 일원 표기를 대조했다. 중심선·필지 중심·교차 양끝은 교각이나 음수대·화장실의 실측점이 아니다."
+    }
+  },
+  "outcome": {
+    "status": "unresolved",
+    "pierCentresENU": {
+      "P8": null,
+      "P9": null,
+      "P10": null,
+      "P11": null
+    },
+    "reason": "입찰 2건의 공개 붙임 7개에서 교각 번호가 있는 배치도·평면 수치 좌표·측점 일람표를 확인하지 못했다. 조성도와 후속 지번을 기존 현장 사진에 지리적으로 고정할 기준점도 부족하다. 산책로 또는 운동장 면과 교각의 관계는 추가 설계도 확인 전이다.",
+    "areaCaution": "2025년 입찰 면적 9,770㎡와 시 사업 안내의 A·B구역 계획 면적 합계 10,334㎡는 일치하지 않는다. 사유를 확정하지 않았으며 두 면적은 교량 하부 전체나 시공 경계로 쓸 수 없다.",
+    "needed": "문화체육과 열람용 조경·토목 배치도 또는 준공 측량도에서 P8~P11 표찰과 지적 경계 또는 좌표가 함께 표기된 도면, 원설계 교량 일반도와 하천 산책로 접속부 종횡단도."
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "approved": false,
+  "scope": "갈현고가교 P5 추정 모형과 삼현로 계통의 시 차도면 기록 간섭 대조",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750,
+    55
+  ],
+  "units": "m, m²",
+  "pointOrder": "동·북 / 경도·위도",
+  "status": "일반차도 연결 근거 부족 · 공사장 관찰 · 공식 폐도 및 철거 시점 미확정",
+  "decision": "P5 양 기둥 아래를 일반 차량·보행 통로로 추가하지 않는다. 도면 중첩만으로 추정 교각 위치를 옮기거나 차도면 100551 전체를 삭제하지 않는다.",
+  "rationale": [
+    "두 지점 모두 시 차도면 100551 안 또는 가장자리와 겹친다. 삼현로 246의 과거 도로 형상이 남아 있을 가능성이 높다. 동일 면은 과천 아이플렉스 건물과도 겹쳐 현행 도로망으로 일괄 적용하기 어렵다.",
+    "기존 새주소 실폭 351은 건물과 겹쳐 지도에서 보류됐다. 현재 공용 지도의 차도면은 두 기둥과 겹치지 않는다. 북쪽 과천대로5길과 펜스 안쪽 작업 공간을 구분한다.",
+    "2026년 6월 세 시점 모두 울타리 안쪽 흙·쇄석과 공사 공간을 지지한다. 공사용 차량은 일반 도로 개방의 근거가 아니다. 이후 포장 및 출입 여부, 행정상 도로 폐지나 물리적 철거 시점은 미확인이다."
+  ],
+  "study": {
+    "revision": "galhyeon-line/r3",
+    "glbSHA256": "593997d7358e62b57b8444de03ae39a011530245a67e0c89d5a297b17d012c07",
+    "inspectionSHA256": "67c1daf914b4c1326546311dee90c7d80f489fb551a99430ad0446c62fef0bdb",
+    "method": "검토 GLB의 P5 Column/Pour 부품에서 월드 축 변환 후 최저점 64각형을 측정했다. 중심선 간격 조정 전 사진 후보와 r3 모형 중심을 구분한다.",
+    "precision": "XY는 도형 대조를 위해 소수점 아래 다섯 자리까지 기록했다. 이는 현장 측량 정밀도가 아니다. 기둥 몸체와 기단 반경은 모형값이고, 시선 민감도는 오차 범위의 확률 추정치가 아니다.",
+    "P5centreXY": [
+      198173.978,
+      534591.1601
+    ],
+    "piers": [
+      {
+        "part": "P5_Left_Column",
+        "xy5186": [
+          198177.12969,
+          534598.47758
+        ],
+        "local": [
+          -272.87031,
+          -151.52242
+        ],
+        "lonLat": [
+          126.97940971,
+          37.41074705
+        ],
+        "shaftRadiusM": 1.01,
+        "baseRadiusM": 1.024,
+        "areaM2": 3.28891,
+        "photoRayCandidateXY": [
+          198176.955,
+          534598.0721
+        ],
+        "fromRayCandidateM": 0.44151,
+        "oneCameraOneDegreeSensitivityM": 1.22681,
+        "RDL_RDAR_AS": {
+          "ftrIdn": 100551,
+          "overlapM2": 0.33179,
+          "fraction": 0.1008809,
+          "gapM": 0.0,
+          "centreInside": false,
+          "nearestBoundaryXY": [
+            198177.63997,
+            534597.99689
+          ],
+          "signedCentreToBoundaryM": 0.70103,
+          "requiredShiftLowerBoundM": 0.32174,
+          "radiusScenarios": [
+            {
+              "radiusM": 0.7,
+              "overlapM2": 0.0
+            },
+            {
+              "radiusM": 1.01,
+              "overlapM2": 0.31
+            },
+            {
+              "radiusM": 1.024,
+              "overlapM2": 0.33307
+            },
+            {
+              "radiusM": 1.15,
+              "overlapM2": 0.57122
+            }
+          ]
+        },
+        "TL_SPRD_RW_351": {
+          "overlapM2": 0.0,
+          "fraction": 0.0,
+          "gapM": 0.953
+        },
+        "rawRayPositionBaseOverlapM2": 0.57554,
+        "mapLayerComparison": {
+          "Roads": {
+            "overlapM2": 0.0,
+            "fraction": 0.0,
+            "gapM": 12.12496
+          },
+          "RoadWidths": {
+            "overlapM2": 0.0,
+            "fraction": 0.0,
+            "gapM": 269.17567
+          },
+          "Garden_Walk": {
+            "overlapM2": 0.0,
+            "fraction": 0.0,
+            "gapM": 9.92507
+          },
+          "Highway_Cover": {
+            "overlapM2": 3.28891,
+            "fraction": 1.0,
+            "gapM": 0.0
+          }
+        },
+        "mapRoadCandidates": [
+          {
+            "rwSn": 563,
+            "operation": "20191029103317",
+            "dominantRoad": "삼현로",
+            "dominantSegment": 343,
+            "axisOverlapM": 225.21197,
+            "nearestXY": [
+              198164.01288,
+              534599.39666
+            ],
+            "gapM": 12.12513
+          },
+          {
+            "rwSn": 659,
+            "operation": "20210917153913",
+            "dominantRoad": "과천대로5길",
+            "dominantSegment": 1635,
+            "axisOverlapM": 337.26522,
+            "nearestXY": [
+              198187.40804,
+              534614.3995
+            ],
+            "gapM": 17.92732
+          }
+        ],
+        "parcels": [
+          {
+            "pnu": "4129010300103180005",
+            "lot": "318-5도",
+            "overlapM2": 2.55201
+          },
+          {
+            "pnu": "4129010300103190027",
+            "lot": "319-27 도",
+            "overlapM2": 0.7369
+          }
+        ]
+      },
+      {
+        "part": "P5_Right_Column",
+        "xy5186": [
+          198170.8263,
+          534583.84261
+        ],
+        "local": [
+          -279.1737,
+          -166.15739
+        ],
+        "lonLat": [
+          126.97933855,
+          37.41061518
+        ],
+        "shaftRadiusM": 1.01,
+        "baseRadiusM": 1.024,
+        "areaM2": 3.28891,
+        "photoRayCandidateXY": [
+          198171.0009,
+          534584.2481
+        ],
+        "fromRayCandidateM": 0.44148,
+        "oneCameraOneDegreeSensitivityM": 2.00209,
+        "RDL_RDAR_AS": {
+          "ftrIdn": 100551,
+          "overlapM2": 3.28891,
+          "fraction": 1.0,
+          "gapM": 0.0,
+          "centreInside": true,
+          "nearestBoundaryXY": [
+            198174.60844,
+            534579.91472
+          ],
+          "signedCentreToBoundaryM": -5.45279,
+          "requiredShiftLowerBoundM": 6.47556,
+          "radiusScenarios": [
+            {
+              "radiusM": 0.7,
+              "overlapM2": 1.53923
+            },
+            {
+              "radiusM": 1.01,
+              "overlapM2": 3.20442
+            },
+            {
+              "radiusM": 1.024,
+              "overlapM2": 3.29387
+            },
+            {
+              "radiusM": 1.15,
+              "overlapM2": 4.15434
+            }
+          ]
+        },
+        "TL_SPRD_RW_351": {
+          "overlapM2": 3.28891,
+          "fraction": 1.0,
+          "gapM": 0.0
+        },
+        "rawRayPositionBaseOverlapM2": 3.28891,
+        "mapLayerComparison": {
+          "Roads": {
+            "overlapM2": 0.0,
+            "fraction": 0.0,
+            "gapM": 6.85999
+          },
+          "RoadWidths": {
+            "overlapM2": 0.0,
+            "fraction": 0.0,
+            "gapM": 285.02364
+          },
+          "Garden_Walk": {
+            "overlapM2": 0.0,
+            "fraction": 0.0,
+            "gapM": 4.65968
+          },
+          "Highway_Cover": {
+            "overlapM2": 3.28891,
+            "fraction": 1.0,
+            "gapM": 0.0
+          }
+        },
+        "mapRoadCandidates": [
+          {
+            "rwSn": 563,
+            "operation": "20191029103317",
+            "dominantRoad": "삼현로",
+            "dominantSegment": 343,
+            "axisOverlapM": 225.21197,
+            "nearestXY": [
+              198162.96164,
+              534584.39368
+            ],
+            "gapM": 6.8601
+          },
+          {
+            "rwSn": 659,
+            "operation": "20210917153913",
+            "dominantRoad": "과천대로5길",
+            "dominantSegment": 1635,
+            "axisOverlapM": 337.26522,
+            "nearestXY": [
+              198189.62735,
+              534612.96683
+            ],
+            "gapM": 33.64155
+          }
+        ],
+        "parcels": [
+          {
+            "pnu": "4129010300106090086",
+            "lot": "609-86 도",
+            "overlapM2": 3.26431
+          },
+          {
+            "pnu": "4129010300103180010",
+            "lot": "318-10 도",
+            "overlapM2": 0.0246
+          }
+        ]
+      }
+    ],
+    "sensitivityNote": "signedCentreToBoundaryM이 양수면 차도면 밖이다. requiredShiftLowerBoundM은 기단 내접원의 경계 접촉을 해소하려면 필요한 중심 이동량의 수학적 하한이다. 실제 이동 제안이 아니다. radiusScenarios는 가상 반경별 중첩으로, 실제 충돌은 r3 메시로 계산했다."
+  },
+  "uncertainty": "왼쪽 기단의 도면 중첩은 한 카메라 1도 변화의 민감도 안에서 달라질 수 있다. 오른쪽은 이 시나리오의 최대 변위보다 차도면 경계까지의 거리가 더 크다. 이는 시나리오 비교이며 실제 위치의 허용오차나 확률 범위를 정하지 않는다.",
+  "sourceLayers": {
+    "RDL_RDAR_AS": {
+      "ftrIdn": 100551,
+      "rdlIdn": 200898,
+      "ftrCde": "AD004",
+      "lodYmd": null,
+      "areaM2": 1668.7297,
+      "bounds": [
+        198135.58,
+        534548.67,
+        198247.2,
+        534685.26
+      ],
+      "overlapWith351M2": 1081.70841,
+      "overlapWithMappedStreetM2": 370.0022
+    },
+    "TL_SPRD_MANAGE": {
+      "rdsManNo": 246,
+      "road": "삼현로",
+      "code": "3012036",
+      "operation": "20150403213642",
+      "movementDate": "20141030",
+      "within100551M": 163.29773,
+      "within351M": 588.14674
+    },
+    "TL_SPRD_RW": {
+      "rwSn": 351,
+      "rdsManNo": 0,
+      "operation": "20140103000000",
+      "mapHold": {
+        "id": 351,
+        "date": "20140103",
+        "overlap": 309.26
+      },
+      "selectionRule": "prepare.py의 2021-09-01 이전·건물 중첩 1㎡ 초과 제외 규칙이다. 현장 폐도 확인 규칙은 아니다."
+    },
+    "TL_SPBD_BULD": {
+      "id": "B_13171",
+      "name": "과천 아이플렉스",
+      "address": "과천대로5길 6",
+      "operation": "20250627142356",
+      "overlapWith100551M2": 430.87076,
+      "overlapWith351M2": 309.2595,
+      "nearestP5M": 47.48622
+    },
+    "facilityCheck": {
+      "url": "https://www.data.go.kr/data/15129902/fileData.do",
+      "sha256": "92f0bf5338faafe8d7bb208f8275fa1af28029653d735a786cb3c5ed005aec24",
+      "portalUpdated": "2026-01-21",
+      "folderSuffix": "20250114",
+      "RDL_RSMN_AS": {
+        "ftrIdn": 500204,
+        "rdlIdn": 500204,
+        "lodYmd": null,
+        "widthAttributeM": 10.42,
+        "areaM2": 1668.7297,
+        "symmetricDifferenceTo100551M2": 0.0
+      },
+      "RDL_CTLR_LS": {
+        "secIdn": 500268,
+        "rdnCde": "3012036",
+        "lodYmd": null,
+        "lengthM": 110.47977,
+        "inside100551M": 110.47977,
+        "inside351M": 110.47977,
+        "distanceToP5CentresM": [
+          6.07789,
+          0.59477
+        ]
+      },
+      "limits": "도로면 500204의 도형과 차도면 100551은 일치하지만 RDL_IDN이 다르다. 두 자료를 독립 측량값으로 중복 집계하지 않았다. 도로명은 도로 중심선의 코드와 실제 중첩을 근거로 연결했다."
+    },
+    "dateLimits": "원본의 OPERT_DE는 자료 처리일이다. 100551의 LOD_YMD는 비어 있어 2014년 실폭 351이나 2015년 도로명 246의 날짜를 차도면의 관측일로 대신 쓸 수 없다. 도로 지목만으로 통행 여부를 정할 수 없다."
+  },
+  "localContext": {
+    "diagnosticRadiusM": 30,
+    "inside100551M2": 641.30959,
+    "alsoMappedStreetM2": 136.43788,
+    "referenceOnly": "30m는 두 기둥 주변을 요약하는 범위이며 차단·폐도 범위가 아니다.",
+    "road": "과천대로5길",
+    "roadId": 1635,
+    "roadDate": "20210917153905",
+    "distanceToAxisM": [
+      28.95123,
+      44.66546
+    ]
+  },
+  "screenReview": {
+    "provider": "카카오 로드뷰",
+    "date": "2026-06",
+    "basis": "주 작업자가 실제 영상에서 대조한 기록이다. 촬영점은 지도 링크의 좌표이며 기둥 시선 각도는 r3에서 역산했다. 영상 원본과 지도 캡처는 배포하지 않는다.",
+    "views": [
+      {
+        "panoId": "1211803794",
+        "month": "2026-06",
+        "cameraXY": [
+          198198.0,
+          534620.8
+        ],
+        "pan": 222,
+        "tilt": 7,
+        "url": "https://map.kakao.com/?panoid=1211803794&pan=222&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "P4와 P6 사이 두 기둥이 녹색 울타리 뒤 흙과 자재가 있는 곳에 보인다.",
+        "rays": [
+          {
+            "side": "Left",
+            "rangeM": 30.55913,
+            "bearingDeg": 223.07448,
+            "offsetDeg": 1.07448
+          },
+          {
+            "side": "Right",
+            "rangeM": 45.8722,
+            "bearingDeg": 216.32597,
+            "offsetDeg": -5.67403
+          }
+        ]
+      },
+      {
+        "panoId": "1211803806",
+        "month": "2026-06",
+        "cameraXY": [
+          198170.8,
+          534631.6
+        ],
+        "pan": 170,
+        "tilt": 6,
+        "url": "https://map.kakao.com/?panoid=1211803806&pan=170&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "기둥 두 개와 흙바닥 공사로, 흰 가림막과 쇄석·토사 적치, 공사용 차량이 보인다. 펜스 바깥 과천대로5길은 수목과 보도를 따라 차로가 구분된다.",
+        "rays": [
+          {
+            "side": "Left",
+            "rangeM": 33.7218,
+            "bearingDeg": 169.18122,
+            "offsetDeg": -0.81878
+          },
+          {
+            "side": "Right",
+            "rangeM": 47.7574,
+            "bearingDeg": 179.96844,
+            "offsetDeg": 9.96844
+          }
+        ]
+      },
+      {
+        "panoId": "1211803790",
+        "month": "2026-06",
+        "cameraXY": [
+          198206.4,
+          534615.6
+        ],
+        "pan": 239,
+        "tilt": 6,
+        "url": "https://map.kakao.com/?panoid=1211803790&pan=239&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "observed": "P5 표찰과 기둥 한 쌍, 앞쪽 울타리·적치물·녹지를 확인했다. 기둥 주변에서 차선이나 일반 차량용 포장면은 식별되지 않는다.",
+        "rays": [
+          {
+            "side": "Left",
+            "rangeM": 33.91059,
+            "bearingDeg": 239.6734,
+            "offsetDeg": 0.6734
+          },
+          {
+            "side": "Right",
+            "rangeM": 47.68668,
+            "bearingDeg": 228.24404,
+            "offsetDeg": -10.75596
+          }
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "panoId": "1180281989",
+        "date": "2024-03",
+        "reason": "상부 주행면이므로 하부 통행 판독에 쓰지 않았다."
+      },
+      {
+        "panoId": "1180280951",
+        "date": "2024-03",
+        "reason": "상부 주행면이므로 하부 통행 판독에 쓰지 않았다."
+      }
+    ]
+  },
+  "closureNotice": {
+    "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=325&mId=0301140000",
+    "date": "2024-05-13",
+    "publisher": "과천시",
+    "pageSnapshotSHA256": "4a95833ed20fd6c9bdd1c4e7bdd1fbde39d89a7d50a60481e1a262b15de3d9b8",
+    "road": "과천대로1길",
+    "roadId": 1631,
+    "distanceFromP5CentresToRoadAxisM": [
+      352.32644,
+      336.69261
+    ],
+    "distanceFrom100551ToRoadAxisM": 295.63669,
+    "limits": "과천대로1길 안양 동편마을 방면 개통과 대체로였던 삼현로 일부 폐쇄를 발표했다. 해당 내용에 P5, 갈현고가교 하부, 100551 또는 해당 지점의 경계 좌표가 없어 P5 폐도·철거일의 직접 근거로 쓰지 않았다."
+  },
+  "publicInputs": {
+    "15129912": {
+      "date": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1"
+    },
+    "15145195": {
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+    },
+    "15145144": {
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+    },
+    "15146680": {
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+    },
+    "15144894": {
+      "date": "2026-07-27",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    }
+  },
+  "layerDatesNote": "도로시설물 15129902의 포털 수정일은 2026년 1월 21일이다. ZIP 내부 폴더명은 20250114로 끝나며 이를 개별 도형의 측량일로 사용하지 않았다.",
+  "inputSHA256": {
+    "galhyeon-profile.json": "346111809b5a57cfc15b282189365960cb3ce3920295035f79191f08701098e7",
+    "galhyeon-west.json": "e4c45ad346d2cbc88180a9416c6fcc8ff09e3243f193ef61ce14e05566d93091",
+    "galhyeon-baselines.json": "71283663d72fa321b6422b79880e0d7aba2653d4ea52cafd669042c888a83482",
+    "galhyeon-viewpoints.json": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25"
+  },
+  "verificationRequired": "P5 두 기둥의 실측 중심과 기단 반경, 도로 대장 변경·폐지 원문, 공사 완료 뒤의 양방향 지상 영상 또는 현장 측량을 대조한다."
+}

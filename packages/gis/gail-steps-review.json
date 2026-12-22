@@ -1,0 +1,1314 @@
+{
+  "B_459": {
+    "view": "가일로 22의 평처마 왼쪽 날개, 중앙 통유리와 오른쪽 박공, 흰 돌출 발코니와 상가 · 후면 박공과 외부 홈통 및 상층 창",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805504&pan=70&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103570007",
+    "sign": "과천정보부동산",
+    "note": "갈현동 357-7의 새주소 외곽선 16→15→17→11→10→9를 사용했다. 붉은 벽돌 왼쪽 14.223m 날개에 평처마와 흰 슬래브, 검은 꼬임 난간·미색 대나무 가리개, 큰 창 두 열과 오른쪽 짧은 창을 배치했다. 저층 왼편은 필로티 그림자와 기둥으로 표현하고 오른편에는 분홍 차양과 노란 과천정보부동산 글자를 넣었다. 오목한 중앙부 3.285m 폭에는 어두운 수직 통유리, 오른쪽 10.468m 날개에는 박공 하나의 흰 경사선과 원형 구멍, 같은 폭의 발코니 두 개와 세 칸 유리, 아래에는 낮은 밝은 단을 뒀다. 정면 오른쪽 10→9의 박공에는 기존 원형 개구 아래 작은 삼각창을 넣었다. 흰 돌출 슬래브 하단에 둥근 매립등 두 개, 검은 난간 윗면에 짙은 갈색 손잡이를 표현했다. 후면 오른쪽 날개의 4→3에는 붉은 벽돌, 경사선과 어두운 원형 환기창, 검은 세로 홈통과 상층 단창 한 곳을 두었다.",
+    "limits": "2024년 101호 명부의 정식 사무소명과 2026년 영상의 표기 중 영상에 보이는 글자만 사용했다. 전신주에 가린 중앙 금색 글씨는 읽지 못했다. 대장 재게시의 1층 사무소·휴게음식점·계단실은 현행 점포별 위치를 보장하지 않는다. 빈 주차공간 깊이, 난간 꼬임·피치, 가리개 틈, 창 분할과 단 치수는 근사값이다. 실내 동선이나 차량 통과는 열지 않았다. 중앙 금색 건물명은 확대해도 첫 글자를 확정하지 못해 제외했다. 작은 삼각창과 전면 원형 개구 간 간격, 매립등 위치·지름, 후면 단창·홈통 위치와 환기창 크기는 추정했다. 실제 후면의 모든 개구부를 확인한 것은 아니다.",
+    "rearEvidence": "6월 카카오 1211802012 211°/−15° 및 1211802007 252°/−14°에서 보인 후면 4→3의 박공·검은 원형 환기창·상층 검은 단창과 세로 홈통을 반영했다. 뒤편의 약 절반은 수목에 가려 기존 저층 창 추정을 보존했다. 별도 22→21 면은 1211802012와 1211802007의 수평 시선 각 21개가 B_896 또는 자벽에 걸렸다. 해당 면과 나머지 짧은 측면은 미확인이다.",
+    "gis": {
+      "register": "110811162",
+      "pnu": "4129010300103570007",
+      "floors": 3,
+      "height": 12.4,
+      "groundM": 60.3879,
+      "areaM2": 247.183,
+      "registeredLotM2": 474.0,
+      "cadastralLotM2": 477.086463,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        16,
+        15,
+        17,
+        11,
+        10,
+        9
+      ],
+      "wallChain": [
+        [
+          -6.648,
+          503.616
+        ],
+        [
+          2.238,
+          492.51
+        ],
+        [
+          3.682,
+          493.458
+        ],
+        [
+          5.846,
+          490.987
+        ],
+        [
+          5.279,
+          490.452
+        ],
+        [
+          11.936,
+          482.374
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 건물 기단의 모형상 차이를 따라 외장 하단을 내렸다. 실제 문턱 높이와 경사 실측값은 없다.",
+      "relativeRangeM": [
+        -0.42278,
+        -0.29023
+      ],
+      "basis": "표고 60.3879m 기단은 고정했다. 1층 상가 하단과 기둥은 지형을 따라 내렸고 오른쪽 출입창은 밝은 단 위에 두었다."
+    },
+    "otherViews": [
+      [
+        "도로 쪽 입면 70° / -10°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805504&pan=70&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로 쪽 입면 49° / 1°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805504&pan=49&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ZNZh6AANUvaEGk50I74jAQ,52,14,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300103570007"
+      ],
+      [
+        "네이버 위성지도 위치 대조용",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135636.821,4497330.752,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조용",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496146&urlY=1088110&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 공인중개사사무소 명부 재게시 · 101호 주소 이력",
+        "2024-12-09",
+        "https://frea.purpleo.co.kr/view/48003"
+      ],
+      [
+        "도로명·지번 보조 자료",
+        "2026-12-16 조회",
+        "https://findby.co.kr/details/13840-412903195002-st-652b1f918c641f9e38941d73"
+      ],
+      [
+        "카카오 뒤 박공과 검은 원형 환기창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802012&pan=211&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 후면 벽돌·단창·세로 홈통",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802007&pan=252&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 전면 박공 원형과 삼각창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805507&pan=58&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 슬래브 밑 등과 중앙 글씨 판독 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805507&pan=24&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 발코니·난간과 상부 확대",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805507&pan=31&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [
+      [
+        [
+          6.05345,
+          489.43676
+        ],
+        [
+          11.06966,
+          483.34979
+        ],
+        [
+          10.70464,
+          483.04898
+        ],
+        [
+          5.68843,
+          489.13595
+        ]
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail22-front",
+          "Ground",
+          [
+            -14.45,
+            475.71,
+            8.5
+          ],
+          [
+            3.64,
+            491.72,
+            10.84
+          ],
+          21,
+          [
+            -0.93,
+            -0.55,
+            1.29
+          ]
+        ],
+        [
+          "gail22-walk",
+          "Ground",
+          [
+            -0.5,
+            487.61,
+            6.58
+          ],
+          [
+            4.64,
+            492.12,
+            7.21
+          ],
+          24,
+          [
+            -0.8,
+            -0.55,
+            1.24
+          ]
+        ],
+        [
+          "gail22-rail",
+          "Ground",
+          [
+            -12.36,
+            489.94,
+            11.8
+          ],
+          [
+            -2.33,
+            497.96,
+            11.99
+          ],
+          24,
+          [
+            -0.72,
+            -0.67,
+            1.31
+          ]
+        ],
+        [
+          "gail22-east",
+          "Ground",
+          [
+            -1.42,
+            478.15,
+            6.3
+          ],
+          [
+            8.48,
+            486.31,
+            8.49
+          ],
+          25,
+          [
+            -0.93,
+            -0.57,
+            1.28
+          ]
+        ],
+        [
+          "gail22-back",
+          "Ground",
+          [
+            26.4,
+            507.2,
+            8.13
+          ],
+          [
+            18.861,
+            494.86,
+            12.91
+          ],
+          29,
+          [
+            0.84,
+            0.63,
+            1.25
+          ]
+        ],
+        [
+          "gail22-back-angle",
+          "Ground",
+          [
+            32.4,
+            499.2,
+            8.416
+          ],
+          [
+            18.928,
+            495.035,
+            13.739
+          ],
+          32,
+          [
+            0.91,
+            0.33,
+            1.15
+          ]
+        ],
+        [
+          "gail22-attic",
+          "Ground",
+          [
+            -0.4,
+            480.8,
+            6.502
+          ],
+          [
+            8.496,
+            486.13,
+            13.896
+          ],
+          20,
+          [
+            -0.78,
+            -0.64,
+            1.27
+          ]
+        ]
+      ],
+      "check": [
+        "노랑 상호의 위치와 판독, 중앙 금색 글자 제외",
+        "왼쪽 평처마·대나무발과 두 층의 난간 꼬임, 양 날개 사이 통유리",
+        "박공의 구멍과 경사선, 원몸체 및 평지붕 간섭",
+        "오른쪽 출입 단 접지와 측면 가일로 18 도형의 이격",
+        "후면 4→3 상층 단창 한 곳과 둥근 환기창·홈통의 분리, 저층 추정과 수목 가림 구분",
+        "전면 박공의 작은 삼각창과 기둥 사이 슬래브 아랫면 둥근 등 두 개"
+      ]
+    },
+    "addressHistorySHA256": "e0370406d2e0666bede77edbe4158282fdb90bb6ab6b36add28dc380c25e2020",
+    "roofPhoto": "정면 1211805507 58°/−34°와 후면 1211802012 211°/−15°에서 오른쪽 박공과 원형 구멍을 재대조했다. 오른쪽의 앞뒤 박공 마감은 대장 높이 12.4m 이내에 맞추고 기존 평지붕과 왼쪽 평처마를 보존했다. 박공 사이의 실제 경사판과 용마루, 설비는 미확인이다.",
+    "estimatesM": {
+      "balconyDepths": [
+        0.903,
+        0.829
+      ],
+      "awningProjection": 0.851,
+      "roundOpeningRadius": 0.306,
+      "stepProjection": 0.521,
+      "stepTopRelativeToPlinth": -0.14,
+      "rearWindowWidth": 1.113,
+      "rearWindowHeight": 1.49,
+      "rearDownpipeWidth": 0.104,
+      "rearDownpipeFromEnd": 0.318,
+      "atticOpeningWidth": 1.026,
+      "soffitLightDiameter": 0.21
+    },
+    "obstacleKinds": [
+      "입구 앞 단"
+    ],
+    "obstacleBasis": "세 칸 입구 앞 단의 바깥쪽 마감까지 포함한 투영 경계. 문이나 측량된 보행 목적지로 등록하지 않았다.",
+    "followUp": {
+      "asOf": "2026-12-16",
+      "publicRecords": {
+        "address": "가일로 22",
+        "date": 2007,
+        "use": "공동주택",
+        "floorsM2": {
+          "1": {
+            "사무소": 44.3,
+            "휴게음식점": 128.3,
+            "계단실": 20.5
+          },
+          "2": 233.1,
+          "3": 186.7
+        },
+        "history": "2024-12-09 명부 재게시의 101호 사무소 정식명은 실물 간판 글자와 구분한다. 전용면적과 층별 면적을 혼용하지 않는다.",
+        "sources": [
+          "address22",
+          "site22",
+          "office22"
+        ]
+      },
+      "pages": [
+        {
+          "url": "https://heyzip.kr/building/4129010300103570007",
+          "sha256": "79a395adac5c1c0d7c186687faf5051ce76fc20311e64e553a8143e979abcbdd",
+          "bytes": 69863
+        },
+        {
+          "url": "https://frea.purpleo.co.kr/view/48003",
+          "sha256": "b95757c1c900c3764650f7d8ab5d80968a3412f06c53b7b6f9c4783ac7040a9e",
+          "bytes": 348225
+        },
+        {
+          "url": "https://findby.co.kr/details/13840-412903195002-st-652b1f918c641f9e38941d73",
+          "sha256": "9b1f4c4fb3ee4fedb91962ff35656827d6fce6eda07639bc2c56f684a4413944",
+          "bytes": 83346
+        }
+      ],
+      "locationMethod": "EPSG:5186 도시 원점 198450, 534750. survey.py 도로 중심선 후보를 카카오 공식 링크에 질의하여 Location urlX와 urlY를 2.5로 나누고 EPSG:5181에서 5186으로 환산 후 원점을 빼고 재조회했다. 반복 Location은 실제 측량점이 아니다. 각 면 양단 4%를 빼고 21개 표본까지 선분이 주변 건물 또는 같은 동과 6cm 넘게 겹치면 차폐로 보았다. 가로수는 공공 가로수 좌표 반경 1.25m의 교차 수다. 담장·식생·지형의 영상 가림 및 처마·울타리·카메라 고도는 수평 시선에 포함하지 않았다. 촬영 위치 Z는 GIS 지형 추정값에 1.70m를 더한 제안일 뿐이다.",
+      "proposedViews": [
+        {
+          "id": "1211802012",
+          "url": "https://map.kakao.com/?panoid=1211802012&pan=211&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 211,
+          "tilt": -15,
+          "edge": "4-3",
+          "originLocalM": [
+            26.4,
+            507.2,
+            8.13
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41668866,126.98278155",
+          "redirect": "https://map.kakao.com/?panoid=1211802012&pan=323.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496191.0&urlY=1088143.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41668281,126.98278877",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211802007",
+          "url": "https://map.kakao.com/?panoid=1211802007&pan=252&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 252,
+          "tilt": -14,
+          "edge": "4-3",
+          "originLocalM": [
+            32.4,
+            499.2,
+            8.416
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41662509,126.98284468",
+          "redirect": "https://map.kakao.com/?panoid=1211802007&pan=323.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496206.0&urlY=1088123.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41661074,126.98285657",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805497",
+          "url": "https://map.kakao.com/?panoid=1211805497&pan=87&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 87,
+          "tilt": -22,
+          "edge": "21-16",
+          "originLocalM": [
+            -19.2,
+            504.4,
+            6.272
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41668103,126.98226874",
+          "redirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41665751,126.98227366",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805507",
+          "url": "https://map.kakao.com/?panoid=1211805507&pan=58&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 58,
+          "tilt": -34,
+          "edge": "10-9",
+          "originLocalM": [
+            -0.4,
+            480.8,
+            6.502
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41642114,126.98253045",
+          "redirect": "https://map.kakao.com/?panoid=1211805507&pan=142.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496124.0&urlY=1088077.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41644490,126.98248608",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805507",
+          "url": "https://map.kakao.com/?panoid=1211805507&pan=24&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 24,
+          "tilt": -8,
+          "edge": "17-11",
+          "originLocalM": [
+            -0.4,
+            480.8,
+            6.502
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41642114,126.98253045",
+          "redirect": "https://map.kakao.com/?panoid=1211805507&pan=142.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496124.0&urlY=1088077.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41644490,126.98248608",
+          "clearOutOf21": 20,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211802003",
+          "url": "https://map.kakao.com/?panoid=1211802003&pan=259&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 259,
+          "tilt": -9,
+          "edge": "9-4",
+          "originLocalM": [
+            38.0,
+            490.8,
+            8.525
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41655972,126.98290482",
+          "redirect": "https://map.kakao.com/?panoid=1211802003&pan=325.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496220.0&urlY=1088102.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41653506,126.98291984",
+          "clearOutOf21": 9,
+          "treeRiskOutOf21": 0
+        }
+      ],
+      "confirmedBy": "주 작업자 실화면 판독. 제안 시점 중 아래와 정확히 일치하는 구도만 새 영상 대조에 사용했다.",
+      "confirmed": [
+        [
+          "카카오 뒤 박공과 검은 원형 환기창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211802012&pan=211&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 후면 벽돌·단창·세로 홈통",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211802007&pan=252&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 전면 박공 원형과 삼각창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805507&pan=58&tilt=-34&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 슬래브 밑 등과 중앙 글씨 판독 보류",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805507&pan=24&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 발코니·난간과 상부 확대",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805507&pan=31&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "walls": [
+        {
+          "vertices": [
+            5,
+            23
+          ],
+          "chain": [
+            [
+              10.222,
+              494.533
+            ],
+            [
+              7.966,
+              497.133
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            23,
+            22
+          ],
+          "chain": [
+            [
+              7.966,
+              497.133
+            ],
+            [
+              8.177,
+              497.387
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            22,
+            21
+          ],
+          "chain": [
+            [
+              8.177,
+              497.387
+            ],
+            [
+              -3.012,
+              506.678
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            21,
+            16
+          ],
+          "chain": [
+            [
+              -3.012,
+              506.678
+            ],
+            [
+              -6.648,
+              503.616
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            16,
+            15
+          ],
+          "chain": [
+            [
+              -6.648,
+              503.616
+            ],
+            [
+              2.238,
+              492.51
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            15,
+            17
+          ],
+          "chain": [
+            [
+              2.238,
+              492.51
+            ],
+            [
+              3.682,
+              493.458
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            17,
+            11
+          ],
+          "chain": [
+            [
+              3.682,
+              493.458
+            ],
+            [
+              5.846,
+              490.987
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            11,
+            10
+          ],
+          "chain": [
+            [
+              5.846,
+              490.987
+            ],
+            [
+              5.279,
+              490.452
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            10,
+            9
+          ],
+          "chain": [
+            [
+              5.279,
+              490.452
+            ],
+            [
+              11.936,
+              482.374
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            9,
+            4
+          ],
+          "chain": [
+            [
+              11.936,
+              482.374
+            ],
+            [
+              22.155,
+              490.865
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            4,
+            3
+          ],
+          "chain": [
+            [
+              22.155,
+              490.865
+            ],
+            [
+              15.574,
+              498.85
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            3,
+            5
+          ],
+          "chain": [
+            [
+              15.574,
+              498.85
+            ],
+            [
+              10.222,
+              494.533
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "B_3969": {
+    "view": "가일로 23 도로면 7→4 및 북서 4→3의 필로티·연창·난간, 남서 3→9의 청록색 세로 유리와 경사 패널",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805500&pan=239&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103560001",
+    "sign": "",
+    "note": "갈현동 356-1의 정면 7→4와 북서 측면 4→3의 1층에는 기둥 사이 음영을 두었다. 도로면의 2층 정방형 창 셋과 3·4층 열 칸 및 여덟 칸 연창은 유지했다. 북서 측면 2층은 작은 창과 가로창 사이에 큰 유리와 흰색 가로 난간 네 줄을 두었다. 위 두 층의 흰 연창과 밝은 수평 난간은 돌출 폭을 다르게 했다. 남서 3→9에서는 회색 줄눈 벽·작은 창과 환기구, 옅은 띠가 있는 네 층 높이의 좁은 청록색 세로 유리, 오른편 3·4층 연창과 수평 난간을 구분했다.",
+    "limits": "1층은 대장 재게시에서 다가구주택 12.7㎡로 확인되며 총 주차는 6대다. 2~4층 면적은 순서대로 150.5㎡, 117.8㎡, 95.8㎡다. 하층 덮개와 적치물에 가려 내부 깊이, 출입문·상호, 지지대 전체 수와 간격은 확인하지 못했다. 기존 본체에 얕은 음영으로 기둥 사이 개방부를 표현했다. 실제로 통과하는 주차 동선은 만들지 않았다. 작은 창과 환기구 수·배치, 연창 분할, 난간 간격과 후퇴 깊이는 추정이다. 지적 외곽·기단·대장 높이는 그대로 두고 후퇴는 입면 돌출 폭과 음영으로만 표현했다.",
+    "rearEvidence": "6월 카카오 1211805488 166°/−8°, 1211805491 185°/−9°에서 북서 4→3을, 1211803137 75°/−8°, 1211803133 108°/−4°에서 남서 3→9를 대조했다. 후면에서 오른쪽으로 치우친 좁은 청록색 종창과 상단 패널을 확인했다. 창 왼쪽 하부 두 층의 작은 유리·환기구 위치는 근사이며 최상층 실제 바닥 후퇴량과 남동쪽 꺾인 9→5→7은 미확인이다.",
+    "gis": {
+      "register": "11081100181114",
+      "pnu": "4129010300103560001",
+      "floors": 4,
+      "height": 11.8,
+      "groundM": 59.1191,
+      "areaM2": 140.586,
+      "registeredLotM2": 273.0,
+      "cadastralLotM2": 271.576217,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        7,
+        4
+      ],
+      "wallChain": [
+        [
+          -24.842,
+          481.891
+        ],
+        [
+          -32.822,
+          493.565
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 건물 기단의 모형상 차이를 따라 외장 하단을 내렸다. 실제 문턱 높이와 경사 실측값은 없다.",
+      "relativeRangeM": [
+        -0.1496,
+        -0.0614
+      ],
+      "basis": "표고 59.1191m 기단은 유지하고 원래 회색 바탕을 지표 삼각형까지 이었다. 1층 창과 난간은 실측 접지 확인 대상에서 제외한다."
+    },
+    "otherViews": [
+      [
+        "도로 쪽 입면 239° / -12°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805500&pan=239&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로 쪽 입면 239° / 7°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805500&pan=239&tilt=7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rs1CU8BRes6c2alSMakHCw,231,14,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300103560001"
+      ],
+      [
+        "네이버 위성지도 위치 대조용",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135584.934,4497318.912,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 대조용",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496043&urlY=1088087&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "도로명·지번 보조 자료",
+        "2026-12-16 조회",
+        "https://findby.co.kr/details/13840-412903195002-st-652b1f928c641f9e38941db5"
+      ],
+      [
+        "카카오 북서 기둥·상부 세 구간의 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805488&pan=166&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 북서 난간과 옥상 경사 끝",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805491&pan=185&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 도로 쪽 기둥 사이 주차공간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805500&pan=240&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 천막 뒤 하부 주차 음영과 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805497&pan=210&tilt=-1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 후면의 청록 종창과 상단 패널 위치",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803137&pan=75&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 후면의 작은 유리·환기구·연창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803133&pan=108&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "gail23-front",
+          "Ground",
+          [
+            -13.15,
+            498.45,
+            7.12
+          ],
+          [
+            -28.7,
+            487.82,
+            9.51
+          ],
+          26,
+          [
+            0.77,
+            0.61,
+            1.23
+          ]
+        ],
+        [
+          "gail23-walk",
+          "Ground",
+          [
+            -23.05,
+            491.68,
+            5.73
+          ],
+          [
+            -28.7,
+            487.82,
+            5.47
+          ],
+          22,
+          [
+            0.66,
+            0.69,
+            1.35
+          ]
+        ],
+        [
+          "gail23-top",
+          "Ground",
+          [
+            -18.1,
+            495.06,
+            13.47
+          ],
+          [
+            -28.7,
+            487.82,
+            12.72
+          ],
+          25,
+          [
+            0.86,
+            0.44,
+            1.28
+          ]
+        ],
+        [
+          "gail23-northwest",
+          "Ground",
+          [
+            -44.0,
+            520.0,
+            5.964
+          ],
+          [
+            -36.87,
+            490.762,
+            10.042
+          ],
+          49,
+          [
+            -0.68,
+            0.77,
+            1.17
+          ]
+        ],
+        [
+          "gail23-back",
+          "Ground",
+          [
+            -74.0,
+            472.4,
+            5.317
+          ],
+          [
+            -36.932,
+            482.016,
+            10.454
+          ],
+          52,
+          [
+            -0.97,
+            -0.3,
+            1.27
+          ]
+        ],
+        [
+          "gail23-seam",
+          "Ground",
+          [
+            -53.1,
+            475.03,
+            7.232
+          ],
+          [
+            -36.32,
+            480.86,
+            10.665
+          ],
+          31,
+          [
+            -0.92,
+            -0.46,
+            1.29
+          ]
+        ],
+        [
+          "gail23-upper",
+          "Ground",
+          [
+            -55.61,
+            472.6,
+            19.46
+          ],
+          [
+            -34.68,
+            480.377,
+            16.681
+          ],
+          48,
+          [
+            -0.81,
+            -0.46,
+            1.32
+          ]
+        ]
+      ],
+      "check": [
+        "도로·북서의 기둥과 주차 음영, 가린 입구·상호 추정 배제",
+        "북서 2층 큰 창 앞 가로 난간 네 줄과 양쪽 작은 창, 위 두 층의 연창과 지붕 꺾임",
+        "남서의 세로 청록 유리, 왼쪽 소창과 환기구, 오른편 연창 및 후퇴 표현",
+        "남서 상단 패널 한 개의 좌상단과 우하단, 반대편의 역방향 및 대장 11.8m 보존"
+      ]
+    },
+    "adjacentView": "같은 시점의 화면 왼쪽에서 가일로 21(B_11892) 오른쪽 상부에 좁은 가로 유리띠 약 7~8칸이 보였다. 앞선 제작 대상이므로 이 모듈에서는 처리하지 않았다.",
+    "roofPhoto": "후면에서 보이는 패널은 왼쪽 위에서 오른쪽 아래로 기울며 반대 도로에서는 우상향한다. 앞면의 짧은 상부 난간은 유지했고 기존 경사 띠는 빼고 지붕에 얇은 패널 한 개만 배치했다. 패널 지지대·박스와 깊이, 경사 및 기단 기준 상단 13.221m는 추정으로 표시한다. 별도 부재를 대장 높이 11.8m나 기존 지붕에 더하지 않는다. 기능과 내부 구조는 미판독이다.",
+    "estimatesM": {
+      "squareWindowWidth": 1.726,
+      "balconyDepths": [
+        0.874,
+        0.631
+      ],
+      "railPitch": 0.216,
+      "upperPanelWidth": 4.0,
+      "upperPanelDepth": 1.68,
+      "upperPanelAxis": 9.68,
+      "upperPanelInset": 1.0,
+      "upperPanelZ": [
+        12.441,
+        13.197
+      ],
+      "panelTrimTop": 13.221,
+      "glassAxis": 8.35,
+      "glassWidth": 1.47,
+      "pilotisProjection": 0.254
+    },
+    "followUp": {
+      "asOf": "2026-12-16",
+      "publicRecords": {
+        "address": "가일로 23",
+        "date": 2012,
+        "use": "다가구주택",
+        "floorsM2": {
+          "1": 12.7,
+          "2": 150.5,
+          "3": 117.8,
+          "4": 95.8
+        },
+        "parking": 6,
+        "limits": "1층 12.7㎡와 지도상 외곽 140.586㎡는 다른 값이다. 대장 면적과 주차대수로 창·기둥 또는 실제 출입구를 추정하지 않는다.",
+        "sources": [
+          "address23",
+          "site23"
+        ]
+      },
+      "pages": [
+        {
+          "url": "https://heyzip.kr/building/4129010300103560001",
+          "sha256": "392afe53456e5f8df67d7c5d2ce76e813330672fc0e517b43fe9d63926c3b5e6",
+          "bytes": 66704
+        },
+        {
+          "url": "https://findby.co.kr/details/13840-412903195002-st-652b1f928c641f9e38941db5",
+          "sha256": "ca914d738aa6062c6041ab6adb91a9d3d22405d36beb9746c2440b9575efa189",
+          "bytes": 85688
+        }
+      ],
+      "locationMethod": "EPSG:5186 도시 원점 198450, 534750. survey.py 도로 중심선 후보를 카카오 공식 링크에 질의하여 Location urlX와 urlY를 2.5로 나누고 EPSG:5181에서 5186으로 환산 후 원점을 빼고 재조회했다. 반복 Location은 실제 측량점이 아니다. 각 면 양단 4%를 빼고 21개 표본까지 선분이 주변 건물 또는 같은 동과 6cm 넘게 겹치면 차폐로 보았다. 가로수는 공공 가로수 좌표 반경 1.25m의 교차 수다. 담장·식생·지형의 영상 가림 및 처마·울타리·카메라 고도는 수평 시선에 포함하지 않았다. 촬영 위치 Z는 GIS 지형 추정값에 1.70m를 더한 제안일 뿐이다.",
+      "proposedViews": [
+        {
+          "id": "1211805488",
+          "url": "https://map.kakao.com/?panoid=1211805488&pan=166&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 166,
+          "tilt": -8,
+          "edge": "4-3",
+          "originLocalM": [
+            -44.0,
+            520.0,
+            5.964
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41680728,126.98201194",
+          "redirect": "https://map.kakao.com/?panoid=1211805488&pan=103.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496015.0&urlY=1088175.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41679802,126.98199347",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805491",
+          "url": "https://map.kakao.com/?panoid=1211805491&pan=185&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 185,
+          "tilt": -9,
+          "edge": "4-3",
+          "originLocalM": [
+            -34.4,
+            517.2,
+            6.177
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41679097,126.98210882",
+          "redirect": "https://map.kakao.com/?panoid=1211805491&pan=114.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496039.0&urlY=1088168.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41677281,126.98210193",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211803137",
+          "url": "https://map.kakao.com/?panoid=1211803137&pan=75&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 75,
+          "tilt": -8,
+          "edge": "3-9",
+          "originLocalM": [
+            -74.0,
+            472.4,
+            5.317
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41636313,126.98166334",
+          "redirect": "https://map.kakao.com/?panoid=1211803137&pan=194.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495940.0&urlY=1088056.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41636909,126.98165469",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211803133",
+          "url": "https://map.kakao.com/?panoid=1211803133&pan=90&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 90,
+          "tilt": -8,
+          "edge": "3-9",
+          "originLocalM": [
+            -72.0,
+            482.0,
+            5.403
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41644359,126.98167606",
+          "redirect": "https://map.kakao.com/?panoid=1211803133&pan=189.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495945.0&urlY=1088080.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41645559,126.98167726",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805500",
+          "url": "https://map.kakao.com/?panoid=1211805500&pan=240&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 240,
+          "tilt": 0,
+          "edge": "7-4",
+          "originLocalM": [
+            -12.8,
+            496.8,
+            6.412
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41661863,126.98233365",
+          "redirect": "https://map.kakao.com/?panoid=1211805500&pan=141.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496093.0&urlY=1088117.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41658904,126.98234597",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805497",
+          "url": "https://map.kakao.com/?panoid=1211805497&pan=210&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 210,
+          "tilt": -5,
+          "edge": "7-4",
+          "originLocalM": [
+            -19.2,
+            504.4,
+            6.272
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41668103,126.98226874",
+          "redirect": "https://map.kakao.com/?panoid=1211805497&pan=138.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496077.0&urlY=1088136.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41665751,126.98227366",
+          "clearOutOf21": 21,
+          "treeRiskOutOf21": 0
+        },
+        {
+          "id": "1211805507",
+          "url": "https://map.kakao.com/?panoid=1211805507&pan=269&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "pan": 269,
+          "tilt": -8,
+          "edge": "5-7",
+          "originLocalM": [
+            -0.4,
+            480.8,
+            6.502
+          ],
+          "lookup": "https://map.kakao.com/link/roadview/37.41642114,126.98253045",
+          "redirect": "https://map.kakao.com/?panoid=1211805507&pan=142.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496124.0&urlY=1088077.0",
+          "repeat": "https://map.kakao.com/link/roadview/37.41644490,126.98248608",
+          "clearOutOf21": 13,
+          "treeRiskOutOf21": 0
+        }
+      ],
+      "plateFit": {
+        "pano": "1211803137",
+        "basis": "가일로23 평면 외곽 전체를 방위각 75° 수평 원근으로 투영한 가시폭을 144px로 맞춘 1차 근사. 기울기·수직 소실점과 실제 내부 깊이는 미측량이다. 3→9 시작점에서 종창까지의 벽면 좌표는 8.35m, 패널 중심은 9.68m이며 벽 안으로 1m 가정했다.",
+        "imageWidthPx": 144,
+        "observedGlassCentrePx": 96,
+        "observedPanelOffsetPx": [
+          7,
+          9
+        ],
+        "observedPanelWidthPx": 35,
+        "model": {
+          "shaft": 95.98235749669996,
+          "panelSamples": [
+            86.3834361537193,
+            104.00610823446803,
+            121.12111922299272
+          ]
+        }
+      },
+      "confirmedBy": "주 작업자 실화면 판독. 제안 시점 중 아래와 정확히 일치하는 구도만 새 영상 대조에 사용했다.",
+      "confirmed": [
+        [
+          "카카오 북서 기둥·상부 세 구간의 창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805488&pan=166&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 북서 난간과 옥상 경사 끝",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805491&pan=185&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 도로 쪽 기둥 사이 주차공간",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805500&pan=240&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 천막 뒤 하부 주차 음영과 가림",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211805497&pan=210&tilt=-1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 후면의 청록 종창과 상단 패널 위치",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803137&pan=75&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ],
+        [
+          "카카오 후면의 작은 유리·환기구·연창",
+          "2026-06",
+          "https://map.kakao.com/?panoid=1211803133&pan=108&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        ]
+      ],
+      "walls": [
+        {
+          "vertices": [
+            9,
+            5
+          ],
+          "chain": [
+            [
+              -33.265,
+              476.127
+            ],
+            [
+              -28.684,
+              478.935
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            5,
+            7
+          ],
+          "chain": [
+            [
+              -28.684,
+              478.935
+            ],
+            [
+              -24.842,
+              481.891
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            7,
+            4
+          ],
+          "chain": [
+            [
+              -24.842,
+              481.891
+            ],
+            [
+              -32.822,
+              493.565
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            4,
+            3
+          ],
+          "chain": [
+            [
+              -32.822,
+              493.565
+            ],
+            [
+              -40.654,
+              487.95
+            ]
+          ]
+        },
+        {
+          "vertices": [
+            3,
+            9
+          ],
+          "chain": [
+            [
+              -40.654,
+              487.95
+            ],
+            [
+              -33.265,
+              476.127
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

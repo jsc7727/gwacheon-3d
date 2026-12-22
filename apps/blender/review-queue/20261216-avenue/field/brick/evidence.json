@@ -1,0 +1,105 @@
+{
+  "batch": "20261216-avenue",
+  "asOf": "2026-12-17",
+  "status": "pending",
+  "approved": false,
+  "applied": false,
+  "blenderChecked": false,
+  "buildingIds": [
+    "B_14192",
+    "B_423"
+  ],
+  "sourceRevision": "r1",
+  "newGlyphs": [],
+  "newObstacles": [],
+  "scope": "별도 입면 후보. 본체·지붕·기단·간판·장애물 유지. 원본 대기열 판정과 지도에는 미반영.",
+  "sourceSHA256": {
+    "apps/blender/review-queue/20261216-avenue/r1/queue.json": "e6ad45a6b271baab40774f8673456061ad67c4388f43490c9d8391cd889a0d9e",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/gail1-brick-review.json": "9be46dee0b35b919a889a13a00b5ceed10bb025f5cbe82193b83f72ce044c848",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/gail1_brick.py": "aab9b610d124a2f47b8daeed996b360a2d53849a602c2cca6c4bd06f97c3b8a5",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/gail_blue.py": "3c2ae752cdc09770c652aa918b4a76eb155d9c2a7e107fc43ee80c3287c316dd",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/neighbourhood_shops.py": "61464d4c248971622a72a7274cfc0a3f85de12d68741afff2932aa43baf1c162",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/xiella.py": "37fee057cf4b414c4033097e6e0369b616b1a44c819415a85554d7508bcdce16",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/fieldwork.py": "96f9641b22d832070e683619f71db80a68573e2542c564fc7a9e9cb3a7bba0a5",
+    "apps/blender/gail1_brick.py": "aab9b610d124a2f47b8daeed996b360a2d53849a602c2cca6c4bd06f97c3b8a5",
+    "apps/blender/gail_blue.py": "3c2ae752cdc09770c652aa918b4a76eb155d9c2a7e107fc43ee80c3287c316dd",
+    "apps/blender/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/neighbourhood_shops.py": "61464d4c248971622a72a7274cfc0a3f85de12d68741afff2932aa43baf1c162",
+    "apps/blender/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/xiella.py": "37fee057cf4b414c4033097e6e0369b616b1a44c819415a85554d7508bcdce16",
+    "apps/blender/fieldwork.py": "96f9641b22d832070e683619f71db80a68573e2542c564fc7a9e9cb3a7bba0a5",
+    "packages/gis/gail1-brick-review.json": "9be46dee0b35b919a889a13a00b5ceed10bb025f5cbe82193b83f72ce044c848",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "packages/gis/source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "packages/gis/contact_audit.py": "f9ec6b03fb12f0992f58bc1c4969c6ee1ed6a4bcb55adaf1206de080cced8fe8",
+    "packages/gis/test_studies.py": "1e94e210210750c93443b242a29fb08318cd166f1848fb4d56be608b8c3e10ef",
+    "packages/assets/map.json": "2df42f1cf02c6c9a51d5fe2051e3244cfba6e5e15ae96df544b744affc440f7a",
+    "packages/assets/Gwacheon.glb": "d7d320caedbdc67b3cf5d4c70a05928c0c6560de36a5705c43dea77f180f499a",
+    "apps/blender/review-queue/20261216-foothills/field/terraces/gail1-terraces-review.json": "552fa82900de0c0fcf9cf96dae6f8944c413d32abfcd15c0dc576c0848cb0455"
+  },
+  "candidateSHA256": {
+    "gail1_brick.py": "7e86d30d94287e3ff23f526cc4fc64d8dc8caf81c98dcaf50b88d60d0dd032c5",
+    "gail1-brick-review.json": "30c27457d1b68c92194c5158316220a4cd501b87da9d18420a77507f0acd6a8e",
+    "check.py": "c8b2bdcd3405f666e123cacc98c3c2c926474c07daf9971dc9f299ca45936345",
+    "README.md": "9252896cd806f7ef2733e5588332f58f8c18ef37bcd2432ab63a1861ed713f1b"
+  },
+  "numericalOnly": {
+    "B_14192": {
+      "walls": 3,
+      "profile": "gail1_brick_29",
+      "floorCalls": 437,
+      "signedGapRangeM": [
+        -0.012,
+        -0.012
+      ],
+      "triangles": 5863,
+      "minTriangleAreaM2": 4e-05,
+      "sameLetterCalls": [
+        "29"
+      ],
+      "highestFittingM": 4.896,
+      "stairScreenMinVertexClearanceM": null,
+      "obstacleCount": 0,
+      "r1BlendSHA256": "a34841053665fab8a90887998115de5219cc2914fc67acab92b71808a008b6e2"
+    },
+    "B_423": {
+      "walls": 6,
+      "profile": "gail1_terrace_30",
+      "floorCalls": 672,
+      "signedGapRangeM": [
+        -0.012,
+        -0.012
+      ],
+      "triangles": 14820,
+      "minTriangleAreaM2": 4e-05,
+      "sameLetterCalls": [
+        "30",
+        "숲속의 옹달샘"
+      ],
+      "highestFittingM": 7.394,
+      "stairScreenMinVertexClearanceM": 0.328537,
+      "obstacleCount": 8,
+      "r1BlendSHA256": "a7c9263d0678e2dba5f21c838f16d58d9130fb13c8856493dc92f5869e21825b"
+    }
+  },
+  "method": "원본 GIS 도형과 대장, 지표 삼각망을 사용했고 공용 GLB 지붕과 지면을 대조했다. 샘플 호출점에서 12mm 묻힘을 가정했다. 글자는 실제 윤곽 대신 문자열과 생성 위치·크기만 비교했다. 삼각형 수는 생성기 부품의 문자 제외 모의 계산이다.",
+  "holds": {
+    "B_14192": [
+      "지붕 용마루 방향·처마고",
+      "동측 개구 하단·실제 출입 여부",
+      "남측 미확인 입면"
+    ],
+    "B_423": [
+      "서면 식당 현관과 간판 위치·측면 계단 방향",
+      "1층 유리 구조의 연결",
+      "주동·별동 및 지붕 경계"
+    ]
+  }
+}

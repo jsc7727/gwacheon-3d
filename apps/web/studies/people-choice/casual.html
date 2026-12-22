@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>보행 인물 · 3D 피팅</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#253642;font:500 15px system-ui,sans-serif;letter-spacing:-.03em}
+main{width:min(1200px,100vw,139vh);margin:auto}
+header{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;height:clamp(56px,6.8vw,83px);padding-top:10px}
+h2{font-size:clamp(13px,1.8vw,21px);display:flex;align-items:center;justify-content:center;gap:.6em;margin:0}
+b{font:650 1em/1.7 system-ui;text-align:center;border-radius:50%;width:1.7em;color:white;background:#4e7393}
+h2:nth-child(2) b{background:#966025}h2:nth-child(3) b{background:#276457}
+canvas{width:100%;display:block;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+nav{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:10px}
+button{font:600 14px system-ui;border-radius:18px;padding:9px 18px;border:1px solid #c7ced0;color:inherit;background:transparent;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#223340;color:white;border-color:#223340}
+p{text-align:center;font-size:13px;color:#6d7071}
+</style>
+</head><body>
+<main>
+<header><h2><b>E</b>데님 셔츠</h2><h2><b>F</b>레몬 카디건</h2><h2><b>G</b>스트라이프</h2></header>
+<section></section></main>
+<nav><button id="front">앞모습</button><button id="back">뒷모습</button>
+<button id="walk">걷기</button><button id="run">달리기</button><button id="still">정지</button></nav>
+<p>드래그하면 세 사람을 함께 돌려 볼 수 있습니다.</p>
+<script type="module" src="./show.js"></script>
+</body></html>

@@ -1,0 +1,34 @@
+#map canvas.busHit{cursor:pointer}
+#busTracker:not([hidden]){
+  position:absolute;z-index:1;left:var(--gap);top:calc(var(--gap) + 65px);
+  width:min(314px,calc(100vw - 86px));padding:16px;
+  font-variant-numeric:tabular-nums;letter-spacing:-.02em;
+}
+#busTracker[hidden],body.walking #busTracker{display:none}
+#busTracker .followHead,#busTracker .followHead strong,#busTracker .followData,#busTracker .followActions{
+  display:flex;align-items:center;justify-content:space-between;gap:7px
+}
+#busTracker .followHead strong{color:#4649c3;font-size:13px}
+#busTracker .followHead svg{width:18px;height:18px}
+#busTracker [role=status]{font-size:13px;color:#216450;font-weight:600}
+#busTracker h2{font-size:18px;margin:11px 0 4px;line-height:1.3}
+#busTracker .followLeg{margin:0;color:#55647b;line-height:1.45;font-size:14px;word-break:keep-all;overflow-wrap:anywhere}
+#busTracker .followData{margin:12px 0;padding-top:11px;border-top:1px solid #dde4ee;font-size:13px;color:#526177;white-space:nowrap}
+#busTracker .followData b{font-size:17px;color:#253047;font-weight:700}
+#busTracker .followActions button{flex:1;height:37px;font-size:14px;border-radius:9px;background:#ededff;color:#4246b5}
+#busTracker .followActions button:hover{background:#dfe1ff}
+#busTracker .followActions button:last-child{background:#26324a;color:#fff}
+#busTracker .followActions button:last-child:hover{background:#4148a5}
+@media(max-width:720px){
+  #busTracker:not([hidden]){top:auto;bottom:calc(var(--gap) + 122px);padding:12px;width:min(307px,calc(100vw - 85px))}
+  #busTracker h2{font-size:16px;margin-top:7px}
+  #busTracker .followLeg{font-size:13px}
+  #busTracker .followData{margin:7px 0 10px;padding-top:7px;font-size:12px}
+  #busTracker .followData b{font-size:15px}
+}
+@media(max-height:570px){
+  #busTracker:not([hidden]){top:auto;bottom:var(--gap);width:min(270px,calc(100vw - 90px));padding:11px;max-height:calc(100dvh - 123px);overflow:auto}
+  #busTracker .followData{margin:6px 0 9px;padding-top:6px}
+  #busTracker h2{font-size:15px;margin:6px 0 2px}
+  body:has(#busTracker:not([hidden])) :is(footer,#districtTools){display:none}
+}

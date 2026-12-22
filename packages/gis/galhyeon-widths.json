@@ -1,0 +1,6314 @@
+{
+  "applied": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "bounds": [
+    197600,
+    533950,
+    199300,
+    535500
+  ],
+  "scope": "공공 도형의 평면 재대조다. 상판 경계·높이·교각·진출입로·보행 연결을 생성하지 않는다.",
+  "determination": {
+    "verifiedLeftDeckEdgeM": 0,
+    "verifiedRightDeckEdgeM": 0,
+    "verifiedMergeIntervals": [],
+    "heldM": 1367.906,
+    "adoptableDeckCoordinates": [],
+    "reason": "실폭도로 581은 중심선 1591의 25m 등거리 확장과 거의 일치한다. 기존 덮개도 같은 원본을 사용한다. 별도 차도면과 다른 도로는 축을 부분적으로 가로지르며 본선 양 가장자리를 식별하지 못한다.",
+    "limit": "0은 지지되는 상판 경계 길이가 없다는 뜻이다. 상판·합류부가 없다는 뜻이 아니다. 지적 경계·도로 점용·옹벽은 층간 높이나 상판 위치를 제공하지 않는다."
+  },
+  "station": {
+    "road": "제2경인고속도로",
+    "rdsManNo": 1591,
+    "rwSn": 581,
+    "rwRdsManNo": 0,
+    "fromNWLengthM": 1367.906,
+    "rule": "1591 북서쪽 첫 좌표에서 남동쪽으로 진행한 폴리라인 거리다. 설계 측점과 다르다. 좌우는 진행 방향 기준이며 타 도로 횡단폭의 좌우는 해당 원본 선의 순서를 따른다.",
+    "vertices": [
+      {
+        "xy": [
+          197694.609,
+          534977.733
+        ],
+        "fromNWm": 0.0
+      },
+      {
+        "xy": [
+          197893.129,
+          534789.949
+        ],
+        "fromNWm": 273.263
+      },
+      {
+        "xy": [
+          197999.306,
+          534706.179
+        ],
+        "fromNWm": 408.508
+      },
+      {
+        "xy": [
+          198095.742,
+          534640.917
+        ],
+        "fromNWm": 524.951
+      },
+      {
+        "xy": [
+          198438.626,
+          534414.933
+        ],
+        "fromNWm": 935.607
+      },
+      {
+        "xy": [
+          198648.839,
+          534280.132
+        ],
+        "fromNWm": 1185.329
+      },
+      {
+        "xy": [
+          198780.399,
+          534196.383
+        ],
+        "fromNWm": 1341.283
+      },
+      {
+        "xy": [
+          198802.837,
+          534182.054
+        ],
+        "fromNWm": 1367.906
+      }
+    ]
+  },
+  "inputChecks": {
+    "sourceFiles": {
+      "15145144": {
+        "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+        "date": "2026-08-06",
+        "url": "https://www.data.go.kr/data/15145144/fileData.do"
+      },
+      "15145195": {
+        "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+        "date": "2026-08-06",
+        "url": "https://www.data.go.kr/data/15145195/fileData.do"
+      },
+      "15144894": {
+        "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "date": "2026-07-27",
+        "url": "https://www.data.go.kr/data/15144894/fileData.do"
+      },
+      "15129912": {
+        "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+        "date": "2026-01-14",
+        "url": "https://www.data.go.kr/data/15129912/fileData.do"
+      }
+    },
+    "sourceReviewSha256": {
+      "highway-review.json": "8f710ac08c3144a7ff3dcee44cdb98fa37a6917c31adea86ca1577c9993133ef",
+      "galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226"
+    },
+    "mapLayers": {
+      "Highway_Cover": {
+        "triangles": 2254,
+        "canonicalFloat32Sha256": "b07989e48e449ccf652c8f1ea1610ea0efc5fea5bdc879b21ccf044e22dba7ac",
+        "areaM2": 70345.698
+      },
+      "Roads": {
+        "triangles": 18714,
+        "canonicalFloat32Sha256": "c245f26dd9947f614f764eac7562f3e3a484f7c9b34c5765f8fbc2f8499113e6",
+        "areaM2": 328201.203
+      },
+      "RoadWidths": {
+        "triangles": 1619,
+        "canonicalFloat32Sha256": "724c51c421e2f1b98b112e784d0d3da0b5ae7ef033547dfe922596cddd8c79e1",
+        "areaM2": 28090.534
+      }
+    }
+  },
+  "control": {
+    "registeredRoadWidthM": 50.0,
+    "roadOperation": "20200515132616",
+    "areaOperation": "20200515132629",
+    "statedMethod": "등거리 도형과의 차이를 검산할 때만 등록 폭 절반을 사용한다. 사분원당 8개 선분과 둥근 끝을 쓴 선형 확장 대조이며, 원본 제작 방법을 단정하거나 모델 형상에 쓰지 않는다.",
+    "rwAreaM2": 70345.551,
+    "controlAreaM2": 70346.136,
+    "rwPoints": 53,
+    "controlPoints": 53,
+    "differenceM2": 0.584394,
+    "differencePercent": 0.00083075,
+    "boundaryHausdorffM": 0.0002028,
+    "rawVsMapDifferenceM2": 0.66388,
+    "commonOrigin": "prepare.py에서 RW_SN 581에서 건물 투영을 뺀 뒤 Highway_Cover를 생성한다. 동일 계통의 두 도형이므로 독립 측량 근거로 중복 계산하지 않는다."
+  },
+  "referenceDimensions": {
+    "facilityNo": "715366",
+    "deckLengthM": 530,
+    "deckWidthM": 31.8,
+    "repairedShellWidthM": 31.84,
+    "frameAxisWidthM": 31.38,
+    "note": "조서상 총폭과 복구 설계 폭, 지주 축 간격은 각각의 제원이다. 1591을 상판 중심으로 가정해 좌우 15.9m 선을 만들지 않는다."
+  },
+  "sourceCoverage": {
+    "rw581": {
+      "totalM": 1367.906,
+      "intervalsM": [
+        [
+          0.0,
+          1367.906
+        ]
+      ]
+    },
+    "cover": {
+      "totalM": 1367.906,
+      "intervalsM": [
+        [
+          0.0,
+          1367.906
+        ]
+      ]
+    },
+    "roadLots": {
+      "totalM": 881.664,
+      "intervalsM": [
+        [
+          231.656,
+          386.959
+        ],
+        [
+          453.206,
+          499.683
+        ],
+        [
+          515.733,
+          944.71
+        ],
+        [
+          967.156,
+          1201.594
+        ],
+        [
+          1310.127,
+          1326.596
+        ]
+      ]
+    },
+    "otherRW": {
+      "totalM": 118.248,
+      "intervalsM": [
+        [
+          332.881,
+          336.252
+        ],
+        [
+          496.923,
+          499.933
+        ],
+        [
+          592.407,
+          606.437
+        ],
+        [
+          617.47,
+          624.25
+        ],
+        [
+          665.677,
+          670.149
+        ],
+        [
+          670.149,
+          717.055
+        ],
+        [
+          829.458,
+          832.763
+        ],
+        [
+          1071.11,
+          1083.023
+        ],
+        [
+          1135.871,
+          1158.942
+        ],
+        [
+          1366.462,
+          1367.852
+        ]
+      ]
+    },
+    "carriageway": {
+      "totalM": 108.529,
+      "intervalsM": [
+        [
+          331.545,
+          336.297
+        ],
+        [
+          496.961,
+          500.376
+        ],
+        [
+          596.996,
+          602.601
+        ],
+        [
+          614.214,
+          626.069
+        ],
+        [
+          669.314,
+          717.319
+        ],
+        [
+          829.556,
+          833.029
+        ],
+        [
+          953.371,
+          956.901
+        ],
+        [
+          1067.247,
+          1083.248
+        ],
+        [
+          1341.87,
+          1350.252
+        ],
+        [
+          1364.397,
+          1367.906
+        ]
+      ]
+    },
+    "modelStreet": {
+      "totalM": 92.879,
+      "intervalsM": [
+        [
+          496.923,
+          499.932
+        ],
+        [
+          592.406,
+          606.437
+        ],
+        [
+          665.677,
+          717.055
+        ],
+        [
+          1135.871,
+          1158.942
+        ],
+        [
+          1366.462,
+          1367.852
+        ]
+      ]
+    }
+  },
+  "currentRoadSelection": {
+    "selectedOtherRW": {
+      "totalM": 92.879,
+      "intervalsM": [
+        [
+          496.923,
+          499.933
+        ],
+        [
+          592.407,
+          606.437
+        ],
+        [
+          665.677,
+          670.149
+        ],
+        [
+          670.149,
+          717.055
+        ],
+        [
+          1135.871,
+          1158.942
+        ],
+        [
+          1366.462,
+          1367.852
+        ]
+      ]
+    },
+    "excludedOtherRW": {
+      "totalM": 25.369,
+      "intervalsM": [
+        [
+          332.881,
+          336.252
+        ],
+        [
+          617.47,
+          624.25
+        ],
+        [
+          829.458,
+          832.763
+        ],
+        [
+          1071.11,
+          1083.023
+        ]
+      ]
+    },
+    "excludedOtherIDs": [
+      351,
+      363,
+      369,
+      370,
+      395
+    ],
+    "retainedOtherIDs": [
+      409,
+      563,
+      568,
+      657,
+      681,
+      857,
+      858
+    ],
+    "note": "581을 제외한 새주소 실폭도로 중 현행 지도에서 채택된 면과 과거 기록으로 보류된 면의 축 교차 길이다. J100·J103에 있던 395·351은 건물 중첩으로 제외했다. 차도면 RDL_RDAR_AS는 별도 자료이며 해당 교차 기록의 LOD_YMD가 비어 있다."
+  },
+  "sourceRoles": {
+    "rw581": "실폭도로 원본 581",
+    "cover": "공통 GLB의 Highway_Cover",
+    "roadLots": "지목 도인 연결 필지",
+    "otherRW": "581과 겹치는 다른 새주소 실폭도로 원본 전체",
+    "carriageway": "581과 만나는 시 차도면",
+    "modelStreet": "공통 GLB의 Roads 및 RoadWidths 합집합"
+  },
+  "overlapPartition": {
+    "metresByKind": {
+      "noIndependentSurface": 1224.108,
+      "namedCrossing": 108.803,
+      "unassignedOverlap": 15.483,
+      "adjoiningRecords": 19.512
+    },
+    "segments": [
+      {
+        "fromM": 0.0,
+        "toM": 331.545,
+        "lengthM": 331.545,
+        "fromXY": [
+          197694.609,
+          534977.733
+        ],
+        "toXY": [
+          197938.884,
+          534753.85
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 331.545,
+        "toM": 336.297,
+        "lengthM": 4.752,
+        "fromXY": [
+          197938.884,
+          534753.85
+        ],
+        "toXY": [
+          197942.615,
+          534750.906
+        ],
+        "kind": "namedCrossing",
+        "junctions": [
+          "J100"
+        ],
+        "records": {
+          "RDL_RDAR_AS": [
+            100543
+          ],
+          "TL_SPRD_RW": [
+            395
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              331.545,
+              332.881
+            ],
+            "RDL_RDAR_AS": [
+              100543
+            ]
+          },
+          {
+            "intervalM": [
+              332.881,
+              336.252
+            ],
+            "RDL_RDAR_AS": [
+              100543
+            ],
+            "TL_SPRD_RW": [
+              395
+            ]
+          },
+          {
+            "intervalM": [
+              336.252,
+              336.297
+            ],
+            "RDL_RDAR_AS": [
+              100543
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 336.297,
+        "toM": 496.923,
+        "lengthM": 160.626,
+        "fromXY": [
+          197942.615,
+          534750.906
+        ],
+        "toXY": [
+          198072.53,
+          534656.625
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 496.923,
+        "toM": 500.376,
+        "lengthM": 3.453,
+        "fromXY": [
+          198072.53,
+          534656.625
+        ],
+        "toXY": [
+          198075.39,
+          534654.69
+        ],
+        "kind": "namedCrossing",
+        "junctions": [
+          "J101"
+        ],
+        "records": {
+          "RDL_RDAR_AS": [
+            100544
+          ],
+          "TL_SPRD_RW": [
+            568
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              496.923,
+              496.961
+            ],
+            "TL_SPRD_RW": [
+              568
+            ]
+          },
+          {
+            "intervalM": [
+              496.961,
+              499.933
+            ],
+            "RDL_RDAR_AS": [
+              100544
+            ],
+            "TL_SPRD_RW": [
+              568
+            ]
+          },
+          {
+            "intervalM": [
+              499.933,
+              500.376
+            ],
+            "RDL_RDAR_AS": [
+              100544
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 500.376,
+        "toM": 592.407,
+        "lengthM": 92.031,
+        "fromXY": [
+          198075.39,
+          534654.69
+        ],
+        "toXY": [
+          198152.065,
+          534603.796
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 592.407,
+        "toM": 606.437,
+        "lengthM": 14.03,
+        "fromXY": [
+          198152.065,
+          534603.796
+        ],
+        "toXY": [
+          198163.78,
+          534596.075
+        ],
+        "kind": "namedCrossing",
+        "junctions": [
+          "J102"
+        ],
+        "records": {
+          "RDL_RDAR_AS": [
+            100547
+          ],
+          "TL_SPRD_RW": [
+            563
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              592.407,
+              596.996
+            ],
+            "TL_SPRD_RW": [
+              563
+            ]
+          },
+          {
+            "intervalM": [
+              596.996,
+              602.601
+            ],
+            "RDL_RDAR_AS": [
+              100547
+            ],
+            "TL_SPRD_RW": [
+              563
+            ]
+          },
+          {
+            "intervalM": [
+              602.601,
+              606.437
+            ],
+            "TL_SPRD_RW": [
+              563
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 606.437,
+        "toM": 614.214,
+        "lengthM": 7.777,
+        "fromXY": [
+          198163.78,
+          534596.075
+        ],
+        "toXY": [
+          198170.274,
+          534591.795
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 614.214,
+        "toM": 626.069,
+        "lengthM": 11.855,
+        "fromXY": [
+          198170.274,
+          534591.795
+        ],
+        "toXY": [
+          198180.172,
+          534585.272
+        ],
+        "kind": "namedCrossing",
+        "junctions": [
+          "J103"
+        ],
+        "records": {
+          "RDL_RDAR_AS": [
+            100551
+          ],
+          "TL_SPRD_RW": [
+            351
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              614.214,
+              617.47
+            ],
+            "RDL_RDAR_AS": [
+              100551
+            ]
+          },
+          {
+            "intervalM": [
+              617.47,
+              624.25
+            ],
+            "RDL_RDAR_AS": [
+              100551
+            ],
+            "TL_SPRD_RW": [
+              351
+            ]
+          },
+          {
+            "intervalM": [
+              624.25,
+              626.069
+            ],
+            "RDL_RDAR_AS": [
+              100551
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 626.069,
+        "toM": 665.677,
+        "lengthM": 39.608,
+        "fromXY": [
+          198180.172,
+          534585.272
+        ],
+        "toXY": [
+          198213.243,
+          534563.475
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 665.677,
+        "toM": 717.319,
+        "lengthM": 51.642,
+        "fromXY": [
+          198213.243,
+          534563.475
+        ],
+        "toXY": [
+          198256.363,
+          534535.057
+        ],
+        "kind": "namedCrossing",
+        "junctions": [
+          "J104"
+        ],
+        "records": {
+          "RDL_RDAR_AS": [
+            100679
+          ],
+          "TL_SPRD_RW": [
+            681,
+            858
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              665.677,
+              669.314
+            ],
+            "TL_SPRD_RW": [
+              858
+            ]
+          },
+          {
+            "intervalM": [
+              669.314,
+              670.149
+            ],
+            "RDL_RDAR_AS": [
+              100679
+            ],
+            "TL_SPRD_RW": [
+              858
+            ]
+          },
+          {
+            "intervalM": [
+              670.149,
+              670.149
+            ],
+            "RDL_RDAR_AS": [
+              100679
+            ]
+          },
+          {
+            "intervalM": [
+              670.149,
+              717.055
+            ],
+            "RDL_RDAR_AS": [
+              100679
+            ],
+            "TL_SPRD_RW": [
+              681
+            ]
+          },
+          {
+            "intervalM": [
+              717.055,
+              717.319
+            ],
+            "RDL_RDAR_AS": [
+              100679
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 717.319,
+        "toM": 829.458,
+        "lengthM": 112.14,
+        "fromXY": [
+          198256.363,
+          534535.057
+        ],
+        "toXY": [
+          198349.995,
+          534473.347
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 829.458,
+        "toM": 833.029,
+        "lengthM": 3.57,
+        "fromXY": [
+          198349.995,
+          534473.347
+        ],
+        "toXY": [
+          198352.976,
+          534471.382
+        ],
+        "kind": "unassignedOverlap",
+        "junctions": [],
+        "records": {
+          "RDL_RDAR_AS": [
+            100678
+          ],
+          "TL_SPRD_RW": [
+            363
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              829.458,
+              829.556
+            ],
+            "TL_SPRD_RW": [
+              363
+            ]
+          },
+          {
+            "intervalM": [
+              829.556,
+              832.763
+            ],
+            "RDL_RDAR_AS": [
+              100678
+            ],
+            "TL_SPRD_RW": [
+              363
+            ]
+          },
+          {
+            "intervalM": [
+              832.763,
+              833.029
+            ],
+            "RDL_RDAR_AS": [
+              100678
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 833.029,
+        "toM": 953.371,
+        "lengthM": 120.342,
+        "fromXY": [
+          198352.976,
+          534471.382
+        ],
+        "toXY": [
+          198453.579,
+          534405.344
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 953.371,
+        "toM": 956.901,
+        "lengthM": 3.53,
+        "fromXY": [
+          198453.579,
+          534405.344
+        ],
+        "toXY": [
+          198456.551,
+          534403.438
+        ],
+        "kind": "unassignedOverlap",
+        "junctions": [],
+        "records": {
+          "RDL_RDAR_AS": [
+            100556
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              953.371,
+              956.901
+            ],
+            "RDL_RDAR_AS": [
+              100556
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 956.901,
+        "toM": 1067.247,
+        "lengthM": 110.345,
+        "fromXY": [
+          198456.551,
+          534403.438
+        ],
+        "toXY": [
+          198549.439,
+          534343.873
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 1067.247,
+        "toM": 1083.248,
+        "lengthM": 16.002,
+        "fromXY": [
+          198549.439,
+          534343.873
+        ],
+        "toXY": [
+          198562.909,
+          534335.235
+        ],
+        "kind": "adjoiningRecords",
+        "junctions": [],
+        "records": {
+          "RDL_RDAR_AS": [
+            100735,
+            100737
+          ],
+          "TL_SPRD_RW": [
+            369,
+            370
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              1067.247,
+              1071.11
+            ],
+            "RDL_RDAR_AS": [
+              100737
+            ]
+          },
+          {
+            "intervalM": [
+              1071.11,
+              1079.411
+            ],
+            "RDL_RDAR_AS": [
+              100737
+            ],
+            "TL_SPRD_RW": [
+              370
+            ]
+          },
+          {
+            "intervalM": [
+              1079.411,
+              1080.409
+            ],
+            "RDL_RDAR_AS": [
+              100735
+            ],
+            "TL_SPRD_RW": [
+              370
+            ]
+          },
+          {
+            "intervalM": [
+              1080.409,
+              1083.023
+            ],
+            "RDL_RDAR_AS": [
+              100735
+            ],
+            "TL_SPRD_RW": [
+              369
+            ]
+          },
+          {
+            "intervalM": [
+              1083.023,
+              1083.248
+            ],
+            "RDL_RDAR_AS": [
+              100735
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 1083.248,
+        "toM": 1135.871,
+        "lengthM": 52.622,
+        "fromXY": [
+          198562.909,
+          534335.235
+        ],
+        "toXY": [
+          198607.206,
+          534306.829
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 1135.871,
+        "toM": 1158.942,
+        "lengthM": 23.071,
+        "fromXY": [
+          198607.206,
+          534306.829
+        ],
+        "toXY": [
+          198626.627,
+          534294.375
+        ],
+        "kind": "namedCrossing",
+        "junctions": [
+          "J105"
+        ],
+        "records": {
+          "TL_SPRD_RW": [
+            657
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              1135.871,
+              1158.942
+            ],
+            "TL_SPRD_RW": [
+              657
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 1158.942,
+        "toM": 1341.87,
+        "lengthM": 182.928,
+        "fromXY": [
+          198626.627,
+          534294.375
+        ],
+        "toXY": [
+          198780.894,
+          534196.068
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 1341.87,
+        "toM": 1350.252,
+        "lengthM": 8.382,
+        "fromXY": [
+          198780.894,
+          534196.068
+        ],
+        "toXY": [
+          198787.958,
+          534191.556
+        ],
+        "kind": "unassignedOverlap",
+        "junctions": [],
+        "records": {
+          "RDL_RDAR_AS": [
+            100773
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              1341.87,
+              1350.252
+            ],
+            "RDL_RDAR_AS": [
+              100773
+            ]
+          }
+        ]
+      },
+      {
+        "fromM": 1350.252,
+        "toM": 1364.397,
+        "lengthM": 14.144,
+        "fromXY": [
+          198787.958,
+          534191.556
+        ],
+        "toXY": [
+          198799.879,
+          534183.943
+        ],
+        "kind": "noIndependentSurface",
+        "junctions": [],
+        "records": {}
+      },
+      {
+        "fromM": 1364.397,
+        "toM": 1367.906,
+        "lengthM": 3.51,
+        "fromXY": [
+          198799.879,
+          534183.943
+        ],
+        "toXY": [
+          198802.837,
+          534182.054
+        ],
+        "kind": "adjoiningRecords",
+        "junctions": [],
+        "records": {
+          "RDL_RDAR_AS": [
+            100764,
+            100773
+          ],
+          "TL_SPRD_RW": [
+            409
+          ]
+        },
+        "slices": [
+          {
+            "intervalM": [
+              1364.397,
+              1365.181
+            ],
+            "RDL_RDAR_AS": [
+              100773
+            ]
+          },
+          {
+            "intervalM": [
+              1365.181,
+              1366.462
+            ],
+            "RDL_RDAR_AS": [
+              100764
+            ]
+          },
+          {
+            "intervalM": [
+              1366.462,
+              1367.852
+            ],
+            "RDL_RDAR_AS": [
+              100764
+            ],
+            "TL_SPRD_RW": [
+              409
+            ]
+          },
+          {
+            "intervalM": [
+              1367.852,
+              1367.906
+            ],
+            "RDL_RDAR_AS": [
+              100764
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "classification": "본선과 독립적인 차도면 및 581 이외 실폭도로를 중심선에서 잘라 인접한 구간끼리 묶었다. namedCrossing은 J100~105를 포함하는 구간, adjoiningRecords는 같은 레이어의 여러 기록이 맞닿는 무명 구간, unassignedOverlap은 나머지 중첩, noIndependentSurface는 해당 독립 면 없음이다. 맞닿음은 실제 합류나 램프 증거가 아니다.",
+  "crossingRule": "normalToOtherRoad는 교차도로 자체의 법선으로 본 횡단폭이다. along1591은 고속도로 축이 해당 도로면 내부를 통과하는 거리다. normalTo1591은 고속도로 법선과 만나는 연속 면의 길이로, 평행에 가까운 교차도로를 따라 길어질 수 있다. 어느 값도 고속도로 상판 폭이 아니다. 모든 거리의 단위는 m다.",
+  "intersections": [
+    {
+      "id": "J100",
+      "xy": [
+        197941.257,
+        534751.978
+      ],
+      "local": [
+        -508.743,
+        1.978
+      ],
+      "fromNWm": 334.567,
+      "otherRoad": "삼현로",
+      "otherRoadId": 247,
+      "otherRegisteredWidthM": 4.0,
+      "acuteCrossingAngleDeg": 47.86,
+      "otherDirectionDeg": 356.132,
+      "independentSurfaces": [
+        {
+          "layer": "TL_SPRD_RW",
+          "id": 395,
+          "mapUse": "excludedOldRW",
+          "along1591": {
+            "fromM": 332.881,
+            "toM": 336.252,
+            "lengthM": 3.372,
+            "fromXY": [
+              197939.933,
+              534753.022
+            ],
+            "toXY": [
+              197942.58,
+              534750.934
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 1.25,
+            "rightM": 1.25,
+            "widthM": 2.5,
+            "leftXY": [
+              197940.009,
+              534751.894
+            ],
+            "rightXY": [
+              197942.504,
+              534752.062
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 1.863,
+            "rightM": 1.863,
+            "widthM": 3.726,
+            "leftXY": [
+              197942.411,
+              534753.441
+            ],
+            "rightXY": [
+              197940.103,
+              534750.515
+            ],
+            "windowClipped": false
+          }
+        },
+        {
+          "layer": "RDL_RDAR_AS",
+          "id": 100543,
+          "mapUse": "carriagewayInventory",
+          "along1591": {
+            "fromM": 331.545,
+            "toM": 336.297,
+            "lengthM": 4.752,
+            "fromXY": [
+              197938.884,
+              534753.85
+            ],
+            "toXY": [
+              197942.615,
+              534750.906
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 1.939,
+            "rightM": 1.145,
+            "widthM": 3.085,
+            "leftXY": [
+              197939.322,
+              534751.847
+            ],
+            "rightXY": [
+              197942.399,
+              534752.055
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 1.437,
+            "rightM": 2.565,
+            "widthM": 4.002,
+            "leftXY": [
+              197942.147,
+              534753.106
+            ],
+            "rightXY": [
+              197939.668,
+              534749.964
+            ],
+            "windowClipped": false
+          }
+        }
+      ],
+      "normalTo1591": {
+        "rw581": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            197956.741,
+            534771.605
+          ],
+          "rightXY": [
+            197925.772,
+            534732.351
+          ],
+          "windowClipped": false
+        },
+        "cover": {
+          "leftM": 25.0,
+          "rightM": 24.999,
+          "widthM": 50.0,
+          "leftXY": [
+            197956.742,
+            534771.605
+          ],
+          "rightXY": [
+            197925.772,
+            534732.352
+          ],
+          "windowClipped": false
+        },
+        "roadLots": {
+          "leftM": 59.534,
+          "rightM": 27.094,
+          "widthM": 86.628,
+          "leftXY": [
+            197978.132,
+            534798.717
+          ],
+          "rightXY": [
+            197924.474,
+            534730.707
+          ],
+          "windowClipped": false
+        },
+        "otherRW": {
+          "leftM": 1.863,
+          "rightM": 1.863,
+          "widthM": 3.726,
+          "leftXY": [
+            197942.411,
+            534753.441
+          ],
+          "rightXY": [
+            197940.103,
+            534750.515
+          ],
+          "windowClipped": false
+        },
+        "carriageway": {
+          "leftM": 1.437,
+          "rightM": 2.565,
+          "widthM": 4.002,
+          "leftXY": [
+            197942.147,
+            534753.106
+          ],
+          "rightXY": [
+            197939.668,
+            534749.964
+          ],
+          "windowClipped": false
+        },
+        "modelStreet": null
+      },
+      "lots": [
+        "4129010300106270000"
+      ],
+      "verifiedDeckEdges": null
+    },
+    {
+      "id": "J101",
+      "xy": [
+        198073.776,
+        534655.782
+      ],
+      "local": [
+        -376.224,
+        -94.218
+      ],
+      "fromNWm": 498.428,
+      "otherRoad": "삼현로",
+      "otherRoadId": 361,
+      "otherRegisteredWidthM": 3.0,
+      "acuteCrossingAngleDeg": 85.475,
+      "otherDirectionDeg": 38.613,
+      "independentSurfaces": [
+        {
+          "layer": "TL_SPRD_RW",
+          "id": 568,
+          "mapUse": "retainedRW",
+          "along1591": {
+            "fromM": 496.923,
+            "toM": 499.933,
+            "lengthM": 3.009,
+            "fromXY": [
+              198072.53,
+              534656.625
+            ],
+            "toXY": [
+              198075.022,
+              534654.939
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 1.5,
+            "rightM": 1.5,
+            "widthM": 3.0,
+            "leftXY": [
+              198072.604,
+              534656.718
+            ],
+            "rightXY": [
+              198074.948,
+              534654.846
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 74.221,
+            "rightM": 28.279,
+            "widthM": 102.499,
+            "leftXY": [
+              198115.374,
+              534717.25
+            ],
+            "rightXY": [
+              198057.927,
+              534632.362
+            ],
+            "windowClipped": false
+          }
+        },
+        {
+          "layer": "RDL_RDAR_AS",
+          "id": 100544,
+          "mapUse": "carriagewayInventory",
+          "along1591": {
+            "fromM": 496.961,
+            "toM": 500.376,
+            "lengthM": 3.415,
+            "fromXY": [
+              198072.561,
+              534656.604
+            ],
+            "toXY": [
+              198075.39,
+              534654.69
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 1.459,
+            "rightM": 1.94,
+            "widthM": 3.399,
+            "leftXY": [
+              198072.636,
+              534656.693
+            ],
+            "rightXY": [
+              198075.292,
+              534654.572
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 74.116,
+            "rightM": 27.177,
+            "widthM": 101.292,
+            "leftXY": [
+              198115.315,
+              534717.163
+            ],
+            "rightXY": [
+              198058.544,
+              534633.275
+            ],
+            "windowClipped": false
+          }
+        }
+      ],
+      "normalTo1591": {
+        "rw581": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198087.788,
+            534676.486
+          ],
+          "rightXY": [
+            198059.765,
+            534635.078
+          ],
+          "windowClipped": false
+        },
+        "cover": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198087.788,
+            534676.487
+          ],
+          "rightXY": [
+            198059.765,
+            534635.078
+          ],
+          "windowClipped": false
+        },
+        "roadLots": {
+          "leftM": 11.117,
+          "rightM": 10.773,
+          "widthM": 21.89,
+          "leftXY": [
+            198080.007,
+            534664.989
+          ],
+          "rightXY": [
+            198067.738,
+            534646.86
+          ],
+          "windowClipped": false
+        },
+        "otherRW": {
+          "leftM": 74.221,
+          "rightM": 28.279,
+          "widthM": 102.499,
+          "leftXY": [
+            198115.374,
+            534717.25
+          ],
+          "rightXY": [
+            198057.927,
+            534632.362
+          ],
+          "windowClipped": false
+        },
+        "carriageway": {
+          "leftM": 74.116,
+          "rightM": 27.177,
+          "widthM": 101.292,
+          "leftXY": [
+            198115.315,
+            534717.163
+          ],
+          "rightXY": [
+            198058.544,
+            534633.275
+          ],
+          "windowClipped": false
+        },
+        "modelStreet": {
+          "leftM": 74.22,
+          "rightM": 28.279,
+          "widthM": 102.499,
+          "leftXY": [
+            198115.374,
+            534717.249
+          ],
+          "rightXY": [
+            198057.927,
+            534632.362
+          ],
+          "windowClipped": false
+        }
+      },
+      "lots": [
+        "4129010300105690001"
+      ],
+      "verifiedDeckEdges": null
+    },
+    {
+      "id": "J102",
+      "xy": [
+        198157.923,
+        534599.935
+      ],
+      "local": [
+        -292.077,
+        -150.065
+      ],
+      "fromNWm": 599.422,
+      "otherRoad": "삼현로",
+      "otherRoadId": 343,
+      "otherRegisteredWidthM": 12.226,
+      "acuteCrossingAngleDeg": 60.621,
+      "otherDirectionDeg": 4.008,
+      "independentSurfaces": [
+        {
+          "layer": "TL_SPRD_RW",
+          "id": 563,
+          "mapUse": "retainedRW",
+          "along1591": {
+            "fromM": 592.407,
+            "toM": 606.437,
+            "lengthM": 14.03,
+            "fromXY": [
+              198152.065,
+              534603.796
+            ],
+            "toXY": [
+              198163.78,
+              534596.075
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 6.113,
+            "rightM": 6.113,
+            "widthM": 12.226,
+            "leftXY": [
+              198151.825,
+              534600.363
+            ],
+            "rightXY": [
+              198164.021,
+              534599.508
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 15.103,
+            "rightM": 12.46,
+            "widthM": 27.563,
+            "leftXY": [
+              198166.234,
+              534612.546
+            ],
+            "rightXY": [
+              198151.066,
+              534589.531
+            ],
+            "windowClipped": false
+          }
+        },
+        {
+          "layer": "RDL_RDAR_AS",
+          "id": 100547,
+          "mapUse": "carriagewayInventory",
+          "along1591": {
+            "fromM": 596.996,
+            "toM": 602.601,
+            "lengthM": 5.605,
+            "fromXY": [
+              198155.897,
+              534601.27
+            ],
+            "toXY": [
+              198160.577,
+              534598.186
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 2.229,
+            "rightM": 2.933,
+            "widthM": 5.162,
+            "leftXY": [
+              198155.699,
+              534600.091
+            ],
+            "rightXY": [
+              198160.848,
+              534599.73
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 7.32,
+            "rightM": 5.274,
+            "widthM": 12.594,
+            "leftXY": [
+              198161.951,
+              534606.047
+            ],
+            "rightXY": [
+              198155.021,
+              534595.532
+            ],
+            "windowClipped": false
+          }
+        }
+      ],
+      "normalTo1591": {
+        "rw581": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198171.68,
+            534620.809
+          ],
+          "rightXY": [
+            198144.165,
+            534579.061
+          ],
+          "windowClipped": false
+        },
+        "cover": {
+          "leftM": 25.0,
+          "rightM": 24.999,
+          "widthM": 49.999,
+          "leftXY": [
+            198171.68,
+            534620.81
+          ],
+          "rightXY": [
+            198144.166,
+            534579.062
+          ],
+          "windowClipped": false
+        },
+        "roadLots": {
+          "leftM": 25.966,
+          "rightM": 24.635,
+          "widthM": 50.6,
+          "leftXY": [
+            198172.212,
+            534621.616
+          ],
+          "rightXY": [
+            198144.366,
+            534579.366
+          ],
+          "windowClipped": false
+        },
+        "otherRW": {
+          "leftM": 15.103,
+          "rightM": 12.46,
+          "widthM": 27.563,
+          "leftXY": [
+            198166.234,
+            534612.546
+          ],
+          "rightXY": [
+            198151.066,
+            534589.531
+          ],
+          "windowClipped": false
+        },
+        "carriageway": {
+          "leftM": 7.32,
+          "rightM": 5.274,
+          "widthM": 12.594,
+          "leftXY": [
+            198161.951,
+            534606.047
+          ],
+          "rightXY": [
+            198155.021,
+            534595.532
+          ],
+          "windowClipped": false
+        },
+        "modelStreet": {
+          "leftM": 15.102,
+          "rightM": 12.46,
+          "widthM": 27.563,
+          "leftXY": [
+            198166.234,
+            534612.545
+          ],
+          "rightXY": [
+            198151.066,
+            534589.532
+          ],
+          "windowClipped": false
+        }
+      },
+      "lots": [
+        "4129010300103140003"
+      ],
+      "verifiedDeckEdges": null
+    },
+    {
+      "id": "J103",
+      "xy": [
+        198175.931,
+        534588.067
+      ],
+      "local": [
+        -274.069,
+        -161.933
+      ],
+      "fromNWm": 620.99,
+      "otherRoad": "삼현로",
+      "otherRoadId": 246,
+      "otherRegisteredWidthM": 15.0,
+      "acuteCrossingAngleDeg": 85.534,
+      "otherDirectionDeg": 37.853,
+      "independentSurfaces": [
+        {
+          "layer": "TL_SPRD_RW",
+          "id": 351,
+          "mapUse": "excludedOldRW",
+          "along1591": {
+            "fromM": 617.47,
+            "toM": 624.25,
+            "lengthM": 6.78,
+            "fromXY": [
+              198172.992,
+              534590.004
+            ],
+            "toXY": [
+              198178.653,
+              534586.273
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 3.508,
+            "rightM": 3.25,
+            "widthM": 6.758,
+            "leftXY": [
+              198173.161,
+              534590.219
+            ],
+            "rightXY": [
+              198178.497,
+              534586.072
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 42.456,
+            "rightM": 14.666,
+            "widthM": 57.122,
+            "leftXY": [
+              198199.294,
+              534623.516
+            ],
+            "rightXY": [
+              198167.86,
+              534575.821
+            ],
+            "windowClipped": false
+          }
+        },
+        {
+          "layer": "RDL_RDAR_AS",
+          "id": 100551,
+          "mapUse": "carriagewayInventory",
+          "along1591": {
+            "fromM": 614.214,
+            "toM": 626.069,
+            "lengthM": 11.855,
+            "fromXY": [
+              198170.274,
+              534591.795
+            ],
+            "toXY": [
+              198180.172,
+              534585.272
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 6.588,
+            "rightM": 5.006,
+            "widthM": 11.595,
+            "leftXY": [
+              198170.729,
+              534592.11
+            ],
+            "rightXY": [
+              198179.884,
+              534584.995
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 65.055,
+            "rightM": 20.661,
+            "widthM": 85.715,
+            "leftXY": [
+              198211.731,
+              534642.385
+            ],
+            "rightXY": [
+              198164.562,
+              534570.816
+            ],
+            "windowClipped": false
+          }
+        }
+      ],
+      "normalTo1591": {
+        "rw581": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198189.688,
+            534608.941
+          ],
+          "rightXY": [
+            198162.174,
+            534567.193
+          ],
+          "windowClipped": false
+        },
+        "cover": {
+          "leftM": 25.0,
+          "rightM": 24.999,
+          "widthM": 49.999,
+          "leftXY": [
+            198189.689,
+            534608.941
+          ],
+          "rightXY": [
+            198162.174,
+            534567.193
+          ],
+          "windowClipped": false
+        },
+        "roadLots": {
+          "leftM": 157.021,
+          "rightM": 32.714,
+          "widthM": 189.735,
+          "leftXY": [
+            198262.34,
+            534719.174
+          ],
+          "rightXY": [
+            198157.929,
+            534560.751
+          ],
+          "windowClipped": false
+        },
+        "otherRW": {
+          "leftM": 42.456,
+          "rightM": 14.666,
+          "widthM": 57.122,
+          "leftXY": [
+            198199.294,
+            534623.516
+          ],
+          "rightXY": [
+            198167.86,
+            534575.821
+          ],
+          "windowClipped": false
+        },
+        "carriageway": {
+          "leftM": 65.055,
+          "rightM": 20.661,
+          "widthM": 85.715,
+          "leftXY": [
+            198211.731,
+            534642.385
+          ],
+          "rightXY": [
+            198164.562,
+            534570.816
+          ],
+          "windowClipped": false
+        },
+        "modelStreet": null
+      },
+      "lots": [
+        "4129010300106090085"
+      ],
+      "verifiedDeckEdges": null
+    },
+    {
+      "id": "J104",
+      "xy": [
+        198238.727,
+        534546.68
+      ],
+      "local": [
+        -211.273,
+        -203.32
+      ],
+      "fromNWm": 696.198,
+      "otherRoad": "과천대로",
+      "otherRoadId": 199,
+      "otherRegisteredWidthM": 54.0,
+      "acuteCrossingAngleDeg": 72.76,
+      "otherDirectionDeg": 16.147,
+      "independentSurfaces": [
+        {
+          "layer": "TL_SPRD_RW",
+          "id": 681,
+          "mapUse": "retainedRW",
+          "along1591": {
+            "fromM": 670.149,
+            "toM": 717.055,
+            "lengthM": 46.906,
+            "fromXY": [
+              198216.977,
+              534561.015
+            ],
+            "toXY": [
+              198256.142,
+              534535.202
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 23.696,
+            "rightM": 19.68,
+            "widthM": 43.376,
+            "leftXY": [
+              198215.966,
+              534553.27
+            ],
+            "rightXY": [
+              198257.631,
+              534541.207
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 65.796,
+            "rightM": 61.103,
+            "widthM": 126.898,
+            "leftXY": [
+              198274.935,
+              534601.617
+            ],
+            "rightXY": [
+              198205.103,
+              534495.661
+            ],
+            "windowClipped": false
+          }
+        },
+        {
+          "layer": "RDL_RDAR_AS",
+          "id": 100679,
+          "mapUse": "carriagewayInventory",
+          "along1591": {
+            "fromM": 669.314,
+            "toM": 717.319,
+            "lengthM": 48.005,
+            "fromXY": [
+              198216.28,
+              534561.474
+            ],
+            "toXY": [
+              198256.363,
+              534535.057
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 24.76,
+            "rightM": 19.864,
+            "widthM": 44.624,
+            "leftXY": [
+              198214.944,
+              534553.566
+            ],
+            "rightXY": [
+              198257.808,
+              534541.155
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 67.779,
+            "rightM": 61.96,
+            "widthM": 129.739,
+            "leftXY": [
+              198276.026,
+              534603.273
+            ],
+            "rightXY": [
+              198204.631,
+              534494.945
+            ],
+            "windowClipped": false
+          }
+        }
+      ],
+      "normalTo1591": {
+        "rw581": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198252.485,
+            534567.554
+          ],
+          "rightXY": [
+            198224.97,
+            534525.806
+          ],
+          "windowClipped": false
+        },
+        "cover": {
+          "leftM": 25.0,
+          "rightM": 24.999,
+          "widthM": 49.999,
+          "leftXY": [
+            198252.485,
+            534567.554
+          ],
+          "rightXY": [
+            198224.97,
+            534525.806
+          ],
+          "windowClipped": false
+        },
+        "roadLots": {
+          "leftM": 104.959,
+          "rightM": 87.987,
+          "widthM": 192.946,
+          "leftXY": [
+            198296.486,
+            534634.317
+          ],
+          "rightXY": [
+            198190.308,
+            534473.213
+          ],
+          "windowClipped": false
+        },
+        "otherRW": {
+          "leftM": 65.796,
+          "rightM": 70.756,
+          "widthM": 136.551,
+          "leftXY": [
+            198274.935,
+            534601.617
+          ],
+          "rightXY": [
+            198199.79,
+            534487.601
+          ],
+          "windowClipped": false
+        },
+        "carriageway": {
+          "leftM": 67.779,
+          "rightM": 61.96,
+          "widthM": 129.739,
+          "leftXY": [
+            198276.026,
+            534603.273
+          ],
+          "rightXY": [
+            198204.631,
+            534494.945
+          ],
+          "windowClipped": false
+        },
+        "modelStreet": {
+          "leftM": 65.794,
+          "rightM": 70.755,
+          "widthM": 136.55,
+          "leftXY": [
+            198274.934,
+            534601.616
+          ],
+          "rightXY": [
+            198199.791,
+            534487.601
+          ],
+          "windowClipped": false
+        }
+      },
+      "lots": [
+        "4129010300200370007"
+      ],
+      "verifiedDeckEdges": null
+    },
+    {
+      "id": "J105",
+      "xy": [
+        198616.916,
+        534300.602
+      ],
+      "local": [
+        166.916,
+        -449.398
+      ],
+      "fromNWm": 1147.406,
+      "otherRoad": "과천대로2길",
+      "otherRoadId": 1634,
+      "otherRegisteredWidthM": 23.0,
+      "acuteCrossingAngleDeg": 85.491,
+      "otherDirectionDeg": 28.162,
+      "independentSurfaces": [
+        {
+          "layer": "TL_SPRD_RW",
+          "id": 657,
+          "mapUse": "retainedRW",
+          "along1591": {
+            "fromM": 1135.871,
+            "toM": 1158.942,
+            "lengthM": 23.071,
+            "fromXY": [
+              198607.206,
+              534306.829
+            ],
+            "toXY": [
+              198626.627,
+              534294.375
+            ]
+          },
+          "normalToOtherRoad": {
+            "leftM": 11.5,
+            "rightM": 11.5,
+            "widthM": 23.0,
+            "leftXY": [
+              198606.778,
+              534306.03
+            ],
+            "rightXY": [
+              198627.055,
+              534295.175
+            ],
+            "windowClipped": false
+          },
+          "normalTo1591": {
+            "leftM": 146.284,
+            "rightM": 148.753,
+            "widthM": 295.037,
+            "leftXY": [
+              198695.881,
+              534423.742
+            ],
+            "rightXY": [
+              198536.619,
+              534175.384
+            ],
+            "windowClipped": false
+          }
+        }
+      ],
+      "normalTo1591": {
+        "rw581": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198630.411,
+            534321.647
+          ],
+          "rightXY": [
+            198603.421,
+            534279.558
+          ],
+          "windowClipped": false
+        },
+        "cover": {
+          "leftM": 25.0,
+          "rightM": 25.0,
+          "widthM": 50.0,
+          "leftXY": [
+            198630.412,
+            534321.647
+          ],
+          "rightXY": [
+            198603.421,
+            534279.558
+          ],
+          "windowClipped": false
+        },
+        "roadLots": {
+          "leftM": 40.373,
+          "rightM": 149.047,
+          "widthM": 189.42,
+          "leftXY": [
+            198638.71,
+            534334.588
+          ],
+          "rightXY": [
+            198536.46,
+            534175.136
+          ],
+          "windowClipped": false
+        },
+        "otherRW": {
+          "leftM": 146.284,
+          "rightM": 148.753,
+          "widthM": 295.037,
+          "leftXY": [
+            198695.881,
+            534423.742
+          ],
+          "rightXY": [
+            198536.619,
+            534175.384
+          ],
+          "windowClipped": false
+        },
+        "carriageway": null,
+        "modelStreet": {
+          "leftM": 146.286,
+          "rightM": 148.752,
+          "widthM": 295.038,
+          "leftXY": [
+            198695.883,
+            534423.744
+          ],
+          "rightXY": [
+            198536.619,
+            534175.384
+          ],
+          "windowClipped": false
+        }
+      },
+      "lots": [
+        "4129010300102330000"
+      ],
+      "verifiedDeckEdges": null
+    }
+  ],
+  "independentInventory": [
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 351,
+      "rdLink": null,
+      "excludedRW": {
+        "id": 351,
+        "date": "20140103",
+        "overlap": 309.26
+      },
+      "operation": "20140103000000",
+      "lodYmd": null,
+      "overlapWith581M2": 339.077,
+      "axis": {
+        "totalM": 6.78,
+        "intervalsM": [
+          [
+            617.47,
+            624.25
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 363,
+      "rdLink": null,
+      "excludedRW": {
+        "id": 363,
+        "date": "20130924",
+        "overlap": 77.33
+      },
+      "operation": "20130924000000",
+      "lodYmd": null,
+      "overlapWith581M2": 168.104,
+      "axis": {
+        "totalM": 3.304,
+        "intervalsM": [
+          [
+            829.458,
+            832.763
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 369,
+      "rdLink": null,
+      "excludedRW": {
+        "id": 369,
+        "date": "20130924",
+        "overlap": 46.05
+      },
+      "operation": "20130924000000",
+      "lodYmd": null,
+      "overlapWith581M2": 86.774,
+      "axis": {
+        "totalM": 2.614,
+        "intervalsM": [
+          [
+            1080.409,
+            1083.023
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 370,
+      "rdLink": null,
+      "excludedRW": {
+        "id": 370,
+        "date": "20130924",
+        "overlap": 262.54
+      },
+      "operation": "20130924000000",
+      "lodYmd": null,
+      "overlapWith581M2": 484.09,
+      "axis": {
+        "totalM": 9.299,
+        "intervalsM": [
+          [
+            1071.11,
+            1080.409
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 395,
+      "rdLink": null,
+      "excludedRW": {
+        "id": 395,
+        "date": "20130924",
+        "overlap": 396.1
+      },
+      "operation": "20130924000000",
+      "lodYmd": null,
+      "overlapWith581M2": 165.833,
+      "axis": {
+        "totalM": 3.372,
+        "intervalsM": [
+          [
+            332.881,
+            336.252
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 409,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20130924000000",
+      "lodYmd": null,
+      "overlapWith581M2": 84.454,
+      "axis": {
+        "totalM": 1.39,
+        "intervalsM": [
+          [
+            1366.462,
+            1367.852
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 563,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20191029103317",
+      "lodYmd": null,
+      "overlapWith581M2": 675.266,
+      "axis": {
+        "totalM": 14.03,
+        "intervalsM": [
+          [
+            592.407,
+            606.437
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 568,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20191029103737",
+      "lodYmd": null,
+      "overlapWith581M2": 150.557,
+      "axis": {
+        "totalM": 3.009,
+        "intervalsM": [
+          [
+            496.923,
+            499.933
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 657,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20210917153559",
+      "lodYmd": null,
+      "overlapWith581M2": 1153.551,
+      "axis": {
+        "totalM": 23.071,
+        "intervalsM": [
+          [
+            1135.871,
+            1158.942
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 681,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20240517160324",
+      "lodYmd": null,
+      "overlapWith581M2": 2312.321,
+      "axis": {
+        "totalM": 46.906,
+        "intervalsM": [
+          [
+            670.149,
+            717.055
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 857,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20240526181434",
+      "lodYmd": null,
+      "overlapWith581M2": 19.537,
+      "axis": {
+        "totalM": 0.0,
+        "intervalsM": []
+      }
+    },
+    {
+      "layer": "TL_SPRD_RW",
+      "id": 858,
+      "rdLink": null,
+      "excludedRW": null,
+      "operation": "20240526181542",
+      "lodYmd": null,
+      "overlapWith581M2": 174.334,
+      "axis": {
+        "totalM": 4.472,
+        "intervalsM": [
+          [
+            665.677,
+            670.149
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100764,
+      "rdLink": 200936,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 184.678,
+      "axis": {
+        "totalM": 2.725,
+        "intervalsM": [
+          [
+            1365.181,
+            1367.906
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100735,
+      "rdLink": 200906,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 108.692,
+      "axis": {
+        "totalM": 3.838,
+        "intervalsM": [
+          [
+            1079.411,
+            1083.248
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100556,
+      "rdLink": 200902,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 154.002,
+      "axis": {
+        "totalM": 3.53,
+        "intervalsM": [
+          [
+            953.371,
+            956.901
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100737,
+      "rdLink": 200908,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 628.946,
+      "axis": {
+        "totalM": 12.164,
+        "intervalsM": [
+          [
+            1067.247,
+            1079.411
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100773,
+      "rdLink": 200945,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 509.088,
+      "axis": {
+        "totalM": 9.167,
+        "intervalsM": [
+          [
+            1341.87,
+            1350.252
+          ],
+          [
+            1364.397,
+            1365.181
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100678,
+      "rdLink": 200969,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 169.821,
+      "axis": {
+        "totalM": 3.473,
+        "intervalsM": [
+          [
+            829.556,
+            833.029
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100679,
+      "rdLink": 200970,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 2357.862,
+      "axis": {
+        "totalM": 48.005,
+        "intervalsM": [
+          [
+            669.314,
+            717.319
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100544,
+      "rdLink": 200893,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 160.182,
+      "axis": {
+        "totalM": 3.415,
+        "intervalsM": [
+          [
+            496.961,
+            500.376
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100547,
+      "rdLink": 200896,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 283.168,
+      "axis": {
+        "totalM": 5.605,
+        "intervalsM": [
+          [
+            596.996,
+            602.601
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100551,
+      "rdLink": 200898,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 556.059,
+      "axis": {
+        "totalM": 11.855,
+        "intervalsM": [
+          [
+            614.214,
+            626.069
+          ]
+        ]
+      }
+    },
+    {
+      "layer": "RDL_RDAR_AS",
+      "id": 100543,
+      "rdLink": 200892,
+      "excludedRW": null,
+      "operation": null,
+      "lodYmd": null,
+      "overlapWith581M2": 185.208,
+      "axis": {
+        "totalM": 4.752,
+        "intervalsM": [
+          [
+            331.545,
+            336.297
+          ]
+        ]
+      }
+    }
+  ],
+  "ancillaryIn581": {
+    "RDL_PAVE_AS": [],
+    "RDL_PROT_LS": [],
+    "RDL_MDST_AS": [],
+    "RDL_SMRW_LS": [
+      {
+        "id": 10919,
+        "code": "AZ080",
+        "projectedVertexRangeM": [
+          660.488,
+          661.824
+        ],
+        "lengthM": 4.846,
+        "areaM2": null
+      },
+      {
+        "id": 10920,
+        "code": "AZ080",
+        "projectedVertexRangeM": [
+          647.475,
+          665.722
+        ],
+        "lengthM": 38.665,
+        "areaM2": null
+      },
+      {
+        "id": 11294,
+        "code": "AZ085",
+        "projectedVertexRangeM": [
+          630.492,
+          647.475
+        ],
+        "lengthM": 39.131,
+        "areaM2": null
+      },
+      {
+        "id": 35,
+        "code": "AZ085",
+        "projectedVertexRangeM": [
+          1088.558,
+          1109.259
+        ],
+        "lengthM": 27.483,
+        "areaM2": null
+      }
+    ],
+    "RDL_OCUP_AS": [
+      {
+        "id": 200330,
+        "code": "AZ938",
+        "projectedVertexRangeM": [
+          657.807,
+          678.696
+        ],
+        "lengthM": null,
+        "areaM2": 370.686
+      }
+    ],
+    "RDL_OVPS_AS": []
+  },
+  "parcelRuns": [
+    {
+      "pnu": "4129010300105400002",
+      "lot": "540-2 임",
+      "intervalM": [
+        2.748,
+        6.782
+      ]
+    },
+    {
+      "pnu": "4129010300200700014",
+      "lot": "산 70-14임",
+      "intervalM": [
+        6.782,
+        97.103
+      ]
+    },
+    {
+      "pnu": "4129010300105610001",
+      "lot": "561-1 임",
+      "intervalM": [
+        97.103,
+        112.265
+      ]
+    },
+    {
+      "pnu": "4129010300105610002",
+      "lot": "561-2 임",
+      "intervalM": [
+        112.265,
+        231.656
+      ]
+    },
+    {
+      "pnu": "4129010300106270000",
+      "lot": "627도",
+      "intervalM": [
+        231.656,
+        245.986
+      ]
+    },
+    {
+      "pnu": "4129010300105610000",
+      "lot": "561도",
+      "intervalM": [
+        245.986,
+        280.644
+      ]
+    },
+    {
+      "pnu": "4129010300105620001",
+      "lot": "562-1도",
+      "intervalM": [
+        280.644,
+        323.875
+      ]
+    },
+    {
+      "pnu": "4129010300105620002",
+      "lot": "562-2도",
+      "intervalM": [
+        323.875,
+        328.339
+      ]
+    },
+    {
+      "pnu": "4129010300105620004",
+      "lot": "562-4도",
+      "intervalM": [
+        328.339,
+        332.744
+      ]
+    },
+    {
+      "pnu": "4129010300106270000",
+      "lot": "627도",
+      "intervalM": [
+        332.744,
+        340.068
+      ]
+    },
+    {
+      "pnu": "4129010300105590008",
+      "lot": "559-8도",
+      "intervalM": [
+        340.068,
+        356.969
+      ]
+    },
+    {
+      "pnu": "4129010300105590002",
+      "lot": "559-2도",
+      "intervalM": [
+        356.969,
+        386.959
+      ]
+    },
+    {
+      "pnu": "4129010300105650002",
+      "lot": "565-2답",
+      "intervalM": [
+        386.959,
+        431.671
+      ]
+    },
+    {
+      "pnu": "4129010300105660001",
+      "lot": "566-1답",
+      "intervalM": [
+        431.671,
+        453.206
+      ]
+    },
+    {
+      "pnu": "4129010300105690001",
+      "lot": "569-1도",
+      "intervalM": [
+        453.206,
+        499.683
+      ]
+    },
+    {
+      "pnu": "4129010300106220044",
+      "lot": "622-44구",
+      "intervalM": [
+        499.683,
+        515.733
+      ]
+    },
+    {
+      "pnu": "4129010300103150005",
+      "lot": "315-5도",
+      "intervalM": [
+        515.733,
+        530.519
+      ]
+    },
+    {
+      "pnu": "4129010300103150003",
+      "lot": "315-3도",
+      "intervalM": [
+        530.519,
+        556.83
+      ]
+    },
+    {
+      "pnu": "4129010300103150010",
+      "lot": "315-10 도",
+      "intervalM": [
+        556.83,
+        565.185
+      ]
+    },
+    {
+      "pnu": "4129010300103150012",
+      "lot": "315-12 도",
+      "intervalM": [
+        565.185,
+        571.67
+      ]
+    },
+    {
+      "pnu": "4129010300103140010",
+      "lot": "314-10 도",
+      "intervalM": [
+        571.67,
+        573.444
+      ]
+    },
+    {
+      "pnu": "4129010300103140001",
+      "lot": "314-1도",
+      "intervalM": [
+        573.444,
+        581.85
+      ]
+    },
+    {
+      "pnu": "4129010300103140008",
+      "lot": "314-8 도",
+      "intervalM": [
+        581.85,
+        591.489
+      ]
+    },
+    {
+      "pnu": "4129010300103140009",
+      "lot": "314-9 도",
+      "intervalM": [
+        591.489,
+        593.521
+      ]
+    },
+    {
+      "pnu": "4129010300103140003",
+      "lot": "314-3도",
+      "intervalM": [
+        593.521,
+        607.328
+      ]
+    },
+    {
+      "pnu": "4129010300103140004",
+      "lot": "314-4도",
+      "intervalM": [
+        607.328,
+        608.841
+      ]
+    },
+    {
+      "pnu": "4129010300103140016",
+      "lot": "314-16 도",
+      "intervalM": [
+        608.841,
+        610.05
+      ]
+    },
+    {
+      "pnu": "4129010300103140017",
+      "lot": "314-17 도",
+      "intervalM": [
+        610.05,
+        610.115
+      ]
+    },
+    {
+      "pnu": "4129010300103180013",
+      "lot": "318-13 도",
+      "intervalM": [
+        610.115,
+        616.781
+      ]
+    },
+    {
+      "pnu": "4129010300103180010",
+      "lot": "318-10 도",
+      "intervalM": [
+        616.781,
+        618.582
+      ]
+    },
+    {
+      "pnu": "4129010300103180002",
+      "lot": "318-2도",
+      "intervalM": [
+        618.582,
+        619.102
+      ]
+    },
+    {
+      "pnu": "4129010300106090085",
+      "lot": "609-85 도",
+      "intervalM": [
+        619.102,
+        621.44
+      ]
+    },
+    {
+      "pnu": "4129010300103110011",
+      "lot": "311-11 도",
+      "intervalM": [
+        621.44,
+        624.87
+      ]
+    },
+    {
+      "pnu": "4129010300103110004",
+      "lot": "311-4도",
+      "intervalM": [
+        624.87,
+        626.965
+      ]
+    },
+    {
+      "pnu": "4129010300103110009",
+      "lot": "311-9 도",
+      "intervalM": [
+        626.965,
+        629.61
+      ]
+    },
+    {
+      "pnu": "4129010300103110013",
+      "lot": "311-13 도",
+      "intervalM": [
+        629.61,
+        641.837
+      ]
+    },
+    {
+      "pnu": "4129010300103130019",
+      "lot": "313-19 도",
+      "intervalM": [
+        641.837,
+        647.095
+      ]
+    },
+    {
+      "pnu": "4129010300103130014",
+      "lot": "313-14도",
+      "intervalM": [
+        647.095,
+        648.591
+      ]
+    },
+    {
+      "pnu": "4129010300103130013",
+      "lot": "313-13도",
+      "intervalM": [
+        648.591,
+        662.412
+      ]
+    },
+    {
+      "pnu": "4129010300103130017",
+      "lot": "313-17도",
+      "intervalM": [
+        662.412,
+        664.881
+      ]
+    },
+    {
+      "pnu": "4129010300103120001",
+      "lot": "312-1도",
+      "intervalM": [
+        664.881,
+        680.318
+      ]
+    },
+    {
+      "pnu": "4129010300103130005",
+      "lot": "313-5도",
+      "intervalM": [
+        680.318,
+        680.49
+      ]
+    },
+    {
+      "pnu": "4129010300106090045",
+      "lot": "609-45도",
+      "intervalM": [
+        680.49,
+        689.803
+      ]
+    },
+    {
+      "pnu": "4129010300200370012",
+      "lot": "산 37-12도",
+      "intervalM": [
+        689.803,
+        692.817
+      ]
+    },
+    {
+      "pnu": "4129010300200370007",
+      "lot": "산37-7도",
+      "intervalM": [
+        692.817,
+        706.679
+      ]
+    },
+    {
+      "pnu": "4129010300200370008",
+      "lot": "산37-8도",
+      "intervalM": [
+        706.679,
+        721.285
+      ]
+    },
+    {
+      "pnu": "4129010300100750014",
+      "lot": "75-14도",
+      "intervalM": [
+        721.285,
+        724.883
+      ]
+    },
+    {
+      "pnu": "4129010300100750019",
+      "lot": "75-19도",
+      "intervalM": [
+        724.883,
+        729.295
+      ]
+    },
+    {
+      "pnu": "4129010300100750017",
+      "lot": "75-17도",
+      "intervalM": [
+        729.295,
+        767.278
+      ]
+    },
+    {
+      "pnu": "4129010300100740003",
+      "lot": "74-3도",
+      "intervalM": [
+        767.278,
+        813.351
+      ]
+    },
+    {
+      "pnu": "4129010300100740005",
+      "lot": "74-5도",
+      "intervalM": [
+        813.351,
+        831.786
+      ]
+    },
+    {
+      "pnu": "4129010300106090046",
+      "lot": "609-46도",
+      "intervalM": [
+        831.786,
+        833.374
+      ]
+    },
+    {
+      "pnu": "4129010300100970001",
+      "lot": "97-1도",
+      "intervalM": [
+        833.374,
+        847.68
+      ]
+    },
+    {
+      "pnu": "4129010300100960005",
+      "lot": "96-5도",
+      "intervalM": [
+        847.68,
+        856.393
+      ]
+    },
+    {
+      "pnu": "4129010300100960006",
+      "lot": "96-6도",
+      "intervalM": [
+        856.393,
+        888.057
+      ]
+    },
+    {
+      "pnu": "4129010300100990012",
+      "lot": "99-12도",
+      "intervalM": [
+        888.057,
+        903.755
+      ]
+    },
+    {
+      "pnu": "4129010300101000000",
+      "lot": "100도",
+      "intervalM": [
+        903.755,
+        944.71
+      ]
+    },
+    {
+      "pnu": "4129010300100860008",
+      "lot": "86-8답",
+      "intervalM": [
+        944.71,
+        955.139
+      ]
+    },
+    {
+      "pnu": "4129010300106100018",
+      "lot": "610-18구",
+      "intervalM": [
+        955.139,
+        967.156
+      ]
+    },
+    {
+      "pnu": "4129010300102440000",
+      "lot": "244도",
+      "intervalM": [
+        967.156,
+        982.818
+      ]
+    },
+    {
+      "pnu": "4129010300102440002",
+      "lot": "244-2도",
+      "intervalM": [
+        982.818,
+        999.387
+      ]
+    },
+    {
+      "pnu": "4129010300102430003",
+      "lot": "243-3도",
+      "intervalM": [
+        999.387,
+        1011.054
+      ]
+    },
+    {
+      "pnu": "4129010300102290002",
+      "lot": "229-2도",
+      "intervalM": [
+        1011.054,
+        1058.448
+      ]
+    },
+    {
+      "pnu": "4129010300102290006",
+      "lot": "229-6도",
+      "intervalM": [
+        1058.448,
+        1061.407
+      ]
+    },
+    {
+      "pnu": "4129010300102280001",
+      "lot": "228-1도",
+      "intervalM": [
+        1061.407,
+        1079.707
+      ]
+    },
+    {
+      "pnu": "4129010300102300001",
+      "lot": "230-1도",
+      "intervalM": [
+        1079.707,
+        1082.87
+      ]
+    },
+    {
+      "pnu": "4129010300102300002",
+      "lot": "230-2도",
+      "intervalM": [
+        1082.87,
+        1085.538
+      ]
+    },
+    {
+      "pnu": "4129010300106150003",
+      "lot": "615-3도",
+      "intervalM": [
+        1085.538,
+        1087.838
+      ]
+    },
+    {
+      "pnu": "4129010300102310000",
+      "lot": "231도",
+      "intervalM": [
+        1087.838,
+        1108.398
+      ]
+    },
+    {
+      "pnu": "4129010300102320001",
+      "lot": "232-1도",
+      "intervalM": [
+        1108.398,
+        1144.879
+      ]
+    },
+    {
+      "pnu": "4129010300102330000",
+      "lot": "233도",
+      "intervalM": [
+        1144.879,
+        1148.415
+      ]
+    },
+    {
+      "pnu": "4129010300102330005",
+      "lot": "233-5도",
+      "intervalM": [
+        1148.415,
+        1161.813
+      ]
+    },
+    {
+      "pnu": "4129010300102340002",
+      "lot": "234-2도",
+      "intervalM": [
+        1161.813,
+        1201.594
+      ]
+    },
+    {
+      "pnu": "4129010300102350012",
+      "lot": "235-12임",
+      "intervalM": [
+        1201.594,
+        1303.191
+      ]
+    },
+    {
+      "pnu": "4129010300102350022",
+      "lot": "235-22임",
+      "intervalM": [
+        1303.191,
+        1310.127
+      ]
+    },
+    {
+      "pnu": "4129010300102160008",
+      "lot": "216-8도",
+      "intervalM": [
+        1310.127,
+        1326.474
+      ]
+    },
+    {
+      "pnu": "4129010300102160009",
+      "lot": "216-9도",
+      "intervalM": [
+        1326.474,
+        1326.596
+      ]
+    },
+    {
+      "pnu": "4129010300102350022",
+      "lot": "235-22임",
+      "intervalM": [
+        1326.596,
+        1367.906
+      ]
+    }
+  ],
+  "parcelNote": "연속지적도에서 지번 문자열이 도로 지목으로 끝나는 필지들을 합쳤다. 도로끼리 맞닿은 부분은 토지 폭이 커진다. 조사 창 밖으로 이어지는 필지는 경계에서 잘렸다. 차도와 구조물 경계로 해석하지 않는다.",
+  "profiles": {
+    "stepM": 1,
+    "sampleCount": 1368,
+    "summary": {
+      "rw581": {
+        "sampleCount": 1368,
+        "estimatedCoveredM": 1367.906,
+        "nearRegisteredWidthSamples": 0,
+        "nearBothHalfWidthsSamples": 0,
+        "leftM": {
+          "min": 25.0,
+          "median": 25.0,
+          "max": 25.079
+        },
+        "rightM": {
+          "min": 24.993,
+          "median": 25.0,
+          "max": 25.0
+        },
+        "totalM": {
+          "min": 50.0,
+          "median": 50.0,
+          "max": 50.079
+        }
+      },
+      "cover": {
+        "sampleCount": 1368,
+        "estimatedCoveredM": 1367.906,
+        "nearRegisteredWidthSamples": 0,
+        "nearBothHalfWidthsSamples": 0,
+        "leftM": {
+          "min": 25.0,
+          "median": 25.0,
+          "max": 25.08
+        },
+        "rightM": {
+          "min": 24.993,
+          "median": 25.0,
+          "max": 25.0
+        },
+        "totalM": {
+          "min": 49.999,
+          "median": 50.0,
+          "max": 50.079
+        }
+      },
+      "roadLots": {
+        "sampleCount": 883,
+        "estimatedCoveredM": 883.0,
+        "nearRegisteredWidthSamples": 2,
+        "nearBothHalfWidthsSamples": 0,
+        "leftM": {
+          "min": 0.932,
+          "median": 27.238,
+          "max": 736.653
+        },
+        "rightM": {
+          "min": 0.034,
+          "median": 28.69,
+          "max": 162.492
+        },
+        "totalM": {
+          "min": 8.258,
+          "median": 56.568,
+          "max": 761.009
+        }
+      },
+      "otherRW": {
+        "sampleCount": 119,
+        "estimatedCoveredM": 118.906,
+        "nearRegisteredWidthSamples": 4,
+        "nearBothHalfWidthsSamples": 0,
+        "leftM": {
+          "min": 0.082,
+          "median": 43.647,
+          "max": 284.588
+        },
+        "rightM": {
+          "min": 0.165,
+          "median": 24.875,
+          "max": 158.288
+        },
+        "totalM": {
+          "min": 3.658,
+          "median": 129.044,
+          "max": 366.79
+        }
+      },
+      "carriageway": {
+        "sampleCount": 108,
+        "estimatedCoveredM": 107.906,
+        "nearRegisteredWidthSamples": 1,
+        "nearBothHalfWidthsSamples": 0,
+        "leftM": {
+          "min": 0.233,
+          "median": 19.231,
+          "max": 133.04
+        },
+        "rightM": {
+          "min": 0.215,
+          "median": 12.651,
+          "max": 112.931
+        },
+        "totalM": {
+          "min": 3.223,
+          "median": 95.001,
+          "max": 155.279
+        }
+      },
+      "modelStreet": {
+        "sampleCount": 93,
+        "estimatedCoveredM": 92.906,
+        "nearRegisteredWidthSamples": 1,
+        "nearBothHalfWidthsSamples": 0,
+        "leftM": {
+          "min": 0.122,
+          "median": 75.365,
+          "max": 284.586
+        },
+        "rightM": {
+          "min": 0.166,
+          "median": 54.223,
+          "max": 158.287
+        },
+        "totalM": {
+          "min": 4.24,
+          "median": 145.35,
+          "max": 366.789
+        }
+      }
+    },
+    "parcelWidthWithin1mOfRegister": {
+      "criterion": "도로 지목의 연속 폭이 조서 총폭과 ±1m 안에 든 표본. 토지 경계의 우연한 일치도 포함한다.",
+      "estimatedLengthM": 2.0,
+      "sampleIntervalsM": [
+        [
+          588.0,
+          589.0
+        ],
+        [
+          939.0,
+          940.0
+        ]
+      ]
+    },
+    "columns": [
+      "fromNWm",
+      "easting",
+      "northing",
+      "rw581",
+      "cover",
+      "roadLots",
+      "otherRW",
+      "carriageway",
+      "modelStreet"
+    ],
+    "proximityRule": "조서 값에서 ±1m 이내인 단면과 양쪽이 각각 반폭에서 ±1m 이내인 단면의 수다. 위치 판정이 아닌 비교용이며 표본 기반 길이와 sourceCoverage의 실제 교선 길이를 구분한다.",
+    "columnNote": "10개 중 첫 표본을 제시한다. 각 면의 값은 축에서 왼쪽과 오른쪽까지의 거리(m)다. null은 중심점을 포함하는 면이 없음을 뜻한다.",
+    "everyTenthSample": [
+      [
+        0.5,
+        197694.972,
+        534977.389,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        10.5,
+        197702.237,
+        534970.517,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        20.5,
+        197709.501,
+        534963.645,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        30.5,
+        197716.766,
+        534956.773,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        40.5,
+        197724.031,
+        534949.902,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        50.5,
+        197731.296,
+        534943.03,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        60.5,
+        197738.561,
+        534936.158,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        70.5,
+        197745.825,
+        534929.286,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        80.5,
+        197753.09,
+        534922.414,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        90.5,
+        197760.355,
+        534915.542,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        100.5,
+        197767.62,
+        534908.67,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        110.5,
+        197774.885,
+        534901.798,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        120.5,
+        197782.149,
+        534894.927,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        130.5,
+        197789.414,
+        534888.055,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        140.5,
+        197796.679,
+        534881.183,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        150.5,
+        197803.944,
+        534874.311,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        160.5,
+        197811.209,
+        534867.439,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        170.5,
+        197818.473,
+        534860.567,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        180.5,
+        197825.738,
+        534853.695,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        190.5,
+        197833.003,
+        534846.823,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        200.5,
+        197840.268,
+        534839.951,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        210.5,
+        197847.533,
+        534833.08,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        220.5,
+        197854.797,
+        534826.208,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        230.5,
+        197862.062,
+        534819.336,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        240.5,
+        197869.327,
+        534812.464,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          1.238,
+          38.19
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        250.5,
+        197876.592,
+        534805.592,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          2.706,
+          36.361
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        260.5,
+        197883.856,
+        534798.72,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          5.511,
+          36.357
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        270.5,
+        197891.121,
+        534791.848,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          59.542,
+          40.693
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        280.5,
+        197898.81,
+        534785.467,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          60.877,
+          50.39
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        290.5,
+        197906.661,
+        534779.273,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          70.508,
+          49.43
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        300.5,
+        197914.512,
+        534773.079,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          65.047,
+          44.384
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        310.5,
+        197922.362,
+        534766.885,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          60.031,
+          37.229
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        320.5,
+        197930.213,
+        534760.691,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          60.03,
+          32.188
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        330.5,
+        197938.064,
+        534754.497,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          59.715,
+          26.494
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        340.5,
+        197945.915,
+        534748.303,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          59.269,
+          27.389
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        350.5,
+        197953.766,
+        534742.109,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          58.823,
+          29.202
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        360.5,
+        197961.616,
+        534735.915,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          58.378,
+          32.073
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        370.5,
+        197969.467,
+        534729.721,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          57.933,
+          38.471
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        380.5,
+        197977.318,
+        534723.527,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          57.487,
+          47.142
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        390.5,
+        197985.169,
+        534717.333,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        400.5,
+        197993.019,
+        534711.139,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        410.5,
+        198000.956,
+        534705.063,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        420.5,
+        198009.238,
+        534699.458,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        430.5,
+        198017.52,
+        534693.853,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        440.5,
+        198025.801,
+        534688.249,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        450.5,
+        198034.083,
+        534682.644,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        460.5,
+        198042.365,
+        534677.039,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          12.645,
+          55.812
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        470.5,
+        198050.647,
+        534671.435,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          20.751,
+          57.236
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        480.5,
+        198058.928,
+        534665.83,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          17.329,
+          25.704
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        490.5,
+        198067.21,
+        534660.225,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          12.438,
+          44.064
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        500.5,
+        198075.492,
+        534654.621,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        510.5,
+        198083.774,
+        534649.016,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        520.5,
+        198092.056,
+        534643.412,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.567,
+          25.039
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        530.5,
+        198100.375,
+        534637.863,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.662,
+          24.937
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        540.5,
+        198108.725,
+        534632.36,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.706,
+          24.893
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        550.5,
+        198117.074,
+        534626.857,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.75,
+          24.849
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        560.5,
+        198125.424,
+        534621.354,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.794,
+          24.805
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        570.5,
+        198133.774,
+        534615.851,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.839,
+          24.761
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        580.5,
+        198142.123,
+        534610.348,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          12.322,
+          24.717
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        590.5,
+        198150.473,
+        534604.845,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          2.378,
+          24.673
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        600.5,
+        198158.823,
+        534599.342,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.97,
+          24.63
+        ],
+        [
+          12.284,
+          14.375
+        ],
+        [
+          4.848,
+          7.594
+        ],
+        [
+          12.284,
+          14.375
+        ]
+      ],
+      [
+        610.5,
+        198167.172,
+        534593.839,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.014,
+          46.058
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        620.5,
+        198175.522,
+        534588.336,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          156.543,
+          31.547
+        ],
+        [
+          36.548,
+          16.716
+        ],
+        [
+          54.815,
+          22.529
+        ],
+        null
+      ],
+      [
+        630.5,
+        198183.872,
+        534582.833,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          499.853,
+          24.498
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        640.5,
+        198192.221,
+        534577.33,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.151,
+          24.453
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        650.5,
+        198200.571,
+        534571.827,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.197,
+          24.409
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        660.5,
+        198208.921,
+        534566.324,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          712.655,
+          24.365
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        670.5,
+        198217.27,
+        534560.821,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          458.029,
+          18.24
+        ],
+        [
+          192.049,
+          0.894
+        ],
+        [
+          124.322,
+          3.341
+        ],
+        [
+          225.69,
+          10.115
+        ]
+      ],
+      [
+        680.5,
+        198225.62,
+        534555.318,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          247.011,
+          51.191
+        ],
+        [
+          127.308,
+          20.637
+        ],
+        [
+          133.04,
+          22.239
+        ],
+        [
+          127.31,
+          32.178
+        ]
+      ],
+      [
+        690.5,
+        198233.97,
+        534549.815,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          158.808,
+          74.679
+        ],
+        [
+          87.332,
+          46.328
+        ],
+        [
+          89.436,
+          47.673
+        ],
+        [
+          87.331,
+          56.692
+        ]
+      ],
+      [
+        700.5,
+        198242.319,
+        534544.312,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          85.296,
+          98.12
+        ],
+        [
+          50.238,
+          81.375
+        ],
+        [
+          52.004,
+          73.354
+        ],
+        [
+          50.237,
+          81.374
+        ]
+      ],
+      [
+        710.5,
+        198250.669,
+        534538.809,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          48.758,
+          120.962
+        ],
+        [
+          18.548,
+          106.213
+        ],
+        [
+          19.678,
+          97.805
+        ],
+        [
+          18.549,
+          106.214
+        ]
+      ],
+      [
+        720.5,
+        198259.019,
+        534533.306,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.52,
+          133.257
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        730.5,
+        198267.368,
+        534527.803,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.566,
+          157.502
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        740.5,
+        198275.718,
+        534522.3,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.612,
+          24.012
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        750.5,
+        198284.068,
+        534516.797,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.658,
+          23.968
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        760.5,
+        198292.417,
+        534511.294,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.704,
+          23.924
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        770.5,
+        198300.767,
+        534505.791,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.75,
+          23.881
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        780.5,
+        198309.117,
+        534500.288,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          25.555,
+          23.837
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        790.5,
+        198317.467,
+        534494.785,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          20.206,
+          23.792
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        800.5,
+        198325.816,
+        534489.282,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.876,
+          23.748
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        810.5,
+        198334.166,
+        534483.779,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.918,
+          23.704
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        820.5,
+        198342.516,
+        534478.276,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          26.961,
+          24.624
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        830.5,
+        198350.865,
+        534472.773,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          27.003,
+          23.617
+        ],
+        [
+          2.04,
+          4.388
+        ],
+        [
+          1.851,
+          4.786
+        ],
+        null
+      ],
+      [
+        840.5,
+        198359.215,
+        534467.27,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          24.999
+        ],
+        [
+          27.045,
+          23.574
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        850.5,
+        198367.565,
+        534461.767,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.087,
+          23.529
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        860.5,
+        198375.914,
+        534456.264,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.129,
+          23.485
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        870.5,
+        198384.264,
+        534450.761,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.171,
+          23.441
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        880.5,
+        198392.614,
+        534445.258,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.213,
+          23.397
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        890.5,
+        198400.963,
+        534439.755,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.255,
+          23.352
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        900.5,
+        198409.313,
+        534434.252,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.297,
+          27.028
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        910.5,
+        198417.663,
+        534428.749,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.34,
+          28.832
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        920.5,
+        198426.012,
+        534423.246,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          27.382,
+          29.186
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        930.5,
+        198434.362,
+        534417.743,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.79,
+          27.413
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        940.5,
+        198442.745,
+        534412.292,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          22.408,
+          7.383
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        950.5,
+        198451.163,
+        534406.894,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        960.5,
+        198459.581,
+        534401.495,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        970.5,
+        198467.999,
+        534396.097,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          11.99,
+          66.986
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        980.5,
+        198476.416,
+        534390.699,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          51.528,
+          67.783
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        990.5,
+        198484.834,
+        534385.301,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          47.911,
+          65.54
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1000.5,
+        198493.252,
+        534379.903,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          57.094,
+          67.92
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1010.5,
+        198501.67,
+        534374.505,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          60.895,
+          12.056
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1020.5,
+        198510.088,
+        534369.107,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          7.046,
+          9.106
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1030.5,
+        198518.506,
+        534363.709,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          7.27,
+          8.103
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1040.5,
+        198526.924,
+        534358.311,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          6.077,
+          10.539
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1050.5,
+        198535.342,
+        534352.913,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          3.871,
+          58.695
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1060.5,
+        198543.76,
+        534347.515,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          37.914,
+          59.912
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1070.5,
+        198552.177,
+        534342.117,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          39.698,
+          61.13
+        ],
+        null,
+        [
+          7.188,
+          2.763
+        ],
+        null
+      ],
+      [
+        1080.5,
+        198560.595,
+        534336.719,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          32.991,
+          62.152
+        ],
+        [
+          23.367,
+          7.938
+        ],
+        [
+          25.298,
+          10.779
+        ],
+        null
+      ],
+      [
+        1090.5,
+        198569.013,
+        534331.321,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          50.911,
+          61.912
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1100.5,
+        198577.431,
+        534325.923,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          46.716,
+          60.93
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1110.5,
+        198585.849,
+        534320.524,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          42.869,
+          60.246
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1120.5,
+        198594.267,
+        534315.126,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          42.187,
+          59.561
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1130.5,
+        198602.685,
+        534309.728,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          41.485,
+          73.37
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1140.5,
+        198611.103,
+        534304.33,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          40.604,
+          94.1
+        ],
+        [
+          233.864,
+          58.704
+        ],
+        null,
+        [
+          233.863,
+          58.705
+        ]
+      ],
+      [
+        1150.5,
+        198619.521,
+        534298.932,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          40.747,
+          143.397
+        ],
+        [
+          107.053,
+          142.74
+        ],
+        null,
+        [
+          107.056,
+          142.74
+        ]
+      ],
+      [
+        1160.5,
+        198627.939,
+        534293.534,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          41.517,
+          53.142
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1170.5,
+        198636.356,
+        534288.136,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          40.1,
+          49.928
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1180.5,
+        198644.774,
+        534282.738,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          43.559,
+          48.113
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1190.5,
+        198653.201,
+        534277.354,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          46.268,
+          40.812
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1200.5,
+        198661.637,
+        534271.984,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          41.224,
+          4.052
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1210.5,
+        198670.073,
+        534266.614,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1220.5,
+        198678.509,
+        534261.244,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1230.5,
+        198686.945,
+        534255.874,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1240.5,
+        198695.38,
+        534250.504,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1250.5,
+        198703.816,
+        534245.134,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1260.5,
+        198712.252,
+        534239.764,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1270.5,
+        198720.688,
+        534234.394,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1280.5,
+        198729.124,
+        534229.024,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1290.5,
+        198737.559,
+        534223.654,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1300.5,
+        198745.995,
+        534218.284,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1310.5,
+        198754.431,
+        534212.914,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          2.528,
+          5.73
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1320.5,
+        198762.867,
+        534207.544,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        [
+          35.087,
+          2.17
+        ],
+        null,
+        null,
+        null
+      ],
+      [
+        1330.5,
+        198771.303,
+        534202.174,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1340.5,
+        198779.739,
+        534196.804,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1350.5,
+        198788.167,
+        534191.423,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1360.5,
+        198796.595,
+        534186.04,
+        [
+          25.0,
+          25.0
+        ],
+        [
+          25.0,
+          25.0
+        ],
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "coordinateCheck": {
+    "points": [
+      {
+        "field": "경도·위도",
+        "lonLat": [
+          126.981645,
+          37.409554
+        ],
+        "xy": [
+          198374.995,
+          534466.025
+        ],
+        "footXY": [
+          198370.789,
+          534459.642
+        ],
+        "fromNWm": 854.361,
+        "leftOffsetM": 7.644
+      },
+      {
+        "field": "교량종료점경도·교량종료점위도",
+        "lonLat": [
+          126.977793,
+          37.411607
+        ],
+        "xy": [
+          198034.024,
+          534693.951
+        ],
+        "footXY": [
+          198028.794,
+          534686.223
+        ],
+        "fromNWm": 444.113,
+        "leftOffsetM": 9.331
+      }
+    ],
+    "source": "https://gtt.purpleo.kr/article/35293",
+    "stationDifferenceM": 410.248,
+    "adopted": false,
+    "limits": "일반 경도·위도는 시작점 표기가 없다. EPSG:4326 가정의 직교 투영으로, 두 좌표 모두 교대 위치로 채택하지 않았다."
+  }
+}

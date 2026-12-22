@@ -1,0 +1,39 @@
+{
+  "B_3550": {
+    "view": "주차장 쪽 북서면 2곳과 안쪽 북동면",
+    "scope": "visible",
+    "date": "2025-02",
+    "url": "https://breezehu.tistory.com/945",
+    "sign": "BORI",
+    "addressSource": "https://www.diningcode.com/profile.php?rid=LpOAyT4gs15Q",
+    "note": "삼현로 53-107 보리촌곤드레의 주차장 사진과 출입문 사진에서 BORI 표지 및 창 위 벽돌 줄을 대조했다. 안쪽으로 물린 왼쪽 동의 검은 창 두 묶음과 도머, ㄱ자 안쪽의 접이문과 낮은 난간, 오른쪽 돌출부의 금속 바탕 간판과 유리문, 위층 난간·차양 위 실외기를 반영했다. 맞은편 온실은 다른 도형이다.",
+    "limits": "자료 날짜는 게시월이며 촬영일과 다를 수 있다. 거리뷰·로드뷰에서는 온실에 가려 식별 보류를 유지했다. 건물 윤곽과 대장 최고 높이를 고정하고 처마·옥상 단차와 창·차양·간판 치수를 추정했다. 오른쪽 입면 끝과 사진에 가린 5개 벽은 보이는 부분의 벽돌과 금속 창호를 참고했다. 사진 밖의 입면, 옥상 설비 배치 및 신축·변경 여부는 확인되지 않았다.",
+    "otherViews": [
+      ["주차장 쪽 세 벽과 지붕 모양", "게시 2025-02", "https://breezehu.tistory.com/945"],
+      ["BORI 입구 근접 사진과 주소", "게시 2024-05", "https://www.diningcode.com/profile.php?rid=LpOAyT4gs15Q"],
+      ["북서쪽 주차장과 북동쪽 온실 위치", "촬영월 미상", "https://map.naver.com/p?c=14134560.015,4497332.938,18,0,0,1,dh"]
+    ],
+    "sources": [
+      {
+        "title": "난짬뽕 · 과천 곤드레밥 맛집 보리촌곤드레",
+        "published": "2025-02-13",
+        "url": "https://breezehu.tistory.com/945",
+        "observed": "게시물 첫 사진의 혼합 적벽돌, 북서쪽 주차장, 꺾인 두 벽의 검은 개구부와 난간, 경사지붕·사각 도머, 금속 차양과 실외기. 본문에서 삼현로 53-107과 맞은편 온실을 확인했다."
+      },
+      {
+        "title": "다이닝코드 · 보리촌곤드레 방문 사진",
+        "published": "2024-05-16",
+        "url": "https://www.diningcode.com/profile.php?rid=LpOAyT4gs15Q",
+        "observed": "갈현동 527-2와 삼현로 53-107의 일치, 출입문 왼편 반사 금속판의 흰 BORI 글자, 세운 벽돌 인방, 위쪽 고정창·검은 문틀과 하단 불투명 처리."
+      }
+    ],
+    "alignment": "지도 도형은 갈현동 527-2 단일 건물이다. 주차장 쪽에서 왼쪽부터 북서향 7.02m 벽, 북동향 6.99m 벽, 북서향 7.45m 벽이 ㄱ자로 꺾인다. 북동쪽 26.6m에 중심이 있는 삼현로 53-109 B_9110은 동물및식물관련시설로 아랫부분의 유리 온실과 식당 본동을 구분했다.",
+    "estimatesM": {
+      "pitchedWingEave": 7.45,
+      "flatWingTop": 8.45,
+      "canopyTop": 4.075,
+      "entranceGlazingWidth": 2.388,
+      "metalSignWidth": 0.719
+    }
+  }
+}

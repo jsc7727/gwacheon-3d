@@ -1,0 +1,122 @@
+{
+  "use": "전체 3D 지도 조경 재질과 접지 음영 전용. 공용 지형·보행·시설·수목 좌표는 그대로 유지한다.",
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "extentLocalEN": [
+    128,
+    -320,
+    560,
+    208
+  ],
+  "resolutionPxPerM": 3,
+  "size": [
+    1296,
+    1584
+  ],
+  "northUp": true,
+  "channels": {
+    "red": "기존 단지 나무·관목·놀이대 주변의 추정 접지 음영",
+    "green": "단지 내 포장과 식재 구역, 기존 연못 수면의 가장자리 음영",
+    "blue": "기존 식재 구역. 수목 군락 150, 화단 255"
+  },
+  "sources": [
+    {
+      "path": "lecento-garden.json",
+      "sha256": "1d7f24ed119a2834cb3f6c6552f3e5805371576e65af04703f705745455717ab",
+      "references": [
+        {
+          "date": "2020-10-22",
+          "url": "https://weki.tistory.com/146",
+          "sha256": "c21fafebedceee3bed77120444c71d3d15ee31f858dad76f5210899c6a12d0f3"
+        },
+        {
+          "date": "2023-05-23 게시, 촬영월 미상",
+          "url": "https://thephilheim.tistory.com/90?category=1120707"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do",
+          "date": "2026-08-06",
+          "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+        }
+      ]
+    },
+    {
+      "path": "grandrev-garden.json",
+      "sha256": "334b701c42d3bcf8dcff2d6d1c61c3b8e193e0a06498c3187f3577c3563d3dc7",
+      "references": [
+        {
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060891&uppAisTpCd=39",
+          "sha256": "0e87fce76c19483dbfe3ec894767e9113e050b9ab1c3bedaead04b688caa778d",
+          "published": "2020-12",
+          "page": 16,
+          "printedPage": 30
+        },
+        {
+          "url": "https://www.data.go.kr/data/15146680/fileData.do"
+        },
+        {
+          "url": "https://fl400.tistory.com/3742",
+          "published": "2025-06-02"
+        }
+      ]
+    },
+    {
+      "path": "source/lh-open-space.json",
+      "sha256": "f217dfccc8dcb259a51b59296716554a9724480438839b8f7fc3ccc76ecdd6d3",
+      "references": [
+        {
+          "date": "2026-05-04",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+          "sha256": "72a5de728150e8c292aa2ebebfdc4f3ca69a66843f78a3dd136eacd492630a63"
+        },
+        {
+          "date": "2026-03-17",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=01&ccrCnntSysDsCd=01&mi=1062&panId=BN-0007445&uppAisTpCd=01",
+          "sha256": "47033af1bac418a550b61017edcd6c9767cb277d929379c47e91246ab27084c9"
+        },
+        {
+          "date": "2026-07-27",
+          "url": "https://www.data.go.kr/data/15144894/fileData.do",
+          "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+        }
+      ]
+    },
+    {
+      "path": "garden-parts-review.json",
+      "sha256": "cffca48167216587fdf799e19a459e0d8b44743ecb2a6c5c79a8905c4509ec90",
+      "references": [
+        {
+          "source": "https://thephilheim.tistory.com/90?category=1120707",
+          "date": "2023-05 게시 · 촬영일 미상"
+        }
+      ]
+    },
+    {
+      "path": "../../apps/blender/garden_pond.py",
+      "sha256": "52209e4bcb6e8ee7ad04f83b33519fb892f37eb0a6005245e9b806ade245a67d"
+    }
+  ],
+  "gardensSha256": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+  "count": {
+    "gardenTrees": 135,
+    "hedgeRows": 70,
+    "playgroundModels": 3,
+    "wetAreaM2": 17.593
+  },
+  "limits": [
+    "분양 배치도와 공개 사진을 참고한 조경 추정. 보행로 폭, 단차, 수목 위치·크기와 시설 세부는 실측하지 않았다. 놀이대 주위에는 경사를 완화한 추정 조성고를 적용했다.",
+    "르센토 생태연못은 기존 수면 6개 삼각형과 호안·바닥을 따로 표현한다. 수위와 잔물결은 연출이다.",
+    "그랑레브 상가·주동·설비와 공원 경계는 수정하지 않는다. 탄성 포장은 단지 배치도와 사진에 기초한 추정이다.",
+    "두 단지 이외의 GardenGround에는 기존 면의 재질만 보강한다. LH 계획은 현재 개방·식재 상태를 보증하지 않는다.",
+    "포장 줄눈과 목재 결, 초지 색과 마모, 빛의 세기는 그래픽 표현이며 사진을 복제하거나 실측하지 않았다."
+  ],
+  "output": {
+    "path": "apps/web/overview-gardens.png",
+    "bytes": 124511,
+    "sha256": "e978a60c293d83975dcc05e3671acd93aff3b48f7c85f6ccc3e09a60ae1af81d",
+    "pixelSha256": "8a2e0316abae9802ad22bb8d5d259b630ac163625e21cb80d8ae08e94a2cb9eb"
+  }
+}

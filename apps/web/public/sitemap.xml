@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://gwacheon-3d.gabialeo523.chatgpt.site/</loc></url>
+  <url><loc>https://gwacheon-3d.gabialeo523.chatgpt.site/guide</loc></url>
+  <url><loc>https://gwacheon-3d.gabialeo523.chatgpt.site/survey</loc></url>
+  <url><loc>https://gwacheon-3d.gabialeo523.chatgpt.site/road-review</loc></url>
+  <url><loc>https://gwacheon-3d.gabialeo523.chatgpt.site/galhyeon</loc></url>
+  <url>
+    <loc>https://gwacheon-3d.gabialeo523.chatgpt.site/seasons</loc>
+    <video:video>
+      <video:thumbnail_loc>https://gwacheon-3d.gabialeo523.chatgpt.site/seasons.jpg</video:thumbnail_loc>
+      <video:title>과천지식정보타운의 사계절 | 4K 3D 지도 영상</video:title>
+      <video:description>과천지식정보타운 전체 지도에서 가로수길로 내려가 봄의 낮, 여름비, 가을 노을과 겨울 야경을 24초 동안 살펴보는 4K 영상입니다.</video:description>
+      <video:content_loc>https://jsc7727.github.io/gwacheon-3d/gwacheon-seasons-4k.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-12-22T10:52:29+09:00</video:publication_date>
+    </video:video>
+  </url>
+</urlset>

@@ -1,0 +1,517 @@
+{
+  "B_12371": {
+    "view": "7다길 12 남남서측 미용실·꽃집과 상층 세로창, 동쪽으로 후퇴한 주차 입면",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 양방향 대조",
+    "url": "https://map.kakao.com/?panoid=1211802921&pan=343&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://commercial.platformdodam.com/stores/617175",
+    "sign": "FROM.B.HAIR · REST IN FLOWER · Flower",
+    "note": "왼쪽 좁고 긴 흰 문 두 짝과 사각 조명, 흰 간판 상자의 FROM.B.HAIR와 연베이지색 펼친 차양, 쇼윈도 왼쪽 문을 구분했다. 꽃집에는 짙은 작은 바탕 위에 REST IN FLOWER, 유리 위에 흰색 Flower를 넣고 말아 둔 차양과 오른쪽 문을 따로 표현했다. 2~4층 오른쪽의 큰 세로창은 오른쪽 좁은 칸에 상하 분할을 두고 층 사이에 흰 판 두 장을 배치했다. 동쪽 후퇴부는 기존 약 1.28m 꺾임을 따라 하부 주차 음영과 수평 2분할창 세 줄을 보강했다.",
+    "limits": "미색 벽돌과 줄눈 크기, 문 폭과 열림 방식, 조명·차양·창호의 위치와 두께는 사진 비례에 맞춘 추정이다. 상권자료의 쉴꽃은 점포 식별 근거로만 사용했다. 이번 두 방향에서 판독되지 않은 한글 상호는 작은 간판에 추가하지 않았다. 시야에 가린 주차장 안쪽 깊이와 실내·차량 통행은 확인하지 않았다.",
+    "rearEvidence": "북북동측 뒤편과 가려진 동쪽 측벽의 개구부는 종전 추정을 유지한다. 동측 후퇴부 중 도로에서 확인한 짧은 전면만 변경했다.",
+    "estimatesM": {
+      "shopHead": 3.26,
+      "awningFrontProjection": 0.811,
+      "brickPitch": 0.304,
+      "courseHeight": 0.086,
+      "upperBayPitch": 4.145,
+      "closedDoorTop": 2.632,
+      "flowerRollAxis": 3.023,
+      "flowerRollRadius": 0.078,
+      "flowerSignWidth": 2.527
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 기단과 건물 지반 기준을 유지하고 포장 삼각면에 저층 창호 하단과 기둥을 이어 붙였다. 출입구와 차양은 외부 입면 요소로 사용한다.",
+      "limits": "모델의 표고는 보간값이며 실제 상가 문턱과 보도 경사를 측량하지 않았다. 통로와 차고는 건물 외곽의 원래 충돌선을 유지한다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "lot": {
+      "pnu": "4129010300108040005",
+      "parcel": "갈현동 804-5 대",
+      "areaM2": 239.0984
+    },
+    "edgeTrace": {
+      "source": "generated/meshes.json",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "localXY": [
+        [
+          -235.032,
+          351.088
+        ],
+        [
+          -222.943,
+          348.059
+        ]
+      ],
+      "vertices": [
+        16,
+        15
+      ],
+      "lengthM": 12.462695,
+      "return": {
+        "vertices": [
+          17,
+          11
+        ],
+        "localXY": [
+          [
+            -222.632,
+            349.299
+          ],
+          [
+            -219.379,
+            348.484
+          ]
+        ],
+        "lengthM": 3.353541
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.data.go.kr/data/15144894/fileData.do",
+        "layer": "LP_PA_BBND",
+        "date": "2026-07-27",
+        "zipSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "layer": "TL_SPBD_BULD",
+        "date": "2026-08-06",
+        "zipSha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15145195/fileData.do",
+        "layer": "TL_SPRD_RW",
+        "date": "2026-08-06",
+        "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      }
+    ],
+    "otherViews": [
+      [
+        "카카오 로드뷰 서측 점포·상층 분할 보조 시점",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802921&pan=343&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 로드뷰 반대편 전면·후퇴부 대조",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802912&pan=48&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 기존 입면 대조",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=BH3DMhiSPmDhvR_fZfaOlw,16,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 전면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802917&pan=17&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동단 꺾임과 유리면의 꽃집 표기",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802917&pan=40&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "쉴꽃 · 갈현동 804-5 · MA0101202409A0039266",
+        "2026-09-30",
+        "https://commercial.platformdodam.com/stores/617175"
+      ],
+      [
+        "프롬비헤어 · 같은 지번 · MA0101202409A0024097",
+        "2026-09-30",
+        "https://commercial.platformdodam.com/stores/616254"
+      ],
+      [
+        "두 점포의 상권정보 원자료 안내",
+        "재게시 자료 기준 2026-09-30",
+        "https://www.data.go.kr/data/15083033/fileData.do"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135341.568,4497154.341,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495559&urlY=1087761&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "왼쪽 흰 문 두 짝·사각 조명과 FROM.B.HAIR 차양, 미용실 왼쪽 출입문",
+        "꽃집의 어두운 작은 간판·유리 흰 글자와 말린 차양, 우측 출입문 및 경사 접지",
+        "큰 창 세 줄의 우측 상하 분할·두 흰 층간 판과 동쪽 후퇴 벽의 2분할 가로창"
+      ],
+      "views": [
+        [
+          "lane7da-12",
+          "Ground",
+          [
+            -231.3049,
+            335.9276,
+            6.3622
+          ],
+          [
+            -227.9994,
+            349.3259,
+            8.4122
+          ],
+          19,
+          [
+            -0.243,
+            -0.97,
+            1.25
+          ]
+        ],
+        [
+          "lane7da-hair",
+          "Ground",
+          [
+            -233.2649,
+            344.6453,
+            2.5822
+          ],
+          [
+            -230.4245,
+            349.8098,
+            3.3422
+          ],
+          23,
+          [
+            -0.243,
+            -0.97,
+            1.25
+          ]
+        ],
+        [
+          "lane7da-flower",
+          "Ground",
+          [
+            -223.4173,
+            341.1573,
+            2.6722
+          ],
+          [
+            -224.5656,
+            348.3418,
+            3.2022
+          ],
+          23,
+          [
+            -0.243,
+            -0.97,
+            1.25
+          ]
+        ],
+        [
+          "local-stack",
+          "Ground",
+          [
+            -229.374,
+            336.4747,
+            10.0122
+          ],
+          [
+            -227.1953,
+            348.9554,
+            11.1722
+          ],
+          19,
+          [
+            -0.27,
+            -0.92,
+            1.28
+          ]
+        ],
+        [
+          "local-pair",
+          "Ground",
+          [
+            -234.441,
+            344.9709,
+            2.8522
+          ],
+          [
+            -232.4625,
+            350.2751,
+            3.2422
+          ],
+          23,
+          [
+            -0.41,
+            -0.96,
+            1.19
+          ]
+        ]
+      ],
+      "blenderChecked": false
+    },
+    "roofPhoto": "상층 입면을 새로 대조했으며 지붕 평면과 옥상 설비는 추가 판독하지 않았다. 기존 본체 높이 17.72m와 지붕 마감을 유지한다.",
+    "obstacles": [],
+    "obstacleBasis": "기단과 저층 문턱은 기존 건물 외곽에 맞춘다. 차양과 돌출 간판은 보행면 위의 부착물이며 독립된 지상 장애물은 추가하지 않는다.",
+    "upperWindowSplitFractionFromLeft": 0.731
+  },
+  "B_14093": {
+    "view": "7마길 8 워시엔조이 전면 통유리와 돌출 표지, 상부 창호·왼쪽 옥상 난간",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06 · 매장 사진 촬영일 미확인",
+    "url": "https://map.kakao.com/?panoid=1211803188&pan=121&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://rpv.purpleo.kr/article/4918",
+    "sign": "WASHENJOY · 24 · LAUNDRY",
+    "note": "카카오 로드뷰의 왼쪽 필로티와 흰 간판, 검은 WASHENJOY 입체 글자와 빨강·파랑 원형 및 남색 초승달 모양 표식, 오른쪽 파란 24 LAUNDRY 돌출 간판을 대조했다. 공식 과천정보타운점의 내부 사진에서 긴 창의 가는 밝은 창틀, 출입부 옆 반투명 시트와 원형 천장등을 확인해 전면 유리에 반영했다. 2·3층은 왼쪽의 얕은 2분할 가로창과 가운데 두 칸 큰 창, 오른쪽 정사각형에 가까운 창으로 나눴다. 가운데와 오른쪽은 각각 오른쪽 좁은 세로칸을 위아래로 나눴다. 최상층 왼쪽 수직 난간과 가운데 오각형 창을 유지하고 우측 돌출창의 왼쪽 칸에 상하 분할을 더했다.",
+    "limits": "간판의 곡선·크기, 돌출 표지 반대쪽 표기, 창 너비·턱·환기창 개폐 및 4층 돌출 깊이는 추정이다. 실내 사진에는 가게 외측을 향한 시야만 있어 옆 유리의 반투명 시트와 천장등은 얕은 입면에 범위를 좁혀 표현했다. 실내 기기와 임시 홍보물은 옮기지 않았다. 필로티의 어두운 개구부는 입면 음영으로 표현했고 실제 통행 가능 여부는 확인하지 않았다.",
+    "rearEvidence": "매장 사진으로 창 안쪽 재료를 대조했으나 동남동측 후면과 측면의 창 위치나 출입 동선은 확인하지 못해 기존 추정을 유지했다.",
+    "estimatesM": {
+      "shopHead": 3.12,
+      "signProjection": 0.258,
+      "bladeProjection": 0.962,
+      "gableWindowTop": 14.28,
+      "panelFlutePitch": 0.046,
+      "upperProjection": 0.324,
+      "filmTop": 1.573,
+      "soffitLightDiameter": 0.106
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 기단과 건물 지반 기준을 유지하고 포장 삼각면에 저층 창호 하단과 기둥을 이어 붙였다. 출입구와 차양은 외부 입면 요소로 사용한다.",
+      "limits": "모델의 표고는 보간값이며 실제 상가 문턱과 보도 경사를 측량하지 않았다. 통로와 차고는 건물 외곽의 원래 충돌선을 유지한다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022
+    },
+    "lot": {
+      "pnu": "4129010300108120008",
+      "parcel": "갈현동 812-8 대",
+      "areaM2": 229.0726
+    },
+    "edgeTrace": {
+      "source": "generated/meshes.json",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "localXY": [
+        [
+          -107.448,
+          348.415
+        ],
+        [
+          -110.851,
+          339.005
+        ]
+      ],
+      "vertices": [
+        21,
+        5,
+        4
+      ],
+      "lengthM": 10.006423
+    },
+    "sources": [
+      {
+        "url": "https://www.data.go.kr/data/15144894/fileData.do",
+        "layer": "LP_PA_BBND",
+        "date": "2026-07-27",
+        "zipSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15146680/fileData.do",
+        "layer": "TL_SPBD_BULD",
+        "date": "2026-08-06",
+        "zipSha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501"
+      },
+      {
+        "url": "https://www.data.go.kr/data/15145195/fileData.do",
+        "layer": "TL_SPRD_RW",
+        "date": "2026-08-06",
+        "zipSha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      }
+    ],
+    "otherViews": [
+      [
+        "네이버 거리뷰 기존 입면 대조",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=tVXSMhGYJ6uIklL2Sz-Bvg,110,14,90,0,0,Float"
+      ],
+      [
+        "카카오 로드뷰 전면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803188&pan=121&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "1층 빨래방과 돌출 표지",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803188&pan=121&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "워시엔조이과천지식정보타운점 주소",
+        "2026-12-16 열람",
+        "https://rpv.purpleo.kr/article/4918"
+      ],
+      [
+        "갈현동 812-8 지번과 7마길 8 도로명주소",
+        "2026-12-16 열람",
+        "https://findby.co.kr/details/13840-412904860656-st-68bef42df634131aa86eddf5"
+      ],
+      [
+        "네이버 위성지도 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135497.428,4497137.899,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495869&urlY=1087729&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "워시엔조이 과천정보타운점 공식 매장 안내 · 과천대로7마길 8 1층",
+        "2026-12-16 대조",
+        "https://washenjoy.co.kr/_store/%ea%b3%bc%ec%b2%9c%ec%a0%95%eb%b3%b4%ed%83%80%ec%9a%b4/"
+      ],
+      [
+        "매장 사진 1 · 전면 통유리의 가는 창틀과 표식·천장등",
+        "파일 경로 2026-06 · 촬영일 미확인",
+        "https://washenjoy.co.kr/wp-content/uploads/2026/06/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2.jpg"
+      ],
+      [
+        "매장 사진 4 · 문 옆 반투명 필름과 천장등",
+        "파일 경로 2026-06 · 촬영일 미확인",
+        "https://washenjoy.co.kr/wp-content/uploads/2026/06/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C.jpg"
+      ]
+    ],
+    "reviewQueue": {
+      "status": "pending",
+      "check": [
+        "가느다란 밝은 창틀과 입구 옆 반투명 시트, 원형 조명·주차장 음영·경사 접지",
+        "빨강·파랑 원형과 남색 곡선, 24 LAUNDRY 표지 양면의 글자 방향과 간섭",
+        "2·3층의 세 열과 오른쪽 작은 칸 분할, 4층 난간·오각형 창·돌출창 왼쪽 칸 분할"
+      ],
+      "views": [
+        [
+          "lane7ma-8",
+          "Ground",
+          [
+            -121.337,
+            348.7057,
+            8.3311
+          ],
+          [
+            -109.1954,
+            343.73,
+            10.1611
+          ],
+          20,
+          [
+            -0.9404,
+            0.3401,
+            1.25
+          ]
+        ],
+        [
+          "lane7ma-wash",
+          "Ground",
+          [
+            -115.192,
+            343.6442,
+            4.7011
+          ],
+          [
+            -109.95,
+            341.9081,
+            5.4111
+          ],
+          22,
+          [
+            -0.9404,
+            0.3401,
+            1.25
+          ]
+        ],
+        [
+          "lane7ma-blade",
+          "Ground",
+          [
+            -117.1215,
+            338.5147,
+            5.8911
+          ],
+          [
+            -110.8177,
+            340.2439,
+            6.5011
+          ],
+          26,
+          [
+            -0.9404,
+            0.3401,
+            1.25
+          ]
+        ],
+        [
+          "local-wash-high",
+          "Ground",
+          [
+            -120.958,
+            345.4019,
+            11.3431
+          ],
+          [
+            -109.4693,
+            343.308,
+            12.5061
+          ],
+          19,
+          [
+            -0.94,
+            0.38,
+            1.42
+          ]
+        ],
+        [
+          "local-wash-window",
+          "Ground",
+          [
+            -113.9814,
+            345.598,
+            4.7011
+          ],
+          [
+            -109.4431,
+            343.3804,
+            5.0341
+          ],
+          19,
+          [
+            -0.87,
+            0.53,
+            1.19
+          ]
+        ]
+      ],
+      "blenderChecked": false
+    },
+    "roofPhoto": "4층 좌측의 세로 난간과 가운데 경사진 오각형 창은 입면 요소다. 기존 본체 15.177m와 옥상 면을 유지하며 실제 박공 뒤의 경사나 테라스 깊이는 확정하지 않았다.",
+    "referencesSha256": {
+      "https://washenjoy.co.kr/_store/%ea%b3%bc%ec%b2%9c%ec%a0%95%eb%b3%b4%ed%83%80%ec%9a%b4/": "309ba9d1037406da9de57073a308970a6e2a02a5391f951967b0951d494336b9",
+      "https://washenjoy.co.kr/wp-content/uploads/2026/06/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2.jpg": "7bab833857a6168645fd28326fbff0c44c0b276b68b045ec75de008e127da28a",
+      "https://washenjoy.co.kr/wp-content/uploads/2026/06/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C.jpg": "32e91a77c95ad5f5c6f53e86966bfb7392ffe8aaedc78d67e48e31108e7c1e07"
+    },
+    "obstacles": [],
+    "obstacleBasis": "기단과 저층 문턱은 기존 건물 외곽에 맞춘다. 차양과 돌출 간판은 보행면 위의 부착물이며 독립된 지상 장애물은 추가하지 않는다."
+  }
+}

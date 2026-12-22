@@ -1,0 +1,113 @@
+{
+  "dateKST": "2026-12-16",
+  "version": 15,
+  "public": {
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site/",
+    "access": "public",
+    "commit": "9b9dcf0546f182dd6510854f1a5fc3629fa28f20",
+    "versionId": "appgprj_LOCAL~appgver_LOCAL",
+    "deployment": "appgdep_LOCAL",
+    "status": "succeeded",
+    "anonymousFiles": 431,
+    "anonymousBlenderFiles": 371,
+    "bytes": 260523938,
+    "staticFiles": 432,
+    "staticBytes": 260520747
+  },
+  "city": {
+    "format": "gzip",
+    "length": 205040068,
+    "sha256": "d76e46414de7f9e5bdc10839565f95ef6df87974eb34ec26c3127398c29432d1",
+    "parts": [
+      {
+        "file": "city-000.bin",
+        "length": 16777216,
+        "encodedLength": 5473183
+      },
+      {
+        "file": "city-001.bin",
+        "length": 16777216,
+        "encodedLength": 14184106
+      },
+      {
+        "file": "city-002.bin",
+        "length": 16777216,
+        "encodedLength": 13602424
+      },
+      {
+        "file": "city-003.bin",
+        "length": 16777216,
+        "encodedLength": 12172280
+      },
+      {
+        "file": "city-004.bin",
+        "length": 16777216,
+        "encodedLength": 8251916
+      },
+      {
+        "file": "city-005.bin",
+        "length": 16777216,
+        "encodedLength": 4147132
+      },
+      {
+        "file": "city-006.bin",
+        "length": 16777216,
+        "encodedLength": 4200057
+      },
+      {
+        "file": "city-007.bin",
+        "length": 16777216,
+        "encodedLength": 4439026
+      },
+      {
+        "file": "city-008.bin",
+        "length": 16777216,
+        "encodedLength": 4560906
+      },
+      {
+        "file": "city-009.bin",
+        "length": 16777216,
+        "encodedLength": 9026077
+      },
+      {
+        "file": "city-010.bin",
+        "length": 16777216,
+        "encodedLength": 11703664
+      },
+      {
+        "file": "city-011.bin",
+        "length": 16777216,
+        "encodedLength": 4551797
+      },
+      {
+        "file": "city-012.bin",
+        "length": 3713476,
+        "encodedLength": 1886143
+      }
+    ]
+  },
+  "grid": {
+    "sha256": "232dcc23a8086b54a5959623e336493a7daa46e047d09ffdecd6c8fa5f08f3c6",
+    "priorSHA256": "61ae2acca34bbef6129d663cb5d748489b5313adc43ebcda21bb7a46f3e2dcd3",
+    "roadCost": 48,
+    "open": 2232825,
+    "stops": 435,
+    "webPaths": 870,
+    "syntheticPairs": 16900,
+    "startsUnchanged": true,
+    "stopsUnchanged": true
+  },
+  "files": {
+    "README.md": "0365f5c537211c1ceae583067cc90dd626be76d8daab577efee97445004221af",
+    "before/stops.json": "ff6ed0481aee373d5af8d7afb76d6688c831936b5ac7da26035458ff1c2a6ba4",
+    "before/walk-grid.bin": "61ae2acca34bbef6129d663cb5d748489b5313adc43ebcda21bb7a46f3e2dcd3",
+    "before/walk.json": "aade4d610274d1281ade2dc7a0afc9528092df8f55b2237a03c805a37e68afe1",
+    "candidate.md": "9364efa7a7ebf605d0c4a090342b37a9a05085bbd2df9d38bd58a5778f422a8a",
+    "cost-comparison.json": "67fcb4646fed65462952dea52dee914c55a7239727f0a3290c66b31768bbecf9",
+    "last-check.log": "4c7ba7979c20134999b489744035bd1311bb2b589ee41aae85be895cc597145f",
+    "public.log": "3c14402bec4435ad299c251424dc723127bc2547e5e10af787f1f5bed0745e9d",
+    "rivers.log": "7e683d4b1483e374cd1f2a45f9bb5301b69db58a301e68fc96572c227dd6a3cd",
+    "tested.json": "4363b64ac2fee69062ae189f77add6ea9b867ccb1d350829cfd9e2723122f9e6",
+    "visible-paths.log": "8eb2e044b8b96d5449599e4fb3d4d93a6adf28b17643e3596466c92990a0599c"
+  }
+}

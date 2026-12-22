@@ -1,0 +1,570 @@
+{
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "method": "두 시야에 공통으로 보이는 건물 모서리·상층 창 경계 11곳을 수동 판독했다. 각 픽셀에서 수평·수직 시야각을 계산하고 대응점 간 제곱오차가 가장 작은 화면 초점거리를 찾았다. 가로 방향은 pan + atan2(u−640, f cos θ − (360−v) sin θ), θ = −tilt. 0°는 북쪽이다. 각 수평 시선을 해당 GIS 벽의 무한 직선으로 투영했다. interceptsM은 첫 번째 꼭짓점에서 두 번째 꼭짓점 쪽의 부호 있는 좌표다. 대응점의 프레임 치수는 1280×720이다.",
+  "limits": "카카오 연결 응답 좌표는 0.4m 단위 근사다. 원근, 카메라 기울기·설치 높이, 영상 왜곡과 외벽 돌출에 따라 오차가 있다. 음수와 끝점 오차를 그대로 남겼다. 원본 건물 외곽과 좌표를 움직이지 않고 면 위의 상대 비율만 쓴다. 3층 띠와 유리 좌우 위치는 양끝을 0과 15로 정규화했다. 카메라 교차는 평면 외곽선만 고려했다. 원본 사진 자체는 저장소에 포함하지 않는다.",
+  "calibration": {
+    "pano": "1211805491",
+    "imageA": {
+      "pan": 76,
+      "tilt": -10,
+      "pixels": [
+        [
+          519,
+          236
+        ],
+        [
+          535,
+          268
+        ],
+        [
+          565,
+          271
+        ],
+        [
+          600,
+          273
+        ],
+        [
+          631,
+          277
+        ],
+        [
+          493,
+          496
+        ],
+        [
+          479,
+          301
+        ],
+        [
+          528,
+          349
+        ],
+        [
+          625,
+          355
+        ],
+        [
+          519,
+          421
+        ],
+        [
+          525,
+          217
+        ]
+      ]
+    },
+    "imageB": {
+      "pan": 15,
+      "tilt": -12,
+      "pixels": [
+        [
+          919,
+          208
+        ],
+        [
+          952,
+          235
+        ],
+        [
+          1004,
+          220
+        ],
+        [
+          1089,
+          195
+        ],
+        [
+          1176,
+          169
+        ],
+        [
+          977,
+          536
+        ],
+        [
+          887,
+          290
+        ],
+        [
+          970,
+          338
+        ],
+        [
+          1225,
+          315
+        ],
+        [
+          982,
+          431
+        ],
+        [
+          922,
+          185
+        ]
+      ]
+    },
+    "focalRangePx": [
+      240,
+      560
+    ],
+    "stepPx": 0.1,
+    "focalPx": 362.2,
+    "averageAngularRmsDeg": 0.495
+  },
+  "B_458": {
+    "street": [
+      {
+        "pan": 76,
+        "tilt": -10,
+        "camera": [
+          -34.4,
+          517.2
+        ],
+        "edge": [
+          15,
+          12
+        ],
+        "pixels": [
+          [
+            519,
+            236
+          ],
+          [
+            535,
+            268
+          ],
+          [
+            565,
+            271
+          ],
+          [
+            600,
+            273
+          ],
+          [
+            631,
+            277
+          ],
+          [
+            647,
+            278
+          ],
+          [
+            675,
+            282
+          ],
+          [
+            708,
+            284
+          ],
+          [
+            735,
+            286
+          ],
+          [
+            749,
+            259
+          ]
+        ],
+        "interceptsM": [
+          -0.837,
+          -0.177,
+          0.954,
+          2.313,
+          3.558,
+          4.215,
+          5.39,
+          6.819,
+          8.025,
+          8.736
+        ],
+        "pano": "1211805491",
+        "panelIndices15": [
+          1.034,
+          2.806,
+          4.936,
+          6.887,
+          7.916,
+          9.757,
+          11.996,
+          13.886
+        ],
+        "lightWidthFraction": [
+          0.3639,
+          0.3751
+        ]
+      },
+      {
+        "pan": 33,
+        "tilt": -6,
+        "camera": [
+          -26.0,
+          511.6
+        ],
+        "edge": [
+          15,
+          12
+        ],
+        "pixels": [
+          [
+            512,
+            189
+          ],
+          [
+            523,
+            215
+          ],
+          [
+            544,
+            209
+          ],
+          [
+            575,
+            198
+          ],
+          [
+            603,
+            189
+          ],
+          [
+            619,
+            182
+          ],
+          [
+            653,
+            171
+          ],
+          [
+            703,
+            153
+          ],
+          [
+            744,
+            140
+          ],
+          [
+            771,
+            80
+          ]
+        ],
+        "interceptsM": [
+          -1.018,
+          -0.338,
+          0.753,
+          2.194,
+          3.351,
+          3.958,
+          5.138,
+          6.642,
+          7.707,
+          8.387
+        ],
+        "pano": "1211805494",
+        "panelIndices15": [
+          1.085,
+          2.825,
+          5.123,
+          6.968,
+          7.936,
+          9.818,
+          12.217,
+          13.915
+        ],
+        "lightWidthFraction": [
+          0.3906,
+          0.4012
+        ]
+      }
+    ],
+    "nominal15": [
+      1,
+      2.88,
+      5.12,
+      7,
+      8,
+      9.88,
+      12.12,
+      14
+    ],
+    "lightWidthFraction": 0.373,
+    "views": [
+      {
+        "name": "gail24-canopy",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 9.6316
+      },
+      {
+        "name": "gail24-gien",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 5.582
+      },
+      {
+        "name": "gail24-south",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 11.9962
+      },
+      {
+        "name": "gail24-east",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 22.525
+      },
+      {
+        "name": "gail24-roof",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 20.6959
+      },
+      {
+        "name": "blue24-name",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 7.2831
+      },
+      {
+        "name": "blue24-lip",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 19.2595
+      },
+      {
+        "name": "blue24-northeast",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 24.1377
+      },
+      {
+        "name": "blue24-north",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 28.881
+      },
+      {
+        "name": "blue24-bands",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 14.0005
+      }
+    ]
+  },
+  "B_456": {
+    "stair": [
+      {
+        "pan": 33,
+        "tilt": -6,
+        "camera": [
+          -26.0,
+          511.6
+        ],
+        "edge": [
+          7,
+          5
+        ],
+        "pixels": [
+          [
+            207,
+            190
+          ]
+        ],
+        "interceptsM": [
+          1.876
+        ],
+        "pano": "1211805494",
+        "purpose": "반원창 위쪽 중심 근사"
+      },
+      {
+        "pan": 15,
+        "tilt": -12,
+        "camera": [
+          -34.4,
+          517.2
+        ],
+        "edge": [
+          7,
+          5
+        ],
+        "pixels": [
+          [
+            614,
+            282
+          ]
+        ],
+        "interceptsM": [
+          1.053
+        ],
+        "pano": "1211805491",
+        "purpose": "반원창 위쪽 중심 근사"
+      }
+    ],
+    "stairCenterM": 1.486,
+    "earlierCenterM": 6.462,
+    "rearAndWest": [
+      {
+        "pan": 122,
+        "tilt": -8,
+        "camera": [
+          -40.0,
+          544.0
+        ],
+        "edge": [
+          4,
+          3
+        ],
+        "pixels": [
+          [
+            620,
+            329
+          ],
+          [
+            659,
+            320
+          ],
+          [
+            853,
+            227
+          ]
+        ],
+        "interceptsM": [
+          6.952,
+          8.115,
+          12.165
+        ],
+        "pano": "1211802066",
+        "purpose": "두 칸 뒷창 좌우와 가시 모서리"
+      },
+      {
+        "pan": 60,
+        "tilt": -8,
+        "camera": [
+          -53.6,
+          522.0
+        ],
+        "edge": [
+          3,
+          7
+        ],
+        "pixels": [
+          [
+            621,
+            317
+          ],
+          [
+            632,
+            327
+          ],
+          [
+            646,
+            340
+          ],
+          [
+            721,
+            318
+          ]
+        ],
+        "interceptsM": [
+          4.096,
+          4.768,
+          5.607,
+          9.977
+        ],
+        "pano": "1211805485",
+        "purpose": "높은 기와 시작부, 상부 작은 창 두 모서리, 가시 모서리"
+      },
+      {
+        "pan": 35,
+        "tilt": -8,
+        "camera": [
+          -44.0,
+          520.0
+        ],
+        "edge": [
+          3,
+          7
+        ],
+        "pixels": [
+          [
+            615,
+            280
+          ],
+          [
+            626,
+            283
+          ],
+          [
+            643,
+            303
+          ],
+          [
+            733,
+            256
+          ]
+        ],
+        "interceptsM": [
+          4.026,
+          4.642,
+          5.54,
+          9.534
+        ],
+        "pano": "1211805488",
+        "purpose": "높은 기와 시작부, 상부 작은 창 두 모서리, 가시 모서리"
+      }
+    ],
+    "views": [
+      {
+        "name": "gail26-front",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 11.534
+      },
+      {
+        "name": "gail26-tile",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 18.4332
+      },
+      {
+        "name": "gail26-west",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 6.4846
+      },
+      {
+        "name": "gail26-roof",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 19.5834
+      },
+      {
+        "name": "blue26-north",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 8.2205
+      },
+      {
+        "name": "blue26-tile-corner",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 13.1465
+      },
+      {
+        "name": "blue26-gable",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 18.5715
+      },
+      {
+        "name": "blue26-stair",
+        "originInside": [],
+        "interveningFootprints": [],
+        "axisM": 11.1925
+      }
+    ]
+  }
+}

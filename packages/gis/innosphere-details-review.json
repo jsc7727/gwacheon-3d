@@ -1,0 +1,797 @@
+{
+  "B_13192": {
+    "view": "이노스피어 동측 주출입구와 과천유스월드, 북측 주차 진입, 상층 네 면의 세로 핀과 남동·북서 발코니",
+    "scope": "visible",
+    "date": "카카오 2026-06 · 네이버 2026-04 · 과천시 개관 사진 2025-08-29 · 한국여성건축가협회 2026-09-29 게시(사진 촬영월 미상, 설계 2021년, 준공 2024년)",
+    "url": "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1391&mId=0301140000",
+    "sign": "INNOSPHERE · 과천유스월드 · Gwacheon Youthworld · 청소년이용시설",
+    "note": "동쪽 남단의 넓은 두 흰 기둥과 은빛 핀 6칸을 따라 기존 INNOSPHERE 남색 간판 아래에 밝은 사각 문틀과 반사 양문을 넣었다. 오른쪽 흰 핀의 폭이 넓어지는 구간 뒤로 과천유스월드의 별도 출입구를 구분했다. 과천시 개관 사진의 청록색 글자와 작은 한영 표기, 상부 고정창, 청색 안내 지주와 벤치를 6월 로드뷰의 위치와 대조했다. 북동쪽 2단 계단과 검은 난간, 북측 검은 루버 및 주차장 입구의 그늘을 추가했다. 기존 V자 기둥과 저층 띠는 유지하고 하단의 어두운 천장과 2층 유리 이음·난간 모서리를 보강했다. 동측 문 옆의 고정창과 위쪽 채광창에 금속 이음과 문 위 그늘을 덧댔다. 협회 항공사진과 6월 거리 사진을 대조해 네 면의 기존 유리 분할을 따라 흰 세라믹 패널 폭을 달리했다. 남동과 북서 모서리에서 돌출된 세 줄의 발코니에 난간 끝선과 상하 고정대를 표현했다.",
+    "limits": "기존 외곽·높이와 서측 후퇴를 유지했다. 층고, 핀 폭과 수, 발코니의 깊이·층별 위치 및 난간, 문틀·안내 지주·벤치·상호 글꼴은 사진 비례 추정이다. 저층 주차 출입은 음영 표현이며 문과 발코니의 실내 연결은 미확인이다. 북동쪽 외부 계단은 거리 사진에서 여러 단이 보이나 현행 지표와 맞지 않아 기존 2단만 유지했다. 옥상 부근 표지와 가려진 후면 출입부, 서측 저층 격자, 설비 변경은 보류했다.",
+    "roofPhoto": "네이버 위성 기존 판독에서 남동쪽 H와 집열판 형상 및 서쪽 낮은 부분을 확인했다. 건축물대장은 철근콘크리트 지붕이다. 옥상 설비, 기존 2층 테라스와 서쪽 후퇴 형상은 보존한다. 위성 촬영일과 기계실 높이는 미확인이다. 협회 항공사진의 남동 H와 남측 집열판, 북측 데크는 면 방향 확인에만 사용했다.",
+    "rearEvidence": "협회 남서쪽 항공사진과 북서쪽 사선 사진에서 서측 저층부 후퇴 위의 상층 핀과 북쪽 유리·난간을 대조했다. 북동쪽 항공사진의 북면 동단은 핀이 넓고 서단에 수평 유리가 보인다. 서면 지상 출입구와 상호는 미확인이다.",
+    "originalParts": [
+      "B_13192_Sign_Blue"
+    ],
+    "newGlyphs": "용설",
+    "estimatesM": {
+      "podiumTop": 9.776,
+      "mainPortalWidth": 6.616,
+      "mainProjection": 1.451,
+      "youthStationFromSE": 32.108,
+      "youthPortalWidth": 2.594,
+      "benchWidth": 1.737,
+      "stairWidth": 3.28,
+      "upperStepRelativeToBase": 0.051,
+      "lowerStepRelativeToBase": -0.088,
+      "parkingMouthWidth": 7.802,
+      "storey": 4.888,
+      "westSetback": 9.65,
+      "bladeDepth": 0.627,
+      "maxBladeWidth": 1.1,
+      "normalLedgeDepth": 0.68,
+      "shelfPeak": 1.48,
+      "balconyPeak": 1.98,
+      "railHeight": 1.082
+    },
+    "groundFit": {
+      "basis": "기존 기단 기준과 지표 삼각망을 유지하고, 문·기둥·둘레 벽 하단을 위치별로 샘플링했다. 북서쪽 저층 유리와 지표 높이 차이가 0.57m에 이르는 부분에는 기존 창 밑의 석재 마감을 연장했다.",
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "contact-review.json"
+      ],
+      "limits": "유리창 턱과 실제 출입문을 구분했다. 현장 포장·단차 실측값이 아니며 새 충돌 외곽과 길 안내 확인은 검수 후 진행한다. 북동 계단 네 모서리의 기단 대비 높이는 −0.285~−0.267m다. 거리 사진에 보이는 긴 계단의 단수와 단차는 보류했다.",
+      "baseEmbedM": 0.022,
+      "sampleMaxSpacingM": 0.15
+    },
+    "gis": {
+      "register": "1000000000000004810323",
+      "address": "과천대로12길 140",
+      "registeredBlock": "지식11-2블록",
+      "height": 73.32,
+      "floors": 15,
+      "groundM": 61.1019,
+      "areaM2": 2939.202,
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "centroid": [
+        199164.795,
+        534989.669
+      ],
+      "sourceRingVertexIds": [
+        5,
+        4,
+        3,
+        9,
+        7
+      ],
+      "sourceRing": [
+        [
+          680.354,
+          218.349
+        ],
+        [
+          749.205,
+          218.3
+        ],
+        [
+          749.217,
+          233.947
+        ],
+        [
+          749.236,
+          260.989
+        ],
+        [
+          680.384,
+          261.038
+        ]
+      ],
+      "overlappingParcels": [
+        {
+          "pnu": "4129010300107870000",
+          "area": 2559.69,
+          "overlap": 71.671
+        },
+        {
+          "pnu": "4129010300107800000",
+          "area": 1066.365,
+          "overlap": 29.853
+        },
+        {
+          "pnu": "4129010300107790000",
+          "area": 1628.081,
+          "overlap": 397.21
+        },
+        {
+          "pnu": "4129010300107780000",
+          "area": 1509.689,
+          "overlap": 511.396
+        },
+        {
+          "pnu": "4129010300107830000",
+          "area": 3346.163,
+          "overlap": 1516.523
+        },
+        {
+          "pnu": "4129010300107770000",
+          "area": 1486.556,
+          "overlap": 412.563
+        }
+      ],
+      "limits": "건물 외곽은 현재 연속지적도 6개 필지와 겹친다. 한 필지의 대지면적으로 재조정하지 않았다.",
+      "sourceSha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "otherViews": [
+      [
+        "네이버 동쪽 입면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=UbAcHAmYfDVb33qWP2d34g,268,25,90,0,0,Float"
+      ],
+      [
+        "동쪽 중앙 출입구",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 상층 핀 배열",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 남단의 기둥과 반사창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805804&pan=300&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동쪽 계단과 별도 출입부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805796&pan=230&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북벽 V자 지지대와 루버·차량 출입부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805790&pan=242&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "과천시 과천 유스월드 시설 위치 공지",
+        "2025-07-04",
+        "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=184702&mId=0301010000&ptIdx=111"
+      ],
+      [
+        "과천시 개관 보도자료와 1층 표기",
+        "2025-08-29",
+        "https://www.gccity.go.kr/portal/newsList/view.do?idx=1391&mId=0301140000"
+      ],
+      [
+        "과천시 개관식 사진의 문틀·문구·청색 지주·벤치",
+        "2025-08-29",
+        "https://www.gccity.go.kr/common/imgView.do?attachId=843a7f1482bf8330f03b96cf6e9509e6ee813c2dedb7de39fda2361ba8d232f7&fileSn=3743fa93046d4584eb9e93f9fe62c66e&mode=origin"
+      ],
+      [
+        "기존 네이버 위성 판독 위치",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14136525.084,4497009.517,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 대조 위치",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=497912&urlY=1087474&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "과천시 연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 새주소건물 도형",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "북동쪽의 V자 구조와 북면 주차 진입부, 동북 모서리의 흰 수직 띠.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805790&pan=242&tilt=-28&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남동 모서리의 유리창과 주 출입부 고정창·문틀.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805804&pan=300&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동 출입부와 안내 지주·긴 의자, 길게 내려오는 계단과 난간.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805796&pan=230&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "동측 상부 전체에서 4개 층을 한 묶음으로 반복되는 돌출 띠.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805799&pan=269&tilt=-45&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "남면과 동면의 유리 코너, 중간층 난간과 밝은 주출입 문틀.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805808&pan=312&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "북동 계단과 난간이 기존 두 단 표현보다 길게 이어짐. 지형 대조 보류.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805796&pan=270&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "한국여성건축가협회 11-2블럭 업무시설 · 세라믹패널과 유리, 사면 사진",
+        "2026-09-29 게시",
+        "https://www.kifaonline.com/modules/board/bd_view.html?al=asc&id=club&mc_code=1216&no=53&or=bd_order&p=1"
+      ]
+    ],
+    "referencesSha256": {
+      "https://www.gccity.go.kr/portal/newsList/view.do?idx=1391&mId=0301140000": "12ca666a7ae49b26f7c3d2656619e437a76f01cfef965064af1a6d6b743a25cc",
+      "https://www.gccity.go.kr/portal/bbs/view.do?bIdx=184702&mId=0301010000&ptIdx=111": "7565c2ff443edf80c979865290547358a29221e7dab30f31b8ef8c13e13b0e11",
+      "https://www.gccity.go.kr/common/imgView.do?attachId=843a7f1482bf8330f03b96cf6e9509e6ee813c2dedb7de39fda2361ba8d232f7&fileSn=3743fa93046d4584eb9e93f9fe62c66e&mode=origin": "c3e5474bdcb1e2579c77e39e5a8ca03ab8801dafbcff67bdce0be1785a46ac91",
+      "https://www.kifaonline.com/modules/board/bd_view.html?al=asc&id=club&mc_code=1216&no=53&or=bd_order&p=1": "1d57244b14752d8afa6f7c4074ab28ea61866cd16f352d6f9afc9f52c7e2cfc9",
+      "https://www.kifaonline.com/upload/ckImage/temp/20260929152558_b604685780bdb4ea4906e751b14590ec.png": "0f2a4b33f7bf7f8ab11830edecc0282d9fbe8e1347930041a1fbfb06d1fb3254",
+      "https://www.kifaonline.com/upload/ckImage/temp/20260930104917_50b0e6a9651d17525d0a7900a8b75818.jpg": "55103dbea24cb64128f5f18ab0214b9102f3251445f6ac3a0c9fa768a8fface1",
+      "https://www.kifaonline.com/upload/ckImage/temp/20260930104942_73f642d015d8617dfb6975f939f3e57d.jpg": "eb87566fecde7b4e6c5e6d48cb3be92b345a849601474a2d10cd06ef9911f00f",
+      "https://www.kifaonline.com/upload/ckImage/temp/20260930105021_2679c9e217a8651f4a379da6f62dedfd.jpg": "bc20f526dae9c93bd3b94c0b1ad179b7096ac28c8d3bb62a1c0fc0e6c2332b1b",
+      "https://www.kifaonline.com/upload/ckImage/temp/20260930105034_d63656ee5da12caca6de03a91e364e90.jpg": "5ad5b8d17e09694ffe447ac49cc21afafb54ca98830b6eb8f1fa88cbefd5ab12"
+    },
+    "obstacles": [
+      [
+        [
+          749.25109,
+          236.33097
+        ],
+        [
+          749.25591,
+          242.95897
+        ],
+        [
+          750.68791,
+          242.95793
+        ],
+        [
+          750.68309,
+          236.32993
+        ]
+      ],
+      [
+        [
+          749.25837,
+          249.10897
+        ],
+        [
+          749.26026,
+          251.70697
+        ],
+        [
+          749.85326,
+          251.70654
+        ],
+        [
+          749.85137,
+          249.10854
+        ]
+      ],
+      [
+        [
+          750.18216,
+          252.9483
+        ],
+        [
+          750.18245,
+          253.3423
+        ],
+        [
+          750.34645,
+          253.34218
+        ],
+        [
+          750.34616,
+          252.94818
+        ]
+      ],
+      [
+        [
+          749.97172,
+          253.71245
+        ],
+        [
+          749.973,
+          255.47445
+        ],
+        [
+          750.53,
+          255.47405
+        ],
+        [
+          750.52872,
+          253.71205
+        ]
+      ],
+      [
+        [
+          749.82698,
+          256.82956
+        ],
+        [
+          749.82936,
+          260.10956
+        ],
+        [
+          751.37136,
+          260.10844
+        ],
+        [
+          751.36898,
+          256.82844
+        ]
+      ]
+    ],
+    "obstacleKinds": [
+      "동측 중앙 입면의 돌출 문틀",
+      "유스월드 문틀",
+      "안내 지주",
+      "긴 의자",
+      "북동측 계단과 검은 난간"
+    ],
+    "obstacleBasis": "원점 기준 동·북 좌표로 환산한 외장 추정 범위다. 두 문과 계단을 실측 통행구로 연결하지 않는다.",
+    "numericDraft": {
+      "trianglesExcludingLettering": 76478,
+      "areaMinM2": 9.2e-05,
+      "maximumTrimRelativeZM": 73.37,
+      "wordsExcludingMesh": [
+        [
+          "INNOSPHERE",
+          "Blue"
+        ],
+        [
+          "과천유스월드",
+          "Teal"
+        ],
+        [
+          "Gwacheon Youthworld",
+          "Graphite"
+        ],
+        [
+          "청소년이용시설",
+          "Graphite"
+        ]
+      ],
+      "stairRingRelativeZM": [
+        -0.2755,
+        -0.2849,
+        -0.2761,
+        -0.2673
+      ],
+      "slabTopsM": [
+        19.602,
+        39.154,
+        58.706
+      ],
+      "limits": "분리된 원본 현관 생성 코드와 신규 모듈을 GIS 도형·지표로 계산했다. 글자·식재·옥상·기단 메시와 Blender 렌더, 보행 승인은 포함하지 않는다. 상단 마감 73.37m는 기존 높이 73.32m 위로 5cm 나온 기존 띠다."
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "중앙 기존 남색 글자 보존과 돌출 사각문, 반사 양문 간격",
+        "과천시 사진의 시설명, 영문과 청소년이용시설 작은 글자, 흰 기둥과 고정창",
+        "계단·난간·안내 지주·벤치와 화단 사이의 보행 폭 및 지표 접지",
+        "V자 기둥 보존, 2층 유리 난간과 북면의 검은 루버·차량 진입 음영",
+        "남동과 북서 발코니를 따라 난간 꺾임·모서리 접합·띠의 깊이와 유리 간섭을 대조한다.",
+        "네 면에서 흰 세로 핀의 폭과 연속창·좁은 창의 순서를 대조한다. 서쪽 지상 출입구는 미확인이다.",
+        "북동 계단에 사진상 긴 단차가 생기는 이유를 추가 확인한다. 기존 2단과 보행망은 현장 동선으로 확정하지 않는다."
+      ],
+      "views": [
+        [
+          "inno-east-doors",
+          "Ground",
+          [
+            759.221,
+            239.548,
+            7.9373
+          ],
+          [
+            750.527,
+            239.641,
+            8.116
+          ],
+          26,
+          [
+            1,
+            -0.412,
+            1.23
+          ]
+        ],
+        [
+          "inno-youth",
+          "Ground",
+          [
+            753.591,
+            250.38,
+            7.5468
+          ],
+          [
+            749.77,
+            250.412,
+            8.127
+          ],
+          16,
+          [
+            1,
+            0.27,
+            1.1
+          ]
+        ],
+        [
+          "inno-stair",
+          "Ground",
+          [
+            754.358,
+            261.342,
+            7.4464
+          ],
+          [
+            750.034,
+            256.201,
+            7.231
+          ],
+          18,
+          [
+            0.87,
+            0.46,
+            1.28
+          ]
+        ],
+        [
+          "inno-v-brace",
+          "Ground",
+          [
+            770.8,
+            227.2,
+            8.6466
+          ],
+          [
+            749.35,
+            244.7,
+            11.43
+          ],
+          25,
+          [
+            0.96,
+            -0.47,
+            1.39
+          ]
+        ],
+        [
+          "inno-north-screen",
+          "Ground",
+          [
+            746.688,
+            272.8,
+            6.9902
+          ],
+          [
+            733.2,
+            261.35,
+            9.351
+          ],
+          21,
+          [
+            0.48,
+            1,
+            1.34
+          ]
+        ],
+        [
+          "inno-corner",
+          "Ground",
+          [
+            766.4,
+            276.8,
+            13.2
+          ],
+          [
+            738.05,
+            258.46,
+            19.41
+          ],
+          24,
+          [
+            0.7,
+            0.7,
+            1.21
+          ]
+        ],
+        [
+          "inno-east-fold",
+          "Ground",
+          [
+            813,
+            240,
+            46
+          ],
+          [
+            749,
+            240,
+            45
+          ],
+          24,
+          [
+            1,
+            -0.32,
+            1.19
+          ]
+        ],
+        [
+          "inno-se-rail",
+          "Ground",
+          [
+            775,
+            201,
+            43
+          ],
+          [
+            738,
+            224,
+            44
+          ],
+          31,
+          [
+            0.94,
+            -0.5,
+            1.28
+          ]
+        ],
+        [
+          "inno-nw-rail",
+          "Ground",
+          [
+            658,
+            282,
+            94
+          ],
+          [
+            704,
+            251,
+            54
+          ],
+          25,
+          [
+            -0.81,
+            0.63,
+            1.21
+          ]
+        ],
+        [
+          "inno-west-upper",
+          "Ground",
+          [
+            640,
+            239,
+            81
+          ],
+          [
+            690,
+            240,
+            51
+          ],
+          24,
+          [
+            -1,
+            -0.3,
+            1.2
+          ]
+        ],
+        [
+          "inno-rooftop",
+          "Ground",
+          [
+            768,
+            181,
+            166
+          ],
+          [
+            718,
+            240,
+            77
+          ],
+          37,
+          [
+            0.8,
+            -0.55,
+            1.31
+          ]
+        ]
+      ]
+    },
+    "fieldObservations": [
+      {
+        "id": "kifa",
+        "source": "한국여성건축가협회",
+        "url": "https://www.kifaonline.com/modules/board/bd_view.html?al=asc&id=club&mc_code=1216&no=53&or=bd_order&p=1",
+        "sha256": "1d57244b14752d8afa6f7c4074ab28ea61866cd16f352d6f9afc9f52c7e2cfc9",
+        "bytes": 39492,
+        "retrieved": "2026-12-17",
+        "posted": "2026-09-29",
+        "type": "project",
+        "captureMonth": null,
+        "observation": "11-2블럭 업무시설 설계 2021년, 준공 2024년. 세라믹패널과 유리의 조합 명시."
+      },
+      {
+        "id": "kifa0",
+        "source": "한국여성건축가협회",
+        "url": "https://www.kifaonline.com/upload/ckImage/temp/20260929152558_b604685780bdb4ea4906e751b14590ec.png",
+        "sha256": "0f2a4b33f7bf7f8ab11830edecc0282d9fbe8e1347930041a1fbfb06d1fb3254",
+        "bytes": 524366,
+        "retrieved": "2026-12-17",
+        "posted": "2026-09-29",
+        "type": "photo",
+        "captureMonth": null,
+        "observation": "정면 중앙 사진의 동벽 좌측 유리와 우측 세로 핀, 중간층의 접힌 띠를 대조. 우하단 사진에서 북서측 유리와 상층부 돌출 확인."
+      },
+      {
+        "id": "kifa1",
+        "source": "한국여성건축가협회",
+        "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930104917_50b0e6a9651d17525d0a7900a8b75818.jpg",
+        "sha256": "55103dbea24cb64128f5f18ab0214b9102f3251445f6ac3a0c9fa768a8fface1",
+        "bytes": 442282,
+        "retrieved": "2026-12-17",
+        "posted": "2026-09-29",
+        "type": "photo",
+        "captureMonth": null,
+        "observation": "남동쪽 항공사진. 동면 남측 끝에서 남면 동측 끝을 감싸는 돌출 띠와 난간, 남동 H 위치 대조."
+      },
+      {
+        "id": "kifa2",
+        "source": "한국여성건축가협회",
+        "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930104942_73f642d015d8617dfb6975f939f3e57d.jpg",
+        "sha256": "eb87566fecde7b4e6c5e6d48cb3be92b345a849601474a2d10cd06ef9911f00f",
+        "bytes": 411551,
+        "retrieved": "2026-12-17",
+        "posted": "2026-09-29",
+        "type": "photo",
+        "captureMonth": null,
+        "observation": "북동쪽 항공사진. 북면의 촘촘한 동쪽 핀과 서쪽 수평 유리, 동·북면 모서리를 감싸는 흰 띠 확인."
+      },
+      {
+        "id": "kifa3",
+        "source": "한국여성건축가협회",
+        "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930105021_2679c9e217a8651f4a379da6f62dedfd.jpg",
+        "sha256": "bc20f526dae9c93bd3b94c0b1ad179b7096ac28c8d3bb62a1c0fc0e6c2332b1b",
+        "bytes": 437441,
+        "retrieved": "2026-12-17",
+        "posted": "2026-09-29",
+        "type": "photo",
+        "captureMonth": null,
+        "observation": "남서쪽 항공사진. 서면 남단 핀, 북단 열린 유리와 돌출 띠, 서쪽 저층부 후퇴 및 격자 대조."
+      },
+      {
+        "id": "kifa4",
+        "source": "한국여성건축가협회",
+        "url": "https://www.kifaonline.com/upload/ckImage/temp/20260930105034_d63656ee5da12caca6de03a91e364e90.jpg",
+        "sha256": "5ad5b8d17e09694ffe447ac49cc21afafb54ca98830b6eb8f1fa88cbefd5ab12",
+        "bytes": 268718,
+        "retrieved": "2026-12-17",
+        "posted": "2026-09-29",
+        "type": "design",
+        "captureMonth": null,
+        "observation": "설계 조감도. 형상이나 치수의 근거로 쓰지 않음."
+      },
+      {
+        "id": "av1-4",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805799",
+        "pan": 263,
+        "tilt": -29,
+        "zoom": 0,
+        "observation": "정면 동측의 층별 유리 및 폭이 변하는 수직 핀.",
+        "screenshotSha256": "90087e61abefe9beb1dd9454a703f33185c2332883293a1e3a491906f99521ec"
+      },
+      {
+        "id": "av1-5",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805790&pan=242&tilt=-28&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805790",
+        "pan": 242,
+        "tilt": -28,
+        "zoom": 0,
+        "observation": "북동쪽의 V자 구조와 북면 주차 진입부, 동북 모서리의 흰 수직 띠.",
+        "screenshotSha256": "727d7fd83181bbf037c93c2773e2d5b88a16bb9040015754051b60c576196418"
+      },
+      {
+        "id": "av1-6",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805804&pan=300&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805804",
+        "pan": 300,
+        "tilt": -30,
+        "zoom": 0,
+        "observation": "남동 모서리의 유리창과 주 출입부 고정창·문틀.",
+        "screenshotSha256": "ca9bee5a34c6c1acaeda0af06d0dd0c792b42eefaa6cf78a22edd6d06cd2968d"
+      },
+      {
+        "id": "av1-7",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805796&pan=230&tilt=-5&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805796",
+        "pan": 230,
+        "tilt": -5,
+        "zoom": 1,
+        "observation": "북동 출입부와 안내 지주·긴 의자, 길게 내려오는 계단과 난간.",
+        "screenshotSha256": "67eb690b0c6612140e43b8b0a6e3ea0bc64e84d0455ae3360f2cc0b67139ff9e"
+      },
+      {
+        "id": "av5-3",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805799&pan=269&tilt=-45&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805799",
+        "pan": 269,
+        "tilt": -45,
+        "zoom": 0,
+        "observation": "동측 상부 전체에서 4개 층을 한 묶음으로 반복되는 돌출 띠.",
+        "screenshotSha256": "3379e2c51601f0914744173c47f26c96d58d57cbf37357bbf0ec0be14995e195"
+      },
+      {
+        "id": "av5-4",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805808&pan=312&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805808",
+        "pan": 312,
+        "tilt": -22,
+        "zoom": 0,
+        "observation": "남면과 동면의 유리 코너, 중간층 난간과 밝은 주출입 문틀.",
+        "screenshotSha256": "63c0221eca2ed58e4689a825e29d8ea48ab13f11135c42dfa8dbd90cbacc4411"
+      },
+      {
+        "id": "av5-5",
+        "source": "카카오 로드뷰",
+        "url": "https://map.kakao.com/?panoid=1211805796&pan=270&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "captureMonth": "2026-06",
+        "retrieved": "2026-12-17",
+        "panoid": "1211805796",
+        "pan": 270,
+        "tilt": -5,
+        "zoom": 0,
+        "observation": "북동 계단과 난간이 기존 두 단 표현보다 길게 이어짐. 지형 대조 보류.",
+        "screenshotSha256": "2a6f7d0f13f185cbae4a37929d54f5e1dad522fc2bc2495e11605fe3f7fb61cc"
+      }
+    ],
+    "facadeStudy": {
+      "status": "pending",
+      "base": "20261216-avenue/r1",
+      "apply": false,
+      "upperFacades": [
+        "south",
+        "east",
+        "north",
+        "west"
+      ],
+      "trim": "기존 Trim/Frame 수직 핀과 3·4·7·8·11·12층 상단의 Trim/Frame·Alu 띠만 상부에서 교체. 동쪽 주출입부 Detail/Steel·Alu·Graphite 추가.",
+      "orientation": "동·서면은 왼쪽, 남·북면은 오른쪽의 유리가 남동·북서에서 이어진다. 네 면의 기존 유리창 분할을 유지하고 핀의 노출 폭을 층별로 조절했다.",
+      "bands": "2층 상부부터 대장 높이를 15등분한 기존 모형에 맞춘 추정 배치다. 3·7·11층 상단은 북동·남서 돌출 처마, 4·8·12층 상단은 남동·북서 발코니와 난간이다.",
+      "retained": "본체 17개 정점, 서측 후퇴, 기단, 옥상, 저층 V 기둥 및 유리, 식재, 기존 남색 글자, 보행 장애물 5개. 새 글리프 없음."
+    }
+  }
+}

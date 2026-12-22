@@ -1,0 +1,768 @@
+{
+  "B_6040": {
+    "view": "가일로 19 중정의 루버·판석과 모서리 띠창, 후면 상부와 짧은 꺾임",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805513&pan=236&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103550013",
+    "sign": "",
+    "note": "갈현동 355-13의 정점 4에서 13에 이르는 다섯 벽을 각각 따른다. 왼쪽 흰 면의 네 창과 불규칙한 여섯 창, 저층의 어두운 통유리와 주차공간을 나눴다. 두 안쪽 면에는 마름모 무늬와 창을, 중앙에는 유리문과 짙은 수평 루버를 배치했다. 오른쪽 두 층의 창은 모서리에서 짧게 꺾이며 위쪽 끝은 빈 테두리로 처리했다. 과천시 공식 2024년 6월 게시 사진에 보이는 출입부 안쪽 흰 자갈 바탕과 짙은 두 줄 판석, 문 앞 오른쪽의 작은 금속 그레이팅을 별도 입면 부품에 맞췄다. 2026년 6월 1211805513에서 밝은 바탕과 진입 판석, 낮은 경계와 검은 루버를 다시 확인했다. 소나무는 6월 로드뷰에서 확인했으나 수목·보행 자료를 바꾸지 않았다. 오른쪽 모서리 유리 왼편의 벽 15→14에는 작은 사각창이 두 층에 걸쳐 같은 열에 놓인다. 후면 9→8에는 흰 병풍형 표면 위 가로창 두 곳·중앙 큰 세로 유리·흰 빗물관 및 굽은 굵은 관이 보인다. 8→4 모서리는 보이는 첫 구역의 상부 긴 창만 보완했다.",
+    "limits": "공개 사진은 2024년 게시본이다. THE HO 세로 간판을 2026년 6월에는 확인하지 못했고 우측 필기체도 판독하지 못해 문자 추가를 보류했다. 창틀·루버 간격과 재질색, 빈 프레임 너비는 추정했다. 돌출부 뒤가 실제로 열렸는지 불분명해 원벽을 유지했다. 대장상 피로티와 지하 썬큰의 내부 깊이나 차량 진입은 구현하지 않았다. 도형 면적 약 3.06%가 지적도 필지 밖에 걸치지만 두 원본의 경계를 옮기지 않았다. 판석 길이·간격과 배수판 크기는 당시 사진에서 가늠했다. 2026년 판석과 경계는 확인했고 배수판 세부는 2024년 사진에 근거했다. 지형·보행·건물 충돌은 유지했다. 2024년 더호 간판은 추가하지 않는다. 배관 둘레와 굽힘, 두 가로창 높이 및 세로 유리의 정확한 폭은 추정이다. 북서 모서리에서 대장 연계 외곽과 지적도 경계가 달라 후면 새 마감만 정점 9에서 0.502m 물리고 원체는 그대로 뒀다.",
+    "rearEvidence": "1211803741·1211803745에서 후면 상층과 옆면 모서리의 일부를 대조했다. 해장국 건물에 가리는 저층과 나무 뒤 나머지 창은 기존 배치를 유지했다. 가려진 배관 연결과 출입구는 확인하지 않았다.",
+    "gis": {
+      "register": "11081100183570",
+      "pnu": "4129010300103550013",
+      "floors": 3,
+      "height": 9.85,
+      "groundM": 59.7743,
+      "areaM2": 224.23,
+      "registeredLotM2": 400.0,
+      "cadastralLotM2": 406.668352,
+      "insideLotRatio": 0.96942685,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        4,
+        3,
+        5,
+        15,
+        14,
+        13
+      ],
+      "wallChain": [
+        [
+          4.832,
+          450.599
+        ],
+        [
+          -1.819,
+          455.787
+        ],
+        [
+          -5.766,
+          453.136
+        ],
+        [
+          -7.284,
+          455.399
+        ],
+        [
+          -3.275,
+          459.752
+        ],
+        [
+          -5.951,
+          463.608
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 원기단의 모형상 차이를 따라 외장 하단과 문틀을 내렸다. 실제 문턱 높이와 경사 실측값은 없다.",
+      "relativeRangeM": [
+        -0.31149,
+        -0.05622
+      ],
+      "basis": "중앙 안뜰 왼쪽 안모서리에 표면이 약 0.088m 달라지는 경계가 있어 두 마감이 겹치는 부분만 짧게 끊었다."
+    },
+    "otherViews": [
+      [
+        "도로 쪽 입면 236° / -12°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805513&pan=236&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로 쪽 입면 240° / 3°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805513&pan=240&tilt=3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로 쪽 입면 258° / -2°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805513&pan=258&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IdEc6NbYxA6sSac71L55qg,227,5,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300103550013"
+      ],
+      [
+        "네이버 위성지도",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135617.045,4497277.879,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496107&urlY=1088006&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "과천시 공식 블로그의 더호 소개 원글 링크",
+        "2024-06-28",
+        "https://blog.naver.com/gccity_blog/223494024495"
+      ],
+      [
+        "과천시 블로그 재게시본의 낮 정면·출입문 사진 2장",
+        "2024-06-28",
+        "https://www.welfarehello.com/community/hometownNews/019cb6ab-3bdf-41ea-9e85-d64b50d99213"
+      ],
+      [
+        "야간 우측 띠창·마름모 벽과 당시 간판 사진",
+        "2024-05-23",
+        "https://soulpapa.tistory.com/entry/과천-맛집-더호-레스토랑-파스타-피자-맛집-고급스러움-그대로-더호-레스토랑-솔직후기-주차장-및-메뉴"
+      ],
+      [
+        "2024년 당시 가일로 19 주소를 명시한 과천시 보도자료",
+        "2024-04-23",
+        "https://www.gccity.go.kr/portal/newsList/view.do?idx=268&mId=0301140000"
+      ],
+      [
+        "과천시 원문 사진 두 장과 기존 재게시 사진 해시 일치 확인",
+        "2024-06-28",
+        "https://m.blog.naver.com/gccity_blog/223494024495"
+      ],
+      [
+        "오른쪽 두 층 띠창의 안쪽 벽에 상하 작은 사각창, 아래쪽 마름모 무늬.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805516&pan=240&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "하얀 배면과 윗부분 흰 배관·굽은 관·가로창, 아래는 해장국 건물에 가림.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803741&pan=336&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "후면 중앙 큰 세로창, 모서리의 긴 세로 유리와 높은 나무 가림.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803745&pan=356&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "흰 벽 작은 창 10개, 주차부와 기둥의 경사면 접지",
+        "두 모서리 띠창의 연결과 높은 테두리, 옥상·외곽선 보존",
+        "안뜰의 루버와 마름모 무늬, 출입부 접지와 과거 상호 제외",
+        "2024·2026년의 흰 바탕과 회색 판석·낮은 경계, 2024년 사진의 작은 배수판과 현재 지표 접점을 확인한다.",
+        "두 층 띠창 옆 작은 창 한 쌍, 후면 상단 배관과 가로창 두 곳, 가린 하부 기존 창 보존 확인"
+      ],
+      "views": [
+        [
+          "gail19-front",
+          "Ground",
+          [
+            12.53,
+            467.95,
+            7.7
+          ],
+          [
+            -0.56,
+            457.1,
+            9.47
+          ],
+          23,
+          [
+            0.8,
+            0.65,
+            1.31
+          ]
+        ],
+        [
+          "gail19-door",
+          "Ground",
+          [
+            0.14,
+            459.09,
+            6.19
+          ],
+          [
+            -6.48,
+            454.28,
+            6.81
+          ],
+          24,
+          [
+            0.83,
+            0.49,
+            1.28
+          ]
+        ],
+        [
+          "gail19-slot",
+          "Ground",
+          [
+            3.9,
+            467.39,
+            11.42
+          ],
+          [
+            -3.158,
+            459.845,
+            11.08
+          ],
+          27,
+          [
+            0.93,
+            0.35,
+            1.25
+          ]
+        ],
+        [
+          "gail19-paving",
+          "Ground",
+          [
+            -0.745,
+            458.394,
+            8.439
+          ],
+          [
+            -4.681,
+            455.852,
+            4.806
+          ],
+          28,
+          [
+            0.45,
+            0.76,
+            1.2
+          ]
+        ],
+        [
+          "gail19-back",
+          "Ground",
+          [
+            -28.82,
+            437.93,
+            8.42
+          ],
+          [
+            -13.1,
+            448.61,
+            11.1
+          ],
+          30,
+          [
+            -0.84,
+            -0.62,
+            1.22
+          ]
+        ],
+        [
+          "gail19-pipes",
+          "Ground",
+          [
+            -23.85,
+            441.3,
+            13.07
+          ],
+          [
+            -12.3,
+            447.16,
+            11.45
+          ],
+          34,
+          [
+            -0.93,
+            -0.48,
+            1.18
+          ]
+        ],
+        [
+          "gail19-turn",
+          "Ground",
+          [
+            -2.4,
+            424.8,
+            10.14
+          ],
+          [
+            -7.14,
+            442.5,
+            11.58
+          ],
+          32,
+          [
+            0.42,
+            -0.95,
+            1.35
+          ]
+        ]
+      ]
+    },
+    "roofPhoto": "위성 대조에서 긴 직사각형의 어두운 부분과 밝은 외곽이 보인다. 원래 평지붕과 설비를 유지했다. 설비 종류·수량과 지붕 위 설치 위치는 추가로 확정하지 않았다.",
+    "estimatesM": {
+      "louverPitch": 0.145,
+      "upperCornerGlassHeight": 0.589,
+      "slotReturns": [
+        1.794,
+        1.296
+      ],
+      "diamondPitch": 1.49,
+      "paverPitch": 0.409,
+      "paverTopOverGround": 0.024,
+      "courtyardBorderTop": 0.027,
+      "upperSideSquareSill": 7.016,
+      "rearClearFrom": 3.497,
+      "rearPipeDiameter": 0.114,
+      "curvedPipeDiameter": 0.238,
+      "cornerLimit": 3.162
+    },
+    "publicPhotoHashes": {
+      "과천시 재게시본": "d878cf206a6f42249e5ffd6973bad7047baf071c7a3322e9aa7db855f9ddbcbf",
+      "gccity_blog_223494024495_2.jpg": "c408a9ad78157cc308c5dbf8ddc0c502ee0f5a01031ea5b7b7b40c479b48317d",
+      "gccity_blog_223494024495_3.jpg": "1c951f58fc0f5b82a282732a6dab3130885e094846ccfb65f74b64c5c817e1cf",
+      "야간 방문기": "1577197787a585f6943dd5bd1f8cc80d2733b0ac2a661b4c4bfdddf4c6dd07a0",
+      "야간 외관": "8b2bc1eef094a9006a758394c4dbd3742d51109b1f90b58271b63b33e18788eb",
+      "2024년 간판": "56527cdae040cc654ed3b5f7f263d1437533e7078a8de0b2f675a819a9caaf8e",
+      "과천시 2024년 4월 보도자료": "b3639428364ba13b11013c728fbffd821fc2fc0c10abbc41c60f33fc79d7d972",
+      "과천시 2024년 6월 원문": "84578a8993d4d648a0a7499aa85bdb86b81a2bba46323b5143597235401ff2a1"
+    },
+    "photos": [
+      {
+        "url": "https://m.blog.naver.com/gccity_blog/223494024495",
+        "published": "2024-06-28",
+        "imageURL": "https://mblogthumb-phinf.pstatic.net/MjAyNDA2MjdfMjM5/MDAxNzE5NDkyMDY1MzA5.DSr65GKNob1mxy0B6qiLsv-CgxOqo6Oe3D7DhdoG2Lgg.hcZfC76mkKy2Wh5LR3JulJemTHxlgTdjoyQG2mMYEXog.JPEG/SE-fdaba235-e102-4d97-b0f9-48614caf4fe4.jpg?type=w800",
+        "sha256": "c408a9ad78157cc308c5dbf8ddc0c502ee0f5a01031ea5b7b7b40c479b48317d",
+        "observed": "앞 평활한 흰 벽과 창, 2024년 당시 세로형 표지",
+        "imageNumber": 2,
+        "bytes": 85358
+      },
+      {
+        "url": "https://m.blog.naver.com/gccity_blog/223494024495",
+        "published": "2024-06-28",
+        "imageURL": "https://mblogthumb-phinf.pstatic.net/MjAyNDA2MjdfMTcy/MDAxNzE5NDkyMDY4MzUw.YK1G4bS4eNMgcy5PAWgBoVEpz2dvSgU6A7b7aP9S53gg.s2YczTSJ9MEQFGMkaazJV4b4iNnmYj4Ig2wRz45Ho0sg.JPEG/SE-706aebde-65d8-40d2-b4f2-7dcc9fa09c86.jpg?type=w400",
+        "sha256": "1c951f58fc0f5b82a282732a6dab3130885e094846ccfb65f74b64c5c817e1cf",
+        "observed": "입구 흰 자갈 두 줄 짙은 판석·오른쪽 그레이팅과 당시 메뉴",
+        "imageNumber": 3,
+        "bytes": 88672
+      }
+    ],
+    "roadChecks": [
+      {
+        "panoId": "1211805513",
+        "pan": 236,
+        "tilt": -12,
+        "date": "2026-06",
+        "status": "visible",
+        "url": "https://map.kakao.com/?panoid=1211805513&pan=236&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          12.0,
+          465.2
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41626651,126.98256972",
+        "redirectURL": "https://map.kakao.com/?panoid=1211805513&pan=138.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496155.0&urlY=1088038.0",
+        "redirectSHA256": "3ab6409cef67d0c785b10159ecd80b8e68fcf733dee324f86c54a4247859e4ba",
+        "observed": "중정 앞 밝은 바탕·회색 판석과 낮은 경계, 검은 루버·소나무. THE HO 세로 글자 미확인."
+      },
+      {
+        "panoId": "1211805516",
+        "pan": 240,
+        "tilt": -8,
+        "date": "2026-06",
+        "status": "visible",
+        "url": "https://map.kakao.com/?panoid=1211805516&pan=240&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          19.2,
+          458.4
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41619443,126.98260362",
+        "redirectURL": "https://map.kakao.com/?panoid=1211805516&pan=129.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496173.0&urlY=1088021.0",
+        "redirectSHA256": "21332417f17bde4e292ab7acc0e3eb5371fcb59c7e6a67f91e7814c823946161",
+        "observed": "오른쪽 두 층 띠창의 안쪽 벽에 상하 작은 사각창, 아래쪽 마름모 무늬."
+      },
+      {
+        "panoId": "1211803741",
+        "pan": 336,
+        "tilt": -8,
+        "date": "2026-06",
+        "status": "partial",
+        "url": "https://map.kakao.com/?panoid=1211803741&pan=336&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          -2.4,
+          424.8
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41606825,126.98230995",
+        "redirectURL": "https://map.kakao.com/?panoid=1211803741&pan=236.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496119.0&urlY=1087937.0",
+        "redirectSHA256": "e23f3877d7ffd01a275e485a19e137e89e111dd39b6413809d52a50f69a14d56",
+        "observed": "하얀 배면과 윗부분 흰 배관·굽은 관·가로창, 아래는 해장국 건물에 가림."
+      },
+      {
+        "panoId": "1211803745",
+        "pan": 356,
+        "tilt": -7,
+        "date": "2026-06",
+        "status": "partial",
+        "url": "https://map.kakao.com/?panoid=1211803745&pan=356&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          -11.2,
+          419.6
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41610427,126.98219697",
+        "redirectURL": "https://map.kakao.com/?panoid=1211803745&pan=239.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496097.0&urlY=1087924.0",
+        "redirectSHA256": "ad5a68faeff41e948f33a7aa1c674842d3526d9e3632874a6ad425e6ae0dac37",
+        "observed": "후면 중앙 큰 세로창, 모서리의 긴 세로 유리와 높은 나무 가림."
+      }
+    ],
+    "method": "카카오 2026년 6월 로드뷰는 주 작업자가 화면을 대조했다. 원점 기준 동·북 좌표는 공개 연결 주소의 좌표를 환산했다. SHA는 리디렉트 응답의 Location 문자열 기준이며 이미지 파일의 해시가 아니다."
+  },
+  "B_11892": {
+    "view": "반야문화재보존 사옥 북동향 돌출부와 다섯 단 난간, 남동 창, 후면 먹색 두 칸과 은색 난간",
+    "scope": "visible",
+    "date": "네이버 2026-04 · 카카오 2026-06",
+    "url": "https://map.kakao.com/?panoid=1211805504&pan=220&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://heyzip.kr/building/4129010300103550000",
+    "sign": "",
+    "note": "갈현동 355의 정점 4→3은 긴 수직 유리띠 세 곳이 보이는 면이며 3→5→9는 도로 쪽 두 벽이다. 흰 벽돌, 검은 두겁, 왼쪽에서 약 10~60% 사이에 걸친 먹회색 무창 돌출부의 가로결과 옆면 유리 두 단, 짧은 금속 차양과 상단 수평 난간 다섯 줄을 구분했다. 아래에는 검은 문과 그 오른쪽의 큰 개구부, 그 사이의 작은 판과 붉은 소화기가 보인다. 1211805500의 정면 오른쪽 낮은 날개에 짧은 검은 창이 이어진다. 8→4 후면은 흰 바탕에 키 큰 먹색 두 칸과 낮은 금속 단경사 끝선, 은색 수평 난간이 보였다. 왼쪽 날개 상부는 작은 가로창, 오른쪽 흰 탑은 기존 건물 높이 안에서 입면으로 구분했다.",
+    "limits": "공개 준공 입면도는 확보하지 못했다. 대장상 1~3층 표구점 용도를 현행 입점 상호로 간주하지 않았다. 작은 판의 문구와 사옥 상호는 읽히지 않아 생략했다. 오른쪽 낮은 무창 벽의 단차는 두겁으로 표현하고 뒤의 원본 높이는 유지했다. 돌출 폭과 깊이, 난간 간격, 세로창 분할과 각 위치는 영상에 맞춘 근사값이다. 큰 개구부의 안쪽 용도와 통행 여부는 확정하지 않았다. 후면 무창부의 전후 깊이, 건물 내부 기능, 상층 창의 분할 수와 은색 난간의 세부 단수는 추정이다. 탑과 날개 사이에 실제 높이 차가 있을 수 있으나 원본 직육면체·지붕 및 대장 높이에 손대지 않았다.",
+    "rearEvidence": "2026년 6월 1211803137과 1211803133으로 후면 상층만 대조했다. 북서 긴 벽은 이웃 건물이 가리고 뒤 저층의 창호와 출입구·안쪽은 미확인이라 유지했다.",
+    "gis": {
+      "register": "1000000000000001900474",
+      "pnu": "4129010300103550000",
+      "floors": 3,
+      "height": 10.95,
+      "groundM": 59.262,
+      "areaM2": 175.721,
+      "registeredLotM2": 414.0,
+      "cadastralLotM2": 420.855894,
+      "insideLotRatio": 1.0,
+      "sourceSHA256": {
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15145195.zip": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000"
+      },
+      "edgeVertexIds": [
+        4,
+        3,
+        5,
+        9
+      ],
+      "wallChain": [
+        [
+          -22.06,
+          461.191
+        ],
+        [
+          -12.514,
+          467.628
+        ],
+        [
+          -14.716,
+          470.895
+        ],
+        [
+          -21.047,
+          480.282
+        ]
+      ]
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "지표 삼각형과 원기단의 모형상 차이를 따라 외장 하단과 문틀을 내렸다. 실제 문턱 높이와 경사 실측값은 없다.",
+      "relativeRangeM": [
+        -0.23383,
+        -0.06047
+      ],
+      "basis": "도로 쪽 출입문과 큰 개구부, 벽돌 하단을 각각 지표에 맞췄다. 기단과 건물 기준고를 움직이지 않았다."
+    },
+    "otherViews": [
+      [
+        "도로 쪽 입면 220° / -10°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805504&pan=220&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로 쪽 입면 212° / -5°",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805504&pan=212&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 거리뷰 정면",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ZNZh6AANUvaEGk50I74jAQ,232,5,90,0,0,Float"
+      ],
+      [
+        "주소와 층별 대장 내역 재게시",
+        "2026-12-16 확인",
+        "https://heyzip.kr/building/4129010300103550000"
+      ],
+      [
+        "네이버 위성지도",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135599.093,4497301.183,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=496071&urlY=1088052&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "새주소건물과 도로명",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "길에서 본 오른쪽 낮은 흰 날개에 작은 검은 연속 가로창.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211805500&pan=240&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "배면의 흰 외장과 중앙의 긴 먹색 두 칸, 얕은 검은 단경사 금속 상부와 은색 난간.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803137&pan=96&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "오른쪽 흰 탑과 왼쪽 날개의 상부 가로창. 가려진 저층과 실내 용도는 확인하지 못함.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803133&pan=108&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "check": [
+        "돌출부 측면 유리·차양과 상부 가로 다섯 줄, 오른쪽 연속 가로창과 낮은 두겁",
+        "검은 문과 큰 개구부의 개별 접지, 옆의 작은 판과 소화기",
+        "남동 세로창의 가림, 뒤편의 높은 두 칸·흰 탑과 가로창·경사 금속 끝선, 가려진 하부 보존"
+      ],
+      "views": [
+        [
+          "banya-front",
+          "Ground",
+          [
+            -2.69,
+            483.46,
+            7.23
+          ],
+          [
+            -16.78,
+            473.96,
+            9.62
+          ],
+          23,
+          [
+            0.84,
+            0.57,
+            1.32
+          ]
+        ],
+        [
+          "banya-door",
+          "Ground",
+          [
+            -5.93,
+            475.75,
+            6.02
+          ],
+          [
+            -13.49,
+            469.36,
+            5.74
+          ],
+          27,
+          [
+            0.89,
+            0.43,
+            1.26
+          ]
+        ],
+        [
+          "banya-side",
+          "Ground",
+          [
+            -6.58,
+            465.28,
+            8.21
+          ],
+          [
+            -15.61,
+            465.31,
+            9.61
+          ],
+          22,
+          [
+            0.87,
+            -0.12,
+            1.27
+          ]
+        ],
+        [
+          "banya-back",
+          "Ground",
+          [
+            -42.08,
+            456.89,
+            7.78
+          ],
+          [
+            -26.33,
+            467.52,
+            11.28
+          ],
+          31,
+          [
+            -0.84,
+            -0.61,
+            1.16
+          ]
+        ],
+        [
+          "banya-back-rail",
+          "Ground",
+          [
+            -37.1,
+            460.25,
+            14.58
+          ],
+          [
+            -26.46,
+            467.65,
+            13.94
+          ],
+          35,
+          [
+            -0.72,
+            -0.55,
+            1.15
+          ]
+        ],
+        [
+          "banya-low-wing",
+          "Ground",
+          [
+            -6.0,
+            481.22,
+            9.09
+          ],
+          [
+            -19.47,
+            477.95,
+            10.77
+          ],
+          33,
+          [
+            0.72,
+            0.76,
+            1.21
+          ]
+        ]
+      ]
+    },
+    "roofPhoto": "위성 대조에서 긴 직사각형의 어두운 부분과 밝은 외곽이 보인다. 원래 평지붕과 설비를 유지했다. 설비 종류·수량과 지붕 위 설치 위치는 추가로 확정하지 않았다. 6월 로드뷰 기준 정면 난간은 가로 다섯 줄이다. 뒷면의 얕은 단경사 금속 마감과 은색 난간은 외벽의 보이는 가장자리만 기존 대장 높이 아래 별도 부재로 표현했다.",
+    "estimatesM": {
+      "projectionWidth": 7.621,
+      "projectionDepth": 0.778,
+      "railPitch": 0.154,
+      "verticalGlazingWidth": 0.538,
+      "largeOpeningWidth": 4.439,
+      "frontRibbonSill": 6.439,
+      "backUpperLimit": 3.497,
+      "backCapProjection": 0.427,
+      "backRailTop": 10.524
+    },
+    "roadChecks": [
+      {
+        "panoId": "1211805504",
+        "pan": 220,
+        "tilt": -10,
+        "date": "2026-06",
+        "status": "visible",
+        "url": "https://map.kakao.com/?panoid=1211805504&pan=220&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          -6.4,
+          488.8
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41648272,126.98235503",
+        "redirectURL": "https://map.kakao.com/?panoid=1211805504&pan=141.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496109.0&urlY=1088097.0",
+        "redirectSHA256": "b0b3ccbae8e2405db5af66fc5357fd42f39f6dab6af62974be88539954decc72",
+        "observed": "길 쪽의 어두운 돌출부와 검은 문·큰 개구부, 지붕의 가는 가로 난간 다섯 줄."
+      },
+      {
+        "panoId": "1211805500",
+        "pan": 240,
+        "tilt": 0,
+        "date": "2026-06",
+        "status": "visible",
+        "url": "https://map.kakao.com/?panoid=1211805500&pan=240&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          -12.8,
+          496.8
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41643762,126.98205004",
+        "redirectURL": "https://map.kakao.com/?panoid=1211805500&pan=141.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496093.0&urlY=1088117.0",
+        "redirectSHA256": "45f82f626309027ee184070711281386ad637c7f5a6b4d4a640892701219c074",
+        "observed": "길에서 본 오른쪽 낮은 흰 날개에 작은 검은 연속 가로창."
+      },
+      {
+        "panoId": "1211803137",
+        "pan": 96,
+        "tilt": -4,
+        "date": "2026-06",
+        "status": "partial",
+        "url": "https://map.kakao.com/?panoid=1211803137&pan=96&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          -74.0,
+          472.4
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41634752,126.98200488",
+        "redirectURL": "https://map.kakao.com/?panoid=1211803137&pan=194.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495940.0&urlY=1088056.0",
+        "redirectSHA256": "f397f73c2ad96c510b6bdbdf3b0f94ddca3d00f08f907a6b2db1c8f968a02b92",
+        "observed": "배면의 흰 외장과 중앙의 긴 먹색 두 칸, 얕은 검은 단경사 금속 상부와 은색 난간."
+      },
+      {
+        "panoId": "1211803133",
+        "pan": 108,
+        "tilt": -4,
+        "date": "2026-06",
+        "status": "partial",
+        "url": "https://map.kakao.com/?panoid=1211803133&pan=108&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "cameraEN": [
+          -72.0,
+          482.0
+        ],
+        "queryURL": "https://map.kakao.com/link/roadview/37.41642859,126.98186930",
+        "redirectURL": "https://map.kakao.com/?panoid=1211803133&pan=189.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495945.0&urlY=1088080.0",
+        "redirectSHA256": "330f38728f5e89125b5260c00978f753811d818140008b7bc7a6eafe5405ed54",
+        "observed": "오른쪽 흰 탑과 왼쪽 날개의 상부 가로창. 가려진 저층과 실내 용도는 확인하지 못함."
+      }
+    ],
+    "method": "카카오 2026년 6월 로드뷰는 주 작업자가 화면을 대조했다. 원점 기준 동·북 좌표는 공개 연결 주소의 좌표를 환산했다. SHA는 리디렉트 응답의 Location 문자열 기준이며 이미지 파일의 해시가 아니다."
+  }
+}

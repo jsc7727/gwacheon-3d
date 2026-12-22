@@ -1,0 +1,423 @@
+{
+  "crs": "EPSG:5186",
+  "originEN": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "realTime": false,
+  "sources": [
+    {
+      "source": 15145195,
+      "date": "2026-08-06",
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    {
+      "source": 15145144,
+      "date": "2026-08-06",
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    {
+      "source": 15129912,
+      "date": "2026-01-14",
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    },
+    {
+      "source": 15129910,
+      "date": "2026-02-04",
+      "sha256": "aac1d407570a0b0b42038a2984e5564a62e9d50fed0796e6b1bc9bc42718f156",
+      "url": "https://www.data.go.kr/data/15129910/fileData.do"
+    },
+    {
+      "source": 15146680,
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do"
+    }
+  ],
+  "inputs": {
+    "packages/gis/markings.py": "ec827e2017d635c0a1a2ed4c4deb74b1b76bad1c1bee5916d508e86ad2ff70b1",
+    "packages/gis/traffic_signals.py": "106119405f340f140425e404b9dec6ec2a6466ac7c73da0c69f8bc47a6a95073",
+    "packages/gis/signal-review.json": "c14d8978992973199abcd014282318fba6a7750e81ab79b54380f0d2c7cd8c8a",
+    "packages/gis/overview-streets.json": "888528600150ead1f7adbd9e94d4517433ecd9846b75d97dfe93ae52e95c3202",
+    "packages/gis/overview_traffic.py": "d37d77bb407a642cce71de6ef2524a1c37c44e60cb68016e23a37dec2e77260f",
+    "packages/gis/road_audit.py": "e6cbecf6d861fcedeb4ac1f585bdde36789765111a724c84f110a6dce65bde02",
+    "packages/gis/contact_audit.py": "f9ec6b03fb12f0992f58bc1c4969c6ee1ed6a4bcb55adaf1206de080cced8fe8",
+    "packages/assets/Gwacheon.glb": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+    "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+    "packages/assets/walk.json": "9e4fdedea06083faf83a0bd857c7a236336784d039ccd4532523e6c2601f9937",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/generated/river-corridor.wkb": "4ee374d15e389bd33ced23fc62ffdd157a1abcff099cdb486969694dbf5b2414",
+    "apps/blender/review-queue/infrastructure/galhyeon-whole/r1/inspection.json": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71",
+    "apps/web/traffic-signals.json": "be70240f69650178b15b065222ee4200a4743fac7cf636fcc206fd3a40a5435a",
+    "apps/web/overview-car-paths.json": "d0f5b7545540ad96bc8bf93d293a06be1065fd23533801126780d547e708db88",
+    "apps/web/commute-paths.json": "8244e94852d7ae6f6667a44966d7c8f4f6574f5a1e7b534ca02eb6855153a7b0",
+    "apps/web/overview-person-paths.json": "5bcf23c4a380abaf133341b8c9e7972cfc8b72a0bf73b2ffe2e8beffaeaa29b7"
+  },
+  "output": {
+    "path": "apps/web/turns/paths.json",
+    "sha256": "d5d8daf62a66052840ace011c99b72821405ed7633cf248b29c0d07462b7cc7c"
+  },
+  "vehicleM": [
+    4.6,
+    1.86
+  ],
+  "paddingM": 0.16,
+  "steeringSecantHalfM": 0.55,
+  "exclusions": [
+    "Width_Curb",
+    "Width_Dash",
+    "Width_Stripe",
+    "Road_Paving",
+    "Road_Concrete",
+    "Road_Curb",
+    "Road_Stripe",
+    "Road_Dash",
+    "Highway_Cover",
+    "Highway_Alu",
+    "Water"
+  ],
+  "records": [
+    {
+      "id": "J27-R",
+      "offsetsM": [
+        5.355,
+        8.805
+      ],
+      "radiusM": 11.5,
+      "stopXY": [
+        344.9547,
+        -128.1692
+      ],
+      "barWidthM": 0.4498,
+      "maxGrade": 0.03381,
+      "registeredM": 21.739,
+      "wheelProbeRangeM": [
+        -0.01139,
+        0.03981
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.25937,
+      "maxCenterZError": 0.00437,
+      "heightSamples": 2057,
+      "minObstacleM": 0.5485,
+      "pedestrianGapM": 5.9406,
+      "rightOfEntryAxisM": [
+        5.355,
+        5.355
+      ],
+      "rightOfExitAxisM": [
+        8.805,
+        8.805
+      ],
+      "stopBarGapM": 0.7,
+      "stopCrossingGapM": 2.7149,
+      "pedestrianZoneM2": 23.1665,
+      "minRadiusM": 11.4976,
+      "maxSecantErrorDeg": 0.96262,
+      "crossesPaint": true
+    },
+    {
+      "id": "J27-L",
+      "offsetsM": [
+        1.905,
+        1.905
+      ],
+      "radiusM": 18.0,
+      "stopXY": [
+        372.6815,
+        -110.2006
+      ],
+      "barWidthM": 0.4501,
+      "maxGrade": 0.03299,
+      "registeredM": 10.319,
+      "wheelProbeRangeM": [
+        -0.0134,
+        0.03865
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.1177,
+      "maxCenterZError": 0.004,
+      "heightSamples": 2482,
+      "minObstacleM": 0.5436,
+      "pedestrianGapM": 13.2006,
+      "rightOfEntryAxisM": [
+        1.905,
+        1.905
+      ],
+      "rightOfExitAxisM": [
+        1.905,
+        1.905
+      ],
+      "stopBarGapM": 0.6999,
+      "stopCrossingGapM": 2.7152,
+      "pedestrianZoneM2": 21.9483,
+      "minRadiusM": 17.9954,
+      "maxSecantErrorDeg": 0.61238,
+      "crossesPaint": true
+    },
+    {
+      "id": "J27-L2",
+      "offsetsM": [
+        1.905,
+        1.905
+      ],
+      "radiusM": 20.0,
+      "stopXY": [
+        322.9466,
+        -94.4502
+      ],
+      "barWidthM": 0.4499,
+      "maxGrade": 0.03625,
+      "registeredM": 50.236,
+      "wheelProbeRangeM": [
+        -0.01842,
+        0.04179
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.49972,
+      "maxCenterZError": 0.00469,
+      "heightSamples": 2754,
+      "minObstacleM": 0.5437,
+      "pedestrianGapM": 9.6449,
+      "rightOfEntryAxisM": [
+        1.905,
+        1.905
+      ],
+      "rightOfExitAxisM": [
+        1.905,
+        1.905
+      ],
+      "stopBarGapM": 0.7,
+      "stopCrossingGapM": 2.7153,
+      "pedestrianZoneM2": 20.994,
+      "minRadiusM": 19.9936,
+      "maxSecantErrorDeg": 0.55088,
+      "crossesPaint": true
+    },
+    {
+      "id": "J06-L",
+      "offsetsM": [
+        3.475,
+        1.905
+      ],
+      "radiusM": 12.0,
+      "stopXY": [
+        -105.4398,
+        47.8563
+      ],
+      "barWidthM": 0.4496,
+      "maxGrade": 0.06084,
+      "registeredM": 52.236,
+      "wheelProbeRangeM": [
+        -0.03689,
+        0.06698
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 1.0,
+      "maxCenterZError": 0.004,
+      "heightSamples": 1598,
+      "minObstacleM": 0.1862,
+      "pedestrianGapM": 18.2261,
+      "rightOfEntryAxisM": [
+        3.2023,
+        3.6167
+      ],
+      "rightOfExitAxisM": [
+        1.905,
+        1.905
+      ],
+      "stopBarGapM": 0.6806,
+      "stopCrossingGapM": 2.6952,
+      "pedestrianZoneM2": 7.1956,
+      "minRadiusM": 11.998,
+      "maxSecantErrorDeg": 0.91329,
+      "crossesPaint": true
+    },
+    {
+      "id": "J22-R",
+      "offsetsM": [
+        5.355,
+        8.805
+      ],
+      "radiusM": 15.0,
+      "stopXY": [
+        30.8088,
+        -10.0985
+      ],
+      "barWidthM": 0.4497,
+      "maxGrade": 0.08409,
+      "registeredM": 0.0,
+      "wheelProbeRangeM": [
+        -0.13604,
+        0.15981
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.0,
+      "maxCenterZError": 0.01519,
+      "heightSamples": 2176,
+      "minObstacleM": 0.5305,
+      "pedestrianGapM": 4.9847,
+      "rightOfEntryAxisM": [
+        5.355,
+        5.355
+      ],
+      "rightOfExitAxisM": [
+        8.805,
+        8.805
+      ],
+      "stopBarGapM": 0.6999,
+      "stopCrossingGapM": 2.7149,
+      "pedestrianZoneM2": 23.0812,
+      "minRadiusM": 14.9961,
+      "maxSecantErrorDeg": 0.73215,
+      "crossesPaint": true
+    },
+    {
+      "id": "J22-L",
+      "offsetsM": [
+        1.905,
+        1.905
+      ],
+      "radiusM": 18.0,
+      "stopXY": [
+        56.5801,
+        8.5614
+      ],
+      "barWidthM": 0.45,
+      "maxGrade": 0.07087,
+      "registeredM": 0.0,
+      "wheelProbeRangeM": [
+        -0.1281,
+        0.1284
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.0,
+      "maxCenterZError": 0.00653,
+      "heightSamples": 2414,
+      "minObstacleM": 0.5437,
+      "pedestrianGapM": 8.4347,
+      "rightOfEntryAxisM": [
+        1.905,
+        1.905
+      ],
+      "rightOfExitAxisM": [
+        1.905,
+        1.905
+      ],
+      "stopBarGapM": 0.7,
+      "stopCrossingGapM": 2.7149,
+      "pedestrianZoneM2": 21.2383,
+      "minRadiusM": 17.9955,
+      "maxSecantErrorDeg": 0.61345,
+      "crossesPaint": true
+    },
+    {
+      "id": "J24-R",
+      "offsetsM": [
+        5.355,
+        8.805
+      ],
+      "radiusM": 9.0,
+      "stopXY": [
+        138.2881,
+        -44.4068
+      ],
+      "barWidthM": 0.4502,
+      "maxGrade": 0.05027,
+      "registeredM": 0.0,
+      "wheelProbeRangeM": [
+        -0.03355,
+        0.06155
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.02132,
+      "maxCenterZError": 0.003,
+      "heightSamples": 1819,
+      "minObstacleM": 0.5092,
+      "pedestrianGapM": 15.1944,
+      "rightOfEntryAxisM": [
+        5.355,
+        5.355
+      ],
+      "rightOfExitAxisM": [
+        8.805,
+        8.805
+      ],
+      "stopBarGapM": 0.6999,
+      "stopCrossingGapM": 93.0133,
+      "pedestrianZoneM2": 0.0,
+      "minRadiusM": 8.9991,
+      "maxSecantErrorDeg": 1.22147,
+      "crossesPaint": false
+    },
+    {
+      "id": "J24-L",
+      "offsetsM": [
+        1.905,
+        1.905
+      ],
+      "radiusM": 13.0,
+      "stopXY": [
+        155.7085,
+        -28.713
+      ],
+      "barWidthM": 0.45,
+      "maxGrade": 0.05762,
+      "registeredM": 0.0,
+      "wheelProbeRangeM": [
+        -0.04502,
+        0.07459
+      ],
+      "coveredByRealWidth": true,
+      "coveredByGLB": true,
+      "reportedCityAreaFraction": 0.0,
+      "maxCenterZError": 0.0035,
+      "heightSamples": 2091,
+      "minObstacleM": 0.5439,
+      "pedestrianGapM": 7.9344,
+      "rightOfEntryAxisM": [
+        1.905,
+        1.905
+      ],
+      "rightOfExitAxisM": [
+        1.905,
+        1.905
+      ],
+      "stopBarGapM": 0.6999,
+      "stopCrossingGapM": 73.9072,
+      "pedestrianZoneM2": 0.0,
+      "minRadiusM": 12.9976,
+      "maxSecantErrorDeg": 0.84822,
+      "crossesPaint": false
+    }
+  ],
+  "scope": "지상 승용차 한 대의 분리 시연용. 정류소와 시 발표 자료의 대조는 turn-evidence-v43.md에 기록했다.",
+  "directions": {
+    "J27-R": "과천 3·5번 036→116 순서에 근거한 추정",
+    "J27-L": "과천 3·5번 125→061 순서에 근거한 추정",
+    "J27-L2": "과천 7번 084→131 순서에 근거한 추정. 인접 J26과 구분 필요",
+    "J06-L": "2024-01-31 시 발표의 북행 지식산업단지 방면 좌회전차로. 증설 완료 여부 미확인",
+    "J22/J24": "실폭도로와 표시 형상 기반 검토 전용. 해당 방향 회전의 외부 근거 미확인"
+  },
+  "controls": [
+    "주소 도로축의 진입·진출 각 18~36m 지점에서 방향을 구하고 기존 도색의 우측 차로 간격을 적용했다. 차체는 길이 4.6m 폭 1.86m의 승용차이며 버스는 검증 대상이 아니다.",
+    "회전 반경·차로·표시 위치·방향별 허용 여부와 현시는 실측하지 않았다. 접근 신호 ID와 phase는 기존 모형의 접근 방향이며 좌·우회전 허용을 뜻하지 않는다.",
+    "실폭도로 TL_SPRD_RW 및 GLB Roads·RoadWidths 내부에서 차체 전체와 사방 여유, 차체 회전까지 검사했다. 시 RDL_RDAR_AS 자료의 일치율을 별도로 집계했다.",
+    "도색 정지선과 횡단보도 앞 정차 위치를 검증했다. 횡단보도 통과 중에는 보행과 일반 차량을 함께 재생하지 않는다. 보행 현시와 분리해야 하며 conflicts는 단독 시연에 필요한 기존 차량 경로의 공간 중첩 목록이다.",
+    "거리 단위는 첫 점부터 동·북 좌표의 누적 평면 m이다. stop은 차체 중심이 설 거리다. 표고는 GLB 상단으로부터 보간했으며 웹 차량의 표시용 높이 0.014m는 별도로 더한다.",
+    "wheelProbeRangeM은 표시용 14mm와 앞뒤 ±1.38m 표고 경사, 횡단 경사 보정 0을 적용한 차체의 좌우 ±0.77m 네 지점에서 추정한 노면 상대 높이다. 실제 타이어 위치는 아니다. J22는 최대 약 16cm 차이로 접지도 보류한다.",
+    "reviewOnly는 외부 회전 근거 부족으로 판독을 보류한 형태 시안이다. J13은 실폭도로, J14는 우회전 정지선부터 곡선 시작까지의 직선 여유, J06 우회전은 차체 통과 조건으로 보류했다."
+  ]
+}

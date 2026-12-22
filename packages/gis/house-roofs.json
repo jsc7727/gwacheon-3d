@@ -1,0 +1,94 @@
+{
+  "B_11252": {
+    "note": "북측 동서 용마루와 동측 남북 용마루의 단차, 남서 방향으로 꺾인 두 삼각 경사면을 반영했다. 중회색 지붕의 밝은 직사각형을 북측 2쌍과 동측 3쌍의 천창으로 표현했다. 서쪽 짧은 테라스에 흰 테두리와 녹지 두 구역을 구분했다.",
+    "limits": "대장에는 콘크리트경사스라브로 기재된다. 징크처럼 보이는 마감, 밝은 판의 용도와 분할, 용마루 선과 단차 및 화단 형태는 영상상 추정이다. 도로에서 동 구분이 어려워 거리면 판독을 보류했다.",
+    "estimatesM": {
+      "eave": 10.492,
+      "eastRidge": 12.342,
+      "ridgeStep": 0.31
+    },
+    "skylightPairs": {
+      "north": 2,
+      "east": 3
+    },
+    "planterCount": 2,
+    "url": "https://map.naver.com/p?c=14135990.729,4497578.410,18,0,0,1,dh",
+    "scope": "aerial",
+    "view": "옥상",
+    "date": "촬영일 미상",
+    "otherViews": [
+      [
+        "네이버 위성지도",
+        "촬영일 미상",
+        "https://map.naver.com/p?c=14135990.729,4497578.410,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰",
+        "촬영일 미상",
+        "https://map.kakao.com/?urlX=496850&urlY=1088601&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ]
+  },
+  "B_419": {
+    "note": "진회색 양쪽 경사면과 북동쪽의 작은 돌출부를 구분했다. 남서쪽 경사면과 나란한 푸른 직사각형 배열은 두 줄로 나눠 한 줄에 여섯 구획을 표현했다.",
+    "limits": "대장상 경사스라브이며 경사각·돌출부 치수와 기능은 미확인이다. 패널은 항공영상의 색과 배열을 참고한 추정 구획이다. 앞동과 시선이 겹쳐 도로면은 보류했다.",
+    "panelEstimate": {
+      "centerLocalM": [
+        -5.6,
+        -3.9
+      ],
+      "widthM": 5.8,
+      "depthM": 2.7,
+      "angleFromEastDeg": 18,
+      "columns": 6,
+      "rows": 2
+    },
+    "url": "https://map.naver.com/p?c=14135323.126,4497634.577,18,0,0,1,dh",
+    "scope": "aerial",
+    "view": "옥상",
+    "date": "촬영일 미상",
+    "otherViews": [
+      [
+        "네이버 위성지도",
+        "촬영일 미상",
+        "https://map.naver.com/p?c=14135323.126,4497634.577,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰",
+        "촬영일 미상",
+        "https://map.kakao.com/?urlX=495523&urlY=1088712&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ]
+  },
+  "B_3532": {
+    "note": "회색의 여러 경사면을 두 용마루와 그 사이의 골로 표현했다. 남측 짙은 사각 배열은 한 줄에 네 구획씩 두 줄을 두었다.",
+    "limits": "대장상 경사지붕이다. 골과 용마루의 위치, 패널 각도·크기·구획과 기능은 미확인이다. 인접 건물이 가린 도로면은 보류했다.",
+    "panelEstimate": {
+      "centerLocalM": [
+        -0.4,
+        -5.1
+      ],
+      "widthM": 4.6,
+      "depthM": 3.5,
+      "angleFromEastDeg": 0,
+      "columns": 4,
+      "rows": 2
+    },
+    "url": "https://map.naver.com/p?c=14135294.970,4497624.803,18,0,0,1,dh",
+    "scope": "aerial",
+    "view": "옥상",
+    "date": "촬영일 미상",
+    "otherViews": [
+      [
+        "네이버 위성지도",
+        "촬영일 미상",
+        "https://map.naver.com/p?c=14135294.970,4497624.803,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰",
+        "촬영일 미상",
+        "https://map.kakao.com/?urlX=495467&urlY=1088693&map_type=TYPE_SKYVIEW&map_level=2"
+      ]
+    ]
+  }
+}

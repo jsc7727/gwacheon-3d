@@ -1,0 +1,749 @@
+{
+  "asOf": "2026-12-17",
+  "batch": "20261216-foothills",
+  "ids": [
+    "B_8005",
+    "B_3531"
+  ],
+  "basis": "r1",
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "newGlyphs": [],
+  "keepChanges": [],
+  "obstaclesUnchanged": true,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "sourcesSHA256": {
+    "apps/blender/review-queue/20261216-foothills/r1/queue.json": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/gail1_twins.py": "fcb51714c20f4947249d5a19f4cb2d346f8f509d2c1db8fe055f6fbefe163141",
+    "apps/blender/review-queue/20261216-foothills/r1/sources/gail1-twins-review.json": "e4ed81ac35e5b87387b5c21a1fe10a49eb0c897be0efb0d119c4a270590665d1",
+    "apps/blender/review-queue/20261216-foothills/field/twins/evidence.json": "8c625420691350555483e559676fda4e619544e2166360ca0abf101e32cc2d70",
+    "apps/blender/review-queue/20261216-foothills/field/twins/gail1-twins-review.json": "320ac5fa754062ed52e98ff4a5bc61eeb6a24c1bf3df4e943ad9d54cbc5ba4bb",
+    "packages/assets/Gwacheon.glb": "d7d320caedbdc67b3cf5d4c70a05928c0c6560de36a5705c43dea77f180f499a",
+    "packages/assets/map.json": "2df42f1cf02c6c9a51d5fe2051e3244cfba6e5e15ae96df544b744affc440f7a",
+    "packages/gis/source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+    "packages/gis/source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "apps/blender/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/lane6_shops.py": "9aa5a6987a1e5abf2366e0e26bec6ec65600312df6b7390fe55797561150b13c",
+    "apps/blender/gail_houses.py": "c9d3a1aa106ed281654b45a47489bf70213be7d20057f0e5c3f94832b4680601",
+    "apps/blender/gail_fronts.py": "5ca4f17672053086101d0de8ee912280e27ee06ab7bd620a47bbaa0da199476b",
+    "apps/blender/surfaces.py": "7a33a0fff96793e4ce1793191c6bb13969dab0001b21edc2e3eed75f891af8b1",
+    "packages/gis/test_foothills_frontages.py": "cb68e384043b2d41a5f4a621168d2907ad248d68f4a5ba9ace18899ddfe42b32"
+  },
+  "proposalSHA256": {
+    "gail1_twins.py": "df898c0d5a652c4b1054e4adbd9cca986df6e6b3e2e1da8d41f8c1030f8035d8",
+    "gail1-twins-review.json": "532b75112658ae28761c8dbe66f5c0732bccc52dae866bd39b364a0fd2d1e954"
+  },
+  "scope": "검토 후보 Python을 도시 GLB의 본체 정점과 지표 삼각형에 대입한 수치 검사다. 렌더와 편집 사본은 포함하지 않는다.",
+  "assignment": {
+    "B_8005": {
+      "address": "가일1로 26-12",
+      "perimeterBoundsLocal": [
+        -277.9406,
+        737.7542,
+        -252.0383,
+        748.3616
+      ],
+      "centroidLocal": [
+        -265.9115,
+        742.7889
+      ],
+      "heightM": 10.83,
+      "floors": 3,
+      "register": "11081100187072",
+      "lot": [
+        "0404",
+        "0007"
+      ],
+      "insideExtraction": true
+    },
+    "B_3531": {
+      "address": "가일1로 26-8",
+      "perimeterBoundsLocal": [
+        -287.9673,
+        713.3533,
+        -273.0189,
+        728.2985
+      ],
+      "centroidLocal": [
+        -279.8384,
+        721.3195
+      ],
+      "heightM": 10.44,
+      "floors": 3,
+      "register": "11081100177789",
+      "lot": [
+        "0400",
+        "0001"
+      ],
+      "insideExtraction": true
+    },
+    "B_8006": {
+      "address": "가일1로 26-14",
+      "perimeterBoundsLocal": [
+        -265.7316,
+        753.3411,
+        -250.0423,
+        763.8503
+      ],
+      "centroidLocal": [
+        -257.8826,
+        758.4674
+      ],
+      "heightM": 10.86,
+      "floors": 3,
+      "register": "1000000000000007886206",
+      "lot": [
+        "0404",
+        "0002"
+      ],
+      "insideExtraction": false
+    }
+  },
+  "projection": "원점 위 750m가 추출 북단이다. 별동 B_8006은 경계 밖이지만 1211802572 화면에 보인다. 관찰 방향과 건물 도형의 중심선 교차는 사진 판독과 별개다. 첫 교차 결과는 영상 중심 부근의 참고값이며, 화면 가장자리와 촬영점의 양자화에 주의한다.",
+  "observations": [
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802568&pan=126&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "e69a714147a092f0911a7ee4e323ae312ce3e2b70ff37c78e9993b003c37e4e4",
+      "bytes": 451859,
+      "pan": 126.0,
+      "tilt": -11.0,
+      "cameraLocal": [
+        -275.2,
+        749.6
+      ],
+      "panoId": "1211802568",
+      "firstHit2D": [
+        7.415,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "두 동 사이 녹색문·흰 차양·세로판문과 붉은 배관, 상단의 꺾인 벽과 난간"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802572&pan=149&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "d317dca88491c839f6de3d8af21396498cd119e89ebf1e7d81abe2a2d6a0398b",
+      "bytes": 423758,
+      "pan": 149.0,
+      "tilt": -14.0,
+      "cameraLocal": [
+        -270.8,
+        758.4
+      ],
+      "panoId": "1211802572",
+      "firstHit2D": [
+        14.577,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "제2동 26-14 표찰과 하부 통로가 전면에 보여 제1동 문자와 분리"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802572&pan=172&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "966f8726c849b4789419c461a0783492287196d0d7742f53e06d94b3a63548d2",
+      "bytes": 419446,
+      "pan": 172.0,
+      "tilt": -14.0,
+      "cameraLocal": [
+        -270.8,
+        758.4
+      ],
+      "panoId": "1211802572",
+      "firstHit2D": [
+        12.886,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "전주 뒤 26-14가 좌측, 녹색문과 배관은 두 동 사이"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=69&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "1d3cba768810282c4c0f8584534834708ac54395bc82eae4ab9ff191d82db057",
+      "bytes": 370795,
+      "pan": 69.0,
+      "tilt": -10.0,
+      "cameraLocal": [
+        -286.0,
+        733.2
+      ],
+      "panoId": "1211802559",
+      "firstHit2D": [
+        13.014,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "제1동 적갈색 벽돌 하단과 옅은 벽돌 상부, 3개 층의 작은 창과 이중창, 상단 작은 창",
+        "B_3531": "화면 오른쪽의 낮은 박공과 좁은 창, 목재 처마 밑판과 가는 수직 물받이"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=164&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "b1505695eec5543833532a6f169b741cc74f4da9de99e8edc6a3a3961cc1a27c",
+      "bytes": 417351,
+      "pan": 164.0,
+      "tilt": -17.0,
+      "cameraLocal": [
+        -286.0,
+        733.2
+      ],
+      "panoId": "1211802559",
+      "firstHit2D": [
+        6.112,
+        "B_3531"
+      ],
+      "reading": {
+        "B_3531": "회색 패널 차고문과 그 오른편의 넓은 벽돌 면, 목재 띠, 검은 유리 난간, 삼분할 돌출창"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=157&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "5e6b0a6b2b1020e29b2f473ea0d86f4d826c5fa0b8d95d55a9855f794c885468",
+      "bytes": 388830,
+      "pan": 157.0,
+      "tilt": -11.0,
+      "cameraLocal": [
+        -282.4,
+        742.4
+      ],
+      "panoId": "1211802564",
+      "firstHit2D": [
+        15.41,
+        "B_3531"
+      ],
+      "reading": {
+        "B_8005": "왼쪽 제1동의 남서측 기둥, 오른쪽 옆집의 차고와 분리",
+        "B_3531": "전주 뒤 차고와 돌출 난간, 처마. 윗부분은 나뭇잎으로 가려짐"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802544&pan=43&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "cfde7907bb427b556bb8da496d33aed57973c7b11e2868689a3dc991f2c3ecfa",
+      "bytes": 472077,
+      "pan": 43.0,
+      "tilt": -11.0,
+      "cameraLocal": [
+        -291.6,
+        704.0
+      ],
+      "panoId": "1211802544",
+      "firstHit2D": [
+        15.386,
+        "B_3531"
+      ],
+      "reading": {
+        "B_3531": "남서편의 벽돌과 돌출 처마, 목재 밑판, 담장 위의 수목 가림"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211805314&pan=18&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "15134097dba2f06295e164e01a90e08d1c10574e00a85ec895d9f4a703dc5546",
+      "bytes": 367772,
+      "pan": 18.0,
+      "tilt": -6.0,
+      "cameraLocal": [
+        -292.0,
+        682.4
+      ],
+      "panoId": "1211805314",
+      "firstHit2D": [
+        34.545,
+        "B_3531"
+      ],
+      "reading": {
+        "B_3531": "남측 높은 박공 아래 세로로 긴 작은 창 세 곳과 오른쪽 낮은 박공"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=84&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "f04ba0864f495327b1f4192b7e8aa518171126d09118e3e20796c06282403058",
+      "bytes": 439496,
+      "pan": 84.0,
+      "tilt": -14.0,
+      "cameraLocal": [
+        -282.4,
+        742.4
+      ],
+      "panoId": "1211802564",
+      "firstHit2D": [
+        6.682,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "왼쪽 녹색문, 중앙의 꺾인 계단, 우측 갈색문과 낮은 울타리"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802572&pan=133&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "049e6bae6ff7c8bec75e24f56b50b6c7cacf23cd4e0e3eb69ebf8c139ac6b44a",
+      "bytes": 415387,
+      "pan": 133.0,
+      "tilt": -14.0,
+      "cameraLocal": [
+        -270.8,
+        758.4
+      ],
+      "panoId": "1211802572",
+      "firstHit2D": [
+        6.959,
+        "B_8006"
+      ],
+      "reading": {
+        "B_8005": "26-14 표찰 파악. 이쪽 세로창과 문을 제1동에 그대로 옮기지 않음"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802577&pan=166&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "ef1b63c86a63679627221e876af027893755ce88bc038a1849b5e2d135700226",
+      "bytes": 442643,
+      "pan": 166.0,
+      "tilt": -9.0,
+      "cameraLocal": [
+        -269.2,
+        768.4
+      ],
+      "panoId": "1211802577",
+      "firstHit2D": [
+        14.586,
+        "B_8006"
+      ],
+      "reading": {
+        "B_8005": "제2동 전면의 반복 박공이 제1동의 안쪽 세 면을 가림. 반복 수와 깊이 보류"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=46&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "f744325aeba6e6246c5a6787b95f61e21003d3283b9bf9583fa53099441530c4",
+      "bytes": 359525,
+      "pan": 46.0,
+      "tilt": -11.0,
+      "cameraLocal": [
+        -286.0,
+        733.2
+      ],
+      "panoId": "1211802559",
+      "firstHit2D": [
+        14.236,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "제1동 우측 모서리의 배수관과 좁은 측창 일부. 전주 뒤는 미확인"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211805311&pan=30&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "1937d66209f923132740ecc1b82d8f9d6061392a9ca664edfc8d9d15fb90127a",
+      "bytes": 387649,
+      "pan": 30.0,
+      "tilt": -7.0,
+      "cameraLocal": [
+        -294.4,
+        692.0
+      ],
+      "panoId": "1211805311",
+      "firstHit2D": [
+        26.848,
+        "B_3531"
+      ],
+      "reading": {
+        "B_3531": "수목 위 다락창과 급한 처마 경사. 후면 저층은 가림"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=182&tilt=-27&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "3de027cb37c6c47f639752223210bc75697a665d06a2f955dd64e131566c5a3e",
+      "bytes": 406963,
+      "pan": 182.0,
+      "tilt": -27.0,
+      "cameraLocal": [
+        -286.0,
+        733.2
+      ],
+      "panoId": "1211802559",
+      "firstHit2D": [
+        6.199,
+        "B_3531"
+      ],
+      "reading": {
+        "B_3531": "차고문 직사각형 분할, 돌출 유리 옆의 갈색문, 검은 난간과 짙은 처마. 북측 상단은 가림"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=69&tilt=-4&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "86befe941e4f0acfd39dcfe2c07a8b5c84c22d061a7a115233a722b786019fef",
+      "bytes": 353792,
+      "pan": 69.0,
+      "tilt": -4.0,
+      "cameraLocal": [
+        -286.0,
+        733.2
+      ],
+      "panoId": "1211802559",
+      "firstHit2D": [
+        13.014,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "제1동의 갈색문과 기와 차양, 그 위 3개 층의 좁은 창과 가로창, 검은 난간, 담장 일부"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=143&tilt=3&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "44a46c3cac0efd08d40da3268ea765485d220f79fa09965bcbf2b70144d81b93",
+      "bytes": 370648,
+      "pan": 143.0,
+      "tilt": 3.0,
+      "cameraLocal": [
+        -282.4,
+        742.4
+      ],
+      "panoId": "1211802564",
+      "firstHit2D": [
+        17.394,
+        "B_3532"
+      ],
+      "reading": {
+        "B_8005": "남서측 기둥의 파란 표찰, 가로창의 짧은 검은 난간, 아래 가로지르는 문설주 상부 세로벽돌"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=76&tilt=-10&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "8e0ae4a72481a23efdf308d7be30e1f579ccaf467655f8de85e64698af03015c",
+      "bytes": 425977,
+      "pan": 76.0,
+      "tilt": -10.0,
+      "cameraLocal": [
+        -282.4,
+        742.4
+      ],
+      "panoId": "1211802564",
+      "firstHit2D": [
+        7.433,
+        "B_8005"
+      ],
+      "reading": {
+        "B_8005": "계단이 녹색문과 진갈색문 사이에 보임. 녹색문·흰 차양·배관을 본체와 분리"
+      }
+    },
+    {
+      "visibleMonth": "2026-06",
+      "url": "https://map.kakao.com/?panoid=1211805314&pan=18&tilt=-6&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "sha256": "0a92f56b0830810b4a9902cf8a64aabec59ce348660bdce231da0f3cca02dc3e",
+      "bytes": 362281,
+      "pan": 18.0,
+      "tilt": -6.0,
+      "cameraLocal": [
+        -292.0,
+        682.4
+      ],
+      "panoId": "1211805314",
+      "firstHit2D": [
+        34.545,
+        "B_3531"
+      ],
+      "reading": {
+        "B_3531": "서쪽 높은 박공 아래 세로창 3개를 재확인. 오른쪽 별동 창 배정 보류"
+      }
+    }
+  ],
+  "numbers": {
+    "B_8005": {
+      "estimatedGroundM": 65.8758,
+      "registeredHeightM": 10.83,
+      "floors": 3,
+      "register": "11081100187072",
+      "areaM2": 140.538,
+      "assembly": "maple_village_sawtooth",
+      "boundZ": [
+        -1.1352600226083263,
+        10.808
+      ],
+      "newTriangles": 14743,
+      "groups": {
+        "Facade_Clay": 744,
+        "Facade_Brick": 418,
+        "Facade_DarkBrick": 246,
+        "Facade_Ivory": 1517,
+        "Facade_Sand": 844,
+        "Facade_WhiteBrick": 830,
+        "Facade_Shade": 102,
+        "Detail_Earth": 566,
+        "Detail_Bark": 606,
+        "Detail_Steel": 564,
+        "Detail_Alu": 180,
+        "Detail_Graphite": 876,
+        "Detail_Curb": 48,
+        "Detail_Clay": 668,
+        "Detail_Ochre": 904,
+        "Glazing_Smoked": 6,
+        "Detail_Zinc": 120,
+        "Detail_Stone": 252,
+        "Facade_PearlWhite": 48,
+        "Detail_Frame": 12,
+        "Detail_Concrete": 50,
+        "Detail_Brick": 2340,
+        "Glazing_Pane3": 28,
+        "Detail_Obsidian": 2664,
+        "Detail_Navy": 2,
+        "Detail_DarkBrick": 72,
+        "Detail_Light": 36
+      },
+      "overlapOtherBuildings": {},
+      "belowGroundPoints": 354,
+      "embedMm": [
+        -22.00000000000024,
+        -22.00000000000024
+      ],
+      "sampleSpacingMaxM": 0.15,
+      "selectedGroundStrips": 106,
+      "interpolatedEmbedMm": [
+        -24.1434,
+        -21.9553
+      ],
+      "cameraChecks": [
+        {
+          "name": "maple-west",
+          "pan": 117.08,
+          "tilt": -6.61,
+          "zAboveLocalGround": 4.333,
+          "distanceXYtoShell": 13.815,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "maple-door",
+          "pan": 112.09,
+          "tilt": 0.16,
+          "zAboveLocalGround": 2.308,
+          "distanceXYtoShell": 7.307,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "maple-bays",
+          "pan": 130.16,
+          "tilt": 1.44,
+          "zAboveLocalGround": 7.311,
+          "distanceXYtoShell": 11.875,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "maple-corner",
+          "pan": 48.81,
+          "tilt": -19.67,
+          "zAboveLocalGround": 1.93,
+          "distanceXYtoShell": 9.845,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "maple-canopy",
+          "pan": 79.96,
+          "tilt": -4.86,
+          "zAboveLocalGround": 1.658,
+          "distanceXYtoShell": 5.587,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "maple-rear",
+          "pan": 347.12,
+          "tilt": 6.83,
+          "zAboveLocalGround": 7.115,
+          "distanceXYtoShell": 4.117,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "maple-roof",
+          "pan": 125.18,
+          "tilt": 52.12,
+          "zAboveLocalGround": 30.732,
+          "distanceXYtoShell": 6.954,
+          "rayBlockers2D": [],
+          "inside": []
+        }
+      ]
+    },
+    "B_3531": {
+      "estimatedGroundM": 64.3395,
+      "registeredHeightM": 10.44,
+      "floors": 3,
+      "register": "11081100177789",
+      "areaM2": 182.772,
+      "assembly": "gail_26_twin_gables",
+      "boundZ": [
+        -0.5653283997186056,
+        10.435999580383301
+      ],
+      "newTriangles": 8094,
+      "groups": {
+        "Facade_DarkBrick": 192,
+        "Facade_Brick": 910,
+        "Facade_Clay": 840,
+        "Detail_Earth": 696,
+        "Detail_Obsidian": 528,
+        "Detail_Graphite": 418,
+        "Detail_Bark": 1596,
+        "Detail_Stone": 144,
+        "Facade_Shade": 62,
+        "Glazing_Smoked": 42,
+        "Detail_Alu": 552,
+        "Detail_Brick": 864,
+        "Detail_Clay": 756,
+        "Detail_Zinc": 108,
+        "Detail_Cover": 240,
+        "Detail_Steel": 36,
+        "Detail_Curb": 12,
+        "Detail_Smoked": 72,
+        "Detail_Frame": 12,
+        "Glazing_Pane3": 14
+      },
+      "overlapOtherBuildings": {},
+      "belowGroundPoints": 144,
+      "embedMm": [
+        -22.00000000000024,
+        -22.00000000000024
+      ],
+      "sampleSpacingMaxM": 0.15,
+      "selectedGroundStrips": 100,
+      "interpolatedEmbedMm": [
+        -22.4121,
+        -21.9833
+      ],
+      "cameraChecks": [
+        {
+          "name": "gables-north",
+          "pan": 164.09,
+          "tilt": -4.03,
+          "zAboveLocalGround": 3.462,
+          "distanceXYtoShell": 13.421,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-garage",
+          "pan": 178.04,
+          "tilt": -6.8,
+          "zAboveLocalGround": 1.376,
+          "distanceXYtoShell": 8.014,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-ridges",
+          "pan": 152.8,
+          "tilt": 8.17,
+          "zAboveLocalGround": 9.511,
+          "distanceXYtoShell": 11.947,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-corner",
+          "pan": 159.25,
+          "tilt": -10.99,
+          "zAboveLocalGround": 2.05,
+          "distanceXYtoShell": 6.073,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-side",
+          "pan": 110.45,
+          "tilt": -7.62,
+          "zAboveLocalGround": 5.206,
+          "distanceXYtoShell": 7.845,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-rear",
+          "pan": 17.05,
+          "tilt": -7.8,
+          "zAboveLocalGround": 3.913,
+          "distanceXYtoShell": 33.467,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-attic",
+          "pan": 10.06,
+          "tilt": -2.14,
+          "zAboveLocalGround": 9.797,
+          "distanceXYtoShell": 8.753,
+          "rayBlockers2D": [],
+          "inside": []
+        },
+        {
+          "name": "gables-roof",
+          "pan": 49.19,
+          "tilt": 64.84,
+          "zAboveLocalGround": 31.379,
+          "distanceXYtoShell": 1.685,
+          "rayBlockers2D": [],
+          "inside": []
+        }
+      ]
+    }
+  },
+  "boundary": {
+    "source": "15144894.zip, LP_PA_BBND",
+    "sharedLocalXY": [
+      [
+        -249.6635,
+        750.0294
+      ],
+      [
+        -274.0873,
+        748.604
+      ]
+    ],
+    "assignment": {
+      "B_8005": {
+        "pnu": "4129010300104040007",
+        "distanceM": 1.2583,
+        "overlapRatio": 1.0
+      },
+      "B_8006": {
+        "pnu": "4129010300104040002",
+        "distanceM": 4.2422,
+        "overlapRatio": 1.0
+      }
+    },
+    "gapM": 5.5974,
+    "note": "지적도 경계와 건물 외곽을 대조한 결과다. 영상의 옹벽 선형과 녹색문 위치를 실측한 값은 없다. 양 동 사이의 녹색문·붉은 배관을 제1동 주벽에 포함하지 않는다."
+  }
+}

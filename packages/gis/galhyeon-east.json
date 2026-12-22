@@ -1,0 +1,2588 @@
+{
+  "applied": false,
+  "approved": false,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "datumM": 55,
+  "scope": "갈현고가교 남동측 각 교각의 좌우 기둥 중심을 영상 방위선 교차로 추정했다. P8~P12는 검토 후보이고 P7은 J104 r2 위치로 고정했다. 설계 좌표 또는 현장 실측값이 아니다.",
+  "piers": [
+    {
+      "label": "P7",
+      "centreXY": [
+        198265.6576,
+        534531.317
+      ],
+      "leftXY": [
+        198268.845,
+        534538.601
+      ],
+      "rightXY": [
+        198262.4703,
+        534524.033
+      ],
+      "centreLocal": [
+        -184.3423,
+        -218.683
+      ],
+      "leftLocal": [
+        -181.155,
+        -211.399
+      ],
+      "rightLocal": [
+        -187.5297,
+        -225.967
+      ],
+      "axisY": [
+        0.8409,
+        -0.5412
+      ],
+      "axisX": [
+        -0.5412,
+        -0.8409
+      ],
+      "headingDeg": 122.76518,
+      "signedPathFromP6m": 65.0,
+      "fromP7m": 0.0,
+      "toNextCentreM": 45.0656,
+      "shaftSeparationM": 15.90168,
+      "normalSeparationM": 15.70014,
+      "rightMinusLeftAlongM": 2.5237,
+      "skew": 0.16074,
+      "fixedFromR2": true,
+      "left": {
+        "label": "7L",
+        "camerasUsed": 3,
+        "independentCheckPossible": true,
+        "status": "fixed_r2_comparison",
+        "raySolutionXY": [
+          198269.4052,
+          534539.5354
+        ],
+        "adoptedXY": [
+          198268.845,
+          534538.601
+        ],
+        "deltaToRaySolutionM": 1.08952,
+        "conditionNumber": 1.83236,
+        "largestAcuteCrossingDeg": 68.403,
+        "rmsDeg": 0.90865,
+        "maxAbsDeg": 1.54586,
+        "oneDegreeSensitivityM": 0.77291,
+        "cameras": [
+          {
+            "panoId": "1211808442",
+            "bearingDeg": 208.29362,
+            "distanceM": 30.57797,
+            "errorDeg": -0.29465,
+            "crossTrackErrorM": -0.15725,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.56422,
+              "shiftCameraBy40cmMaxM": 0.38509,
+              "leaveOneOutM": 6.97717
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 611,
+                "azimuthDeg": 208.42168,
+                "errorDeg": -0.42271
+              },
+              {
+                "pan": 169,
+                "x": 935,
+                "azimuthDeg": 208.16556,
+                "errorDeg": -0.16659
+              }
+            ]
+          },
+          {
+            "panoId": "1211808434",
+            "bearingDeg": 263.54329,
+            "distanceM": 47.8605,
+            "errorDeg": -0.02044,
+            "crossTrackErrorM": -0.01708,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.39233,
+              "shiftCameraBy40cmMaxM": 0.19172,
+              "leaveOneOutM": 0.75334
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 1080,
+                "azimuthDeg": 263.54329,
+                "errorDeg": -0.02044
+              }
+            ]
+          },
+          {
+            "panoId": "1211808430",
+            "bearingDeg": 276.69662,
+            "distanceM": 64.61592,
+            "errorDeg": -1.54586,
+            "crossTrackErrorM": -1.74315,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.77291,
+              "shiftCameraBy40cmMaxM": 0.26858,
+              "leaveOneOutM": 1.19484
+            },
+            "readings": [
+              {
+                "pan": 246,
+                "x": 855,
+                "azimuthDeg": 276.69662,
+                "errorDeg": -1.54586
+              }
+            ]
+          }
+        ],
+        "rejected": []
+      },
+      "right": {
+        "label": "7R",
+        "camerasUsed": 2,
+        "independentCheckPossible": true,
+        "status": "fixed_r2_comparison",
+        "raySolutionXY": [
+          198266.1039,
+          534525.8039
+        ],
+        "adoptedXY": [
+          198262.4703,
+          534524.033
+        ],
+        "deltaToRaySolutionM": 4.04215,
+        "conditionNumber": 8.1819,
+        "largestAcuteCrossingDeg": 13.93638,
+        "rmsDeg": 0.84312,
+        "maxAbsDeg": 1.11308,
+        "oneDegreeSensitivityM": 5.25904,
+        "cameras": [
+          {
+            "panoId": "1211808434",
+            "bearingDeg": 250.11088,
+            "distanceM": 57.50734,
+            "errorDeg": -0.42751,
+            "crossTrackErrorM": -0.42908,
+            "sensitivity": {
+              "turnOneDegMaxM": 4.1697,
+              "shiftCameraBy40cmMaxM": 1.56176
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 914,
+                "azimuthDeg": 250.11088,
+                "errorDeg": -0.42751
+              }
+            ]
+          },
+          {
+            "panoId": "1211808430",
+            "bearingDeg": 264.04726,
+            "distanceM": 71.27097,
+            "errorDeg": -1.11308,
+            "crossTrackErrorM": -1.38448,
+            "sensitivity": {
+              "turnOneDegMaxM": 5.25904,
+              "shiftCameraBy40cmMaxM": 1.65187
+            },
+            "readings": [
+              {
+                "pan": 246,
+                "x": 758,
+                "azimuthDeg": 264.04726,
+                "errorDeg": -1.11308
+              }
+            ]
+          }
+        ],
+        "rejected": []
+      },
+      "terrain": {
+        "left": {
+          "gridZ": -4.81118,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 11.5114,
+            "RoadWidths": 291.45122,
+            "Road_Paving": 7.14583,
+            "Garden_Walk": 11.32971,
+            "Water": 127.87733
+          }
+        },
+        "right": {
+          "gridZ": -5.38497,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 8.8296,
+            "RoadWidths": 307.01724,
+            "Road_Paving": 4.55163,
+            "Garden_Walk": 8.49896,
+            "Water": 117.11152
+          }
+        }
+      }
+    },
+    {
+      "label": "P8",
+      "centreXY": [
+        198303.2999,
+        534506.5386
+      ],
+      "leftXY": [
+        198306.6098,
+        534514.0426
+      ],
+      "rightXY": [
+        198299.99,
+        534499.0347
+      ],
+      "centreLocal": [
+        -146.7001,
+        -243.4614
+      ],
+      "leftLocal": [
+        -143.3902,
+        -235.9574
+      ],
+      "rightLocal": [
+        -150.01,
+        -250.9653
+      ],
+      "axisY": [
+        0.8361,
+        -0.5485
+      ],
+      "axisX": [
+        -0.5485,
+        -0.8361
+      ],
+      "headingDeg": 123.26696,
+      "signedPathFromP6m": 110.0656,
+      "fromP7m": 45.0656,
+      "toNextCentreM": 40.61978,
+      "shaftSeparationM": 16.40299,
+      "normalSeparationM": 16.17967,
+      "rightMinusLeftAlongM": 2.69751,
+      "skew": 0.16672,
+      "fixedFromR2": false,
+      "left": {
+        "label": "8L",
+        "camerasUsed": 5,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198306.6098,
+          534514.0426
+        ],
+        "adoptedXY": [
+          198306.6098,
+          534514.0426
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.27099,
+        "largestAcuteCrossingDeg": 79.5417,
+        "rmsDeg": 0.46183,
+        "maxAbsDeg": 0.81243,
+        "oneDegreeSensitivityM": 0.51692,
+        "cameras": [
+          {
+            "panoId": "1211808442",
+            "bearingDeg": 155.82384,
+            "distanceM": 56.62321,
+            "errorDeg": -0.24438,
+            "crossTrackErrorM": -0.24151,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.51692,
+              "shiftCameraBy40cmMaxM": 0.19087,
+              "leaveOneOutM": 0.26485
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 95,
+                "azimuthDeg": 156.60386,
+                "errorDeg": -1.0244
+              },
+              {
+                "pan": 169,
+                "x": 550,
+                "azimuthDeg": 155.04382,
+                "errorDeg": 0.53564
+              }
+            ]
+          },
+          {
+            "panoId": "1211808434",
+            "bearingDeg": 197.28517,
+            "distanceM": 31.51661,
+            "errorDeg": 0.81243,
+            "crossTrackErrorM": 0.44688,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.24906,
+              "shiftCameraBy40cmMaxM": 0.17159,
+              "leaveOneOutM": 0.35746
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 538,
+                "azimuthDeg": 197.27006,
+                "errorDeg": 0.82754
+              },
+              {
+                "pan": 169,
+                "x": 835,
+                "azimuthDeg": 197.30028,
+                "errorDeg": 0.79732
+              }
+            ]
+          },
+          {
+            "panoId": "1211808427",
+            "bearingDeg": 261.54607,
+            "distanceM": 42.66651,
+            "errorDeg": -0.11524,
+            "crossTrackErrorM": -0.08582,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.25475,
+              "shiftCameraBy40cmMaxM": 0.13481,
+              "leaveOneOutM": 0.04411
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 1050,
+                "azimuthDeg": 261.54607,
+                "errorDeg": -0.11524
+              }
+            ]
+          },
+          {
+            "panoId": "1211808423",
+            "bearingDeg": 275.42279,
+            "distanceM": 58.46315,
+            "errorDeg": 0.11571,
+            "crossTrackErrorM": 0.11807,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.38848,
+              "shiftCameraBy40cmMaxM": 0.15117,
+              "leaveOneOutM": 0.07117
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 836,
+                "azimuthDeg": 275.42279,
+                "errorDeg": 0.11571
+              }
+            ]
+          },
+          {
+            "panoId": "1211808430",
+            "bearingDeg": 235.36554,
+            "distanceM": 32.54046,
+            "errorDeg": -0.5657,
+            "crossTrackErrorM": -0.32128,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.1894,
+              "shiftCameraBy40cmMaxM": 0.10977,
+              "leaveOneOutM": 0.16025
+            },
+            "readings": [
+              {
+                "pan": 246,
+                "x": 572,
+                "azimuthDeg": 235.36554,
+                "errorDeg": -0.5657
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "maxLeaveOneOutM": 0.35746
+      },
+      "right": {
+        "label": "8R",
+        "camerasUsed": 4,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198299.99,
+          534499.0347
+        ],
+        "adoptedXY": [
+          198299.99,
+          534499.0347
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.58146,
+        "largestAcuteCrossingDeg": 83.7173,
+        "rmsDeg": 0.43597,
+        "maxAbsDeg": 0.71542,
+        "oneDegreeSensitivityM": 1.00698,
+        "cameras": [
+          {
+            "panoId": "1211808442",
+            "bearingDeg": 165.85924,
+            "distanceM": 68.6502,
+            "errorDeg": -0.01588,
+            "crossTrackErrorM": -0.01902,
+            "sensitivity": {
+              "turnOneDegMaxM": 1.00698,
+              "shiftCameraBy40cmMaxM": 0.32539,
+              "leaveOneOutM": 0.09087
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 250,
+                "azimuthDeg": 165.87947,
+                "errorDeg": -0.03611
+              },
+              {
+                "pan": 169,
+                "x": 620,
+                "azimuthDeg": 165.83901,
+                "errorDeg": 0.00435
+              }
+            ]
+          },
+          {
+            "panoId": "1211808427",
+            "bearingDeg": 245.64438,
+            "distanceM": 53.28125,
+            "errorDeg": 0.71542,
+            "crossTrackErrorM": 0.66528,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.34058,
+              "shiftCameraBy40cmMaxM": 0.13373,
+              "leaveOneOutM": 0.38144
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 872,
+                "azimuthDeg": 245.64438,
+                "errorDeg": 0.71542
+              }
+            ]
+          },
+          {
+            "panoId": "1211808423",
+            "bearingDeg": 262.14194,
+            "distanceM": 65.48314,
+            "errorDeg": -0.36453,
+            "crossTrackErrorM": -0.41662,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.55821,
+              "shiftCameraBy40cmMaxM": 0.19103,
+              "leaveOneOutM": 0.35847
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 738,
+                "azimuthDeg": 262.14194,
+                "errorDeg": -0.36453
+              }
+            ]
+          },
+          {
+            "panoId": "1211808430",
+            "bearingDeg": 224.86449,
+            "distanceM": 47.36033,
+            "errorDeg": -0.33959,
+            "crossTrackErrorM": -0.2807,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.32556,
+              "shiftCameraBy40cmMaxM": 0.11139,
+              "leaveOneOutM": 0.17674
+            },
+            "readings": [
+              {
+                "pan": 246,
+                "x": 500,
+                "azimuthDeg": 224.86449,
+                "errorDeg": -0.33959
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "maxLeaveOneOutM": 0.38144
+      },
+      "terrain": {
+        "left": {
+          "gridZ": -5.0825,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 16.05667,
+            "RoadWidths": 310.41909,
+            "Road_Paving": 49.80759,
+            "Garden_Walk": 13.85677,
+            "Water": 156.38959
+          }
+        },
+        "right": {
+          "gridZ": -5.50058,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 32.21076,
+            "RoadWidths": 322.31392,
+            "Road_Paving": 46.67026,
+            "Garden_Walk": 30.01086,
+            "Water": 145.99884
+          }
+        }
+      }
+    },
+    {
+      "label": "P9",
+      "centreXY": [
+        198337.2974,
+        534484.3094
+      ],
+      "leftXY": [
+        198340.3839,
+        534491.5736
+      ],
+      "rightXY": [
+        198334.2109,
+        534477.0452
+      ],
+      "centreLocal": [
+        -112.7026,
+        -265.6906
+      ],
+      "leftLocal": [
+        -109.6161,
+        -258.4264
+      ],
+      "rightLocal": [
+        -115.7891,
+        -272.9548
+      ],
+      "axisY": [
+        0.8393,
+        -0.5437
+      ],
+      "axisX": [
+        -0.5437,
+        -0.8393
+      ],
+      "headingDeg": 122.93705,
+      "signedPathFromP6m": 150.68538,
+      "fromP7m": 85.68538,
+      "toNextCentreM": 39.66116,
+      "shaftSeparationM": 15.7854,
+      "normalSeparationM": 15.54954,
+      "rightMinusLeftAlongM": 2.71857,
+      "skew": 0.17483,
+      "fixedFromR2": false,
+      "left": {
+        "label": "9L",
+        "camerasUsed": 6,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198340.3839,
+          534491.5736
+        ],
+        "adoptedXY": [
+          198340.3839,
+          534491.5736
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.07517,
+        "largestAcuteCrossingDeg": 87.11974,
+        "rmsDeg": 0.31971,
+        "maxAbsDeg": 0.4793,
+        "oneDegreeSensitivityM": 0.54208,
+        "cameras": [
+          {
+            "panoId": "1211808442",
+            "bearingDeg": 142.57117,
+            "distanceM": 93.54093,
+            "errorDeg": -0.25651,
+            "crossTrackErrorM": -0.41877,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.54208,
+              "shiftCameraBy40cmMaxM": 0.10528,
+              "leaveOneOutM": 0.20734
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 460,
+                "azimuthDeg": 142.57117,
+                "errorDeg": -0.25651
+              }
+            ]
+          },
+          {
+            "panoId": "1211808434",
+            "bearingDeg": 154.93771,
+            "distanceM": 57.65202,
+            "errorDeg": 0.4793,
+            "crossTrackErrorM": 0.48228,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.34391,
+              "shiftCameraBy40cmMaxM": 0.12384,
+              "leaveOneOutM": 0.25011
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 60,
+                "azimuthDeg": 154.98051,
+                "errorDeg": 0.4365
+              },
+              {
+                "pan": 169,
+                "x": 549,
+                "azimuthDeg": 154.89491,
+                "errorDeg": 0.5221
+              }
+            ]
+          },
+          {
+            "panoId": "1211808427",
+            "bearingDeg": 196.08198,
+            "distanceM": 30.02989,
+            "errorDeg": 0.19367,
+            "crossTrackErrorM": 0.1015,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.18826,
+              "shiftCameraBy40cmMaxM": 0.13805,
+              "leaveOneOutM": 0.0569
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 530,
+                "azimuthDeg": 196.10428,
+                "errorDeg": 0.17136
+              },
+              {
+                "pan": 169,
+                "x": 825,
+                "azimuthDeg": 196.05967,
+                "errorDeg": 0.21597
+              }
+            ]
+          },
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 282.18735,
+            "distanceM": 75.80556,
+            "errorDeg": 0.28653,
+            "crossTrackErrorM": 0.37909,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.41125,
+              "shiftCameraBy40cmMaxM": 0.12154,
+              "leaveOneOutM": 0.17099
+            },
+            "readings": [
+              {
+                "pan": 248,
+                "x": 886,
+                "azimuthDeg": 282.18735,
+                "errorDeg": 0.28653
+              }
+            ]
+          },
+          {
+            "panoId": "1211808188",
+            "bearingDeg": 255.34055,
+            "distanceM": 58.43479,
+            "errorDeg": -0.44451,
+            "crossTrackErrorM": -0.45334,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.32831,
+              "shiftCameraBy40cmMaxM": 0.12455,
+              "leaveOneOutM": 0.21496
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 970,
+                "azimuthDeg": 255.34055,
+                "errorDeg": -0.44451
+              }
+            ]
+          },
+          {
+            "panoId": "1211808423",
+            "bearingDeg": 235.45143,
+            "distanceM": 29.65259,
+            "errorDeg": -0.02417,
+            "crossTrackErrorM": -0.01251,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.17513,
+              "shiftCameraBy40cmMaxM": 0.11137,
+              "leaveOneOutM": 0.00638
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 566,
+                "azimuthDeg": 235.45143,
+                "errorDeg": -0.02417
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "maxLeaveOneOutM": 0.25011
+      },
+      "right": {
+        "label": "9R",
+        "camerasUsed": 4,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198334.2109,
+          534477.0452
+        ],
+        "adoptedXY": [
+          198334.2109,
+          534477.0452
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.18974,
+        "largestAcuteCrossingDeg": 85.73201,
+        "rmsDeg": 0.1559,
+        "maxAbsDeg": 0.21159,
+        "oneDegreeSensitivityM": 0.83442,
+        "cameras": [
+          {
+            "panoId": "1211808442",
+            "bearingDeg": 150.24055,
+            "distanceM": 102.19621,
+            "errorDeg": -0.18412,
+            "crossTrackErrorM": -0.32841,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.83442,
+              "shiftCameraBy40cmMaxM": 0.16199,
+              "leaveOneOutM": 0.28432
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 517,
+                "azimuthDeg": 150.24055,
+                "errorDeg": -0.18412
+              }
+            ]
+          },
+          {
+            "panoId": "1211808434",
+            "bearingDeg": 164.89191,
+            "distanceM": 69.28328,
+            "errorDeg": 0.21159,
+            "crossTrackErrorM": 0.25585,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.61688,
+              "shiftCameraBy40cmMaxM": 0.19697,
+              "leaveOneOutM": 0.26229
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 234,
+                "azimuthDeg": 164.7328,
+                "errorDeg": 0.37069
+              },
+              {
+                "pan": 169,
+                "x": 615,
+                "azimuthDeg": 165.05101,
+                "errorDeg": 0.05248
+              }
+            ]
+          },
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 271.43779,
+            "distanceM": 80.21031,
+            "errorDeg": -0.11961,
+            "crossTrackErrorM": -0.16745,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.67936,
+              "shiftCameraBy40cmMaxM": 0.19386,
+              "leaveOneOutM": 0.15553
+            },
+            "readings": [
+              {
+                "pan": 248,
+                "x": 797,
+                "azimuthDeg": 271.43779,
+                "errorDeg": -0.11961
+              }
+            ]
+          },
+          {
+            "panoId": "1211808188",
+            "bearingDeg": 244.50853,
+            "distanceM": 69.30181,
+            "errorDeg": 0.06509,
+            "crossTrackErrorM": 0.07874,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.68227,
+              "shiftCameraBy40cmMaxM": 0.20351,
+              "leaveOneOutM": 0.10047
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 862,
+                "azimuthDeg": 244.50853,
+                "errorDeg": 0.06509
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "maxLeaveOneOutM": 0.28432
+      },
+      "terrain": {
+        "left": {
+          "gridZ": -6.48689,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 15.94283,
+            "RoadWidths": 289.24447,
+            "Road_Paving": 87.70439,
+            "Garden_Walk": 13.74284,
+            "Water": 136.80849
+          }
+        },
+        "right": {
+          "gridZ": -6.90352,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 31.44989,
+            "RoadWidths": 301.72335,
+            "Road_Paving": 84.37292,
+            "Garden_Walk": 29.24989,
+            "Water": 132.74035
+          }
+        }
+      }
+    },
+    {
+      "label": "P10",
+      "centreXY": [
+        198370.6744,
+        534462.8855
+      ],
+      "leftXY": [
+        198373.7648,
+        534470.3392
+      ],
+      "rightXY": [
+        198367.584,
+        534455.4317
+      ],
+      "centreLocal": [
+        -79.3256,
+        -287.1145
+      ],
+      "leftLocal": [
+        -76.2352,
+        -279.6608
+      ],
+      "rightLocal": [
+        -82.416,
+        -294.5683
+      ],
+      "axisY": [
+        0.8414,
+        -0.5405
+      ],
+      "axisX": [
+        -0.5405,
+        -0.8414
+      ],
+      "headingDeg": 122.71675,
+      "signedPathFromP6m": 190.34655,
+      "fromP7m": 125.34655,
+      "toNextCentreM": 45.26442,
+      "shaftSeparationM": 16.13804,
+      "normalSeparationM": 15.88311,
+      "rightMinusLeftAlongM": 2.85711,
+      "skew": 0.17988,
+      "fixedFromR2": false,
+      "left": {
+        "label": "10L",
+        "camerasUsed": 4,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198373.7648,
+          534470.3392
+        ],
+        "adoptedXY": [
+          198373.7648,
+          534470.3392
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.25422,
+        "largestAcuteCrossingDeg": 70.21799,
+        "rmsDeg": 0.06811,
+        "maxAbsDeg": 0.08325,
+        "oneDegreeSensitivityM": 0.59042,
+        "cameras": [
+          {
+            "panoId": "1211808427",
+            "bearingDeg": 153.41675,
+            "distanceM": 55.94033,
+            "errorDeg": 0.07833,
+            "crossTrackErrorM": 0.07648,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.59042,
+              "shiftCameraBy40cmMaxM": 0.21635,
+              "leaveOneOutM": 0.11496
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 539,
+                "azimuthDeg": 153.41675,
+                "errorDeg": 0.07833
+              }
+            ]
+          },
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 263.19876,
+            "distanceM": 40.92493,
+            "errorDeg": -0.02006,
+            "crossTrackErrorM": -0.01433,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.29506,
+              "shiftCameraBy40cmMaxM": 0.1639,
+              "leaveOneOutM": 0.01005
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 1071,
+                "azimuthDeg": 262.96117,
+                "errorDeg": 0.21754
+              },
+              {
+                "pan": 248,
+                "x": 740,
+                "azimuthDeg": 263.43636,
+                "errorDeg": -0.25765
+              }
+            ]
+          },
+          {
+            "panoId": "1211808188",
+            "bearingDeg": 212.36719,
+            "distanceM": 43.12784,
+            "errorDeg": -0.08325,
+            "crossTrackErrorM": -0.06266,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.43994,
+              "shiftCameraBy40cmMaxM": 0.19745,
+              "leaveOneOutM": 0.08609
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 636,
+                "azimuthDeg": 212.36719,
+                "errorDeg": -0.08325
+              }
+            ]
+          },
+          {
+            "panoId": "1211808405",
+            "bearingDeg": 279.53206,
+            "distanceM": 66.77096,
+            "errorDeg": 0.07134,
+            "crossTrackErrorM": 0.08314,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.48757,
+              "shiftCameraBy40cmMaxM": 0.16481,
+              "leaveOneOutM": 0.05947
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 871,
+                "azimuthDeg": 279.53206,
+                "errorDeg": 0.07134
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "panoId": "1211808415",
+            "differenceDeg": 12.9845,
+            "reason": "독립 3개 시선의 해와 유일하게 3도를 넘는 카메라",
+            "pan": 169,
+            "x": 1160,
+            "observedAzimuth": 224.14501,
+            "reprojectionErrorDeg": 12.9845,
+            "projectedX": 1542.21923,
+            "withinView": false
+          }
+        ],
+        "maxLeaveOneOutM": 0.11496
+      },
+      "right": {
+        "label": "10R",
+        "camerasUsed": 6,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198367.584,
+          534455.4317
+        ],
+        "adoptedXY": [
+          198367.584,
+          534455.4317
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.6607,
+        "largestAcuteCrossingDeg": 83.34311,
+        "rmsDeg": 0.20102,
+        "maxAbsDeg": 0.38905,
+        "oneDegreeSensitivityM": 0.73904,
+        "cameras": [
+          {
+            "panoId": "1211808427",
+            "bearingDeg": 163.80488,
+            "distanceM": 67.62927,
+            "errorDeg": 0.0692,
+            "crossTrackErrorM": 0.08168,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.73904,
+              "shiftCameraBy40cmMaxM": 0.2405,
+              "leaveOneOutM": 0.13672
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 223,
+                "azimuthDeg": 163.97318,
+                "errorDeg": -0.0991
+              },
+              {
+                "pan": 169,
+                "x": 606,
+                "azimuthDeg": 163.63658,
+                "errorDeg": 0.2375
+              }
+            ]
+          },
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 247.14799,
+            "distanceM": 50.81855,
+            "errorDeg": -0.04014,
+            "crossTrackErrorM": -0.03561,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.20771,
+              "shiftCameraBy40cmMaxM": 0.08576,
+              "leaveOneOutM": 0.01076
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 888,
+                "azimuthDeg": 247.40331,
+                "errorDeg": -0.29546
+              },
+              {
+                "pan": 248,
+                "x": 633,
+                "azimuthDeg": 246.89267,
+                "errorDeg": 0.21518
+              }
+            ]
+          },
+          {
+            "panoId": "1211808407",
+            "bearingDeg": 262.36462,
+            "distanceM": 64.24506,
+            "errorDeg": -0.38905,
+            "crossTrackErrorM": -0.43623,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.28518,
+              "shiftCameraBy40cmMaxM": 0.099,
+              "leaveOneOutM": 0.14329
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 1062,
+                "azimuthDeg": 262.36462,
+                "errorDeg": -0.38905
+              }
+            ]
+          },
+          {
+            "panoId": "1211808401",
+            "bearingDeg": 263.54329,
+            "distanceM": 88.55641,
+            "errorDeg": 0.12375,
+            "crossTrackErrorM": 0.19127,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.39782,
+              "shiftCameraBy40cmMaxM": 0.10129,
+              "leaveOneOutM": 0.06437
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 1080,
+                "azimuthDeg": 263.54329,
+                "errorDeg": 0.12375
+              }
+            ]
+          },
+          {
+            "panoId": "1211808188",
+            "bearingDeg": 209.6813,
+            "distanceM": 59.0955,
+            "errorDeg": -0.05201,
+            "crossTrackErrorM": -0.05364,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.47083,
+              "shiftCameraBy40cmMaxM": 0.15799,
+              "leaveOneOutM": 0.04125
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 619,
+                "azimuthDeg": 209.6813,
+                "errorDeg": -0.05201
+              }
+            ]
+          },
+          {
+            "panoId": "1211808405",
+            "bearingDeg": 266.74648,
+            "distanceM": 72.11454,
+            "errorDeg": 0.2582,
+            "crossTrackErrorM": 0.32498,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.3435,
+              "shiftCameraBy40cmMaxM": 0.10813,
+              "leaveOneOutM": 0.11773
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 770,
+                "azimuthDeg": 266.74648,
+                "errorDeg": 0.2582
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "maxLeaveOneOutM": 0.14329
+      },
+      "terrain": {
+        "left": {
+          "gridZ": -7.52142,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 15.02168,
+            "RoadWidths": 272.09837,
+            "Road_Paving": 124.47339,
+            "Garden_Walk": 12.82161,
+            "Water": 97.434
+          }
+        },
+        "right": {
+          "gridZ": -7.88397,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 30.84818,
+            "RoadWidths": 285.92259,
+            "Road_Paving": 121.60532,
+            "Garden_Walk": 28.64811,
+            "Water": 93.11581
+          }
+        }
+      }
+    },
+    {
+      "label": "P11",
+      "centreXY": [
+        198408.7486,
+        534438.4065
+      ],
+      "leftXY": [
+        198411.97,
+        534445.6335
+      ],
+      "rightXY": [
+        198405.5273,
+        534431.1796
+      ],
+      "centreLocal": [
+        -41.2514,
+        -311.5935
+      ],
+      "leftLocal": [
+        -38.03,
+        -304.3665
+      ],
+      "rightLocal": [
+        -44.4727,
+        -318.8204
+      ],
+      "axisY": [
+        0.8381,
+        -0.5455
+      ],
+      "axisX": [
+        -0.5455,
+        -0.8381
+      ],
+      "headingDeg": 123.05908,
+      "signedPathFromP6m": 235.61096,
+      "fromP7m": 170.61096,
+      "toNextCentreM": 44.67466,
+      "shaftSeparationM": 15.82477,
+      "normalSeparationM": 15.62844,
+      "rightMinusLeftAlongM": 2.48497,
+      "skew": 0.159,
+      "fixedFromR2": false,
+      "left": {
+        "label": "11L",
+        "camerasUsed": 6,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198411.97,
+          534445.6335
+        ],
+        "adoptedXY": [
+          198411.97,
+          534445.6335
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 1.73972,
+        "largestAcuteCrossingDeg": 83.00733,
+        "rmsDeg": 0.24349,
+        "maxAbsDeg": 0.37047,
+        "oneDegreeSensitivityM": 0.33764,
+        "cameras": [
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 185.06894,
+            "distanceM": 29.66621,
+            "errorDeg": -0.37047,
+            "crossTrackErrorM": -0.19182,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.11488,
+              "shiftCameraBy40cmMaxM": 0.08836,
+              "leaveOneOutM": 0.05466
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 448,
+                "azimuthDeg": 185.06894,
+                "errorDeg": -0.37047
+              }
+            ]
+          },
+          {
+            "panoId": "1211808407",
+            "bearingDeg": 225.7581,
+            "distanceM": 26.86961,
+            "errorDeg": -0.05921,
+            "crossTrackErrorM": -0.02777,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.22007,
+              "shiftCameraBy40cmMaxM": 0.13364,
+              "leaveOneOutM": 0.02196
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 722,
+                "azimuthDeg": 225.7581,
+                "errorDeg": -0.05921
+              }
+            ]
+          },
+          {
+            "panoId": "1211808188",
+            "bearingDeg": 166.24828,
+            "distanceM": 63.01961,
+            "errorDeg": -0.17722,
+            "crossTrackErrorM": -0.19493,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.33764,
+              "shiftCameraBy40cmMaxM": 0.11804,
+              "leaveOneOutM": 0.08113
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 255,
+                "azimuthDeg": 166.24828,
+                "errorDeg": -0.17722
+              }
+            ]
+          },
+          {
+            "panoId": "1211808415",
+            "bearingDeg": 160.67397,
+            "distanceM": 42.71553,
+            "errorDeg": 0.23639,
+            "crossTrackErrorM": 0.17624,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.26204,
+              "shiftCameraBy40cmMaxM": 0.13037,
+              "leaveOneOutM": 0.08699
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 587,
+                "azimuthDeg": 160.67397,
+                "errorDeg": 0.23639
+              }
+            ]
+          },
+          {
+            "panoId": "1211808405",
+            "bearingDeg": 243.6813,
+            "distanceM": 30.78097,
+            "errorDeg": 0.16736,
+            "crossTrackErrorM": 0.08991,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.31277,
+              "shiftCameraBy40cmMaxM": 0.20893,
+              "leaveOneOutM": 0.11565
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 619,
+                "azimuthDeg": 243.6813,
+                "errorDeg": 0.16736
+              }
+            ]
+          },
+          {
+            "panoId": "1211808413",
+            "bearingDeg": 170.68402,
+            "distanceM": 35.6049,
+            "errorDeg": 0.31573,
+            "crossTrackErrorM": 0.1962,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.17405,
+              "shiftCameraBy40cmMaxM": 0.10811,
+              "leaveOneOutM": 0.07172
+            },
+            "readings": [
+              {
+                "pan": 149,
+                "x": 784,
+                "azimuthDeg": 170.68402,
+                "errorDeg": 0.31573
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "panoId": "1211808401",
+            "pan": 213,
+            "x": 877,
+            "observedAzimuth": 246.20174,
+            "differenceDeg": 5.2733,
+            "reason": "동일 카메라 회전 판독의 중앙값과 3도 초과",
+            "reprojectionErrorDeg": -0.35628,
+            "projectedX": 873.79659,
+            "withinView": true
+          },
+          {
+            "panoId": "1211808401",
+            "pan": 180,
+            "x": 1170,
+            "observedAzimuth": 235.65513,
+            "differenceDeg": -5.2733,
+            "reason": "동일 카메라 회전 판독의 중앙값과 3도 초과",
+            "reprojectionErrorDeg": 10.19032,
+            "projectedX": 1447.5331,
+            "withinView": false
+          },
+          {
+            "panoId": "1211808427",
+            "differenceDeg": 5.10111,
+            "reason": "독립 3개 시선의 해와 유일하게 3도를 넘는 카메라",
+            "pan": 169,
+            "x": 393,
+            "observedAzimuth": 134.70453,
+            "reprojectionErrorDeg": 5.10111,
+            "projectedX": 437.64801,
+            "withinView": true
+          }
+        ],
+        "maxLeaveOneOutM": 0.11565
+      },
+      "right": {
+        "label": "11R",
+        "camerasUsed": 7,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198405.5273,
+          534431.1796
+        ],
+        "adoptedXY": [
+          198405.5273,
+          534431.1796
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 2.15639,
+        "largestAcuteCrossingDeg": 63.76531,
+        "rmsDeg": 0.1426,
+        "maxAbsDeg": 0.19576,
+        "oneDegreeSensitivityM": 0.53238,
+        "cameras": [
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 191.58972,
+            "distanceM": 44.90569,
+            "errorDeg": -0.19393,
+            "crossTrackErrorM": -0.15199,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.16192,
+              "shiftCameraBy40cmMaxM": 0.07933,
+              "leaveOneOutM": 0.03774
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 498,
+                "azimuthDeg": 191.58972,
+                "errorDeg": -0.19393
+              }
+            ]
+          },
+          {
+            "panoId": "1211808407",
+            "bearingDeg": 217.89259,
+            "distanceM": 41.98432,
+            "errorDeg": -0.19576,
+            "crossTrackErrorM": -0.14345,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.23142,
+              "shiftCameraBy40cmMaxM": 0.0968,
+              "leaveOneOutM": 0.05779
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 671,
+                "azimuthDeg": 217.89259,
+                "errorDeg": -0.19576
+              }
+            ]
+          },
+          {
+            "panoId": "1211808401",
+            "bearingDeg": 235.76855,
+            "distanceM": 60.53647,
+            "errorDeg": 0.03847,
+            "crossTrackErrorM": 0.04065,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.53238,
+              "shiftCameraBy40cmMaxM": 0.16563,
+              "leaveOneOutM": 0.03385
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 792,
+                "azimuthDeg": 235.76855,
+                "errorDeg": 0.03847
+              }
+            ]
+          },
+          {
+            "panoId": "1211808188",
+            "bearingDeg": 173.45608,
+            "distanceM": 76.12235,
+            "errorDeg": -0.03941,
+            "crossTrackErrorM": -0.05236,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.51723,
+              "shiftCameraBy40cmMaxM": 0.15249,
+              "leaveOneOutM": 0.02842
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 341,
+                "azimuthDeg": 173.45608,
+                "errorDeg": -0.03941
+              }
+            ]
+          },
+          {
+            "panoId": "1211808415",
+            "bearingDeg": 172.00324,
+            "distanceM": 55.33477,
+            "errorDeg": 0.17847,
+            "crossTrackErrorM": 0.17236,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.39347,
+              "shiftCameraBy40cmMaxM": 0.15835,
+              "leaveOneOutM": 0.09926
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 659,
+                "azimuthDeg": 172.00324,
+                "errorDeg": 0.17847
+              }
+            ]
+          },
+          {
+            "panoId": "1211808405",
+            "bearingDeg": 230.39442,
+            "distanceM": 44.11454,
+            "errorDeg": 0.17269,
+            "crossTrackErrorM": 0.13296,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.34397,
+              "shiftCameraBy40cmMaxM": 0.13677,
+              "leaveOneOutM": 0.0899
+            },
+            "readings": [
+              {
+                "pan": 247,
+                "x": 532,
+                "azimuthDeg": 230.39442,
+                "errorDeg": 0.17269
+              }
+            ]
+          },
+          {
+            "panoId": "1211808413",
+            "bearingDeg": 180.96626,
+            "distanceM": 49.62808,
+            "errorDeg": 0.04134,
+            "crossTrackErrorM": 0.03581,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.26764,
+              "shiftCameraBy40cmMaxM": 0.12056,
+              "leaveOneOutM": 0.01412
+            },
+            "readings": [
+              {
+                "pan": 149,
+                "x": 866,
+                "azimuthDeg": 180.96626,
+                "errorDeg": 0.04134
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "panoId": "1211808427",
+            "differenceDeg": 6.97415,
+            "reason": "독립 3개 시선의 해와 유일하게 3도를 넘는 카메라",
+            "pan": 169,
+            "x": 444,
+            "observedAzimuth": 140.57721,
+            "reprojectionErrorDeg": 6.97415,
+            "projectedX": 497.72021,
+            "withinView": true
+          }
+        ],
+        "maxLeaveOneOutM": 0.09926
+      },
+      "terrain": {
+        "left": {
+          "gridZ": -7.69313,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 14.3019,
+            "RoadWidths": 258.86374,
+            "Road_Paving": 167.02812,
+            "Garden_Walk": 12.10174,
+            "Water": 52.18375
+          }
+        },
+        "right": {
+          "gridZ": -7.89342,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 29.89711,
+            "RoadWidths": 273.69498,
+            "Road_Paving": 163.09259,
+            "Garden_Walk": 27.69695,
+            "Water": 48.27129
+          }
+        }
+      }
+    },
+    {
+      "label": "P12",
+      "centreXY": [
+        198446.0537,
+        534413.8269
+      ],
+      "leftXY": [
+        198449.3557,
+        534421.3972
+      ],
+      "rightXY": [
+        198442.7516,
+        534406.2566
+      ],
+      "centreLocal": [
+        -3.9463,
+        -336.1731
+      ],
+      "leftLocal": [
+        -0.6443,
+        -328.6028
+      ],
+      "rightLocal": [
+        -7.2484,
+        -343.7434
+      ],
+      "axisY": [
+        0.835,
+        -0.5502
+      ],
+      "axisX": [
+        -0.5502,
+        -0.835
+      ],
+      "headingDeg": 123.38016,
+      "signedPathFromP6m": 280.28562,
+      "fromP7m": 215.28562,
+      "toNextCentreM": null,
+      "shaftSeparationM": 16.51821,
+      "normalSeparationM": 16.27649,
+      "rightMinusLeftAlongM": 2.81554,
+      "skew": 0.17298,
+      "fixedFromR2": false,
+      "left": {
+        "label": "12L",
+        "camerasUsed": 6,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198449.3557,
+          534421.3972
+        ],
+        "adoptedXY": [
+          198449.3557,
+          534421.3972
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 3.27884,
+        "largestAcuteCrossingDeg": 46.87222,
+        "rmsDeg": 0.3395,
+        "maxAbsDeg": 0.489,
+        "oneDegreeSensitivityM": 1.08311,
+        "cameras": [
+          {
+            "panoId": "1211808407",
+            "bearingDeg": 157.49652,
+            "distanceM": 46.67838,
+            "errorDeg": -0.38596,
+            "crossTrackErrorM": -0.31444,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.21107,
+              "shiftCameraBy40cmMaxM": 0.09238,
+              "leaveOneOutM": 0.09775
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 113,
+                "azimuthDeg": 157.49652,
+                "errorDeg": -0.38596
+              }
+            ]
+          },
+          {
+            "panoId": "1211808401",
+            "bearingDeg": 188.0648,
+            "distanceM": 44.24563,
+            "errorDeg": 0.04827,
+            "crossTrackErrorM": 0.03727,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.66596,
+              "shiftCameraBy40cmMaxM": 0.34058,
+              "leaveOneOutM": 0.0657
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 472,
+                "azimuthDeg": 188.11359,
+                "errorDeg": -0.00053
+              },
+              {
+                "pan": 180,
+                "x": 691,
+                "azimuthDeg": 188.016,
+                "errorDeg": 0.09706
+              }
+            ]
+          },
+          {
+            "panoId": "1211808415",
+            "bearingDeg": 141.19258,
+            "distanceM": 82.52838,
+            "errorDeg": 0.32461,
+            "crossTrackErrorM": 0.46756,
+            "sensitivity": {
+              "turnOneDegMaxM": 1.08311,
+              "shiftCameraBy40cmMaxM": 0.22837,
+              "leaveOneOutM": 0.58799
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 449,
+                "azimuthDeg": 141.19258,
+                "errorDeg": 0.32461
+              }
+            ]
+          },
+          {
+            "panoId": "1211808405",
+            "bearingDeg": 165.95039,
+            "distanceM": 39.04133,
+            "errorDeg": -0.42095,
+            "crossTrackErrorM": -0.28684,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.16389,
+              "shiftCameraBy40cmMaxM": 0.08385,
+              "leaveOneOutM": 0.07638
+            },
+            "readings": [
+              {
+                "pan": 171,
+                "x": 608,
+                "azimuthDeg": 165.95039,
+                "errorDeg": -0.42095
+              }
+            ]
+          },
+          {
+            "panoId": "1211808403",
+            "bearingDeg": 179.26451,
+            "distanceM": 36.20313,
+            "errorDeg": 0.489,
+            "crossTrackErrorM": 0.30898,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.37314,
+              "shiftCameraBy40cmMaxM": 0.23605,
+              "leaveOneOutM": 0.27191
+            },
+            "readings": [
+              {
+                "pan": 184,
+                "x": 610,
+                "azimuthDeg": 179.26451,
+                "errorDeg": 0.489
+              }
+            ]
+          },
+          {
+            "panoId": "1211808413",
+            "bearingDeg": 144.26451,
+            "distanceM": 73.30681,
+            "errorDeg": -0.13621,
+            "crossTrackErrorM": -0.17427,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.82806,
+              "shiftCameraBy40cmMaxM": 0.2071,
+              "leaveOneOutM": 0.1728
+            },
+            "readings": [
+              {
+                "pan": 149,
+                "x": 610,
+                "azimuthDeg": 144.26451,
+                "errorDeg": -0.13621
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "maxLeaveOneOutM": 0.58799
+      },
+      "right": {
+        "label": "12R",
+        "camerasUsed": 6,
+        "independentCheckPossible": true,
+        "status": "candidate",
+        "raySolutionXY": [
+          198442.7516,
+          534406.2566
+        ],
+        "adoptedXY": [
+          198442.7516,
+          534406.2566
+        ],
+        "deltaToRaySolutionM": 0.0,
+        "conditionNumber": 3.92383,
+        "largestAcuteCrossingDeg": 41.39811,
+        "rmsDeg": 0.22211,
+        "maxAbsDeg": 0.46079,
+        "oneDegreeSensitivityM": 1.25767,
+        "cameras": [
+          {
+            "panoId": "1211808411",
+            "bearingDeg": 157.54734,
+            "distanceM": 74.54532,
+            "errorDeg": 0.09868,
+            "crossTrackErrorM": 0.12839,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.63091,
+              "shiftCameraBy40cmMaxM": 0.16682,
+              "leaveOneOutM": 0.0759
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 114,
+                "azimuthDeg": 157.54734,
+                "errorDeg": 0.09868
+              }
+            ]
+          },
+          {
+            "panoId": "1211808407",
+            "bearingDeg": 169.22386,
+            "distanceM": 59.27978,
+            "errorDeg": -0.46079,
+            "crossTrackErrorM": -0.47674,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.27554,
+              "shiftCameraBy40cmMaxM": 0.08863,
+              "leaveOneOutM": 0.1318
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 293,
+                "azimuthDeg": 169.22386,
+                "errorDeg": -0.46079
+              }
+            ]
+          },
+          {
+            "panoId": "1211808401",
+            "bearingDeg": 192.06527,
+            "distanceM": 60.32745,
+            "errorDeg": 0.2316,
+            "crossTrackErrorM": 0.24385,
+            "sensitivity": {
+              "turnOneDegMaxM": 1.25767,
+              "shiftCameraBy40cmMaxM": 0.46887,
+              "leaveOneOutM": 0.86062
+            },
+            "readings": [
+              {
+                "pan": 213,
+                "x": 503,
+                "azimuthDeg": 192.27856,
+                "errorDeg": 0.01831
+              },
+              {
+                "pan": 180,
+                "x": 716,
+                "azimuthDeg": 191.85198,
+                "errorDeg": 0.44489
+              }
+            ]
+          },
+          {
+            "panoId": "1211808415",
+            "bearingDeg": 150.66716,
+            "distanceM": 91.44242,
+            "errorDeg": 0.03189,
+            "crossTrackErrorM": 0.05089,
+            "sensitivity": {
+              "turnOneDegMaxM": 1.2384,
+              "shiftCameraBy40cmMaxM": 0.26359,
+              "leaveOneOutM": 0.06039
+            },
+            "readings": [
+              {
+                "pan": 169,
+                "x": 520,
+                "azimuthDeg": 150.66716,
+                "errorDeg": 0.03189
+              }
+            ]
+          },
+          {
+            "panoId": "1211808405",
+            "bearingDeg": 176.67691,
+            "distanceM": 53.0371,
+            "errorDeg": -0.08363,
+            "crossTrackErrorM": -0.07742,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.51253,
+              "shiftCameraBy40cmMaxM": 0.20859,
+              "leaveOneOutM": 0.05468
+            },
+            "readings": [
+              {
+                "pan": 171,
+                "x": 676,
+                "azimuthDeg": 176.67691,
+                "errorDeg": -0.08363
+              }
+            ]
+          },
+          {
+            "panoId": "1211808413",
+            "bearingDeg": 153.89259,
+            "distanceM": 82.93466,
+            "errorDeg": 0.11088,
+            "crossTrackErrorM": 0.1605,
+            "sensitivity": {
+              "turnOneDegMaxM": 0.92887,
+              "shiftCameraBy40cmMaxM": 0.21987,
+              "leaveOneOutM": 0.13944
+            },
+            "readings": [
+              {
+                "pan": 149,
+                "x": 671,
+                "azimuthDeg": 153.89259,
+                "errorDeg": 0.11088
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "panoId": "1211808403",
+            "pan": 184,
+            "x": 651,
+            "reason": "차량이 기둥 하단을 가려 위치 산정에서 제외했다.",
+            "observedAzimuth": 185.73978,
+            "reprojectionErrorDeg": 1.41867,
+            "projectedX": 659.9839,
+            "withinView": true
+          }
+        ],
+        "maxLeaveOneOutM": 0.86062
+      },
+      "terrain": {
+        "left": {
+          "gridZ": -7.11541,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 18.90696,
+            "RoadWidths": 253.31185,
+            "Road_Paving": 207.98538,
+            "Garden_Walk": 16.74366,
+            "Water": 7.91451
+          }
+        },
+        "right": {
+          "gridZ": -7.04105,
+          "centreDistanceToMappedSurfacesM": {
+            "Roads": 34.46395,
+            "RoadWidths": 269.5149,
+            "Road_Paving": 204.69048,
+            "Garden_Walk": 32.2642,
+            "Water": 3.60588
+          }
+        }
+      }
+    }
+  ],
+  "fromP7ToP12M": 215.28562,
+  "continuousCandidateStartsAt": "P7",
+  "connection": {
+    "label": "P6",
+    "centreXY": [
+      198211.0015,
+      534566.4981
+    ],
+    "leftXY": [
+      198214.1889,
+      534573.7821
+    ],
+    "rightXY": [
+      198207.8142,
+      534559.2141
+    ],
+    "P6P7SpanM": 65,
+    "source": "galhyeon-span-fit.json",
+    "revision": "r2"
+  },
+  "orientation": "성남 방향을 기준으로 좌측 L과 우측 R이다. 좌표는 동·북 순서이며 Local은 원점 상대 m다. 구간 길이는 인접 중점 간 직선 거리이며 설계 측점이 아니다.",
+  "method": {
+    "provider": "카카오 로드뷰",
+    "date": "2026-06",
+    "viewport": [
+      1280,
+      720
+    ],
+    "tilt": 0,
+    "zoom": 0,
+    "focalPx": 362.15,
+    "rejectionThresholdDeg": 3.0,
+    "numberOfCameras": 13,
+    "frameReadCount": 77,
+    "excludedCount": 6,
+    "retainedReadCount": 71,
+    "procedure": "수동 판독 x에서 640을 뺀 값과 초점거리로 역탄젠트를 계산해 수평 방위각에 더한다. 같은 파노라마의 여러 각도는 원형 중앙값 하나로 합치고, 촬영점별 단위 법선으로 수직 거리 제곱합을 최소화한다.",
+    "rule": "가림이 확실하거나 의심되는 판독은 먼저 제외한다. 같은 지점의 회전 판독이 중앙값과 3도를 넘게 다르면 보류한다. 다른 촬영점 셋 이상이 동의하고 유일하게 3도를 넘는 시선은 다시 제외한다.",
+    "residual": "errorDeg는 후보점 방위에서 판독 방위를 뺀 값이다. crossTrackErrorM은 평면에서 시선에 직각인 거리다. P7의 raySolutionXY는 비교용이며 adoptedXY는 r2 기준이다.",
+    "sensitivity": "한 번에 한 시점의 방향을 ±1도 바꾸거나 위치를 동서남북으로 40cm 이동하고 한 지점을 빼는 시험이다. P8 이후는 세 지점 이상과 20도 초과의 교차각, 지점 하나를 제외할 때 최대 1m 미만 변화를 확인한다. 신뢰구간이 아니다."
+  },
+  "cameras": [
+    {
+      "panoId": "1211808442",
+      "date": "2026-06",
+      "xy": [
+        198283.2,
+        534565.6
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        495708.0,
+        1086414.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41045813,126.98063994",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808442&pan=303.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495708.0&urlY=1086414.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41045102,126.98060791",
+      "repeatLocationSHA256": "91ea39dfd120b7be1d51951b7bcc1c88c998868e5c9e81a9fd14abdb21e4dfb6",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "7L": 611,
+            "8L": 95,
+            "8R": 250
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808442&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 169,
+          "pixelX": {
+            "7L": 935,
+            "8L": 550,
+            "8R": 620,
+            "9L": 460,
+            "9R": 517
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808442&pan=169&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808434",
+      "date": "2026-06",
+      "xy": [
+        198316.4,
+        534544.0
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        495791.0,
+        1086360.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41025772,126.98101546",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808434&pan=304.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495791.0&urlY=1086360.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41025646,126.98098297",
+      "repeatLocationSHA256": "5266f3b185518b1a30882f985249e6079106b358714ea6f2192247b62af49dcc",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "7L": 1080,
+            "7R": 914,
+            "8L": 538,
+            "9L": 60,
+            "9R": 234
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808434&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 169,
+          "pixelX": {
+            "8L": 835,
+            "9L": 549,
+            "9R": 615
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808434&pan=169&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808427",
+      "date": "2026-06",
+      "xy": [
+        198348.8,
+        534520.4
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        495872.0,
+        1086301.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41000236,126.98137207",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808427&pan=308.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495872.0&urlY=1086301.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41004388,126.98134899",
+      "repeatLocationSHA256": "1a452c0d4d6862841ea31928ebb9a6cdc86ffb38fc9929ea449b7bd9ec86012c",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "8L": 1050,
+            "8R": 872,
+            "9L": 530,
+            "10R": 223
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808427&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 169,
+          "pixelX": {
+            "9L": 825,
+            "10L": 539,
+            "10R": 606,
+            "11L": 393,
+            "11R": 444
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808427&pan=169&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808411",
+      "date": "2026-06",
+      "xy": [
+        198414.4,
+        534475.2
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        496036.0,
+        1086188.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40961155,126.98210434",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808411&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496036.0&urlY=1086188.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40963674,126.98209007",
+      "repeatLocationSHA256": "d89aa8ed8693e6580a967c3563c6b094e610034c6ea590377026c98a8e085703",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "10L": 1071,
+            "10R": 888,
+            "11L": 448,
+            "11R": 498,
+            "12R": 114
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808411&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 248,
+          "pixelX": {
+            "10L": 740,
+            "10R": 633,
+            "9L": 886,
+            "9R": 797
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808411&pan=248&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808407",
+      "date": "2026-06",
+      "xy": [
+        198431.2,
+        534464.4
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        496078.0,
+        1086161.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40951636,126.98228271",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808407&pan=302.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496078.0&urlY=1086161.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40953945,126.98227986",
+      "repeatLocationSHA256": "59d42070d14577cd400376507732a585cb53ae1f80d2c8d89ed5527ee90abbcd",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "12L": 113,
+            "12R": 293,
+            "11L": 722,
+            "11R": 671,
+            "10R": 1062
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808407&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808401",
+      "date": "2026-06",
+      "xy": [
+        198455.6,
+        534465.2
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        496139.0,
+        1086163.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40950180,126.98253651",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808401&pan=208.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496139.0&urlY=1086163.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40954670,126.98255546",
+      "repeatLocationSHA256": "5a94091128086622a23a17f86127b1212b3e9166526d3e512a62c991ee20781c",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "12L": 472,
+            "12R": 503,
+            "11L": 877,
+            "11R": 792,
+            "10R": 1080
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808401&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 180,
+          "pixelX": {
+            "12L": 691,
+            "12R": 716,
+            "11L": 1170
+          },
+          "additional": true,
+          "url": "https://map.kakao.com/?panoid=1211808401&pan=180&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808188",
+      "date": "2026-06",
+      "xy": [
+        198396.8,
+        534506.8
+      ],
+      "road": "과천대로6나길",
+      "rawXY": [
+        495992.0,
+        1086267.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40990124,126.98186478",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808188&pan=211.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495992.0&urlY=1086267.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40992143,126.98189120",
+      "repeatLocationSHA256": "95e243e5ff4b6b31495e86194c9a81aa0dd101e729ec6cb168ba4045d02ae2bd",
+      "views": [
+        {
+          "pan": 213,
+          "pixelX": {
+            "9R": 862,
+            "9L": 970,
+            "10L": 636,
+            "10R": 619,
+            "11L": 255,
+            "11R": 341
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808188&pan=213&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808415",
+      "date": "2026-06",
+      "xy": [
+        198398.0,
+        534486.0
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        495995.0,
+        1086215.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40970675,126.98192597",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808415&pan=303.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495995.0&urlY=1086215.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40973402,126.98190480",
+      "repeatLocationSHA256": "78c098ec3bdf0ccdec980d6d136e20b97a4b6c018e0f3b9c2baed946402cf725",
+      "views": [
+        {
+          "pan": 169,
+          "pixelX": {
+            "11L": 587,
+            "11R": 659,
+            "12L": 449,
+            "12R": 520,
+            "10L": 1160
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808415&pan=169&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808405",
+      "date": "2026-06",
+      "xy": [
+        198439.6,
+        534459.2
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        496099.0,
+        1086148.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40954125,126.98235795",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808405&pan=297.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496099.0&urlY=1086148.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40949262,126.98237475",
+      "repeatLocationSHA256": "25212245a69544f3de009c474b65f46b32ce521235362dea2123f69512e29c06",
+      "views": [
+        {
+          "pan": 247,
+          "pixelX": {
+            "11L": 619,
+            "11R": 532,
+            "10R": 770,
+            "10L": 871
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808405&pan=247&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        },
+        {
+          "pan": 171,
+          "pixelX": {
+            "12L": 608,
+            "12R": 676
+          },
+          "additional": true,
+          "url": "https://map.kakao.com/?panoid=1211808405&pan=171&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808423",
+      "date": "2026-06",
+      "xy": [
+        198364.8,
+        534508.4
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        495912.0,
+        1086271.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40990716,126.98155045",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808423&pan=305.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495912.0&urlY=1086271.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40993579,126.98152975",
+      "repeatLocationSHA256": "880158692655ad3e59307c14f6ce5507a643f8d158223ba185ea3a3b02466eca",
+      "views": [
+        {
+          "pan": 247,
+          "pixelX": {
+            "9L": 566,
+            "8R": 738,
+            "8L": 836
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808423&pan=247&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808430",
+      "date": "2026-06",
+      "xy": [
+        198333.2,
+        534532.8
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        495833.0,
+        1086332.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.41015752,126.98120322",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808430&pan=305.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495833.0&urlY=1086332.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.41015558,126.98117276",
+      "repeatLocationSHA256": "0a75a49c1d3c21f399da87ff6f492379afd0355d2c8bb2040042f68a55623bf0",
+      "views": [
+        {
+          "pan": 246,
+          "pixelX": {
+            "8L": 572,
+            "8R": 500,
+            "7R": 758,
+            "7L": 855
+          },
+          "additional": false,
+          "url": "https://map.kakao.com/?panoid=1211808430&pan=246&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808403",
+      "date": "2026-06",
+      "xy": [
+        198449.2,
+        534457.6
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        496123.0,
+        1086144.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40941615,126.98247047",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808403&pan=244.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496123.0&urlY=1086144.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40947822,126.98248319",
+      "repeatLocationSHA256": "8406724209dcbe3da2fa939003a12a09301b8534e4744c8ad4bd74a359f067f6",
+      "views": [
+        {
+          "pan": 184,
+          "pixelX": {
+            "12L": 610,
+            "12R": 651
+          },
+          "additional": true,
+          "url": "https://map.kakao.com/?panoid=1211808403&pan=184&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    },
+    {
+      "panoId": "1211808413",
+      "date": "2026-06",
+      "xy": [
+        198406.4,
+        534480.8
+      ],
+      "road": "과천대로6길",
+      "rawXY": [
+        496016.0,
+        1086202.0
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40971160,126.98203876",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808413&pan=303.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496016.0&urlY=1086202.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40968718,126.98199970",
+      "repeatLocationSHA256": "18d4526dfbac2856841af16c27100b32e78b7a5a1b8431fc747e1d31793ee23e",
+      "views": [
+        {
+          "pan": 149,
+          "pixelX": {
+            "12L": 610,
+            "12R": 671,
+            "11L": 784,
+            "11R": 866
+          },
+          "additional": true,
+          "url": "https://map.kakao.com/?panoid=1211808413&pan=149&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "p7MovedM": 0.0,
+    "minIndependentCamerasP8ToP12": 4,
+    "maxLeaveOneOutP8ToP12M": 0.86062,
+    "maxRetainedCameraErrorP8ToP12Deg": 0.81243
+  },
+  "sourceSha256": {
+    "galhyeon-span-fit.json": "9fe6f293587cb4a68ca379e6dfd332e330a5fd146f696c79b9056a97aa617583",
+    "galhyeon-viewpoints.json": "ad4a6524212410cd26169126a8fe33c969d7869b211bfe111472381a86553d25",
+    "galhyeon-baselines.json": "71283663d72fa321b6422b79880e0d7aba2653d4ea52cafd669042c888a83482",
+    "galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+    "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab"
+  },
+  "observationsSourceSha256": "df30096eb42ded43212d245e3dd31c9df465f7f6dee64381bb79c19f4d213a96",
+  "baselineInputSHA256": "71283663d72fa321b6422b79880e0d7aba2653d4ea52cafd669042c888a83482",
+  "repeatedRedirectsSHA256": "63adc9663d77bf59ba39cd34010e823c023d5b16b165d59a9a0ae20157c7d229",
+  "additionalReadings": {
+    "date": "2026-06",
+    "pixelX": {
+      "1211808403": {
+        "184": {
+          "12L": 610,
+          "12R": 651
+        }
+      },
+      "1211808405": {
+        "171": {
+          "12L": 608,
+          "12R": 676
+        }
+      },
+      "1211808413": {
+        "149": {
+          "12L": 610,
+          "12R": 671,
+          "11L": 784,
+          "11R": 866
+        }
+      },
+      "1211808401": {
+        "180": {
+          "12L": 691,
+          "12R": 716,
+          "11L": 1170
+        }
+      }
+    },
+    "note": "추가 판독의 번호 표찰은 읽히지 않았다. 차량이 가리는 8403의 P12-R과 회전 각도별 차이가 큰 8401의 P11-L 두 판독은 해에서 뺐다."
+  },
+  "ambiguousViews": [
+    {
+      "panoId": "1211808442",
+      "date": "2026-06",
+      "pan": 213,
+      "label": "7R",
+      "reason": "기둥 가림 의심. 입력 단계부터 제외해 방위 계산과 영상 열 수 집계에 사용하지 않았다."
+    }
+  ],
+  "unresolvedReadCount": 1,
+  "maximumObservedResidualDeg": 1.54586,
+  "widthReference": {
+    "facility": "715366",
+    "registeredBridgeWidthM": 31.8,
+    "recordedBridgeLengthM": 530,
+    "maxSpanM": 65,
+    "source": "galhyeon-viaduct-sources.json",
+    "explanation": "두 기둥 중심 간 거리는 상판 폭과 다르다. 등간격·등록 폭·도로 경계로 해를 보정하지 않았다."
+  },
+  "limitations": [
+    "P7은 새로운 위치로 옮기지 않았다. P8~P12의 번호는 인접 순서에 맞춘 후보이며 표찰을 모두 식별하지 못했다.",
+    "좌표 표시는 축별 0.4m 간격이며 실제 측위 오차는 미상이다. 화각과 가림, 표면 반사 및 기둥 중심 판독에 따른 불확실성이 있다.",
+    "P12는 관측 지점이 한쪽에 치우친 끝단으로, 방향과 끝 경간 추정에 유의한다. 동쪽 교대 위치와 그 사이의 실제 길이는 미확인이다.",
+    "지형 gridZ는 기준 표고 55m를 뺀 지면 보간값이다. 상판고·기초 깊이·통행 높이는 산출하지 않았다. 하부 보행과 충돌은 별도 검토한다."
+  ]
+}

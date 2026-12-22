@@ -1,0 +1,2265 @@
+{
+  "scope": "실제 GLB의 낮은 유리면과 보행면의 높이 차이. 지면에 가까운 창이나 계단도 포함되므로 출입문 결함 개수로 해석하지 않는다.",
+  "reference": "EPSG:5186 ENU, local metres",
+  "origin": [
+    198450,
+    534750
+  ],
+  "sha256": "a27cb9ad02fc2bff651e4eec4383ee3b9638545113667e505d8b9c27a3040cde",
+  "summary": {
+    "bodies": 371,
+    "withLowGlass": 85,
+    "overHalfM": 53
+  },
+  "buildings": {
+    "B_14331": {
+      "address": "과천대로 36",
+      "glassEdges": 0
+    },
+    "B_13591": {
+      "address": "과천대로 111",
+      "glassEdges": 87,
+      "outsideSurface": 0,
+      "peakM": 2.417,
+      "p90M": 2.29,
+      "overHalfM": 108,
+      "samples": 261,
+      "xy": [
+        -176.503,
+        53.235
+      ]
+    },
+    "B_14091": {
+      "address": "과천대로 112",
+      "glassEdges": 167,
+      "outsideSurface": 0,
+      "peakM": 0.903,
+      "p90M": 0.015,
+      "overHalfM": 3,
+      "samples": 501,
+      "xy": [
+        -97.318,
+        18.756
+      ]
+    },
+    "B_3114": {
+      "address": "과천대로 155",
+      "glassEdges": 8,
+      "outsideSurface": 0,
+      "peakM": 1.155,
+      "p90M": 1.129,
+      "overHalfM": 24,
+      "samples": 24,
+      "xy": [
+        123.34,
+        402.396
+      ]
+    },
+    "B_3113": {
+      "address": "과천대로 157",
+      "glassEdges": 0
+    },
+    "B_3109": {
+      "address": "과천대로 163",
+      "glassEdges": 0
+    },
+    "B_3108": {
+      "address": "과천대로 163",
+      "glassEdges": 0
+    },
+    "B_3112": {
+      "address": "과천대로 165",
+      "glassEdges": 0
+    },
+    "B_3107": {
+      "address": "과천대로 167",
+      "glassEdges": 0
+    },
+    "B_6343": {
+      "address": "삼현로 48",
+      "glassEdges": 0
+    },
+    "B_3554": {
+      "address": "삼현로 53-77",
+      "glassEdges": 0
+    },
+    "B_8144": {
+      "address": "삼현로 53-85",
+      "glassEdges": 0
+    },
+    "B_3553": {
+      "address": "삼현로 53-87",
+      "glassEdges": 0
+    },
+    "B_3552": {
+      "address": "삼현로 53-87",
+      "glassEdges": 10,
+      "outsideSurface": 0,
+      "peakM": 1.169,
+      "p90M": 1.149,
+      "overHalfM": 30,
+      "samples": 30,
+      "xy": [
+        -645.025,
+        430.513
+      ]
+    },
+    "B_3550": {
+      "address": "삼현로 53-107",
+      "glassEdges": 14,
+      "outsideSurface": 0,
+      "peakM": 1.325,
+      "p90M": 1.262,
+      "overHalfM": 42,
+      "samples": 42,
+      "xy": [
+        -842.788,
+        501.184
+      ]
+    },
+    "B_9110": {
+      "address": "삼현로 53-109",
+      "glassEdges": 0
+    },
+    "B_414": {
+      "address": "가일1로 4",
+      "glassEdges": 0
+    },
+    "B_415": {
+      "address": "가일1로 4",
+      "glassEdges": 0
+    },
+    "B_3946": {
+      "address": "가일1로 6",
+      "glassEdges": 0
+    },
+    "B_5662": {
+      "address": "가일1로 8",
+      "glassEdges": 0
+    },
+    "B_3887": {
+      "address": "가일1로 10",
+      "glassEdges": 0
+    },
+    "B_3888": {
+      "address": "가일1로 10",
+      "glassEdges": 0
+    },
+    "B_7650": {
+      "address": "가일1로 10-1",
+      "glassEdges": 0
+    },
+    "B_8311": {
+      "address": "가일1로 12",
+      "glassEdges": 0
+    },
+    "B_3844": {
+      "address": "가일1로 14",
+      "glassEdges": 8,
+      "outsideSurface": 0,
+      "peakM": 0.564,
+      "p90M": 0.561,
+      "overHalfM": 24,
+      "samples": 24,
+      "xy": [
+        -274.831,
+        589.155
+      ]
+    },
+    "B_416": {
+      "address": "가일1로 18",
+      "glassEdges": 0
+    },
+    "B_13971": {
+      "address": "가일1로 21",
+      "glassEdges": 0
+    },
+    "B_417": {
+      "address": "가일1로 22",
+      "glassEdges": 0
+    },
+    "B_429": {
+      "address": "가일1로 23",
+      "glassEdges": 0
+    },
+    "B_418": {
+      "address": "가일1로 24",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 1.491,
+      "p90M": 1.487,
+      "overHalfM": 3,
+      "samples": 3,
+      "xy": [
+        -253.248,
+        700.891
+      ]
+    },
+    "B_419": {
+      "address": "가일1로 26",
+      "glassEdges": 0
+    },
+    "B_3531": {
+      "address": "가일1로 26-8",
+      "glassEdges": 0
+    },
+    "B_3532": {
+      "address": "가일1로 26-10",
+      "glassEdges": 0
+    },
+    "B_10651": {
+      "address": "가일1로 33-1",
+      "glassEdges": 13,
+      "outsideSurface": 0,
+      "peakM": 0.358,
+      "p90M": 0.357,
+      "overHalfM": 0,
+      "samples": 39,
+      "xy": [
+        -374.631,
+        710.002
+      ]
+    },
+    "B_8005": {
+      "address": "가일1로 26-12",
+      "glassEdges": 0
+    },
+    "B_14192": {
+      "address": "가일1로 29",
+      "glassEdges": 0
+    },
+    "B_423": {
+      "address": "가일1로 30",
+      "glassEdges": 0
+    },
+    "B_13951": {
+      "address": "가일1로 32",
+      "glassEdges": 0
+    },
+    "B_428": {
+      "address": "가일1로 33",
+      "glassEdges": 0
+    },
+    "B_10891": {
+      "address": "가일1로 33",
+      "glassEdges": 0
+    },
+    "B_10892": {
+      "address": "가일1로 33",
+      "glassEdges": 0
+    },
+    "B_11460": {
+      "address": "가일1로 34",
+      "glassEdges": 0
+    },
+    "B_431": {
+      "address": "가일1로 35",
+      "glassEdges": 0
+    },
+    "B_432": {
+      "address": "가일1로 35",
+      "glassEdges": 0
+    },
+    "B_434": {
+      "address": "가일1로 37-1",
+      "glassEdges": 0
+    },
+    "B_494": {
+      "address": "가일로 7",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 1.067,
+      "p90M": 1.059,
+      "overHalfM": 3,
+      "samples": 3,
+      "xy": [
+        107.353,
+        439.785
+      ]
+    },
+    "B_447": {
+      "address": "가일로 8",
+      "glassEdges": 0
+    },
+    "B_445": {
+      "address": "가일로 10",
+      "glassEdges": 3,
+      "outsideSurface": 0,
+      "peakM": 0.649,
+      "p90M": 0.649,
+      "overHalfM": 9,
+      "samples": 9,
+      "xy": [
+        102.768,
+        476.171
+      ]
+    },
+    "B_446": {
+      "address": "가일로 10-1",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 0.622,
+      "p90M": 0.621,
+      "overHalfM": 3,
+      "samples": 3,
+      "xy": [
+        85.464,
+        461.27
+      ]
+    },
+    "B_5698": {
+      "address": "가일로 12",
+      "glassEdges": 0
+    },
+    "B_896": {
+      "address": "가일로 14-15",
+      "glassEdges": 0
+    },
+    "B_897": {
+      "address": "가일로 14-20",
+      "glassEdges": 2,
+      "outsideSurface": 0,
+      "peakM": 2.109,
+      "p90M": 2.095,
+      "overHalfM": 6,
+      "samples": 6,
+      "xy": [
+        22.786,
+        545.775
+      ]
+    },
+    "B_7847": {
+      "address": "가일로 14-30",
+      "glassEdges": 0
+    },
+    "B_8804": {
+      "address": "가일로 15-3",
+      "glassEdges": 0
+    },
+    "B_8805": {
+      "address": "가일로 15-3",
+      "glassEdges": 0
+    },
+    "B_3052": {
+      "address": "가일로 15-6",
+      "glassEdges": 0
+    },
+    "B_10191": {
+      "address": "가일로 15-9",
+      "glassEdges": 2,
+      "outsideSurface": 0,
+      "peakM": 0.416,
+      "p90M": 0.413,
+      "overHalfM": 0,
+      "samples": 6,
+      "xy": [
+        4.004,
+        417.656
+      ]
+    },
+    "B_9854": {
+      "address": "가일로 15-17",
+      "glassEdges": 0
+    },
+    "B_9853": {
+      "address": "가일로 15-17",
+      "glassEdges": 0
+    },
+    "B_3051": {
+      "address": "가일로 15-18",
+      "glassEdges": 0
+    },
+    "B_6040": {
+      "address": "가일로 19",
+      "glassEdges": 0
+    },
+    "B_11892": {
+      "address": "가일로 21",
+      "glassEdges": 0
+    },
+    "B_459": {
+      "address": "가일로 22",
+      "glassEdges": 0
+    },
+    "B_3969": {
+      "address": "가일로 23",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 0.283,
+      "p90M": 0.282,
+      "overHalfM": 0,
+      "samples": 3,
+      "xy": [
+        -36.661,
+        481.245
+      ]
+    },
+    "B_458": {
+      "address": "가일로 24",
+      "glassEdges": 0
+    },
+    "B_455": {
+      "address": "가일로 26",
+      "glassEdges": 0
+    },
+    "B_456": {
+      "address": "가일로 26",
+      "glassEdges": 0
+    },
+    "B_461": {
+      "address": "가일로 26-2",
+      "glassEdges": 0
+    },
+    "B_3537": {
+      "address": "가일로 26-13",
+      "glassEdges": 0
+    },
+    "B_8309": {
+      "address": "가일로 26-14",
+      "glassEdges": 0
+    },
+    "B_8308": {
+      "address": "가일로 26-14",
+      "glassEdges": 0
+    },
+    "B_7725": {
+      "address": "가일로 36",
+      "glassEdges": 3,
+      "outsideSurface": 0,
+      "peakM": 0.432,
+      "p90M": 0.43,
+      "overHalfM": 0,
+      "samples": 9,
+      "xy": [
+        -152.53,
+        501.552
+      ]
+    },
+    "B_7726": {
+      "address": "가일로 36-1",
+      "glassEdges": 0
+    },
+    "B_462": {
+      "address": "가일로 38",
+      "glassEdges": 0
+    },
+    "B_466": {
+      "address": "가일로 38-1",
+      "glassEdges": 0
+    },
+    "B_4037": {
+      "address": "가일로 40",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": 0.662,
+      "p90M": 0.648,
+      "overHalfM": 9,
+      "samples": 12,
+      "xy": [
+        -180.076,
+        477.078
+      ]
+    },
+    "B_471": {
+      "address": "가일로 48",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 0.599,
+      "p90M": 0.599,
+      "overHalfM": 3,
+      "samples": 3,
+      "xy": [
+        -227.305,
+        440.735
+      ]
+    },
+    "B_12411": {
+      "address": "가일로 54",
+      "glassEdges": 18,
+      "outsideSurface": 0,
+      "peakM": 0.872,
+      "p90M": 0.828,
+      "overHalfM": 51,
+      "samples": 54,
+      "xy": [
+        -295.036,
+        442.885
+      ]
+    },
+    "B_478": {
+      "address": "가일로 55",
+      "glassEdges": 0
+    },
+    "B_477": {
+      "address": "가일로 55",
+      "glassEdges": 0
+    },
+    "B_472": {
+      "address": "가일로 56",
+      "glassEdges": 0
+    },
+    "B_3034": {
+      "address": "구리안로 131",
+      "glassEdges": 0
+    },
+    "B_8744": {
+      "address": "구리안로 143",
+      "glassEdges": 0
+    },
+    "B_6359": {
+      "address": "구리안로 149",
+      "glassEdges": 0
+    },
+    "B_13811": {
+      "address": "구리안로 174",
+      "glassEdges": 0
+    },
+    "B_1952": {
+      "address": "별양로 12",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": -0.339,
+      "p90M": -0.355,
+      "overHalfM": 0,
+      "samples": 12,
+      "xy": [
+        764.329,
+        722.405
+      ]
+    },
+    "B_866": {
+      "address": "샛말로 31",
+      "glassEdges": 0
+    },
+    "B_867": {
+      "address": "샛말로 33",
+      "glassEdges": 0
+    },
+    "B_868": {
+      "address": "샛말로 35",
+      "glassEdges": 0
+    },
+    "B_869": {
+      "address": "샛말로 35-1",
+      "glassEdges": 0
+    },
+    "B_870": {
+      "address": "샛말로 37",
+      "glassEdges": 0
+    },
+    "B_3414": {
+      "address": "찬우물로 6-5",
+      "glassEdges": 0
+    },
+    "B_11252": {
+      "address": "찬우물로 6-6",
+      "glassEdges": 0
+    },
+    "B_11251": {
+      "address": "찬우물로 6-6",
+      "glassEdges": 0
+    },
+    "B_13471": {
+      "address": "찬우물로 6-12",
+      "glassEdges": 0
+    },
+    "B_3053": {
+      "address": "찬우물로 8",
+      "glassEdges": 0
+    },
+    "B_3058": {
+      "address": "찬우물로 14",
+      "glassEdges": 0
+    },
+    "B_3057": {
+      "address": "찬우물로 15",
+      "glassEdges": 0
+    },
+    "B_3081": {
+      "address": "찬우물로 21",
+      "glassEdges": 0
+    },
+    "B_3085": {
+      "address": "찬우물로 21-5",
+      "glassEdges": 0
+    },
+    "B_3086": {
+      "address": "찬우물로 21-11",
+      "glassEdges": 0
+    },
+    "B_3082": {
+      "address": "찬우물로 22-21",
+      "glassEdges": 0
+    },
+    "B_3062": {
+      "address": "찬우물로 24",
+      "glassEdges": 0
+    },
+    "B_8484": {
+      "address": "찬우물로 24-3",
+      "glassEdges": 0
+    },
+    "B_3418": {
+      "address": "찬우물로 24-4",
+      "glassEdges": 0
+    },
+    "B_3066": {
+      "address": "찬우물로 24-5",
+      "glassEdges": 0
+    },
+    "B_11931": {
+      "address": "찬우물로 24-6",
+      "glassEdges": 0
+    },
+    "B_11533": {
+      "address": "찬우물로 24-7",
+      "glassEdges": 0
+    },
+    "B_11651": {
+      "address": "찬우물로 24-8",
+      "glassEdges": 0
+    },
+    "B_3417": {
+      "address": "찬우물로 24-10",
+      "glassEdges": 0
+    },
+    "B_3419": {
+      "address": "찬우물로 24-11",
+      "glassEdges": 0
+    },
+    "B_3416": {
+      "address": "찬우물로 24-12",
+      "glassEdges": 0
+    },
+    "B_3415": {
+      "address": "찬우물로 24-13",
+      "glassEdges": 0
+    },
+    "B_3076": {
+      "address": "찬우물로 26",
+      "glassEdges": 0
+    },
+    "B_8125": {
+      "address": "찬우물로 26-1",
+      "glassEdges": 0
+    },
+    "B_8124": {
+      "address": "찬우물로 26-1",
+      "glassEdges": 0
+    },
+    "B_12116": {
+      "address": "찬우물로 26-1",
+      "glassEdges": 0
+    },
+    "B_8127": {
+      "address": "찬우물로 26-2",
+      "glassEdges": 0
+    },
+    "B_8126": {
+      "address": "찬우물로 26-2",
+      "glassEdges": 0
+    },
+    "B_12115": {
+      "address": "찬우물로 26-2",
+      "glassEdges": 0
+    },
+    "B_8128": {
+      "address": "찬우물로 26-2",
+      "glassEdges": 0
+    },
+    "B_3074": {
+      "address": "찬우물로 28",
+      "glassEdges": 0
+    },
+    "B_5595": {
+      "address": "찬우물로 28",
+      "glassEdges": 0
+    },
+    "B_7564": {
+      "address": "찬우물로 30",
+      "glassEdges": 0
+    },
+    "B_7607": {
+      "address": "찬우물로 30-1",
+      "glassEdges": 0
+    },
+    "B_11052": {
+      "address": "찬우물로 34",
+      "glassEdges": 0
+    },
+    "B_11051": {
+      "address": "찬우물로 36",
+      "glassEdges": 14,
+      "outsideSurface": 0,
+      "peakM": 0.814,
+      "p90M": 0.813,
+      "overHalfM": 42,
+      "samples": 42,
+      "xy": [
+        146.185,
+        460.232
+      ]
+    },
+    "B_3171": {
+      "address": "중앙로 24",
+      "glassEdges": 62,
+      "outsideSurface": 0,
+      "peakM": 0.738,
+      "p90M": 0.68,
+      "overHalfM": 75,
+      "samples": 186,
+      "xy": [
+        609.661,
+        752.326
+      ]
+    },
+    "B_11933": {
+      "address": "과천대로12가길 33",
+      "glassEdges": 0
+    },
+    "B_11936": {
+      "address": "과천대로12가길 33",
+      "glassEdges": 0
+    },
+    "B_11934": {
+      "address": "과천대로12가길 33",
+      "glassEdges": 0
+    },
+    "B_11935": {
+      "address": "과천대로12가길 33",
+      "glassEdges": 0
+    },
+    "B_11932": {
+      "address": "과천대로12가길 39",
+      "glassEdges": 0
+    },
+    "B_13172": {
+      "address": "과천대로12길 51",
+      "glassEdges": 0
+    },
+    "B_13671": {
+      "address": "과천대로12길 55",
+      "glassEdges": 0
+    },
+    "B_12458": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12459": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12462": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12463": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12461": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12457": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12460": {
+      "address": "과천대로12길 86",
+      "glassEdges": 0
+    },
+    "B_12307": {
+      "address": "과천대로12길 110",
+      "glassEdges": 113,
+      "outsideSurface": 0,
+      "peakM": 0.587,
+      "p90M": 0.462,
+      "overHalfM": 3,
+      "samples": 339,
+      "xy": [
+        748.159,
+        299.112
+      ]
+    },
+    "B_12394": {
+      "address": "과천대로12길 117",
+      "glassEdges": 76,
+      "outsideSurface": 0,
+      "peakM": 0.489,
+      "p90M": 0.456,
+      "overHalfM": 0,
+      "samples": 228,
+      "xy": [
+        727.598,
+        470.332
+      ]
+    },
+    "B_12393": {
+      "address": "과천대로12길 117",
+      "glassEdges": 86,
+      "outsideSurface": 0,
+      "peakM": 0.465,
+      "p90M": 0.435,
+      "overHalfM": 0,
+      "samples": 258,
+      "xy": [
+        721.317,
+        447.697
+      ]
+    },
+    "B_12397": {
+      "address": "과천대로12길 117",
+      "glassEdges": 93,
+      "outsideSurface": 0,
+      "peakM": 0.415,
+      "p90M": 0.348,
+      "overHalfM": 0,
+      "samples": 279,
+      "xy": [
+        682.946,
+        389.25
+      ]
+    },
+    "B_12392": {
+      "address": "과천대로12길 117",
+      "glassEdges": 80,
+      "outsideSurface": 0,
+      "peakM": 0.605,
+      "p90M": 0.564,
+      "overHalfM": 102,
+      "samples": 240,
+      "xy": [
+        749.504,
+        392.071
+      ]
+    },
+    "B_12401": {
+      "address": "과천대로12길 117",
+      "glassEdges": 29,
+      "outsideSurface": 0,
+      "peakM": 0.367,
+      "p90M": 0.266,
+      "overHalfM": 0,
+      "samples": 87,
+      "xy": [
+        687.205,
+        454.605
+      ]
+    },
+    "B_12398": {
+      "address": "과천대로12길 117",
+      "glassEdges": 31,
+      "outsideSurface": 0,
+      "peakM": 0.141,
+      "p90M": 0.137,
+      "overHalfM": 0,
+      "samples": 93,
+      "xy": [
+        673.401,
+        563.781
+      ]
+    },
+    "B_12396": {
+      "address": "과천대로12길 117",
+      "glassEdges": 88,
+      "outsideSurface": 0,
+      "peakM": 0.537,
+      "p90M": 0.476,
+      "overHalfM": 24,
+      "samples": 264,
+      "xy": [
+        730.677,
+        571.187
+      ]
+    },
+    "B_12400": {
+      "address": "과천대로12길 117",
+      "glassEdges": 31,
+      "outsideSurface": 0,
+      "peakM": 0.392,
+      "p90M": 0.358,
+      "overHalfM": 0,
+      "samples": 93,
+      "xy": [
+        687.018,
+        498.019
+      ]
+    },
+    "B_12395": {
+      "address": "과천대로12길 117",
+      "glassEdges": 92,
+      "outsideSurface": 0,
+      "peakM": 0.648,
+      "p90M": 0.59,
+      "overHalfM": 74,
+      "samples": 276,
+      "xy": [
+        734.226,
+        533.426
+      ]
+    },
+    "B_12399": {
+      "address": "과천대로12길 117",
+      "glassEdges": 29,
+      "outsideSurface": 0,
+      "peakM": 0.236,
+      "p90M": 0.224,
+      "overHalfM": 0,
+      "samples": 87,
+      "xy": [
+        687.357,
+        541.805
+      ]
+    },
+    "B_13192": {
+      "address": "과천대로12길 140",
+      "glassEdges": 136,
+      "outsideSurface": 0,
+      "peakM": 0.571,
+      "p90M": 0.46,
+      "overHalfM": 30,
+      "samples": 408,
+      "xy": [
+        680.553,
+        261.125
+      ]
+    },
+    "B_11411": {
+      "address": "과천대로8가길 12",
+      "glassEdges": 8,
+      "outsideSurface": 0,
+      "peakM": 1.812,
+      "p90M": 1.81,
+      "overHalfM": 24,
+      "samples": 24,
+      "xy": [
+        473.14,
+        -46.641
+      ]
+    },
+    "B_11751": {
+      "address": "과천대로8가길 20",
+      "glassEdges": 0
+    },
+    "B_10820": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_10818": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_10819": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_10814": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_10817": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_10821": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_10822": {
+      "address": "과천대로8길 15",
+      "glassEdges": 0
+    },
+    "B_11696": {
+      "address": "과천대로8길 35",
+      "glassEdges": 8,
+      "outsideSurface": 0,
+      "peakM": 0.843,
+      "p90M": 0.832,
+      "overHalfM": 19,
+      "samples": 24,
+      "xy": [
+        326.342,
+        -31.773
+      ]
+    },
+    "B_11691": {
+      "address": "과천대로8길 35",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": 0.597,
+      "p90M": 0.596,
+      "overHalfM": 12,
+      "samples": 12,
+      "xy": [
+        390.385,
+        75.942
+      ]
+    },
+    "B_11694": {
+      "address": "과천대로8길 35",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": 0.487,
+      "p90M": 0.469,
+      "overHalfM": 0,
+      "samples": 12,
+      "xy": [
+        181.753,
+        54.575
+      ]
+    },
+    "B_11695": {
+      "address": "과천대로8길 35",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": 0.429,
+      "p90M": 0.422,
+      "overHalfM": 0,
+      "samples": 12,
+      "xy": [
+        210.381,
+        3.361
+      ]
+    },
+    "B_11692": {
+      "address": "과천대로8길 35",
+      "glassEdges": 0
+    },
+    "B_11693": {
+      "address": "과천대로8길 35",
+      "glassEdges": 0
+    },
+    "B_11453": {
+      "address": "과천대로8길 65",
+      "glassEdges": 0
+    },
+    "B_11455": {
+      "address": "과천대로8길 65",
+      "glassEdges": 0
+    },
+    "B_11452": {
+      "address": "과천대로8길 65",
+      "glassEdges": 0
+    },
+    "B_11456": {
+      "address": "과천대로8길 65",
+      "glassEdges": 0
+    },
+    "B_11454": {
+      "address": "과천대로8길 65",
+      "glassEdges": 0
+    },
+    "B_11956": {
+      "address": "과천대로8길 68",
+      "glassEdges": 0
+    },
+    "B_11955": {
+      "address": "과천대로8길 68",
+      "glassEdges": 20,
+      "outsideSurface": 0,
+      "peakM": 0.671,
+      "p90M": 0.646,
+      "overHalfM": 52,
+      "samples": 60,
+      "xy": [
+        453.967,
+        -232.113
+      ]
+    },
+    "B_11960": {
+      "address": "과천대로8길 68",
+      "glassEdges": 18,
+      "outsideSurface": 0,
+      "peakM": 0.836,
+      "p90M": 0.819,
+      "overHalfM": 48,
+      "samples": 54,
+      "xy": [
+        366.43,
+        -163.534
+      ]
+    },
+    "B_11954": {
+      "address": "과천대로8길 68",
+      "glassEdges": 0
+    },
+    "B_11958": {
+      "address": "과천대로8길 68",
+      "glassEdges": 0
+    },
+    "B_11957": {
+      "address": "과천대로8길 68",
+      "glassEdges": 0
+    },
+    "B_11959": {
+      "address": "과천대로8길 68",
+      "glassEdges": 25,
+      "outsideSurface": 0,
+      "peakM": 0.737,
+      "p90M": 0.706,
+      "overHalfM": 63,
+      "samples": 75,
+      "xy": [
+        437.127,
+        -186.5
+      ]
+    },
+    "B_13031": {
+      "address": "과천대로8길 68",
+      "glassEdges": 41,
+      "outsideSurface": 0,
+      "peakM": 1.537,
+      "p90M": 1.394,
+      "overHalfM": 104,
+      "samples": 123,
+      "xy": [
+        392.456,
+        -210.833
+      ]
+    },
+    "B_13052": {
+      "address": "과천대로7다길 8",
+      "glassEdges": 11,
+      "outsideSurface": 0,
+      "peakM": 0.501,
+      "p90M": 0.491,
+      "overHalfM": 1,
+      "samples": 33,
+      "xy": [
+        -225.211,
+        367.919
+      ]
+    },
+    "B_12371": {
+      "address": "과천대로7다길 12",
+      "glassEdges": 0
+    },
+    "B_14131": {
+      "address": "과천대로7다길 16",
+      "glassEdges": 0
+    },
+    "B_14212": {
+      "address": "과천대로7다길 18",
+      "glassEdges": 0
+    },
+    "B_12811": {
+      "address": "과천대로7다길 52",
+      "glassEdges": 110,
+      "outsideSurface": 0,
+      "peakM": 0.838,
+      "p90M": 0.822,
+      "overHalfM": 271,
+      "samples": 330,
+      "xy": [
+        -405.274,
+        413.92
+      ]
+    },
+    "B_12832": {
+      "address": "과천대로7다길 60",
+      "glassEdges": 105,
+      "outsideSurface": 0,
+      "peakM": 1.116,
+      "p90M": 1.074,
+      "overHalfM": 247,
+      "samples": 315,
+      "xy": [
+        -434.878,
+        426.226
+      ]
+    },
+    "B_12851": {
+      "address": "과천대로7나길 9",
+      "glassEdges": 35,
+      "outsideSurface": 0,
+      "peakM": 0.827,
+      "p90M": 0.733,
+      "overHalfM": 78,
+      "samples": 105,
+      "xy": [
+        -403.747,
+        326.455
+      ]
+    },
+    "B_11871": {
+      "address": "과천대로7나길 18",
+      "glassEdges": 14,
+      "outsideSurface": 0,
+      "peakM": 0.321,
+      "p90M": 0.297,
+      "overHalfM": 0,
+      "samples": 42,
+      "xy": [
+        -328.546,
+        377.508
+      ]
+    },
+    "B_11211": {
+      "address": "과천대로2길 48",
+      "glassEdges": 164,
+      "outsideSurface": 0,
+      "peakM": 2.5,
+      "p90M": 1.989,
+      "overHalfM": 479,
+      "samples": 492,
+      "xy": [
+        65.433,
+        -614.869
+      ]
+    },
+    "B_13054": {
+      "address": "과천대로7나길 20",
+      "glassEdges": 10,
+      "outsideSurface": 0,
+      "peakM": 0.34,
+      "p90M": 0.337,
+      "overHalfM": 0,
+      "samples": 30,
+      "xy": [
+        -314.883,
+        373.068
+      ]
+    },
+    "B_12151": {
+      "address": "과천대로7나길 25",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": -0.02,
+      "p90M": -0.02,
+      "overHalfM": 0,
+      "samples": 3,
+      "xy": [
+        -342.238,
+        467.656
+      ]
+    },
+    "B_13454": {
+      "address": "과천대로7나길 33",
+      "glassEdges": 71,
+      "outsideSurface": 0,
+      "peakM": 0.916,
+      "p90M": 0.808,
+      "overHalfM": 116,
+      "samples": 213,
+      "xy": [
+        -385.833,
+        464.392
+      ]
+    },
+    "B_12873": {
+      "address": "과천대로7나길 34",
+      "glassEdges": 182,
+      "outsideSurface": 0,
+      "peakM": 0.644,
+      "p90M": 0.531,
+      "overHalfM": 81,
+      "samples": 546,
+      "xy": [
+        -347.38,
+        556.597
+      ]
+    },
+    "B_12651": {
+      "address": "과천대로7나길 37",
+      "glassEdges": 51,
+      "outsideSurface": 0,
+      "peakM": 1.084,
+      "p90M": 0.995,
+      "overHalfM": 142,
+      "samples": 153,
+      "xy": [
+        -421.076,
+        467.081
+      ]
+    },
+    "B_12091": {
+      "address": "과천대로7나길 48",
+      "glassEdges": 0
+    },
+    "B_12971": {
+      "address": "과천대로7나길 56-19",
+      "glassEdges": 167,
+      "outsideSurface": 0,
+      "peakM": 1.486,
+      "p90M": 1.362,
+      "overHalfM": 316,
+      "samples": 501,
+      "xy": [
+        -596.793,
+        683.193
+      ]
+    },
+    "B_12292": {
+      "address": "과천대로7나길 60",
+      "glassEdges": 694,
+      "outsideSurface": 534,
+      "peakM": 1.774,
+      "p90M": 1.642,
+      "overHalfM": 1333,
+      "samples": 1548,
+      "xy": [
+        -597.519,
+        584.192
+      ]
+    },
+    "B_12251": {
+      "address": "과천대로7가길 20",
+      "glassEdges": 203,
+      "outsideSurface": 0,
+      "peakM": 0.366,
+      "p90M": 0.273,
+      "overHalfM": 0,
+      "samples": 609,
+      "xy": [
+        -111.067,
+        198.461
+      ]
+    },
+    "B_12252": {
+      "address": "과천대로7길 12",
+      "glassEdges": 190,
+      "outsideSurface": 0,
+      "peakM": 0.433,
+      "p90M": 0.279,
+      "overHalfM": 0,
+      "samples": 570,
+      "xy": [
+        -197.973,
+        173.95
+      ]
+    },
+    "B_11272": {
+      "address": "과천대로7길 20",
+      "glassEdges": 207,
+      "outsideSurface": 0,
+      "peakM": 0.892,
+      "p90M": 0.785,
+      "overHalfM": 360,
+      "samples": 621,
+      "xy": [
+        -317.282,
+        213.217
+      ]
+    },
+    "B_11552": {
+      "address": "과천대로7길 33",
+      "glassEdges": 0
+    },
+    "B_11551": {
+      "address": "과천대로7길 33",
+      "glassEdges": 0
+    },
+    "B_11711": {
+      "address": "과천대로7길 38",
+      "glassEdges": 163,
+      "outsideSurface": 0,
+      "peakM": 1.226,
+      "p90M": 1.099,
+      "overHalfM": 467,
+      "samples": 489,
+      "xy": [
+        -373.654,
+        249.367
+      ]
+    },
+    "B_12551": {
+      "address": "과천대로7길 46",
+      "glassEdges": 69,
+      "outsideSurface": 0,
+      "peakM": 1.391,
+      "p90M": 0.929,
+      "overHalfM": 168,
+      "samples": 207,
+      "xy": [
+        -439.499,
+        315.548
+      ]
+    },
+    "B_11853": {
+      "address": "과천대로7길 65",
+      "glassEdges": 292,
+      "outsideSurface": 0,
+      "peakM": 0.974,
+      "p90M": 0.806,
+      "overHalfM": 692,
+      "samples": 876,
+      "xy": [
+        -541.077,
+        446.352
+      ]
+    },
+    "B_12732": {
+      "address": "과천대로7길 68",
+      "glassEdges": 87,
+      "outsideSurface": 0,
+      "peakM": 0.877,
+      "p90M": 0.749,
+      "overHalfM": 117,
+      "samples": 261,
+      "xy": [
+        -459.148,
+        478.821
+      ]
+    },
+    "B_12412": {
+      "address": "과천대로7길 74",
+      "glassEdges": 424,
+      "outsideSurface": 0,
+      "peakM": 1.544,
+      "p90M": 1.208,
+      "overHalfM": 1085,
+      "samples": 1272,
+      "xy": [
+        -406.506,
+        534.21
+      ]
+    },
+    "B_14011": {
+      "address": "과천대로7길 85",
+      "glassEdges": 149,
+      "outsideSurface": 0,
+      "peakM": 1.225,
+      "p90M": 1.118,
+      "overHalfM": 368,
+      "samples": 447,
+      "xy": [
+        -509.577,
+        683.281
+      ]
+    },
+    "B_13072": {
+      "address": "과천대로6가길 22",
+      "glassEdges": 0
+    },
+    "B_14351": {
+      "address": "과천대로6가길 39",
+      "glassEdges": 0
+    },
+    "B_12211": {
+      "address": "과천대로6가길 52",
+      "glassEdges": 0
+    },
+    "B_13215": {
+      "address": "과천대로6길 52",
+      "glassEdges": 0
+    },
+    "B_13032": {
+      "address": "과천대로6길 74",
+      "glassEdges": 9,
+      "outsideSurface": 0,
+      "peakM": 0.419,
+      "p90M": 0.409,
+      "overHalfM": 0,
+      "samples": 27,
+      "xy": [
+        72.143,
+        -181.163
+      ]
+    },
+    "B_12891": {
+      "address": "과천대로6길 75",
+      "glassEdges": 2,
+      "outsideSurface": 0,
+      "peakM": 0.625,
+      "p90M": 0.622,
+      "overHalfM": 5,
+      "samples": 6,
+      "xy": [
+        52.547,
+        -184.37
+      ]
+    },
+    "B_13171": {
+      "address": "과천대로5길 6",
+      "glassEdges": 0
+    },
+    "B_14092": {
+      "address": "과천대로5길 24",
+      "glassEdges": 251,
+      "outsideSurface": 0,
+      "peakM": 0.193,
+      "p90M": 0.015,
+      "overHalfM": 0,
+      "samples": 753,
+      "xy": [
+        -212.612,
+        0.407
+      ]
+    },
+    "B_11671": {
+      "address": "과천대로2길 6",
+      "glassEdges": 0
+    },
+    "B_12691": {
+      "address": "과천대로2길 7",
+      "glassEdges": 0
+    },
+    "B_12674": {
+      "address": "과천대로2길 11",
+      "glassEdges": 0
+    },
+    "B_12676": {
+      "address": "과천대로2길 11",
+      "glassEdges": 0
+    },
+    "B_12672": {
+      "address": "과천대로2길 11",
+      "glassEdges": 0
+    },
+    "B_10873": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_12675": {
+      "address": "과천대로2길 11",
+      "glassEdges": 0
+    },
+    "B_12673": {
+      "address": "과천대로2길 11",
+      "glassEdges": 0
+    },
+    "B_11831": {
+      "address": "과천대로2길 12",
+      "glassEdges": 0
+    },
+    "B_10879": {
+      "address": "과천대로2길 30",
+      "glassEdges": 18,
+      "outsideSurface": 0,
+      "peakM": 0.722,
+      "p90M": 0.661,
+      "overHalfM": 38,
+      "samples": 54,
+      "xy": [
+        -63.612,
+        -574.287
+      ]
+    },
+    "B_10876": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_10877": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_10872": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_10875": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_10874": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_10878": {
+      "address": "과천대로2길 34",
+      "glassEdges": 0
+    },
+    "B_12454": {
+      "address": "과천대로2길 37",
+      "glassEdges": 0
+    },
+    "B_12092": {
+      "address": "과천대로2길 54",
+      "glassEdges": 0
+    },
+    "B_11953": {
+      "address": "과천대로2길 102",
+      "glassEdges": 0
+    },
+    "B_12095": {
+      "address": "과천대로1길 11",
+      "glassEdges": 0
+    },
+    "B_12363": {
+      "address": "과천대로1길 15",
+      "glassEdges": 0
+    },
+    "B_12361": {
+      "address": "과천대로1길 15",
+      "glassEdges": 0
+    },
+    "B_12362": {
+      "address": "과천대로1길 15",
+      "glassEdges": 0
+    },
+    "B_12366": {
+      "address": "과천대로1길 15",
+      "glassEdges": 0
+    },
+    "B_12365": {
+      "address": "과천대로1길 15",
+      "glassEdges": 0
+    },
+    "B_12364": {
+      "address": "과천대로1길 15",
+      "glassEdges": 0
+    },
+    "B_898": {
+      "address": "김영철길 6",
+      "glassEdges": 0
+    },
+    "B_899": {
+      "address": "김영철길 12",
+      "glassEdges": 0
+    },
+    "B_13051": {
+      "address": "김영철길 19",
+      "glassEdges": 0
+    },
+    "B_14234": {
+      "address": "과천대로6나길 131",
+      "glassEdges": 0
+    },
+    "B_12071": {
+      "address": "과천대로12다길 3",
+      "glassEdges": 0
+    },
+    "B_13274": {
+      "address": "과천대로12다길 6",
+      "glassEdges": 0
+    },
+    "B_13131": {
+      "address": "과천대로12다길 7",
+      "glassEdges": 0
+    },
+    "B_14031": {
+      "address": "과천대로12다길 11",
+      "glassEdges": 0
+    },
+    "B_13531": {
+      "address": "과천대로12다길 16",
+      "glassEdges": 0
+    },
+    "B_13431": {
+      "address": "과천대로12다길 19",
+      "glassEdges": 0
+    },
+    "B_13611": {
+      "address": "과천대로12다길 23",
+      "glassEdges": 2,
+      "outsideSurface": 0,
+      "peakM": 0.724,
+      "p90M": 0.723,
+      "overHalfM": 6,
+      "samples": 6,
+      "xy": [
+        410.0,
+        367.08
+      ]
+    },
+    "B_14034": {
+      "address": "과천대로12나길 9",
+      "glassEdges": 0
+    },
+    "B_12235": {
+      "address": "과천대로12나길 11",
+      "glassEdges": 0
+    },
+    "B_13291": {
+      "address": "과천대로7바길 4",
+      "glassEdges": 10,
+      "outsideSurface": 0,
+      "peakM": 0.795,
+      "p90M": 0.758,
+      "overHalfM": 16,
+      "samples": 30,
+      "xy": [
+        -73.769,
+        298.917
+      ]
+    },
+    "B_13331": {
+      "address": "과천대로7바길 5",
+      "glassEdges": 0
+    },
+    "B_13816": {
+      "address": "과천대로7바길 7",
+      "glassEdges": 0
+    },
+    "B_12357": {
+      "address": "과천대로7바길 8",
+      "glassEdges": 0
+    },
+    "B_13511": {
+      "address": "과천대로7바길 12",
+      "glassEdges": 0
+    },
+    "B_13333": {
+      "address": "과천대로7바길 19",
+      "glassEdges": 0
+    },
+    "B_12233": {
+      "address": "과천대로7마길 3",
+      "glassEdges": 7,
+      "outsideSurface": 0,
+      "peakM": 0.2,
+      "p90M": 0.199,
+      "overHalfM": 0,
+      "samples": 21,
+      "xy": [
+        -131.798,
+        323.535
+      ]
+    },
+    "B_12511": {
+      "address": "과천대로7마길 5",
+      "glassEdges": 0
+    },
+    "B_13251": {
+      "address": "과천대로7마길 6",
+      "glassEdges": 0
+    },
+    "B_12916": {
+      "address": "과천대로7마길 7",
+      "glassEdges": 0
+    },
+    "B_14093": {
+      "address": "과천대로7마길 8",
+      "glassEdges": 0
+    },
+    "B_12058": {
+      "address": "과천대로7마길 10",
+      "glassEdges": 0
+    },
+    "B_13711": {
+      "address": "과천대로7마길 14",
+      "glassEdges": 0
+    },
+    "B_13691": {
+      "address": "과천대로7마길 17",
+      "glassEdges": 6,
+      "outsideSurface": 0,
+      "peakM": 0.231,
+      "p90M": 0.228,
+      "overHalfM": 0,
+      "samples": 18,
+      "xy": [
+        -106.602,
+        392.068
+      ]
+    },
+    "B_13273": {
+      "address": "과천대로7마길 19",
+      "glassEdges": 0
+    },
+    "B_12812": {
+      "address": "과천대로7마길 22",
+      "glassEdges": 0
+    },
+    "B_13831": {
+      "address": "과천대로7마길 25",
+      "glassEdges": 13,
+      "outsideSurface": 0,
+      "peakM": 0.488,
+      "p90M": 0.471,
+      "overHalfM": 0,
+      "samples": 39,
+      "xy": [
+        -109.962,
+        429.511
+      ]
+    },
+    "B_12298": {
+      "address": "과천대로7마길 27",
+      "glassEdges": 0
+    },
+    "B_12831": {
+      "address": "과천대로7마길 29",
+      "glassEdges": 0
+    },
+    "B_13073": {
+      "address": "과천대로7마길 30",
+      "glassEdges": 0
+    },
+    "B_13152": {
+      "address": "과천대로7마길 31",
+      "glassEdges": 0
+    },
+    "B_12813": {
+      "address": "과천대로7마길 34",
+      "glassEdges": 0
+    },
+    "B_13752": {
+      "address": "과천대로7마길 35",
+      "glassEdges": 0
+    },
+    "B_12631": {
+      "address": "과천대로7마길 37",
+      "glassEdges": 0
+    },
+    "B_13817": {
+      "address": "과천대로7마길 40",
+      "glassEdges": 0
+    },
+    "B_12952": {
+      "address": "과천대로7마길 42",
+      "glassEdges": 0
+    },
+    "B_13731": {
+      "address": "과천대로7라길 15",
+      "glassEdges": 0
+    },
+    "B_13231": {
+      "address": "과천대로7라길 25",
+      "glassEdges": 0
+    },
+    "B_12751": {
+      "address": "과천대로7라길 27-6",
+      "glassEdges": 0
+    },
+    "B_12533": {
+      "address": "과천대로7라길 27-8",
+      "glassEdges": 0
+    },
+    "B_12531": {
+      "address": "과천대로7라길 27-9",
+      "glassEdges": 0
+    },
+    "B_12913": {
+      "address": "과천대로7라길 43",
+      "glassEdges": 0
+    },
+    "B_12031": {
+      "address": "과천대로7라길 47",
+      "glassEdges": 0
+    },
+    "B_13672": {
+      "address": "과천대로7라길 55",
+      "glassEdges": 0
+    },
+    "B_13753": {
+      "address": "과천대로7라길 74",
+      "glassEdges": 0
+    },
+    "B_12358": {
+      "address": "과천대로7라길 76",
+      "glassEdges": 0
+    },
+    "B_14334": {
+      "address": "과천대로6바길 4",
+      "glassEdges": 0
+    },
+    "B_12871": {
+      "address": "과천대로6바길 55",
+      "glassEdges": 0
+    },
+    "B_12059": {
+      "address": "과천대로6바길 59",
+      "glassEdges": 0
+    },
+    "B_14191": {
+      "address": "과천대로6바길 87",
+      "glassEdges": 0
+    },
+    "B_13314": {
+      "address": "과천대로6바길 95",
+      "glassEdges": 0
+    },
+    "B_14051": {
+      "address": "과천대로6마길 5",
+      "glassEdges": 0
+    },
+    "B_12591": {
+      "address": "과천대로6마길 8",
+      "glassEdges": 0
+    },
+    "B_12456": {
+      "address": "과천대로6마길 9",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 0.145,
+      "p90M": 0.142,
+      "overHalfM": 0,
+      "samples": 3,
+      "xy": [
+        80.848,
+        -85.391
+      ]
+    },
+    "B_13011": {
+      "address": "과천대로6마길 12",
+      "glassEdges": 0
+    },
+    "B_12915": {
+      "address": "과천대로6마길 18",
+      "glassEdges": 2,
+      "outsideSurface": 0,
+      "peakM": 0.255,
+      "p90M": 0.222,
+      "overHalfM": 0,
+      "samples": 6,
+      "xy": [
+        106.257,
+        -116.024
+      ]
+    },
+    "B_14353": {
+      "address": "과천대로6마길 20",
+      "glassEdges": 0
+    },
+    "B_13053": {
+      "address": "과천대로6마길 26",
+      "glassEdges": 0
+    },
+    "B_14232": {
+      "address": "과천대로6마길 28",
+      "glassEdges": 0
+    },
+    "B_13512": {
+      "address": "과천대로6마길 30",
+      "glassEdges": 0
+    },
+    "B_13277": {
+      "address": "과천대로6마길 31",
+      "glassEdges": 0
+    },
+    "B_12611": {
+      "address": "과천대로6마길 38",
+      "glassEdges": 0
+    },
+    "B_12253": {
+      "address": "과천대로6마길 40",
+      "glassEdges": 0
+    },
+    "B_12453": {
+      "address": "과천대로6마길 42",
+      "glassEdges": 0
+    },
+    "B_12491": {
+      "address": "과천대로6마길 50",
+      "glassEdges": 0
+    },
+    "B_14151": {
+      "address": "과천대로6마길 53",
+      "glassEdges": 0
+    },
+    "B_13173": {
+      "address": "과천대로6라길 3",
+      "glassEdges": 6,
+      "outsideSurface": 0,
+      "peakM": 0.829,
+      "p90M": 0.822,
+      "overHalfM": 18,
+      "samples": 18,
+      "xy": [
+        7.909,
+        -163.783
+      ]
+    },
+    "B_13733": {
+      "address": "과천대로6라길 5",
+      "glassEdges": 0
+    },
+    "B_12171": {
+      "address": "과천대로6라길 6",
+      "glassEdges": 0
+    },
+    "B_12731": {
+      "address": "과천대로6라길 9",
+      "glassEdges": 0
+    },
+    "B_14112": {
+      "address": "과천대로6라길 10",
+      "glassEdges": 0
+    },
+    "B_12367": {
+      "address": "과천대로6라길 18",
+      "glassEdges": 0
+    },
+    "B_13732": {
+      "address": "과천대로6라길 19",
+      "glassEdges": 0
+    },
+    "B_12711": {
+      "address": "과천대로6라길 21",
+      "glassEdges": 0
+    },
+    "B_13851": {
+      "address": "과천대로6라길 23",
+      "glassEdges": 9,
+      "outsideSurface": 0,
+      "peakM": 0.576,
+      "p90M": 0.569,
+      "overHalfM": 23,
+      "samples": 27,
+      "xy": [
+        114.369,
+        -220.091
+      ]
+    },
+    "B_13673": {
+      "address": "과천대로6라길 26",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": 0.322,
+      "p90M": 0.318,
+      "overHalfM": 0,
+      "samples": 12,
+      "xy": [
+        77.367,
+        -228.309
+      ]
+    },
+    "B_14033": {
+      "address": "과천대로6라길 27",
+      "glassEdges": 0
+    },
+    "B_13174": {
+      "address": "과천대로6라길 33",
+      "glassEdges": 0
+    },
+    "B_12192": {
+      "address": "과천대로6라길 34",
+      "glassEdges": 0
+    },
+    "B_12191": {
+      "address": "과천대로6라길 35",
+      "glassEdges": 0
+    },
+    "B_13312": {
+      "address": "과천대로6라길 38",
+      "glassEdges": 0
+    },
+    "B_13272": {
+      "address": "과천대로6라길 46",
+      "glassEdges": 0
+    },
+    "B_12677": {
+      "address": "과천대로6다길 5",
+      "glassEdges": 0
+    },
+    "B_13334": {
+      "address": "과천대로6다길 11",
+      "glassEdges": 0
+    },
+    "B_12299": {
+      "address": "과천대로6다길 17",
+      "glassEdges": 0
+    },
+    "B_12692": {
+      "address": "과천대로6다길 18",
+      "glassEdges": 0
+    },
+    "B_14271": {
+      "address": "과천대로6다길 25",
+      "glassEdges": 0
+    },
+    "B_12451": {
+      "address": "과천대로6다길 39",
+      "glassEdges": 0
+    },
+    "B_12912": {
+      "address": "과천대로6다길 41",
+      "glassEdges": 0
+    },
+    "B_14251": {
+      "address": "과천대로6다길 46",
+      "glassEdges": 0
+    },
+    "B_13551": {
+      "address": "과천대로6다길 49",
+      "glassEdges": 0
+    },
+    "B_14111": {
+      "address": "과천대로6나길 20",
+      "glassEdges": 0
+    },
+    "B_13012": {
+      "address": "과천대로6나길 30",
+      "glassEdges": 0
+    },
+    "B_12234": {
+      "address": "과천대로6나길 40",
+      "glassEdges": 0
+    },
+    "B_14352": {
+      "address": "과천대로6나길 60",
+      "glassEdges": 0
+    },
+    "B_12532": {
+      "address": "과천대로6나길 78-5",
+      "glassEdges": 0
+    },
+    "B_12734": {
+      "address": "과천대로6나길 78-7",
+      "glassEdges": 0
+    },
+    "B_13091": {
+      "address": "과천대로6나길 78-11",
+      "glassEdges": 0
+    },
+    "B_12096": {
+      "address": "과천대로6나길 80",
+      "glassEdges": 0
+    },
+    "B_11971": {
+      "address": "과천대로6나길 96",
+      "glassEdges": 0
+    },
+    "B_13491": {
+      "address": "과천대로6나길 96-6",
+      "glassEdges": 0
+    },
+    "B_12271": {
+      "address": "과천대로6나길 98",
+      "glassEdges": 0
+    },
+    "B_11893": {
+      "address": "과천대로6나길 109",
+      "glassEdges": 0
+    },
+    "B_13313": {
+      "address": "과천대로6나길 126",
+      "glassEdges": 0
+    },
+    "B_13391": {
+      "address": "과천대로6나길 129",
+      "glassEdges": 0
+    },
+    "B_14332": {
+      "address": "과천대로6나길 135",
+      "glassEdges": 4,
+      "outsideSurface": 0,
+      "peakM": 0.446,
+      "p90M": 0.442,
+      "overHalfM": 0,
+      "samples": 12,
+      "xy": [
+        207.909,
+        -233.868
+      ]
+    },
+    "B_12473": {
+      "address": "과천대로6나길 149",
+      "glassEdges": 3,
+      "outsideSurface": 0,
+      "peakM": 0.243,
+      "p90M": 0.241,
+      "overHalfM": 0,
+      "samples": 9,
+      "xy": [
+        151.806,
+        -192.348
+      ]
+    },
+    "B_13151": {
+      "address": "과천대로6나길 150",
+      "glassEdges": 0
+    },
+    "B_13332": {
+      "address": "과천대로6나길 151",
+      "glassEdges": 0
+    },
+    "B_13871": {
+      "address": "과천대로6나길 152",
+      "glassEdges": 0
+    },
+    "B_13071": {
+      "address": "과천대로6나길 153",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 0.28,
+      "p90M": 0.279,
+      "overHalfM": 0,
+      "samples": 3,
+      "xy": [
+        123.552,
+        -184.186
+      ]
+    },
+    "B_13311": {
+      "address": "과천대로6나길 154",
+      "glassEdges": 0
+    },
+    "B_13275": {
+      "address": "과천대로6나길 155",
+      "glassEdges": 1,
+      "outsideSurface": 0,
+      "peakM": 0.254,
+      "p90M": 0.253,
+      "overHalfM": 0,
+      "samples": 3,
+      "xy": [
+        113.877,
+        -178.908
+      ]
+    },
+    "B_12678": {
+      "address": "과천대로6나길 156",
+      "glassEdges": 0
+    },
+    "B_14231": {
+      "address": "과천대로6나길 157",
+      "glassEdges": 0
+    },
+    "B_12057": {
+      "address": "과천대로6나길 161",
+      "glassEdges": 0
+    },
+    "B_12254": {
+      "address": "과천대로6나길 162",
+      "glassEdges": 0
+    },
+    "B_14272": {
+      "address": "과천대로6나길 163",
+      "glassEdges": 9,
+      "outsideSurface": 0,
+      "peakM": 0.729,
+      "p90M": 0.682,
+      "overHalfM": 21,
+      "samples": 27,
+      "xy": [
+        78.966,
+        -170.712
+      ]
+    },
+    "B_13271": {
+      "address": "과천대로6나길 169",
+      "glassEdges": 0
+    },
+    "B_12914": {
+      "address": "과천대로6나길 171",
+      "glassEdges": 0
+    },
+    "B_12300": {
+      "address": "과천대로6나길 172",
+      "glassEdges": 0
+    },
+    "B_11937": {
+      "address": "과천대로6나길 175",
+      "glassEdges": 9,
+      "outsideSurface": 0,
+      "peakM": 0.367,
+      "p90M": 0.344,
+      "overHalfM": 0,
+      "samples": 27,
+      "xy": [
+        40.132,
+        -135.989
+      ]
+    },
+    "B_12872": {
+      "address": "과천대로6나길 176",
+      "glassEdges": 0
+    },
+    "B_14196": {
+      "address": "과천대로6나길 178",
+      "glassEdges": 10,
+      "outsideSurface": 0,
+      "peakM": 0.913,
+      "p90M": 0.865,
+      "overHalfM": 24,
+      "samples": 30,
+      "xy": [
+        36.322,
+        -113.703
+      ]
+    }
+  }
+}

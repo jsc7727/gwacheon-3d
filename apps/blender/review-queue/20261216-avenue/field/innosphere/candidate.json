@@ -1,0 +1,32 @@
+{
+  "id": "B_13192",
+  "batch": "20261216-avenue",
+  "basis": "r1",
+  "date": "2026-12-17",
+  "status": "pending",
+  "blenderChecked": false,
+  "approved": false,
+  "applied": false,
+  "filesSha256": {
+    "innosphere_details.py": "2c5d08360b3bb9888ae692720a790a9bc175075de3b2562601defcf6d52662de",
+    "innosphere-details-review.json": "11846acf7f07fe12c4ff4ed076dcdd2f05a05514fe4f431c13979d1e2c5cbf36",
+    "check_numeric.py": "9f6df6714eed34fa00670d6a9adc06e010f0538517552212a0d5aafba6120ad1",
+    "README.md": "e34a7fc666b5786ba1a689b2de15574e0aaf515c045e124e7c339f306492bf43"
+  },
+  "inputsSha256": {
+    "apps/blender/review-queue/20261216-avenue/r1/queue.json": "e6ad45a6b271baab40774f8673456061ad67c4388f43490c9d8391cd889a0d9e",
+    "apps/blender/review-queue/20261216-avenue/r1/B_13192.blend": "d28ff8575487a8c3c419d4994efa85e443aad9b927c78f40825571bd42172ec3",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/innosphere_front.py": "c9328843161ae693f4700596071b220ed209f35ded1e6178b88f7b7ab1f68909",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/innosphere-front-review.json": "739075ea45f1c790f342e8abeb1903e5da80a48cfb1f85b0d52101af27fc2cba",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/fieldwork.py": "96f9641b22d832070e683619f71db80a68573e2542c564fc7a9e9cb3a7bba0a5",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/gail_houses.py": "c9d3a1aa106ed281654b45a47489bf70213be7d20057f0e5c3f94832b4680601",
+    "apps/blender/review-queue/20261216-avenue/r1/sources/gail_fronts.py": "5ca4f17672053086101d0de8ee912280e27ee06ab7bd620a47bbaa0da199476b",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/assets/map.json": "2df42f1cf02c6c9a51d5fe2051e3244cfba6e5e15ae96df544b744affc440f7a"
+  }
+}

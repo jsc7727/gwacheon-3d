@@ -1,0 +1,909 @@
+{
+  "B_14034": [
+    {
+      "start": [
+        471.035,
+        398.889
+      ],
+      "end": [
+        460.01,
+        399.02
+      ],
+      "lengthM": 11.0258,
+      "candidates": [
+        {
+          "panoId": "1211808559",
+          "originXY": [
+            479.6,
+            392.0
+          ],
+          "targetXY": [
+            465.5225,
+            398.9545
+          ],
+          "pan": 296,
+          "tilt": -19,
+          "distanceM": 15.7,
+          "oblique": 64.39,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808559&pan=296&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41563646,126.98790170",
+          "location": "https://map.kakao.com/?panoid=1211808559&pan=1.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087855.0"
+        },
+        {
+          "panoId": "1211808557",
+          "originXY": [
+            478.8,
+            382.0
+          ],
+          "targetXY": [
+            469.3812,
+            398.9086
+          ],
+          "pan": 331,
+          "tilt": -16,
+          "distanceM": 19.35,
+          "oblique": 29.8,
+          "sampleCount": 2,
+          "url": "https://map.kakao.com/?panoid=1211808557&pan=331&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41549230,126.98796950",
+          "location": "https://map.kakao.com/?panoid=1211808557&pan=12.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087830.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        460.01,
+        399.02
+      ],
+      "end": [
+        460.141,
+        410.702
+      ],
+      "lengthM": 11.6827,
+      "candidates": [
+        {
+          "panoId": "1211808512",
+          "originXY": [
+            458.8,
+            419.2
+          ],
+          "targetXY": [
+            460.0755,
+            404.861
+          ],
+          "pan": 175,
+          "tilt": -21,
+          "distanceM": 14.4,
+          "oblique": 84.27,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808512&pan=175&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41572653,126.98763057",
+          "location": "https://map.kakao.com/?panoid=1211808512&pan=94.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497272.0&urlY=1087923.0"
+        },
+        {
+          "panoId": "1211808510",
+          "originXY": [
+            448.8,
+            419.6
+          ],
+          "targetXY": [
+            460.1214,
+            408.9497
+          ],
+          "pan": 133,
+          "tilt": -19,
+          "distanceM": 15.54,
+          "oblique": 42.61,
+          "sampleCount": 2,
+          "url": "https://map.kakao.com/?panoid=1211808510&pan=133&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41587971,126.98760796",
+          "location": "https://map.kakao.com/?panoid=1211808510&pan=93.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497247.0&urlY=1087924.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        460.141,
+        410.702
+      ],
+      "end": [
+        470.379,
+        410.44
+      ],
+      "lengthM": 10.2414,
+      "candidates": [
+        {
+          "panoId": "1211808514",
+          "originXY": [
+            468.8,
+            418.4
+          ],
+          "targetXY": [
+            465.26,
+            410.571
+          ],
+          "pan": 204,
+          "tilt": -31,
+          "distanceM": 8.59,
+          "oblique": 22.86,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808514&pan=204&tilt=-31&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41587973,126.98781129",
+          "location": "https://map.kakao.com/?panoid=1211808514&pan=92.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497297.0&urlY=1087921.0"
+        },
+        {
+          "panoId": "1211808512",
+          "originXY": [
+            458.8,
+            419.2
+          ],
+          "targetXY": [
+            465.26,
+            410.571
+          ],
+          "pan": 143,
+          "tilt": -27,
+          "distanceM": 10.78,
+          "oblique": 38.29,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808512&pan=143&tilt=-27&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41572653,126.98763057",
+          "location": "https://map.kakao.com/?panoid=1211808512&pan=94.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497272.0&urlY=1087923.0"
+        },
+        {
+          "panoId": "1211808516",
+          "originXY": [
+            478.8,
+            418.0
+          ],
+          "targetXY": [
+            465.26,
+            410.571
+          ],
+          "pan": 241,
+          "tilt": -19,
+          "distanceM": 15.44,
+          "oblique": 59.78,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808516&pan=241&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41586172,126.98791296",
+          "location": "https://map.kakao.com/?panoid=1211808516&pan=91.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087920.0"
+        },
+        {
+          "panoId": "1211808510",
+          "originXY": [
+            448.8,
+            419.6
+          ],
+          "targetXY": [
+            465.26,
+            410.571
+          ],
+          "pan": 119,
+          "tilt": -16,
+          "distanceM": 18.77,
+          "oblique": 62.72,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808510&pan=119&tilt=-16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41587971,126.98760796",
+          "location": "https://map.kakao.com/?panoid=1211808510&pan=93.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497247.0&urlY=1087924.0"
+        },
+        {
+          "panoId": "1211808563",
+          "originXY": [
+            479.6,
+            412.0
+          ],
+          "targetXY": [
+            465.26,
+            410.571
+          ],
+          "pan": 264,
+          "tilt": -21,
+          "distanceM": 14.41,
+          "oblique": 82.84,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808563&pan=264&tilt=-21&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41578964,126.98791297",
+          "location": "https://map.kakao.com/?panoid=1211808563&pan=5.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087905.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        470.379,
+        410.44
+      ],
+      "end": [
+        471.035,
+        398.889
+      ],
+      "lengthM": 11.5696,
+      "candidates": [
+        {
+          "panoId": "1211808561",
+          "originXY": [
+            479.6,
+            402.0
+          ],
+          "targetXY": [
+            470.707,
+            404.6645
+          ],
+          "pan": 287,
+          "tilt": -30,
+          "distanceM": 9.28,
+          "oblique": 19.93,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808561&pan=287&tilt=-30&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41573557,126.98791298",
+          "location": "https://map.kakao.com/?panoid=1211808561&pan=358.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087880.0"
+        },
+        {
+          "panoId": "1211808563",
+          "originXY": [
+            479.6,
+            412.0
+          ],
+          "targetXY": [
+            470.707,
+            404.6645
+          ],
+          "pan": 230,
+          "tilt": -25,
+          "distanceM": 11.53,
+          "oblique": 36.27,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808563&pan=230&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41578964,126.98791297",
+          "location": "https://map.kakao.com/?panoid=1211808563&pan=5.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087905.0"
+        },
+        {
+          "panoId": "1211808516",
+          "originXY": [
+            478.8,
+            418.0
+          ],
+          "targetXY": [
+            470.707,
+            404.6645
+          ],
+          "pan": 211,
+          "tilt": -19,
+          "distanceM": 15.6,
+          "oblique": 55.5,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808516&pan=211&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41586172,126.98791296",
+          "location": "https://map.kakao.com/?panoid=1211808516&pan=91.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087920.0"
+        },
+        {
+          "panoId": "1211808559",
+          "originXY": [
+            479.6,
+            392.0
+          ],
+          "targetXY": [
+            470.707,
+            404.6645
+          ],
+          "pan": 325,
+          "tilt": -19,
+          "distanceM": 15.47,
+          "oblique": 58.17,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808559&pan=325&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41563646,126.98790170",
+          "location": "https://map.kakao.com/?panoid=1211808559&pan=1.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087855.0"
+        },
+        {
+          "panoId": "1211808557",
+          "originXY": [
+            478.8,
+            382.0
+          ],
+          "targetXY": [
+            470.707,
+            404.6645
+          ],
+          "pan": 340,
+          "tilt": -13,
+          "distanceM": 24.07,
+          "oblique": 73.6,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808557&pan=340&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41549230,126.98796950",
+          "location": "https://map.kakao.com/?panoid=1211808557&pan=12.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087830.0"
+        },
+        {
+          "panoId": "1211808555",
+          "originXY": [
+            473.2,
+            374.4
+          ],
+          "targetXY": [
+            470.707,
+            404.6645
+          ],
+          "pan": 355,
+          "tilt": -10,
+          "distanceM": 30.37,
+          "oblique": 88.54,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808555&pan=355&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41535716,126.98800341",
+          "location": "https://map.kakao.com/?panoid=1211808555&pan=71.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497308.0&urlY=1087811.0"
+        }
+      ]
+    }
+  ],
+  "B_14031": [
+    {
+      "start": [
+        470.045,
+        356.03
+      ],
+      "end": [
+        470.025,
+        363.736
+      ],
+      "lengthM": 7.706,
+      "candidates": [
+        {
+          "panoId": "1211805679",
+          "originXY": [
+            464.4,
+            339.6
+          ],
+          "targetXY": [
+            470.035,
+            359.883
+          ],
+          "pan": 16,
+          "tilt": -14,
+          "distanceM": 21.05,
+          "oblique": 74.32,
+          "sampleCount": 7,
+          "url": "https://map.kakao.com/?panoid=1211805679&pan=16&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41530307,126.98775490",
+          "location": "https://map.kakao.com/?panoid=1211805679&pan=89.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497286.0&urlY=1087724.0"
+        },
+        {
+          "panoId": "1211808553",
+          "originXY": [
+            463.6,
+            373.6
+          ],
+          "targetXY": [
+            470.028,
+            362.5801
+          ],
+          "pan": 150,
+          "tilt": -23,
+          "distanceM": 12.76,
+          "oblique": 59.89,
+          "sampleCount": 2,
+          "url": "https://map.kakao.com/?panoid=1211808553&pan=150&tilt=-23&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548327,126.98773228",
+          "location": "https://map.kakao.com/?panoid=1211808553&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497284.0&urlY=1087809.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        469.656,
+        363.735
+      ],
+      "end": [
+        469.646,
+        367.75
+      ],
+      "lengthM": 4.015,
+      "candidates": [
+        {
+          "panoId": "1211808553",
+          "originXY": [
+            463.6,
+            373.6
+          ],
+          "targetXY": [
+            469.651,
+            365.7425
+          ],
+          "pan": 142,
+          "tilt": -29,
+          "distanceM": 9.92,
+          "oblique": 52.54,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808553&pan=142&tilt=-29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548327,126.98773228",
+          "location": "https://map.kakao.com/?panoid=1211808553&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497284.0&urlY=1087809.0"
+        },
+        {
+          "panoId": "1211808551",
+          "originXY": [
+            453.6,
+            373.6
+          ],
+          "targetXY": [
+            469.649,
+            366.5455
+          ],
+          "pan": 114,
+          "tilt": -17,
+          "distanceM": 17.53,
+          "oblique": 23.87,
+          "sampleCount": 5,
+          "url": "https://map.kakao.com/?panoid=1211808551&pan=114&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548326,126.98760802",
+          "location": "https://map.kakao.com/?panoid=1211808551&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497259.0&urlY=1087809.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        469.646,
+        367.75
+      ],
+      "end": [
+        471.277,
+        367.754
+      ],
+      "lengthM": 1.631,
+      "candidates": [
+        {
+          "panoId": "1211808555",
+          "originXY": [
+            473.2,
+            374.4
+          ],
+          "targetXY": [
+            470.4615,
+            367.752
+          ],
+          "pan": 202,
+          "tilt": -31,
+          "distanceM": 7.19,
+          "oblique": 22.53,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808555&pan=202&tilt=-31&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41535716,126.98800341",
+          "location": "https://map.kakao.com/?panoid=1211808555&pan=71.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497308.0&urlY=1087811.0"
+        },
+        {
+          "panoId": "1211808559",
+          "originXY": [
+            479.6,
+            392.0
+          ],
+          "targetXY": [
+            470.4615,
+            367.752
+          ],
+          "pan": 201,
+          "tilt": -12,
+          "distanceM": 25.91,
+          "oblique": 20.79,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808559&pan=201&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41563646,126.98790170",
+          "location": "https://map.kakao.com/?panoid=1211808559&pan=1.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087855.0"
+        },
+        {
+          "panoId": "1211808557",
+          "originXY": [
+            478.8,
+            382.0
+          ],
+          "targetXY": [
+            470.4615,
+            367.752
+          ],
+          "pan": 210,
+          "tilt": -18,
+          "distanceM": 16.51,
+          "oblique": 30.48,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808557&pan=210&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41549230,126.98796950",
+          "location": "https://map.kakao.com/?panoid=1211808557&pan=12.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087830.0"
+        },
+        {
+          "panoId": "1211808553",
+          "originXY": [
+            463.6,
+            373.6
+          ],
+          "targetXY": [
+            470.4615,
+            367.752
+          ],
+          "pan": 130,
+          "tilt": -31,
+          "distanceM": 9.02,
+          "oblique": 49.42,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808553&pan=130&tilt=-31&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548327,126.98773228",
+          "location": "https://map.kakao.com/?panoid=1211808553&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497284.0&urlY=1087809.0"
+        },
+        {
+          "panoId": "1211808551",
+          "originXY": [
+            453.6,
+            373.6
+          ],
+          "targetXY": [
+            470.4615,
+            367.752
+          ],
+          "pan": 109,
+          "tilt": -17,
+          "distanceM": 17.85,
+          "oblique": 70.73,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808551&pan=109&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548326,126.98760802",
+          "location": "https://map.kakao.com/?panoid=1211808551&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497259.0&urlY=1087809.0"
+        },
+        {
+          "panoId": "1211888037",
+          "originXY": [
+            511.6,
+            368.0
+          ],
+          "targetXY": [
+            470.4615,
+            367.752
+          ],
+          "pan": 270,
+          "tilt": -7,
+          "distanceM": 41.14,
+          "oblique": 89.8,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211888037&pan=270&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41542927,126.98828580",
+          "location": "https://map.kakao.com/?panoid=1211888037&pan=0.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497404.0&urlY=1087795.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        471.277,
+        367.754
+      ],
+      "end": [
+        480.46,
+        367.778
+      ],
+      "lengthM": 9.183,
+      "candidates": [
+        {
+          "panoId": "1211808557",
+          "originXY": [
+            478.8,
+            382.0
+          ],
+          "targetXY": [
+            475.8685,
+            367.766
+          ],
+          "pan": 192,
+          "tilt": -20,
+          "distanceM": 14.53,
+          "oblique": 11.79,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808557&pan=192&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41549230,126.98796950",
+          "location": "https://map.kakao.com/?panoid=1211808557&pan=12.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497322.0&urlY=1087830.0"
+        },
+        {
+          "panoId": "1211808559",
+          "originXY": [
+            479.6,
+            392.0
+          ],
+          "targetXY": [
+            475.8685,
+            367.766
+          ],
+          "pan": 189,
+          "tilt": -12,
+          "distanceM": 24.52,
+          "oblique": 8.9,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808559&pan=189&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41563646,126.98790170",
+          "location": "https://map.kakao.com/?panoid=1211808559&pan=1.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497324.0&urlY=1087855.0"
+        },
+        {
+          "panoId": "1211808555",
+          "originXY": [
+            473.2,
+            374.4
+          ],
+          "targetXY": [
+            475.8685,
+            367.766
+          ],
+          "pan": 158,
+          "tilt": -31,
+          "distanceM": 7.15,
+          "oblique": 21.76,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808555&pan=158&tilt=-31&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41535716,126.98800341",
+          "location": "https://map.kakao.com/?panoid=1211808555&pan=71.1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497308.0&urlY=1087811.0"
+        },
+        {
+          "panoId": "1211808553",
+          "originXY": [
+            463.6,
+            373.6
+          ],
+          "targetXY": [
+            475.8685,
+            367.766
+          ],
+          "pan": 115,
+          "tilt": -22,
+          "distanceM": 13.58,
+          "oblique": 64.42,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808553&pan=115&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548327,126.98773228",
+          "location": "https://map.kakao.com/?panoid=1211808553&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497284.0&urlY=1087809.0"
+        },
+        {
+          "panoId": "1211808551",
+          "originXY": [
+            453.6,
+            373.6
+          ],
+          "targetXY": [
+            475.8685,
+            367.766
+          ],
+          "pan": 105,
+          "tilt": -13,
+          "distanceM": 23.02,
+          "oblique": 75.17,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211808551&pan=105&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41548326,126.98760802",
+          "location": "https://map.kakao.com/?panoid=1211808551&pan=90.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497259.0&urlY=1087809.0"
+        },
+        {
+          "panoId": "1211888037",
+          "originXY": [
+            511.6,
+            368.0
+          ],
+          "targetXY": [
+            475.8685,
+            367.766
+          ],
+          "pan": 270,
+          "tilt": -9,
+          "distanceM": 35.73,
+          "oblique": 89.77,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211888037&pan=270&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41542927,126.98828580",
+          "location": "https://map.kakao.com/?panoid=1211888037&pan=0.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497404.0&urlY=1087795.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        480.46,
+        367.778
+      ],
+      "end": [
+        480.501,
+        351.952
+      ],
+      "lengthM": 15.8261,
+      "candidates": [
+        {
+          "panoId": "1211888034",
+          "originXY": [
+            511.2,
+            358.0
+          ],
+          "targetXY": [
+            480.4805,
+            359.865
+          ],
+          "pan": 273,
+          "tilt": -10,
+          "distanceM": 30.78,
+          "oblique": 3.62,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211888034&pan=273&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41533915,126.98817286",
+          "location": "https://map.kakao.com/?panoid=1211888034&pan=1.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497403.0&urlY=1087770.0"
+        },
+        {
+          "panoId": "1211888037",
+          "originXY": [
+            511.6,
+            368.0
+          ],
+          "targetXY": [
+            480.4805,
+            359.865
+          ],
+          "pan": 255,
+          "tilt": -10,
+          "distanceM": 32.17,
+          "oblique": 14.5,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211888037&pan=255&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41542927,126.98828580",
+          "location": "https://map.kakao.com/?panoid=1211888037&pan=0.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497404.0&urlY=1087795.0"
+        },
+        {
+          "panoId": "1211805688",
+          "originXY": [
+            494.4,
+            339.2
+          ],
+          "targetXY": [
+            480.4805,
+            359.865
+          ],
+          "pan": 326,
+          "tilt": -12,
+          "distanceM": 24.92,
+          "oblique": 56.19,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211805688&pan=326&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41519498,126.98807121",
+          "location": "https://map.kakao.com/?panoid=1211805688&pan=94.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497361.0&urlY=1087723.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        480.501,
+        351.952
+      ],
+      "end": [
+        469.687,
+        351.924
+      ],
+      "lengthM": 10.814,
+      "candidates": [
+        {
+          "panoId": "1211805682",
+          "originXY": [
+            474.4,
+            339.6
+          ],
+          "targetXY": [
+            475.094,
+            351.938
+          ],
+          "pan": 3,
+          "tilt": -24,
+          "distanceM": 12.36,
+          "oblique": 3.37,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211805682&pan=3&tilt=-24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41521298,126.98786788",
+          "location": "https://map.kakao.com/?panoid=1211805682&pan=90.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497311.0&urlY=1087724.0"
+        },
+        {
+          "panoId": "1211805679",
+          "originXY": [
+            464.4,
+            339.6
+          ],
+          "targetXY": [
+            475.094,
+            351.938
+          ],
+          "pan": 41,
+          "tilt": -18,
+          "distanceM": 16.33,
+          "oblique": 41.07,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211805679&pan=41&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41530307,126.98775490",
+          "location": "https://map.kakao.com/?panoid=1211805679&pan=89.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497286.0&urlY=1087724.0"
+        },
+        {
+          "panoId": "1211805688",
+          "originXY": [
+            494.4,
+            339.2
+          ],
+          "targetXY": [
+            475.094,
+            351.938
+          ],
+          "pan": 303,
+          "tilt": -13,
+          "distanceM": 23.13,
+          "oblique": 56.44,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211805688&pan=303&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41519498,126.98807121",
+          "location": "https://map.kakao.com/?panoid=1211805688&pan=94.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497361.0&urlY=1087723.0"
+        },
+        {
+          "panoId": "1211805676",
+          "originXY": [
+            454.4,
+            339.6
+          ],
+          "targetXY": [
+            475.094,
+            351.938
+          ],
+          "pan": 59,
+          "tilt": -13,
+          "distanceM": 24.09,
+          "oblique": 59.34,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211805676&pan=59&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41517691,126.98763066",
+          "location": "https://map.kakao.com/?panoid=1211805676&pan=88.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497261.0&urlY=1087724.0"
+        }
+      ]
+    },
+    {
+      "start": [
+        469.687,
+        351.924
+      ],
+      "end": [
+        469.676,
+        356.029
+      ],
+      "lengthM": 4.105,
+      "candidates": [
+        {
+          "panoId": "1211805679",
+          "originXY": [
+            464.4,
+            339.6
+          ],
+          "targetXY": [
+            469.6815,
+            353.9765
+          ],
+          "pan": 20,
+          "tilt": -19,
+          "distanceM": 15.32,
+          "oblique": 69.67,
+          "sampleCount": 9,
+          "url": "https://map.kakao.com/?panoid=1211805679&pan=20&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41530307,126.98775490",
+          "location": "https://map.kakao.com/?panoid=1211805679&pan=89.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497286.0&urlY=1087724.0"
+        },
+        {
+          "panoId": "1211805676",
+          "originXY": [
+            454.4,
+            339.6
+          ],
+          "targetXY": [
+            469.6842,
+            352.9503
+          ],
+          "pan": 49,
+          "tilt": -15,
+          "distanceM": 20.29,
+          "oblique": 40.98,
+          "sampleCount": 4,
+          "url": "https://map.kakao.com/?panoid=1211805676&pan=49&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "share": "https://map.kakao.com/link/roadview/37.41517691,126.98763066",
+          "location": "https://map.kakao.com/?panoid=1211805676&pan=88.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=497261.0&urlY=1087724.0"
+        }
+      ]
+    }
+  ]
+}

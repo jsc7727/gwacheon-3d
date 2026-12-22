@@ -1,0 +1,18 @@
+{
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "estimate": true,
+  "approved": false,
+  "applied": false,
+  "navigable": false,
+  "sourceSHA256": "0bb110d2154783f77208880ede5acec9b9e94a32d4a670aba4ac430870229570",
+  "codeSHA256": "50d69183f30e6bd8ca03232a6d5fa0cad8347edfb33aa655ce50a28903a12e41",
+  "blendSHA256": "beb544bcd4dba689a926da96497addcb314832f16380a04f1bb7980fb9e412aa",
+  "glbSHA256": "72f75034a5182b4e9dcfb299db240ed9d0f0816466a2436740f653491eb8e5fc",
+  "triangles": 40452,
+  "parts": 132
+}

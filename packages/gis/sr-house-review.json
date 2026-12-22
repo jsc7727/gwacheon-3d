@@ -1,0 +1,321 @@
+{
+  "B_12171": {
+    "url": "https://map.kakao.com/?panoid=1211808008&pan=195&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://xec.purpleo.kr/article/1337",
+    "view": "북동쪽 흰 타일, 양끝 창과 상부 난간·박공 일부, 1층 한식뷔페 간판과 양측 필로티",
+    "scope": "visible",
+    "date": "네이버 2026-04 기존 기록 · 카카오 2026-06 추가 대조",
+    "note": "지상 외곽의 4→3 벽 13.848m를 따라 2·3층 양단의 검은 분할창과 가운데 작은 창 두 열을 나눴다. 4층 우측 유리 난간과 다락 가로창, 1층 빨간 유리 띠와 검정 문틀, 초록 네잎 도형·흰 바탕의 보정골 및 푸른 바탕에 한식뷔페 글자를 적용했다. 판독이 불명확한 가운데 음절은 같은 도로명과 1층인 상가 재게시 기록의 보정골한식뷔페율목점과 대조했다. 점포 기록의 갈현동 71과 현재 대장·지적도 844-1이 달라 상가 기록으로 대장을 다시 연결하지 않았다. 1211808008의 195°에서 1층 간판을 확대해 왼쪽 기울어진 붉은 도장과 검정 상호, 파란 띠의 흰 글씨, 띠 오른쪽 초록 네잎 마크를 대조했다. 이전 사본에서는 네잎이 상호 왼쪽에서 흰 바탕 뒤에 가려져 있어 오른쪽으로 옮기고 앞쪽 면에서 표시했다. 아래 검은 글씨 두 구역을 구분했다.",
+    "sign": "名品 · 보정골 · 한식뷔페 · 특선메뉴 매일변경 · 직접담은 김치와 30여 가지 음식",
+    "limits": "상호는 촬영 시점에 해당하며 현재 영업 여부는 미확인이다. 흰 판재 줄눈과 네잎 도형, 글자 크기 및 코너창 프레임 치수는 추정이다. 4층 처마와 박공은 입면선으로만 표현했다. 양측 필로티는 음영으로 한정하고 기존 충돌선을 유지한다. 하단의 안내 문구는 촬영 당시 간판 표기만 뜻한다. 도장 각도와 획, 마크의 모양과 작은 영문은 추정 또는 판독 보류다.",
+    "otherViews": [
+      [
+        "기존 네이버 거리 사진 판독",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=l6DtvIfo1D86_8QnCihksw,208,14,90,0,0,Float"
+      ],
+      [
+        "카카오 도로 쪽 입면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808008&pan=195&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "저층 출입부와 간판",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808008&pan=195&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로명 주소 원본",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "갈현동 844-1 필지 중첩",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "점포 주소 비교 자료",
+        "2026-12-16 확인",
+        "https://xec.purpleo.kr/article/1337"
+      ],
+      [
+        "도로명·현 지번 대조",
+        "2026-12-16 확인",
+        "https://juso.app/b/iodgsj5anyicrfnl"
+      ],
+      [
+        "저층 간판 확대 판독",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808008&pan=195&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "rearEvidence": "후면과 가려진 양 측벽은 신규 대조 범위에서 제외하고 기존 추정 창과 재료를 유지했다.",
+    "roofPhoto": "도로에서 상부 박공 윤곽만 부분 확인했다. 기존 GIS 본체와 옥상 형상은 보존했다.",
+    "gis": {
+      "register": "1000000000000002750277",
+      "height": 15.019,
+      "groundM": 50.3646,
+      "floors": 4,
+      "pnu": "4129010300108440001",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "sha256": {
+        "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+        "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+        "generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8"
+      }
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 기단을 유지하고 저층 유리 하단은 각 지점의 보행 표면 삼각형에 맞춘다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "실제 보도 경사와 시공 치수는 미측량이다."
+    },
+    "estimatesM": {
+      "shopHead": 2.835,
+      "signDepth": 0.587,
+      "cloverFace": 0.596,
+      "cloverX": 10.419,
+      "signLowerRow": 3.006
+    },
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "sr-tile",
+          "Ground",
+          [
+            19.225,
+            -169.398,
+            2.55
+          ],
+          [
+            12.129,
+            -182.614,
+            2.74
+          ],
+          19,
+          [
+            0.47,
+            0.88,
+            1.3
+          ]
+        ],
+        [
+          "sr-buffet",
+          "Ground",
+          [
+            16.197,
+            -175.037,
+            -2.617
+          ],
+          [
+            12.129,
+            -182.614,
+            -2.47
+          ],
+          19,
+          [
+            0.47,
+            0.88,
+            1.32
+          ]
+        ],
+        [
+          "buffet-seal",
+          "Ground",
+          [
+            14.994,
+            -177.25,
+            -1.443
+          ],
+          [
+            12.129,
+            -182.614,
+            -1.29
+          ],
+          23,
+          [
+            0.562,
+            0.922,
+            1.27
+          ]
+        ],
+        [
+          "buffet-detail",
+          "Ground",
+          [
+            11.112,
+            -177.35,
+            -1.342
+          ],
+          [
+            9.04,
+            -180.939,
+            -1.286
+          ],
+          36,
+          [
+            0.545,
+            0.856,
+            1.06
+          ]
+        ]
+      ],
+      "check": [
+        "보정골·한식뷔페의 전면과 기존 0.56m 흰 보 사이 가림",
+        "양측 필로티 시각 경계, 저층과 경사면의 접촉, 양 끝 창과 상부 난간",
+        "15.019m 유지와 지붕선 표현 한계",
+        "빨간 도장·녹색 네잎 표면과 간판 하단 두 글줄의 가림 여부"
+      ]
+    }
+  },
+  "B_13273": {
+    "url": "https://map.kakao.com/?panoid=1211803165&pan=279&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://hamgae.com/place/45828/%EB%B0%B0%EC%8B%9C%EC%8B%9C%ED%99%88/",
+    "view": "동남동측 긴 회흑색 벽돌과 검정 창틀, 1층 밝은 양쪽 기둥, 유리와 오른쪽 건물번호",
+    "scope": "visible",
+    "date": "네이버 2026-04 기존 기록 · 카카오 2026-06 추가 대조",
+    "note": "지도상 14→10 벽 10.976m에 긴 가로 오프셋 줄눈을 넣고, 좌우 일반창·중앙 긴 세로창·작은 창을 나누었다. 1층은 밝은 기둥 두 개 안쪽에 4분할 유리와 고창을 두고 검은색 차양 및 도로명 번호 19를 반영했다. 1층 배시시홈의 주소는 해당 건물과 일치하나 차량에 가린 실제 문과 표지 위치·표기가 불확실해 상호는 제외했다.",
+    "sign": "19",
+    "limits": "1층 진입부의 후퇴 깊이는 짙은 음영으로 표현했다. 부분 가림 때문에 외부 손잡이·출입문과 상호는 확정하지 않았다. 줄눈 간격·재료색·차양 돌출 깊이·층별 개폐창과 작은 창 위치는 추정이다.",
+    "otherViews": [
+      [
+        "기존 네이버 거리 사진 판독",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=sXVcsJVtVqXVA92rffhxIw,290,14,90,0,0,Float"
+      ],
+      [
+        "카카오 도로 쪽 입면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803165&pan=279&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "저층 출입부와 간판",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211803165&pan=279&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "도로명 주소 원본",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "갈현동 809-7 필지 중첩",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "점포 주소 비교 자료",
+        "2026-12-16 확인",
+        "https://hamgae.com/place/45828/%EB%B0%B0%EC%8B%9C%EC%8B%9C%ED%99%88/"
+      ],
+      [
+        "도로명과 1층 점포 대조",
+        "2026-12-16 확인",
+        "https://www.diningcode.com/profile.php?rid=2A6kBxKtP9iR"
+      ]
+    ],
+    "rearEvidence": "후면과 가려진 양 측벽은 신규 대조 범위에서 제외하고 기존 추정 창과 재료를 유지했다.",
+    "roofPhoto": "기존 옥상 형상을 유지했다. 설비와 지붕 상세 실물은 미확인이다.",
+    "gis": {
+      "register": "1000000000000004989936",
+      "height": 17.72,
+      "groundM": 58.1202,
+      "floors": 4,
+      "pnu": "4129010300108090007",
+      "crs": "EPSG:5186",
+      "origin": [
+        198450,
+        534750
+      ],
+      "sha256": {
+        "source/15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "source/15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+        "generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+        "generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+        "generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8"
+      }
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "기존 기단을 유지하고 저층 유리 하단은 각 지점의 보행 표면 삼각형에 맞춘다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "limits": "실제 보도 경사와 시공 치수는 미측량이다."
+    },
+    "estimatesM": {
+      "shopHead": 3.482,
+      "canopyDepth": 0.664
+    },
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "ma19-brick",
+          "Ground",
+          [
+            -85.341,
+            399.474,
+            11.13
+          ],
+          [
+            -102.274,
+            405.58,
+            11.41
+          ],
+          20,
+          [
+            0.94,
+            -0.34,
+            1.28
+          ]
+        ],
+        [
+          "ma19-entry",
+          "Ground",
+          [
+            -94.183,
+            402.662,
+            4.741
+          ],
+          [
+            -102.274,
+            405.58,
+            5.017
+          ],
+          20,
+          [
+            0.94,
+            -0.34,
+            1.32
+          ]
+        ]
+      ],
+      "check": [
+        "하부 기둥 두 곳과 고창, 검은 차양과 19 표지",
+        "중앙 긴 창과 작은 창·회흑색 줄눈의 겹침 및 지표와의 연결",
+        "기존 옥상과 대장 최고점 17.72m 유지"
+      ]
+    }
+  }
+}

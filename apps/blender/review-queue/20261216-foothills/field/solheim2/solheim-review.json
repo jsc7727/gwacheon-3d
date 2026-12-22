@@ -1,0 +1,1545 @@
+{
+  "B_8309": {
+    "view": "솔하임 동쪽 A동 남측 입구·모서리와 동측 첫 반환면",
+    "scope": "visible",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "url": "https://map.kakao.com/?panoid=1211802469&pan=312&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://juso.zzxxccvv.com/a/경기/과천시/가일로/26-14",
+    "sign": "Sol · Heim · A동",
+    "note": "동쪽 A동은 회색 격자 판석과 백색 창틀, 남동측 전고창과 은색 난간, 검은 수직관을 유지했다. 남측 왼쪽의 짧은 두 칸 창 아래에 현관을 투영했다. 남색 Sol·Heim 기둥과 해무리는 그대로 두고, 현관과 금색 A동 글자를 한 면 왼쪽으로 옮겼다. 두 외등, 검정과 금색 띠, 흑백 사선 모서리 보호대, 손잡이·보관함을 구분했다. 모서리 뒤 첫 동측 반환면은 2·3층의 작은 창과 두 칸 창 및 가는 난간을 대조했다.",
+    "limits": "필로티의 실제 현관은 기둥 뒤로 물러나 촬영 위치에 따라 기둥 양쪽에서 보인다. 대장 본체를 자르지 않고 남측 왼쪽 벽에 투영한 위치다. 후퇴 깊이와 보관함 칸수·상층 난간 위치는 추정이다. 주소판의 글자를 추가하지 않았다. 실내 보행 및 주차장 진입은 제공하지 않는다.",
+    "roofPhoto": "양 동 모두 대장에 철근콘크리트 경사지붕으로 기록됐다. 어두운 두겁만 가장자리에 덧대고, 재게시된 옥탑 계단실 11.8㎡는 위치와 높이가 없어 설치를 보류했다. 용마루 경사와 방향은 현재 모형의 추정치를 유지했다. 네이버 위성지도와 집품 배치도는 윤곽만 대조했다.",
+    "rearEvidence": "동측의 첫 반환면 9→8만 추가 확인했다. 꺾여 들어가는 그 다음 벽, 북면 및 동간 통로 깊은 곳은 기존 표현을 유지했다. 후면 설비와 가려진 창·주차부 안은 판독 보류다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "지형 기준 55m, 추정 지반 표고 62.776m. 필로티 정면 기단 아래 약 0.61~0.93m의 지표를 따라 하단을 맞췄다.",
+      "limits": "모형 삼각망에서 표면을 조회한 추정치다. 현장 실측이나 실내 바닥 표고가 아니다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "mockAudit": {
+        "surface": "frontage_grade 지표 삼각망의 수치 모의 검사. 동일 건물에서 생성한 비문자 부품만 검사, 기존 건물·문자 메시·Blender 검수는 제외",
+        "samples": 4815,
+        "embedRangeM": [
+          0.021232,
+          0.023983
+        ],
+        "blenderChecked": false
+      },
+      "r1MockAudit": {
+        "surface": "frontage_grade 지표 삼각망의 수치 모의 검사. 글자와 배수관 끝은 접지 대상에서 제외",
+        "samples": 4617,
+        "embedRangeM": [
+          0.02138,
+          0.02283
+        ],
+        "blenderChecked": false
+      }
+    },
+    "estimatesM": {
+      "upperLevels": [
+        2.707,
+        5.775,
+        8.843
+      ],
+      "guardHeight": 0.982,
+      "guardDepth": 0.339,
+      "downpipeRadius": 0.065,
+      "alleyLength": 5.908,
+      "portalStation": 1.887,
+      "labelTranslationENU": [
+        -3.640866827757236,
+        -0.14949849857191566,
+        0
+      ]
+    },
+    "otherViews": [
+      [
+        "카카오 남동쪽 사선 돌출부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802469&pan=312&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 A동 외벽과 전면 나무 가림",
+        "2026-04",
+        "https://map.naver.com/p?c=17.00,0,0,0,adh&p=H47XRJmhsO2NxyNjuhmWCQ,306,7,90,0,0,Float"
+      ],
+      [
+        "네이버 Sol·Heim 표지와 상단 A동",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rJYkPBfEmRbeeMfnLc57Bg,3,4,90,0,0,Float"
+      ],
+      [
+        "카카오 남향 왼쪽 상층과 중앙 돌출난간",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802473&pan=342&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 남향 저층 흰 기둥과 걸레받이",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802473&pan=321&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 두 동 사이 입구와 낙수관. 왼쪽 B, 오른쪽 A",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1LDcL_qt_WQ3zmXrMLCTRQ,11,14,90,0,0,Float"
+      ],
+      [
+        "카카오 B동 입구 위 글자와 흰 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802480&pan=21&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성 지도와 동별 형태 대조",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135394.183,4497389.402,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참고",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495664&urlY=1088227&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "공개 배치도와 A동 1층 계단실 면적. 축척과 세부 치수 판독 보류",
+        "2026-12-16 열람",
+        "https://house.zippoom.com/부동산/경기-과천시-갈현동-솔하임/w6q5ca/단지정보"
+      ],
+      [
+        "솔하임 배치도 원문. 동별 남북 외곽 방향만 대조",
+        "작성일 미확인",
+        "https://image.zippoom.com/zippoom-blueprint/b3edc7dd-a9e9-4242-b2f1-7354b6d06c29%EC%86%94%ED%95%98%EC%9E%84-397000020171214093106871.webp"
+      ],
+      [
+        "대장 층별개요 재게시. 두 동 합계와 동별 면적 구별",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300103820000"
+      ],
+      [
+        "새주소 건물 원도형과 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도 갈현동 382",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "카카오 두 동 사이 입구와 A동 좌측 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 측면 짧은 창·수평창과 통로",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 A동 남동면 돌출창과 가림",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802465&pan=303&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 A동 첫 동측 반환면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 A동 현관과 기둥의 앞뒤",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802473&pan=321&tilt=1&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 A동 창 두 종류와 수직관",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [],
+    "obstacleKinds": [],
+    "lot": {
+      "municipalNumber": "8309",
+      "buildingCode": "4129010300103820000000003",
+      "originalLot": "갈현동 382",
+      "register": "11081100187475",
+      "unit": "A동",
+      "heightM": 14.8,
+      "groundM": 62.776,
+      "floors": 4,
+      "centroidEPSG5186": [
+        198265.512,
+        535290.625
+      ],
+      "footprintM2": 162.173,
+      "currentParcelOverlapPercent": [
+        [
+          "382",
+          100.0
+        ]
+      ],
+      "limits": "주소대장 사용승인일은 2017-12-14로 재게시되어 있다. 대장 대지 409㎡와 현 지적도 필지 도형 419.62㎡는 서로 다르다. 실제 새주소건물 외곽과 동별 대장 높이를 유지했다.",
+      "sha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "solheim-a-se",
+          "Ground",
+          [
+            -168.11,
+            528.59,
+            7.902
+          ],
+          [
+            -178.13,
+            537.02,
+            13.655
+          ],
+          21,
+          [
+            0.717,
+            -0.65,
+            1.245
+          ]
+        ],
+        [
+          "solheim-a-south",
+          "Ground",
+          [
+            -184.923,
+            527.38,
+            8.233
+          ],
+          [
+            -185.57,
+            533.12,
+            11.56
+          ],
+          17,
+          [
+            0.717,
+            -0.65,
+            1.245
+          ]
+        ],
+        [
+          "solheim-a-door",
+          "Ground",
+          [
+            -189.514,
+            527.851,
+            8.436
+          ],
+          [
+            -188.452,
+            532.906,
+            8.702
+          ],
+          27,
+          [
+            0.202,
+            -0.991,
+            1.21
+          ]
+        ],
+        [
+          "solheim-a-pilot",
+          "Ground",
+          [
+            -176.534,
+            530.82,
+            8.305
+          ],
+          [
+            -178.925,
+            535.719,
+            8.62
+          ],
+          24,
+          [
+            0.717,
+            -0.65,
+            1.245
+          ]
+        ],
+        [
+          "solheim-a-east",
+          "Ground",
+          [
+            -170.07,
+            539.69,
+            8.783
+          ],
+          [
+            -177.24,
+            538.6,
+            13.97
+          ],
+          17,
+          [
+            0.717,
+            -0.65,
+            1.245
+          ]
+        ],
+        [
+          "solheim-a-roof",
+          "Ground",
+          [
+            -167.73,
+            529.74,
+            32.276
+          ],
+          [
+            -184.488,
+            540.625,
+            19.36
+          ],
+          34,
+          [
+            0.717,
+            -0.65,
+            1.245
+          ]
+        ],
+        [
+          "solheim-8309-back",
+          "B_8309",
+          [
+            -9.7991,
+            23.0852,
+            19.8002
+          ],
+          [
+            -1.7354,
+            4.0884,
+            7.4
+          ],
+          25.0,
+          [
+            -0.391,
+            0.921,
+            1.32
+          ]
+        ],
+        [
+          "solheim-a-return",
+          "Ground",
+          [
+            -166.7,
+            547.263,
+            12.86
+          ],
+          [
+            -178.11,
+            541.66,
+            14.291
+          ],
+          33,
+          [
+            0.912,
+            0.587,
+            1.303
+          ]
+        ]
+      ],
+      "check": [
+        "동별 관리번호·원점·기단·경사지붕을 기존 편집본과 대조",
+        "도로 쪽 필로티 하단, 보행 높이에서 두 동 사이 낙수관과 환기창 확인",
+        "좁은 면과 사선 돌출부의 창 구분, 최상층 난간 꺾임과 낙수관의 두 굴절",
+        "남향 A동 글자와 남색 표지의 두 줄 문구, 금색 띠와 모서리 사선, 왼쪽 4층의 추정 후퇴부",
+        "추가 북사면 구도는 기존 지붕·뒤면과 가림 확인용이다. 현장 검증 자료로 간주하지 않는다.",
+        "Sol·Heim 기둥과 해무리는 고정하고 A동만 평행이동했는지 확인",
+        "두 촬영점의 시차와 현관 후퇴 한계, 외등·기둥 하단의 사선 확인",
+        "동측 첫 반환면의 작은 창과 두 칸 창, 모서리 수직관·난간을 비교"
+      ]
+    },
+    "addressCrossCheck": {
+      "verifiedHtml": [
+        {
+          "name": "heyzip",
+          "url": "https://heyzip.kr/building/4129010300103820000",
+          "accessed": "2026-12-16",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "length": 67190,
+          "sha256": "1d7e6a179fb1f0a53bc90747e238784c57850e18137b505c47e7a4203a6b960c",
+          "nameVisible": true
+        },
+        {
+          "name": "zippoom",
+          "url": "https://zippoom.com/부동산/경기-과천시-갈현동-솔하임/w6q5ca",
+          "accessed": "2026-12-16",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "length": 488523,
+          "sha256": "c09c0e4352384ace4e2425108e3c4fcc211e79184667fa054db78f54ebd20f9b",
+          "nameVisible": true
+        }
+      ],
+      "note": "헤이집의 건축물 2개 동과 집품의 A동 계단실 18.6㎡는 종전 대조와 일치한다. 옥탑 계단실 면적만으로 위치를 정하지 않았다."
+    },
+    "sightReview": {
+      "kakao": [
+        {
+          "panoId": "1211802469",
+          "pan": 312,
+          "tilt": -14,
+          "label": "남동 큰창·모서리",
+          "url": "https://map.kakao.com/?panoid=1211802469&pan=312&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "previously reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41687892,126.98056203",
+          "reply": {
+            "panoid": "1211802469",
+            "pan": "280.0",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495698.0",
+            "urlY": "1088196.0"
+          },
+          "xy5186": [
+            198279.2,
+            535278.4
+          ]
+        },
+        {
+          "panoId": "1211802473",
+          "pan": 342,
+          "tilt": -14,
+          "label": "남측 4층",
+          "url": "https://map.kakao.com/?panoid=1211802473&pan=342&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "previously reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41689075,126.98040462",
+          "reply": {
+            "panoid": "1211802473",
+            "pan": "272.8",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495673.0",
+            "urlY": "1088199.0"
+          },
+          "xy5186": [
+            198269.2,
+            535279.6
+          ]
+        },
+        {
+          "panoId": "1211802473",
+          "pan": 321,
+          "tilt": 1,
+          "label": "현관·표지",
+          "url": "https://map.kakao.com/?panoid=1211802473&pan=321&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "previously reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41689075,126.98040462",
+          "reply": {
+            "panoid": "1211802473",
+            "pan": "272.8",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495673.0",
+            "urlY": "1088199.0"
+          },
+          "xy5186": [
+            198269.2,
+            535279.6
+          ]
+        },
+        {
+          "panoId": "1211802460",
+          "pan": 305,
+          "tilt": -10,
+          "label": "동쪽 뒤로 꺾이는 부분",
+          "url": "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41683509,126.98079264",
+          "reply": {
+            "panoid": "1211802460",
+            "pan": "283.5",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495747.0",
+            "urlY": "1088186.0"
+          },
+          "xy5186": [
+            198298.8,
+            535274.4
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 38.8,
+            "obliquity": 72.3,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -183.565,
+              549.659
+            ],
+            [
+              -180.87,
+              545.855
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            0,
+            0,
+            0
+          ],
+          "eyeHeightEstimate": 2.45,
+          "reviewedOn": "2026-12-17",
+          "observed": "A동 모서리 수직관 뒤의 짧은 첫 동쪽 반환면에 작은 창과 큰 창이 2·3층에 보인다. 첫 반환면보다 안쪽은 길게 선 창과 난간만 대략 구분되며 정확한 배치와 지붕 높이는 확정하지 못했다."
+        },
+        {
+          "panoId": "1211802465",
+          "pan": 303,
+          "tilt": -14,
+          "label": "남동 돌출부 직각",
+          "url": "https://map.kakao.com/?panoid=1211802465&pan=303&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41686670,126.98063954",
+          "reply": {
+            "panoid": "1211802465",
+            "pan": "283.3",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495722.0",
+            "urlY": "1088191.0"
+          },
+          "xy5186": [
+            198288.8,
+            535276.4
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 22.9,
+            "obliquity": 74.1,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -179.274,
+              543.453
+            ],
+            [
+              -177.079,
+              539.95
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            13,
+            13,
+            15
+          ],
+          "eyeHeightEstimate": 2.45,
+          "reviewedOn": "2026-12-17",
+          "observed": "A동 남동 사선에서 가로로 이어진 4층 창과 흰 난간, 모서리의 검은 수직관과 밝은 관을 확인했다. 중앙 수목이 가린 창은 종전 판독을 유지한다."
+        },
+        {
+          "panoId": "1211802477",
+          "pan": 24,
+          "tilt": -12,
+          "label": "입구 왼쪽 좁은 면",
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41689410,126.98032568",
+          "reply": {
+            "panoid": "1211802477",
+            "pan": "275.8",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495648.0",
+            "urlY": "1088200.0"
+          },
+          "xy5186": [
+            198259.2,
+            535280.0
+          ],
+          "planTest": {
+            "clear": 18,
+            "distance": 6.0,
+            "obliquity": 46.8,
+            "blocked": [
+              "B_8309"
+            ]
+          },
+          "edge": [
+            [
+              -183.889,
+              532.859
+            ],
+            [
+              -187.688,
+              533.565
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            21,
+            21,
+            21
+          ],
+          "eyeHeightEstimate": 2.45,
+          "reviewedOn": "2026-12-17",
+          "observed": "A동 왼쪽 저층 타일·매립된 유리 현관·A동 표지와 Sol·Heim 기둥, 두 외등·검정 금색 띠·흑백 사선, 우측 세로 보관함을 확인했다. B동 동쪽의 작은 두 칸 창과 긴 수평창, 꺾이는 한 쌍의 밝은 관도 보인다."
+        },
+        {
+          "panoId": "1211802520",
+          "pan": 123,
+          "tilt": -3,
+          "label": "북측 뒷벽, 비스듬하고 원거리",
+          "url": "https://map.kakao.com/?panoid=1211802520&pan=123&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "proposed only",
+          "month": null,
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41746375,126.97961979",
+          "reply": {
+            "panoid": "1211802520",
+            "pan": "343.5",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495490.0",
+            "urlY": "1088362.0"
+          },
+          "xy5186": [
+            198196.0,
+            535344.8
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 81.1,
+            "obliquity": 67.9,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -187.664,
+              550.765
+            ],
+            [
+              -184.564,
+              550.161
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            0,
+            0,
+            0
+          ],
+          "eyeHeightEstimate": 2.45
+        }
+      ],
+      "naver": [
+        {
+          "tag": "네이버 A동 외벽과 전면 나무 가림",
+          "month": "2026-04",
+          "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=H47XRJmhsO2NxyNjuhmWCQ,306,7,90,0,0,Float",
+          "queryXY5186": [
+            198281.89,
+            535278.59
+          ],
+          "locationLimit": "해당 queryXY가 있으면 기존 지도 도로 조회점이다. 네이버의 실제 광학 중심 좌표는 확인하지 않았다."
+        },
+        {
+          "tag": "네이버 Sol·Heim 표지와 상단 A동",
+          "month": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rJYkPBfEmRbeeMfnLc57Bg,3,4,90,0,0,Float",
+          "locationLimit": "해당 queryXY가 있으면 기존 지도 도로 조회점이다. 네이버의 실제 광학 중심 좌표는 확인하지 않았다."
+        },
+        {
+          "tag": "네이버 두 동 사이 입구와 낙수관. 왼쪽 B, 오른쪽 A",
+          "month": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1LDcL_qt_WQ3zmXrMLCTRQ,11,14,90,0,0,Float",
+          "locationLimit": "해당 queryXY가 있으면 기존 지도 도로 조회점이다. 네이버의 실제 광학 중심 좌표는 확인하지 않았다."
+        }
+      ],
+      "sky": [
+        [
+          "네이버 위성 지도와 동별 형태 대조",
+          "https://map.naver.com/p?c=14135394.183,4497389.402,18,0,0,1,dh"
+        ],
+        [
+          "카카오 스카이뷰 위치 참고",
+          "https://map.kakao.com/?urlX=495664&urlY=1088227&map_type=TYPE_SKYVIEW&map_level=2"
+        ]
+      ],
+      "limits": "기록의 판독과 별도 신규 시선을 구별했다. 시 도로 조회점에서 얻은 카카오 공개 링크 urlX·urlY에 0.4를 곱해 EPSG:5181 경유 EPSG:5186으로 변환했다. 벽 양끝을 뺀 21개 선분으로 435개 건물 외곽을 대조했다. 수목·차량·고저차·화각은 미반영이다.",
+      "crownModel": "1m·6.3m·대장 높이-0.65m의 각 21분할에 대한 수관 회피선 수. 카메라 Z는 기존 지형 격자 +2.45m, 수관은 모델의 Zelkova 외접 원통이며 영상의 실제 나무와 다를 수 있다."
+    },
+    "r1Evidence": {
+      "note": "동쪽 넓은 A동은 회색 격자 판석과 백색 창틀이다. 남동쪽에서 왼쪽 좁은 면에 층별 2연창, 돌출한 오른쪽 사선 면에 2·3층 전고창과 가는 은색 난간을 배치했다. 4층은 창과 손스침이 한 칸 더 오른쪽으로 꺾인다. 흰 기둥과 어두운 주차부, 오른쪽 끝에서 아래로 두 번 왼쪽으로 꺾이는 빗물관을 따로 만들었다. 집품의 A동 계단실 18.6㎡와 헤이집의 1층 18.6㎡·2~3층 각 126.1㎡·4층 117.5㎡ 합계는 A동 연면적과 맞아 B동에는 전용하지 않았다. 남향은 왼쪽 작은 2연창과 4층 난간, 중앙의 큰 두 층 전고창과 격자 발판·은색 난간, 그 위 짧은 2연창, 오른쪽 회색 무창벽으로 나뉜다. 흰 기둥의 남색 바탕 위에 흰 해무리와 Sol, Heim을 두 줄로 놓았다. 유리문 위 금색 A동, 검정·금색 띠, 어두운 걸레받이와 사선 모서리 경고 무늬를 구분했다.",
+      "roofPhoto": "양 동 모두 대장에 철근콘크리트 경사지붕으로 기록됐다. 어두운 두겁만 가장자리에 덧대고, 재게시된 옥탑 계단실 11.8㎡는 위치와 높이가 없어 설치를 보류했다. 용마루 경사와 방향은 현재 모형의 추정치를 유지했다. 네이버 위성지도와 집품 배치도는 윤곽만 대조했다.",
+      "rearEvidence": "배치도상 북측에 안으로 파인 부분을 확인했다. 남동향에서 가려지는 북동쪽과 서측 깊은 곳은 기존 표현을 유지한다. 동간 통로의 입구 쪽 두 구간만 짧은 환기창과 수직관을 반영했다. 뒤편 개구부와 기계 설비는 판독 보류다.",
+      "limits": "필로티는 기존 대장 높이와 본체 안에서 어두운 면과 기둥으로 표현했다. 실제 통로와 실내 길 안내는 열지 않았다. 석재 종류·줄눈·창 폭과 높이·난간 간격·지붕 아래 마감·표지와 기둥의 치수는 사진 비례 추정이다. 공개 배치도는 동 구분에만 사용했고 주소·동명까지 식별되는 별도 준공 입면도와 후면 사진은 확보하지 못했다. 네이버에서 판독한 작은 해무리는 단순화한 모양이다. 남향 4층의 후퇴 깊이는 확인되지 않아 본체를 잘라내지 않고 외부 난간·음영과 창 배치로 표현했다."
+    },
+    "screenReview": {
+      "scope": "Kakao Roadview, 1280×720 브라우저 화면의 SHA-256과 판독 내용이다. 지도 원본 파노라마의 해시는 아니다. 이미지 파일은 포함하지 않는다.",
+      "frames": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802477",
+          "pan": 24,
+          "tilt": -12,
+          "zoom": 0,
+          "observed": "A동 왼쪽 저층 타일·매립된 유리 현관·A동 표지와 Sol·Heim 기둥, 두 외등·검정 금색 띠·흑백 사선, 우측 세로 보관함을 확인했다. B동 동쪽의 작은 두 칸 창과 긴 수평창, 꺾이는 한 쌍의 밝은 관도 보인다.",
+          "viewportScreenshotSHA256": "2c0d72a767fcea4d403fced2d686d6b90e10cbe30153a0e599d233b70019489f",
+          "viewportScreenshotBytes": 333972
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802477",
+          "pan": 345,
+          "tilt": -25,
+          "zoom": 0,
+          "observed": "동간 통로 남쪽에서 B동의 앞쪽 무창벽, 세 층의 짧은 두 칸 창·수평창과 긴 창, 짙은 두 수직관·은색 두 관과 꺾임, 기둥·바닥 단차를 대조했다. A동은 상단 난간 일부와 왼쪽 외등, 현관 위 표기가 보인다.",
+          "viewportScreenshotSHA256": "809054d408a4a670df6a04f6eb48134051d55bbf9a0ccd636a68608b1d1ec14f",
+          "viewportScreenshotBytes": 316018
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802465&pan=303&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802465",
+          "pan": 303,
+          "tilt": -14,
+          "zoom": 0,
+          "observed": "A동 남동 사선에서 가로로 이어진 4층 창과 흰 난간, 모서리의 검은 수직관과 밝은 관을 확인했다. 중앙 수목이 가린 창은 종전 판독을 유지한다.",
+          "viewportScreenshotSHA256": "f27a20be1899517d5eebb7967a4f3f8105a6d3bf9f7b0de34ee691c62696f511",
+          "viewportScreenshotBytes": 412871
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802460",
+          "pan": 305,
+          "tilt": -10,
+          "zoom": 0,
+          "observed": "A동 모서리 수직관 뒤의 짧은 첫 동쪽 반환면에 작은 창과 큰 창이 2·3층에 보인다. 첫 반환면보다 안쪽은 길게 선 창과 난간만 대략 구분되며 정확한 배치와 지붕 높이는 확정하지 못했다.",
+          "viewportScreenshotSHA256": "8ad1b471d8ff73f5c86fec9ca575d8034284e63494c1187db613f9c1a808d23b",
+          "viewportScreenshotBytes": 417096
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802473&pan=321&tilt=1&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802473",
+          "pan": 321,
+          "tilt": 1,
+          "zoom": 1,
+          "observed": "A동의 파란 Sol·Heim 기둥 오른쪽 뒤로 금색 현관이 보인다. 2477에서는 왼쪽 뒤에 보인 같은 현관이다. 외등·짙은 걸레받이·두 띠와 흑백 사선, 현관 옆 밝은 세로 보관함을 확인했다.",
+          "viewportScreenshotSHA256": "e5c03aae45444506e8a7deeeb2603a2961581bdfed03d27e228fce2048e2107c",
+          "viewportScreenshotBytes": 334177
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802460",
+          "pan": 305,
+          "tilt": -10,
+          "zoom": 1,
+          "observed": "A동 검은 수직관 뒤의 첫 동측 반환면에 보이는 작은 창과 두 칸 큰 창 및 난간을 구분했다. 먼 북동면·주차장 안·이웃 건물은 보완 범위에서 제외했다.",
+          "viewportScreenshotSHA256": "a1d76369b40f9a50f6cfd72f7625cde7ed7c3489bce183f2bb511397e69e611b",
+          "viewportScreenshotBytes": 411294
+        }
+      ]
+    }
+  },
+  "B_8308": {
+    "view": "솔하임 서쪽 B동 남면·서측 발코니와 지붕 돌출창·동간 통로 쪽 일부",
+    "scope": "visible",
+    "date": "2026-04 네이버 · 2026-06 카카오",
+    "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "addressSource": "https://juso.zzxxccvv.com/a/경기/과천시/가일로/26-14",
+    "sign": "B동",
+    "note": "서쪽 B동은 계단형 서측을 따라 짧은 두 칸 창과 전고창·난간, 밝은 무창면이 이어진다. 전고창 열 위 경사지붕의 네 칸 돌출창과 양쪽 수직관, 아래 두 발코니의 원형 그릴을 구분했다. 남측 창 간격과 두 외등·기둥 위치를 다시 맞추고 기존 금색 B동 문자를 유지했다. 동간 통로 쪽은 작은 두 칸 창, 긴 수평창과 더 안쪽 창, 두 짙은 수직관, 벽 아래에서 꺾이는 밝은 배관 한 쌍과 기둥을 추가 대조했다.",
+    "limits": "기존 본체에 어두운 주차부와 기둥을 붙인 방식이다. 실제 현관 후퇴와 주차장 통행을 구현하지 않았다. 창·배관·기둥과 외장재의 치수·종류 및 설비 규격은 사진 비례 추정이다. 우편함 수는 세대수를 뜻하지 않는다. 1211802493은 수목에 가려 입면 근거에서 제외했다.",
+    "roofPhoto": "대장은 철근콘크리트 경사지붕이다. 서측 네 칸 돌출창은 작은 창 열의 처마 밑에서 큰 창 열 위 경사면으로 옮겼다. 원래 Roof와 본체를 자르지 않고 지붕 위에 별도 창·측판·두겁을 덧대어 표현했다. 위치·깊이·상단 높이와 전체 경사·용마루 방향은 추정이다. 옥탑 치수와 반대쪽 시설은 미확인이다.",
+    "rearEvidence": "동쪽 25→24의 앞 12.118m만 통로 입구에서 대조한 창·배관·기둥으로 보완했다. 북쪽 나머지 구간과 후면 절삭부는 기존 표현을 유지한다. 통로 안쪽 음영과 낮은 층, 난간 뒤의 가려진 설비는 판독 보류다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "지형 기준 55m, 추정 지반 표고 63.0449m. 서측 벽을 따라 약 0.05~0.58m, 남측은 약 0.61~0.90m 낮은 지표에 맞췄다.",
+      "limits": "모형 삼각망에서 표면을 조회한 추정치다. 현장 실측이나 실내 바닥 표고가 아니다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.022,
+      "mockAudit": {
+        "surface": "frontage_grade 지표 삼각망의 수치 모의 검사. 동일 건물에서 생성한 비문자 부품만 검사, 기존 건물·문자 메시·Blender 검수는 제외",
+        "samples": 5895,
+        "embedRangeM": [
+          0.020267,
+          0.024655
+        ],
+        "blenderChecked": false
+      },
+      "r1MockAudit": {
+        "surface": "frontage_grade 지표 삼각망의 수치 모의 검사. 글자와 배수관 끝은 접지 대상에서 제외",
+        "samples": 4680,
+        "embedRangeM": [
+          0.02026,
+          0.02384
+        ],
+        "blenderChecked": false
+      }
+    },
+    "estimatesM": {
+      "upperLevels": [
+        2.891,
+        6.038,
+        9.185
+      ],
+      "guardHeight": 0.98,
+      "guardDepth": 0.339,
+      "downpipeRadius": 0.065,
+      "alleyLength": 12.118,
+      "dormerTop": 14.986,
+      "dormerFrontInset": 0.423,
+      "dormerBackInset": 2.734,
+      "dormerWidth": 3.39
+    },
+    "otherViews": [
+      [
+        "카카오 서측 돌출창과 무창벽",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 두 동 사이 입구와 낙수관. 왼쪽 B, 오른쪽 A",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1LDcL_qt_WQ3zmXrMLCTRQ,11,14,90,0,0,Float"
+      ],
+      [
+        "카카오 B동 입구 위 글자와 흰 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802480&pan=21&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 남향 입구와 흰 기둥·검정과 금색 띠",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802480&pan=57&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 입구 문틀과 우편함",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802480&pan=72&tilt=2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "네이버 위성 지도와 동별 형태 대조",
+        "촬영일 미확인",
+        "https://map.naver.com/p?c=14135378.255,4497390.240,18,0,0,1,dh"
+      ],
+      [
+        "카카오 스카이뷰 위치 참고",
+        "촬영일 미확인",
+        "https://map.kakao.com/?urlX=495632&urlY=1088228&map_type=TYPE_SKYVIEW&map_level=2"
+      ],
+      [
+        "공개 배치도와 A동 1층 계단실 면적. 축척과 세부 치수 판독 보류",
+        "2026-12-16 열람",
+        "https://house.zippoom.com/부동산/경기-과천시-갈현동-솔하임/w6q5ca/단지정보"
+      ],
+      [
+        "솔하임 배치도 원문. 동별 남북 외곽 방향만 대조",
+        "작성일 미확인",
+        "https://image.zippoom.com/zippoom-blueprint/b3edc7dd-a9e9-4242-b2f1-7354b6d06c29%EC%86%94%ED%95%98%EC%9E%84-397000020171214093106871.webp"
+      ],
+      [
+        "대장 층별개요 재게시. 두 동 합계와 동별 면적 구별",
+        "2026-12-16 열람",
+        "https://heyzip.kr/building/4129010300103820000"
+      ],
+      [
+        "새주소 건물 원도형과 관리번호",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도 갈현동 382",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "카카오 두 동 사이 입구와 A동 좌측 기둥",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 측면 짧은 창·수평창과 통로",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 수목 가림으로 판독 보류",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802493&pan=90&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 서측 지붕 위치",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 난간 뒤 설비",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-27&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 외등·기둥·두 갈래 창",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802480&pan=21&tilt=-14&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 B동 돌출창 네 칸과 그릴",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-27&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "obstacles": [],
+    "obstacleKinds": [],
+    "lot": {
+      "municipalNumber": "8308",
+      "buildingCode": "4129010300103820000000002",
+      "originalLot": "갈현동 382",
+      "register": "11081100187476",
+      "unit": "B동",
+      "heightM": 15.0,
+      "groundM": 63.0449,
+      "floors": 4,
+      "centroidEPSG5186": [
+        198252.846,
+        535291.291
+      ],
+      "footprintM2": 91.673,
+      "currentParcelOverlapPercent": [
+        [
+          "382",
+          100.0
+        ]
+      ],
+      "limits": "주소대장 사용승인일은 2017-12-14로 재게시되어 있다. 대장 대지 409㎡와 현 지적도 필지 도형 419.62㎡는 서로 다르다. 실제 새주소건물 외곽과 동별 대장 높이를 유지했다.",
+      "sha256": {
+        "15144894.zip": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+        "15146680.zip": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+        "register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092"
+      }
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "blenderChecked": false,
+      "views": [
+        [
+          "solheim-b-west",
+          "Ground",
+          [
+            -215.47,
+            536.1,
+            9.025
+          ],
+          [
+            -201.37,
+            540.3,
+            14.1
+          ],
+          21,
+          [
+            -0.664,
+            -0.56,
+            1.303
+          ]
+        ],
+        [
+          "solheim-b-south",
+          "Ground",
+          [
+            -198.97,
+            527.93,
+            8.419
+          ],
+          [
+            -198.93,
+            534.77,
+            11.85
+          ],
+          17,
+          [
+            -0.664,
+            -0.56,
+            1.303
+          ]
+        ],
+        [
+          "solheim-b-door",
+          "Ground",
+          [
+            -198.97,
+            527.93,
+            8.419
+          ],
+          [
+            -196.813,
+            534.143,
+            9.044
+          ],
+          37,
+          [
+            -0.22,
+            -0.97,
+            1.19
+          ]
+        ],
+        [
+          "solheim-b-pilot",
+          "Ground",
+          [
+            -207.094,
+            534.84,
+            8.927
+          ],
+          [
+            -202.215,
+            537.85,
+            8.799
+          ],
+          23,
+          [
+            -0.664,
+            -0.56,
+            1.303
+          ]
+        ],
+        [
+          "solheim-b-nw",
+          "Ground",
+          [
+            -208.13,
+            547.39,
+            9.667
+          ],
+          [
+            -199.589,
+            544.68,
+            14.55
+          ],
+          19,
+          [
+            -0.664,
+            -0.56,
+            1.303
+          ]
+        ],
+        [
+          "solheim-b-roof",
+          "Ground",
+          [
+            -211.16,
+            533.38,
+            35.216
+          ],
+          [
+            -197.15,
+            541.29,
+            20.51
+          ],
+          34,
+          [
+            -0.664,
+            -0.56,
+            1.303
+          ]
+        ],
+        [
+          "solheim-8308-back",
+          "B_8308",
+          [
+            11.0598,
+            16.3968,
+            17.0803
+          ],
+          [
+            2.1438,
+            3.1784,
+            7.5
+          ],
+          20.6,
+          [
+            0.559,
+            0.829,
+            1.32
+          ]
+        ],
+        [
+          "solheim-b-passage",
+          "Ground",
+          [
+            -191.83,
+            531.18,
+            9.566
+          ],
+          [
+            -193.996,
+            540.519,
+            14.067
+          ],
+          15,
+          [
+            0.972,
+            -0.11,
+            1.106
+          ]
+        ],
+        [
+          "solheim-b-dormer",
+          "Ground",
+          [
+            -211.73,
+            542.646,
+            22.061
+          ],
+          [
+            -200.193,
+            541.235,
+            21.23
+          ],
+          46,
+          [
+            -0.781,
+            0.081,
+            1.239
+          ]
+        ]
+      ],
+      "check": [
+        "동별 관리번호·원점·기단·경사지붕을 기존 편집본과 대조",
+        "도로 쪽 필로티 하단, 보행 높이에서 두 동 사이 낙수관과 환기창 확인",
+        "흰 무창 측벽과 세 층의 난간, B동 글자·기둥 외등과 서측 큰 창 열 위 네 칸 돌출창",
+        "추가 북사면 구도는 기존 지붕·뒤면과 가림 확인용이다. 현장 검증 자료로 간주하지 않는다.",
+        "경사면과 돌출창 측판의 접지·오버레이 확인, 기존 지붕과 옥상 부품 보존",
+        "서측 난간 뒤 그릴 두 곳, 동측 수직관과 짧은 창·두 칸 가로창 대조"
+      ]
+    },
+    "addressCrossCheck": {
+      "verifiedHtml": [
+        {
+          "name": "heyzip",
+          "url": "https://heyzip.kr/building/4129010300103820000",
+          "accessed": "2026-12-16",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "length": 67190,
+          "sha256": "1d7e6a179fb1f0a53bc90747e238784c57850e18137b505c47e7a4203a6b960c",
+          "nameVisible": true
+        },
+        {
+          "name": "zippoom",
+          "url": "https://zippoom.com/부동산/경기-과천시-갈현동-솔하임/w6q5ca",
+          "accessed": "2026-12-16",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "length": 488523,
+          "sha256": "c09c0e4352384ace4e2425108e3c4fcc211e79184667fa054db78f54ebd20f9b",
+          "nameVisible": true
+        }
+      ],
+      "note": "헤이집의 건축물 2개 동과 집품의 A동 계단실 18.6㎡는 종전 대조와 일치한다. 옥탑 계단실 면적만으로 위치를 정하지 않았다."
+    },
+    "sightReview": {
+      "kakao": [
+        {
+          "panoId": "1211802488",
+          "pan": 79,
+          "tilt": -15,
+          "label": "계단형 서면",
+          "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "previously reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41695241,126.98001843",
+          "reply": {
+            "panoid": "1211802488",
+            "pan": "287.3",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495574.0",
+            "urlY": "1088217.0"
+          },
+          "xy5186": [
+            198229.6,
+            535286.8
+          ]
+        },
+        {
+          "panoId": "1211802480",
+          "pan": 57,
+          "tilt": -15,
+          "label": "B동 남향",
+          "url": "https://map.kakao.com/?panoid=1211802480&pan=57&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "previously reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41691849,126.98017051",
+          "reply": {
+            "panoid": "1211802480",
+            "pan": "280.5",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495623.0",
+            "urlY": "1088204.0"
+          },
+          "xy5186": [
+            198249.2,
+            535281.6
+          ]
+        },
+        {
+          "panoId": "1211802480",
+          "pan": 72,
+          "tilt": 2,
+          "label": "문틀·우편함",
+          "url": "https://map.kakao.com/?panoid=1211802480&pan=72&tilt=2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "previously reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41691849,126.98017051",
+          "reply": {
+            "panoid": "1211802480",
+            "pan": "280.5",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495623.0",
+            "urlY": "1088204.0"
+          },
+          "xy5186": [
+            198249.2,
+            535281.6
+          ]
+        },
+        {
+          "panoId": "1211802477",
+          "pan": 345,
+          "tilt": -25,
+          "label": "동간 통로·환기창",
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "reviewed",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41689410,126.98032568",
+          "reply": {
+            "panoid": "1211802477",
+            "pan": "275.8",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495648.0",
+            "urlY": "1088200.0"
+          },
+          "xy5186": [
+            198259.2,
+            535280.0
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 12.0,
+            "obliquity": 64.3,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -192.366,
+              549.072
+            ],
+            [
+              -195.288,
+              534.176
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            21,
+            21,
+            21
+          ],
+          "eyeHeightEstimate": 2.45,
+          "reviewedOn": "2026-12-17",
+          "observed": "동간 통로 남쪽에서 B동의 앞쪽 무창벽, 세 층의 짧은 두 칸 창·수평창과 긴 창, 짙은 두 수직관·은색 두 관과 꺾임, 기둥·바닥 단차를 대조했다. A동은 상단 난간 일부와 왼쪽 외등, 현관 위 표기가 보인다."
+        },
+        {
+          "panoId": "1211802493",
+          "pan": 90,
+          "tilt": -19,
+          "label": "서면 중앙",
+          "url": "https://map.kakao.com/?panoid=1211802493&pan=90&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "reviewed but obscured",
+          "month": "2026-06",
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41700648,126.97987705",
+          "reply": {
+            "panoid": "1211802493",
+            "pan": "303.1",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495552.0",
+            "urlY": "1088227.0"
+          },
+          "xy5186": [
+            198220.8,
+            535290.8
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 28.3,
+            "obliquity": 13.1,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -201.28,
+              539.484
+            ],
+            [
+              -200.475,
+              543.283
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            0,
+            0,
+            0
+          ],
+          "eyeHeightEstimate": 2.45,
+          "reviewedOn": "2026-12-17",
+          "observed": "B동 서측의 수목과 농로만 식별된다. 창 및 상부 마감의 판독 근거에서 제외했다."
+        },
+        {
+          "panoId": "1211802497",
+          "pan": 97,
+          "tilt": -12,
+          "label": "서면 사선",
+          "url": "https://map.kakao.com/?panoid=1211802497&pan=97&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "proposed only",
+          "month": null,
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41705491,126.97982729",
+          "reply": {
+            "panoid": "1211802497",
+            "pan": "326.2",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495534.0",
+            "urlY": "1088244.0"
+          },
+          "xy5186": [
+            198213.6,
+            535297.6
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 37.0,
+            "obliquity": 9.0,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -199.875,
+              543.183
+            ],
+            [
+              -199.171,
+              546.082
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            0,
+            0,
+            0
+          ],
+          "eyeHeightEstimate": 2.45
+        },
+        {
+          "panoId": "1211802520",
+          "pan": 127,
+          "tilt": -3,
+          "label": "북측 뒷벽, 비스듬하고 원거리",
+          "url": "https://map.kakao.com/?panoid=1211802520&pan=127&tilt=-3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "scope": "proposed only",
+          "month": null,
+          "sourceURL": "https://map.kakao.com/link/roadview/37.41746375,126.97961979",
+          "reply": {
+            "panoid": "1211802520",
+            "pan": "343.5",
+            "zoom": "0",
+            "map_type": "TYPE_MAP",
+            "map_attribute": "ROADVIEW",
+            "urlX": "495490.0",
+            "urlY": "1088362.0"
+          },
+          "xy5186": [
+            198196.0,
+            535344.8
+          ],
+          "planTest": {
+            "clear": 21,
+            "distance": 75.6,
+            "obliquity": 64.0,
+            "blocked": []
+          },
+          "edge": [
+            [
+              -194.966,
+              549.576
+            ],
+            [
+              -192.366,
+              549.072
+            ]
+          ],
+          "estimatedTreeClearOf21": [
+            0,
+            0,
+            0
+          ],
+          "eyeHeightEstimate": 2.45
+        }
+      ],
+      "naver": [
+        {
+          "tag": "네이버 두 동 사이 입구와 낙수관. 왼쪽 B, 오른쪽 A",
+          "month": "2026-04",
+          "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1LDcL_qt_WQ3zmXrMLCTRQ,11,14,90,0,0,Float",
+          "locationLimit": "해당 queryXY가 있으면 기존 지도 도로 조회점이다. 네이버의 실제 광학 중심 좌표는 확인하지 않았다."
+        }
+      ],
+      "sky": [
+        [
+          "네이버 위성 지도와 동별 형태 대조",
+          "https://map.naver.com/p?c=14135378.255,4497390.240,18,0,0,1,dh"
+        ],
+        [
+          "카카오 스카이뷰 위치 참고",
+          "https://map.kakao.com/?urlX=495632&urlY=1088228&map_type=TYPE_SKYVIEW&map_level=2"
+        ]
+      ],
+      "limits": "기록의 판독과 별도 신규 시선을 구별했다. 시 도로 조회점에서 얻은 카카오 공개 링크 urlX·urlY에 0.4를 곱해 EPSG:5181 경유 EPSG:5186으로 변환했다. 벽 양끝을 뺀 21개 선분으로 435개 건물 외곽을 대조했다. 수목·차량·고저차·화각은 미반영이다.",
+      "crownModel": "1m·6.3m·대장 높이-0.65m의 각 21분할에 대한 수관 회피선 수. 카메라 Z는 기존 지형 격자 +2.45m, 수관은 모델의 Zelkova 외접 원통이며 영상의 실제 나무와 다를 수 있다."
+    },
+    "r1Evidence": {
+      "note": "서쪽 B동은 북서쪽으로 여러 번 꺾이는 도형이다. 서측 계단식 외벽의 흰 2분할창 세 층과 그 오른편 세 층의 전고창과 돌출한 은색 난간, 오른쪽의 밝은 무창벽을 구분했다. 남측 도로에서 본 두 줄의 흰 2연창 아래에 흰 기둥과 외등을 두고, 출입부 위에 B동만 표시했다. 두 동 사이 통로의 짧은 환기창과 금속 낙수관은 입구에 가까운 부분에만 배치했다. 입구의 금장 문틀과 좌측 우편함, 흰 기둥의 검정·금색 가는 두 띠를 구분했다.",
+      "roofPhoto": "양 동 모두 대장에 철근콘크리트 경사지붕으로 기록됐다. 회색 경사 금속 마감과 작고 긴 돌출창을 확인했다. 기존 지붕은 자르지 않고 처마 아래에 창과 덮개만 표현했다. 용마루 경사와 방향은 현재 모형의 추정치를 유지했다. 네이버 위성지도와 집품 배치도는 윤곽만 대조했다.",
+      "rearEvidence": "북측의 계단식 절삭부는 새주소 원형을 유지했다. 북쪽 후면과 동측 깊은 곳은 기존 표현을 유지한다. 동간 통로의 입구 쪽 두 구간만 짧은 환기창과 수직관을 반영했다. 뒤편 개구부와 기계 설비는 판독 보류다.",
+      "limits": "필로티는 기존 대장 높이와 본체 안에서 어두운 면과 기둥으로 표현했다. 실제 통로와 실내 길 안내는 열지 않았다. 석재 종류·줄눈·창 폭과 높이·난간 간격·지붕 아래 마감·표지와 기둥의 치수는 사진 비례 추정이다. 공개 배치도는 동 구분에만 사용했고 주소·동명까지 식별되는 별도 준공 입면도와 후면 사진은 확보하지 못했다. 우편함 칸수는 표현용 추정이며 세대수를 나타내지 않는다."
+    },
+    "screenReview": {
+      "scope": "Kakao Roadview, 1280×720 브라우저 화면의 SHA-256과 판독 내용이다. 지도 원본 파노라마의 해시는 아니다. 이미지 파일은 포함하지 않는다.",
+      "frames": [
+        {
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802477",
+          "pan": 24,
+          "tilt": -12,
+          "zoom": 0,
+          "observed": "A동 왼쪽 저층 타일·매립된 유리 현관·A동 표지와 Sol·Heim 기둥, 두 외등·검정 금색 띠·흑백 사선, 우측 세로 보관함을 확인했다. B동 동쪽의 작은 두 칸 창과 긴 수평창, 꺾이는 한 쌍의 밝은 관도 보인다.",
+          "viewportScreenshotSHA256": "2c0d72a767fcea4d403fced2d686d6b90e10cbe30153a0e599d233b70019489f",
+          "viewportScreenshotBytes": 333972
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802477",
+          "pan": 345,
+          "tilt": -25,
+          "zoom": 0,
+          "observed": "동간 통로 남쪽에서 B동의 앞쪽 무창벽, 세 층의 짧은 두 칸 창·수평창과 긴 창, 짙은 두 수직관·은색 두 관과 꺾임, 기둥·바닥 단차를 대조했다. A동은 상단 난간 일부와 왼쪽 외등, 현관 위 표기가 보인다.",
+          "viewportScreenshotSHA256": "809054d408a4a670df6a04f6eb48134051d55bbf9a0ccd636a68608b1d1ec14f",
+          "viewportScreenshotBytes": 316018
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802493&pan=90&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802493",
+          "pan": 90,
+          "tilt": -19,
+          "zoom": 0,
+          "observed": "B동 서측의 수목과 농로만 식별된다. 창 및 상부 마감의 판독 근거에서 제외했다.",
+          "viewportScreenshotSHA256": "5d61788e30a15fd93f74d563fd05e13446faf085c9109edfc84ce57458b997ed",
+          "viewportScreenshotBytes": 469315
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802488",
+          "pan": 79,
+          "tilt": -33,
+          "zoom": 0,
+          "observed": "서측 B동의 두 칸 창 세 줄, 전고창과 가는 난간 세 줄, 오른쪽 무창면 및 지붕의 돌출창을 확인했다.",
+          "viewportScreenshotSHA256": "c0e01d16b1d842c4f13e65e66d937d754d5ff9440f6e1ec5d3096e9f0219d9d0",
+          "viewportScreenshotBytes": 436244
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-27&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802488",
+          "pan": 79,
+          "tilt": -27,
+          "zoom": 0,
+          "observed": "B동 서측 전고창의 아래 두 층에서 난간 뒤 원형 그릴이 있는 밝은 상자를 확인했다. 맨 위 난간의 호스 모양으로 실외기를 더 만들지 않았다.",
+          "viewportScreenshotSHA256": "f003d61095530728bc866bb59a8070815bf8eb6dbb994cff5e102c6a2f3cd61f",
+          "viewportScreenshotBytes": 439736
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802480&pan=21&tilt=-14&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802480",
+          "pan": 21,
+          "tilt": -14,
+          "zoom": 1,
+          "observed": "B동 남면의 두 쌍의 창, 외등 달린 두 기둥과 두 띠, 오른쪽 모서리 사선, 그늘 아래 현관을 비교했다. 현관 위치와 주차 깊이는 정확히 측정하지 않았다.",
+          "viewportScreenshotSHA256": "6d4ab972b9d1cedb12bd721caecfd51299d6c206e37b4cca97911161cb2ca4f8",
+          "viewportScreenshotBytes": 311573
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-27&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+          "month": "2026-06",
+          "reviewDate": "2026-12-17",
+          "panoId": "1211802488",
+          "pan": 79,
+          "tilt": -27,
+          "zoom": 1,
+          "observed": "B동 서쪽 큰 창 열의 바로 위에 지붕선보다 높은 네 칸 돌출창이 보인다. 그 양쪽 짙은 수직관, 아래 두 발코니의 원형 그릴과 난간을 구분했다.",
+          "viewportScreenshotSHA256": "cbddd946dae2239904c98da8de4a558bf2b5435964b7b60f0b628de934322dee",
+          "viewportScreenshotBytes": 426480
+        }
+      ]
+    }
+  }
+}

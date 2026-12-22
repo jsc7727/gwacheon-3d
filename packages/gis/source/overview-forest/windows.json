@@ -1,0 +1,264 @@
+{
+  "S2B_52SCG_20261008_0_L2A-nir.bin": {
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2026/10/S2B_52SCG_20261008_0_L2A/B08.tif",
+    "crs": "EPSG:32652",
+    "window": [
+      2051,
+      5662,
+      189,
+      177
+    ],
+    "transform": [
+      10.0,
+      0.0,
+      320510.0,
+      0.0,
+      -10.0,
+      4143380.0
+    ],
+    "shape": [
+      177,
+      189
+    ],
+    "dtype": "uint16",
+    "stac": "S2B_52SCG_20261008_0_L2A",
+    "date": "2026-10-08T02:27:12.132000Z",
+    "cloud": 0.003092,
+    "band": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 10,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ],
+    "sha256": "6c5a35cba84deb1046970d67d51b020b228a0aff3906b86065c7adf242e7d028",
+    "earthsearch:boa_offset_applied": true,
+    "s2:processing_baseline": "05.13",
+    "s2:tile_id": "S2B_OPER_MSI_L2A_TL_2BPS_20261008T042548_A050079_T52SCG_N05.13",
+    "catalogue": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_52SCG_20261008_0_L2A"
+  },
+  "S2B_52SCG_20261008_0_L2A-red.bin": {
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2026/10/S2B_52SCG_20261008_0_L2A/B04.tif",
+    "crs": "EPSG:32652",
+    "window": [
+      2051,
+      5662,
+      189,
+      177
+    ],
+    "transform": [
+      10.0,
+      0.0,
+      320510.0,
+      0.0,
+      -10.0,
+      4143380.0
+    ],
+    "shape": [
+      177,
+      189
+    ],
+    "dtype": "uint16",
+    "stac": "S2B_52SCG_20261008_0_L2A",
+    "date": "2026-10-08T02:27:12.132000Z",
+    "cloud": 0.003092,
+    "band": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 10,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ],
+    "sha256": "82b615016836f274ea7026915c677f8a100880c67b5ce0c83947818cb297be15",
+    "earthsearch:boa_offset_applied": true,
+    "s2:processing_baseline": "05.13",
+    "s2:tile_id": "S2B_OPER_MSI_L2A_TL_2BPS_20261008T042548_A050079_T52SCG_N05.13",
+    "catalogue": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_52SCG_20261008_0_L2A"
+  },
+  "S2B_52SCG_20261008_0_L2A-scl.bin": {
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2026/10/S2B_52SCG_20261008_0_L2A/SCL.tif",
+    "crs": "EPSG:32652",
+    "window": [
+      1024,
+      2830,
+      96,
+      90
+    ],
+    "transform": [
+      20.0,
+      0.0,
+      320480.0,
+      0.0,
+      -20.0,
+      4143400.0
+    ],
+    "shape": [
+      90,
+      96
+    ],
+    "dtype": "uint8",
+    "stac": "S2B_52SCG_20261008_0_L2A",
+    "date": "2026-10-08T02:27:12.132000Z",
+    "cloud": 0.003092,
+    "band": [
+      {
+        "nodata": 0,
+        "data_type": "uint8",
+        "spatial_resolution": 20
+      }
+    ],
+    "sha256": "db5f6cf4f78eb28e95b3f85346e83d1b778c37600f1f38e743ee0b8d3d4f7a5c",
+    "earthsearch:boa_offset_applied": true,
+    "s2:processing_baseline": "05.13",
+    "s2:tile_id": "S2B_OPER_MSI_L2A_TL_2BPS_20261008T042548_A050079_T52SCG_N05.13",
+    "catalogue": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_52SCG_20261008_0_L2A"
+  },
+  "S2C_52SCG_20260615_0_L2A-nir.bin": {
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2026/6/S2C_52SCG_20260615_0_L2A/B08.tif",
+    "crs": "EPSG:32652",
+    "window": [
+      2051,
+      5662,
+      189,
+      177
+    ],
+    "transform": [
+      10.0,
+      0.0,
+      320510.0,
+      0.0,
+      -10.0,
+      4143380.0
+    ],
+    "shape": [
+      177,
+      189
+    ],
+    "dtype": "uint16",
+    "stac": "S2C_52SCG_20260615_0_L2A",
+    "date": "2026-06-15T02:27:12.397000Z",
+    "cloud": 0.078766,
+    "band": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 10,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ],
+    "sha256": "b7160042cb46a7ee730adb4b6d17add3e592e016c91473de69bfe1209bf1f7be",
+    "earthsearch:boa_offset_applied": true,
+    "s2:processing_baseline": "05.12",
+    "s2:tile_id": "S2C_OPER_MSI_L2A_TL_2CPS_20260615T054156_A009268_T52SCG_N05.12",
+    "catalogue": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52SCG_20260615_0_L2A"
+  },
+  "S2C_52SCG_20260615_0_L2A-red.bin": {
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2026/6/S2C_52SCG_20260615_0_L2A/B04.tif",
+    "crs": "EPSG:32652",
+    "window": [
+      2051,
+      5662,
+      189,
+      177
+    ],
+    "transform": [
+      10.0,
+      0.0,
+      320510.0,
+      0.0,
+      -10.0,
+      4143380.0
+    ],
+    "shape": [
+      177,
+      189
+    ],
+    "dtype": "uint16",
+    "stac": "S2C_52SCG_20260615_0_L2A",
+    "date": "2026-06-15T02:27:12.397000Z",
+    "cloud": 0.078766,
+    "band": [
+      {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 10,
+        "scale": 0.0001,
+        "offset": -0.1
+      }
+    ],
+    "sha256": "8bb4415c4cecd2eb7689956b94b3fe969fcf3450bc3d7b59e277d5279db39fe9",
+    "earthsearch:boa_offset_applied": true,
+    "s2:processing_baseline": "05.12",
+    "s2:tile_id": "S2C_OPER_MSI_L2A_TL_2CPS_20260615T054156_A009268_T52SCG_N05.12",
+    "catalogue": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52SCG_20260615_0_L2A"
+  },
+  "S2C_52SCG_20260615_0_L2A-scl.bin": {
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2026/6/S2C_52SCG_20260615_0_L2A/SCL.tif",
+    "crs": "EPSG:32652",
+    "window": [
+      1024,
+      2830,
+      96,
+      90
+    ],
+    "transform": [
+      20.0,
+      0.0,
+      320480.0,
+      0.0,
+      -20.0,
+      4143400.0
+    ],
+    "shape": [
+      90,
+      96
+    ],
+    "dtype": "uint8",
+    "stac": "S2C_52SCG_20260615_0_L2A",
+    "date": "2026-06-15T02:27:12.397000Z",
+    "cloud": 0.078766,
+    "band": [
+      {
+        "nodata": 0,
+        "data_type": "uint8",
+        "spatial_resolution": 20
+      }
+    ],
+    "sha256": "e5751b09004f19de316f2f1926190b74dd613ddf2057f46ef87b1d0c71c64e06",
+    "earthsearch:boa_offset_applied": true,
+    "s2:processing_baseline": "05.12",
+    "s2:tile_id": "S2C_OPER_MSI_L2A_TL_2CPS_20260615T054156_A009268_T52SCG_N05.12",
+    "catalogue": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52SCG_20260615_0_L2A"
+  },
+  "worldcover.bin": {
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36E126_Map.tif",
+    "crs": "EPSG:4326",
+    "window": [
+      11665,
+      18961,
+      249,
+      187
+    ],
+    "transform": [
+      8.333333333333333e-05,
+      0.0,
+      126.97208333333333,
+      0.0,
+      -8.333333333333333e-05,
+      37.419916666666666
+    ],
+    "shape": [
+      187,
+      249
+    ],
+    "dtype": "uint8",
+    "version": "ESA WorldCover 2021 v200",
+    "fileSha256": "85e6cfa1b0b0eb845ff6319c35b0c05ceef0c52e935d6be650543c75dfb85f06",
+    "sha256": "8893f4ee76a70c1e0beb75573adbcc4b5a34ff47ccb91cc417d9c38e6089919f"
+  }
+}

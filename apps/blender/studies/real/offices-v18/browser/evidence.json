@@ -1,0 +1,13 @@
+{
+  "version": 18,
+  "sha256": {
+    "walk-map.png": "3acc27b6e1b5507caf475b3c282a2440cea593f161664b5be9c4cbfe21ef53ba",
+    "walk-air.png": "842a99c28d1ad016252a780978afa82a1e82654e3faeeaeb31583a9b05dd0363",
+    "walk-landed.png": "5b115b0f24896fc46ce646355b723501f18f28cd0ad34de45db249b16973cdc6",
+    "walk-route.png": "e4ff98d078b1292926ac2f9fa3ac85e8b9616397015b59786a3cecbccd055320",
+    "walk-jump.png": "d4dc037b9cc5d90a757542e93c93bfc7b91c749a517ca566ac8ee4fc2d1cf3be",
+    "gabia-front.png": "c86d3db16cfe8853f1c9001333811cdb668e81efb8db1def18251279d10b25ff",
+    "summary.log": "77e6226d2c919df1910cdb546e704df3b8a3ed2af67d3a3d486bc864a7675bd4",
+    "glb.log": "7371438f92f6d23353deb3fdc4990fcedddd0d1cc9b45713ce79b9d1978f735b"
+  }
+}

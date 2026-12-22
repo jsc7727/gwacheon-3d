@@ -1,0 +1,972 @@
+{
+  "asOf": "2026-12-16",
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "verifiedElevation": false,
+  "verifiedBackwall": false,
+  "origin": [
+    198450.0,
+    534750.0
+  ],
+  "crs": "EPSG:5186",
+  "datumM": 55,
+  "scope": "갈현고가교 P12에서 성남 쪽 A2 신축이음까지 독립 검토. 원본 도시와 높이·보행·도로 변경 없음.",
+  "candidate": {
+    "label": "A2",
+    "estimate": true,
+    "approved": false,
+    "notNavigable": true,
+    "centre": [
+      35.426158098,
+      -362.114841775
+    ],
+    "centreXY5186": [
+      198485.426158098,
+      534387.885158225
+    ],
+    "along": [
+      0.835038958,
+      -0.55019082
+    ],
+    "across": [
+      -0.394866946,
+      -0.937378818
+    ],
+    "axisM": 47.150444569,
+    "skew": 0.186007938,
+    "crownZ": 12.520783539,
+    "stationM": 294.936115231,
+    "left": [
+      41.684799192,
+      -347.257387515
+    ],
+    "right": [
+      29.167517005,
+      -376.972296035
+    ],
+    "acrossRightUnit": [
+      -0.55019082,
+      -0.835038958
+    ],
+    "faceEquationLocalXYC": [
+      0.937378818,
+      -0.394866946,
+      -176.194911855
+    ],
+    "faceEquation5186XYC": [
+      0.937378818,
+      -0.394866946,
+      24956.07808096
+    ],
+    "P12": {
+      "left": [
+        2.484747592,
+        -321.429241007,
+        11.771026271
+      ],
+      "centre": [
+        -3.9463,
+        -336.1731,
+        12.069026271
+      ],
+      "right": [
+        -10.377347592,
+        -350.916958993,
+        11.771026271
+      ],
+      "frameLeft": [
+        2.4198285,
+        -321.578074914,
+        11.774226271
+      ],
+      "frameRight": [
+        -10.3124285,
+        -350.768125086,
+        11.774226271
+      ]
+    },
+    "A2": {
+      "left": [
+        41.684799192,
+        -347.257387515,
+        12.222783539
+      ],
+      "centre": [
+        35.426158098,
+        -362.114841775,
+        12.520783539
+      ],
+      "right": [
+        29.167517005,
+        -376.972296035,
+        12.222783539
+      ],
+      "frameLeft": [
+        41.621620481,
+        -347.407368125,
+        12.225983539
+      ],
+      "frameRight": [
+        29.230695716,
+        -376.822315424,
+        12.225983539
+      ]
+    },
+    "deckCornersENU": [
+      [
+        2.484747592,
+        -321.429241007,
+        11.771026271
+      ],
+      [
+        -10.377347592,
+        -350.916958993,
+        11.771026271
+      ],
+      [
+        29.167517005,
+        -376.972296035,
+        12.222783539
+      ],
+      [
+        41.684799192,
+        -347.257387515,
+        12.222783539
+      ]
+    ],
+    "widthM": 31.7,
+    "planAreaM2": 1494.669092822,
+    "sideLengthsM": {
+      "left": 46.943979353,
+      "right": 47.356909784
+    },
+    "description": "좌표는 도시 원점 기준 m. P12와 A2는 좌·중·우 포장면 높이의 검토용 꼭짓점이다. 성남 방향 along의 직각 우측을 x로 둔다. 경계의 P12 기준 종거리 s=axisM+skew·x이며 A2 단면의 위치는 centre+x·across다. faceEquation의 세 수는 aE+bN+c=0의 계수이며 음수가 P12 쪽이다. stationM은 r3 내부 기준이다. 신축이음 중심을 시각화하는 후보로 교대 흉벽·받침·기초의 확정 위치는 없다."
+  },
+  "inputs": {
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/metadata.json": "85b4d931322d212abad0fc11e3b2d128f509d1f81a0c63dbb1f85b003ad94db6",
+    "apps/blender/review-queue/infrastructure/galhyeon-line/r3/inspection.json": "67c1daf914b4c1326546311dee90c7d80f489fb551a99430ad0446c62fef0bdb",
+    "packages/gis/galhyeon-profile.json": "346111809b5a57cfc15b282189365960cb3ce3920295035f79191f08701098e7",
+    "packages/gis/galhyeon-east.json": "3fee97438bddce6cc3c7bf3e8057106cac74f5d73a4af92406b5a2f872f19767",
+    "packages/gis/galhyeon-viaduct-sources.json": "9f4cd67497c91e18f271794e24285737805e66008500bd1281c1a60b6c902226",
+    "packages/gis/galhyeon-widths.json": "aa4a32e07d8280b532dfe45e019bf35e1ad9f6a71cc2f580f8645ee6d5ab782b",
+    "packages/gis/source/terrain.json": "cb7e761f2f1d71542672d89ad5383fbed7ebfd850f6bedaa0b9c79a6d0fa5b6d",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/galhyeon-terrain-review.json": "03e6188df1c77fd7757726f9f69b8608b565cab10909d8346cdb9402182eef4e"
+  },
+  "municipal": {
+    "15144894": {
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "date": "2026-07-27",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do"
+    },
+    "15145144": {
+      "sha256": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145144/fileData.do"
+    },
+    "15145195": {
+      "sha256": "770b60635da605cfcbd4ecfcd604f02cbf20c9c60e8fb5ade5bfd12249088000",
+      "date": "2026-08-06",
+      "url": "https://www.data.go.kr/data/15145195/fileData.do"
+    },
+    "15129912": {
+      "sha256": "1d38ec4108cebebb560796e54a991a5ec6a8cbdcd1bf381a892c995349b476a1",
+      "date": "2026-01-14",
+      "url": "https://www.data.go.kr/data/15129912/fileData.do"
+    }
+  },
+  "confidence": {
+    "marker": "2024년 3월 양쪽 A2 표찰과 신축이음 확인",
+    "station": "사진으로 추정. 평면의 회전각과 이음 바깥쪽 끝 가정에 따라 변동",
+    "height": "모형 경사 연장. 2026년 지형 및 교대 접속고 미확인",
+    "limits": "조서·지적도와 일치하는 준공 교대 좌표를 확보하지 못했다. 도시 이관과 보행 연결은 보류한다."
+  },
+  "register": {
+    "portal": "https://bti.kict.re.kr/bti/publicMain/main.do",
+    "source": {
+      "edition": 2026,
+      "asOf": "2025-12-31",
+      "noticeNo": 84,
+      "postedOn": "2026-05-28",
+      "file": "2026_도로_교량_및_터널현황조서.xls",
+      "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20260818161430444.xls&fileOrgName=2026_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+      "sha256": "077ebf5406e273da731f0445ecdb6d7f2c085edbdeb31ea2288ebee692e93405",
+      "sheet": "2025_교량",
+      "excelRow": 210
+    },
+    "facility": {
+      "facilityNo": "715366",
+      "name": "갈현고가교",
+      "location": "경기도 과천시 갈현동",
+      "route": "고속국도110호선",
+      "manager": "제2경인연결고속도로㈜ 본사",
+      "constructionYear": 2017,
+      "lengthM": 530,
+      "widthM": 31.8,
+      "effectiveWidthM": 31.8,
+      "maxDeckTopToGroundOrWaterM": 7,
+      "spanCount": 13,
+      "maxSpanM": 65,
+      "superstructure": "강박스거더교",
+      "substructureAsListed": "역 T형식교대"
+    },
+    "P2toP12M": 425.30037,
+    "remainingToNorthWestM": 57.549185431,
+    "note": "흉벽 사이 교장과 수평 중심 거리의 차이는 북서쪽 잔여 구간 규모 점검용이다. P1의 위치·경간 배열·설계 측점 역산에 사용하지 않는다."
+  },
+  "design": {
+    "title": "갈현고가교 방음터널 설치공사 통신분야 설계도면",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=13&fileType=&prcmBsneSeCd=07#page=24",
+    "sha256": "ea79779c985bb3af02da61f7d29d96e02700ff9b6b118a6a56397d6cfe0a9f8d",
+    "alignment": {
+      "pages": [
+        5,
+        32,
+        33
+      ],
+      "sheets": [
+        "SYS-001",
+        "EC-001",
+        "EC-002"
+      ],
+      "stationDirection": "안양 쪽에서 성남 쪽으로 증가",
+      "noiseTunnelStart": "6+940",
+      "noiseTunnelEnd": "7+785",
+      "stationDifferenceM": 845,
+      "note": "32·33쪽의 방음터널 시종점 표기를 읽고 측점 숫자를 뺐다. 측점 보정이나 준공 실측 연장은 확인하지 못했다. 5쪽은 과천영업소와 인덕원IC 사이 교량부를 사선으로 구분한다. 교대의 정확한 측점은 읽을 수 없다."
+    },
+    "crossSection": {
+      "page": 24,
+      "sheet": "LCS-003",
+      "scale": "NONE",
+      "lanesPerDirection": 3,
+      "frameAxisWidthsMm": [
+        15690,
+        15690
+      ],
+      "overallAxisWidthMm": 31380,
+      "laneIndicatorCenterSpacingMm": 3600,
+      "roadToIndicatorUndersideMm": 5300,
+      "profile": "성남 방향을 바라본 단면에서 왼쪽은 안양행, 오른쪽은 성남행이다. 중앙 지주에서 분리되는 쌍아치와 양쪽 외곽 및 중앙 사재, 중앙에서 바깥쪽으로 낮아지는 노면을 표시했다.",
+      "limits": "치수선의 값만 기록했다. 골조 축 사이 거리는 교량의 총폭과 다르다. 표시판 간격만으로 노면 차로 폭을 확정할 수 없다. 표시판 하단까지의 치수는 아치 정점 높이나 교량 하부의 통과 높이가 아니다."
+    }
+  },
+  "cameraSource": "카카오 로드뷰 공식 링크로 회신한 URL의 urlX·urlY를 2.5로 나누고 EPSG:5181에서 5186으로 환산했다. 좌표로 다시 질의한 결과도 같은 촬영점이다. 촬영월과 표지·이음은 주 작업자가 실화면에서 확인했다.",
+  "cameras": {
+    "1180280724": {
+      "xy": [
+        198475.200000001,
+        534407.6
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40913948,126.98284245",
+      "redirectURL": "https://map.kakao.com/?panoid=1180280724&pan=303.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496188.0&urlY=1086019.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40902775,126.98277697",
+      "repeatLocationSHA256": "616001f6f1e35948c66b09ade5d42536075819996001e44591de92af5e60e946",
+      "pan": 123,
+      "tilt": 17,
+      "note": "낮은 방호벽에서 투광형 골조로 전환. 그림자·차량으로 바닥 이음은 판독 보류.",
+      "panoId": "1180280724",
+      "date": "2024-03",
+      "view": "https://map.kakao.com/?panoid=1180280724&pan=123&tilt=17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1180280711": {
+      "xy": [
+        198492.0,
+        534396.4
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40892731,126.98289757",
+      "redirectURL": "https://map.kakao.com/?panoid=1180280711&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496230.0&urlY=1085991.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40892686,126.98296675",
+      "repeatLocationSHA256": "a5c04b8b578d569af723e4e0abc4648f1e87ec4c6baf303ac7b38a76f8cd29f5",
+      "side": -1,
+      "pan": 303,
+      "tilt": 17,
+      "sign": [
+        1045,
+        425
+      ],
+      "metal": [
+        [
+          1013,
+          475
+        ],
+        [
+          355,
+          571
+        ]
+      ],
+      "note": "오른쪽 흰 바탕 A2 표찰과 금속 이음. 첫 점 y±5, 둘째 점 y570~572. 이전 근삿값 (357,571)을 (355,571)로 재판독.",
+      "panoId": "1180280711",
+      "date": "2024-03",
+      "view": "https://map.kakao.com/?panoid=1180280711&pan=303&tilt=17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1180282213": {
+      "xy": [
+        198469.599999999,
+        534385.2
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40882151,126.98281147",
+      "redirectURL": "https://map.kakao.com/?panoid=1180282213&pan=123.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496174.0&urlY=1085963.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40882591,126.98271376",
+      "repeatLocationSHA256": "60dc10d78171cc1b81ae9c306836012f100ccfece7a3efa4f87172d019ba71c1",
+      "pan": 123,
+      "tilt": 20,
+      "note": "낮은 방호벽에서 투광형 골조로 전환. 그림자·차량으로 바닥 이음은 판독 보류.",
+      "panoId": "1180282213",
+      "date": "2024-03",
+      "view": "https://map.kakao.com/?panoid=1180282213&pan=123&tilt=20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1180282226": {
+      "xy": [
+        198486.400000001,
+        534373.999999999
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40871358,126.98301990",
+      "redirectURL": "https://map.kakao.com/?panoid=1180282226&pan=123.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496216.0&urlY=1085935.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40872502,126.98290354",
+      "repeatLocationSHA256": "3e31a0bef9afd76c37ab16691786bea889d515e332e965b4bbaa4e6279641a6f",
+      "side": 1,
+      "pan": 303,
+      "tilt": 16,
+      "sign": [
+        368,
+        347
+      ],
+      "metal": [
+        [
+          399,
+          390
+        ],
+        [
+          979,
+          345
+        ]
+      ],
+      "note": "왼쪽 흰 A2 표찰과 차도를 가로지르는 이음. 표찰은 위치 대조에만 사용.",
+      "panoId": "1180282226",
+      "date": "2024-03",
+      "view": "https://map.kakao.com/?panoid=1180282226&pan=303&tilt=16&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1211807974": {
+      "xy": [
+        198500.8,
+        534466.8
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40951795,126.98310216",
+      "redirectURL": "https://map.kakao.com/?panoid=1211807974&pan=99.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496252.0&urlY=1086167.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40956119,126.98306601",
+      "repeatLocationSHA256": "2d16d4e3864ce1225081ed75529c69d8b026520c71bfdeb7b55767374a1a6561",
+      "pan": 191,
+      "tilt": 0,
+      "lowerCorner": [
+        644,
+        261
+      ],
+      "yTolerancePx": 5,
+      "distantPanelX": null,
+      "note": "나무 끝에 가림. x±10",
+      "panoId": "1211807974",
+      "date": "2026-06",
+      "view": "https://map.kakao.com/?panoid=1211807974&pan=191&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1211807885": {
+      "xy": [
+        198555.199999999,
+        534437.2
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40928376,126.98365568",
+      "redirectURL": "https://map.kakao.com/?panoid=1211807885&pan=336.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496388.0&urlY=1086093.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40929458,126.98368053",
+      "repeatLocationSHA256": "6cb11eb55e7ba33af56cf74e3f3cc220c55167e6c8f9c69e7d0eef220306756d",
+      "pan": 243,
+      "tilt": 0,
+      "lowerCorner": [
+        632,
+        276
+      ],
+      "yTolerancePx": 10,
+      "distantPanelX": null,
+      "note": "수목 뒤 지지점 추정. x±14",
+      "panoId": "1211807885",
+      "date": "2026-06",
+      "view": "https://map.kakao.com/?panoid=1211807885&pan=243&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1211808411": {
+      "xy": [
+        198414.4,
+        534475.2
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40961155,126.98210434",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808411&pan=303.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496036.0&urlY=1086188.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40963674,126.98209007",
+      "repeatLocationSHA256": "d89aa8ed8693e6580a967c3563c6b094e610034c6ea590377026c98a8e085703",
+      "pan": 140,
+      "tilt": 0,
+      "lowerCorner": [
+        600,
+        292
+      ],
+      "yTolerancePx": 5,
+      "distantPanelX": 571,
+      "note": "가로등 겹침",
+      "panoId": "1211808411",
+      "date": "2026-06",
+      "view": "https://map.kakao.com/?panoid=1211808411&pan=140&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1211808401": {
+      "xy": [
+        198455.6,
+        534465.2
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40950180,126.98253651",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808401&pan=208.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496139.0&urlY=1086163.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40954670,126.98255546",
+      "repeatLocationSHA256": "5a94091128086622a23a17f86127b1212b3e9166526d3e512a62c991ee20781c",
+      "pan": 163,
+      "tilt": 0,
+      "lowerCorner": [
+        565,
+        290
+      ],
+      "yTolerancePx": 4,
+      "distantPanelX": 479,
+      "note": "나무 겹침",
+      "panoId": "1211808401",
+      "date": "2026-06",
+      "view": "https://map.kakao.com/?panoid=1211808401&pan=163&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    },
+    "1211808405": {
+      "xy": [
+        198439.6,
+        534459.2
+      ],
+      "queryURL": "https://map.kakao.com/link/roadview/37.40954125,126.98235795",
+      "redirectURL": "https://map.kakao.com/?panoid=1211808405&pan=297.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496099.0&urlY=1086148.0",
+      "repeatURL": "https://map.kakao.com/link/roadview/37.40949262,126.98237475",
+      "repeatLocationSHA256": "25212245a69544f3de009c474b65f46b32ce521235362dea2123f69512e29c06",
+      "pan": 153,
+      "tilt": 0,
+      "lowerCorner": [
+        548,
+        269
+      ],
+      "yTolerancePx": 3,
+      "distantPanelX": 495,
+      "note": "밝은 측면 거더 아랫모서리와 푸른 하부 표시가 만나는 지점",
+      "panoId": "1211808405",
+      "date": "2026-06",
+      "view": "https://map.kakao.com/?panoid=1211808405&pan=153&tilt=0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+    }
+  },
+  "image": {
+    "size": [
+      1280,
+      720
+    ],
+    "zoom": 0,
+    "focalPx": 362.15,
+    "tiltPositiveDown": true
+  },
+  "deckFit": {
+    "grade": 0.009581188,
+    "crossFall": 0.02,
+    "jointOuterM": 15.08,
+    "signPlaneM": 15.46,
+    "views": [
+      {
+        "panoId": "1180280711",
+        "cameraSX": [
+          47.955070879,
+          -10.727092071
+        ],
+        "jointSX": [
+          [
+            44.256379218,
+            -15.08
+          ],
+          [
+            45.761258974,
+            -8.501129041
+          ]
+        ],
+        "interceptM": 47.705844462,
+        "skew": 0.22874438,
+        "impliedCameraHeightM": 2.410703769,
+        "signSX": [
+          44.077739329,
+          -15.46
+        ],
+        "boardMinusLineM": -0.197022525
+      },
+      {
+        "panoId": "1180282226",
+        "cameraSX": [
+          55.60312709,
+          11.058849181
+        ],
+        "jointSX": [
+          [
+            50.011594716,
+            15.08
+          ],
+          [
+            47.641994785,
+            3.498382426
+          ]
+        ],
+        "interceptM": 46.926225447,
+        "skew": 0.204600084,
+        "impliedCameraHeightM": 1.992878936,
+        "signSX": [
+          49.989657735,
+          15.46
+        ],
+        "boardMinusLineM": -0.036469548
+      }
+    ],
+    "residualsM": [
+      -0.089065652,
+      0.192091885,
+      0.05615045,
+      -0.159176683
+    ],
+    "sensitivity": {
+      "pan1Deg": {
+        "axisM": [
+          47.091123368,
+          47.205677686
+        ],
+        "skew": [
+          0.179636196,
+          0.191939494
+        ],
+        "leftStationM": [
+          44.115221644,
+          44.286221231
+        ],
+        "rightStationM": [
+          49.93835707,
+          50.247918669
+        ]
+      },
+      "tilt1Deg": {
+        "axisM": [
+          47.09469278,
+          47.202111401
+        ],
+        "skew": [
+          0.183436944,
+          0.188537119
+        ],
+        "leftStationM": [
+          44.168924762,
+          44.237380259
+        ],
+        "rightStationM": [
+          50.002168339,
+          50.190424729
+        ]
+      },
+      "oneCamera40cm": {
+        "axisM": [
+          46.763856238,
+          47.524543474
+        ],
+        "skew": [
+          0.159284868,
+          0.213092013
+        ],
+        "leftStationM": [
+          43.643440922,
+          44.756711836
+        ],
+        "rightStationM": [
+          49.288521402,
+          50.902051878
+        ]
+      },
+      "onePixelCoordinate5px": {
+        "axisM": [
+          47.043665494,
+          47.246052185
+        ],
+        "skew": [
+          0.181180463,
+          0.190659546
+        ],
+        "leftStationM": [
+          44.14760026,
+          44.249169821
+        ],
+        "rightStationM": [
+          49.939730729,
+          50.247076633
+        ]
+      },
+      "bothWidths": {
+        "axisM": [
+          46.566952657,
+          47.729572116
+        ],
+        "skew": [
+          0.168555885,
+          0.204949202
+        ],
+        "leftStationM": [
+          43.895341884,
+          44.48112726
+        ],
+        "rightStationM": [
+          49.23856343,
+          50.978016972
+        ]
+      },
+      "flat": {
+        "axisM": [
+          46.927550719,
+          46.927550719
+        ],
+        "skew": [
+          0.182836837,
+          0.182836837
+        ],
+        "leftStationM": [
+          44.029586848,
+          44.029586848
+        ],
+        "rightStationM": [
+          49.825514591,
+          49.825514591
+        ]
+      },
+      "focal1pct": {
+        "axisM": [
+          47.102409492,
+          47.198490215
+        ],
+        "skew": [
+          0.185220864,
+          0.186796655
+        ],
+        "leftStationM": [
+          44.166658794,
+          44.237763229
+        ],
+        "rightStationM": [
+          50.038160189,
+          50.1592172
+        ]
+      }
+    }
+  },
+  "groundFit": {
+    "threeViews": {
+      "panos": [
+        "1211808411",
+        "1211808405",
+        "1211808401"
+      ],
+      "xy5186": [
+        198489.519349576,
+        534402.971739624
+      ],
+      "stationM": 42.267920319,
+      "rightM": -14.849919587,
+      "condition": 7.709867755,
+      "stationMinusJointM": -2.120321334,
+      "observedMinusPredictedPx": {
+        "1211808411": -1.143579123,
+        "1211808405": 2.323639991,
+        "1211808401": -0.701486103,
+        "1211807974": 10.178215129,
+        "1211807885": -4.678738017
+      }
+    },
+    "pairs": [
+      {
+        "panos": [
+          "1211808411",
+          "1211808405"
+        ],
+        "xy5186": [
+          198483.365439827,
+          534409.301769376
+        ],
+        "stationM": 33.646441674,
+        "rightM": -16.749916381,
+        "condition": 22.680986774,
+        "stationMinusJointM": -10.388385495,
+        "observedMinusPredictedPx": {
+          "1211808411": 0.0,
+          "1211808405": 0.0,
+          "1211808401": -14.953984237,
+          "1211807974": -33.222094772,
+          "1211807885": -44.628977784
+        }
+      },
+      {
+        "panos": [
+          "1211808411",
+          "1211808401"
+        ],
+        "xy5186": [
+          198489.317738413,
+          534403.61419679
+        ],
+        "stationM": 41.746093108,
+        "rightM": -15.275471737,
+        "condition": 6.458674895,
+        "stationMinusJointM": -2.562992467,
+        "observedMinusPredictedPx": {
+          "1211808411": 0.0,
+          "1211808405": 3.75501149,
+          "1211808401": 0.0,
+          "1211807974": 8.42774124,
+          "1211807885": -7.925321722
+        }
+      },
+      {
+        "panos": [
+          "1211808405",
+          "1211808401"
+        ],
+        "xy5186": [
+          198490.918616057,
+          534400.690176965
+        ],
+        "stationM": 44.691657174,
+        "rightM": -13.714589455,
+        "condition": 9.091744813,
+        "stationMinusJointM": 0.092235104,
+        "observedMinusPredictedPx": {
+          "1211808411": -3.45658595,
+          "1211808405": 0.0,
+          "1211808401": 0.0,
+          "1211807974": 19.805343063,
+          "1211807885": 8.414892713
+        }
+      }
+    ],
+    "fiveViews": {
+      "panos": [
+        "1211808411",
+        "1211808405",
+        "1211808401",
+        "1211807974",
+        "1211807885"
+      ],
+      "xy5186": [
+        198489.092837654,
+        534402.905251734
+      ],
+      "stationM": 41.948347275,
+      "rightM": -14.559736664,
+      "condition": 1.486746372,
+      "stationMinusJointM": -2.493870706,
+      "observedMinusPredictedPx": {
+        "1211808411": -2.353800424,
+        "1211808405": 0.452726518,
+        "1211808401": -2.86699862,
+        "1211807974": 7.900702885,
+        "1211807885": -5.350568968
+      }
+    },
+    "occludedPair": {
+      "panos": [
+        "1211807974",
+        "1211807885"
+      ],
+      "xy5186": [
+        198487.176975147,
+        534400.62623055
+      ],
+      "stationM": 41.602423978,
+      "rightM": -11.602575225,
+      "condition": 2.139546809,
+      "stationMinusJointM": -3.389849503,
+      "observedMinusPredictedPx": {
+        "1211808411": -12.761095396,
+        "1211808405": -14.457732123,
+        "1211808401": -17.259247714,
+        "1211807974": 0.0,
+        "1211807885": 0.0
+      }
+    },
+    "separatePanel": {
+      "panos": [
+        "1211808411",
+        "1211808405",
+        "1211808401"
+      ],
+      "xy5186": [
+        198526.455797061,
+        534383.52737923
+      ],
+      "stationM": 83.809401533,
+      "rightM": -18.935215486,
+      "condition": 13.489044888,
+      "stationMinusJointM": 40.181057343,
+      "observedMinusPredictedPx": {
+        "1211808411": -0.482858367,
+        "1211808405": 0.84904385,
+        "1211808401": -0.187708124
+      }
+    },
+    "verticalCheck": [
+      {
+        "panoId": "1211808411",
+        "inferredRiseFromCameraM": 19.44907885,
+        "modelGridM": 47.7028
+      },
+      {
+        "panoId": "1211808405",
+        "inferredRiseFromCameraM": 18.311915785,
+        "modelGridM": 47.752844
+      },
+      {
+        "panoId": "1211808401",
+        "inferredRiseFromCameraM": 13.414264284,
+        "modelGridM": 48.045024
+      },
+      {
+        "panoId": "1211807974",
+        "inferredRiseFromCameraM": 17.717892299,
+        "modelGridM": 48.968448
+      },
+      {
+        "panoId": "1211807885",
+        "inferredRiseFromCameraM": 17.174884506,
+        "modelGridM": 51.863372
+      }
+    ],
+    "note": "지상 세 점은 가까운 거더 하단의 모서리 후보로 신축이음과 같은 점이라고 단정하지 않았다. 수목에 가린 두 시점은 별도 비교했다. 가장 먼 투명벽 끝은 교량조서 최대 경간을 넘으므로 제외한다. 카메라 높이와 자세가 미확정이며 세로각에 따른 높이차도 일정하지 않다."
+  },
+  "comparison": {
+    "parcelPNU": {
+      "4129010300102440002": "244-2도",
+      "4129010300102440000": "244도",
+      "4129010300102430003": "243-3도"
+    },
+    "edge244To244_2": [
+      [
+        198498.820514721,
+        534413.358961051
+      ],
+      [
+        198456.485648524,
+        534363.866683333
+      ]
+    ],
+    "parcelSections": [
+      {
+        "rightM": -15.85,
+        "xy5186": [
+          198490.440659225,
+          534403.562351951
+        ],
+        "stationM": 42.712300288,
+        "jointMinusBoundaryM": 1.48991847
+      },
+      {
+        "rightM": 0.0,
+        "xy5186": [
+          198480.056796777,
+          534391.422925274
+        ],
+        "stationM": 40.720371731,
+        "jointMinusBoundaryM": 6.430072837
+      },
+      {
+        "rightM": 15.85,
+        "xy5186": [
+          198469.672934329,
+          534379.283498598
+        ],
+        "stationM": 38.728443175,
+        "jointMinusBoundaryM": 11.370227204
+      }
+    ],
+    "parcelSkew": -0.125673726,
+    "sideFitToBoundaryM": 0.316208837,
+    "axis1591": {
+      "P12FromNWm": 942.456526805,
+      "A2FromNWm": 989.603355189,
+      "A2offsetM": 2.494519158,
+      "cover581ContainsLine": true
+    },
+    "municipalRoad100556": {
+      "stationsM": [
+        12.125714061,
+        15.765731106
+      ],
+      "gapToJointM": 24.71743227
+    },
+    "nearestRDL_SMRW_LS": {
+      "ftrId": 35,
+      "distanceFromCentreM": 99.875773295
+    },
+    "terrain": {
+      "left": {
+        "xy5186": [
+          198491.684799192,
+          534402.742612485
+        ],
+        "gridM": 50.044313957,
+        "archivedDsmM": 50.295942727,
+        "lots": [
+          "244-2도"
+        ]
+      },
+      "centre": {
+        "xy5186": [
+          198485.426158098,
+          534387.885158225
+        ],
+        "gridM": 50.616452441,
+        "archivedDsmM": 50.998858922,
+        "lots": [
+          "244-2도"
+        ]
+      },
+      "right": {
+        "xy5186": [
+          198479.167517005,
+          534373.027703965
+        ],
+        "gridM": 51.566125089,
+        "archivedDsmM": 52.236663956,
+        "lots": [
+          "244-2도"
+        ]
+      }
+    },
+    "nearestArchivedControl": {
+      "distanceM": 386.567157703,
+      "record": [
+        20150102,
+        -183.954,
+        -43.828,
+        53.86000061,
+        "20090701"
+      ]
+    },
+    "modelCrownM": 67.520783539,
+    "crownToGridM": 16.904331098,
+    "dsmSource": [
+      "2022-05-09",
+      "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E126_00_DEM/Copernicus_DSM_COG_10_N37_00_E126_00_DEM.tif",
+      "f530dd28308ecd6c5ceb0405dc1ffb7113bcafdec30d023de50f16dc433a274f"
+    ],
+    "notice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "comparisonOnly": "https://gtt.purpleo.kr/article/35293",
+    "note": "갈현동 244도와 244-2도 경계는 가까운 거더 끝에 근접하지만 이음선과 경사 방향이 반대다. 필지선·실폭도로 581 외곽·도로명 구간 1591·구 차도면 100556 모두 교대 측점으로 사용하지 않았다. 시 석축·옹벽 선에서 접점을 특정할 수 없다. 재게시 교량 좌표의 투영거리 차이는 galhyeon-widths.json에서 410.248m로 교장과 다르다. 수치표면모형과 지도 격자는 교면·교대 높이가 아니다."
+  },
+  "method": [
+    "P12의 기존 중심과 진행 방향을 고정한다. 직선 접선 거리 s와 우측 직교거리 x를 미터로 쓴다. sx 또는 SX의 순서는 [s,x]다. 표찰 두 개와 양쪽 신축이음은 2024년 3월 복구 전 기록이다. 이후 골조 변경과 달리 교대 위치가 유지됐다는 가정은 미검증이다.",
+    "렌즈 중심 [640,360]과 기존 판독 초점거리, 실제 화면의 상하 회전을 적용한다. 두 차도의 각 첫 금속 점을 r3의 바깥 이음 끝으로 가정한다. 추정 종단 및 횡단 경사 평면과 시선의 교점에서 카메라별 높이를 구하고 두 번째 금속 점을 같은 면에 내려 네 점의 종거리 오차 제곱합을 최소화했다.",
+    "표찰 중심은 기존 방호벽 안쪽 추정 면과의 교점으로 별도 비교했다. 신축이음 끝을 화면에서 확정할 수 없어 양쪽 가정 폭을 ±0.5m 바꾸고 도로 경사 제거, 초점거리 ±1%, 한 카메라씩 방위 및 기울기 ±1°, 위치 동서남북 ±0.4m, 픽셀 좌표 하나씩 ±5px을 각각 시험했다. 이 범위는 신뢰구간이 아니다.",
+    "좌우는 성남 방향 기준이다. 2026년 6월 과천대로6길에서 횡단보도·울타리 뒤 교각과 P12 뒤의 계단식 회색 옹벽·흙사면을 확인했다. 지상 영상과 A2 표찰은 서로 다른 시기와 대상이다. 지상 시점의 높이·투명벽 끝을 이음선 측점에 대입하지 않는다.",
+    "r3 상판 경사만 연장한 crownZ와 측면 꼭짓점은 사본용이다. 격자와 교량 조서 교고의 불일치를 보정하지 않았다. 동남 교대 흉벽선과 이음의 실제 거리, 사면과 접속 높이 및 기초는 준공 일반도·종단면·측점 확인까지 보류한다."
+  ]
+}

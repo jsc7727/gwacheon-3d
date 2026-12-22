@@ -1,0 +1,24 @@
+{
+  "status": "superseded",
+  "note": "간판 보존 수정 이전의 자료로 승인 및 재검에 사용하지 않는다.",
+  "source": "frontage-before-sign-fix.blend",
+  "digest": "d09a54c17a7a8256d2cfade055d2ba601491ee629734353b83505f9400f2da5a",
+  "renders": {
+    "eg-front.png": "3e2f6c8541a30261b93671a9f6a4c6ed7bb823cfc0e0d278a9833237a4dd83b9",
+    "eg-ridge.png": "adbea49901b757e82683904f23d82ab64731cbdc87f81bc405a2181f42861142",
+    "galhyeon-august.png": "336e98cfe4eb8be24747b8626ad14e3c15ea20156ad917bc34cfd41a5d4f4584",
+    "galhyeon-bridge.png": "c5242f834278a802ae9cc91917f5e81e0727740eaa3b3930ed415aab3f398b31",
+    "h7-cu.png": "574af335a0f1483731319c34670d37a8b74446a06210a08a8b31162bca6b968c",
+    "h7-solar.png": "a4153786713268a2d4c174ec9bdb73e0cff793330ea03877510c38549173a6c2",
+    "h7-west.png": "836b214d6fbd66fc9f04cf63ae5a05f0edcc85dfcdc34163ad9b8378ac2c9920",
+    "homeone-doors.png": "2f46b7d6ee9f99122d8eed3f43c84b95b52300f5b2019820af4c4533108aa347",
+    "homeone-entry.png": "a1c7310b291edec9a1e55d94a32ba7abca43896d61e59e3ef7a9f9b33cce21f8",
+    "homeone-fin.png": "5113a865cacddfd5059b393e756eeec4167ad8601e80af95b6d21727066dc89d",
+    "homeone-plaza.png": "6fd5243791c5ca56258b30d2b4b7442e00bc059febbb652f63e3384327322d9a",
+    "jebiul-august.png": "8cb1d36be4d26c3a34a139561433d92405811b89a42809f1a052e1338f58b016",
+    "m-curtain.png": "3c3fb88beb895084a48f39e48f20c2d0897dfbc8ac18825bffb05e845ae75ced",
+    "m-storefront.png": "549d5fc40108cee3785f2ea4f7bc5ee0fa2d16b5d2d5c55322f48ee6006dc7c2",
+    "south-roofs.png": "ed9c434fe50ca88cdc9e2dacafb7d4832e1d92043bbd0e01f2ae3eec0866ecba",
+    "terrace-shops.png": "f5b013709b196ad89ba1c32bafbe07ba5eb3211b81d3cc6eb71dae510a7b945f"
+  }
+}

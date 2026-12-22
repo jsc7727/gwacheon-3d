@@ -1,0 +1,560 @@
+{
+  "B_13272": {
+    "view": "재정희하우스 남서쪽 모따기 아치와 101호 차양·낮은 유리창, 회백색 외장",
+    "scope": "visible",
+    "date": "카카오 2026-06 · 방문 사진 2026-09, 11 · 매장 근접 사진 촬영일 미상",
+    "url": "https://blog.naver.com/zoozoo130/224404959417",
+    "addressSource": "https://polle.com/place/5yRi1H/%EC%8D%AC%ED%95%98%EC%9A%B0%EC%8A%A4",
+    "sign": "Sunhaus · 46",
+    "note": "갈현동 848-3 도형에서 남서쪽 3.789m 모따기 면을 따라 들어가는 검은 아치문과 두 겹의 벽돌 테두리, 검은 벽부등·금속 전선관, 왼쪽 주차면의 격자창을 반영했다. 101호의 방문 기록 세 곳에서 아치문과 남쪽 베이지색 두 차양의 Sunhaus 표기를 대조했다. 긴 면은 큰 창과 오른쪽 두 칸 창 사이로 3층에 좁은 아치가 보인다. 추가 대조에서 차양 밑의 밝은 중간 지주와 검은 창턱, 모따기 입구의 가느다란 금속 손잡이와 고정부, 이중 벽돌의 세로 이음과 꺾이는 전선관을 확인했다. 과천대로6길에서 본 주차 쪽은 유리창 네 칸과 상인방, 회색 기둥 옆 두 단의 실외기, 상부의 큰 창과 작은 창 한 쌍씩으로 나눴다.",
+    "limits": "관찰한 상호만 표현했다. 영업 상태·상호의 서체·글자 크기, 아치 반경과 처마 깊이, 개폐 방식·표면 색은 미확인 또는 추정이다. 모따기는 GIS 원형을 유지하고 모서리만 둥근 부재로 표현했다. 차량·안내지와 실내는 생략했다. 실외기는 주차 쪽 벽에 얕은 외관만 넣었다. 깊이와 지지 방식, 손잡이 마감과 벽돌 줄눈, 차양 각도 및 블라인드가 열린 정도는 추정이다. 실물 사진별로 벽등과 손잡이 색, 가림 여부가 달라 보인다.",
+    "roofPhoto": "거리에서 지붕의 상세와 설비를 확인하지 못해 지붕을 그대로 유지했다.",
+    "rearEvidence": "도로 쪽 및 카카오 1211808395의 주차 방향에서 보이는 면을 추가 대조했다. 북동쪽 후면과 동측의 창 위치·재질, 지붕은 여전히 추정이다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "상가 창과 출입문, 주차 기둥의 하부를 GIS 기단 주변 지표의 삼각면에 맞췄다. 대장 기준 높이와 지상 외곽선은 유지했다.",
+      "limits": "직접 측량한 문턱 높이와 주차면 경사, 실제 통행 가능 구간은 미확인이다. 848-3은 새주소 실폭도로 654와 원도형이 겹쳐 보도 경계를 확정할 수 없다. 실외기는 벽면에 부착된 외장으로 한정했다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "estimatesM": {
+      "archRadius": 0.927,
+      "spring": 2.119,
+      "awningProjection": 1.148,
+      "handleLength": 0.991,
+      "handleProjection": 0.364,
+      "cornerStretcherLength": 0.306,
+      "condenserFaceWidth": 1.038,
+      "condenserProjection": 0.242
+    },
+    "otherViews": [
+      [
+        "기존 네이버 거리뷰의 외장·상가창",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=P6T5o_IrQFHIsB1dqKWMgA,26,14,90,0,0,Float"
+      ],
+      [
+        "카카오 건물 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807968&pan=50&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 하부 근접 시선",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807968&pan=26&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "새주소건물 도형과 주소",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도 갈현동 848-3",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "카카오 위층 개구부",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807968&pan=50&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "아치 입구의 Sunhaus 글자·두겹 벽돌·금속 조명",
+        "2026-09-08 게시",
+        "https://blog.naver.com/zoozoo130/224404959417"
+      ],
+      [
+        "주차 쪽 창과 코너 아치의 위치",
+        "2026-11-06 게시",
+        "https://blog.naver.com/94dudcks/224466662858"
+      ],
+      [
+        "정면의 두 차양과 유리창, 동쪽 이웃·주소판",
+        "2026-11-04 게시",
+        "https://blog.naver.com/cjj0125/224464998300"
+      ],
+      [
+        "모따기 아치 왼쪽의 4칸 유리와 상인방, 미색 벽돌과 상층의 큰창·작은창 조합, 뒤로 열린 주차부와 회색 기둥, 두 단의 실외기가 보인다.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808395&pan=111&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "레빗가이드 썬하우스 과천 101호 · 사진 3의 낮은 창과 차양, 사진 4의 입구와 손잡이",
+        "2026-12-16 열람",
+        "https://revitguide.com/stores/4095"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://blog.naver.com/zoozoo130/224404959417",
+        "ordinal": 2,
+        "observed": "아치문과 정면 상호, 문손잡이, 벽부등",
+        "bytes": 191106,
+        "sha256": "a52914a13440670525060656ac42a6eaf9cc1026821333f47a11e62e90fc9327"
+      },
+      {
+        "url": "https://blog.naver.com/94dudcks/224466662858",
+        "ordinal": 1,
+        "observed": "주차 쪽 검정 격자창과 코너의 연결",
+        "bytes": 117609,
+        "sha256": "3aa7d79880b930a6863394d945b2ba9695a6b11292dc17d9b5fe60f457296d05"
+      },
+      {
+        "url": "https://blog.naver.com/cjj0125/224464998300",
+        "ordinal": 1,
+        "observed": "위층 두 갈래 창과 남쪽 긴 벽",
+        "bytes": 34351,
+        "sha256": "a2b6ace80f4a09e117046b97da22fcb8d16316ef270f443f7bbc5ab04747783b"
+      },
+      {
+        "url": "https://blog.naver.com/cjj0125/224464998300",
+        "ordinal": 2,
+        "observed": "두 개 차양, Sunhaus 문자, 큰 창의 블라인드",
+        "bytes": 36086,
+        "sha256": "b12bc06bfd495ae07c488c25a77fe2edfe07fab8614862236f866db24820c890"
+      },
+      {
+        "url": "https://revitguide.com/stores/4095",
+        "ordinal": 3,
+        "imageURL": "https://cdn.revitguide.com/derived/v1/store-images/2026070111202580435888-f301-4fe4-a588-e8dc1bd59fdf_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%20(6).jpg/w1920.webp",
+        "sha256": "552c179176f9d1b6631bcf562fc2fe912deaee3fec615c8bb8122ad79c5bce49",
+        "pageSHA256": "67750e0a7c23eb078ec9a221abf6f3138244cd1e94f54dacb6f2b1805a14de74",
+        "date": "촬영일 미확인",
+        "bytes": 81736,
+        "observed": "낮은 유리 아래까지 보이는 실내와 진회색 하부 프레임, 큰 유리 위 두 차양과 각각의 글씨, 가운데 밝은 지주."
+      },
+      {
+        "url": "https://revitguide.com/stores/4095",
+        "ordinal": 4,
+        "imageURL": "https://cdn.revitguide.com/derived/v1/store-images/20260701112025c53d5e68-182f-4cc1-86d4-4ce41a534c05_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%20(5).jpg/w1920.webp",
+        "sha256": "3fd53d04cc756fad8f0ec54d9da565c14d913c696fd818fb6862b40f372f0fe5",
+        "pageSHA256": "67750e0a7c23eb078ec9a221abf6f3138244cd1e94f54dacb6f2b1805a14de74",
+        "date": "촬영일 미확인",
+        "bytes": 195658,
+        "observed": "얇은 줄눈과 둥근 귀의 회색 벽돌, 입구의 이중 아치와 검은 세로틀, 오른쪽 고정창 가로대, 밝은 금속 손잡이와 흰 글자."
+      },
+      {
+        "url": "https://blog.naver.com/zoozoo130/224404959417",
+        "ordinal": 1,
+        "sha256": "2d1f67ce7d35b218432169bb33774b9114ea4af0be8d5e3a3f0f9cc024433147",
+        "date": "2026-09-08 게시",
+        "bytes": 202762,
+        "observed": "열린 문 옆의 가는 세로 손잡이와 상하 연결부, 벽등까지 휘어 이어지는 어두운 전선관, 회색 문턱."
+      }
+    ],
+    "obstacles": [],
+    "gis": {
+      "register": "1000000000000005211201",
+      "height": 16.5,
+      "floors": 4,
+      "groundM": 48.9107,
+      "pnu": "4129010300108480003",
+      "sourceSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "scope": "현재 지도 및 보행 데이터와 분리된 외관 초안. Blender 검수·렌더 대기.",
+      "views": [
+        [
+          "sunhaus-corner",
+          "Ground",
+          [
+            20,
+            -279,
+            1.57
+          ],
+          [
+            30.92,
+            -264.85,
+            1.807
+          ],
+          18,
+          [
+            -0.551,
+            -0.819,
+            1.327
+          ]
+        ],
+        [
+          "sunhaus-arch",
+          "Ground",
+          [
+            18.86,
+            -266.991,
+            -4.603
+          ],
+          [
+            26.591,
+            -264.021,
+            -4.518
+          ],
+          24,
+          [
+            -0.918,
+            -0.396,
+            1.24
+          ]
+        ],
+        [
+          "sunhaus-awning",
+          "Ground",
+          [
+            26,
+            -278,
+            -3.528
+          ],
+          [
+            31.985,
+            -268.183,
+            -3.965
+          ],
+          22,
+          [
+            -0.46,
+            -0.811,
+            1.313
+          ]
+        ],
+        [
+          "sunhaus-grille",
+          "Ground",
+          [
+            19.2,
+            -258.0,
+            -4.47
+          ],
+          [
+            26.87,
+            -261.48,
+            -3.64
+          ],
+          25,
+          [
+            -0.92,
+            0.34,
+            1.26
+          ]
+        ],
+        [
+          "sunhaus-pull",
+          "Ground",
+          [
+            22.35,
+            -265.56,
+            -4.59
+          ],
+          [
+            25.95,
+            -264.31,
+            -4.64
+          ],
+          26,
+          [
+            -0.85,
+            -0.33,
+            1.14
+          ]
+        ]
+      ],
+      "check": [
+        "3.789m 모따기 면의 이중 아치와 유리문, 문 위 조명, 양 옆 곡면의 지표 연결",
+        "사진 기준 Sunhaus 글자 세 곳과 46 번호, 두 차양·블라인드와 주차 방향 기둥",
+        "3층 좁은 아치창과 작은 창의 구분, 16.50m 기존 본체와 옥상 유지",
+        "입구 손잡이와 전선관의 꺾임, 이중 아치 수직 줄눈",
+        "두 차양의 글자·중간 지주 가림, 주차부의 네 칸 창과 실외기 두 단"
+      ],
+      "blenderChecked": false
+    },
+    "priorSource": {
+      "batch": "20261216-local",
+      "revision": "r1",
+      "evidenceSHA256": "0ef5512e51c60e82acc687865a69768b010146637b5d461bd0dc68ab7b83df0a",
+      "moduleSHA256": "5e80f1824b2f8e11101eabfde832645bdc5e5801ac4dd6280cfb3749def29981"
+    },
+    "supplement": {
+      "file": "local-proof-a.json",
+      "id": "B_13272",
+      "sha256": "5633ff2bb79caaac6fd7e286739d1dea620576a8b4e089ba832f4a99d3c92d73"
+    }
+  },
+  "B_12191": {
+    "view": "카사벨라 서쪽 출입부와 주차 기둥, 동쪽 수변 통창·비대칭 밀폐창, 양쪽 측벽",
+    "scope": "visible",
+    "date": "카카오 2026-06 · 시공사 사진 2024-11 게시",
+    "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+    "addressSource": "https://dorojuso.kr/4129010300101010001000002/경기도-과천시-과천대로6라길-35-갈현동",
+    "sign": "35",
+    "note": "시공사 카사벨라 사진의 크림색 외벽·검정 창과 지도상 북쪽 세로 홈을 대조했다. 상가 설명과 임대 사진에서 수변으로 향하는 동쪽의 큰 유리와 서향 입구를 구분했다. 서쪽에는 주차 기둥과 35 번호, 위층 중앙 큰 창·부분 환기창과 작은 좌우 창, 박공 속 오각형 난간을 반영했다. 동쪽은 비대칭 경사창과 오른쪽 유리 난간, 북쪽 좁은 개구부와 진한 수직 마감, 남쪽 작은 창과 홈통이다. 추가 카카오 두 시점에서 수변 전면의 저층 통유리와 2·3층 양옆 창, 4층 경사창 및 옆의 세로창과 가로창을 대조했다. 시공 사진과 맞춰 낮은 창의 윗가로대, 중앙 큰 창 양쪽의 좁은 부분, 박공의 비대칭 경사창을 가로지르는 검은 띠와 여닫이 부분을 나눴다. 서측 오각형 안쪽에 가로대와 창살, 반대 측면에 홈통 이음을 더했다.",
+    "limits": "101호 인허가 재게시의 상호는 간판 글자를 확인하지 못해 적용하지 않았다. 시공 당시의 측·후면은 달라졌을 수 있다. 창 크기와 깊이, 우물천장·주차장의 안쪽 깊이와 조명, 유리 난간 간격, 주차 기둥의 치수·위치는 추정이다. 필로티와 발코니는 외벽 음영으로 표현하고 실내 진입은 구현하지 않았다. 실내 사진은 창의 가는 양끝 개폐부와 상·하부 분할을 이해하는 자료로만 사용했다. 개별 실내 사진의 정확한 방과 층은 확정하지 않았다. 수변 유리창의 하부와 상부 검은 띠·경사진 창은 외벽에 한정해 조정했다.",
+    "roofPhoto": "시공 사진의 경사지붕선은 입면의 경사진 창끝·오각 난간 개구에만 반영했다. 용마루와 층별 후퇴부 높이를 확정하지 못해 기존 지붕은 유지했다. 실제 실루엣과 차이가 있다.",
+    "rearEvidence": "수변 쪽은 2026년 6월 카카오 1211807703과 1211807889를 함께 대조해 이웃한 회색 건물과 구분했다. 시공사 사진의 수변 유리와 박공형 개구, 반대쪽 주차장 및 남북 벽은 촬영 시점과 가림의 차이가 있다.",
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json",
+        "source/15144894.zip"
+      ],
+      "basis": "상가 창과 출입문, 주차 기둥의 하부를 GIS 기단 주변 지표의 삼각면에 맞췄다. 대장 기준 높이와 지상 외곽선은 유지했다.",
+      "limits": "직접 측량한 문턱 높이와 주차면 경사, 실제 통행 가능 구간은 미확인이다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012
+    },
+    "estimatesM": {
+      "firstFascia": 3.92,
+      "riverhead": 3.532,
+      "gableOpening": 16.793,
+      "riverTransomBottom": 2.512,
+      "upperDarkBeltBottom": 13.788,
+      "upperDarkBeltTop": 14.308,
+      "brickLength": 0.374
+    },
+    "otherViews": [
+      [
+        "기존 네이버 거리뷰의 외장·상가창",
+        "2026-04",
+        "https://map.naver.com/p?c=16.00,0,0,0,adh&p=KGZwRMfmaepFhmO0nW3dtg,117,14,90,0,0,Float"
+      ],
+      [
+        "카카오 건물 정면",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807978&pan=131&tilt=-20&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "카카오 하부 근접 시선",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807978&pan=117&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "새주소건물 도형과 주소",
+        "2026-08-06",
+        "https://www.data.go.kr/data/15146680/fileData.do"
+      ],
+      [
+        "연속지적도 갈현동 849-1",
+        "2026-07-27",
+        "https://www.data.go.kr/data/15144894/fileData.do"
+      ],
+      [
+        "시공사 완공 포트폴리오, 카사벨라의 두 모서리와 지붕선",
+        "2024-11-08 게시",
+        "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10"
+      ],
+      [
+        "시공사 사진 수변쪽 검정 통유리와 북측 홈통",
+        "촬영일 미확인",
+        "https://cdn.imweb.me/upload/S202411076e4c633f725ec/f1ea1b9e4d0e0.jpg"
+      ],
+      [
+        "시공사 사진 서쪽 주차 공간과 남측 창의 배치",
+        "촬영일 미확인",
+        "https://cdn.imweb.me/upload/S202411076e4c633f725ec/2253e0978e121.jpg"
+      ],
+      [
+        "상가의 서쪽 입구·동쪽 수변 통창 방향 및 고창의 창살",
+        "2026-12-16 대조",
+        "https://realty.daangn.com/articles/4002242"
+      ],
+      [
+        "인허가 재게시 101호. 입면에 글자 적용 안 함",
+        "2026-12-16 대조",
+        "https://db114.kr/place/food/view/F22_3970000_3970000-101-2024-00170"
+      ],
+      [
+        "수변 쪽 밝은 전면을 확인했다. 왼쪽 위 경사창을 이웃 회색 건물과 구분했다.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807703&pan=245&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "수변 전면의 1층 전폭 유리, 2·3층 중앙 큰창과 양쪽 작은창, 4층 왼쪽 큰창 위 검정 띠와 삼각 경사창, 그 옆의 세로창과 가로창을 대조했다.",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211807889&pan=292&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/f1ea1b9e4d0e0.jpg",
+        "ordinal": 1,
+        "observed": "수변쪽·북쪽 모서리와 테라스",
+        "bytes": 258061,
+        "sha256": "b4868983c5fe47e8b4b68f99d6a77f62101708a470b11c5ff81eeb6212bb23f1"
+      },
+      {
+        "url": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/2253e0978e121.jpg",
+        "ordinal": 2,
+        "observed": "서쪽·남쪽 모서리와 박공형 발코니",
+        "bytes": 1122540,
+        "sha256": "fb04f3fdb0dbcb7c16bd0422f8e9a43ae950940cba691f1e14f04e122823483a"
+      },
+      {
+        "url": "https://realty.daangn.com/articles/4002242",
+        "ordinal": 1,
+        "observed": "상가의 1층 대형 유리와 가로살",
+        "bytes": 85406,
+        "sha256": "a57c28e39c43029de920a6c4790054a0c8da7c5990ae7ced977a835ebbc778e9"
+      },
+      {
+        "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+        "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/01d9a6c1c2e71.jpg",
+        "sha256": "97d2a3da83ccb867e21ceb3dbd41c066ff4ae6d3060864de266abc209108eef3",
+        "date": "2024-11-08 게시",
+        "bytes": 129123,
+        "observed": "실내에서 본 출입구 위의 검은 가로 프레임과 천장 줄무늬. 정확한 면은 미확인."
+      },
+      {
+        "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+        "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/a81f90d06a01a.jpg",
+        "sha256": "8770f1ce08d152c2258b804ec48554c26cf28c9a0944e70a9d65b54e975e3a8a",
+        "date": "2024-11-08 게시",
+        "bytes": 155651,
+        "observed": "내부에서 본 대창과 한쪽 작은 창의 상·하부 분할 사례. 정확한 층과 면은 미확인."
+      },
+      {
+        "url": "https://uberhouse.co.kr/Project/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=125790018&t=board&category=870S1k8n10",
+        "imageURL": "https://cdn.imweb.me/upload/S202411076e4c633f725ec/e23c532113f22.jpg",
+        "sha256": "6f27a0930a1748f8f41c491377491ba9ad1ba0a85db0fd4d874a6890345e224c",
+        "date": "2024-11-08 게시",
+        "bytes": 161009,
+        "observed": "넓은 창 좌우의 가는 세로 개폐부와 중간 가로대 사례. 위치는 확정하지 않았다."
+      }
+    ],
+    "obstacles": [],
+    "gis": {
+      "register": "1000000000000002952618",
+      "height": 18.013,
+      "floors": 4,
+      "groundM": 49.6616,
+      "pnu": "4129010300108490001",
+      "sourceSha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e"
+    },
+    "reviewQueue": {
+      "status": "pending",
+      "scope": "현재 지도 및 보행 데이터와 분리된 외관 초안. Blender 검수·렌더 대기.",
+      "views": [
+        [
+          "casa-west",
+          "Ground",
+          [
+            59,
+            -270,
+            1.978
+          ],
+          [
+            68.975,
+            -275.892,
+            2.147
+          ],
+          18,
+          [
+            -0.891,
+            0.486,
+            1.32
+          ]
+        ],
+        [
+          "casa-river",
+          "Ground",
+          [
+            100,
+            -286,
+            1.53
+          ],
+          [
+            80.361,
+            -281.44,
+            2.757
+          ],
+          24,
+          [
+            0.87,
+            -0.503,
+            1.21
+          ]
+        ],
+        [
+          "casa-parking",
+          "Ground",
+          [
+            71,
+            -297,
+            -2.217
+          ],
+          [
+            72.091,
+            -283.221,
+            -2.78
+          ],
+          23,
+          [
+            -0.368,
+            -0.841,
+            1.218
+          ]
+        ],
+        [
+          "casa-river-upper",
+          "Ground",
+          [
+            99.48,
+            -291.15,
+            9.6
+          ],
+          [
+            80.77,
+            -281.66,
+            8.22
+          ],
+          35,
+          [
+            0.85,
+            -0.42,
+            1.33
+          ]
+        ],
+        [
+          "casa-river-low",
+          "Ground",
+          [
+            91.4,
+            -286.52,
+            -3.94
+          ],
+          [
+            80.64,
+            -281.77,
+            -3.51
+          ],
+          23,
+          [
+            0.89,
+            -0.37,
+            1.32
+          ]
+        ]
+      ],
+      "check": [
+        "과천대로6라길 쪽 35 표지와 서쪽 필로티 기둥·통유리 하단",
+        "수변 쪽 긴 유리와 고창, 4층 비대칭 창의 경사진 외곽과 유리 난간",
+        "서쪽 상층 오각창과 난간, 남북 홈통과 18.013m 지붕 사이의 차이",
+        "수변 1층 통창의 검은 가로틀과 창턱 접지, 인접 회색동 구분",
+        "상부 삼각창과 검은 띠 및 그 옆 세로창·가로창",
+        "기존 지붕·기단·표찰 35 비변경 확인"
+      ],
+      "blenderChecked": false
+    },
+    "priorSource": {
+      "batch": "20261216-local",
+      "revision": "r1",
+      "evidenceSHA256": "0ef5512e51c60e82acc687865a69768b010146637b5d461bd0dc68ab7b83df0a",
+      "moduleSHA256": "5e80f1824b2f8e11101eabfde832645bdc5e5801ac4dd6280cfb3749def29981"
+    },
+    "supplement": {
+      "file": "local-proof-a.json",
+      "id": "B_12191",
+      "sha256": "5633ff2bb79caaac6fd7e286739d1dea620576a8b4e089ba832f4a99d3c92d73"
+    }
+  }
+}

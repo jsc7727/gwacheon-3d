@@ -1,0 +1,16 @@
+FFmpeg 8.1 · 각 명령을 별도로 실행한다. frames 폴더와 sequence.txt, sequence-1080p.txt를 작업 폴더에 준비한다. 같은 이름의 파일이 있으면 쓰기를 중단한다.
+
+보관용
+src=()
+for part in shot spring summer rain dusk snow blue;do src+=(-threads 2 -framerate 24 -i "frames/${part}%04d.jpg");done
+ffmpeg -hide_banner -loglevel error -stats -n "${src[@]}" -filter_complex_threads 3 -/filter_complex sequence.txt -map '[out]' -frames:v 579 -an -c:v libx264 -threads 6 -profile:v high -level:v 5.1 -preset medium -crf 16 -maxrate 55M -bufsize 64M -x264-params rc-lookahead=22:aq-mode=3 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -g 48 -force_key_frames '2.375,7.958,12.75,16.625,18.75,22.375' -r 24 -fps_mode cfr -movflags +faststart -metadata title='과천지식정보타운 3D · 사계절 4K' gwacheon-four-seasons-4k-master.mp4
+
+배너용
+src=()
+for part in shot spring summer rain dusk snow blue;do src+=(-threads 2 -framerate 24 -i "frames/${part}%04d.jpg");done
+ffmpeg -hide_banner -loglevel error -stats -n "${src[@]}" -filter_complex_threads 3 -/filter_complex sequence.txt -map '[out]' -frames:v 579 -an -c:v libx264 -threads 6 -profile:v high -level:v 5.1 -preset slow -crf 19 -maxrate 34M -bufsize 42M -x264-params rc-lookahead=32:aq-mode=3:aq-strength=0.85 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -g 48 -force_key_frames '2.375,7.958,12.75,16.625,18.75,22.375' -r 24 -fps_mode cfr -movflags +faststart -metadata title='과천지식정보타운 3D · 사계절 4K' gwacheon-seasons-4k.mp4
+
+호환용
+src=()
+for part in shot spring summer rain dusk snow blue;do src+=(-threads 2 -framerate 24 -i "frames/${part}%04d.jpg");done
+ffmpeg -hide_banner -loglevel error -stats -n "${src[@]}" -filter_complex_threads 3 -/filter_complex sequence-1080p.txt -map '[out]' -frames:v 579 -an -c:v libx264 -threads 4 -profile:v high -level:v 4.1 -preset slow -crf 17 -maxrate 15M -bufsize 18M -x264-params rc-lookahead=22:aq-mode=3 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -g 48 -force_key_frames '2.375,7.958,12.75,16.625,18.75,22.375' -r 24 -fps_mode cfr -movflags +faststart -metadata title='과천지식정보타운 3D · 사계절 Full HD' gwacheon-seasons-1080p.mp4

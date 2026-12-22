@@ -1,0 +1,337 @@
+{
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "verifiedElevation": false,
+  "span": "A1-A2",
+  "sourceSHA256": "46a0a8505329c259c2ebe2859b67515a90bc61aa6ce27d9d93e22fd186cd7a62",
+  "bridgeSHA256": "1c6fea66b1ecc3d60b3ce7ecbec05c158165ac6fca74bb8a6aeeef3d4247b6ca",
+  "inputSHA256": "479b3db6b0b1d8e8863bc8b36f3e3e10f89e8a9e35daf070d2a979944f9305b0",
+  "registry": "51271539f1514fb6fdce9dc7cc3f8e65971463dbf2b590a8bcae19f1f3723a71",
+  "cartography": {
+    "Highway_Cover": [
+      2254,
+      850,
+      1440
+    ],
+    "Highway_Alu": [
+      1760,
+      631,
+      1141
+    ]
+  },
+  "trialOnlyTreeHold": [],
+  "protectedMeshes": {
+    "other": {
+      "nodes": 10391,
+      "vertices": 6401131,
+      "faces": 2836986,
+      "sha256": "a3d32cd05f3ed4d8439947922a3a87ab02400400399c61fcdb1e9be352d4d321"
+    },
+    "river": {
+      "nodes": 23,
+      "vertices": 753874,
+      "faces": 424708,
+      "sha256": "7bae2784936f5891ee1b6d5a91b6e029dd52859b6c2d355c4311c1241f0dea73"
+    },
+    "trees": {
+      "nodes": 17,
+      "vertices": 153368,
+      "faces": 244480,
+      "sha256": "f1f24d2ddbbe613fe8b7ae3a854b176a3c27d3ac78b8e6977e9777be12447d8c"
+    },
+    "road": {
+      "nodes": 28,
+      "vertices": 239988,
+      "faces": 159375,
+      "sha256": "5d055705f8c8b27a6c33da0657834b07367d692621009c45dfa573287764c1cb"
+    }
+  },
+  "pathCutM2": 2.428249122433159,
+  "gardenCut": {
+    "removedFaces": [
+      1527,
+      1530,
+      1677,
+      1678,
+      1679
+    ],
+    "replacementCount": 50,
+    "untouchedCount": 21892,
+    "footprintM2": 3.2889093322212375,
+    "sourceOverlapM2": 2.428249122433159,
+    "residualM2": {
+      "P6_Left_Column": 0.0,
+      "P6_Right_Column": 0.0
+    },
+    "side": "P6_Left_Column",
+    "maxHeightErrorM": 2.3721842534740745e-07,
+    "maxUVError": 7.39244481451351e-06,
+    "maxBoundaryErrorM": 1.2239069024376674e-05,
+    "outsideChangeM2": 6.56542677242504e-05,
+    "p1GardenWalkUnchanged": {
+      "P1_Left_Column": {
+        "footprintM2": 3.2889094488459136,
+        "priorOverlapM2": 0.0,
+        "savedOverlapM2": 0.0,
+        "priorTriangles": []
+      },
+      "P1_Right_Column": {
+        "footprintM2": 3.2889094488459136,
+        "priorOverlapM2": 0.0,
+        "savedOverlapM2": 0.0,
+        "priorTriangles": []
+      }
+    }
+  },
+  "packedTextures": 31,
+  "hold": [
+    "P3_Right_Column",
+    "P5_Left_Column",
+    "P5_Right_Column",
+    "P6_Left_Column",
+    "P12_Right_Column"
+  ],
+  "riverPathConflictsKept": [
+    "P3_Right_Column",
+    "P12_Right_Column"
+  ],
+  "scope": "Garden_Walk only at P6. Relief and placement estimated. No route or survey approval.",
+  "terminalPlanes": [
+    {
+      "label": "A1",
+      "centre": [
+        -410.490962305,
+        -70.632064237
+      ],
+      "across": [
+        -0.434105596,
+        -0.912171595
+      ],
+      "inward": [
+        0.902961102505108,
+        -0.42972229097727715
+      ]
+    },
+    {
+      "label": "A2",
+      "centre": [
+        35.426158098,
+        -362.114841775
+      ],
+      "across": [
+        -0.394866946,
+        -0.937378818
+      ],
+      "inward": [
+        -0.9215716752584294,
+        0.3882082525673199
+      ]
+    }
+  ],
+  "p1ConflictsKept": {
+    "applied": false,
+    "geometryAdjusted": false,
+    "columns": {
+      "P1_Left_Column": {
+        "localXY": [
+          -382.31045,
+          -80.01637
+        ],
+        "holdReasons": [],
+        "groundComparison": {
+          "Garden_Plaza": {
+            "gapM": 100.12901,
+            "overlapM2": 0.0
+          },
+          "Garden_Walk": {
+            "gapM": 9.02249,
+            "overlapM2": 0.0
+          },
+          "River_Sand": {
+            "gapM": 47.90858,
+            "overlapM2": 0.0
+          },
+          "GardenSurface_Plaza": {
+            "gapM": 603.72625,
+            "overlapM2": 0.0
+          },
+          "GardenSurface_Walk": {
+            "gapM": 165.3365,
+            "overlapM2": 0.0
+          },
+          "GardenSurface_Paving": {
+            "gapM": 618.06998,
+            "overlapM2": 0.0
+          },
+          "mapRoad": {
+            "gapM": 11.22259,
+            "overlapM2": 0.0
+          },
+          "Road_Paving": {
+            "gapM": 171.53122,
+            "overlapM2": 0.0
+          },
+          "carriageway": {
+            "gapM": 11.22259,
+            "overlapM2": 0.0
+          },
+          "crossings": {
+            "gapM": 171.56164,
+            "overlapM2": 0.0
+          },
+          "walkPaths": {
+            "gapM": 9.02249,
+            "overlapM2": 0.0
+          },
+          "pedestrianLanes": {
+            "gapM": 9.22918,
+            "overlapM2": 0.0
+          },
+          "RDL_RDAR_AS": {
+            "gapM": 11.30882,
+            "overlapM2": 0.0
+          },
+          "RDL_SWAR_AS": {
+            "gapM": 170.53967,
+            "overlapM2": 0.0
+          },
+          "RDL_MDST_AS": {
+            "gapM": 736.97779,
+            "overlapM2": 0.0
+          },
+          "buildings": {
+            "nearest": "B_11552",
+            "gapM": 103.51653,
+            "overlapIds": []
+          },
+          "signals": {
+            "nearest": "J07",
+            "localXY": [
+              -152.87,
+              -89.77
+            ],
+            "estimatedPosition": false,
+            "gapM": 228.34464,
+            "overlapCount": 0
+          },
+          "nearestStartOrStopM": 101.6024,
+          "openGridCells": 0
+        },
+        "overlapsM2": {}
+      },
+      "P1_Right_Column": {
+        "localXY": [
+          -388.60416,
+          -94.65193
+        ],
+        "holdReasons": [],
+        "groundComparison": {
+          "Garden_Plaza": {
+            "gapM": 111.96171,
+            "overlapM2": 0.0
+          },
+          "Garden_Walk": {
+            "gapM": 4.6854,
+            "overlapM2": 0.0
+          },
+          "River_Sand": {
+            "gapM": 49.87371,
+            "overlapM2": 0.0
+          },
+          "GardenSurface_Plaza": {
+            "gapM": 613.77578,
+            "overlapM2": 0.0
+          },
+          "GardenSurface_Walk": {
+            "gapM": 176.61058,
+            "overlapM2": 0.0
+          },
+          "GardenSurface_Paving": {
+            "gapM": 625.36772,
+            "overlapM2": 0.0
+          },
+          "mapRoad": {
+            "gapM": 6.87899,
+            "overlapM2": 0.0
+          },
+          "Road_Paving": {
+            "gapM": 172.88474,
+            "overlapM2": 0.0
+          },
+          "carriageway": {
+            "gapM": 6.87899,
+            "overlapM2": 0.0
+          },
+          "crossings": {
+            "gapM": 173.64097,
+            "overlapM2": 0.0
+          },
+          "walkPaths": {
+            "gapM": 4.6854,
+            "overlapM2": 0.0
+          },
+          "pedestrianLanes": {
+            "gapM": 4.8676,
+            "overlapM2": 0.0
+          },
+          "RDL_RDAR_AS": {
+            "gapM": 7.19359,
+            "overlapM2": 0.0
+          },
+          "RDL_SWAR_AS": {
+            "gapM": 172.88474,
+            "overlapM2": 0.0
+          },
+          "RDL_MDST_AS": {
+            "gapM": 751.41886,
+            "overlapM2": 0.0
+          },
+          "buildings": {
+            "nearest": "B_11552",
+            "gapM": 115.41933,
+            "overlapIds": []
+          },
+          "signals": {
+            "nearest": "J07",
+            "localXY": [
+              -152.87,
+              -89.77
+            ],
+            "estimatedPosition": false,
+            "gapM": 234.48074,
+            "overlapCount": 0
+          },
+          "nearestStartOrStopM": 112.00022,
+          "openGridCells": 0
+        },
+        "overlapsM2": {}
+      }
+    },
+    "scope": "P1 overlaps retained for inspection only. No surface, tree or route adjustment at P1.",
+    "gardenWalk": {
+      "P1_Left_Column": {
+        "footprintM2": 3.2889094488459136,
+        "priorOverlapM2": 0.0,
+        "savedOverlapM2": 0.0,
+        "priorTriangles": []
+      },
+      "P1_Right_Column": {
+        "footprintM2": 3.2889094488459136,
+        "priorOverlapM2": 0.0,
+        "savedOverlapM2": 0.0,
+        "priorTriangles": []
+      }
+    }
+  },
+  "bridgeNodes": 6108,
+  "bodyCount": 435,
+  "packedSHA256": "e6a59239067c50bbfcf686a4d74b37149596bb31555974ef3fa4fe1ad5b8044d",
+  "contextCode": "71889902e01a586589d52744e7c075cfaa5c4af367649b5ed8bfbfc503602afa",
+  "checkerSHA256": "5273fd0684c0573b24a48f86c6b39c965e09ddea0e6280354f5c73fcd94eee0a",
+  "snapshotSHA256": {
+    "garden-original.npz": "d2d7ea325675e34d1e9b4ccab44501a66743b6a7623c4d0ac7f8324b87f978fc",
+    "garden-patch.npz": "d2961eede8e61da5c2cc8c78662e21fe5b03ac4b69f4bcbddb47c0a3f976b292",
+    "garden-saved.npz": "e3f9f96a189e7738fa9166719a5cdcc5cb7e9440fb3ed56254d0c667454c9f1e"
+  }
+}

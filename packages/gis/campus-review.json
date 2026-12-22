@@ -1,0 +1,71 @@
+{
+  "B_12454": {
+    "style": "yulmok",
+    "scope": "visible",
+    "view": "남측",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211808692&pan=12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "note": "남측 중앙의 흰 테두리와 청록색 유리 위로 이어지는 녹색 세로 핀 약 19개, 상부 가로 루버, 양쪽 베이지색 외벽의 긴 창과 노랑·주황 패널을 반영했다. 간판은 판독을 보류했다.",
+    "sources": [
+      {
+        "title": "과천시 시민기자단의 율목초·중학교 개교 전 외관 사진",
+        "url": "https://www.welfarehello.com/community/hometownNews/88c8d7ee-e9eb-403b-b558-4190b1ecbd95",
+        "published": "2024-02",
+        "use": "녹색 세로 핀과 노랑·주황 강조색 대조",
+        "image": "https://cdn.welfarehello.com/naver-blog/production/gccity_blog/2024-02/223362974532/gccity_blog_223362974532_3.jpg?f=webp&q=80&w=800",
+        "sha256": "72af601f5dfe35b225ca7712873a57e448634c3529370f68b3ebaae44e3f8351"
+      }
+    ],
+    "limits": "중앙 53.2m 벽 위에서 흰 테두리 너비, 핀 깊이, 색 패널 간격과 층고는 추정했다. 북측과 양 끝 벽은 직접 대조하지 못했다."
+  },
+  "B_11411": {
+    "style": "galhyeon",
+    "scope": "visible",
+    "view": "남서측 상부",
+    "date": "2026-06",
+    "url": "https://map.kakao.com/?panoid=1211804817&pan=24&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "note": "나무 사이로 보이는 상층 황토색·주황 벽과 수평 띠창, 짙은 작은 창을 대조했다. 학교 공개 전경의 벽돌색, 저층 밝은 마감과 색창틀, 중정의 유리 격자를 참고했다. 간판은 보류했다.",
+    "sources": [
+      {
+        "title": "과천갈현초등학교 공식 학교 전경",
+        "url": "https://gcgh-e.goeay.kr/gcgh-e/main.do",
+        "image": "https://gcgh-e.goeay.kr/upload/gcgh-e/widg/img_f6618932-d412-447c-88f7-ddd77d5ece341700642085375.png",
+        "sha256": "682e255ba4190bc32e8f44c333eab4700349ef1831a03891d1ab5a6a01e9c10e",
+        "use": "벽돌색 외장과 밝은 저층부, 여러 색의 직사각형 창틀"
+      },
+      {
+        "title": "경기도안양과천교육지원청 과천갈현초등학교 중정 사진",
+        "url": "https://www.goeay.kr/gcgh-e/main.do",
+        "image": "https://www.goeay.kr/upload/gcgh-e/widg/img_e346c858-056b-4e3b-8ac0-ecc423f3b5e71700642065285.png",
+        "sha256": "6613104f84ba948683a2cf1f37c87e9fd0369be1b18357253993e83eb4d236e2",
+        "use": "두 동 사이의 격자 유리 형태"
+      }
+    ],
+    "limits": "학교 사진은 촬영 시점 미상이다. 격자창은 도형에서 중정으로 보이는 안쪽 벽에 추정 배치했다. 수목 뒤 하층부와 나머지 면에 적용한 창의 수량·배치·색 순서와 층고는 추정이다."
+  },
+  "B_11751": {
+    "style": "tory",
+    "scope": "visible",
+    "view": "서북측",
+    "date": "2024-07",
+    "url": "https://map.kakao.com/?panoid=1182604920&pan=116&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+    "sign": "과천토리유치원",
+    "note": "서북면 왼쪽의 경사진 흰 패널과 색 타일, 기단의 긴 창, 중앙 테라스, 오른쪽 황토색 면의 긴 세로창과 정사각 창 세 열을 반영했다. 타워 상부의 원형 표식과 유치원 이름을 확인했다.",
+    "sources": [
+      {
+        "title": "경기신문 과천토리유치원 전경",
+        "url": "https://www.kgnews.co.kr/news/article.html?no=765821",
+        "published": "2023-10",
+        "image": "https://www.kgnews.co.kr/data/photos/20231041/art_16970054482627_dca211.jpg",
+        "sha256": "acb60cee3ff9488fc944c8d167f10e3344b3a9e779f99c4dcf9de1bdfea234cd",
+        "use": "넓은 창과 저층의 수평 구획"
+      },
+      {
+        "title": "과천토리유치원 2026학년도 공개자료 표지의 건물 전경",
+        "url": "https://www.goeay.kr/dext5editordata/2026/03/20260305_150353691_17929.pdf#page=1",
+        "use": "표지 외관 사진의 상부 유치원명, 베이지색과 회색 외장, 긴 창 대조"
+      }
+    ],
+    "limits": "타일과 글자의 색 순서, 표식 크기, 테라스 깊이는 근사값이다. 원형 표식의 내부 그림은 생략했다. 경사와 둥근 모서리는 벽면 마감으로 표현했고 지도 외곽선과 대장 높이를 유지했다. 동남측 등 가려진 면은 추정이다."
+  }
+}

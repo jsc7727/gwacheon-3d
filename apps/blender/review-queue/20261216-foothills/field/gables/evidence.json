@@ -1,0 +1,517 @@
+{
+  "asOf": "2026-12-16",
+  "crs": "EPSG:5186",
+  "inputs": {
+    "apps/blender/gail1_gables.py": "21e1651e3cd9e665467198ec667586c966f87bed49563e7153c73781d0226076",
+    "packages/gis/gail1-gables-review.json": "f56fc5dcd54bb6dd83761922a9cdab618fecb98c1c1f3249a6dd416258c166f2",
+    "apps/blender/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "packages/gis/survey.json": "1d7f3eeb43f13e0b10c87082a9e56215a93b968d6a52618e5975a4fa530b079a",
+    "packages/gis/street-review.json": "540e8fea57fc57577eb039d1671d5dd1d551639c61ac9c415ab5eb4c57837450",
+    "packages/gis/source/register.csv": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+    "packages/gis/generated/map.json": "d869cdae2ed86c14bc59e8739bcb27217f5ddb6582d179c3d2a6101fc4a31850",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8"
+  },
+  "records": {
+    "B_13971": {
+      "id": "B_13971",
+      "register": "1000000000000006433688",
+      "centroid5186": [
+        198136.328,
+        535426.452
+      ],
+      "heightM": 8.8,
+      "footprintM2": 193.674,
+      "titles": [
+        {
+          "roof": "기타지붕",
+          "roofDetail": "경사지붕",
+          "structure": "일반철골구조",
+          "use": "제2종근린생활시설"
+        }
+      ],
+      "roof": "높이 8.8m. 기존 모델의 최장 저면 변은 도형 내부 대각선 4→9. 동면 박공 꼭짓점은 8번 귀에서 약 7.93m에 있어 비대칭이다. 공용 지붕을 수정하지 않았다.",
+      "listed": {
+        "url": "https://heyzip.kr/building/4129010300104160003",
+        "sha256": "33d779b918deae806ce62467cc3a0dad4ac3dbb1a9acdb5ce95ac2f6372a8e82",
+        "floorAreasM2": [
+          200.0
+        ],
+        "role": "헤이집 대장 층별개요 재게시. GIS 수평면적과 상이하며 층별 외곽 또는 처마 위치 산정에 사용하지 않음."
+      },
+      "publicCheck": {
+        "url": "https://www.albamon.com/jobs/detail/120287222?logpath=7&sc=524",
+        "basis": "검색 공개 요약의 과천시 가일1로 21, 1층, 링담농구교실 과천지정타점. 간판 모양·색은 기존 거리뷰 대조만 유효.",
+        "excluded": "관문로 130 농구교실, 서울 은평구 갈현동 416-3, 타 대회 실내 경기장"
+      },
+      "originalNaver": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,252,1,90,0,0,Float",
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135231.693,4497560.899,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495341&urlY=1088566&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "proposedViews": [
+        {
+          "location": [
+            198161.08,
+            535427.83
+          ],
+          "lonlat": [
+            126.97922636,
+            37.41821965
+          ],
+          "aim": "동쪽 현판·문",
+          "status": "r1",
+          "kakao": {
+            "id": "1211805317",
+            "month": "2026-06",
+            "pan": 280,
+            "tilt": -2,
+            "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "uqsDGqjpRVeVsXOUsSfw0Q",
+            "month": "2026-04",
+            "pan": 280,
+            "tilt": 2,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uqsDGqjpRVeVsXOUsSfw0Q,280,2,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198159.35,
+            535433.82
+          ],
+          "lonlat": [
+            126.9792068,
+            37.41827361
+          ],
+          "aim": "북동쪽 모서리",
+          "status": "r1",
+          "kakao": {
+            "id": "1211805314",
+            "month": "2026-06",
+            "pan": 255,
+            "tilt": -7,
+            "url": "https://map.kakao.com/?panoid=1211805314&pan=255&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "iUR1nxt22RiQ0LPjT1E1dQ",
+            "month": "2026-04",
+            "pan": 255,
+            "tilt": 7,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,255,7,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198159.35,
+            535433.82
+          ],
+          "lonlat": [
+            126.9792068,
+            37.41827361
+          ],
+          "aim": "북측 중앙",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805314",
+            "month": "2026-06",
+            "pan": 264,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211805314&pan=264&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "iUR1nxt22RiQ0LPjT1E1dQ",
+            "month": "2026-04",
+            "pan": 264,
+            "tilt": 8,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,264,8,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198162.98,
+            535410.94
+          ],
+          "lonlat": [
+            126.97924786,
+            37.41806747
+          ],
+          "aim": "남측 중앙",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805320",
+            "month": "2026-06",
+            "pan": 291,
+            "tilt": -9,
+            "url": "https://map.kakao.com/?panoid=1211805320&pan=291&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        },
+        {
+          "location": [
+            198121.75,
+            535476.79
+          ],
+          "lonlat": [
+            126.97878194,
+            37.41866071
+          ],
+          "aim": "서쪽 뒷면, 보도에서 약 50m",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805296",
+            "month": "2026-06",
+            "pan": 174,
+            "tilt": -5,
+            "url": "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "zg3S0jktdhb4eccZEeTA6Q",
+            "month": "2026-04",
+            "pan": 174,
+            "tilt": 5,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=zg3S0jktdhb4eccZEeTA6Q,174,5,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198083.85,
+            535471.14
+          ],
+          "lonlat": [
+            126.97835381,
+            37.41860972
+          ],
+          "aim": "서쪽 뒷면과 북서쪽 모서리",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805288",
+            "month": "2026-06",
+            "pan": 136,
+            "tilt": -5,
+            "url": "https://map.kakao.com/?panoid=1211805288&pan=136&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "8VWzkIxsb6eqI779110HWQ",
+            "month": "2026-04",
+            "pan": 136,
+            "tilt": 5,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=8VWzkIxsb6eqI779110HWQ,136,5,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198157.42,
+            535450.93
+          ],
+          "lonlat": [
+            126.97918495,
+            37.41842778
+          ],
+          "aim": "북벽 시선이 가일1로 23의 평면도형 B_429를 통과",
+          "status": "건물 가림 후보",
+          "kakao": {
+            "id": "1211802544",
+            "month": "2026-06",
+            "pan": 227,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211802544&pan=227&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "uei5hNlzRSeaiTk_CRmpWg",
+            "month": "2026-04",
+            "pan": 227,
+            "tilt": 8,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uei5hNlzRSeaiTk_CRmpWg,227,8,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        }
+      ],
+      "baseNumeric": {
+        "trianglesExcludingText": 3746,
+        "oldFrontFacesRemoved": 144,
+        "groundVertices": 221,
+        "baseEmbedM": 0.022,
+        "topM": 8.788,
+        "minimumRoadSeparationM": 8.945,
+        "materials": [
+          "Alu",
+          "Blind",
+          "Blue",
+          "Frame",
+          "Graphite",
+          "Navy",
+          "Obsidian",
+          "Ochre",
+          "Shade",
+          "Smoked",
+          "Steel",
+          "Stone",
+          "Violet",
+          "Zinc"
+        ],
+        "letters": [
+          "링담농구교실",
+          "과천지정타점",
+          "21"
+        ]
+      }
+    },
+    "B_417": {
+      "id": "B_417",
+      "register": "110811066",
+      "centroid5186": [
+        198200.559,
+        535432.355
+      ],
+      "heightM": 9.1,
+      "footprintM2": 167.851,
+      "titles": [
+        {
+          "roof": "기타지붕",
+          "roofDetail": "경사지붕",
+          "structure": "철근콘크리트구조",
+          "use": "단독주택"
+        }
+      ],
+      "roof": "높이 9.1m. 계단식 면적차만으로 박공·모임지붕의 경계와 용마루는 알 수 없다. 동쪽 뒤편을 향한 인접 공도 조사 시점 없음.",
+      "listed": {
+        "url": "https://heyzip.kr/building/4129010300104010002",
+        "sha256": "f8688148aa1a00609b0d7a9aab91c0956d5098c5d34be97236e3733d67157193",
+        "floorAreasM2": [
+          124.5,
+          74.3
+        ],
+        "role": "헤이집 대장 층별개요 재게시. GIS 수평면적과 상이하며 층별 외곽 또는 처마 위치 산정에 사용하지 않음."
+      },
+      "publicCheck": {
+        "url": "https://zippoom.com/부동산/경기-과천시-갈현동-401-2/q20be1",
+        "sha256": "f48b96baa5d9ba90b5bbae2d9f0c04347e2fbce2a7b63834352d187d7261ed4d",
+        "basis": "집품 가일1로 22 단독주택, 2003-01-28 준공, 지상 2층, 철근콘크리트. 기타지붕만으로 지붕 유형 세부 분류 불가.",
+        "excluded": "같은 지번의 서울 은평구 도형, 북측 인접 주택 B_418의 창, 주변 매물 사진"
+      },
+      "originalNaver": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uei5hNlzRSeaiTk_CRmpWg,115,8,90,0,0,Float",
+      "aerial": {
+        "naver": "https://map.naver.com/p?c=14135312.465,4497568.372,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495501&urlY=1088581&map_type=TYPE_SKYVIEW&map_level=2"
+      },
+      "proposedViews": [
+        {
+          "location": [
+            198157.42,
+            535450.93
+          ],
+          "lonlat": [
+            126.97918495,
+            37.41842778
+          ],
+          "aim": "서측 돌출창과 박공",
+          "status": "r1",
+          "kakao": {
+            "id": "1211802544",
+            "month": "2026-06",
+            "pan": 119,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211802544&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "uei5hNlzRSeaiTk_CRmpWg",
+            "month": "2026-04",
+            "pan": 119,
+            "tilt": 8,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uei5hNlzRSeaiTk_CRmpWg,119,8,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198161.08,
+            535427.83
+          ],
+          "lonlat": [
+            126.97922636,
+            37.41821965
+          ],
+          "aim": "서측 수목·담장 뒤 원거리 건물",
+          "status": "r1 식별 보류",
+          "kakao": {
+            "id": "1211805317",
+            "month": "2026-06",
+            "pan": 77,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211805317&pan=77&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "uqsDGqjpRVeVsXOUsSfw0Q",
+            "month": "2026-04",
+            "pan": 77,
+            "tilt": 8,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uqsDGqjpRVeVsXOUsSfw0Q,77,8,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198162.98,
+            535410.94
+          ],
+          "lonlat": [
+            126.97924786,
+            37.41806747
+          ],
+          "aim": "남서쪽 진입부",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805320",
+            "month": "2026-06",
+            "pan": 64,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211805320&pan=64&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          }
+        },
+        {
+          "location": [
+            198161.08,
+            535427.83
+          ],
+          "lonlat": [
+            126.97922636,
+            37.41821965
+          ],
+          "aim": "남서쪽 진입부",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805317",
+            "month": "2026-06",
+            "pan": 94,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211805317&pan=94&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "uqsDGqjpRVeVsXOUsSfw0Q",
+            "month": "2026-04",
+            "pan": 94,
+            "tilt": 8,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uqsDGqjpRVeVsXOUsSfw0Q,94,8,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198159.35,
+            535433.82
+          ],
+          "lonlat": [
+            126.9792068,
+            37.41827361
+          ],
+          "aim": "서측 벽 중앙",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211805314",
+            "month": "2026-06",
+            "pan": 91,
+            "tilt": -6,
+            "url": "https://map.kakao.com/?panoid=1211805314&pan=91&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "iUR1nxt22RiQ0LPjT1E1dQ",
+            "month": "2026-04",
+            "pan": 91,
+            "tilt": 6,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,91,6,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198157.42,
+            535450.93
+          ],
+          "lonlat": [
+            126.97918495,
+            37.41842778
+          ],
+          "aim": "북서측 귀와 북벽",
+          "status": "미대조",
+          "kakao": {
+            "id": "1211802544",
+            "month": "2026-06",
+            "pan": 106,
+            "tilt": -8,
+            "url": "https://map.kakao.com/?panoid=1211802544&pan=106&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "uei5hNlzRSeaiTk_CRmpWg",
+            "month": "2026-04",
+            "pan": 106,
+            "tilt": 8,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=uei5hNlzRSeaiTk_CRmpWg,106,8,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        },
+        {
+          "location": [
+            198166.18,
+            535491.15
+          ],
+          "lonlat": [
+            126.97928381,
+            37.41879018
+          ],
+          "aim": "북벽 시선이 B_418·B_3531·B_3532의 평면도형을 통과",
+          "status": "건물 가림 후보",
+          "kakao": {
+            "id": "1211802564",
+            "month": "2026-06",
+            "pan": 145,
+            "tilt": -6,
+            "url": "https://map.kakao.com/?panoid=1211802564&pan=145&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+          },
+          "naverAtSurveyPoint": {
+            "id": "HHqi6qszPIE9ez6fDeyl6w",
+            "month": "2026-04",
+            "pan": 145,
+            "tilt": 6,
+            "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=HHqi6qszPIE9ez6fDeyl6w,145,6,90,0,0,Float",
+            "status": "시선만 변환한 제안 구도"
+          }
+        }
+      ],
+      "baseNumeric": {
+        "trianglesExcludingText": 1812,
+        "oldFrontFacesRemoved": 234,
+        "groundVertices": 99,
+        "baseEmbedM": 0.022,
+        "topM": 7.177,
+        "minimumRoadSeparationM": 16.143,
+        "materials": [
+          "Alu",
+          "Blind",
+          "Clay",
+          "Concrete",
+          "Earth",
+          "Frame",
+          "Graphite",
+          "Obsidian",
+          "Pane0",
+          "Pane1",
+          "Pane3",
+          "Shade",
+          "Smoked",
+          "Steel",
+          "Stone",
+          "Zinc"
+        ],
+        "letters": []
+      }
+    }
+  },
+  "limits": "수평 시선은 survey.json과 street-review.json의 조사 도로점에서 외벽 중점까지의 건물 평면 교차다. 파노라마 실제 촬영 위치·촬영 높이·수목·펜스·담장·경사지형은 계산하지 않았다. 촬영월은 기존 ID의 기록을 따른다. 네이버와 카카오의 실제 촬영점 일치는 미확인이다. 위성지도의 촬영월 미상. 추가 외관 사진·시공 도면으로 같은 동임을 확인한 자료가 없으며 블로그 검색은 접근 제한."
+}

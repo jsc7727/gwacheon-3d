@@ -1,0 +1,208 @@
+{
+  "reviewedOn": "2026-12-16",
+  "scope": "과천시 갈현동 제2경인고속국도 고속국도110호선 갈현고가교와 방음터널 복구 설계의 추가 조사다. 교량 조서, 복구 설계, 복구 이후 현장 기록을 구분한다.",
+  "applied": false,
+  "roadContext": {
+    "file": "highway-review.json",
+    "sha256": "8f710ac08c3144a7ff3dcee44cdb98fa37a6917c31adea86ca1577c9993133ef",
+    "crs": "EPSG:5186",
+    "rdsManNo": 1591,
+    "rwSn": 581,
+    "note": "지구 중앙을 지나는 후보 노선이다. 도로명 구간, 실폭도로, 교차부 J100~J105는 위치 대조용이다. 도로명 구간의 기점과 폭, 지번의 중심을 교량 또는 방음터널의 측점으로 사용하지 않는다."
+  },
+  "bridgeRegister": {
+    "title": "국토교통부 도로 교량 및 터널 현황조서",
+    "portal": "https://bti.kict.re.kr/bti/publicMain/main.do",
+    "publisher": "국토교통부·한국건설기술연구원 도로 교량 및 터널 현황정보시스템",
+    "lookup": "현황조서에서 연도별 Excel을 선택한다. 게시일은 공지 등록일이며 첨부파일 개정일과 다를 수 있다. 네 판의 명칭·관할·도로·준공연도와 H~O열을 V열 시설물번호로 대조했다.",
+    "records": [
+      {
+        "edition": 2023,
+        "asOf": "2022-12-31",
+        "noticeNo": 68,
+        "postedOn": "2023-06-13",
+        "file": "2023_도로_교량_및_터널현황조서.xls",
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20230831165531564.xls&fileOrgName=2023_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "sha256": "6f88490882ca9fba1739feb6e1dae98201056fa88d1a85999d3d34ffd6b1c236",
+        "sheet": "2022_교량",
+        "excelRow": 207
+      },
+      {
+        "edition": 2024,
+        "asOf": "2023-12-31",
+        "noticeNo": 74,
+        "postedOn": "2024-06-20",
+        "file": "2024_도로_교량_및_터널현황조서.xls",
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20240620015921886.xls&fileOrgName=2024_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "sha256": "9a7c8d1fa7be45e079c53b3b42cd7863eba0a86ea2a9c2348ff10bab1a6bc721",
+        "sheet": "2023_교량",
+        "excelRow": 210
+      },
+      {
+        "edition": 2025,
+        "asOf": "2024-12-31",
+        "noticeNo": 79,
+        "postedOn": "2025-12-29",
+        "file": "2025_도로_교량_및_터널현황조서.xls",
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20251229171339287.xls&fileOrgName=2025_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "sha256": "f505f645c331e644e403caef77428fffd3ed5131f80601a647ab9641ceb3f944",
+        "sheet": "2024_교량",
+        "excelRow": 211
+      },
+      {
+        "edition": 2026,
+        "asOf": "2025-12-31",
+        "noticeNo": 84,
+        "postedOn": "2026-05-28",
+        "file": "2026_도로_교량_및_터널현황조서.xls",
+        "url": "https://bti.kict.re.kr/bti/common/downloadFileNm.do?filePath=%2FH%2F&fileName=H20260818161430444.xls&fileOrgName=2026_%EB%8F%84%EB%A1%9C_%EA%B5%90%EB%9F%89_%EB%B0%8F_%ED%84%B0%EB%84%90%ED%98%84%ED%99%A9%EC%A1%B0%EC%84%9C.xls",
+        "sha256": "077ebf5406e273da731f0445ecdb6d7f2c085edbdeb31ea2288ebee692e93405",
+        "sheet": "2025_교량",
+        "excelRow": 210
+      }
+    ],
+    "commonRecord": {
+      "facilityNo": "715366",
+      "name": "갈현고가교",
+      "location": "경기도 과천시 갈현동",
+      "route": "고속국도110호선",
+      "manager": "제2경인연결고속도로㈜ 본사",
+      "constructionYear": 2017,
+      "lengthM": 530,
+      "widthM": 31.8,
+      "effectiveWidthM": 31.8,
+      "maxDeckTopToGroundOrWaterM": 7,
+      "spanCount": 13,
+      "maxSpanM": 65,
+      "superstructure": "강박스거더교",
+      "substructureAsListed": "역 T형식교대"
+    },
+    "interpretation": {
+      "reference": "2026년판 일러두기 21~26행, 31~34행",
+      "length": "양쪽 교대 흉벽 사이를 교량 중심축을 따라 잰 길이다.",
+      "width": "총폭은 교축에 직각인 상부구조의 양 끝단 사이, 유효폭은 차도 부분이다.",
+      "height": "교고는 바닥판 최상면에서 지표면 또는 수면까지 잰 가장 긴 수직거리다. 개별 교각 높이, 하부 통과 높이, J104 높이차나 노면 표고는 알 수 없다.",
+      "spans": "인접한 교대·교각 사이가 한 경간이다. 최대경간장은 중심선 사이 거리 중 최댓값이다. 13개 경간의 길이 배열이나 최대경간의 위치는 없다. 역 T형식교대 표기로 교각 형상을 판단하지 않는다.",
+      "excluded": "2026년판 2025_교량 28346행 시설물 114045는 성남시 중원구 갈현동 시도에 있는 1993년 준공 동명 교량으로 제외했다."
+    }
+  },
+  "restorationDesign": {
+    "date": "2024-04",
+    "issuer": "제이경인연결고속도로 주식회사",
+    "drawing": {
+      "title": "갈현고가교 방음터널 설치공사 통신분야 설계도면",
+      "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240503633&bidPbancOrd=000&fileSeq=13&fileType=&prcmBsneSeCd=07#page=24",
+      "sha256": "ea79779c985bb3af02da61f7d29d96e02700ff9b6b118a6a56397d6cfe0a9f8d",
+      "alignment": {
+        "pages": [
+          5,
+          32,
+          33
+        ],
+        "sheets": [
+          "SYS-001",
+          "EC-001",
+          "EC-002"
+        ],
+        "stationDirection": "안양 쪽에서 성남 쪽으로 증가",
+        "noiseTunnelStart": "6+940",
+        "noiseTunnelEnd": "7+785",
+        "stationDifferenceM": 845,
+        "note": "32·33쪽의 방음터널 시종점 표기를 읽고 측점 숫자를 뺐다. 측점 보정이나 준공 실측 연장은 확인하지 못했다. 5쪽은 과천영업소와 인덕원IC 사이 교량부를 사선으로 구분한다. 교대의 정확한 측점은 읽을 수 없다."
+      },
+      "crossSection": {
+        "page": 24,
+        "sheet": "LCS-003",
+        "scale": "NONE",
+        "lanesPerDirection": 3,
+        "frameAxisWidthsMm": [
+          15690,
+          15690
+        ],
+        "overallAxisWidthMm": 31380,
+        "laneIndicatorCenterSpacingMm": 3600,
+        "roadToIndicatorUndersideMm": 5300,
+        "profile": "성남 방향을 바라본 단면에서 왼쪽은 안양행, 오른쪽은 성남행이다. 중앙 지주에서 분리되는 쌍아치와 양쪽 외곽 및 중앙 사재, 중앙에서 바깥쪽으로 낮아지는 노면을 표시했다.",
+        "limits": "치수선의 값만 기록했다. 골조 축 사이 거리는 교량의 총폭과 다르다. 표시판 간격만으로 노면 차로 폭을 확정할 수 없다. 표시판 하단까지의 치수는 아치 정점 높이나 교량 하부의 통과 높이가 아니다."
+      }
+    },
+    "specification": {
+      "title": "안양성남고속도로 갈현고가교 방음터널 실시설계 공사시방서",
+      "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240441453&bidPbancOrd=000&fileSeq=12&fileType=&prcmBsneSeCd=07#page=5",
+      "sha256": "6ab73f301560cdcf6cf76ac65b5c0f0bb365a4fd8e06ed3fa8632c17335c07ae",
+      "pages": [
+        5,
+        17,
+        18,
+        19,
+        23,
+        69
+      ],
+      "lot": "갈현동 312-1 일원",
+      "bridgeNoiseTunnelRepair": {
+        "lengthM": 531.554,
+        "widthM": 31.84
+      },
+      "roof": {
+        "design": "빛반사저감 투명 폴리카보네이트 시트",
+        "thicknessMm": 8,
+        "approachChange": "토공부 지붕 PMMA에서 PC로 교체"
+      },
+      "wall": {
+        "clearPanelNominals": [
+          "H1000×95×8.38T",
+          "H1000×95×8.76T (강화접합)"
+        ],
+        "absorptivePanelNominal": "H500×95T",
+        "note": "투명형은 교량과 토공 구간, 흡음형은 교량 구간에 집계된다. 23쪽은 화학강화접합유리 사양이다. 판재별 줄 수와 배열은 미확인이다."
+      },
+      "hSectionsMm": {
+        "bridgePost": "194×150×6×9",
+        "rafterAndSupport": "250×125×4.5×6.0",
+        "tieBeam": "125×75×3.2×4.5",
+        "approachPost": "200×200×8×12"
+      },
+      "passageDoors": {
+        "type": "미닫이",
+        "clearWidthM": 1.35,
+        "clearHeightM": 2,
+        "onBridge": 6,
+        "onApproaches": 2
+      },
+      "limits": "교량부 방음터널 복구 범위와 전체 교장, 방음터널 시종점은 서로 기준이 다르다. 5쪽 토공부 지붕 교체 면적은 개요 9,446㎡와 자재표 9,466㎡가 다르다. 19쪽 적용범위에는 금토대교가 적혀 있어 갈현고가교 지붕 재료는 5쪽과 17~18쪽으로 대조했다. 면적에서 길이나 판수는 역산하지 않았다."
+    }
+  },
+  "afterRestoration": {
+    "date": "2025-05-30",
+    "title": "과천시 갈현고가교 방음터널 복구 현장 방문",
+    "url": "https://www.gccity.go.kr/portal/newsList/view.do?idx=1179&mId=0301140000",
+    "pageSnapshotSha256": "302bf8390eca30e4efeb56d152c3fd403706a4c828078ca1ef0542833250ac0b",
+    "scope": "과천시가 2025년 5월 29일 현장 방문과 방음터널 재시공 완료를 보도했다. 준공도·변경설계 물량표가 없어 설계의 각 치수가 그대로 시공됐는지는 확인할 수 없다. 복구 후 기준인 2025년 말 조서에서도 교량의 주요 제원은 이전 세 판과 일치한다."
+  },
+  "coordinateCrossCheck": {
+    "status": "보류",
+    "origin": "국토교통부 전국교량표준데이터의 민간 재게시본",
+    "asOf": "2025-12-31",
+    "url": "https://gtt.purpleo.kr/article/35293",
+    "pageSnapshotSha256": "e1e1a7491750c39f0243860f05c96d00850b8639e34c9b7353fbe5cd109313e1",
+    "schemaUrl": "https://www.data.go.kr/data/15028196/standard.do",
+    "schemaPageSnapshotSha256": "857fcc5bd518932b347c95f5c2a8fb04b55d0626d42549eb7860beb8aab34915",
+    "fieldsLonLat": {
+      "경도·위도": [
+        126.981645,
+        37.409554
+      ],
+      "교량종료점경도·교량종료점위도": [
+        126.977793,
+        37.411607
+      ]
+    },
+    "geodesicDistanceM": 410.137,
+    "limits": "표준 명세에는 시작점과 종료점 필드가 따로 있다. 재게시본의 일반 경도·위도는 시작점이라는 표기가 없다. 두 쌍을 WGS84로 가정한 지표 직선거리는 교장과 다르며 중심축 연장과 직접 비교할 수 없다. 원자료의 좌표·방향을 대조하기 전에는 두 점 모두 배치에서 제외한다."
+  },
+  "unresolved": [
+    "교대 양단과 교각별 중심의 평면좌표, 순서별 경간 길이, 교각 단면과 개별 높이",
+    "측점과 EPSG:5186을 직접 연결할 선형계산서, 종단고 및 횡단구배, 하부도로와의 유효높이",
+    "준공 기준 방음터널 상단 높이, 종방향 지주 간격, 패널별 시공 구간과 개구부 위치"
+  ]
+}

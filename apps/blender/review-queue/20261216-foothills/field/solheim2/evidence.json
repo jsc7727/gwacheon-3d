@@ -1,0 +1,501 @@
+{
+  "asOf": "2026-12-17",
+  "status": "pending",
+  "approved": false,
+  "blenderChecked": false,
+  "applied": false,
+  "source": "20261216-foothills/r1",
+  "candidateOnly": true,
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "datumM": 55,
+  "modelInputs": {
+    "apps/blender/review-queue/20261216-foothills/r1/queue.json": "6ab01d580c531373d7466bb5bd49ff3f2162d16231cf035fb80446ab384de3ce",
+    "apps/blender/review-queue/20261216-foothills/field/solheim/solheim-review.json": "ae23e1af8a02dd587b05bbdd9ae815f80f20a6038c2d3b593b22816949c019a2",
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/terrain.json": "ff28f4df8e7e72e59c461d4572937daeb22239d0322ef9844b5ffd0d622c89ab",
+    "packages/gis/generated/gardens.json": "db653c7d53b4830d19cd4a4ce4187460ea52cd8d8e3756fc3f78de59f99a31c8",
+    "packages/assets/map.json": "2df42f1cf02c6c9a51d5fe2051e3244cfba6e5e15ae96df544b744affc440f7a",
+    "packages/assets/Gwacheon.glb": "d7d320caedbdc67b3cf5d4c70a05928c0c6560de36a5705c43dea77f180f499a",
+    "apps/blender/solheim.py": "0ee6bd0560f8ba34a4a83426015ce67359c6a8c5b3a5b817fe29f4b3fd1d0008",
+    "apps/blender/frontage_grade.py": "505ec047d5f1d6d70a28e9e206034d61991d7f62f10ea2eb37d58f8fc797a0a7",
+    "apps/blender/gail_fronts.py": "5ca4f17672053086101d0de8ee912280e27ee06ab7bd620a47bbaa0da199476b",
+    "apps/blender/architecture.py": "8b8460ea12ba9ab21c4b77976f25b784ce2fb47577c5dc45a2420090910863e6",
+    "apps/blender/fieldwork.py": "96f9641b22d832070e683619f71db80a68573e2542c564fc7a9e9cb3a7bba0a5"
+  },
+  "priorCopies": {
+    "B_8309": "0ebb02441ab50b1fce6bd55886dbf97b01b7b7b0712490032d24161d44d937f5",
+    "B_8308": "2a1aac22259a655c5df7884398e268fa443a315d14088e30bd2fddc961148dfb"
+  },
+  "candidateFiles": {
+    "solheim_details.py": "2149aae2c0d03691ed3b01ba81fdc8c16ab2ad7b10bb6e8e08d247890c99ef8b",
+    "solheim-review.json": "0ed1c4834774e6f72d09db2907421eb206e48eb2713ec0cf984e8d14b5a86b27"
+  },
+  "recordedCameras": {
+    "solheim-a-door": {
+      "eye": [
+        -189.514,
+        527.851,
+        8.436
+      ],
+      "focus": [
+        -188.452,
+        532.906,
+        8.702
+      ],
+      "nearestBody": [
+        4.376,
+        "B_3537"
+      ],
+      "crossingOtherBuildings": [],
+      "rays": [
+        [
+          -189.193,
+          532.718,
+          9.84
+        ],
+        [
+          -187.215,
+          533.12,
+          8.535
+        ],
+        [
+          -190.807,
+          533.118,
+          9.04
+        ]
+      ],
+      "projected": [
+        [
+          -0.2104,
+          0.52
+        ],
+        [
+          0.311,
+          -0.0747
+        ],
+        [
+          -0.7169,
+          0.1579
+        ]
+      ]
+    },
+    "solheim-a-return": {
+      "eye": [
+        -166.7,
+        547.263,
+        12.86
+      ],
+      "focus": [
+        -178.11,
+        541.66,
+        14.291
+      ],
+      "nearestBody": [
+        12.678,
+        "B_8309"
+      ],
+      "crossingOtherBuildings": [],
+      "rays": [
+        [
+          -177.579,
+          540.593,
+          12.04
+        ],
+        [
+          -178.447,
+          542.993,
+          14.104
+        ]
+      ],
+      "projected": [
+        [
+          -0.1743,
+          -0.481
+        ],
+        [
+          0.1975,
+          -0.0332
+        ]
+      ]
+    },
+    "solheim-b-passage": {
+      "eye": [
+        -191.83,
+        531.18,
+        9.566
+      ],
+      "focus": [
+        -193.996,
+        540.519,
+        14.067
+      ],
+      "nearestBody": [
+        2.345,
+        "B_8309"
+      ],
+      "crossingOtherBuildings": [],
+      "rays": [
+        [
+          -194.5,
+          537.8,
+          12.3
+        ],
+        [
+          -194.3,
+          539.2,
+          18.82
+        ],
+        [
+          -193.31,
+          544.52,
+          13.11
+        ],
+        [
+          -193.06,
+          544.52,
+          19.44
+        ]
+      ],
+      "projected": [
+        [
+          -0.1221,
+          -0.0848
+        ],
+        [
+          -0.043,
+          0.5131
+        ],
+        [
+          0.0965,
+          -0.2218
+        ],
+        [
+          0.0933,
+          0.2492
+        ]
+      ]
+    },
+    "solheim-b-dormer": {
+      "eye": [
+        -211.73,
+        542.646,
+        22.061
+      ],
+      "focus": [
+        -200.193,
+        541.235,
+        21.23
+      ],
+      "nearestBody": [
+        10.41,
+        "B_8308"
+      ],
+      "crossingOtherBuildings": [],
+      "rays": [
+        [
+          -200.491,
+          542.1,
+          22.5
+        ],
+        [
+          -200.766,
+          540.145,
+          22.6
+        ]
+      ],
+      "projected": [
+        [
+          -0.1883,
+          0.4169
+        ],
+        [
+          0.2646,
+          0.4513
+        ]
+      ]
+    }
+  },
+  "method": [
+    "공개 카카오 로드뷰 2026년 6월 촬영. 1280×720 브라우저 화면 11건에서 보이는 면만 대조했고 2493은 수목 가림으로 제외했다. 사진 자체를 보관하지 않는다.",
+    "r1과 후보의 각 비문자 부재를 공용 GLB 본체에 대응하는 벽 좌표에서 수치로 구성했다. 문자 자체는 생성하지 않고 동일한 글자·재질·좌표계와 바운딩 사각형 변위를 9개 표본으로 비교했다. 결과 삼각형은 새 부품만의 수치다. 공용 GLB·기존 입면 철거·Web·Blender 검수 결과가 아니다.",
+    "지표 조회는 frontage_grade의 삼각형 중 가장 높은 표면을 쓴다. 기단의 도형별 가장자리 31분할 높이를 빼고 하부 모서리마다 끝점을 포함해 9점의 매입 깊이를 비교했다. 도로와의 거리는 후보 부품 정점에서 Roads·RoadWidths 투영면까지의 수평 최솟값이다.",
+    "B동 경사지붕에 닿는 네 모서리는 공용 GLB의 Roof 삼각면까지 아래 방향으로 대조했다. 각 행은 벽 시작점 거리, 외측 깊이, 지붕 높이, 모서리와 지붕 높이 차이며 길이는 m이다.",
+    "새 카메라는 중심선 교차와 36mm 센서 너비, 화면 높이 0.68 비율의 프레임 내 표본만 계산했다. 수목·전신주·차량 가림과 실물 일치는 실제 화면에서 재확인한다."
+  ],
+  "metrics": {
+    "B_8309": {
+      "meta": {
+        "name": "솔하임",
+        "unit": "A동",
+        "address": "가일로 26-14",
+        "units": [],
+        "floors": 4,
+        "height": 14.8,
+        "register": "11081100187475",
+        "centroid": [
+          198265.512,
+          535290.625
+        ],
+        "area": 162.173,
+        "maps": {
+          "naver": "https://map.naver.com/p?c=14135394.183,4497389.402,18,0,0,1,dh",
+          "kakao": "https://map.kakao.com/?urlX=495664&urlY=1088227&map_type=TYPE_SKYVIEW&map_level=2"
+        },
+        "bdType": "01003",
+        "reference": null,
+        "titles": [
+          {
+            "roof": "(철근)콘크리트",
+            "roofDetail": "철근콘크리트 경사지붕",
+            "structure": "철근콘크리트구조",
+            "use": "단독주택"
+          }
+        ],
+        "pitched": true,
+        "groundM": 62.776
+      },
+      "datumM": 55.0,
+      "derivedBaseM": 7.775968719999963,
+      "original": {
+        "triangles": 8844,
+        "minAreaM2": 1.7148748315560544e-05,
+        "detailMinZ": -0.94877853080873,
+        "detailMaxZ": 14.785002883393592,
+        "groundStripCount": 513,
+        "groundSamples": 4617,
+        "embedM": [
+          0.0213813181039173,
+          0.02282648401251297
+        ],
+        "minimumVertexToRoadM": 0.5361599616886628
+      },
+      "proposal": {
+        "triangles": 10510,
+        "minAreaM2": 1.7148748315560544e-05,
+        "detailMinZ": -0.94877853080873,
+        "detailMaxZ": 14.785002883393592,
+        "groundStripCount": 535,
+        "groundSamples": 4815,
+        "embedM": [
+          0.02123215150578428,
+          0.023982576617934903
+        ],
+        "minimumVertexToRoadM": 0.5361599616886628
+      },
+      "difference": {
+        "added": {
+          "materialTriangles": {
+            "Facade/Concrete": 248,
+            "Facade/Stone": 38,
+            "Detail/Zinc": 60,
+            "Detail/Alu": 736,
+            "Facade/Obsidian": 14,
+            "Glazing/Smoked": 36,
+            "Detail/Frame": 248,
+            "Detail/Obsidian": 200,
+            "Detail/Steel": 96,
+            "Detail/Graphite": 120,
+            "Detail/Stone": 68,
+            "Detail/Brass": 156,
+            "Detail/Cover": 12,
+            "Detail/Ivory": 60,
+            "Detail/Light": 24,
+            "Glazing/Pane0": 4,
+            "Glazing/Pane1": 4
+          },
+          "total": 2124,
+          "minZ": -0.948779,
+          "maxZ": 13.235832
+        },
+        "removed": {
+          "materialTriangles": {
+            "Facade/Stone": 32,
+            "Detail/Alu": 24,
+            "Glazing/Smoked": 30,
+            "Detail/Obsidian": 194,
+            "Detail/Graphite": 12,
+            "Detail/Brass": 156,
+            "Detail/Yellow": 10
+          },
+          "total": 458,
+          "minZ": -0.948779,
+          "maxZ": 2.31
+        }
+      },
+      "lettering": [
+        "A동",
+        "Sol",
+        "Heim"
+      ],
+      "letteringShiftM": {
+        "A동": [
+          -3.640866827757236,
+          -0.14949849857191566,
+          0
+        ],
+        "Sol": [
+          0,
+          0,
+          0
+        ],
+        "Heim": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "B_8308": {
+      "meta": {
+        "name": "솔하임",
+        "unit": "B동",
+        "address": "가일로 26-14",
+        "units": [],
+        "floors": 4,
+        "height": 15.0,
+        "register": "11081100187476",
+        "centroid": [
+          198252.846,
+          535291.291
+        ],
+        "area": 91.673,
+        "maps": {
+          "naver": "https://map.naver.com/p?c=14135378.255,4497390.240,18,0,0,1,dh",
+          "kakao": "https://map.kakao.com/?urlX=495632&urlY=1088228&map_type=TYPE_SKYVIEW&map_level=2"
+        },
+        "bdType": "01003",
+        "reference": null,
+        "titles": [
+          {
+            "roof": "(철근)콘크리트",
+            "roofDetail": "철근콘크리트 경사지붕",
+            "structure": "철근콘크리트구조",
+            "use": "단독주택"
+          }
+        ],
+        "pitched": true,
+        "groundM": 63.0449
+      },
+      "datumM": 55.0,
+      "derivedBaseM": 8.044886779999999,
+      "original": {
+        "triangles": 6270,
+        "minAreaM2": 4.186706131723755e-05,
+        "detailMinZ": -0.9128320913457466,
+        "detailMaxZ": 14.984999809050294,
+        "groundStripCount": 520,
+        "groundSamples": 4680,
+        "embedM": [
+          0.020267218847400237,
+          0.023833334179480303
+        ],
+        "minimumVertexToRoadM": 1.0524232247161605
+      },
+      "proposal": {
+        "triangles": 9826,
+        "minAreaM2": 4.186706131723755e-05,
+        "detailMinZ": -0.9184446172491085,
+        "detailMaxZ": 14.986,
+        "groundStripCount": 655,
+        "groundSamples": 5895,
+        "embedM": [
+          0.020267218847400237,
+          0.02465541555563533
+        ],
+        "minimumVertexToRoadM": 0.893548803606904,
+        "westOverlayShellTest": [
+          [
+            0.327,
+            -0.423,
+            13.781206611508411,
+            -0.005981875208115994
+          ],
+          [
+            0.327,
+            -2.734,
+            14.844144299098236,
+            -0.005859562797940754
+          ],
+          [
+            3.7173524176927137,
+            -0.423,
+            13.75764471181926,
+            -0.0059775957518954925
+          ],
+          [
+            3.7173524176927137,
+            -2.734,
+            14.820582753534465,
+            -0.005855637467099939
+          ]
+        ]
+      },
+      "difference": {
+        "added": {
+          "materialTriangles": {
+            "Facade/Obsidian": 146,
+            "Facade/Shade": 108,
+            "Detail/Alu": 654,
+            "Facade/Concrete": 54,
+            "Facade/Stone": 6,
+            "Detail/Zinc": 270,
+            "Facade/Cover": 132,
+            "Facade/Alu": 428,
+            "Detail/Frame": 1408,
+            "Detail/Obsidian": 360,
+            "Detail/Brass": 48,
+            "Glazing/Smoked": 86,
+            "Glazing/Pane0": 32,
+            "Glazing/Pane3": 18,
+            "Detail/Steel": 1172,
+            "Detail/Graphite": 288,
+            "Detail/Stone": 84,
+            "Detail/Light": 24,
+            "Glazing/Pane1": 2,
+            "Detail/Cover": 52,
+            "Glazing/Pane2": 2
+          },
+          "total": 5374,
+          "minZ": -0.918445,
+          "maxZ": 14.986
+        },
+        "removed": {
+          "materialTriangles": {
+            "Facade/Concrete": 82,
+            "Facade/Stone": 2,
+            "Detail/Zinc": 166,
+            "Detail/Alu": 214,
+            "Facade/Alu": 210,
+            "Facade/Obsidian": 20,
+            "Glazing/Smoked": 42,
+            "Detail/Frame": 628,
+            "Detail/Obsidian": 132,
+            "Detail/Steel": 176,
+            "Detail/Graphite": 72,
+            "Detail/Brass": 24,
+            "Detail/Light": 24,
+            "Glazing/Pane3": 12,
+            "Glazing/Pane0": 14
+          },
+          "total": 1818,
+          "minZ": -0.905908,
+          "maxZ": 13.280291
+        }
+      },
+      "lettering": [
+        "B동"
+      ],
+      "letteringShiftM": {
+        "B동": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

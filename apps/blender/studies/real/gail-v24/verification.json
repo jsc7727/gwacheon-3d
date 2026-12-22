@@ -1,0 +1,515 @@
+{
+  "dateKST": "2026-12-16",
+  "version": 24,
+  "public": {
+    "commit": "67a78a9c04aea043ec33f57e8c1178a09d4c2e5a",
+    "archiveSHA256": "79dc81e810ace5e0c1791c44dcd63cd21d9468c29ac7d1a537130e9e0b56fd9e",
+    "testedSHA256": "346ecb10ff8e573c48b949ab083126f712acc0d62fd6bf1d55aee99ae3891f84",
+    "staticFiles": 476,
+    "staticBytes": 256593853,
+    "maxFileBytes": 13378544,
+    "cityPieces": 14,
+    "decodedBytes": 226830588,
+    "decodedSHA256": "ebd560d2ca2e8d6004658e5b8dc998ffb6a818c6c0449f29fc4e9d5da46b829f",
+    "compression": "zstd",
+    "compressedBytes": 96979393,
+    "catalog": "assets/blend-index-8c590138357e94fe0af6.json",
+    "sharedFrames": 5,
+    "blenderBytes": 146277920,
+    "blenderFiles": 371,
+    "savedBytes": 22854683,
+    "version": 24,
+    "versionId": "appgprj_LOCAL~appgver_LOCAL",
+    "hostedTarHash": "sha256:b27296b417dcb1007d3458c55b0142acdccaf038bfc281a4c033ed0bb287494b",
+    "deploymentId": "appgdep_LOCAL",
+    "status": "succeeded",
+    "url": "https://gwacheon-3d.gabialeo523.chatgpt.site",
+    "visibility": "public",
+    "project": "appgprj_LOCAL",
+    "anonymousFiles": 476,
+    "anonymousBytes": 256612507,
+    "anonymousBlenderFiles": 371
+  },
+  "gis": {
+    "crs": "EPSG:5186",
+    "origin": [
+      198450,
+      534750
+    ],
+    "bodies": 435,
+    "unmodifiedNodes": 10374,
+    "unmodifiedTriangles": 6486859,
+    "obstaclesAdded": 2,
+    "walkableCells": 2232618,
+    "checkedRoutes": 870,
+    "referencePairs": 16900,
+    "sha256": {
+      "Gwacheon.glb": "c23b493f8e37535520bfcb06a689c72215bdc1dd1531a02c2ca0c4a98c7c5f49",
+      "map.json": "65412e81089c6f6e3b3af0ba99c1f221d812a4e5572c68d5240f98403a032d31",
+      "walk.json": "609797fc725d37860315a97aeebc314b8ad34aadfd5f1e84dfe0dfc9849534b3",
+      "walk-grid.bin": "c8cc32ad25aa997d2fdeb07c3c027ad07ba602b4a23abda532aed8eda81c50f8",
+      "stops.json": "85b0befc7b5ed612d60ac193068722667f03a3a09140a7eca5bcc4ab7eebadad",
+      "daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "Gwacheon-buildings.zip": "804fcbadb80451472b197b8db0e8772438925cebda9132f0d9aaf6468ee685b5"
+    }
+  },
+  "blender": {
+    "batch": "20261216-gail",
+    "revision": "r3",
+    "manifestSHA256": "795b29df68a6f34017c2bcf13af727905742d5d2c51e4b805a381d35f35a6ca0",
+    "sourceDistrictSHA256": "2b877cdb6a752bf620b191077222bb5ca9d980474c1aa22abd9a954ad12468c6",
+    "renderCount": 95,
+    "buildings": [
+      {
+        "id": "B_415",
+        "address": "가일1로 4",
+        "titleHeightM": 6.4,
+        "estimatedGroundM": 58.523,
+        "coordinates": [
+          198166.766,
+          535235.952
+        ],
+        "register": "110811062",
+        "floors": 2,
+        "individualSHA256": "99724b4e6f71438e480a316ad02767992df57586a1d0b66b591413a7e14edcc0",
+        "reviewDecisionSHA256": "ce88314c5706cccb80810e5a2c6a24ffd196995e9fec230fa07b11a1452a2fa4",
+        "renders": {
+          "renders/B_415/gail4-dormers.png": "ae54f2291641f2487a5376e293a51fb67f851d9160ed71585a34fa06fb1580de",
+          "renders/B_415/gail4-fanlight.png": "df2c0874ba158b89ea69bf5370ec3504a79596c38a2d956bbe58fef65d449864",
+          "renders/B_415/gail4-pair.png": "84759807975792fdad7d25e634a1464bfbfd47eea312fba4d0bb6393383b505d",
+          "renders/B_415/gail4-rear-uncertain.png": "2f97f12f06cf09c65b10eb0c958fc10100cb2a0862b86995e09570b01e6b14bd",
+          "renders/B_415/gail4-sill.png": "083740707fd6d4047da190a7f52b6dbc07e5e82fd2e7fdfce712a7f8ad8606db",
+          "renders/B_415/gail4-slope-return.png": "6e6d875278fd891a44cf8ee7a29862b6aaaa8f2f3f256d501dc6d813f392a19b",
+          "renders/B_415/gail415-roof.png": "bc0e105119ecfa659cb76267e3cb3eccd86d2760bd4a1a3673c611c0bedfff99",
+          "renders/B_415/gail415-side.png": "b682c3a6f751bd442e48f332d1e8a346edfe96964161ad685d628596504f6306"
+        },
+        "reviewedAt": "2026-12-16T10:38:07.122805+00:00",
+        "reviewNote": "카카오 1211805385 55°·−7° 확대와 네이버 uKkapU1vuQKI9M7ad6xYGA의 남면에서 두 반원창과 갈색 사면을 대조했다. r3에서는 벽 아치가 없어지고 실제와 같이 두 창이 처마 위에 올라왔다. 사선·위에서 본 덮개 접합과 아래 창대·네 칸 고창·목제문을 확인했다. 뒤쪽 사면·측면 창 수, 부속사 배분과 1211805382에서 나무로 가린 부분은 미확정이다.",
+        "sourceModule": "gail1_entry",
+        "limits": "대장 원문 110811062는 주택 및 부속사로 되어 있다. 같은 주소 두 도형에 동일하게 연계된 기존 2층·6.4m를 유지하고 어느 도형이 주동인지 새로 판정하지 않았다. 1층 목제문과 창호 위치·돌출 폭·부재의 색·줄눈과 하단 턱 높이는 거리 사진에 기초한 추정이다. 마당, 개폐와 실내는 구현하지 않았다. 헤이집 층별 개요 재게시상 A동 주택은 지상 1층 90.2㎡·2층 9.7㎡, B동 부속사는 1층 65.1㎡다. 시 새주소 도형 B_414·B_415 모두 2층이며 대응은 확정할 수 없다. 우측 큰 유리 두 칸 외 좁은 세로부의 세부 분할은 기존 추정이다. 두 지붕창의 정확한 중심·지름·처마와의 거리, 곡면의 뒤쪽 기울기와 줄눈 간격은 추정이다. 지붕 본체를 관통하지 않으며 실내 다락 구조는 확인하지 않았다.",
+        "releasedParts": [
+          "assets/B_415-1344c4fff4876104fa8c.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-030a72c6ca85b3b2e8dd.bin"
+        ],
+        "restoredSHA256": "a1be08f1beacd54767f60e090757a84af1052f9b47b88e8492e4b500f53e4f17",
+        "restoredBytes": 418712
+      },
+      {
+        "id": "B_5662",
+        "address": "가일1로 8",
+        "titleHeightM": 11.1,
+        "estimatedGroundM": 59.8393,
+        "coordinates": [
+          198167.477,
+          535274.842
+        ],
+        "register": "11081100186614",
+        "floors": 3,
+        "individualSHA256": "2732293765d2da8b5e8ea7c7ecc7b865728750d59a23dc8ffdee9dbb56987488",
+        "reviewDecisionSHA256": "0b5778f799d93eceb78b15754340eccfd109d84fda6b20655f6a9967d3389583",
+        "renders": {
+          "renders/B_5662/gail5662-rear.png": "f8116773933327aa20d4381e82dd0052ba4bfa5207adbcf9388d9c48c7ef588c",
+          "renders/B_5662/gail5662-roof.png": "40e738b188629d34e7b342734467242022308aa97df2377a285ace01d2818bfa",
+          "renders/B_5662/gail8-door.png": "44bbdaa652cdffbb024e32312b60cb128ef3258205bb2e6972cac83f8f8394ac",
+          "renders/B_5662/gail8-north.png": "4f382adc3b79f87deeee37beb28166acb16838660b1c38213f7c0e4749737f08",
+          "renders/B_5662/gail8-south-parking.png": "cfdd7ec3ddb7f11870e0ffd3d63fe7bc38633095e942dd0658516cae5fd7a830",
+          "renders/B_5662/gail8-south-strip.png": "63a2ad826ddc72f3e7e1bcd38a886f146fac5ac1e863305f582f89553b4b451c",
+          "renders/B_5662/gail8-south.png": "9414dcd9b0f0c441ba8456b743460d53e5c29f7c828e7c5ddf58f2ed49c840b4",
+          "renders/B_5662/gail8-west.png": "9bf669a59ca2a92ab45e54cb68e5ffa97da245e8c361111dee0216be3ff16c98"
+        },
+        "reviewedAt": "2026-12-16T10:39:08.679040+00:00",
+        "reviewNote": "서측 사진 카카오 1211805362 101°와 네이버 kbydRFuNX64WzogvTLBXEQ 126°를 기준으로 r3의 좁은 현관과 세로 유리, 주차부 안쪽의 어두운 창과 지지기둥을 대조했다. 우측 2~3층 진한 돌출 석재 창틀, 상부 사다리꼴과 1211805369 남측 네 가로창·금속띠가 확인된다. 주차부는 음영으로 표현하고 동쪽 후면과 3층 일부 창은 미확인이다.",
+        "sourceModule": "gail1_entry",
+        "limits": "서쪽 창 크기와 기둥 간격, 개폐창과 지지대·배수관 치수, 색·표고·실제 시공선은 추정이다. 1층 사무소 94.7㎡·2층 95.4㎡·3층 95.7㎡는 대장 재게시 층별 면적이며 지상 지도 도형과 일치하지 않는다. 주차공간은 입면으로만 표현하고 지하 주차나 실제 보행 통과는 만들지 않았다. 이웃 건물의 상호는 제외하고 번호판 글자는 판독 보류했다. 집품 재게시 건축면적 131.53㎡와 시 도형 143.32㎡는 11.79㎡ 차이가 있다. 시 새주소의 지하 1층은 확인되나 외부 진입 위치와 실내 구조는 미확인이다. 남면의 창과 기둥 위치·폭·창틀 분할·구조와 높이·환기구 크기·금속판 이음 간격은 실화면의 상대 위치를 참고한 추정이다. 3층은 띠에 일부가 가려 가로창 3~4곳 중 구분 가능한 세 곳만 표현했다. 필로티는 기존 본체에 입면으로만 표현하고 통행을 추가하지 않았다. 1층 현관·기둥·유리의 상대 폭, 유리창 개수와 깊이, 차양 길이, 판석 규격·줄눈 두께 및 박공 폭은 거리 시점 비례에 따른 추정이다. 실제 내부를 관통하지 않고 후퇴감은 음영과 외장 깊이로 맞췄다. 15cm 이하 간격의 하단 보간은 현장 수준 측량이 아니다.",
+        "releasedParts": [
+          "assets/B_5662-df1934875a62dbb12d43.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-030a72c6ca85b3b2e8dd.bin"
+        ],
+        "restoredSHA256": "fc9b1f65f2316cdcf433dbea1544b47b056aafcc0f5a2944724f1e0782787c4b",
+        "restoredBytes": 798429
+      },
+      {
+        "id": "B_3887",
+        "address": "가일1로 10",
+        "titleHeightM": 10.58,
+        "estimatedGroundM": 61.3746,
+        "coordinates": [
+          198191.093,
+          535304.536
+        ],
+        "register": "11081100181560",
+        "floors": 3,
+        "individualSHA256": "0b57fe925aa89562fb0774f2a36ac125595bd7e12d1b8fc7a9a0d8117f875106",
+        "reviewDecisionSHA256": "a6a03b20d83e3cfdf24b22febb42227767b53cd4b5bae86b7512191ec3790a70",
+        "renders": {
+          "renders/B_3887/gail10-canopy.png": "4cc2f1578ec8deb29e3afd0ffedb82f535c39bee89685ce293787d3d876a9c2d",
+          "renders/B_3887/gail10-east-ne.png": "59edc239c174cd50e4ba7a3b80a520a70ec2d4a2861998cadc13ec76a4dc1ffe",
+          "renders/B_3887/gail10-east.png": "18c0d5492110d22239aa581dd478a22af57026ec92afb294f794189240282836",
+          "renders/B_3887/gail10-grade.png": "6e0be63aafdf6a8b0eb01225243d04dee7f8d677cef2ae284c5a101fda5d4481",
+          "renders/B_3887/gail10-recess.png": "7291fdc39b51cddd3d9a3400b1969dfba98708c774a2b6a86eb15e2da83312ac",
+          "renders/B_3887/gail10-road.png": "5aa7fdd719b4a0875d9d37b4d4eae678e006d745a638c2c87966974dc3f55d06",
+          "renders/B_3887/gail3887-roof.png": "a495a18ea6fa1d91edc2d0bd98581dfa164bf7bd26f94cf55723fe20aac4ce41",
+          "renders/B_3887/gail3887-side.png": "c090fa4ed78f02c3a27e5df2026e91a69ce726e1360e2d4ca356f1fe39b68331"
+        },
+        "reviewedAt": "2026-12-16T10:40:21.577247+00:00",
+        "reviewNote": "가일1로 10 뒤쪽 A동의 흰 석판과 최상층 두 창, 꺾인 난간과 차양은 카카오 1211802501 263° 및 1211802505 231°와 대조했다. r3 여덟 구도와 r2 메시의 일치, 네이버 ItGFaOOEJiOVYzgkzqGIyg에서 보이는 앞 B동 가림을 확인했다. 차양의 연갈색은 불투명 근사다. 저층 내부와 옥상 설비, 사무소 출입은 미확인이다.",
+        "sourceModule": "gail1_ten",
+        "limits": "오른쪽 하단은 앞동과 겹쳐 전면 담과 금장 문의 소속을 확정할 수 없다. A동에 B동의 상호를 옮기지 않았다. 하단 개방처럼 보이는 부분은 주차장으로 특정하지 않았다. 1층 사무소와 외부 개방부의 경계는 불명확하다. 도로 사진 속 정확한 창·기둥 개수와 간격, 재질 색과 난간 위치는 미측량이다. 출입문과 차량 진입 가능 여부도 보류한다. 동벽은 GIS에서 한 직선이다. 남측 약 65%와 북측 약 35%는 관측 비율에 따른 구분이며 실제 후퇴 깊이는 미측량이다. 원래 벽을 남기고 외장층만 0.26m 차이로 꺾었다. 차양 폭·깊이·곡률, 분할 15칸 및 리브 16개, 창 크기·위치와 난간 높이는 추정했다. 공통 팔레트에는 반투명 소재가 없어 불투명 Sand와 Frame으로 색과 형태를 표현했다. 울타리와 수목은 추가하지 않았다.",
+        "releasedParts": [
+          "assets/B_3887-7273e5afe652f37699a0.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-030a72c6ca85b3b2e8dd.bin"
+        ],
+        "restoredSHA256": "4297758f809c7424343a405d50c51b02fce9df856439c175deeaa79d242ff036",
+        "restoredBytes": 246027
+      },
+      {
+        "id": "B_7650",
+        "address": "가일1로 10-1",
+        "titleHeightM": 9.3,
+        "estimatedGroundM": 60.3995,
+        "coordinates": [
+          198177.13,
+          535286.551
+        ],
+        "register": "11081100186032",
+        "floors": 3,
+        "individualSHA256": "fae9dfb1b4aacefecdf93170ed0522b1f6e53686ee32ec2caf0a6042aae454ec",
+        "reviewDecisionSHA256": "2c1869195140e98c8890cab7d8207b7c38b6c23c8554558dd230256dd036a0c3",
+        "renders": {
+          "renders/B_7650/elysium-approach.png": "aac8dbf8777abd8918386586714e1a50b761ee3edbf00cf3804ff40c88f79377",
+          "renders/B_7650/elysium-entrance.png": "2d4555f39e105d306a58d22c408d638e3483f80de144772b5bd11a888284e195",
+          "renders/B_7650/elysium-wing.png": "638ced2234ced831dbb0508c7166ddea6179d4d1399a941855214433b7154cd8",
+          "renders/B_7650/gail7650-rear.png": "173d5a65316ccab74949ed471612ab1dac0c1cdb99a49dc4ce3f836e17f8f499",
+          "renders/B_7650/gail7650-roof.png": "fb831eb4df8c6cc8818633a320721eadfc0eac52096ddefd745576ec3e557e6b",
+          "renders/B_7650/gail7650-side.png": "2c0fe3d428e864903f474d76318e5f7a11656b8e65c99ab299a84c2c8893ab1d"
+        },
+        "reviewedAt": "2026-12-16T10:42:42.169637+00:00",
+        "reviewNote": "r3에서 10-1 금색 Elysium 두 곳과 입구 번호판, 사선 판석과 창 아래턱을 4월 네이버 bU4B0vC2rc_da-9xvDSF5g 및 6월 카카오와 비교했다. B_5662 경계와 위·아래 난간 등 여섯 구도와 r2 대비 형상 보존을 확인했다. 1211802497·2493의 뒤편은 나무에 가려 추가 판독하지 않았다. 저층 세로 글자와 차고 내부는 보류한다.",
+        "sourceModule": "gail1_ten",
+        "limits": "돌출부와 테라스의 실제 깊이, 차양과 기둥 간격, 금속 격자·등의 치수, 글꼴과 개폐 방식은 거리 사진에서 추정했다. 테라스와 그림자는 외장으로만 표현했고 건물 내부 또는 통과 동선은 확정하지 않았다. 저층 세로 글자와 출입구 주변의 기타 상호는 불확실해 넣지 않았다. 대장 재게시 자료의 1층 소매점 145.9㎡·공동주택 계단실 11.8㎡는 입점 상호나 도로면 간판의 근거가 아니다.",
+        "releasedParts": [
+          "assets/B_7650-31b3bbaa0ed8e571d1c6.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-030a72c6ca85b3b2e8dd.bin"
+        ],
+        "restoredSHA256": "172fac6a988fd2b8c05c13ccf917fdc2bacc88ea3bc4f3ebe72f98848b10a053",
+        "restoredBytes": 412932
+      },
+      {
+        "id": "B_8311",
+        "address": "가일1로 12",
+        "titleHeightM": 11.85,
+        "estimatedGroundM": 61.9534,
+        "coordinates": [
+          198185.642,
+          535322.092
+        ],
+        "register": "11081100187372",
+        "floors": 3,
+        "individualSHA256": "1726410ab7a8d5f7c443a56eef194609317c79364e60b7a39a7543d2a93bc5b5",
+        "reviewDecisionSHA256": "c3d33ee2b47173bfb87f9fbdc1c30a0ccbb35856c10e75db16f3f7315ed29c64",
+        "renders": {
+          "renders/B_8311/gail8311-roof.png": "fbb0761ea2a48f668909e77f27e485e43090d070d3a5451344a1324f2a7c79e5",
+          "renders/B_8311/gail8311-side.png": "c121019a4524cf33ebb966f426bc87d5db8ccaa279e45d9faded33859b79b967",
+          "renders/B_8311/woods-door.png": "ea196e7d8db0807e443a9538fe8f9a26f5e8dbb915dbab7a8357cccc24c35a10",
+          "renders/B_8311/woods-sign.png": "946acf7926a3786b9e9efa472385107900786f45ab10274a43114edfaa1f05fc",
+          "renders/B_8311/woods-west.png": "52f481fb9ba74ab77c5947cb52aaa46d7d1b30542569539e43abf6b9b8a69840",
+          "renders/B_8311/woods12-east.png": "f56d11e9766c5bac0ed9a218d57ac832e3debd8a1caba199f292fcc965418861",
+          "renders/B_8311/woods12-eave.png": "58896ea626ced80a7cc4e557f7fc21a306dea6342de6432b2cd28824fb51d647",
+          "renders/B_8311/woods12-north.png": "9e40cede912ba4c0daafddae545f663ecf71820c071557ef2d45dad822356ba8"
+        },
+        "reviewedAt": "2026-12-16T10:43:48.136270+00:00",
+        "reviewNote": "네이버 jNSTh6FunswhcmRzgFIMrg의 숲속하우스 간판·기단과 검은 세로 난간, 카카오 1211802509와 1211802513의 상부 흰 석판·검은 처마와 금속 경계를 재확인했다. 18번지와 같은 제작 파일을 사용하지만 이 동의 정점과 표지 받침은 그대로다. 1211802505의 수관 아래 후면과 용마루 경사·저층 점유는 미확정이다.",
+        "sourceModule": "gail1_woods",
+        "limits": "건축물대장 지상 3층 11.85m, 지도 기단과 상부 경사 지붕을 유지했다. 사진에서 보이는 창의 상대적인 비율에 맞춘 외장으로, 실측 개구부·층 높이·유리문 폭·환기함 깊이와 기둥 위치는 미확인이다. 건물 내부나 차고 통행을 열지 않았다. 395-6대의 지적도 투영 432.378㎡와 대장 428㎡가 달라 전면 좌표는 새주소건물에서만 취했다. 금속 처마 깊이와 이음 간격, 밝은 판재 줄눈 및 루버·난간의 정확한 수량과 범위는 거리 기반 추정이다. 수목으로 가린 후면 창까지 대조했다고 볼 수 없다.",
+        "releasedParts": [
+          "assets/B_8311-1acca192dc9795aa74e0.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-bcbebf31ca1970e74b6e.bin"
+        ],
+        "restoredSHA256": "b50fbcb2efeedf7ea6a366b3d38c78f9e8cd76ba0ede9f9f07cd44b50b5c1380",
+        "restoredBytes": 358079
+      },
+      {
+        "id": "B_416",
+        "address": "가일1로 18",
+        "titleHeightM": 8.0,
+        "estimatedGroundM": 61.9465,
+        "coordinates": [
+          198175.431,
+          535372.124
+        ],
+        "register": "110811064",
+        "floors": 2,
+        "individualSHA256": "fae743ce8885399f1ddf27f96fe7a47c948682202f614bdd0f4bb7633918a345",
+        "reviewDecisionSHA256": "175dfc516258072ef4e4ef815f2bf71473bf4ed06ff1671f5f57b6c2a58b8b61",
+        "renders": {
+          "renders/B_416/gail18-door.png": "64e1a20c80a4090f87d8d105ae213d2625f2163fad00498f0430f3ae48e3adf1",
+          "renders/B_416/gail18-fan.png": "8c0221fb06b192502c02ebf0028d25ca29ab1da68408eb38608cfabfa0936a59",
+          "renders/B_416/gail18-west.png": "862ba9cd66550ee5890c57beebd5275ee83ed5fad6f6afc975cd36b8e4029372",
+          "renders/B_416/gail416-roof.png": "425f54751c4ade5b7b1e984c6aeecb4d45c301aadf7532360bac525116f944f8",
+          "renders/B_416/gail416-side.png": "d5ae3e572c47973d1cce4da1651daf8490825a5e1495c6e3b3dffaca3eab5bf8",
+          "renders/B_416/white18-beam.png": "4b837653b68adffcd4932bc902f0aa2ca0276fb27d41ea175603d95841253727",
+          "renders/B_416/white18-flue.png": "b92784af9bb677d9317462e9582714fb86854dcba7b444649b158cd8b95d840f",
+          "renders/B_416/white18-honey.png": "6aa2818a3454c91e9319509e42f0f5c482de8473a0cb37d19bdb48a9af69e93b",
+          "renders/B_416/white18-rear.png": "211e0df1809077a1a7fece2a77ca317b536ace8c76354c3193ecf587c605ff47",
+          "renders/B_416/white18-three.png": "c60489d82f85fc14efc50373e6e47bab0a183aa42a7cb4464e151f83923ecd06",
+          "renders/B_416/white18-tip.png": "f8baaa46eac477841668c78f0315c9ad0a5528a6af92d3abc60cf29a054c4792",
+          "renders/B_416/white18-tower.png": "f74085baf25e83e76541798a242d99263aa5f9dc44c2953fc977301fd0fa61df"
+        },
+        "reviewedAt": "2026-12-16T10:45:20.023863+00:00",
+        "reviewNote": "카카오 1211802532 274° 및 1211802536 201°·228°와 비교해 r2에 남았던 여덟 큰 창이 없어지고 오른쪽 흰 미장·가로창과 차양, 띠 세 줄과 검은 연통이 이어지는 것을 확인했다. 탑의 세 창과 이중 처마·원뿔, 서측 블라인드와 난간도 별도 대조했다. 실제 남측 큰 단차와 화단·외부 계단, 원뿔과 연통 높이는 실측 미확인이다. 대장 높이 8m와 차양·박공의 외피 표현을 구분한다.",
+        "sourceModule": "gail1_woods",
+        "limits": "벽돌구조 지상 2층 8m, 지도 기단과 본체·옥상을 유지했다. 399대 대장 면적 128.84㎡와 외부 주소 자료 약 152㎡, 지적도 투영 161.469㎡가 다르다. 새주소건물 98.438㎡ 중 399대와 약 89.387%, 622-22도와 7.333%, 395-4차와 3.280%가 겹친다. 지번 차이로 벽을 옮기지 않고 출입계단은 얕은 부조로만 만든다. 실제 점유·통행, 창 폭과 난간의 휨·벽체 끝단 및 색상은 미실측이다. 불명확한 글자는 넣지 않았다. 원형 탑·차양의 상세 치수와 창의 높이, 정확한 도장색은 미측정이다. 탑의 추정 최상단은 기단 기준 9.916m다. 등기상 층수나 별도 승강기·계단실 용도를 뜻하지 않는다. 동측 보·차양·가로띠·창 크기는 영상 비례로 추정했다. 연통 축은 24번 정점부터 북서 방향으로 1.938m, 바깥쪽 0.303m에 둔 추정 위치다. 벽체 안쪽 후퇴 깊이는 미확인이라 입구는 얕은 음영으로만 구분했다. 보이지 않는 전층 창은 추가하지 않았다.",
+        "releasedParts": [
+          "assets/B_416-4ffeb64f463a67250b5c.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-030a72c6ca85b3b2e8dd.bin"
+        ],
+        "restoredSHA256": "df81ffc4b76d172465d70a2b9da5f0f8f36bb3a062456c7c8606a487413c7749",
+        "restoredBytes": 633967
+      },
+      {
+        "id": "B_896",
+        "address": "가일로 14-15",
+        "titleHeightM": 13.58,
+        "estimatedGroundM": 60.8967,
+        "coordinates": [
+          198457.35,
+          535261.487
+        ],
+        "register": "110811163",
+        "floors": 4,
+        "individualSHA256": "6093a93a80fc6a5b9948420e028b4a4f3de4022b9fdc1da8240a2cce974bd759",
+        "reviewDecisionSHA256": "9e2b1aceab8b38381660c4e504015ca4fc497ba86dd78ae4340772dc02e6f9a9",
+        "renders": {
+          "renders/B_896/gail896-roof.png": "4367fb2f8555da819870b07fdd7dcad47e8b97df1e4d87ef7958ebffe13880e4",
+          "renders/B_896/gail896-side.png": "d5493c49ceb9fa696e9ce35e6f78642d8d31e00cafbc5eb852a0f8282f0d4a45",
+          "renders/B_896/haeoreum-east.png": "3c578ef04064d7f53da04cb5faa023e97a1bb0c30e61ae963b39b3282e9ad2ba",
+          "renders/B_896/haeoreum-entry.png": "665bf95916999bcd0fde686317906a0ce270fc9d195082eedbf5c73a4529070e",
+          "renders/B_896/haeoreum-rear-upper.png": "f5465080a0162b3ae44f0c646bf06ac148ec0fa3b2ad32ce8c8e90e53057604f",
+          "renders/B_896/haeoreum-south.png": "be660c35c737b9132296d2b1b1ee8a9c6cc45592c20b5b969f090397e70bac92"
+        },
+        "reviewedAt": "2026-12-16T10:46:33.097187+00:00",
+        "reviewNote": "카카오 1211802016 255°와 네이버 5tQDvMWIU1gwYRB7ujrudw의 검은 계단실·반원 세 칸 및 난간을 다시 대조했다. r3에서 양문이 사라지고 낮은 돌판의 빌라트와 해오름이 맞는 위치에 읽힌다. 줄눈과 글자 뒷면 사이에 4.3·5.1mm 여유가 있다. 1211805497의 뒷면 최상층만 반영했고 수목 아래 창 수, 주차 개방과 상층 후퇴 깊이는 실측 미확인이다.",
+        "sourceModule": "gail_villas",
+        "limits": "지적도와 새주소 외곽선의 겹침률은 약 94.04%로 완전히 일치하지 않는다. 원래 건물 외곽선과 대장 4층 13.58m를 유지한다. 1층 개방 주차부는 기존 기단의 음영 표현이고 통행을 열지 않는다. 4층 후퇴 깊이와 저층의 정확한 단면은 미확인이라 본체 절단 없이 왼쪽 상부에 주거 창을 생략했다. 창별 폭·난간 장식·간판·조명과 기둥 치수는 사진을 참고한 추정이다. 후면은 수목에 가려 세부 열림 방식·정확한 칸 수·깊이와 단차 순서를 확정할 수 없다. 세 구획과 가운데 단의 차이는 시각적 추정이며 공통 Pane2의 연청색 반사 표현으로 처리했다. 실제 유리 투과율은 미확인이다. 남측 일부 흰 벽과 가린 층, 후면 출입문·계단·마당은 추가하지 않았다.",
+        "releasedParts": [
+          "assets/B_896-45e8cfd203ed96b0e6a4.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "476c2a79da06fcfac9f9d3cc96d1970d04f2696475079d377abf0b148a1fd0c5",
+        "restoredBytes": 459677
+      },
+      {
+        "id": "B_7847",
+        "address": "가일로 14-30",
+        "titleHeightM": 13.45,
+        "estimatedGroundM": 65.2702,
+        "coordinates": [
+          198456.175,
+          535346.786
+        ],
+        "register": "11081100186532",
+        "floors": 3,
+        "individualSHA256": "ca54aaf001bc8a64dd4b5045b0671bec5e779a1e89421068b153e37d52b705cd",
+        "reviewDecisionSHA256": "95bf67f8ccee10db0a42e8de49395082a14503dafa3797e1b1bb5fe83a81c855",
+        "renders": {
+          "renders/B_7847/gail30-approach.png": "c07517428f67d02fe00191edc284eb562322d61d2f3740e4bcc4ce3a084b91c1",
+          "renders/B_7847/gail30-dormer.png": "a932a76056d77e934dbc71a087bee3cb321007e5da5b50cd033d544b5bb929ce",
+          "renders/B_7847/gail30-east.png": "5a10ed7d339c91d2e4b91402ce923a826045c18c35e7e4df038dd7e22e262b34",
+          "renders/B_7847/gail30-entry.png": "e87d10df51166f245c7bc15cd88de3ef25f9d7aaea881c0e8eab0b3bbeff3150",
+          "renders/B_7847/gail30-south.png": "9e423260a29127b07bef537f401e66ad8ca8f09ea95bd66501b94ce9c260b909",
+          "renders/B_7847/gail30-west.png": "c2f2df6adb5f2a76d8cc5be101c19cc527d72c3cc2569dee0651bfb08b3b9061",
+          "renders/B_7847/gail7847-rear.png": "cafcd353fe9b45c62f12aa64165a14f0cf039c96e68d77694bcab869ddc1db64",
+          "renders/B_7847/gail7847-roof.png": "f2a2c32482436473fa91d7bb2100b424f9dc6945b3f2bb8ed57477a6a8daf62f"
+        },
+        "reviewedAt": "2026-12-16T10:47:45.824859+00:00",
+        "reviewNote": "8개 구도에서 4월 카카오 1208327683 349°와 1208327685 305°의 흰 남면과 동쪽 벽돌 색 분리, 가는 배관·홈통, 작은 두 창과 두 칸 지붕창을 확인했다. 북측과 1211802093의 가려진 서측은 미확인이다. r2에 이어 입면과 지붕창만 승인한다. 기존 대각선 용마루·남쪽 차고 경사와 사진상 우진각 추정 형태 차이는 후속 검토 대상으로 둔다.",
+        "sourceModule": "gail_villas",
+        "limits": "GIS 지상 외곽과 13.45m 대장 높이, 기단 및 기존 지붕 메시 보존. 동면 벽돌 규격·색 분포·창 위치와 크기, 수직선 위치·용도, 지붕창 치수 및 접합부와 차콜 문의 정확한 위치·크기는 사진에 맞춘 추정이다. 지하 차고와 남서쪽 테라스, 별도 출입구·상호 및 내부 통행은 추가하지 않았다. 북면과 서면에서 보이지 않는 부분은 미확인이다.",
+        "releasedParts": [
+          "assets/B_7847-598197f32945cc751da5.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-030a72c6ca85b3b2e8dd.bin"
+        ],
+        "restoredSHA256": "5bfc502459fd0b0b5f619abaa7a2529f3b2448687eb4f26805316f5c6a35060c",
+        "restoredBytes": 239500
+      },
+      {
+        "id": "B_897",
+        "address": "가일로 14-20",
+        "titleHeightM": 14.35,
+        "estimatedGroundM": 64.6997,
+        "coordinates": [
+          198478.269,
+          535288.815
+        ],
+        "register": "11081100178122",
+        "floors": 3,
+        "individualSHA256": "09b66ad115f243212aac2f9e468e05a901eb01443dca7949546c2426fed7e564",
+        "reviewDecisionSHA256": "df51626713d0ad59290bc6b90da3004ab505d16c4c9fb18897223e1f5c79c8f8",
+        "renders": {
+          "renders/B_897/gail897-rear.png": "f1075ab259cc962c0fa10e23e7324d63f750007e3485022317aab2786b79294a",
+          "renders/B_897/gail897-roof.png": "7c997e82e43808278feeb4a7ef283e33325586828585ce1a88005d2460c96ade",
+          "renders/B_897/songwa-atrium.png": "775a0393ff4ad47859a6298ccea08005204b0b934d39dbee01eb2af3978076be",
+          "renders/B_897/songwa-door.png": "b4f604c6f597d44aee8b3b05757b8db566e89507614c0bf3fd3cd78a51ef0c90",
+          "renders/B_897/songwa-north-cap.png": "fa56ca289611cc7fb580ef02e10cf780b21044355817fd50ddb19415c2cb4fc3",
+          "renders/B_897/songwa-north.png": "ae5a4d945524fb91702e995c819a1badfb67aad84e907ef35bd14f3cab7f7374",
+          "renders/B_897/songwa-northeast.png": "2b2cb4c689254a0db999fc6eacc33eaa146b8a5324dc295370eaf982583c8df9",
+          "renders/B_897/songwa-slot.png": "c3e81f5ce422ff4ce8682636d33d586168eae83b9e3f6880df0c235c29a34839",
+          "renders/B_897/songwa-west.png": "ed46cc596d0ff4d9bc629e7ab1d93944157019529fef0e2c62520a9e17986fd3"
+        },
+        "reviewedAt": "2026-12-16T10:48:58.573715+00:00",
+        "reviewNote": "r3 서측 가로창 세 열, 폼타이, 문과 하단 창은 카카오 1211802024 70° 및 네이버 P1_drVT3w8gQCTjclTLl5w와 대조했다. 4월 1208327687 210°·186°와 1208327685 180°의 북면 두 마감과 검은 유리층, 얕은 경사 옥상실과 난간을 확인했다. 가려진 북측 저층·남측과 지면 고저, 지붕 추가부 치수는 추정으로 남긴다.",
+        "sourceModule": "gail_galleries",
+        "limits": "도로에서 본 띠창 비율과 출입구 폭을 참고했다. 폼타이 수·오염 위치·색·공사 줄눈·문짝 너비와 열린 각도는 근사값이다. 대장 재게시의 지하 주차장과 1층 표구점·2층 기타종교시설·3층 사무소는 도로면 출입구 용도를 확정하는 자료가 아니다. 대장 높이 14.35m와 지상 세 층을 유지하며 실내나 지하 주차장 진입을 구현하지 않았다. 지적도와 새주소 원도형의 약 0.079% 중첩 불일치를 이유로 도형을 이동하거나 잘라내지 않았다. 북측 너비 약 50·22·28%는 사진상의 비율이라 별도 측량으로 간주하지 않았다. 화면의 각 부분을 원도형 벽 두 곳에 맞췄으며 개구부 치수와 높이, 두 층에 걸친 유리의 가로·세로 분할, 색과 나무 무늬는 추정이다. 북쪽 하단 문도 사진에 보이는 형태만 구현했다. 표찰 문구와 안테나 위치, 하부의 가려진 개구부는 미확인이다.",
+        "releasedParts": [
+          "assets/B_897-57ebef076f3bee8c6568.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-bcbebf31ca1970e74b6e.bin"
+        ],
+        "restoredSHA256": "5e4523ab5ae3dfa965e2955f4a371ad1b9544bd5f4767b9f423dc587e8fd6f55",
+        "restoredBytes": 318834
+      },
+      {
+        "id": "B_3051",
+        "address": "가일로 15-18",
+        "titleHeightM": 7.8,
+        "estimatedGroundM": 58.8638,
+        "coordinates": [
+          198402.147,
+          535164.482
+        ],
+        "register": "110811038",
+        "floors": 2,
+        "individualSHA256": "80412520451cae00260066979f38736549130386f472b1e8d420116b9e3081b7",
+        "reviewDecisionSHA256": "b4434cd61c99b7cf7e659e0d90393f87d02767b95da0411e9458592f4c65bfcd",
+        "renders": {
+          "renders/B_3051/gail3051-rear.png": "c3defcff82eedeeac2f39f2afd7f658a2d4f33a6e06704d45cb0d208fce75b0f",
+          "renders/B_3051/gail3051-roof.png": "f7013da4644ceb2618e04e0a872708cacf8a29c1bc3b2355a20e001a421ad188",
+          "renders/B_3051/galhyeonri-canopy.png": "6780e4dfd7f39d04b5543e1ed352cbd25c569330d3329dc120a751350671a851",
+          "renders/B_3051/galhyeonri-eight.png": "5b0f1d79beb96b94e28e429c92aa25a582c24c4970c6b3124aa982f9d4c32291",
+          "renders/B_3051/galhyeonri-four.png": "8351632bca5edd64eef5abe7afad78952bb3898be8017928575a78cda93848b3",
+          "renders/B_3051/galhyeonri-left.png": "5f86a0dea87b2a8e1f4da74c0eb050a61c2358d281a8fe08521f4abbfe0fd16a",
+          "renders/B_3051/galhyeonri-south.png": "964930dba538b0f6f922b424790582f3d18c4045f6f019365ca776e50e2f7ff5",
+          "renders/B_3051/galhyeonri-west.png": "a36a76842a8ca1f12d2dbf31d3e469860b0319074bb14ea578241bdff2596b7e"
+        },
+        "reviewedAt": "2026-12-16T10:50:10.457460+00:00",
+        "reviewNote": "카카오 1211803247 56°와 1211803243 51°, 1211803251 64°에서 서측 상부의 두 검은 난간, 네 칸 흰 저층 유리와 오른쪽 여덟 칸 청록 차양의 분리선을 비교했다. 밝은 접시와 남측의 작은 세로창도 확인했다. 나무가 가린 동측 1211803749·3745의 창 개수와 북쪽 계단 귀속은 보류한다.",
+        "sourceModule": "gail_galleries",
+        "limits": "기존 네이버·카카오 기본 시점은 다른 골목과 수목에 가려 판독을 보류했다. 카카오 대체 시점에서 보인 면만 보완했다. 차양 곡률과 깊이, 통창의 세로 분할, 블라인드 각 구간과 난간살·위성접시 설치 위치는 추정이다. 차양은 반투명 색상을 공통 유리 재질로 근사했다. 두 층 사무소라는 대장 재게시 자료와 건물명만으로 현행 용도나 전시관 운영·표지 문구를 확정하지 않는다. 대장 대지면적 329㎡와 지적도 318.278㎡는 다르며 지도 정점과 대장 높이 7.8m는 유지했다. 토지대장 재게시 면적은 317㎡이며 건축물대장의 대지면적·지적도 도형 면적과 구별했다. 남측에는 작은 세로창의 일부만 보인다. 남측 창의 상부 배치·높이·크기와 세부 재질은 추정이다. 창과 차양 너비, 접시 크기·부착 높이는 실측값이 아니다. 출입문·계단의 소속·표찰 문구는 미확인이다.",
+        "releasedParts": [
+          "assets/B_3051-d6729b3396acccca5b8a.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-2ee517884501c216fded.bin"
+        ],
+        "restoredSHA256": "009bf52c610fb567db1229d2a6826d9c8a9cddb84dbe562e4ce79ac9b78f1e3a",
+        "restoredBytes": 261539
+      },
+      {
+        "id": "B_8804",
+        "address": "가일로 15-3",
+        "titleHeightM": 9.85,
+        "estimatedGroundM": 61.5145,
+        "coordinates": [
+          198469.743,
+          535172.238
+        ],
+        "register": "11081100188594",
+        "floors": 3,
+        "individualSHA256": "804c3f746838f4745e742be7f4c9f831c2b6088520ff0cb525407e9d2b19ecff",
+        "reviewDecisionSHA256": "3f958a02f381efa99b1594606a3750af82ca50ec5ad0ded99644c3f7d282b49f",
+        "renders": {
+          "renders/B_8804/gail8804-rear.png": "044308cf11c69d161d10f2cd26e665a26b87e4f42c70d3215c1b5e547d71bc27",
+          "renders/B_8804/gail8804-roof.png": "8cdb68ef2b6e00c86c3f6027f7821a4be7a9a7a4dd32a820379fab4248f30c03",
+          "renders/B_8804/spring-b-condenser.png": "0eb440184359058f1dcff56b2cc9bf664ee49fccf87ec67f9bb3716546748127",
+          "renders/B_8804/spring-b-garage.png": "6bd4fe62bc54ac540283fd62023553ee0ae568af64cc9f31b13f7225313bf0b8",
+          "renders/B_8804/spring-b-overall.png": "14dd3531b97e5019cba27d1757bec925aa783386ea8b2f14f62dbd3fef4c3992",
+          "renders/B_8804/spring-b-ramp-side.png": "73c01fc4e20fa264a22c729023c6beaf7a238fad50e97c00a3178f6c760ff11f",
+          "renders/B_8804/spring-b-return.png": "bedc4cf0df5c05e8e5c180f31fd2c735a8a6888cf7f5ee18cfbbb770465d3884"
+        },
+        "reviewedAt": "2026-12-16T10:51:27.182347+00:00",
+        "reviewNote": "6월 카카오 1211803733와 1211803741 97°의 붉은 코너·난간과 램프 옆 창 세 열, 벽걸이 실외기·배관을 비교했다. 네이버 E8uF22njhscmeMQHgmmesQ와 ITEMSHOP 쪽 사진에서 B동 차량부를 구별했다. 창의 상대 크기와 배관은 근사이며 현장에서 이웃에 가려진 남서 뒤 두 열은 기존 흰색 추정면이 남는다. 차고 하강이나 통행은 구현하지 않았다.",
+        "sourceModule": "spring_village",
+        "limits": "새주소 외곽은 유지했다. 보이는 모서리 곡률은 외장만으로 근사했다. 차량 램프와 발코니 깊이는 어두운 면을 이용해 표현했고 지하 내부와 실제 통로를 만들지 않았다. 하향 경사와 주차 설비, 주차장의 운영·소속은 추정하지 않았다. 기존 경사지붕의 용마루와 대장 높이를 유지했다. 화단 경계와 나무·주차표지는 위치가 불명확해 추가하지 않았다. 남서 벽 길이 16.332m 중 9.78m는 기존 추정 창 세 열과 뒤쪽 창 사이를 기준으로 정한 모델링 범위다. 창 위치·상하단, 부분 노출된 쪽창 크기, 관의 굵기와 끝, 실외기 규격·팬·지지대는 사진 비례에 따른 근사다. 필로티 음영은 기단과 외곽을 유지한다.",
+        "releasedParts": [
+          "assets/B_8804-4660d530b217f785b0c4.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-bcbebf31ca1970e74b6e.bin"
+        ],
+        "restoredSHA256": "339a3bb7fb4b38d2fe2633ae61f3847948dd06ea255f429af040a846868ac9cc",
+        "restoredBytes": 364274
+      },
+      {
+        "id": "B_8805",
+        "address": "가일로 15-3",
+        "titleHeightM": 11.0,
+        "estimatedGroundM": 61.9769,
+        "coordinates": [
+          198485.764,
+          535183.094
+        ],
+        "register": "11081100188600",
+        "floors": 3,
+        "individualSHA256": "dd92deec5b135ff2d969e6fae34c074014b588a11a4db01dbffcf5dab6a0e302",
+        "reviewDecisionSHA256": "a7ce827aa5d5cbf2d0d3837b4f55b8b6aba412cf6bdc8482f30052c09f693e02",
+        "renders": {
+          "renders/B_8805/gail8805-rear.png": "e22a20e539cff576ee30f5dfb29eabe5ba6b2babcf603698a00e811f83d9d553",
+          "renders/B_8805/gail8805-roof.png": "48ea70a719be1387fed79634314cd348b1f90e7c296df85f5f1426bd60713747",
+          "renders/B_8805/spring-a-corner.png": "207f2985cf85809feb410d0ca3a89203b2db66d302de39807e2b320cf90b1e76",
+          "renders/B_8805/spring-a-garden-turn.png": "2a60ceff04e504ab39e5c82a609f843bf9c7dbbe985b203b77e03186b9828257",
+          "renders/B_8805/spring-a-overall.png": "03745cd8449725d54749bba73e6a459f78972f53ec8e2c92275cd37c8ef3dc40",
+          "renders/B_8805/spring-a-portal.png": "3050ff811b196d96ca7ad3b5a970c93feee4cd1d3978de4fa3c1f5fa1fd8812e",
+          "renders/B_8805/spring-a-tower.png": "b180c779178551fdc35c7b78a705b2f523c6bb79169131659cf7c096845f605e"
+        },
+        "reviewedAt": "2026-12-16T10:52:33.276916+00:00",
+        "reviewNote": "카카오 1211803729와 네이버 uvcQhRsbLmDeXm319He1RQ의 작은 창 두 곳·긴 창과 마름모 무늬, 점포 사진의 갈색 꽃 간판과 2행 글자, 양문과 고정 금속판을 대조했다. 1211805526 221°와 1211805523 153°의 두 층 코너 유리·작은 창 세 칸과 번호판 위치를 확인했다. 원형 모서리의 곡률은 외피 근사이며 뒤뜰과 계단실 높이·영업 여부, 출입문 통행과 주소판 글자는 미확인이다.",
+        "sourceModule": "spring_village",
+        "limits": "공개 사진에 보이는 중앙의 꺾임과 좌단 사선형 상부는 새주소 도형의 직선 전면·11m 대장 최고점·기존 평지붕 안에서 색과 입면으로만 근사했다. 실제 경사와 뒤쪽 높은 코어의 크기, 문 열림 각·조명·줄눈 간격, 카페 내부와 현재 영업 여부는 미확인이다. 임시 전시물과 화분·이동형 표지는 제외했다. 왼쪽 모서리의 작은 꽃은 단순화했다. 가로창 크기·구획과 표찰 위치 및 꽃 도안은 사진 비례에 따른 추정이다. 계단탑 창 셋의 수직 관계만 반영하고 최고 창도 11m 안에 맞췄다. 실제 코어 최고점·높이차, 원호 반지름과 뒤로 이어진 개구 폭·하층 후퇴 깊이와 안쪽 창틀은 미확인이다. 표찰의 15-3은 주소 대조에만 쓰고 추가 글자는 넣지 않았다.",
+        "releasedParts": [
+          "assets/B_8805-1df0f0472b82d1032cb6.bin",
+          "assets/blend-frame-33365341f5d05d3793ad.bin",
+          "assets/blend-frame-bcbebf31ca1970e74b6e.bin"
+        ],
+        "restoredSHA256": "298f62f59b2e65191a72fdb343d79cf69c647fd5f264f8fa7243e510ccdfef40",
+        "restoredBytes": 578133
+      }
+    ],
+    "held": [],
+    "stageSHA256": "2ff914a828d555b90ac4e09a0bb6bacbb66037d3d9c7cd092a9a86651fee5dda",
+    "masterSHA256": "565a6fa0dd8806e2e751a1bf7950bde36ffb70a93dd23739b81080f970e2f34b",
+    "reopenedScenes": 371
+  },
+  "checks": {
+    "dry.log": "f045d49cf666299edfeec93ecdcca48dfd44855487fd462de1278457edf34b4c",
+    "view.log": "ef0896566a145325ef2f4ce60f0d669f2a210856971544ad87066ed12ddd50c3",
+    "preflight-r3.log": "384bbaa4673c3c089d9713b6d3d1a0a4752a9ff3466bf122ffdc4d5e500c624b",
+    "web-build.log": "a7923e64b5a5a6e60472ba92b2cbe79cf2035cf286b8c801bf54b608bf7c8bf9",
+    "individual.log": "74acd2c5d0cb0f4e98ed7e403439c80ce30784c1b3de2d325b96ed296cbb92b2",
+    "rivers.log": "7e683d4b1483e374cd1f2a45f9bb5301b69db58a301e68fc96572c227dd6a3cd",
+    "frontages.log": "c544514264619e7d0d29961db4850959c6ee59f78243c58425105279cd20b9fc",
+    "compare.log": "fe35ce54e9ebafce6f18d14fbf0216bd75b5b48f3f5af9fcacd8516dbe4aeb7b",
+    "routes.log": "3a2cb8552d2708c0413d20dda6c5225819f7a9a51306d42390fad1448ca5fba6",
+    "public.log": "41d44c879936465f0287dada65c743f00ab867ef8f32bd5e6ea5e80ae264b13b",
+    "map-build.log": "0b45dadabc0e66fe6bf520551228a52697d8245e41031fd3aeb418a68b2d8f12",
+    "map-check.log": "1f6ccfa2177a318b0f84550e45cff54c1fae8bad98ce56afc0d1444f643367ee",
+    "obstacles-new.log": "edd87424fa8295b8d2180f29317bec5b7b48968e410bf89a3df00928a8b90b95",
+    "texture.log": "3f5ac0985053c9c3a01bb042406f8bbea4ca50ed88b1c76a9c02af3b15d756f2",
+    "import.log": "0100a02c0e4342c4c73e0fa3fbb4a384d5893f12c91f6ee94e79d7885bb0deab",
+    "partial.log": "9381da406cb0e0591194c8cdf46d8f48b8928352a9b58055162950968a0d1a26",
+    "report.log": "e564ed5074eb2235edc4f7ffd91e5d88b0c18bea676c5bfbcc0d5989cdb59a53",
+    "roads.log": "82a20e22671be5426f518f85950041813cdd52c3ade8414dab66cd407b60850a",
+    "contact.log": "1208d7ff14c77497cc7e1f41b8cecf5d543dfbdaea637717b440d13a8a952742",
+    "v23-snapshot.log": "c2bb57327ca34c09fd204e0bb11795b6df3e935e2e368a3345aaa2c5b329c1d8",
+    "zip.log": "9f9b6402190df2a7e3d235b3285b856f3ec171064a6ccb549fea5b12e329915c",
+    "mask.log": "ccbc96aa2671a3ea3e12efa2a7ce578fdfde6d5de794d169c6c951da6e80925d",
+    "model.log": "11af248053eb6778374741a1832f47ec84b6ee9bf4ea13a77033a6599842a710",
+    "invariants.log": "0bb740df85d3f5cc3993adc938f6b2129d56ace6b5f243f8275533d685fa72da",
+    "tested.json": "346ecb10ff8e573c48b949ab083126f712acc0d62fd6bf1d55aee99ae3891f84"
+  }
+}

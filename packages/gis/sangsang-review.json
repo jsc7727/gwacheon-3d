@@ -1,0 +1,32 @@
+{
+  "B_11853": {
+    "view": "남측 A동·북측 B동·서측 필로티·3층 중정",
+    "scope": "visible",
+    "date": "2023 준공 · 2026-06 북측 로드뷰",
+    "url": "https://m.haeahn.com/ko/project/detail.do?prjctSeq=3082",
+    "sign": "과천상상자이타워 · JUNG KWAN JANG · R&D CENTER · 정관장",
+    "note": "해안건축의 1~4층·15층·지붕층·옥탑 평면과 동측 입면·종횡단면, 준공 사진을 대조했다. 남측 A동과 북측 B동 사이에 3층 정원과 상상도서관 채광부를 낮게 두었다. 두 타워의 지붕 높이와 창 분할, 남쪽 사각형 테라스와 돌출 유리창, 저층 띠 마감과 곡면, 서쪽 녹색 필로티, 전면과 동측의 간판을 반영했다. 북측은 카카오 로드뷰의 밝은 가로 띠와 수직선, 중층 테라스를 함께 참고했다.",
+    "limits": "지상 외곽선·원점·대장 높이 78.07m를 유지한다. 2021년 분양 도면과 2023년 준공 모습에는 차이가 있을 수 있다. 창호 색과 폭, 테라스와 포디움 깊이, 나무와 기둥 위치, 층간 후퇴와 옥상 구역의 평면 좌표는 추정이다. 지하층과 실내는 제외했다. 북서 필로티는 모델에 열려 있으나 보행 충돌은 지도상 건물 외곽을 따른다.",
+    "addressSource": "https://www.haeahn.com/ko/project/detail.do?prjctSeq=3082",
+    "otherViews": [
+      ["해안건축 준공 사진", "2023 준공", "https://m.haeahn.com/ko/project/detail.do?prjctSeq=3082"],
+      ["분양 자료에 실린 해안건축 도면", "2021-08-04", "https://petty987.tistory.com/210"],
+      ["남동측 간판과 유리 외장", "2023 준공", "https://www.haeahn.com/upload/prjctmain/20241112153846852828.jpg"],
+      ["중정 및 계단", "2023 준공", "https://m.haeahn.com/upload/prjctmain/20241112153846897836.jpg"],
+      ["서측 기둥", "2023 준공", "https://m.haeahn.com/upload/prjctmain/20241112153846899841.jpg"]
+    ],
+    "sources": [
+      {"title": "해안건축 과천상상자이타워 프로젝트", "url": "https://m.haeahn.com/ko/project/detail.do?prjctSeq=3082", "published": "2023 준공", "use": "저층 포디움, 3층 휴게 공간과 중정 정원, 기울어진 녹색 기둥과 필로티, A·B동 개구부와 이중 커튼월 사진을 대조했다."},
+      {"title": "과천 3BL 과천상상자이타워 도면 및 면적 분양 안내문", "url": "https://petty987.tistory.com/210", "published": "2021-08-04", "use": "A31-006~009와 A31-020으로 기단과 주동 형상, A31-021·022로 지붕·옥탑 및 패널 배치, A32-004와 A33-001·002로 입면과 층별 높이 차를 비교했다."},
+      {"title": "해안건축 남동면 준공 사진", "url": "https://www.haeahn.com/upload/prjctmain/20241112153846852828.jpg", "use": "A동 전면 JUNG KWAN JANG 및 R&D CENTER 두 줄과 옆면 정관장, 두 곳의 돌출부와 중층 테라스를 확인했다."},
+      {"title": "카카오맵 녹지 쪽 북측 로드뷰", "url": "https://map.kakao.com/?panoid=1211802669&pan=165&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW", "published": "2026-06", "use": "기존 북측 관찰을 유지하며 설계 층고에 맞춰 밝은 띠, 수직 프레임, 두 곳의 중층 돌출부를 조정했다."}
+    ],
+    "drawingLevelsM": {
+      "podium": 11.0,
+      "fourthFloor": 16.2,
+      "A": {"roof": 71.1, "upperService": 73.85, "uppermostSlab": 79.25},
+      "B": {"roof": 63.1, "upperService": 65.85, "uppermostSlab": 68.25}
+    },
+    "heightBasis": "설계도에 기재된 A동 최상단 슬래브의 상대 표고와 건축물대장의 높이는 산정 기준이 다르다. 공통 모형에서는 대장 최고 높이 78.07m를 유지해 A동 최상단을 맞췄다."
+  }
+}

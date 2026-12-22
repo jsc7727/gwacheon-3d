@@ -1,0 +1,529 @@
+{
+  "checked": "2026-12-17",
+  "candidateSHA256": "752699846d9240a1fc387e67e573f37b5fdf56333bd460c3a52f7acbee84c26a",
+  "scope": "촬영월과 실제 열린 주소를 기록했다. 웹 화면의 해시는 대조 당시 화면을 식별하며 원본 사진을 동봉하지 않는다. 시야에 가린 부분과 확인 범위는 각 입면 기록을 따른다.",
+  "naver": {
+    "B_6040": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IdEc6NbYxA6sSac71L55qg,-133,5,80,Float",
+      "month": "2026-04",
+      "panorama": "IdEc6NbYxA6sSac71L55qg",
+      "heading": -133.0,
+      "pitch": 5.0,
+      "viewAngle": 80.0,
+      "note": "도로면 흰색 두 날개, 작은 창 4개와 6개, 검은 중앙 루버와 우측 띠창을 확인했다.",
+      "viewportSHA256": "6c78e0c0ec0fdd9708c3806d063f422843ba59059ffb0265b3ed826110cd8a8c"
+    },
+    "B_11892": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ZNZh6AANUvaEGk50I74jAQ,-128,5,80,Float",
+      "month": "2026-04",
+      "panorama": "ZNZh6AANUvaEGk50I74jAQ",
+      "heading": -128.0,
+      "pitch": 5.0,
+      "viewAngle": 80.0,
+      "note": "짙은 돌출부와 낮은 우측 날개, 상단 난간과 아래 작은 검은 문을 확인했다. 전신주에 가리는 면이 있다.",
+      "viewportSHA256": "8f90294d8440ab9493522f46f08c74ae3c0c0eeb5262f0c889c14359280dfa07"
+    },
+    "B_459": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ZNZh6AANUvaEGk50I74jAQ,52,14,80,Float",
+      "month": "2026-04",
+      "panorama": "ZNZh6AANUvaEGk50I74jAQ",
+      "heading": 52.0,
+      "pitch": 14.0,
+      "viewAngle": 80.0,
+      "note": "중앙 유리 계단실, 검은 난간과 주홍색 차양. 전신주가 간판 일부를 가린다. 6월 영상에서 다시 본 난간과 간판이 r2와 달라 보류했다.",
+      "viewportSHA256": "224f5c13ae81d2c6cc262917e552e056c29146e57178f26edb2df9dc32d1735e"
+    },
+    "B_3969": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=rs1CU8BRes6c2alSMakHCw,-129,14,80,Float",
+      "month": "2026-04",
+      "panorama": "rs1CU8BRes6c2alSMakHCw",
+      "heading": -129.0,
+      "pitch": 14.0,
+      "viewAngle": 80.0,
+      "note": "상단 비스듬한 패널, 상층 창과 긴 난간이 보인다. 가림막 뒤의 주차부는 판독하지 못했다.",
+      "viewportSHA256": "2550268a3aee9d63ffe8d26fa45fc181bc072f25e2afd51d53f0c392a8b50dfe"
+    },
+    "B_458": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=ek7IGNcPWrzcU1icUnwpAg,49,10,80,Float",
+      "month": "2026-04",
+      "panorama": "ek7IGNcPWrzcU1icUnwpAg",
+      "heading": 49.0,
+      "pitch": 10.0,
+      "viewAngle": 80.0,
+      "note": "차양·회색 코어와 짧은 띠창, 우측 Gien 현관을 구분했다. 주소판 크기는 추정이다.",
+      "viewportSHA256": "5966069d8fb96bc87206320c638cea2614ba3a11393a54a2aeb4b0f251aa27de"
+    },
+    "B_456": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=7DEi06m3mlVQpTgzEMrAsQ,13,2,80,Float",
+      "month": "2026-04",
+      "panorama": "7DEi06m3mlVQpTgzEMrAsQ",
+      "heading": 13.0,
+      "pitch": 2.0,
+      "viewAngle": 80.0,
+      "note": "대문과 건물의 청기와를 구분했다. 외벽의 벽돌과 모서리 반원창, 측면 작은 창이 보인다. 별도 대문은 실측 전까지 제외했다.",
+      "viewportSHA256": "23aac207cdff61353f9cb669952116b5e618da712411caad10210b6fba4c3ade"
+    },
+    "B_8309": {
+      "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=H47XRJmhsO2NxyNjuhmWCQ,-54,7,80,Float",
+      "month": "2026-04",
+      "panorama": "H47XRJmhsO2NxyNjuhmWCQ",
+      "heading": -54.0,
+      "pitch": 7.0,
+      "viewAngle": 80.0,
+      "note": "기울어진 면의 판재, 2연창과 흰색 기둥, 층별 난간을 확인했다. 나무가 전면 일부를 가린다.",
+      "viewportSHA256": "c03f122c2d90b4672ecd02e24f4e66496ef921912cf87a819e7531a49ff66495"
+    },
+    "B_8308": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=1LDcL_qt_WQ3zmXrMLCTRQ,11,14,80,Float",
+      "month": "2026-04",
+      "panorama": "1LDcL_qt_WQ3zmXrMLCTRQ",
+      "heading": 11.0,
+      "pitch": 14.0,
+      "viewAngle": 80.0,
+      "note": "동 사이 진입부, 측면 연창, 세로 홈통, 주차층의 기둥과 검은 띠가 보인다. 내부 통행은 미확인이다.",
+      "viewportSHA256": "73a6a1fbb0e12f75605e4f70c4efaddca5d6c8ff4c624f03c76803ddeea2befd"
+    },
+    "B_13971": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=iUR1nxt22RiQ0LPjT1E1dQ,-108,1,80,Float",
+      "month": "2026-04",
+      "panorama": "iUR1nxt22RiQ0LPjT1E1dQ",
+      "heading": -108.0,
+      "pitch": 1.0,
+      "viewAngle": 80.0,
+      "note": "체육관은 중앙에 가까운 박공이다. 현행 대각 용마루와의 차이 및 수목 가림이 있다.",
+      "viewportSHA256": "b41ed9b65c6dcd14b24e565f416f7d4c6a8855e199ec117775f103a4740a39f1"
+    },
+    "B_417": {
+      "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=uei5hNlzRSeaiTk_CRmpWg,115,8,80,Float",
+      "month": "2026-04",
+      "panorama": "uei5hNlzRSeaiTk_CRmpWg",
+      "heading": 115.0,
+      "pitch": 8.0,
+      "viewAngle": 80.0,
+      "note": "멀리 있는 담황색 벽돌과 서쪽 돌출창을 구분했다. 저층과 담장 뒤쪽은 추가 확인이 필요하다.",
+      "viewportSHA256": "de668b3a457bfe8d68cff13e4d1a269920c6b6de1a35284de818c81ee693f1cc"
+    },
+    "B_8005": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=IM7XwAJW-6ySfuBsqNaDRQ,126,9,80,Float",
+      "month": "2026-04",
+      "panorama": "IM7XwAJW-6ySfuBsqNaDRQ",
+      "heading": 126.0,
+      "pitch": 9.0,
+      "viewAngle": 80.0,
+      "note": "적벽돌 하부와 진갈색 문, 철제 난간 위쪽 기와, 창을 확인했다. 독립 옹벽 위 연녹색 문을 구분했다.",
+      "viewportSHA256": "ad65d8898ce62fe0ff53fff4d99d0ad2039014321b93cda21e1df0e89ab050a1"
+    },
+    "B_3531": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=VSRG9yHhiqYQs_VAaD-zTw,106,10,80,Float",
+      "month": "2026-04",
+      "panorama": "VSRG9yHhiqYQs_VAaD-zTw",
+      "heading": 106.0,
+      "pitch": 10.0,
+      "viewAngle": 80.0,
+      "note": "짙은 수평판 하단, 측면 긴 창과 상부 벽돌과 난간을 확인했다. 수목 사이로 보이는 범위만 대조했다.",
+      "viewportSHA256": "315f186c60ff6504219c54c4a731ee0bbc90d16b811c9f97ab435a0ba527cfc6"
+    },
+    "B_429": {
+      "url": "https://map.naver.com/p?c=17.00,0,0,0,adh&p=HIBVW7o5OGJRXF6xgfLkpA,-163,7,80,Float",
+      "month": "2026-04",
+      "panorama": "HIBVW7o5OGJRXF6xgfLkpA",
+      "heading": -163.0,
+      "pitch": 7.0,
+      "viewAngle": 80.0,
+      "note": "북측 3단 발코니와 흰 난간, 왼쪽 작은 2개 창, 오른쪽 가로 창을 확인했다.",
+      "viewportSHA256": "9ef6f5a3f620976d229669b4aab1667096566a8a940eec915dcdd9d581457c9e"
+    },
+    "B_11460": {
+      "url": "https://map.naver.com/p?c=16.00,0,0,0,adh&p=8VWzkIxsb6eqI779110HWQ,-6,14,80,Float",
+      "month": "2026-04",
+      "panorama": "8VWzkIxsb6eqI779110HWQ",
+      "heading": -6.0,
+      "pitch": 14.0,
+      "viewAngle": 80.0,
+      "note": "나무 차고문·라운드 벽체·외부 계단과 상층 후퇴, 청록색 지붕 끝이 보인다. 기존 본체와 다르다.",
+      "viewportSHA256": "8bccce6169e7b7c7ce73180c33e68f6f7544e734c9804042d4d29b65beb19f29"
+    }
+  },
+  "kakao": [
+    {
+      "url": "https://map.kakao.com/?panoid=1211805513&pan=236&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "3aa5aad5ebe4dde8e3e00a82c62f1d854f44caf3ac514465c42adf0ac7ea891c"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805513&pan=240&tilt=3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "30ea16e71eb95523bf9f9be1cb1b1175813a18cf61b6aa838695e509fb847b92"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805516&pan=240&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "4a0d39f4e62e43fc9ebed7b99c1d1996721a096ea5fffb7f2d40216c4be2f708"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211803741&pan=336&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "7c6c556ecb90dc262df454eb5b902b5346e2f8e6f717903102b5a091f51295df"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805504&pan=220&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "0e229586a965447b4837851cd5a541fc1cc49c50a9fe7861c87064f180584cb0"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805500&pan=220&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "bc1d54a27f98ca3eb6a9c5454abe55736f36f039eeb16ec6ae727bed48e09622"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211803133&pan=108&tilt=-4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "8ae7b7070365577890c0a8046709cb0f7d83f9adc082671eb4ef03ddb92b7d5e"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802012&pan=211&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "37bec7aadace37fada2c8c423f4d5f94e0c81bf12b0862e34eb9c10febd248c6"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802007&pan=252&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "bb6ca56e8c461787236171b0c5a4799e03e0d20e2532a86e3e6656f018346b04"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211803137&pan=75&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "8d969da0f81dd6ef019b12d2523839dfd183fe7537f146265dc069ca561d55bb"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805504&pan=70&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "bebcd1e1f67089fc5d4eebbf0817ea3df1d2be052d9597f123a311e30c204f00"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805504&pan=49&tilt=1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "8f15ddfca8ae3646a50f0816bc1aee280f0c0ca628f138b4f16dc904780e5143"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805500&pan=239&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "4d77ab20e2a8a8905dad86ee188eba89c59a0a3e299a959847899324f2ced8de"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805488&pan=166&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "1ad80cd458b40aa06e3d8d28b6bcd2e2765d01b45e310913649873ed7fc936d2"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805491&pan=185&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "02e04894ad19dfa09a168fe3d9f83bbcf9fed19e599aa78c802d87f1ce396f58"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805497&pan=210&tilt=-1&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "d3fe094d4bcde50f8c318bfa8f2d76c6a0c3b2efb5fd169f3d13175b6f2de456"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805491&pan=76&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "fb376022e5cd0507873b97d584a506c4f143a90c5cd630c062c942091947b007"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805494&pan=33&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "6626de368c7f19149ef02b4ea34a768027d734ebc8967b18b181d0d5cbffd248"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805491&pan=15&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "71d58414ac4c74b9b41b1b229539da41fb37396eb0212bed2f342c2f678f60f4"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802066&pan=122&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "3dbf8f8567e766657a4e7a35118f7de4ce55a89af0b0a5e56843a9f0561491bb"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805485&pan=60&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "24fdba47e72871044a65b35d074a874e6bdac5b67dbd97b9a53f33c7dc75f8a1"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805488&pan=35&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "b2a60e34ac285f03b77525a10558c961ca996ee912921f860352986c86ab41ef"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802477&pan=24&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "2c0d72a767fcea4d403fced2d686d6b90e10cbe30153a0e599d233b70019489f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802477&pan=345&tilt=-25&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "809054d408a4a670df6a04f6eb48134051d55bbf9a0ccd636a68608b1d1ec14f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802465&pan=303&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "f27a20be1899517d5eebb7967a4f3f8105a6d3bf9f7b0de34ee691c62696f511"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802493&pan=90&tilt=-19&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "5d61788e30a15fd93f74d563fd05e13446faf085c9109edfc84ce57458b997ed"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "c0e01d16b1d842c4f13e65e66d937d754d5ff9440f6e1ec5d3096e9f0219d9d0"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-27&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "f003d61095530728bc866bb59a8070815bf8eb6dbb994cff5e102c6a2f3cd61f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "8ad1b471d8ff73f5c86fec9ca575d8034284e63494c1187db613f9c1a808d23b"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "ba67de479c148bb42c3c30363ffc697824b33b3255ebe025dcfb58705a18e9f2"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805320&pan=291&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "878385aebb520b5d239a5b6437872f82c6eb46410bd342723cc70e6393f0e550"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805314&pan=264&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "6b60d168d0399351ec75f6a428bd1d58c607f35c641e0a95de08e46250a3161f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805296&pan=174&tilt=-5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "07f31c08b19676923d607bcb9863b1e18892349c52e231d1571c8789b957291c"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802544&pan=119&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "505acdf62a7fb42a1f8dc7edba4568a1a8bf59a908523f2e44ebb46325755e14"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805320&pan=64&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "0d3518c3be9780ffaa78a266ee008b1f016f8017e757b38c060c4fdfe08e54ca"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805317&pan=94&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "30be952d694c3796b836134c7012015e884a69edf53f0a0bdaa7fd0ee304627c"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802568&pan=126&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "e69a714147a092f0911a7ee4e323ae312ce3e2b70ff37c78e9993b003c37e4e4"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802572&pan=149&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "d317dca88491c839f6de3d8af21396498cd119e89ebf1e7d81abe2a2d6a0398b"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802572&pan=172&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "966f8726c849b4789419c461a0783492287196d0d7742f53e06d94b3a63548d2"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=69&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "1d3cba768810282c4c0f8584534834708ac54395bc82eae4ab9ff191d82db057"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=164&tilt=-17&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "b1505695eec5543833532a6f169b741cc74f4da9de99e8edc6a3a3961cc1a27c"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=157&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "5e6b0a6b2b1020e29b2f473ea0d86f4d826c5fa0b8d95d55a9855f794c885468"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802544&pan=43&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "cfde7907bb427b556bb8da496d33aed57973c7b11e2868689a3dc991f2c3ecfa"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805314&pan=18&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "15134097dba2f06295e164e01a90e08d1c10574e00a85ec895d9f4a703dc5546"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=84&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "f04ba0864f495327b1f4192b7e8aa518171126d09118e3e20796c06282403058"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802572&pan=133&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "049e6bae6ff7c8bec75e24f56b50b6c7cacf23cd4e0e3eb69ebf8c139ac6b44a"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805317&pan=305&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "ea7f63b6a0606c98374b1c3e2bb0c377da8ab3ee1484932c0bae8f261aa5d71f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805320&pan=320&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "d75e42e95fc0b12047a01a03844051cc7ddbb92f41f9a10c02eccebfaf0c61bf"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805311&pan=260&tilt=-23&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "37f02a39486186ffcd7b6eeeeaf2a5c239cc07860acdbe75096300eae949e295"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805275&pan=66&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "f4bfb7859d0fe98b7443f28aa234b02c78f10f45dbd55ebef10c653abc52316f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805279&pan=55&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "6b68c0d56f6641aa18bce573b0fe19f25598a163b2bd8f294c4a1bec731583fb"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805285&pan=26&tilt=-32&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "a3605d644a335091a1eb511dbb63a47706c674c789e7f7fff384f4849c628870"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805299&pan=295&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "b971e1439aeb49d8508e9bf8aaf1771cb014f147e0d73c8bed8dbcfc489d1139"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805305&pan=198&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "4aab770ae06850c2591e72220cc07f9f983728c484c38f65decf836d6f5c1727"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805308&pan=249&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "c33c6dde1bc8fb8e7b53255a833ee0bfbee4b93a39de86bdadb8eec9405ea8e4"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802473&pan=321&tilt=1&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "e5c03aae45444506e8a7deeeb2603a2961581bdfed03d27e228fce2048e2107c"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802480&pan=21&tilt=-14&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "6d4ab972b9d1cedb12bd721caecfd51299d6c206e37b4cca97911161cb2ca4f8"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802488&pan=79&tilt=-27&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "cbddd946dae2239904c98da8de4a558bf2b5435964b7b60f0b628de934322dee"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802460&pan=305&tilt=-10&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "a1d76369b40f9a50f6cfd72f7625cde7ed7c3489bce183f2bb511397e69e611b"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802070&pan=155&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "13d5eacbbc729a0fa26517ea7cd431a6b6a4e9822b1626c6695ad42abea34c2f"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802577&pan=166&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "ef1b63c86a63679627221e876af027893755ce88bc038a1849b5e2d135700226"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=46&tilt=-11&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "f744325aeba6e6246c5a6787b95f61e21003d3283b9bf9583fa53099441530c4"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805311&pan=30&tilt=-7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "1937d66209f923132740ecc1b82d8f9d6061392a9ca664edfc8d9d15fb90127a"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=182&tilt=-27&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "3de027cb37c6c47f639752223210bc75697a665d06a2f955dd64e131566c5a3e"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805317&pan=280&tilt=-12&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "8f19b61ccd4f046b05a7b264e5bc584d6a76baf34c2502942ebc3f1d8a8a1ba5"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805507&pan=31&tilt=-25&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "683582e8d99a9bb1d9285ff142bd2f267baea10ba45e3b560906b35062e06acf"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802559&pan=69&tilt=-4&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "86befe941e4f0acfd39dcfe2c07a8b5c84c22d061a7a115233a722b786019fef"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=143&tilt=3&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "44a46c3cac0efd08d40da3268ea765485d220f79fa09965bcbf2b70144d81b93"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211802564&pan=76&tilt=-10&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "8e0ae4a72481a23efdf308d7be30e1f579ccaf467655f8de85e64698af03015c"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805314&pan=18&tilt=-6&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "0a92f56b0830810b4a9902cf8a64aabec59ce348660bdce231da0f3cca02dc3e"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805311&pan=260&tilt=-14&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "4b913165aec7fcce3028bd2b765d1b7d717031eca34cdb575e02d66c71e2eb0d"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805311&pan=260&tilt=-3&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "ee4d463c6b0538f698cc60c96c4e267e66155cdf31d2661c9917ef27947c69f0"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805311&pan=260&tilt=-25&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "1596022b124f51d4fe53c7151177e9af339c421cc280004626fe2bade4ba9c07"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805305&pan=198&tilt=-9&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "1a12c6669794cd1ae34e4338a88dce6f1de7d13fc2581b6469cd15faed022230"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805308&pan=249&tilt=-11&zoom=1&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "5ca3750b87615846053be1184d4ad8af41239c9d70586b2cfee3e29d24bda4cd"
+    },
+    {
+      "url": "https://map.kakao.com/?panoid=1211805507&pan=31&tilt=-25&zoom=2&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "month": "2026-06",
+      "viewportSHA256": "c0d69f96bee2f374261cdfb361b57f9a2319e0066382c5edc26b7a51ec6b7b64"
+    }
+  ]
+}

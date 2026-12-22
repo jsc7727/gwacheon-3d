@@ -1,0 +1,192 @@
+{
+  "status": "신축 사용승인 시점 교차 대조",
+  "reviewDate": "2026-12-15",
+  "applied": true,
+  "scope": "갈현동 841과 835-6의 새주소 도형 2개만 대상으로 한다. GIS 외곽선과 주소는 그대로 두고 지상층수와 높이를 표제부에서 연결한다.",
+  "crs": "EPSG:5186",
+  "units": {
+    "centroid": "m (east, north)",
+    "area": "m²",
+    "height": "m"
+  },
+  "sources": {
+    "permits": {
+      "title": "과천시 건축허가현황",
+      "url": "https://www.gccity.go.kr/dept/saeol/archView.do?archGubun=A&mId=0302030000"
+    },
+    "approvals": {
+      "title": "과천시 건축사용승인현황",
+      "url": "https://www.gccity.go.kr/dept/saeol/archView.do?archGubun=C&mId=0302040000"
+    },
+    "download": {
+      "method": "POST",
+      "url": "https://www.gccity.go.kr/dept/saeol/archExcelView.do",
+      "permitMenu": "0302030000",
+      "approvalMenu": "0302040000",
+      "rowMeaning": "row는 첫 시트의 머리글을 포함한 1부터 시작하는 행, rowNumber는 시트 번호 열이다. 각 파일의 원본 수신 바이트를 SHA-256으로 기록했다."
+    },
+    "register": {
+      "title": "국토교통부 건축HUB 표제부",
+      "url": "https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?pageIndex=3",
+      "month": "2026-10",
+      "fileKey": "OPN202611201221086790",
+      "sha256": "dfab53ee7e07e37f31477d6190b4718564dd860b0de91627e7a4b16562216b7a",
+      "fields": "mart_djy_03.txt 1 관리 PK, 26 대지면적, 27 건축면적, 43 높이(m), 44 지상층수, 45 지하층수",
+      "extractSha256": "e2b82916e43b39b1f1b1bd2468ec5c257231a9a037cdfb5c13ecb5b75dd0e092",
+      "structureSha256": "923573dc9792a36cb113a707c8fb50075e0be4b77823f7e2b33ee696022a3640"
+    },
+    "buildings": {
+      "title": "경기도 과천시 새주소건물",
+      "url": "https://www.data.go.kr/data/15146680/fileData.do",
+      "layer": "TL_SPBD_BULD",
+      "date": "2026-08-06",
+      "sha256": "fc9abbb23bb9ef1d698ca5acc45de32723c47b54003771427ad64836b63ff501",
+      "rows": 5029
+    },
+    "parcels": {
+      "title": "경기도 과천시 연속지적도",
+      "url": "https://www.data.go.kr/data/15144894/fileData.do",
+      "layer": "LP_PA_BBND",
+      "date": "2026-07-27",
+      "sha256": "f0779db4b47c4c4d43ff73550e2a3f4711a72426e1837614a5c6e9a26edd8c5e",
+      "rows": 17731
+    }
+  },
+  "method": [
+    "도형 고시와 최종 작업이 실제 착공일 이후 또는 당일이고 사용승인보다 이르다. 원래 GIS 지상 1층은 mapFloors로 보존한다. 승인 후 기록된 건축물대장의 지상층수와 높이를 각각 floors와 height로 연결한다.",
+    "과천시 두 월별 자료에서 허가번호·신축·지번·허가일·착공일·사용승인일·대지면적·건축면적과 연면적이 같다. 사용승인 파일은 첫 줄에 건축 신고 현황이라고 적혀 있으므로 조회 메뉴, 허가번호, 사용승인일로도 확인했다. 시 파일의 최대 지상층수·지하층수·높이 열 0은 미확인이다.",
+    "새주소 도형과 표제부를 도로번호와 법정동 지번으로 각각 교차 확인하고 연속지적도 포함 여부를 검사했다. 지도 잰 발자국 면적과 법정 건축면적은 정의가 다르다. 도형을 재척도화하지 않았다. 현재 외벽 위치·상세 입면·층별 단차를 실측한 기록은 아니다."
+  ],
+  "links": {
+    "B_14272": {
+      "gis": {
+        "address": "과천대로6나길 163",
+        "roadCode": "412904860662",
+        "main": 163,
+        "sub": 0,
+        "buildingNo": "4129010300108410000000001",
+        "mapFloors": 1,
+        "noticeDate": "20251027",
+        "updated": "20251102",
+        "centroid": [
+          198534.295,
+          534585.096
+        ],
+        "footprintAreaM2": 144.701,
+        "parcelAreaM2": 251.824,
+        "insideParcelPct": 100
+      },
+      "register": {
+        "id": "1000000000000007928926",
+        "title": "갈현동 841  근생 및 다가구주택",
+        "unit": "주건축물제1동",
+        "pnu": "4129010300108410000",
+        "heightM": 18.032,
+        "floors": 4,
+        "undergroundFloors": 0,
+        "lotAreaM2": 251.8,
+        "buildingAreaM2": 151.0
+      },
+      "city": {
+        "record": {
+          "permitNo": "2025--[신축허가]-45",
+          "originalAddress": "경기도 과천시 갈현동 대지 0841-0000",
+          "work": "신축",
+          "lotAreaM2": 251.8,
+          "buildingAreaM2": 151.0,
+          "grossAreaM2": 529.39,
+          "permitDate": "20251013",
+          "startDate": "20251027",
+          "approvedOn": "20261027",
+          "use": "단독주택",
+          "useDetail": "다가구주택"
+        },
+        "evidence": {
+          "permit": {
+            "archGubun": "A",
+            "archType": "B",
+            "ARCH_PMS_DAY": "202510",
+            "row": 4,
+            "rowNumber": "2",
+            "sheetHeading": "2025년 10월 건축 허가 현황",
+            "sha256": "4c4187db531e63ba5cabef0a75b6b9a82758b1edf8235297d38ed87100abc4f2"
+          },
+          "approval": {
+            "archGubun": "C",
+            "archType": "B",
+            "ARCH_PMS_DAY": "202610",
+            "row": 10,
+            "rowNumber": "8",
+            "sheetHeading": "2026년 10월 건축 신고 현황",
+            "sha256": "f16ae96dc86ba686c452f59d0a11d20dd43048ec91dc562ad40e2e98a9d4f908"
+          }
+        }
+      }
+    },
+    "B_14332": {
+      "gis": {
+        "address": "과천대로6나길 135",
+        "roadCode": "412904860662",
+        "main": 135,
+        "sub": 0,
+        "buildingNo": "4129010300108350006000001",
+        "mapFloors": 1,
+        "noticeDate": "20251117",
+        "updated": "20251218",
+        "centroid": [
+          198661.175,
+          534519.76
+        ],
+        "footprintAreaM2": 177.843,
+        "parcelAreaM2": 260.203,
+        "insideParcelPct": 100
+      },
+      "register": {
+        "id": "1000000000000006860059",
+        "title": "SCAPE835",
+        "unit": "",
+        "pnu": "4129010300108350006",
+        "heightM": 11.1,
+        "floors": 3,
+        "undergroundFloors": 0,
+        "lotAreaM2": 260.2,
+        "buildingAreaM2": 128.86
+      },
+      "city": {
+        "record": {
+          "permitNo": "2025--[신축허가]-20",
+          "originalAddress": "경기도 과천시 갈현동 대지 0835-0006",
+          "work": "신축",
+          "lotAreaM2": 260.2,
+          "buildingAreaM2": 128.86,
+          "grossAreaM2": 295.55,
+          "permitDate": "20250430",
+          "startDate": "20250509",
+          "approvedOn": "20251226",
+          "use": "단독주택",
+          "useDetail": "다가구주택"
+        },
+        "evidence": {
+          "permit": {
+            "archGubun": "A",
+            "archType": "B",
+            "ARCH_PMS_DAY": "202504",
+            "row": 9,
+            "rowNumber": "7",
+            "sheetHeading": "2025년 04월 건축 허가 현황",
+            "sha256": "92958e4fd3b895dc0dfdf919b4446685f1309de76a89da3f5ffdd2cbef64376d"
+          },
+          "approval": {
+            "archGubun": "C",
+            "archType": "B",
+            "ARCH_PMS_DAY": "202512",
+            "row": 12,
+            "rowNumber": "10",
+            "sheetHeading": "2025년 12월 건축 신고 현황",
+            "sha256": "4b5651ef9e1d6e13c7ca34a893d2c4d32de9c861d1cfcdc40ab5e154ca8352a9"
+          }
+        }
+      }
+    }
+  }
+}

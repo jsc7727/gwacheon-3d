@@ -1,0 +1,383 @@
+{
+  "scope": "3D 전체 지도 조감도에서 현재 공개 도시 GLB의 옥상 마감과 접촉 음영만 보강한다. 새 건물·층·설비·태양광 장치를 배치하지 않는다.",
+  "date": "2026-12-21",
+  "input": {
+    "publicVersion": 30,
+    "glb": "packages/assets/dist/city.glb",
+    "glbSha256": "7773ca631d0148752e06a49eb26c1b7a4ac1bc3009f84280cbd547747f9ec62a",
+    "sha256": {
+      "packages/assets/map.json": "ec9c7de09edf4b778456eee7f47309e281e6ce42f00ec71ba0a58713c9377707",
+      "packages/assets/daylight.json": "7bb930356bc3f95cec1764c39336647d4ce276beb71230f2a0f38e6554ebda09",
+      "packages/gis/roof_observations.py": "7bbfc307d7492e28f6642d8c6c940077b244c58c6b5aadc630edb9d18006ebcf",
+      "packages/gis/roof_plan.py": "5dafb80b53fe9763d8b89f8bf6847d17a2d572847576e89b996475882358dfca",
+      "packages/gis/generated/roof-plan.json": "45663e206dbfe974718ccd54a872cbfa4aeb3a476196e6db7602af91ec3138e1",
+      "packages/gis/observed-details.json": "df50a1fcfe1610e3c020b42dddb4629b3305beb733790e8095a50686a25c48a5",
+      "apps/blender/roof_parts.py": "0ee64ac87fd888e97b4543d3d758d8a001aa23b2390c79558455c0f38d36330a",
+      "apps/blender/fieldwork.py": "96f9641b22d832070e683619f71db80a68573e2542c564fc7a9e9cb3a7bba0a5"
+    },
+    "crs": "EPSG:5186",
+    "originEN": [
+      198450,
+      534750
+    ],
+    "datumM": 55,
+    "axesGLB": "X 동쪽, Y 위쪽, Z 남쪽, m",
+    "evidence": "기존 2026-12-15 항공 대조와 개별 건물 검토 기록에서 판독한 범위만 사용했다. 이번에는 공개 GLB와 기록을 대조했으며 지도 영상의 촬영월과 현재 준공 상태를 새로 판정하지 않았다."
+  },
+  "rules": [
+    "RoofStudy_Concrete 또는 별도로 확인한 Plant_Concrete·Plant_Solar에 건물 ID가 있는 경우만 기존 평지붕 마감에 적용한다. Roof_Roof0, Roof_Roof1, Roof_Roof2와 Roof_Paving, Roof_Walk가 대상이다. 단독 보기, 2D, 보행은 제외한다.",
+    "수평 삼각형을 건물 ID와 마감 배치, 모델 높이 1cm 단위로 구분한다. 가장 긴 외곽 변과 나란한 방향으로 마감 결을 배치하고 출입구나 중정 안쪽 빈 공간은 채우지 않는다. 옥상 단차와 지붕의 위치 및 높이는 기존 GLB를 그대로 유지한다.",
+    "접촉 음영용 마스크는 해당 도형의 기존 부품 중 해당 높이보다 0.04m에서 4.5m 높은 윗면의 수평 투영을 사용한다. 고층 타워가 저층 테라스에 찍히지 않도록 분리했다. 128 × 128픽셀 마스크를 구획별로 한 장에 모으고 서로 다른 구획 사이에 여백을 둔다.",
+    "패널의 셀과 반사는 공개 모델의 RoofStudy_Solar·Aerial_Solar·Plant_Solar 직사각형에만 적용한다. 원래 경사와 모서리를 유지하고 하단과 측면에는 셀을 넣지 않는다. Detail_Solar와 예시 설비 Equipment는 제외한다."
+  ],
+  "limitations": [
+    "관찰은 지도에 보인 색·형태·배열 범위다. Solar는 기존 재질명이며 셀 개수, 장치 용도·발전 능력, 줄눈 간격, 마감, 풍화·반사 정도는 실측하지 않은 시각화다.",
+    "기존 지붕 단차와 옥탑·장비 높이의 추정 여부는 각 건물의 원래 기록을 따른다. 높이와 건축물대장 값, 지반 표고는 바뀌지 않는다.",
+    "사각면 수에는 패널의 반쪽, 측면과 아랫면을 포함한다. 실제 패널이나 설비 수로 해석하지 않는다. 음영 구획 개수는 동별 높이·마감 데이터로 형성되며 층수나 옥탑 개수가 아니다."
+  ],
+  "check": "node apps/web/overview-roofs-check.mjs",
+  "verified": {
+    "observed": 96,
+    "zones": 432,
+    "allStudyTriangles": 350364,
+    "solar": {
+      "RoofStudy_Solar": {
+        "owners": 76,
+        "quads": 18188
+      },
+      "Aerial_Solar": {
+        "owners": 1,
+        "quads": 512
+      },
+      "Plant_Solar": {
+        "owners": 2,
+        "quads": 3060
+      }
+    },
+    "deckOwners": 98,
+    "deckSections": 122,
+    "solarLayerOwners": 78,
+    "quadFaces": 21760,
+    "uniqueOwners": 99,
+    "atlasPixels": [
+      1536,
+      1536
+    ],
+    "largest20ByFootprint": {
+      "observed": 15,
+      "held": 2,
+      "separate": 3
+    },
+    "largest20WithShader": 18,
+    "excludedFromUpgrade": {
+      "B_14011": "촬영 당시 공사 중으로 보이며 완성 지붕을 확인할 수 없다.",
+      "B_14092": "지붕 대신 골조와 공사 장비가 보인다.",
+      "B_14091": "공사 중으로 보이는 지붕이라 확정하지 않았다.",
+      "B_14351": "어두운 방수면과 크레인이 보이지만 준공 후 설비는 불명확하다.",
+      "B_13072": "사진에서 다른 저층 건물과 경계를 확실히 나누기 어렵다."
+    }
+  },
+  "largest20": {
+    "B_12292": {
+      "name": "과천어반허브",
+      "areaM2": 11580.429,
+      "observedVia": "observed",
+      "note": "어반허브는 중앙의 긴 안뜰을 두고 북쪽에 두 줄, 남쪽 양 끝에 두 패널 구역이 있다.",
+      "existingLayersInScope": [
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://heerim.com/en/project/project_view.php?idx=1022",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14134803.949,4497511.159,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=494490&urlY=1088468&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11853": {
+      "name": "과천상상자이타워",
+      "areaM2": 9211.014,
+      "observedVia": "observed",
+      "note": "A동과 B동의 옥탑 및 패널 배열, B동 북동쪽 H 표식, 중간 3층 정원의 유리 채광부를 지붕 평면과 준공 사진에 맞춰 나눴다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "Roof_Roof1",
+        "RoofStudy_Solar",
+        "Roof_Walk"
+      ],
+      "reference": "https://m.haeahn.com/ko/project/detail.do?prjctSeq=3082",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14134897.992,4497348.721,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=494677&urlY=1088146&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12412": {
+      "name": "메가존산학연센터",
+      "areaM2": 7241.483,
+      "observedVia": "observed",
+      "note": "남쪽 긴 패널과 위쪽 두 짧은 구역, 북동쪽 ㄴ자 팬 배열과 패널 두 묶음, 서측 세로 녹지색 면을 구분했다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "Roof_Roof1",
+        "RoofStudy_Solar"
+      ],
+      "reference": "https://career.megazone.com/newmegazone",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135086.073,4497460.246,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495051&urlY=1088367&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12873": {
+      "name": "가비아 앳",
+      "areaM2": 6622.099,
+      "observedVia": "separate",
+      "note": "북측 별동의 백색 세로 패널과 어두운 개구부, 동쪽 하부 환기 그릴, 옥상 두 설비열과 배관을 참고했습니다. 남측 글자는 설계사 사진을 기준으로 배치했습니다.",
+      "existingLayersInScope": [
+        "Roof_Roof0",
+        "Aerial_Solar",
+        "Plant_Solar"
+      ],
+      "reference": "https://www.haeahn.com/en/project/detail.do?prjctSeq=3198",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135190.811,4497446.742,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495259&urlY=1088340&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12091": {
+      "name": "KOTITI Aurora Square",
+      "areaM2": 6417.268,
+      "observedVia": "observed",
+      "note": "서측의 긴 짙은 배열과 북·동쪽 장비열, 꺾인 외곽 정원을 구분했다. 스퀘어가든의 안쪽 벽은 영상상 추정이며 모형 지표면 아래의 지하층은 생략했다.",
+      "existingLayersInScope": [
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://www.kotiti-global.com/ko/newninfo/notice.do?articleNo=366911&mode=view",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14134947.065,4497487.991,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=494775&urlY=1088422&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11551": {
+      "name": "디 테크 타워 과천",
+      "areaM2": 5996.055,
+      "observedVia": "observed",
+      "note": "북쪽 타워는 녹지 테두리와 중앙 두 패널, 서측 H와 두 줄 팬, 남서쪽 두 긴 배열로 보인다. 동쪽 테라스는 2층 높이로 추정했다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "Roof_Roof1",
+        "RoofStudy_Solar"
+      ],
+      "reference": "https://heodj11.tistory.com/890",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135022.890,4496939.881,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=494925&urlY=1087337&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11552": {
+      "name": "디 테크 타워 과천",
+      "areaM2": 5296.217,
+      "observedVia": "observed",
+      "note": "남쪽 타워의 남서 면을 따른 패널열, 서쪽 H 표식과 설비군, 동쪽 코너 배열, 북동편 녹지를 분리했다. 수변 날개 옥상은 2층 높이로 추정했다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "Roof_Roof1",
+        "RoofStudy_Solar"
+      ],
+      "reference": "https://www.dlenc.co.kr/m/acpt/constructionView.do?cd_mnu=KM016%3F&projectcode=180051",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135082.853,4496797.287,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495045&urlY=1087054&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12454": {
+      "name": "과천율목초중학교",
+      "areaM2": 4382.888,
+      "observedVia": "observed",
+      "note": "서측 두 줄과 동쪽 분절된 짙은 패널, 중앙의 두 큰 배열과 사이의 밝은 설비열, 남측 흰 프레임이 보인다.",
+      "existingLayersInScope": [
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://www.welfarehello.com/community/hometownNews/88c8d7ee-e9eb-403b-b558-4190b1ecbd95",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135646.596,4496070.641,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496165&urlY=1085616&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12251": {
+      "name": "프리즘스퀘어1",
+      "areaM2": 4079.594,
+      "observedVia": "observed",
+      "note": "두 옥탑과 각 동의 짙은 패널 두 줄, 남동쪽 ㄱ자 모양의 녹지를 비교했다. 저층 연결부는 비워 두었다. 패널 수와 폭은 근사치다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "Roof_Roof1",
+        "RoofStudy_Solar"
+      ],
+      "reference": "https://map.kakao.com/?panoid=1211803609&pan=103&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135461.892,4497009.090,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495798&urlY=1087474&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11272": {
+      "name": "과천 스마트케이 업무시설",
+      "areaM2": 3892.525,
+      "observedVia": "observed",
+      "note": "실제 고층부 폭에 맞춰 가운데 긴 패널열과 북측 별도 배열, 양 끝 옥탑, 동쪽 ㄱ자형 설비군과 남동쪽 원형 표식을 나눴다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://map.kakao.com/?panoid=1211805063&pan=29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135257.443,4496988.800,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495392&urlY=1087434&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11411": {
+      "name": "과천갈현초등학교",
+      "areaM2": 3880.761,
+      "observedVia": "observed",
+      "note": "북서쪽 큰 패널 면, 북동쪽 두 단의 사각 배열과 남쪽 두 줄, 가운데 연결부의 작은 직사각형 설비군을 구분했다.",
+      "existingLayersInScope": [
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://gcgh-e.goeay.kr/gcgh-e/main.do",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14136199.210,4496655.525,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=497264&urlY=1086773&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12252": {
+      "name": "프리즘스퀘어2",
+      "areaM2": 3697.267,
+      "observedVia": "observed",
+      "note": "완공 후 항공영상에서 두 타워의 긴 밝은 옥탑과 양 끝의 짙은 패널 띠, 북쪽 설비 두 묶음씩을 확인했다. 북서쪽 타워의 넓은 녹지와 남동쪽 타워의 작은 녹지는 각각 두 구역으로 구분했다. 통풍구와 팬의 세부 형태는 추정이다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://map.kakao.com/?panoid=1211805019&pan=29&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135423.937,4496917.447,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495723&urlY=1087292&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11211": {
+      "name": "펄어비스 홈 원",
+      "areaM2": 3324.598,
+      "observedVia": "separate",
+      "note": "위성영상에서 보이는 네 묶음의 팬과 중앙 옥탑, 남쪽 작은 유리 덮개를 참고했습니다. 팬 개수와 설비 높이는 추정입니다.",
+      "existingLayersInScope": [
+        "Roof_Roof0"
+      ],
+      "reference": "https://www.hanmiglobal.com/en/project/view.asp?seq=76",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135750.456,4495914.508,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496372&urlY=1085306&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12307": {
+      "name": "RFHIC(주) 과천사옥",
+      "areaM2": 3247.015,
+      "observedVia": "observed",
+      "note": "RFHIC 동쪽 지붕에 세 가로 띠, 북서 모서리에 쌍팬 두 세트. 서쪽 날개 패널은 남쪽에 치우친다.",
+      "existingLayersInScope": [
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://www.nowarch.com/works/view?cate_id=2&idx=199",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14136518.055,4497090.548,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=497898&urlY=1087635&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12092": {
+      "name": "ground V",
+      "areaM2": 3155.193,
+      "observedVia": "observed",
+      "note": "기존 추정 패널을 제거했다. 서쪽 긴 밝은 설비열과 중앙의 나뉜 돌출부, 동쪽 외곽의 어두운 녹지색 띠를 구분했다.",
+      "existingLayersInScope": [
+        "Roof_Roof0"
+      ],
+      "reference": "https://visang.com/pageLoad?board_seq=204&page_id=%2Fkr%2Fnow%2Fnewsfeed_detail",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135826.503,4495982.037,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=496523&urlY=1085440&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_13192": {
+      "name": "이노스피어",
+      "areaM2": 2939.202,
+      "observedVia": "separate",
+      "note": "동쪽 INNOSPHERE 글자와 경사 기둥, 층별로 달라지는 세로 핀, 옥상 남동쪽 H 표시와 집열판 형태의 배열, 서편 저층부를 반영했습니다. 서쪽 벽은 추정입니다.",
+      "existingLayersInScope": [
+        "Plant_Solar"
+      ],
+      "reference": "https://map.kakao.com/?panoid=1211805799&pan=263&tilt=-6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14136525.084,4497009.517,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=497912&urlY=1087474&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_14092": {
+      "name": "힐스테이트 과천 디센트로 1차",
+      "areaM2": 2701.204,
+      "observedVia": "held",
+      "note": "지붕 대신 골조와 공사 장비가 보인다.",
+      "existingLayersInScope": [],
+      "reference": "https://hyundai-engineering.tistory.com/121",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135399.341,4496725.933,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495674&urlY=1086913&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_11711": {
+      "name": "JW사옥",
+      "areaM2": 2592.805,
+      "observedVia": "observed",
+      "note": "남서측 패널의 꺾인 끝과 북서측에 나란한 두 팬 열, 동쪽 밝은 작은 설비와 테라스가 보인다.",
+      "existingLayersInScope": [
+        "Roof_Paving",
+        "Roof_Roof1",
+        "RoofStudy_Solar"
+      ],
+      "reference": "https://www.jw-pharma.co.kr/pharma/ko/prcenter/all_view.jsp?contentsCd=230612091027238DNMUR",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135121.470,4497068.430,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495121&urlY=1087591&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_14091": {
+      "name": "힐스테이트 과천 디센트로 2차",
+      "areaM2": 2588.686,
+      "observedVia": "held",
+      "note": "공사 중으로 보이는 지붕이라 확정하지 않았다.",
+      "existingLayersInScope": [],
+      "reference": "https://hyundai-engineering.tistory.com/121",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135523.191,4496710.021,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=495920&urlY=1086882&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    },
+    "B_12551": {
+      "name": "과천 크리에이션타워",
+      "areaM2": 2509.846,
+      "observedVia": "observed",
+      "note": "크리에이션타워는 안쪽 녹지와 길게 꺾이는 서쪽 날개의 격자, 남쪽 끝의 두 팬이 보인다.",
+      "existingLayersInScope": [
+        "RoofStudy_Solar",
+        "Roof_Roof0"
+      ],
+      "reference": "https://kmong.com/portfolio/view/134451",
+      "comparisonMap": {
+        "naver": "https://map.naver.com/p?c=14135046.449,4497147.220,18,0,0,1,dh",
+        "kakao": "https://map.kakao.com/?urlX=494972&urlY=1087747&map_type=TYPE_SKYVIEW&map_level=2"
+      }
+    }
+  }
+}

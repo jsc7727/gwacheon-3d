@@ -1,0 +1,84 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "dev": {
+      "persistent": true,
+      "cache": false,
+      "dependsOn": [
+        "^build"
+      ]
+    },
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        "dist/**"
+      ]
+    },
+    "check": {
+      "dependsOn": [
+        "build",
+        "^check"
+      ],
+      "cache": false
+    },
+    "gis": {
+      "outputs": [
+        "generated/**"
+      ]
+    },
+    "model": {
+      "dependsOn": [
+        "^gis"
+      ],
+      "cache": false,
+      "passThroughEnv": [
+        "BLENDER"
+      ]
+    },
+    "export": {
+      "cache": false,
+      "passThroughEnv": [
+        "BLENDER"
+      ]
+    },
+    "unreal": {
+      "dependsOn": [
+        "build"
+      ],
+      "cache": false,
+      "passThroughEnv": [
+        "UE_EDITOR"
+      ]
+    },
+    "daylight": {
+      "dependsOn": [
+        "^gis"
+      ],
+      "cache": false,
+      "passThroughEnv": [
+        "BLENDER"
+      ]
+    },
+    "buildings": {
+      "cache": false,
+      "passThroughEnv": [
+        "BLENDER"
+      ]
+    },
+    "@gc/unreal#build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        "dist/Gwacheon.fbx",
+        "dist/zelkova-ue.json",
+        "dist/map.json",
+        "dist/daylight.json",
+        "dist/pbr/**",
+        "Content/Walk/**"
+      ]
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "B_11551": {
+    "view": "북쪽 동의 중정측 로비·상단 표지와 북동쪽 저층 상가",
+    "scope": "visible",
+    "date": "건설사 사진 촬영일 미상 · 2024-01-30 현장 사진 게시 · 카카오 2026-06",
+    "sign": "D TECH TOWER · A TWOSOME PLACE",
+    "url": "https://heodj11.tistory.com/890",
+    "addressSource": "https://ko.findby.co.kr/details/13840-412903353558-st-652b1f938c641f9e38941df1",
+    "note": "현장 사진에서 두 동의 배치, 북쪽 동 중정의 짙은 석재 출입문 테두리와 상단 흰 띠의 D TECH TOWER 표지를 대조했다. 북동면의 2층 세로핀 구간과 뒤쪽 유리 코너를 구별했다. 사진 속 상가 가로보의 A TWOSOME PLACE는 A동 117·118호에 관한 자료를 함께 확인했다. 로드뷰의 글자는 수목에 가려 사진을 기준으로 했다.",
+    "limits": "거리와 사진을 대조한 상가 개구부 및 글자의 정확한 폭·절대 좌표, 현재 영업 여부는 확인하지 않았다. 문 폭과 로비 중심, 손잡이·창틀 두께, 유리 색은 사진을 바탕으로 추정했다. 실내와 진입 경로를 확정하지 않았다.",
+    "rearEvidence": "북서측과 남서측의 가려진 유리 분할과 프레임은 기존 추정 배치를 유지했다. 표고에 닿는 하단만 보정했다.",
+    "estimatesM": {
+      "podium": 9.2,
+      "doorPanelWidth": 1.286,
+      "lobbyWidth": 8.494
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "각 기단의 기준점과 상부 층고를 유지했다. 기존 저층 유리 231칸 하단과 원형 기둥·프레임을 바닥의 삼각면에 맞추고 문턱에는 높이 22mm를 주었다.",
+      "limits": "지표의 경사와 문턱 높이는 실측치가 아니다. 기존 공용 지형은 상가 계단·실내·선큰과 실제 대지의 세부 높이를 구분하지 않는다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.022
+    },
+    "otherViews": [
+      [
+        "DL이앤씨 준공 사진 두 동과 수변 저층부",
+        "촬영일 미확인",
+        "https://www.dlenc.co.kr/m/acpt/constructionView.do?cd_mnu=KM016%3F&projectcode=180051"
+      ],
+      [
+        "A동·B동 배치와 유리 출입부·수변 상가",
+        "2024-01-30 게시",
+        "https://heodj11.tistory.com/890"
+      ],
+      [
+        "이전 도형 제작 때 대조한 지상층 및 2층 도면. 이번 저층 상세에서는 원본 재열람 보류",
+        "도면 시점 미확인",
+        "https://e-model.co.kr/properties/gwacheon-dtechtower/"
+      ],
+      [
+        "북동쪽 수목 사이의 흰 가로 띠·금속 프레임·저층 유리",
+        "2026-06",
+        "https://map.kakao.com/?panoid=1211808273&pan=195&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      ],
+      [
+        "A동 117·118호의 투썸플레이스 주소 추가 대조",
+        "2026-12-16 대조",
+        "https://www.diningcode.com/profile.php?rid=62gIUv6dqNfU"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://www.dlenc.co.kr/upload/biz/acpt/acpt_2023410128916.jpg",
+        "photoOrdinal": 1,
+        "size": 265945,
+        "sha256": "fed235bd030b7dd929e187a987b101646f862ff5be6005966733dc5d62121e10"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 1,
+        "size": 3331607,
+        "sha256": "531b3764e219071d5524dd981b7f67daace6b933a7f7b0ef0f0aa0382752565a"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 3,
+        "size": 3168001,
+        "sha256": "3094124a88890b5e4aa96b072d0623e018c716bb90ad6563b087fe8027a92167"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 5,
+        "size": 3102922,
+        "sha256": "6f256f081b4d0180006d7e6d9164d494ef7220f258dd6f22bf0fcdeee8031fb2"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 6,
+        "size": 4782893,
+        "sha256": "e70d2ee6adc8325f07907caa838d40b96baabe2e8b779cce12d051180af21693"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 7,
+        "size": 4833789,
+        "sha256": "545cd4720f22bb5aef6f4e496d0f4759eaabc4ca559c080122d7b5193e281318"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 10,
+        "size": 3359645,
+        "sha256": "e8f766db155f64fd2e90616d0031fa7524d4f36f4e549e35118d166c5aee8105"
+      }
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "scope": "기존 두 지붕과 기단·옥상 조경을 보존하는 저층 입면. 통합 및 Blender 검수 대기.",
+      "views": [
+        [
+          "dtech-a-lobby",
+          "Ground",
+          [
+            -466,
+            162,
+            -2.29
+          ],
+          [
+            -475.3,
+            169.8,
+            -1.85
+          ],
+          21,
+          [
+            0.755,
+            -0.669,
+            1.32
+          ]
+        ],
+        [
+          "dtech-a-retail",
+          "Ground",
+          [
+            -426,
+            205,
+            -2.12
+          ],
+          [
+            -434.2,
+            196.8,
+            -0.15
+          ],
+          21,
+          [
+            0.622,
+            0.752,
+            1.25
+          ]
+        ],
+        [
+          "dtech-a-sign",
+          "Ground",
+          [
+            -411,
+            162,
+            25
+          ],
+          [
+            -456,
+            191,
+            47
+          ],
+          22,
+          [
+            0.782,
+            -0.633,
+            1.3
+          ]
+        ]
+      ],
+      "check": [
+        "중정 출입문과 진회색 화강석 프레임 및 상층 표지 방향",
+        "북동측 2층 수직핀과 유리 코너, 상가 띠의 글씨·기둥 간격",
+        "저층 날개 상부와 보도 접지, 기존 동북면 관찰과 옥상 13구역 보존"
+      ]
+    }
+  },
+  "B_11552": {
+    "view": "남쪽 동의 중정측 로비와 수변 저층부의 띠·기둥과 하부 유리",
+    "scope": "visible",
+    "date": "건설사 사진 촬영일 미상 · 2024-01-30 현장 사진 게시",
+    "sign": "",
+    "url": "https://www.dlenc.co.kr/m/acpt/constructionView.do?cd_mnu=KM016%3F&projectcode=180051",
+    "addressSource": "https://ko.findby.co.kr/details/13840-412903353558-st-652b1f938c641f9e38941df1",
+    "note": "건설사 준공 사진과 중정의 맞은편을 향해 촬영한 현장 사진으로 남쪽 동의 중정 로비와 짙은 돌출 문틀, 수변 저층부의 연속 유리와 흰 띠, 하부 원형 기둥을 대조했다. 둥글게 꺾이는 수변쪽 유리 분할은 GIS의 각 벽 방향을 유지했다.",
+    "limits": "수변 건물의 개별 상호는 판독 보류했다. 조명 위치와 개수는 둥근 기단과 처마 사진을 참고한 추정이다. 문 폭과 로비 중심, 손잡이·창틀 두께, 유리 색은 사진을 바탕으로 추정했다. 실내와 진입 경로를 확정하지 않았다.",
+    "rearEvidence": "남서측과 북서측의 가려진 유리 분할과 프레임은 기존 추정 배치를 유지했다. 표고에 닿는 하단만 보정했다.",
+    "estimatesM": {
+      "podium": 9.2,
+      "doorPanelWidth": 1.286,
+      "lobbyWidth": 7.814
+    },
+    "groundFit": {
+      "sources": [
+        "generated/terrain.json",
+        "generated/gardens.json"
+      ],
+      "basis": "각 기단의 기준점과 상부 층고를 유지했다. 기존 저층 유리 221칸 하단과 원형 기둥·프레임을 바닥의 삼각면에 맞추고 문턱에는 높이 22mm를 주었다.",
+      "limits": "지표의 경사와 문턱 높이는 실측치가 아니다. 기존 공용 지형은 상가 계단·실내·선큰과 실제 대지의 세부 높이를 구분하지 않는다.",
+      "sampleMaxSpacingM": 0.15,
+      "baseEmbedM": 0.012,
+      "thresholdAbovePavingM": 0.022
+    },
+    "otherViews": [
+      [
+        "DL이앤씨 준공 사진 두 동과 수변 저층부",
+        "촬영일 미확인",
+        "https://www.dlenc.co.kr/m/acpt/constructionView.do?cd_mnu=KM016%3F&projectcode=180051"
+      ],
+      [
+        "A동·B동 배치와 유리 출입부·수변 상가",
+        "2024-01-30 게시",
+        "https://heodj11.tistory.com/890"
+      ],
+      [
+        "이전 도형 제작 때 대조한 지상층 및 2층 도면. 이번 저층 상세에서는 원본 재열람 보류",
+        "도면 시점 미확인",
+        "https://e-model.co.kr/properties/gwacheon-dtechtower/"
+      ]
+    ],
+    "photos": [
+      {
+        "url": "https://www.dlenc.co.kr/upload/biz/acpt/acpt_2023410128916.jpg",
+        "photoOrdinal": 1,
+        "size": 265945,
+        "sha256": "fed235bd030b7dd929e187a987b101646f862ff5be6005966733dc5d62121e10"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 1,
+        "size": 3331607,
+        "sha256": "531b3764e219071d5524dd981b7f67daace6b933a7f7b0ef0f0aa0382752565a"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 4,
+        "size": 3073470,
+        "sha256": "ef914876b79aa1cece0e64f5a9bca1338352f14f436e55615653fcb31c1b04b2"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 5,
+        "size": 3102922,
+        "sha256": "6f256f081b4d0180006d7e6d9164d494ef7220f258dd6f22bf0fcdeee8031fb2"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 8,
+        "size": 4624786,
+        "sha256": "ba933ca6d25f7c5971169536500d636130bd4afb6a67bba13f5943bdfec82092"
+      },
+      {
+        "url": "https://heodj11.tistory.com/890",
+        "photoOrdinal": 9,
+        "size": 3873878,
+        "sha256": "8ed69f7148a8f242b38fe6f166c2a0cb0af4a75a864ecf22cb3ca9c443742936"
+      }
+    ],
+    "obstacles": [],
+    "reviewQueue": {
+      "status": "pending",
+      "scope": "기존 두 지붕과 기단·옥상 조경을 보존하는 저층 입면. 통합 및 Blender 검수 대기.",
+      "views": [
+        [
+          "dtech-b-lobby",
+          "Ground",
+          [
+            -435.6,
+            101.6,
+            -3.52
+          ],
+          [
+            -442.95,
+            92.28,
+            -3.38
+          ],
+          22,
+          [
+            0.638,
+            0.811,
+            1.3
+          ]
+        ],
+        [
+          "dtech-b-shop",
+          "Ground",
+          [
+            -370,
+            102,
+            -2.98
+          ],
+          [
+            -397.6,
+            96,
+            -0.81
+          ],
+          26,
+          [
+            0.91,
+            0.261,
+            1.25
+          ]
+        ]
+      ],
+      "check": [
+        "남쪽 동의 중정 유리 출입문·검은 석재 문틀",
+        "하천 방향 저층 2개 층 띠 아래 매입 조명과 원형 기둥, 보도와 유리 접점",
+        "옥상 13구역과 2층 테라스 유지, 북쪽 동 상호 혼입 없음"
+      ]
+    }
+  }
+}

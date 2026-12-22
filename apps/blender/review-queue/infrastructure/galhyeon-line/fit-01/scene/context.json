@@ -1,0 +1,96 @@
+{
+  "estimate": true,
+  "applied": false,
+  "approved": false,
+  "verifiedElevation": false,
+  "span": "P2-P12",
+  "sourceSHA256": "e702ca0e3de9eb5635358fca32b9bdc46d84a6dae0c3f47c27bb1324f6a91ff8",
+  "bridgeSHA256": "cbc4ff3ec6f3d19b87485a8423cb3d5f9b43ccb8a483f67e5cc1d06bfb096db6",
+  "inputSHA256": "85b4d931322d212abad0fc11e3b2d128f509d1f81a0c63dbb1f85b003ad94db6",
+  "registry": "67c1daf914b4c1326546311dee90c7d80f489fb551a99430ad0446c62fef0bdb",
+  "cartography": {
+    "Highway_Cover": [
+      2254,
+      678,
+      1610
+    ],
+    "Highway_Alu": [
+      1760,
+      510,
+      1262
+    ]
+  },
+  "trialOnlyTreeHold": [],
+  "protectedMeshes": {
+    "other": {
+      "nodes": 10254,
+      "vertices": 6252156,
+      "faces": 2771552,
+      "sha256": "2e2640244fff88556fbe252244a03851d60f99b271e208f3e0175c6eeebc9d53"
+    },
+    "river": {
+      "nodes": 23,
+      "vertices": 753874,
+      "faces": 424708,
+      "sha256": "7bae2784936f5891ee1b6d5a91b6e029dd52859b6c2d355c4311c1241f0dea73"
+    },
+    "trees": {
+      "nodes": 17,
+      "vertices": 153368,
+      "faces": 244480,
+      "sha256": "f1f24d2ddbbe613fe8b7ae3a854b176a3c27d3ac78b8e6977e9777be12447d8c"
+    },
+    "road": {
+      "nodes": 28,
+      "vertices": 239988,
+      "faces": 159375,
+      "sha256": "5d055705f8c8b27a6c33da0657834b07367d692621009c45dfa573287764c1cb"
+    }
+  },
+  "pathCutM2": 2.428249122433159,
+  "gardenCut": {
+    "removedFaces": [
+      1527,
+      1530,
+      1677,
+      1678,
+      1679
+    ],
+    "replacementCount": 50,
+    "untouchedCount": 21892,
+    "footprintM2": 3.2889093322212375,
+    "sourceOverlapM2": 2.428249122433159,
+    "residualM2": {
+      "P6_Left_Column": 0.0,
+      "P6_Right_Column": 0.0
+    },
+    "side": "P6_Left_Column",
+    "maxHeightErrorM": 2.3721842534740745e-07,
+    "maxUVError": 7.39244481451351e-06,
+    "maxBoundaryErrorM": 1.2239069024376674e-05,
+    "outsideChangeM2": 6.56542677242504e-05
+  },
+  "packedTextures": 31,
+  "hold": [
+    "P3_Right_Column",
+    "P5_Left_Column",
+    "P5_Right_Column",
+    "P6_Left_Column",
+    "P12_Right_Column"
+  ],
+  "riverPathConflictsKept": [
+    "P3_Right_Column",
+    "P12_Right_Column"
+  ],
+  "scope": "Garden_Walk only at P6. Relief and placement estimated. No route or survey approval.",
+  "bridgeNodes": 4859,
+  "bodyCount": 435,
+  "packedSHA256": "f196bb45679901b319471090c337b197442729f1969b428a7aeeeb18fae67b0c",
+  "contextCode": "e1a8667de46765a841494cc953db36b59966ba84889de57d1d4c8c1e8da7a478",
+  "checkerSHA256": "3bee966e6d507177d671ac26fefd3d9305fcaa917c1b2357db7d51728f68f97e",
+  "snapshotSHA256": {
+    "garden-original.npz": "cb155c0c3acde7090ea96d4c97e55c94aca378cc683d24f0e2d33a86f1d2ddd8",
+    "garden-patch.npz": "d2961eede8e61da5c2cc8c78662e21fe5b03ac4b69f4bcbddb47c0a3f976b292",
+    "garden-saved.npz": "348337248454e35c807dc6dcbe2f75c95353537b7254d5a460bcf1c229f897cd"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "north-bank": {
+    "view": [
+      "Ground",
+      [
+        -393.2,
+        -114.8,
+        -3.81
+      ],
+      [
+        -414,
+        -82,
+        1.16
+      ],
+      23,
+      [
+        0.43,
+        -0.87,
+        1.18
+      ]
+    ],
+    "file": "north-bank.png",
+    "sha256": "f661e884347e1404249f665451f9c32f90f0e51e14c2d2a709a95118941b665e",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "south-bank": {
+    "view": [
+      "Ground",
+      [
+        50.8,
+        -283.2,
+        -2.77
+      ],
+      [
+        46.39,
+        -349.21,
+        2.75
+      ],
+      40,
+      [
+        -0.37,
+        0.85,
+        1.27
+      ]
+    ],
+    "file": "south-bank.png",
+    "sha256": "bcd8f63e2031d1895d09afdc43885f6a2a2a36949e918b8eab6b634094611272",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "east-facing": {
+    "view": [
+      "Ground",
+      [
+        16.80889,
+        -344.49216,
+        -4.65922
+      ],
+      [
+        35.24032,
+        -352.25633,
+        5.52078
+      ],
+      29,
+      [
+        -0.37,
+        0.85,
+        1.27
+      ]
+    ],
+    "file": "east-facing.png",
+    "sha256": "f829337a3f8a84f8d3aec792f3cfb683649724fc32e028db605b43c1e940d0e3",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "both-banks": {
+    "view": [
+      "Ground",
+      [
+        -399.6,
+        -527.28,
+        328.8
+      ],
+      [
+        -186.6,
+        -213.2,
+        5
+      ],
+      21,
+      [
+        0.43,
+        -0.87,
+        1.18
+      ]
+    ],
+    "file": "both-banks.png",
+    "sha256": "1e13c71dad9b15fcf64e519644f5488d7c01975366ae5e8ce48d76d7a3a5a7e6",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "north-above": {
+    "view": [
+      "Ground",
+      [
+        -454.31,
+        -125.1,
+        34.19
+      ],
+      [
+        -408.97,
+        -74.49,
+        3.12
+      ],
+      32,
+      [
+        0.43,
+        -0.87,
+        1.18
+      ]
+    ],
+    "file": "north-above.png",
+    "sha256": "60d5315320384afbe4c13760213b60bda3f7dcd1d23881ebb33f85cc5c482f02",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "south-above": {
+    "view": [
+      "Ground",
+      [
+        96.3,
+        -319.8,
+        37.68
+      ],
+      [
+        38.6,
+        -361.43,
+        5.95
+      ],
+      28,
+      [
+        -0.37,
+        0.85,
+        1.27
+      ]
+    ],
+    "file": "south-above.png",
+    "sha256": "eb774ca79514d877193721c3d5af271e34f92b3603e75e4c38dfdce91f992f6a",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "east-wide": {
+    "view": [
+      "Ground",
+      [
+        2.6,
+        -289.81,
+        -3.91
+      ],
+      [
+        32.92,
+        -350.19,
+        4.9
+      ],
+      28,
+      [
+        -0.37,
+        0.85,
+        1.27
+      ]
+    ],
+    "file": "east-wide.png",
+    "sha256": "95282c7147526a5d923eba6099eb207892fecfe59698c801ada2482af978dd75",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "a2-blocks": {
+    "view": [
+      "Ground",
+      [
+        26.95,
+        -328.61,
+        5.29
+      ],
+      [
+        39.19,
+        -351.11,
+        7.56
+      ],
+      53,
+      [
+        -0.37,
+        0.85,
+        1.27
+      ]
+    ],
+    "file": "a2-blocks.png",
+    "sha256": "50c5568c3e26358ce1a7f07be7674c1afbae4b739f3ed1b461505685528ce512",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "a1-ramp": {
+    "view": [
+      "Ground",
+      [
+        -396.46,
+        -102.12,
+        3.94
+      ],
+      [
+        -415,
+        -84,
+        3.73
+      ],
+      27,
+      [
+        0.43,
+        -0.87,
+        1.18
+      ]
+    ],
+    "file": "a1-ramp.png",
+    "sha256": "8d4485fd6672f95db1034a77b221942802c0e1ea7aac9505a3d6a894ca45f913",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "north-lanes": {
+    "view": [
+      "Ground",
+      [
+        -415.74,
+        -57.02,
+        8.7
+      ],
+      [
+        -399.88,
+        -67.32,
+        8.95
+      ],
+      17,
+      [
+        -0.37,
+        0.85,
+        1.27
+      ]
+    ],
+    "file": "north-lanes.png",
+    "sha256": "d856e484bc2deb95c42d6a765e7fa3a796cee4e450e73518dd76b8f04ec463a2",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  },
+  "south-lanes": {
+    "view": [
+      "Ground",
+      [
+        41.12,
+        -375.51,
+        14.11
+      ],
+      [
+        14.08,
+        -358.37,
+        14.28
+      ],
+      20,
+      [
+        -0.4,
+        -0.86,
+        1.31
+      ]
+    ],
+    "file": "south-lanes.png",
+    "sha256": "dc5f8ac2b48c334959bd410d03bdd964df99030262401e81a6b213b338bb9c70",
+    "city": "e35af11a45a786dcaac83fd3f2609f4e55662de42faca459a3b0a027de2e92fd"
+  }
+}

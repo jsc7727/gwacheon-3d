@@ -1,0 +1,895 @@
+{
+  "asOf": "2026-12-16",
+  "applied": false,
+  "scope": "카카오 로드뷰 후보를 지도상의 수평 시선으로 선별한 뒤 현장 영상에 보이는 범위를 별도로 적었다. 21개 시선이 모두 통과해도 교량, 가림, 촬영일 또는 이웃 건물로 판독이 어려울 수 있다.",
+  "crs": "EPSG:5186",
+  "origin": [
+    198450,
+    534750
+  ],
+  "inputs": {
+    "packages/gis/generated/meshes.json": "490431dd280d6d8e6e98198eebeef934301951ae6ce445b06d59d67a1e8d1f0a",
+    "packages/gis/generated/street.json": "f6e56710094a3a35878fe9f83c9b2de60353cb52bc534b642cd04d0a9d700ea0",
+    "packages/gis/source/15145144.zip": "6e3b5fbc79e440d5a3c9defb6c7e14289d506f8849a72cbf91c46a56df7c7a86"
+  },
+  "method": [
+    "공식 도로 중심선에서 후보 지점을 선정한 후 WGS84로 변환한 link 주소의 실제 응답 redirect에서 panoid를 가져왔다.",
+    "xy는 요청한 원본 도로 위 좌표다. redirectLocal은 urlX/Y를 지구 원점으로 변환한 근사 좌표로 실제 카메라의 측량점이 아니다. look은 같은 panoid에 기하학적으로 계산한 pan과 권장 tilt를 붙인 링크다.",
+    "targetLineLocal의 양끝 4%를 제외하고 왼쪽부터 0~20번 21점을 뽑았다. redirectSight.clear는 시점과 표본 사이의 평면 선분 중 건물 외곽선 안쪽을 6cm 넘게 통과하지 않은 개수다. obliquity는 수직선에서 벗어난 각도다. 높이·지형·펜스·현장 공사·차량은 미반영이다.",
+    "treeRiskSamples는 가로수 원점 반경 1.25m와 겹치는 수평 시선 표본이다. 수관 높이, 수종과 실제 가지 가림은 미확인이다. 시선이 열려도 영상의 판독 가능성은 보장되지 않는다.",
+    "look은 지도 계산으로 제안한 시선이다. observation은 화면에서 촬영월과 식별 가능한 부분을 판독한 기록이다. 현재 편집본과 공개본에는 미반영 상태다."
+  ],
+  "candidates": [
+    {
+      "id": "B_13072",
+      "address": "과천대로6가길 22",
+      "targetLineLocal": [
+        [
+          -18.636,
+          -163.872
+        ],
+        [
+          -9.431,
+          -146.65
+        ]
+      ],
+      "frontFacingPan": 298.1,
+      "road": "과천대로6라길",
+      "xy": [
+        2.088,
+        -167.172
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41060655,126.98251554",
+      "estimate": {
+        "pan": 306.5,
+        "obliquity": 8.3,
+        "distanceM": 20.04,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808010&pan=298.9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496138.0&urlY=1086459.0",
+      "panoid": "1211808010",
+      "redirectLocal": [
+        5.2,
+        -166.4
+      ],
+      "redirectSight": {
+        "pan": 300.1,
+        "obliquity": 2.0,
+        "distanceM": 22.23,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808010&pan=300.1&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "소호프라자",
+      "focus": "동남쪽 뒷면, 상층 창과 차량 진입구",
+      "endpointBearings": [
+        276.05,
+        323.47
+      ],
+      "horizontalSpanDeg": 47.41,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [
+        "packages/gis/lane6r-review.json",
+        "packages/gis/street-review.json"
+      ],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 300,
+        "tilt": -15,
+        "url": "https://map.kakao.com/?panoid=1211808010&pan=300&tilt=-15&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "반대면의 벽돌 띠, 왼쪽 하향 램프와 차단봉, 계단 위 문과 과천부동산 표지. 같은 방향에서 기울기 -5도도 확인했다."
+      }
+    },
+    {
+      "id": "B_12211",
+      "address": "과천대로6가길 52",
+      "targetLineLocal": [
+        [
+          51.17,
+          -34.632
+        ],
+        [
+          63.21,
+          -12.527
+        ]
+      ],
+      "frontFacingPan": 298.6,
+      "road": "과천대로6나길",
+      "xy": [
+        80.138,
+        -30.872
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41183476,126.98339689",
+      "estimate": {
+        "pan": 287.6,
+        "obliquity": 10.9,
+        "distanceM": 24.08,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211808136&pan=291.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=496321.0&urlY=1086805.0",
+      "panoid": "1211808136",
+      "redirectLocal": [
+        78.4,
+        -28.0
+      ],
+      "redirectSight": {
+        "pan": 281.8,
+        "obliquity": 16.8,
+        "distanceM": 21.67,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211808136&pan=281.8&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "어반프라자",
+      "focus": "동남쪽 뒷면, 상가와 주차 통로 출구",
+      "endpointBearings": [
+        256.31,
+        315.53
+      ],
+      "horizontalSpanDeg": 59.22,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 282,
+        "tilt": -14,
+        "url": "https://map.kakao.com/?panoid=1211808136&pan=282&tilt=-14&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "뒤편 기둥·통로와 오른쪽 분홍 차양, 이비인후과·줄넘기·치과 표지 및 옥상 개구부가 보인다."
+      }
+    },
+    {
+      "id": "B_12732",
+      "address": "과천대로7길 68",
+      "targetLineLocal": [
+        [
+          -493.155,
+          496.701
+        ],
+        [
+          -476.422,
+          491.483
+        ]
+      ],
+      "frontFacingPan": 17.3,
+      "road": "과천대로7길",
+      "xy": [
+        -510.223,
+        467.873
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41632743,126.97672696",
+      "estimate": {
+        "pan": 44.1,
+        "obliquity": 26.8,
+        "distanceM": 36.53,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211805179&pan=7.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494854.0&urlY=1088038.0",
+      "panoid": "1211805179",
+      "redirectLocal": [
+        -508.4,
+        465.2
+      ],
+      "redirectSight": {
+        "pan": 39.3,
+        "obliquity": 21.9,
+        "distanceM": 37.31,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211805179&pan=39.3&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "과천E타워",
+      "focus": "남측 저층, 서남 모서리 뒤편",
+      "endpointBearings": [
+        25.82,
+        50.58
+      ],
+      "horizontalSpanDeg": 24.76,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 39,
+        "tilt": -18,
+        "url": "https://map.kakao.com/?panoid=1211805179&pan=39&tilt=-18&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "남서 모서리 청색 수직창과 가로 줄눈, 넓은 유리 구역과 낮은 기단. 서쪽 입구는 별도 시점에서 판독했다."
+      }
+    },
+    {
+      "id": "B_12091",
+      "address": "과천대로7나길 48",
+      "targetLineLocal": [
+        [
+          -591.176,
+          639.597
+        ],
+        [
+          -575.631,
+          581.389
+        ]
+      ],
+      "frontFacingPan": 75.0,
+      "road": "과천대로7나길",
+      "xy": [
+        -592.969,
+        608.521
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41759451,126.97579182",
+      "estimate": {
+        "pan": 78.4,
+        "obliquity": 3.3,
+        "distanceM": 9.77,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211802665&pan=165.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494639.0&urlY=1088399.0",
+      "panoid": "1211802665",
+      "redirectLocal": [
+        -594.4,
+        609.6
+      ],
+      "redirectSight": {
+        "pan": 85.4,
+        "obliquity": 10.3,
+        "distanceM": 11.03,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211802665&pan=85.4&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "오로라스퀘어",
+      "focus": "서쪽 보조면, 필로티 기둥과 입구. 수직 전체는 한 시점에서 가림 가능",
+      "endpointBearings": [
+        6.13,
+        146.36
+      ],
+      "horizontalSpanDeg": 140.23,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 85,
+        "tilt": -22,
+        "url": "https://map.kakao.com/?panoid=1211802665&pan=85&tilt=-22&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "서쪽 흰 곡면 핀, 1층 통로와 루버, 오른쪽 검은 멀리언과 출입부만 보인다. 나무가 가려 표지 판독은 보류했다."
+      }
+    },
+    {
+      "id": "B_12151",
+      "address": "과천대로7나길 25",
+      "targetLineLocal": [
+        [
+          -370.404,
+          449.438
+        ],
+        [
+          -350.182,
+          443.317
+        ]
+      ],
+      "frontFacingPan": 16.8,
+      "road": "과천대로7다길",
+      "xy": [
+        -378.024,
+        383.908
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41557117,126.97822055",
+      "estimate": {
+        "pan": 15.8,
+        "obliquity": 1.0,
+        "distanceM": 64.94,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211802855&pan=106.6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495186.0&urlY=1087826.0",
+      "panoid": "1211802855",
+      "redirectLocal": [
+        -375.6,
+        380.4
+      ],
+      "redirectSight": {
+        "pan": 13.1,
+        "obliquity": 3.8,
+        "distanceM": 67.73,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211802855&pan=13.1&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "케이사인",
+      "focus": "남측 후면, 출입구와 유리면 확인",
+      "endpointBearings": [
+        4.3,
+        22.0
+      ],
+      "horizontalSpanDeg": 17.69,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 13,
+        "tilt": -12,
+        "url": "https://map.kakao.com/?panoid=1211802855&pan=13&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "남측 빈터 너머로 푸른 반사 유리, 하부 유리 돌출부와 왼쪽 계단 일부가 보인다."
+      }
+    },
+    {
+      "id": "B_12307",
+      "address": "과천대로12길 110",
+      "targetLineLocal": [
+        [
+          700.894,
+          286.879
+        ],
+        [
+          747.978,
+          286.974
+        ]
+      ],
+      "frontFacingPan": 359.9,
+      "road": "과천대로12길",
+      "xy": [
+        769.156,
+        252.733
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41439094,126.99117952",
+      "estimate": {
+        "pan": 307.4,
+        "obliquity": 52.5,
+        "distanceM": 56.29,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211805796&pan=172.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=498049.0&urlY=1087517.0",
+      "panoid": "1211805796",
+      "redirectLocal": [
+        769.6,
+        256.8
+      ],
+      "redirectSight": {
+        "pan": 303.7,
+        "obliquity": 56.2,
+        "distanceM": 54.29,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211805796&pan=303.7&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "RFHIC",
+      "focus": "남측 후면과 동쪽 끝, 사선 관찰",
+      "endpointBearings": [
+        293.64,
+        324.38
+      ],
+      "horizontalSpanDeg": 30.73,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 304,
+        "tilt": -12,
+        "url": "https://map.kakao.com/?panoid=1211805796&pan=304&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "가까운 계단과 건물이 대상 도형을 가려 남측의 세부 배치를 판독하기 어렵다. 이웃 계단을 옮기지 않는다."
+      }
+    },
+    {
+      "id": "B_12851",
+      "address": "과천대로7나길 9",
+      "targetLineLocal": [
+        [
+          -420.23,
+          331.207
+        ],
+        [
+          -374.153,
+          318.142
+        ]
+      ],
+      "frontFacingPan": 15.8,
+      "road": "과천대로7나길",
+      "xy": [
+        -358.207,
+        282.13
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41465418,126.97844467",
+      "estimate": {
+        "pan": 317.5,
+        "obliquity": 58.3,
+        "distanceM": 57.7,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211803315&pan=8.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495240.0&urlY=1087587.0",
+      "panoid": "1211803315",
+      "redirectLocal": [
+        -354.0,
+        284.8
+      ],
+      "redirectSight": {
+        "pan": 312.7,
+        "obliquity": 63.1,
+        "distanceM": 58.78,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211803315&pan=312.7&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "DX",
+      "focus": "남측 후면과 주차 동선, 강한 사선",
+      "endpointBearings": [
+        305.02,
+        328.85
+      ],
+      "horizontalSpanDeg": 23.83,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 313,
+        "tilt": -13,
+        "url": "https://map.kakao.com/?panoid=1211803315&pan=313&tilt=-13&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "남동쪽 크림색 격자와 상부 수평 유리띠, 동측 캐노피를 확인했다. 323도에서도 확인했다. 앞의 JW 주차장과 구분한다."
+      }
+    },
+    {
+      "id": "B_11671",
+      "address": "과천대로2길 6",
+      "targetLineLocal": [
+        [
+          -255.285,
+          -553.707
+        ],
+        [
+          -241.618,
+          -556.609
+        ]
+      ],
+      "frontFacingPan": 12.0,
+      "road": "과천대로",
+      "xy": [
+        -289.96,
+        -583.244
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.40685712,126.97921775",
+      "estimate": {
+        "pan": 55.9,
+        "obliquity": 43.9,
+        "distanceM": 50.12,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211729002&pan=11.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495417.0&urlY=1085412.0",
+      "panoid": "1211729002",
+      "redirectLocal": [
+        -283.2,
+        -585.2
+      ],
+      "redirectSight": {
+        "pan": 49.2,
+        "obliquity": 37.2,
+        "distanceM": 45.93,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211729002&pan=49.2&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "테라스원",
+      "focus": "남쪽 저층 및 테라스 후면",
+      "endpointBearings": [
+        41.55,
+        55.49
+      ],
+      "horizontalSpanDeg": 13.93,
+      "treeRiskSamples": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 49.2,
+        "tilt": -12,
+        "url": "https://map.kakao.com/?panoid=1211729002&pan=49.2&tilt=-12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "낮은 층의 돌출된 밝은 프레임과 유리, 뒤편 작은 가로창이 보인다. 타 상가와의 경계 및 상호는 추가 확인 대상이다."
+      }
+    },
+    {
+      "id": "B_11551",
+      "address": "과천대로7길 33",
+      "targetLineLocal": [
+        [
+          -466.997,
+          180.654
+        ],
+        [
+          -431.46,
+          152.376
+        ]
+      ],
+      "frontFacingPan": 38.5,
+      "road": "삼현로",
+      "xy": [
+        -502.984,
+        120.762
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41319991,126.97680970",
+      "estimate": {
+        "pan": 49.6,
+        "obliquity": 11.1,
+        "distanceM": 70.59,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211803932&pan=25.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494841.0&urlY=1087173.0",
+      "panoid": "1211803932",
+      "redirectLocal": [
+        -513.6,
+        119.2
+      ],
+      "redirectSight": {
+        "pan": 53.7,
+        "obliquity": 15.2,
+        "distanceM": 79.89,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211803932&pan=53.7&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "디테크타워 북측동",
+      "focus": "남서쪽, 도로와 하천 사이 시선",
+      "endpointBearings": [
+        37.17,
+        68.01
+      ],
+      "horizontalSpanDeg": 30.83,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2026-06",
+        "pan": 53.7,
+        "tilt": -9,
+        "url": "https://map.kakao.com/?panoid=1211803932&pan=53.7&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "반사 유리와 수직핀 일부가 보인다. 옹벽과 수목에 가려 하부·출입구 판독은 보류한다."
+      }
+    },
+    {
+      "id": "B_11552",
+      "address": "과천대로7길 33",
+      "targetLineLocal": [
+        [
+          -488.619,
+          71.263
+        ],
+        [
+          -420.137,
+          17.44
+        ]
+      ],
+      "frontFacingPan": 38.2,
+      "road": "삼현로",
+      "xy": [
+        -508.43,
+        -2.655
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41208789,126.97674852",
+      "estimate": {
+        "pan": 49.0,
+        "obliquity": 10.8,
+        "distanceM": 71.63,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1180281803&pan=125.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494836.0&urlY=1086841.0",
+      "panoid": "1180281803",
+      "redirectLocal": [
+        -515.6,
+        -13.6
+      ],
+      "redirectSight": {
+        "pan": 46.6,
+        "obliquity": 8.4,
+        "distanceM": 84.3,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1180281803&pan=46.6&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "디테크타워 남측동",
+      "focus": "남서쪽, 멀고 촬영 기준월 확인 필요",
+      "endpointBearings": [
+        17.64,
+        71.99
+      ],
+      "horizontalSpanDeg": 54.35,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "observation": {
+        "month": "2024-03",
+        "pan": 46.6,
+        "tilt": -10,
+        "url": "https://map.kakao.com/?panoid=1180281803&pan=46.6&tilt=-10&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "방음터널 안쪽에서 찍은 2024년 영상으로 교량·철제 기둥과 상부 구조가 시야를 막는다. 현재 후면 판독에는 쓰지 않는다."
+      }
+    },
+    {
+      "id": "B_13454",
+      "address": "과천대로7나길 33",
+      "targetLineLocal": [
+        [
+          -411.616,
+          472.301
+        ],
+        [
+          -377.549,
+          461.954
+        ]
+      ],
+      "frontFacingPan": 16.9,
+      "road": "과천대로7다길",
+      "xy": [
+        -340.172,
+        373.164
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41547445,126.97864816",
+      "estimate": {
+        "pan": 329.9,
+        "obliquity": 47.0,
+        "distanceM": 108.58,
+        "clear": 9,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "blockers": [
+          "B_12811"
+        ]
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211803351&pan=8.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=495274.0&urlY=1087810.0",
+      "panoid": "1211803351",
+      "redirectLocal": [
+        -340.4,
+        374.0
+      ],
+      "redirectSight": {
+        "pan": 329.8,
+        "obliquity": 47.1,
+        "distanceM": 107.74,
+        "clear": 9,
+        "blockedFromLeft": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "blockers": [
+          "B_12811"
+        ]
+      },
+      "look": "https://map.kakao.com/?panoid=1211803351&pan=329.8&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "지에프알앤디",
+      "focus": "남측, 서쪽 표본 일부는 광동과천타워에 가려짐",
+      "endpointBearings": [
+        324.08,
+        337.1
+      ],
+      "horizontalSpanDeg": 13.02,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {
+        "B_12811": "광동과천타워"
+      },
+      "observation": {
+        "month": "2026-06",
+        "pan": 329.8,
+        "tilt": -9,
+        "url": "https://map.kakao.com/?panoid=1211803351&pan=329.8&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "인접 건물 사이의 일부만 보여 세부 입면은 판독 보류다."
+      }
+    },
+    {
+      "id": "B_12651",
+      "address": "과천대로7나길 37",
+      "targetLineLocal": [
+        [
+          -452.727,
+          476.735
+        ],
+        [
+          -420.799,
+          467.076
+        ]
+      ],
+      "frontFacingPan": 16.8,
+      "road": "과천대로7길",
+      "xy": [
+        -507.479,
+        484.552
+      ],
+      "link": "https://map.kakao.com/link/roadview/37.41647772,126.97675791",
+      "estimate": {
+        "pan": 100.1,
+        "obliquity": 83.3,
+        "distanceM": 71.84,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "redirect": "https://map.kakao.com/?panoid=1211805185&pan=9.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494862.0&urlY=1088087.0",
+      "panoid": "1211805185",
+      "redirectLocal": [
+        -505.2,
+        484.8
+      ],
+      "redirectSight": {
+        "pan": 100.7,
+        "obliquity": 83.8,
+        "distanceM": 69.64,
+        "clear": 21,
+        "blockedFromLeft": [],
+        "blockers": []
+      },
+      "look": "https://map.kakao.com/?panoid=1211805185&pan=100.7&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+      "title": "디엠",
+      "focus": "남측 벽. 남서 모서리와 동남쪽 원거리 외곽 위주, 깊은 사선",
+      "endpointBearings": [
+        98.74,
+        101.86
+      ],
+      "horizontalSpanDeg": 3.12,
+      "treeRiskSamples": [],
+      "existingPanoramaReferences": [],
+      "obscurersNames": {},
+      "rejectedAlternative": {
+        "id": "B_12651",
+        "address": "과천대로7나길 37",
+        "targetLineLocal": [
+          [
+            -452.727,
+            476.735
+          ],
+          [
+            -420.799,
+            467.076
+          ]
+        ],
+        "frontFacingPan": 16.8,
+        "road": "과천대로7다길",
+        "xy": [
+          -455.498,
+          405.898
+        ],
+        "link": "https://map.kakao.com/link/roadview/37.41576914,126.97734532",
+        "estimate": {
+          "pan": 15.8,
+          "obliquity": 1.0,
+          "distanceM": 68.62,
+          "clear": 0,
+          "blockedFromLeft": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "blockers": [
+            "B_12832"
+          ]
+        },
+        "redirect": "https://map.kakao.com/?panoid=1211802821&pan=106.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=494994.0&urlY=1087883.0",
+        "panoid": "1211802821",
+        "redirectLocal": [
+          -452.4,
+          403.2
+        ],
+        "redirectSight": {
+          "pan": 12.8,
+          "obliquity": 4.0,
+          "distanceM": 70.46,
+          "clear": 0,
+          "blockedFromLeft": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "blockers": [
+            "B_12832"
+          ]
+        },
+        "look": "https://map.kakao.com/?panoid=1211802821&pan=12.8&tilt=-9&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW"
+      },
+      "reason": "7다길의 정면 시선은 21개 전부 B_12832와 겹쳤다. 7길은 두 건물 사이 틈으로 보이는 벽의 시야폭이 좁아 직교면 판독에는 부적합하다.",
+      "observation": {
+        "month": "2026-06",
+        "pan": 100.7,
+        "tilt": -8,
+        "url": "https://map.kakao.com/?panoid=1211805185&pan=100.7&tilt=-8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW",
+        "note": "인접 건물과 전주 사이에서 남쪽 창을 특정할 수 없어 보류했다."
+      }
+    }
+  ]
+}
